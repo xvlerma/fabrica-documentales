@@ -1,0 +1,61 @@
+name: Prueba MiniMax
+on:
+  workflow_dispatch:
+    inputs:
+      voice_id:
+        description: ID de voz de MiniMax
+        default: Spanish_SereneWoman
+        required: true
+permissions:
+  contents: read
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Sintetizar una frase en español
+        env:
+          MINIMAX_API_KEY: ${{ secrets.MINIMAX_API_KEY }}
+          MINIMAX_VOICE_ID: ${{ inputs.voice_id }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from urllib.error import HTTPError
+          from urllib.request import Request, urlopen
+
+          key = os.environ.get('MINIMAX_API_KEY')
+          if not key:
+              raise SystemExit('Falta MINIMAX_API_KEY.')
+          body = {
+              'model': 'speech-2.8-hd',
+              'text': 'El precio de la vivienda vuelve a subir. Para saber si estamos ante otra burbuja, hay que mirar qué está cambiando detrás de los precios.',
+              'stream': False, 'language_boost': 'Spanish', 'output_format': 'hex',
+              'voice_setting': {'voice_id': os.environ['MINIMAX_VOICE_ID']},
+              'audio_setting': {'format': 'mp3', 'sample_rate': 32000, 'bitrate': 128000, 'channel': 1},
+          }
+          request = Request('https://api.minimax.io/v1/t2a_v2',
+                            data=json.dumps(body).encode(),
+                            headers={'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json'})
+          try:
+              with urlopen(request, timeout=90) as response:
+                  result = json.load(response)
+          except HTTPError as error:
+              raise SystemExit(f'MiniMax HTTP {error.code}') from None
+          status = result.get('base_resp', {}).get('status_code')
+          if status != 0:
+              raise SystemExit(f'MiniMax status_code={status}')
+          audio = bytes.fromhex(result['data']['audio'])
+          if not audio:
+              raise SystemExit('MiniMax devolvió audio vacío.')
+          Path('prueba-minimax.mp3').write_bytes(audio)
+          PY
+          ffmpeg -v error -i prueba-minimax.mp3 -f null -
+          ffprobe -v error -show_entries format=duration -of csv=p=0 prueba-minimax.mp3
+      - name: Guardar la muestra
+        uses: actions/upload-artifact@v4
+        with:
+          name: prueba-minimax
+          path: prueba-minimax.mp3
+          retention-days: 2

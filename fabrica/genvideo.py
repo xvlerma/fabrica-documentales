@@ -100,7 +100,7 @@ def _saca_video(o):
 # --- Cloudflare (de pago hoy: queda listo por si abren capa gratuita o metes saldo)
 def _cloudflare(prompt, frame, dur):
     acc, tok = os.environ['CLOUDFLARE_ACCOUNT_ID'], os.environ['CLOUDFLARE_API_TOKEN']
-    modelo = os.environ.get('CF_VIDEO_MODEL', 'bytedance/seedance-2.0-mini')
+    modelo = os.environ.get('CF_VIDEO_MODEL') or 'bytedance/seedance-2.0-mini'
     r = _post(f'https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run',
               {'model': modelo, 'input': {'prompt': prompt, 'duration': int(round(dur)),
                                           'aspect_ratio': '16:9',
@@ -119,7 +119,7 @@ registra('cloudflare', libre=False, comercial=True, secreto=('CLOUDFLARE_ACCOUNT
 # --- Hugging Face ZeroGPU (cuota diaria de GPU; Space Gradio, no API REST estable)
 def _zerogpu(prompt, frame, dur):
     from gradio_client import Client, handle_file
-    space = os.environ.get('HF_VIDEO_SPACE', 'zerogpu-aoti/wan2-2-fp8da-aoti-faster')
+    space = os.environ.get('HF_VIDEO_SPACE') or 'zerogpu-aoti/wan2-2-fp8da-aoti-faster'
     c = Client(space, hf_token=os.environ['HF_TOKEN'])
     res = c.predict(input_image=handle_file(frame), prompt=prompt, duration_seconds=min(dur, 5), api_name='/generate_video')
     ruta = res[0] if isinstance(res, (list, tuple)) else res
@@ -137,7 +137,7 @@ registra('zerogpu', libre=True, comercial=True, secreto=('HF_TOKEN',), envia=_ze
 # --- LTX 2.3 en ZeroGPU: mismo mecanismo Gradio, comparte la cuota de la cuenta
 def _ltx(prompt, frame, dur):
     from gradio_client import Client, handle_file
-    space = os.environ.get('HF_LTX_SPACE', 'Lightricks/LTX-2-3')
+    space = os.environ.get('HF_LTX_SPACE') or 'Lightricks/LTX-2-3'
     c = Client(space, hf_token=os.environ['HF_TOKEN'])
     res = c.predict(handle_file(frame), prompt, api_name='/generate')
     ruta = res[0] if isinstance(res, (list, tuple)) else res
@@ -159,15 +159,15 @@ def _url_frame(frame):
         import subprocess
         r = subprocess.run(['git', 'remote', 'get-url', 'origin'], capture_output=True, text=True).stdout.strip()
         repo = r.split('github.com')[-1].lstrip(':/').removesuffix('.git')
-    ref = os.environ.get('GITHUB_SHA', 'main')
+    ref = os.environ.get('GITHUB_SHA') or 'main'
     rel = os.path.relpath(frame, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))).replace(os.sep, '/')
     return f'https://raw.githubusercontent.com/{repo}/{ref}/{rel}'
 
 
 def _wavespeed(prompt, frame, dur):
     tok = os.environ['WAVESPEED_API_KEY']
-    res = os.environ.get('WAVESPEED_RES', '480p')          # 480p ≈ 0,15 $ / 5 s · 720p ≈ 0,30 $
-    modelo = os.environ.get('WAVESPEED_MODEL', 'wavespeed-ai/wan-2.2/image-to-video')
+    res = os.environ.get('WAVESPEED_RES') or '480p'          # 480p ≈ 0,15 $ / 5 s · 720p ≈ 0,30 $
+    modelo = os.environ.get('WAVESPEED_MODEL') or 'wavespeed-ai/wan-2.2/image-to-video'
     r = _post(f'https://api.wavespeed.ai/api/v3/{modelo}',
               {'prompt': prompt, 'image': _url_frame(frame), 'resolution': res,
                'duration': max(5, int(round(dur))), 'seed': -1},
@@ -204,7 +204,7 @@ registra('wavespeed', libre=False, comercial=True, secreto=('WAVESPEED_API_KEY',
 # --- Replicate: pruebas gratuitas de modelos concretos, luego prepago
 def _replicate(prompt, frame, dur):
     tok = os.environ['REPLICATE_API_TOKEN']
-    modelo = os.environ.get('REPLICATE_MODEL', 'wan-video/wan-2.2-i2v-fast')
+    modelo = os.environ.get('REPLICATE_MODEL') or 'wan-video/wan-2.2-i2v-fast'
     r = _post(f'https://api.replicate.com/v1/models/{modelo}/predictions',
               {'input': {'prompt': prompt, 'image': 'data:image/jpeg;base64,' + _b64(frame)}},
               {'Authorization': f'Bearer {tok}', 'Prefer': 'wait'})
@@ -264,7 +264,7 @@ registra('runway', libre=False, comercial=False, via='navegador', orden=71,
 def activos():
     """Proveedores de API con su secreto puesto, en orden de uso."""
     out = [(n, d) for n, d in CATALOGO.items()
-           if d['via'] == 'api' and d['secreto'] and all(os.environ.get(s) for s in d['secreto'])]
+           if d['via'] == 'api' and d['secreto'] and all((os.environ.get(s) or '').strip() for s in d['secreto'])]
     out.sort(key=lambda x: (not x[1]['libre'], x[1]['orden']))
     return out
 

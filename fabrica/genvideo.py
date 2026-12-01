@@ -199,7 +199,10 @@ registra('replicate', libre=False, comercial=True, secreto=('REPLICATE_API_TOKEN
 registra('flow', libre=True, comercial=False, via='navegador', orden=11,
          url='https://labs.google/fx/es/tools/flow',
          cuota='50 créditos/día en España, no acumulables: hasta 5 clips de 4, 6 u 8 s a 720p con Veo 3.1 Lite',
-         reset='diario', nota='la marca visible se puede desactivar; SynthID permanece')
+         reset='diario',
+         nota=('AJUSTE DE CUENTA, se hace una vez: menú bajo la foto de perfil -> "Marca de agua visible" -> apagar. '
+               'Solo afecta a lo generado después; lo ya generado conserva la marca. SynthID (invisible) no se quita y '
+               'no identifica al autor. Comprobar que sigue apagado si se cambia de cuenta.'))
 registra('firefly', libre=True, comercial=True, via='navegador', orden=12,
          url='https://www.adobe.com/es/products/firefly.html',
          cuota='generaciones diarias limitadas de clips de 5 s; Adobe no publica cuántas',

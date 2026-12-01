@@ -8,6 +8,9 @@ on:
       max:
         description: 'máximo de imágenes a generar (vacío = todas las pendientes)'
         required: false
+      variantes:
+        description: 'si se indica, genera N candidatas por clave en ai_free/cand (no toca recursos.json)'
+        required: false
       solo:
         description: 'claves concretas separadas por coma (vacío = todas)'
         required: false
@@ -33,12 +36,13 @@ jobs:
         run: |
           ARGS=""
           [ -n "${{ github.event.inputs.max }}" ] && ARGS="$ARGS --max ${{ github.event.inputs.max }}"
+          [ -n "${{ github.event.inputs.variantes }}" ] && ARGS="$ARGS --variantes ${{ github.event.inputs.variantes }}"
           [ -n "${{ github.event.inputs.solo }}" ] && ARGS="$ARGS --solo ${{ github.event.inputs.solo }}"
           python3 fabrica/genfree.py jobs/${{ github.event.inputs.job }} $ARGS 2>&1 | tee /tmp/genfree.log
       - name: guardar resultado
         run: |
           git config user.name "fabrica"; git config user.email "fabrica@users.noreply.github.com"
-          git add jobs/${{ github.event.inputs.job }}/ai_free jobs/${{ github.event.inputs.job }}/recursos.json jobs/${{ github.event.inputs.job }}/pendientes_ai.txt
+          git add jobs/${{ github.event.inputs.job }}/ai_free jobs/${{ github.event.inputs.job }}/recursos.json jobs/${{ github.event.inputs.job }}/pendientes_ai.txt || true
           git diff --cached --quiet || git commit -m "genfree: ilustraciones gratuitas ${{ github.event.inputs.job }}"
           git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }}
       - name: subir log

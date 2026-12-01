@@ -54,10 +54,15 @@ def _find_b64(o):
     return best
 
 
-def cloudflare(prompt):
+REFUERZO = (' Vintage 1940s-1950s era, no modern objects or vehicles. Absolutely no text, no letters, no numbers, '
+            'no signs, no posters, no writing anywhere. Hand-painted gouache brushwork, visible paper texture, flat matte colours.')
+
+
+def cloudflare(prompt, seed=None):
+    prompt = prompt + REFUERZO
     acc, tok = os.environ['CLOUDFLARE_ACCOUNT_ID'], os.environ['CLOUDFLARE_API_TOKEN']
     r = _post(f'https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell',
-              {'prompt': prompt[:2000], 'steps': 8}, {'Authorization': f'Bearer {tok}'})
+              dict(prompt=prompt[:2000], steps=8, **({'seed': seed} if seed is not None else {})), {'Authorization': f'Bearer {tok}'})
     if not r.get('success', True): raise RuntimeError(str(r.get('errors'))[:300])
     return base64.b64decode(_find_b64(r))
 
@@ -99,6 +104,7 @@ def main():
     job = sys.argv[1].rstrip('/')
     mx = int(sys.argv[sys.argv.index('--max') + 1]) if '--max' in sys.argv else 10 ** 6
     solo = sys.argv[sys.argv.index('--solo') + 1].split(',') if '--solo' in sys.argv else None
+    nvar = int(sys.argv[sys.argv.index('--variantes') + 1]) if '--variantes' in sys.argv else 0
     rp, pp = os.path.join(job, 'recursos.json'), os.path.join(job, 'aprompts.json')
     R, P = json.load(open(rp)), json.load(open(pp))
     ai = R.setdefault('ai', {})
@@ -106,6 +112,16 @@ def main():
     if not PROVIDERS:
         sys.exit('No hay ningún secreto de proveedor configurado.')
     print('proveedores:', [n for n, _ in PROVIDERS])
+    if nvar:  # candidatas para revisión: no tocan recursos.json
+        os.makedirs(os.path.join(job, 'ai_free', 'cand'), exist_ok=True)
+        for key in (solo or [k for k in P if k not in ai]):
+            for v in range(1, nvar + 1):
+                try:
+                    raw = cloudflare(P[key], seed=1000 * v + 7)
+                    to_16x9(raw, os.path.join(job, 'ai_free', 'cand', f'{key}_v{v}.jpg')); print('cand', key, v)
+                except Exception as e:
+                    print('FALLO cand', key, v, e)
+        return
     dead = set(); hechas = 0
     for key, prompt in P.items():
         if key in ai or (solo and key not in solo): continue

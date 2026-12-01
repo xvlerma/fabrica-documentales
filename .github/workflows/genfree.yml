@@ -32,12 +32,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: dependencias
-        run: pip install -q pillow
+        run: pip install -q pillow gradio_client
       - name: generar ilustraciones gratuitas
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           TOGETHER_API_KEY: ${{ secrets.TOGETHER_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_IMG_SPACE: ${{ vars.HF_IMG_SPACE }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ github.event.inputs.modelo }}
         run: |

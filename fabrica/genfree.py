@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Genera las ilustraciones que faltan probando proveedores gratuitos por orden.
+
+Uso: python3 fabrica/genfree.py jobs/<id> [--max N] [--solo clave1,clave2]
+
+- Lee jobs/<id>/aprompts.json (clave -> prompt) y jobs/<id>/recursos.json (["ai"]).
+- Para cada clave sin imagen prueba, por orden, los proveedores cuyo secreto exista:
+    1. Cloudflare Workers AI (FLUX.1 schnell)   CLOUDFLARE_ACCOUNT_ID + CLOUDFLARE_API_TOKEN
+    2. Together AI (FLUX.1 schnell)             TOGETHER_API_KEY
+    3. Google Gemini (Nano Banana)              GEMINI_API_KEY
+- Si un proveedor responde con cuota agotada (429/402/403 de cuota) se salta para el resto
+  de la ejecución y se pasa al siguiente.
+- Guarda jobs/<id>/ai_free/<clave>.jpg y apunta la ruta relativa en recursos.json["ai"].
+- Lo que ningún proveedor consiga queda en jobs/<id>/pendientes_ai.txt (para Weave).
+"""
+import base64, io, json, os, sys, time
+import urllib.request, urllib.error
+
+from PIL import Image
+
+W, H = 1344, 768
+PROVIDERS = []  # (nombre, funcion)
+
+
+class Quota(Exception):
+    pass
+
+
+def _post(url, body, headers, timeout=120):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={'Content-Type': 'application/json', **headers})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        txt = e.read().decode('utf-8', 'replace')[:400]
+        if e.code in (402, 429) or 'quota' in txt.lower() or 'neuron' in txt.lower() or 'rate limit' in txt.lower():
+            raise Quota(f'{e.code} {txt}')
+        raise RuntimeError(f'{e.code} {txt}')
+
+
+def _find_b64(o):
+    """Busca la cadena base64 más larga dentro de una respuesta JSON."""
+    best = ''
+    if isinstance(o, dict):
+        for v in o.values():
+            c = _find_b64(v)
+            if len(c) > len(best): best = c
+    elif isinstance(o, list):
+        for v in o:
+            c = _find_b64(v)
+            if len(c) > len(best): best = c
+    elif isinstance(o, str) and len(o) > 5000:
+        best = o
+    return best
+
+
+def cloudflare(prompt):
+    acc, tok = os.environ['CLOUDFLARE_ACCOUNT_ID'], os.environ['CLOUDFLARE_API_TOKEN']
+    r = _post(f'https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell',
+              {'prompt': prompt[:2000], 'steps': 8}, {'Authorization': f'Bearer {tok}'})
+    if not r.get('success', True): raise RuntimeError(str(r.get('errors'))[:300])
+    return base64.b64decode(_find_b64(r))
+
+
+def together(prompt):
+    model = os.environ.get('TOGETHER_MODEL', 'black-forest-labs/FLUX.1-schnell-Free')
+    r = _post('https://api.together.xyz/v1/images/generations',
+              {'model': model, 'prompt': prompt, 'width': W, 'height': H, 'steps': 4, 'n': 1, 'response_format': 'b64_json'},
+              {'Authorization': 'Bearer ' + os.environ['TOGETHER_API_KEY']})
+    return base64.b64decode(_find_b64(r))
+
+
+def gemini(prompt):
+    model = os.environ.get('GEMINI_MODEL', 'gemini-nano-banana-2.1')
+    r = _post('https://generativelanguage.googleapis.com/v1beta/interactions',
+              {'model': model, 'input': prompt, 'response_format': {'type': 'image', 'aspect_ratio': '16:9'}},
+              {'x-goog-api-key': os.environ['GEMINI_API_KEY']})
+    return base64.b64decode(_find_b64(r))
+
+
+if os.environ.get('CLOUDFLARE_ACCOUNT_ID') and os.environ.get('CLOUDFLARE_API_TOKEN'): PROVIDERS.append(('cloudflare', cloudflare))
+if os.environ.get('TOGETHER_API_KEY'): PROVIDERS.append(('together', together))
+if os.environ.get('GEMINI_API_KEY'): PROVIDERS.append(('gemini', gemini))
+
+
+def to_16x9(raw, out):
+    im = Image.open(io.BytesIO(raw)).convert('RGB')
+    w, h = im.size
+    # recorte centrado a 16:9 (FLUX schnell en Cloudflare puede devolver cuadrado)
+    tw = w; th = int(round(w * 9 / 16))
+    if th > h: th = h; tw = int(round(h * 16 / 9))
+    x, y = (w - tw) // 2, (h - th) // 2
+    im = im.crop((x, y, x + tw, y + th)).resize((W, H), Image.LANCZOS)
+    im.save(out, quality=94)
+    return (w, h)
+
+
+def main():
+    job = sys.argv[1].rstrip('/')
+    mx = int(sys.argv[sys.argv.index('--max') + 1]) if '--max' in sys.argv else 10 ** 6
+    solo = sys.argv[sys.argv.index('--solo') + 1].split(',') if '--solo' in sys.argv else None
+    rp, pp = os.path.join(job, 'recursos.json'), os.path.join(job, 'aprompts.json')
+    R, P = json.load(open(rp)), json.load(open(pp))
+    ai = R.setdefault('ai', {})
+    os.makedirs(os.path.join(job, 'ai_free'), exist_ok=True)
+    if not PROVIDERS:
+        sys.exit('No hay ningún secreto de proveedor configurado.')
+    print('proveedores:', [n for n, _ in PROVIDERS])
+    dead = set(); hechas = 0
+    for key, prompt in P.items():
+        if key in ai or (solo and key not in solo): continue
+        if hechas >= mx: break
+        ok = False
+        for name, fn in PROVIDERS:
+            if name in dead: continue
+            try:
+                raw = fn(prompt)
+                out = os.path.join(job, 'ai_free', key + '.jpg')
+                dims = to_16x9(raw, out)
+                ai[key] = out.replace(os.sep, '/')
+                print(f'OK  {key} <- {name} (origen {dims[0]}x{dims[1]})'); ok = True; hechas += 1
+                break
+            except Quota as e:
+                print(f'CUOTA {name}: {e}'); dead.add(name)
+            except Exception as e:
+                print(f'FALLO {key} con {name}: {e}')
+            time.sleep(1)
+        if not ok and len(dead) == len(PROVIDERS):
+            print('Todos los proveedores sin cuota; paro.'); break
+        json.dump(R, open(rp, 'w'), ensure_ascii=False, indent=1)
+    falt = [k for k in P if k not in ai]
+    open(os.path.join(job, 'pendientes_ai.txt'), 'w').write('\n'.join(falt) + ('\n' if falt else ''))
+    print(f'generadas {hechas}; pendientes {len(falt)}')
+
+
+if __name__ == '__main__':
+    main()

@@ -303,6 +303,7 @@ def main():
     job = sys.argv[1].rstrip('/')
     mx = int(sys.argv[sys.argv.index('--max') + 1]) if '--max' in sys.argv else 10 ** 6
     solo = sys.argv[sys.argv.index('--solo') + 1].split(',') if '--solo' in sys.argv else None
+    forzar = sys.argv[sys.argv.index('--prov') + 1] if '--prov' in sys.argv else None
     pp = os.path.join(job, 'video_planos.json')
     if not os.path.exists(pp):
         sys.exit(f'no hay {pp}: marca ahí los planos que llevan vídeo')
@@ -318,6 +319,8 @@ def main():
         return plan(job, PL, vid)
 
     provs = activos()
+    if forzar:  # probar un proveedor concreto sin gastar la cuota de los demás
+        provs = [(n, d) for n, d in provs if n == forzar] or sys.exit(f'{forzar} no está activo (¿falta su secreto?)')
     print('proveedores:', [n for n, _ in provs] or 'ninguno con secreto configurado')
     dead, hechas = set(), 0
     for key, mov in PL.items():

@@ -11,6 +11,9 @@ on:
       solo:
         description: 'claves concretas separadas por coma'
         required: false
+      prov:
+        description: 'forzar un proveedor: zerogpu, ltx, wavespeed, replicate, cloudflare'
+        required: false
       plan:
         description: 'poner "si" para solo preparar la pasada de navegador, sin generar'
         required: false
@@ -36,10 +39,16 @@ jobs:
           CF_VIDEO_MODEL: ${{ vars.CF_VIDEO_MODEL }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           HF_VIDEO_SPACE: ${{ vars.HF_VIDEO_SPACE }}
+          HF_LTX_SPACE: ${{ vars.HF_LTX_SPACE }}
+          WAVESPEED_API_KEY: ${{ secrets.WAVESPEED_API_KEY }}
+          WAVESPEED_MODEL: ${{ vars.WAVESPEED_MODEL }}
+          REPLICATE_API_TOKEN: ${{ secrets.REPLICATE_API_TOKEN }}
+          REPLICATE_MODEL: ${{ vars.REPLICATE_MODEL }}
         run: |
           ARGS=""
           [ -n "${{ inputs.max }}" ]  && ARGS="$ARGS --max ${{ inputs.max }}"
           [ -n "${{ inputs.solo }}" ] && ARGS="$ARGS --solo ${{ inputs.solo }}"
+          [ -n "${{ inputs.prov }}" ] && ARGS="$ARGS --prov ${{ inputs.prov }}"
           [ "${{ inputs.plan }}" = "si" ] && ARGS="$ARGS --plan"
           python3 fabrica/genvideo.py jobs/${{ inputs.job }} $ARGS
       - name: guardar en el repo

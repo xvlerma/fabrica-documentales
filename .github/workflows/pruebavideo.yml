@@ -1,0 +1,20 @@
+name: pruebavideo
+on:
+  workflow_dispatch:
+    inputs:
+      modelos:
+        description: 'modelos a probar separados por coma (vacío = la lista por defecto)'
+        required: false
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: probar modelos de vídeo de Cloudflare
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python3 fabrica/pruebavideo.py "${{ inputs.modelos }}"

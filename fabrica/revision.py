@@ -36,10 +36,12 @@ def analiza(edl):
         sp = s['spec']; d = s['d']; c = sp.get('card') or {}
         t = c.get('type')
         if t:
-            acc['tarjetas'] += d
+            if t in GRAFISMO:
+                acc['grafismo'] += d   # mapa, contador, cronología: son datos, no «texto sobre fondo»
+            else:
+                acc['tarjetas'] += d
             if t == 'quote': acc['citas'] += d
             if t == 'title': acc['titulo'] += 1; acc['marca'] += 1
-            if t in GRAFISMO: acc['grafismo'] += d
         elif 'video' in sp or 'video_ia' in sp:
             acc['movimiento'] += d; acc['archivo' if 'video' in sp else 'ilustracion'] += d
         elif 'commons' in sp or 'photo' in sp:

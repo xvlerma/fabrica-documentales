@@ -99,6 +99,43 @@ def replicate(prompt):
     return ur.urlopen(u, timeout=180).read()
 
 
+WS_MODELOS = ['wavespeed-ai/flux-schnell', 'wavespeed-ai/flux-dev', 'wavespeed-ai/z-image/turbo']
+
+
+def wavespeed(prompt):
+    """Imagen en WaveSpeed. API asincrona: devuelve un id y se sondea el resultado."""
+    tok = os.environ['WAVESPEED_API_KEY']
+    forzado = os.environ.get('WAVESPEED_IMG_MODEL')
+    ultimo = None
+    for modelo in ([forzado] if forzado else WS_MODELOS):
+        try:
+            r = _post(f'https://api.wavespeed.ai/api/v3/{modelo}',
+                      {'prompt': (prompt + REFUERZO)[:1800], 'size': f'{W}*{H}'},
+                      {'Authorization': f'Bearer {tok}'})
+        except Exception as e:
+            ultimo = f'{modelo}: {e}'; continue
+        d = r.get('data') or r
+        rid = d.get('id')
+        if not rid: ultimo = f'{modelo}: sin id {str(r)[:120]}'; continue
+        for _ in range(45):
+            time.sleep(3)
+            req = urllib.request.Request(f'https://api.wavespeed.ai/api/v3/predictions/{rid}/result',
+                                         headers={'Authorization': f'Bearer {tok}'})
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                pr = json.loads(resp.read()); pd = pr.get('data') or pr
+            est = pd.get('status')
+            if est == 'completed':
+                outs = pd.get('outputs') or []
+                u = outs[0] if outs and isinstance(outs[0], str) else (outs[0] or {}).get('url') if outs else None
+                if not u: break
+                return urllib.request.urlopen(u, timeout=180).read()
+            if est == 'failed':
+                ultimo = f'{modelo}: {str(pd.get("error"))[:120]}'; break
+        else:
+            ultimo = f'{modelo}: espera agotada'
+    raise RuntimeError(ultimo or 'ningun modelo de WaveSpeed respondio')
+
+
 def together(prompt):
     model = os.environ.get('TOGETHER_MODEL', 'black-forest-labs/FLUX.1-schnell-Free')
     r = _post('https://api.together.xyz/v1/images/generations',
@@ -118,6 +155,7 @@ def gemini(prompt):
 if os.environ.get('CLOUDFLARE_ACCOUNT_ID') and os.environ.get('CLOUDFLARE_API_TOKEN'): PROVIDERS.append(('cloudflare', cloudflare))
 if os.environ.get('HF_TOKEN'): PROVIDERS.append(('zerogpu', zerogpu))
 if os.environ.get('REPLICATE_API_TOKEN'): PROVIDERS.append(('replicate', replicate))
+if os.environ.get('WAVESPEED_API_KEY'): PROVIDERS.append(('wavespeed', wavespeed))
 if os.environ.get('TOGETHER_API_KEY'): PROVIDERS.append(('together', together))
 if os.environ.get('GEMINI_API_KEY'): PROVIDERS.append(('gemini', gemini))
 
@@ -160,7 +198,7 @@ def main():
         for key in (solo or [k for k in P if k not in ai]):
             for v in range(1, nvar + 1):
                 try:
-                    raw = {'cloudflare': cloudflare, 'zerogpu': zerogpu, 'replicate': replicate, 'together': together, 'gemini': gemini}[prov](P[key])
+                    raw = {'cloudflare': cloudflare, 'zerogpu': zerogpu, 'replicate': replicate, 'wavespeed': wavespeed, 'together': together, 'gemini': gemini}[prov](P[key])
                     to_16x9(raw, os.path.join(job, 'ai_free', 'cand', f'{key}_{prov[:2]}{v}.jpg')); print('cand', prov, key, v)
                 except Exception as e:
                     print('FALLO cand', key, v, e)

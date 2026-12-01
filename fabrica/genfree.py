@@ -62,7 +62,7 @@ def cloudflare(prompt, seed=None):
     prompt = prompt + REFUERZO
     acc, tok = os.environ['CLOUDFLARE_ACCOUNT_ID'], os.environ['CLOUDFLARE_API_TOKEN']
     r = _post(f'https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell',
-              dict(prompt=prompt[:2000], steps=8, **({'seed': seed} if seed is not None else {})), {'Authorization': f'Bearer {tok}'})
+              dict(prompt=prompt[:2000], steps=8), {'Authorization': f'Bearer {tok}'})
     if not r.get('success', True): raise RuntimeError(str(r.get('errors'))[:300])
     return base64.b64decode(_find_b64(r))
 

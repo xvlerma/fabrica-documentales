@@ -1,6 +1,6 @@
-# Fábrica de documentales DocuVox · Documento maestro v13 (unificado)
+# Fábrica de documentales DocuVox · Documento maestro v14 (unificado)
 
-Dic 1, 2026 · DocuVox · **Documento único y final**: sustituye a todas las versiones anteriores (v6 a v12), que quedan guardadas solo como histórico. No hay capas ni adendas: cada tema tiene una sola norma, la vigente. Solo normas de fabricación (cómo se hace un documental), no de temática. Se adjunta siempre junto a `Historial_DocuVox.md`.
+Dic 1, 2026 · DocuVox · **Documento único y final**: sustituye a todas las versiones anteriores (v6 a v13), que quedan guardadas solo como histórico. No hay capas ni adendas: cada tema tiene una sola norma, la vigente. Solo normas de fabricación (cómo se hace un documental), no de temática. Se adjunta siempre junto a `Historial_DocuVox.md`.
 
 **Cómo se resuelven los choques.** No debería haber ninguno, pero si el Historial contradice este documento, manda este documento. Lo que el creador decida de palabra en una conversación manda sobre ambos y se anota aquí en la siguiente revisión.
 
@@ -146,6 +146,16 @@ Si no se pueden rellenar los cinco con el archivo, el tema es un resumen, no un 
 
 Registrar: CTR, retención media, **retención a 30 s, 2 min y 5 min**, suscriptores por cada 1.000 visualizaciones, las **3 mayores caídas** de la curva ligadas al minuto del guion y al `id` de `anim.json`, mid-rolls usados y visitas al documental que aportaron los Shorts.
 
+**Qué cambiar ante cada problema** (decidir con datos de 48 h y 7 días; un cambio por episodio para saber qué lo causó):
+
+| Síntoma | Dato que se necesita | Qué se cambia en el siguiente |
+|---|---|---|
+| CTR bajo con impresiones suficientes | CTR por fuente de tráfico (búsqueda, Inicio, Sugeridos) | Promesa, título y miniatura: otra pareja de las alternativas |
+| CTR bueno y caída en los primeros 30 s | Retención de la apertura | La escena de apertura: la promesa no se confirma pronto |
+| Caída en un tramo concreto | Curva de retención ligada al minuto del guion | Ese tramo: quitar un dato, adelantar una escena o sustituir explicación por imagen o documento |
+| Retención buena y pocos suscriptores | Suscriptores por cada 1.000 visualizaciones | El momento y el motivo de la petición (3.5) y la pantalla final |
+| Buen rendimiento solo en búsqueda o solo en Inicio | CTR y retención por fuente de tráfico | Qué demanda se está sirviendo: título para búsqueda frente a promesa para Inicio y Sugeridos |
+
 - **A/B de YouTube** (Studio de escritorio, vídeos largos, hasta 3 variantes): decide el ganador por **tiempo de visualización**, no por CTR; dura hasta dos semanas y **se detiene si se edita el título o la miniatura mientras corre**. Cada test compara un solo elemento, con variantes claramente distintas.
 - Si a las 48 h el CTR está por debajo del promedio con impresiones suficientes, lanzar un A/B de miniatura o título. Si la retención cae en un tramo, no retocar lo publicado salvo error de contenido: se corta o rehace ese patrón en los siguientes.
 - **Idioma y léxico:** antes de cambiar nada, mirar en Analytics el reparto por países. Solo si el tema es universal, probar en 2 episodios léxico neutro y comparar. Los temas de España contemporánea mantienen «Español (España)». Es una hipótesis «Probar».
@@ -213,7 +223,7 @@ En este orden. Cada etapa deja un fichero que la siguiente lee.
 | # | Etapa | Qué pasa | Qué deja |
 |---|---|---|---|
 | 1 | Validación | Outliers, ficha de conflicto, puertas A y B (sección 3) | `plan.md` |
-| 2 | Documentación y guion | Estructura con ganchos y cliffhangers; fuentes citadas | `guion.md`, `fuentes.md` |
+| 2 | Documentación y guion | Estructura con ganchos y cliffhangers; fuentes citadas; hoja de sonido y tabla de montaje | `guion.md`, `fuentes.md`, `sonido.md`, `montaje.md` |
 | 3 | Música | **Se elige antes que nada visual.** Mixkit Music por defecto; Scott Buckley si hace falta tono cinematográfico | `recursos.json` |
 | 4 | Voz | Locución por unidades | `vunits.json`, `voz.json` |
 | 5 | Decisión de material | `router.py` clasifica, `resolutor.py` resuelve según lo disponible | `plan_fuentes.json`, `revisar.json` |
@@ -365,12 +375,33 @@ En la carpeta del proyecto (SendUserFile + device_commit_files): 1) <Título>.mp
 Solo si out/licencias_estado.txt dice PUBLICAR: SÍ. Sigue la sección 16: YouTube (Chrome → Studio → MP4, miniaturas A/B y .srt inyectados desde GitHub → paquete SEO → mid-rolls → pantalla final → esperar la comprobación → Público → Publicar). Si la comprobación encuentra problemas, NO publiques: déjalo en privado y avísame. Después iVoox (MP3 + portada cuadrada, mismo título, Uso de la IA «Sí»), Spotify y 5 Shorts. Pega out/creditos_publicos.txt en las descripciones de YouTube e iVoox. Cierra con el RESUMEN FINAL (sección 16.6) y la entrada del Historial. A las 48 h y a los 7 días, registra la medición (sección 3.6).
 
 === REGLAS DE PARADA ===
-1) Falta el TÍTULO. 2) No hay créditos de ElevenLabs suficientes: di cuántos faltan y propón una duración que quepa. 3) Una conexión no responde tras un reintento. 4) El tema exige una decisión que no puedo deshacer. 5) GitHub bloquea el render por facturación: avísame con el enlace a Billing. Publicar en YouTube NO es regla de parada si PUBLICAR: sí; sí lo es si la comprobación de derechos de autor encuentra problemas o si PUBLICAR: no.
+1) Falta el TÍTULO y el encargo no es MODO DESCUBRIMIENTO (sección 5.4). 2) No hay créditos de ElevenLabs suficientes: di cuántos faltan y propón una duración que quepa. 3) Una conexión no responde tras un reintento. 4) El tema exige una decisión que no puedo deshacer. 5) GitHub bloquea el render por facturación: avísame con el enlace a Billing. Publicar en YouTube NO es regla de parada si PUBLICAR: sí; sí lo es si la comprobación de derechos de autor encuentra problemas o si PUBLICAR: no.
 
 TÍTULO:
 DURACIÓN:
 INDICACIONES:
 PUBLICAR: sí
+```
+
+### 5.4 Modo descubrimiento (cuando no hay título) y tabla de montaje
+
+Si el creador pide «el próximo documental» sin dar título, no se detiene (regla de parada 1 solo aplica si el modo descubrimiento no está pedido): elige él la historia con este método. El ámbito temático (por ejemplo, historia, política y economía de España) es un parámetro de ese encargo, no una norma de la fábrica.
+
+**Salida, en archivos de la carpeta del proyecto, no en el chat:** `ideas.md` (5 ideas y decisión), `plan.md`, `guion.md`, `sonido.md`, `montaje.md`, `conversion.md`.
+
+1. **Investigar y comparar.** Con vidIQ (outliers, palabras clave, búsqueda en YouTube), YouTube Studio y Google Trends si hay acceso, y fuentes primarias y archivos públicos para comprobar qué historias se pueden documentar y montar. Indicar qué se consultó y distinguir **datos observados, estimaciones e hipótesis**. Buscar vídeos en español que rindieron muy por encima de su propio canal, teniendo en cuenta cuánto llevan publicados; distinguir la demanda de búsqueda del atractivo en Inicio y Sugeridos; extraer qué pregunta plantean, cómo la venden en título y miniatura y qué entregan en la apertura. Los patrones inspiran una historia, un guion y una identidad visual **originales**, nunca copias.
+2. **Cinco ideas.** Cada una con: la historia en una frase y por qué interesa ahora; la pregunta que provoca el clic y el descubrimiento que entrega; una primera pareja de título y miniatura; la escena de apertura y la prueba o hallazgo que da el giro; el archivo disponible, la dificultad de producción y el motivo para suscribirse después.
+3. **Elegir una** priorizando alcance fuera de la audiencia habitual del canal, fuerza de las escenas, originalidad del ángulo y viabilidad del montaje, fundamentado con evidencia. No se inventan búsquedas, visitas previstas ni probabilidades de viralidad.
+4. **Cerrar promesa, título y miniatura** (puertas A y B, sección 3.2, y ficha de conflicto, 3.1). La promesa en una frase, con la escena exacta que la cumple; si la evidencia sostiene una conclusión más acotada, se ajusta el título antes de escribir. Un título y una miniatura principales más **dos parejas alternativas**, cada una probando un motivo distinto para pulsar; cada miniatura con la imagen exacta, la composición y el texto literal (formato del canal, a color); legibles en móvil y con una apertura que confirme pronto la promesa.
+5. **Guion completo** palabra por palabra (primer minuto listo para grabar) según las secciones 5.3 y 6; **hoja de sonido** (sección 12).
+6. **Tabla de montaje (`montaje.md`).** Una sola tabla por secuencias que vincula locución, imagen y sonido, con el primer minuto desglosado por intervenciones: tiempo estimado y locución asociada; imagen, corte de archivo o recurso visual; fuente, enlace y minutajes de entrada y salida del corte **cuando estén comprobados** (distinguiéndolos de los tiempos del montaje nuevo); rótulo, indicación de edición y estado de los derechos; música, ambiente, efectos o silencio con su entrada, salida, activador y mezcla; y una alternativa visual o sonora para cada recurso decisivo pendiente. Solo fuentes permitidas (sección 15; nunca descargar de YouTube). Si una escena queda pendiente de verificación, se señala el documento o corte exacto que la desbloquea y se continúa con el resto.
+7. **Conversión a suscriptores (`conversion.md`).** Una petición breve tras un hallazgo que ya dio valor, con un motivo concreto ligado a lo que DocuVox publicará; vídeo del canal para la pantalla final si encaja; siguiente documental; hasta 5 Shorts, cada uno con una historia que se entienda sola (sección 16.4); y el plan de medición de la sección 3.6, tomando el rendimiento histórico de DocuVox como referencia si está disponible. Los 100.000 suscriptores son el objetivo del canal, no una promesa: no se estima el plazo sin datos.
+
+**Prompt para pedirlo (copiar tras el prompt maestro cuando no hay título):**
+
+```text
+MODO DESCUBRIMIENTO. No tengo título: decide tú la historia con la sección 5.4 del documento maestro. Ámbito: historia, política y economía de España. Actúa como director editorial y estratega de retención de YouTube en no ficción en español, aplicando el método de promesa y envoltorio, comparación con outliers, retención por diseño y reutilización del material; no hables en nombre de nadie ni atribuyas opiniones o cifras a terceros. Objetivo: la apuesta con más potencial para acercar DocuVox a los 100.000 suscriptores, sin inventar búsquedas, visitas ni probabilidades de viralidad. No hagas preguntas: toma las opciones recomendadas y continúa. Entrega, en la carpeta del proyecto, ideas.md, plan.md, guion.md, sonido.md, montaje.md y conversion.md, y después sigue el recorrido normal hasta dejarlo listo para montar.
+PUBLICAR: no
 ```
 
 ---
@@ -402,7 +433,12 @@ Para historia, batallas, imperios, crímenes y estafas (el espectador no se pued
 - **Estructura:** empezar cada capítulo en mitad de la acción y luego dar contexto (*in medias res*).
 - **Control antes de publicar:** buscar en la hoja de sincronía tramos «dormidos» (más de 45 s sin cambio de voz, gancho o plano) y corregirlos.
 
-### 6.3 Escritura
+### 6.3 Escritura y rigor de las afirmaciones
+
+Todo lo que el guion afirma, sugiere o promete (también el título y la miniatura) se sostiene con evidencia. Cada afirmación se etiqueta mentalmente, y en `fuentes.md`, en uno de cuatro niveles: **hecho acreditado**, **declaración** (alguien lo dijo), **alegación** (alguien lo sostiene sin prueba concluyente) e **interpretación editorial** (nuestra). El guion nunca presenta un nivel como otro. Se conserva el contexto que cambie el sentido de una cita, y las recreaciones se identifican como tales. En escenas sensibles, el tratamiento acompaña los hechos sin sugerir culpabilidad ni fabricar dramatismo.
+
+**Si un tramo se vuelve denso:** decidir qué dato quitar, qué escena adelantar o qué explicación sustituir por una imagen o un documento, y dejar espacio para que los cortes de archivo cuenten la historia con sus propias voces. La duración la decide lo que aguante la historia; después se cuentan las palabras (116 × minutos) y se ajusta antes de generar la voz.
+
 
 Locución para oír: frases de 12-25 palabras, fecha y lugar al principio, números en letra (también ayuda al `router.py`, sección 14), siglas traducidas a lenguaje de hoy. Describe con lenguaje actual, nunca equipara a los protagonistas con partidos o personas de hoy. Una persona, lugar, documento o cifra nombrados llevan su plano anclado.
 
@@ -656,6 +692,15 @@ Comprobar la licencia en su tarjeta o repositorio y anotarlo en el Historial (se
 | Máster | −16 LUFS, pico −1,5 dB |
 
 **Música:** tema principal con carácter de la época o del lugar; 2-3 camas de apoyo que cambian por capítulo; ninguna cama más de 4 min seguidos; respiraciones de música sola cada 1-2 min. Fuentes: sección 5.3 fase 6 y vetos de la sección 2.3.
+
+**Hoja de sonido por escena (`sonido.md`, se escribe junto al guion).** El audio despierta curiosidad, marca los cambios de escena y deja espacio a cada revelación; los cambios musicales responden a lo que pasa en la historia, no al reloj. Cada intervención sonora lleva: tiempo estimado de entrada y salida, la frase o acción que activa el cambio, la pista concreta (enlace, fuente y licencia solo si están comprobados) o, si falta localizarla, términos de búsqueda con instrumentos, ritmo, textura y energía y la licencia marcada como **pendiente**, la acción de mezcla y su función narrativa.
+- **Primer minuto:** qué se oye desde el primer segundo (una voz, un ambiente reconocible, un pulso o un silencio previo), cuándo entra la primera pista y qué pasa con ella en la primera frase de archivo o hallazgo.
+- **Desarrollo:** alternar pulso, ambiente, música y silencio según la secuencia (un pulso acompaña una reconstrucción, una textura ligera da aire a una explicación, un cambio de motivo señala una pista nueva). Si una escena aburre, se revisa su contenido y su orden antes de musicalizarla.
+- **Giros:** considerar retirar la música justo antes de una frase o documento decisivo y recuperarla cuando el espectador empieza a entender las consecuencias; el tratamiento varía según el peso de la revelación.
+- **Voces y archivo:** manda la voz; se indica cuándo bajar, retirar o dejar solo el audio original.
+- **Cierre:** recuperar un motivo de la apertura si da sentido al desenlace; indicar dónde termina la locución y cómo enlaza con la pantalla final.
+- Ejemplo: «00:18–00:31. Entra un pulso grave y seco al aparecer la fecha; bájalo al empezar la locución; córtalo justo antes de que hable la persona del archivo y deja que se escuche su primera frase completa; recupera el pulso cuando el narrador explique qué cambió después».
+- **Revisión sobre el papel:** antes de cerrar, leer cómo se escucha el primer minuto y cómo enlazan las secuencias; cada cambio sonoro debe ayudar a entender, anticipar o asimilar algo. Se eliminan las capas que compitan con la voz o repitan una emoción que la escena ya transmite. Las pistas respetan siempre los vetos de la sección 2.3.
 
 **Efectos:** `auto_sfx` desactivado por defecto (el mismo golpe de aire en 57 tarjetas fue el sonido chirriante del ep. 2); solo golpe grave en títulos y cliffhangers; foley en recreaciones; el mismo efecto como mucho 5 veces; nada con agudos fuertes por encima de 4 kHz.
 
@@ -1073,4 +1118,7 @@ Al fusionar las versiones v6 a v11 se resolvieron estos choques; lo de la column
 | Mid-roll y cliffhanger | `docs/PRODUCCION.md`: cliffhanger resuelto después del mid-roll; v9: mid-roll tras cliffhanger resuelto | Tras cliffhanger resuelto; la variante del manual se prueba (3.4, 3.9) |
 | Reparto de pantalla | Archivo 55-65 % (v6) frente a ≥ 12 % (`revision.py`) | ≥ 12 % es el mínimo duro; 55-65 % el objetivo en documentales de archivo |
 | Tarjetas de datos y parallax | `revision.py` los contaba como texto y no contaba el parallax como movimiento | Tarjetas de datos = grafismo y movimiento; fotos e ilustraciones con cámara = movimiento (corregido en `revision.py`) |
+| Persona del prompt de descubrimiento | «Eres Paddy Galloway…» | Director editorial que aplica el método sin hablar en nombre de nadie ni atribuirle opiniones |
+| Preguntas en el modo descubrimiento | Hasta 2 preguntas | Ninguna: se toman las opciones recomendadas |
+| Shorts de promoción | Hasta 3 | Hasta 5 (sección 16.4) |
 | «Sin IA en créditos» | Convivía con «declarar IA» | Los créditos no mencionan IA; el campo de plataforma se marca igual |

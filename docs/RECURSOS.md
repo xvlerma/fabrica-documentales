@@ -144,3 +144,43 @@ exacto para rehacerlos con uno que sí lo sea. No hay que repetir el episodio: s
 
 **Identidad en el máster.** El MP4 final se escribe con `-map_metadata -1`: no arrastra cuenta, software, autor,
 GPS ni fechas de cámara de ningún archivo de origen. Solo lleva el título y `DocuVox`.
+
+## 11. Vídeo IA (material propio)
+Misma arquitectura que la ilustración: `fabrica/genvideo.py` encadena proveedores por orden,
+lo que no sale queda en `pendientes_video.txt`, y lo generado a mano en una web vuelve por
+`fabrica/ingesta.py`. Tampoco va a los créditos públicos.
+
+**Regla de oro: imagen a vídeo, nunca texto a vídeo.** Todo clip arranca del fotograma
+`ai_free/<clave>.jpg`, que es una ilustración nuestra ya aprobada, y al modelo solo se le pide
+el movimiento. Así el estilo no depende del proveedor y se pueden mezclar plataformas sin que
+se note el corte. Los planos que llevan vídeo se marcan en `jobs/<id>/video_planos.json`:
+
+```json
+{"u12_0": "slow push in on the flag", "u40_1": "fog drifting slowly left to right"}
+```
+
+Todo clip sale a 1920×1080, 25 fps y 6,5 s como mucho (`estilo.normaliza_video`).
+
+**Cuándo usar vídeo IA y cuándo archivo.** Si el plano enseña algo que ocurrió de verdad, va
+archivo real: es gratis, ilimitado, históricamente cierto y no gasta cuota. El vídeo IA es para
+lo que no tiene archivo posible (un contrafactual, una escena imposible) o para un plano
+concreto que el archivo no da. Nunca como relleno.
+
+| Proveedor | Capa gratuita | Comercial | Vía |
+|---|---|---|---|
+| **Hugging Face ZeroGPU** (Wan 2.2, Apache 2.0) | 5 min de GPU al día en cuenta gratuita (2 sin autenticar, 40 en PRO); se renueva 24 h después del primer uso. Hay además un tope por número de ejecuciones | Sí (según el modelo del Space) | API (`HF_TOKEN`) |
+| **Google Flow** (Veo) | 50 créditos al día, no acumulables | Revisar | navegador |
+| **Dreamina** (Seedance) | Créditos diarios según región; sin confirmación para España | Revisar | navegador |
+| **Kling AI** | Créditos diarios que se renuevan cada 24 h | No | navegador |
+| **PixVerse** | Plan Basic: créditos iniciales más recarga diaria | No, y marca de agua | navegador |
+| **Adobe Firefly** | El vídeo es función premium: pocas generaciones de cortesía, no un grifo diario | Sí en sus modelos propios | navegador |
+| **Cloudflare AI** | **Ninguna.** Sus modelos de vídeo son de terceros y se facturan aparte de las neuronas gratis: devuelven 402 sin saldo (comprobado el 01-12-2026) | Sí | API (con saldo) |
+| APIs de pago (fal.ai, Replicate, DeepInfra, Novita, SiliconFlow) | Solo bono de registro de un uso: a 0,05-0,20 $/s de vídeo son unos pocos planos en total | Sí | API (con saldo) |
+
+**Descartados.** HunyuanVideo: su licencia prohíbe el uso en la UE, Reino Unido y Corea del Sur.
+Autoalojar Wan 2.2 en local: la variante más ligera pide 8 GB de VRAM y el runner de Actions no
+tiene GPU.
+
+**Añadir un proveedor nuevo**: una entrada en `CATALOGO` de `genvideo.py` con su función de
+envío, su secreto en el workflow y su ficha en `GENERADORES` de `licencias.py`. Nada más.
+La cascada pone primero lo que se renueva solo y deja lo de pago para el final.

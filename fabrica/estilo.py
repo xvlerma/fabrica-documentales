@@ -59,3 +59,40 @@ def normaliza(raw_o_ruta, out):
     x, y = (w - tw) // 2, (h - th) // 2
     im.crop((x, y, x + tw, y + th)).resize((W, H), Image.LANCZOS).save(out, quality=94)
     return (w, h)
+
+
+# ---------------------------------------------------------------- vídeo
+# Formato de salida de todo clip generado, venga del proveedor que venga.
+# Coincide con el del montaje (engine.py: 1920x1080 a 25 fps) para que un clip
+# entre en la línea de tiempo sin recodificar dos veces.
+VW, VH, VFPS = 1920, 1080, 25
+VDUR_MAX = 6.5  # ningún plano del documental pasa de aquí
+
+# Sufijo de movimiento. El estilo visual NO se pide por texto: viene del
+# fotograma de arranque, que es una ilustración nuestra ya aprobada. Al prompt
+# solo se le pide el movimiento, que es lo único que el modelo tiene que inventar.
+SUFIJO_VIDEO = (' Slow, subtle, documentary camera movement only. Keep the original art style, '
+                'palette and composition of the first frame unchanged. No new objects appear, '
+                'no text, no letters, no numbers, no faces becoming recognizable.')
+
+
+def prompt_video(movimiento, job=None):
+    """Prompt de clip. `movimiento` describe solo la cámara o el elemento que se mueve."""
+    m = movimiento.rstrip().rstrip('.')
+    return m + '.' + SUFIJO_VIDEO
+
+
+def normaliza_video(entrada, salida, dur=None):
+    """Deja cualquier clip en VW x VH, VFPS, recortado a 16:9 y a VDUR_MAX como mucho.
+
+    El equivalente de normaliza() para vídeo: da igual que el proveedor devuelva
+    720p vertical de 10 segundos, sale siempre igual.
+    """
+    import subprocess
+    d = min(float(dur or VDUR_MAX), VDUR_MAX)
+    vf = (f'scale={VW}:{VH}:force_original_aspect_ratio=increase,'
+          f'crop={VW}:{VH},fps={VFPS},format=yuv420p')
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', entrada, '-t', f'{d:.2f}',
+                    '-vf', vf, '-c:v', 'libx264', '-preset', 'medium', '-crf', '23',
+                    '-map_metadata', '-1', '-an', salida], check=True)
+    return salida

@@ -1,0 +1,50 @@
+name: genvideo
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: 'id del trabajo (carpeta en jobs/)'
+        required: true
+      max:
+        description: 'máximo de clips a generar'
+        required: false
+      solo:
+        description: 'claves concretas separadas por coma'
+        required: false
+      plan:
+        description: 'poner "si" para solo preparar la pasada de navegador, sin generar'
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: genvideo
+  cancel-in-progress: false
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: dependencias
+        run: |
+          pip install -q pillow gradio_client
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
+      - name: generar clips
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_VIDEO_MODEL: ${{ vars.CF_VIDEO_MODEL }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_VIDEO_SPACE: ${{ vars.HF_VIDEO_SPACE }}
+        run: |
+          ARGS=""
+          [ -n "${{ inputs.max }}" ]  && ARGS="$ARGS --max ${{ inputs.max }}"
+          [ -n "${{ inputs.solo }}" ] && ARGS="$ARGS --solo ${{ inputs.solo }}"
+          [ "${{ inputs.plan }}" = "si" ] && ARGS="$ARGS --plan"
+          python3 fabrica/genvideo.py jobs/${{ inputs.job }} $ARGS
+      - name: guardar en el repo
+        run: |
+          git config user.name "fabrica"; git config user.email "fabrica@docuvox.local"
+          git add jobs/*/video_ia jobs/*/video_pasada jobs/*/recursos.json jobs/*/ai_fuentes.json jobs/*/pendientes_video.txt || true
+          git diff --cached --quiet || git commit -m "genvideo: clips ${{ inputs.job }}"
+          git pull --rebase -q origin main && git push -q origin HEAD:main

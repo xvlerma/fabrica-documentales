@@ -91,6 +91,17 @@ GENERADORES = {
     'ideogram':   dict(nombre='Ideogram (plan gratuito)', comercial=False,
                        nota='el plan gratuito es de uso no comercial'),
     'weave':      dict(nombre='Figma Weave (Nano Banana)', comercial=True),
+    # --- vídeo
+    'zerogpu':    dict(nombre='Hugging Face ZeroGPU (Wan 2.2)', comercial=True,
+                       nota='5 min de GPU al día en cuenta gratuita; Wan 2.2 es Apache 2.0'),
+    'flow':       dict(nombre='Google Flow (Veo)', comercial=False,
+                       nota='50 créditos al día; revisar condiciones del nivel gratuito antes de monetizar'),
+    'dreamina':   dict(nombre='Dreamina (Seedance)', comercial=False,
+                       nota='créditos diarios según región; sujeto a sus términos'),
+    'kling':      dict(nombre='Kling AI', comercial=False, nota='nivel gratuito no comercial, con marca de agua'),
+    'pixverse':   dict(nombre='PixVerse', comercial=False, nota='nivel gratuito no comercial, con marca de agua'),
+    'firefly':    dict(nombre='Adobe Firefly', comercial=True,
+                       nota='sus modelos propios son aptos para uso comercial; el vídeo es función premium, con pocas generaciones gratis'),
     'ia':         dict(nombre='Ilustración IA', comercial=True),
 }
 

@@ -21,6 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import estilo
 
 EXT = ('.png', '.jpg', '.jpeg', '.webp')
+EXT_V = ('.mp4', '.webm', '.mov', '.m4v')
 
 
 def main():
@@ -42,7 +43,8 @@ def main():
 
     hechas, saltadas = 0, []
     for nom in sorted(os.listdir(carpeta)):
-        if not nom.lower().endswith(EXT): continue
+        if not nom.lower().endswith(EXT + EXT_V): continue
+        es_video = nom.lower().endswith(EXT_V)
         m = re.match(r'(u\d+_\d+)', nom)
         if not m:
             saltadas.append((nom, 'el nombre no empieza por una clave uNN_N')); continue
@@ -50,6 +52,18 @@ def main():
         if key not in P:
             saltadas.append((nom, f'{key} no es una clave de este job')); continue
         src = os.path.join(carpeta, nom)
+        if es_video:  # clip de la pasada de navegador
+            os.makedirs(os.path.join(job, 'video_ia'), exist_ok=True)
+            out = os.path.join(job, 'video_ia', key + '.mp4')
+            try:
+                estilo.normaliza_video(src, out)
+            except Exception as e:
+                saltadas.append((nom, f'no se pudo convertir: {e}')); continue
+            R.setdefault('video_ia', {})[key] = out.replace(os.sep, '/')
+            F[key] = fuente; hechas += 1
+            print(f'OK  {key} (clip) <- {nom}')
+            if mover: os.remove(src)
+            continue
         out = os.path.join(job, 'ai_free', key + '.jpg')
         # El original se guarda tal cual, con sus metadatos de procedencia (C2PA de Canva, por ejemplo):
         # algunos proveedores prohíben quitarlos. La copia de trabajo recortada es otra cosa.
@@ -69,6 +83,11 @@ def main():
     json.dump(F, open(fp, 'w'), ensure_ascii=False, indent=1)
     falt = [k for k in P if k not in ai]
     open(os.path.join(job, 'pendientes_ai.txt'), 'w').write('\n'.join(falt) + ('\n' if falt else ''))
+    vp = os.path.join(job, 'video_planos.json')
+    if os.path.exists(vp):
+        PV = json.load(open(vp)); hechosv = R.get('video_ia', {})
+        fv = [k for k in PV if k not in hechosv]
+        open(os.path.join(job, 'pendientes_video.txt'), 'w').write('\n'.join(fv) + ('\n' if fv else ''))
 
     for nom, por in saltadas: print(f'SALTADA {nom}: {por}')
     print(f'\nregistradas {hechas}; pendientes {len(falt)}')

@@ -372,8 +372,39 @@ def build_edl_sync(job, U, A):
                                  gloss_dur=min(4.5, shots[k_]['d'] - at - 0.3))
     for s in shots:
         s['heard'] = ' '.join(w for (tw, w, _) in allw if s['t'] - 0.2 <= tw < s['t'] + s['d'])
+    shots = parte_largos(shots, job)
     sync_report(job, shots, allw)
     return shots
+
+def parte_largos(shots, job):
+    """Parte en dos los planos de imagen fija que pasan de max_shot, metiendo una
+    tarjeta de cita en la segunda mitad.
+
+    Por qué: un plano de nueve segundos sobre una imagen quieta cansa, y la regla de
+    la casa son 6,5 s. No hay cuota de imagen para generar una segunda, pero una
+    tarjeta se dibuja por código y es gratis. Además es buen oficio: sacar a pantalla
+    la frase clave mientras se oye es recurso clásico de documental.
+    """
+    maxd = job.get('max_shot', 8.0)
+    if not job.get('partir_largos', True): return shots
+    out = []; hechas = 0
+    for s_ in shots:
+        sp = s_['spec']
+        if s_['d'] <= maxd or 'card' in sp or not s_.get('heard'):
+            out.append(s_); continue
+        frase = ' '.join(str(s_['heard']).split())
+        if len(frase) < 28: out.append(s_); continue
+        if len(frase) > 120: frase = frase[:117].rsplit(' ', 1)[0] + '...'
+        d1 = max(maxd * .55, s_['d'] - maxd * .55)       # la imagen se queda con la mayor parte
+        d2 = s_['d'] - d1
+        if d2 < 1.6: out.append(s_); continue
+        a = dict(s_); a['d'] = d1; a['fadeout'] = 0
+        b = dict(s_, spec={'card': {'type': 'quote', 'text': frase}}, t=s_['t'] + d1, d=d2,
+                 lt=None, tr_in=None, fadein=0)
+        out += [a, b]; hechas += 1
+    if hechas: log(f'  {hechas} planos largos partidos con tarjeta de cita')
+    return out
+
 
 SYNC = []
 def sync_report(job, shots, allw):
@@ -383,7 +414,9 @@ def sync_report(job, shots, allw):
         sp = s['spec']; near = {nn for (tw, _, nn) in allw if s['t'] - 2 <= tw <= s['t'] + s['d'] + 2}
         if s.get('lt'):
             toks = [AL.norm(x) for x in re.split(r'[\s\-]+', s['lt'][0]) if len(AL.norm(x)) > 3]
-            if toks and not any(tk in near for tk in toks): SYNC.append(f'plano {n} t={s["t"]:.1f}s: rótulo "{s["lt"][0]}" sin mención en ±2 s')
+            if toks and not any(tk in near for tk in toks):
+                SYNC.append(f'plano {n} t={s["t"]:.1f}s: rótulo "{s["lt"][0]}" sin mención: retirado')
+                s['lt'] = None; s['spec'] = dict(s['spec'], lt=None)
         if 'card' in sp and sp['card'].get('type') == 'title' and s['k'] not in ('T', 'M') and not sp.get('at'):
             SYNC.append(f'plano {n} t={s["t"]:.1f}s: título dentro de una unidad de voz (usa una unidad T)')
         if s['d'] > maxd and 'card' not in sp: SYNC.append(f'plano {n} t={s["t"]:.1f}s: dura {s["d"]:.1f} s; añade un plano o una tarjeta')
@@ -398,6 +431,13 @@ GRADES = dict(
     bn='hue=s=0,eq=contrast=1.14:gamma=0.96,vignette=PI/4.2',
     sepia='hue=s=0,eq=contrast=1.08:gamma=0.97,colorchannelmixer=.95:.05:0:0:.85:.1:0:0:.7:.1:.05:0,vignette=PI/4.4')
 GRADE = GRADES['calido']
+GRADE_PLANO = {}   # n de unidad -> nombre de etalonaje, lo llena el router
+
+
+def grade_de(sh_):
+    """Etalonaje de este plano. Cae al global si la unidad no está mapeada."""
+    g = GRADE_PLANO.get(str(sh_.get('unit') if isinstance(sh_, dict) else ''))
+    return GRADES.get(g, GRADE) if g else GRADE
 BRAND = {}
 BANDO = {}
 ENC_H264 = ['-c:v', 'libx264', '-preset', 'medium', '-crf', '24', '-maxrate', '1.6M', '-bufsize', '3.2M', '-g', '50', '-pix_fmt', 'yuv420p', '-an']
@@ -442,7 +482,7 @@ def render_shot(sh_, out, workdir):
         base = ['-ss', f'{start:.2f}', '-stream_loop', '-1', '-i', R['path']]
         crop = sp.get('crop')  # recorte de franjas negras de origen: [x, y, w, h] relativos
         cf = f'crop=iw*{crop[2]}:ih*{crop[3]}:iw*{crop[0]}:ih*{crop[1]},' if crop else 'cropdetect=limit=24:round=2:reset=0,' if False else ''
-        vf = f'setpts={slow:.3f}*PTS,{cf}scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},fps={FPS},' + (GRADE if not R.get('old') else 'eq=contrast=1.05')
+        vf = f'setpts={slow:.3f}*PTS,{cf}scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},fps={FPS},' + (grade_de(sh_) if not R.get('old') else 'eq=contrast=1.05')
     else:
         p = f'{workdir}/prep_{os.path.basename(R["path"])}.jpg'
         if not os.path.exists(p): prep_still(R['path'], p)
@@ -455,13 +495,13 @@ def render_shot(sh_, out, workdir):
         if R.get('move') != 'flat' and os.environ.get('FABRICA_25D', '1') == '1':
             gen = PX.frames(rgb, W, H, N, sh_['move'], FPS, pfx)
         if gen is not None:
-            base = ['-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-']; vf = GRADE
+            base = ['-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-']; vf = grade_de(sh_)
         else:
             if R.get('ai'): Image.fromarray(rgb).save(p + '.ai.jpg', quality=94); p = p + '.ai.jpg'
             z0, z1, x0, x1, y0, y1 = MOVES[sh_['move'] % len(MOVES)]
             e = f'(0.5-0.5*cos(PI*(on/{max(1, N - 1)})))'
             base = ['-loop', '1', '-framerate', str(FPS), '-i', p]
-            vf = (f"zoompan=z='({z0}+({z1}-{z0})*{e})':x='(iw-iw/zoom)*({x0}+({x1}-{x0})*{e})':y='(ih-ih/zoom)*({y0}+({y1}-{y0})*{e})':d={N}:s={W}x{H}:fps={FPS}," + GRADE)
+            vf = (f"zoompan=z='({z0}+({z1}-{z0})*{e})':x='(iw-iw/zoom)*({x0}+({x1}-{x0})*{e})':y='(ih-ih/zoom)*({y0}+({y1}-{y0})*{e})':d={N}:s={W}x{H}:fps={FPS}," + grade_de(sh_))
     # capas superpuestas: humo/polvo real (pantalla), rótulo inferior, palabra clave
     ins = []; chain = f'[0:v]{vf},format=yuv420p[b0]'; last = 'b0'; k = 1
     ov = sp.get('ov', 'dust' if R.get('ai') else None)
@@ -651,8 +691,12 @@ def run(job_dir):
     out_dir = f'{job_dir}/out'; wd = '/tmp/fabrica_work'; os.makedirs(out_dir, exist_ok=True); os.makedirs(f'{wd}/shots', exist_ok=True)
     random.seed(job.get('seed', 7)); credits = []; MUST[:] = job.get('must', [])
     SRC.SEGURO = job.get('seguro', True)  # modo seguro por defecto (docs/RECURSOS.md)
-    global GRADE
+    global GRADE, GRADE_PLANO
     th = CARDS.set_theme(job.get('theme', 'antiguo')); g = th.get('grade', 'calido'); GRADE = GRADES.get(g, g)
+    gp = f'{job_dir}/grado_planos.json'
+    if os.path.exists(gp):
+        GRADE_PLANO = json.load(open(gp))
+        log(f'  etalonaje por plano: {len(GRADE_PLANO)} unidades mapeadas')
     log(f'== piel: {th.get("uso", job.get("theme"))} · etalonaje {g}')
     br = job.get('brand', {}); BRAND.clear()
     if br.get('mosca', True): BRAND['mosca'] = os.path.join(ROOT, 'assets/brand/DocuVox_Mosca_1920x1080_alfa.png')

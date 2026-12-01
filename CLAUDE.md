@@ -11,3 +11,4 @@
 - Tras el render, revisa todas las `sincronia_NN.jpg`: si hay planos que no encajan con la frase, corrige y vuelve a renderizar antes de publicar.
 - Navegador: usa SIEMPRE el Chrome externo para las plataformas de IA (Leonardo, Ideogram, Flow, Kling, Dreamina, PixVerse, Grok, Higgsfield, TikTok...). Ahí están las sesiones. El navegador interno de Claude solo para Canva y poco más.
 - Destinos de publicación: YouTube, Shorts, TikTok, iVoox y Spotify.
+- ANTES de renderizar ejecuta `fabrica/revision.py jobs/<id> out/edl.json`. Si sale con código 1, NO renderices: corrige el guion visual y relanza el casting. Mínimos: archivo real ≥12 %, material en movimiento ≥25 %, grafismo de datos ≥5 %; máximos: texto sobre fondo ≤30 %, tarjetas de cita ≤10 %, un rótulo de marca cada 7 min como mucho.

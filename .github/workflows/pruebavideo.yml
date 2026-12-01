@@ -13,6 +13,10 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - name: comprobar el token de Hugging Face (no gasta cuota de GPU)
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python3 fabrica/hfcheck.py
       - name: probar modelos de vídeo de Cloudflare
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

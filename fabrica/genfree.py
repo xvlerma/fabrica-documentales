@@ -84,6 +84,21 @@ def zerogpu(prompt):
     return open(ruta, 'rb').read()
 
 
+def replicate(prompt):
+    """FLUX schnell en Replicate. Prefer: wait devuelve la imagen en la misma llamada."""
+    modelo = os.environ.get('REPLICATE_IMG_MODEL') or 'black-forest-labs/flux-schnell'
+    r = _post(f'https://api.replicate.com/v1/models/{modelo}/predictions',
+              {'input': {'prompt': prompt + REFUERZO, 'aspect_ratio': '16:9',
+                         'num_outputs': 1, 'output_format': 'jpg', 'go_fast': True}},
+              {'Authorization': 'Bearer ' + os.environ['REPLICATE_API_TOKEN'], 'Prefer': 'wait'})
+    o = r.get('output')
+    u = (o[0] if isinstance(o, list) and o else o) if o else None
+    if not isinstance(u, str) or not u.startswith('http'):
+        raise RuntimeError(str(r)[:300])
+    import urllib.request as ur
+    return ur.urlopen(u, timeout=180).read()
+
+
 def together(prompt):
     model = os.environ.get('TOGETHER_MODEL', 'black-forest-labs/FLUX.1-schnell-Free')
     r = _post('https://api.together.xyz/v1/images/generations',
@@ -102,6 +117,7 @@ def gemini(prompt):
 
 if os.environ.get('CLOUDFLARE_ACCOUNT_ID') and os.environ.get('CLOUDFLARE_API_TOKEN'): PROVIDERS.append(('cloudflare', cloudflare))
 if os.environ.get('HF_TOKEN'): PROVIDERS.append(('zerogpu', zerogpu))
+if os.environ.get('REPLICATE_API_TOKEN'): PROVIDERS.append(('replicate', replicate))
 if os.environ.get('TOGETHER_API_KEY'): PROVIDERS.append(('together', together))
 if os.environ.get('GEMINI_API_KEY'): PROVIDERS.append(('gemini', gemini))
 
@@ -144,7 +160,7 @@ def main():
         for key in (solo or [k for k in P if k not in ai]):
             for v in range(1, nvar + 1):
                 try:
-                    raw = {'cloudflare': cloudflare, 'zerogpu': zerogpu, 'together': together, 'gemini': gemini}[prov](P[key])
+                    raw = {'cloudflare': cloudflare, 'zerogpu': zerogpu, 'replicate': replicate, 'together': together, 'gemini': gemini}[prov](P[key])
                     to_16x9(raw, os.path.join(job, 'ai_free', 'cand', f'{key}_{prov[:2]}{v}.jpg')); print('cand', prov, key, v)
                 except Exception as e:
                     print('FALLO cand', key, v, e)

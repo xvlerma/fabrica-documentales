@@ -11,6 +11,9 @@ on:
       variantes:
         description: 'si se indica, genera N candidatas por clave en ai_free/cand (no toca recursos.json)'
         required: false
+      prov:
+        description: 'proveedor para candidatas: cloudflare, together o gemini'
+        required: false
       solo:
         description: 'claves concretas separadas por coma (vacío = todas)'
         required: false
@@ -37,6 +40,7 @@ jobs:
           ARGS=""
           [ -n "${{ github.event.inputs.max }}" ] && ARGS="$ARGS --max ${{ github.event.inputs.max }}"
           [ -n "${{ github.event.inputs.variantes }}" ] && ARGS="$ARGS --variantes ${{ github.event.inputs.variantes }}"
+          [ -n "${{ github.event.inputs.prov }}" ] && ARGS="$ARGS --prov ${{ github.event.inputs.prov }}"
           [ -n "${{ github.event.inputs.solo }}" ] && ARGS="$ARGS --solo ${{ github.event.inputs.solo }}"
           python3 fabrica/genfree.py jobs/${{ github.event.inputs.job }} $ARGS 2>&1 | tee /tmp/genfree.log
       - name: guardar resultado

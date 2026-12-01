@@ -76,7 +76,7 @@ def together(prompt):
 
 
 def gemini(prompt):
-    model = os.environ.get('GEMINI_MODEL', 'gemini-nano-banana-2.1')
+    model = os.environ.get('GEMINI_MODEL') or 'gemini-nano-banana-2.1'
     r = _post('https://generativelanguage.googleapis.com/v1beta/interactions',
               {'model': model, 'input': prompt, 'response_format': {'type': 'image', 'aspect_ratio': '16:9'}},
               {'x-goog-api-key': os.environ['GEMINI_API_KEY']})

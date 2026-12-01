@@ -120,7 +120,7 @@ registra('cloudflare', libre=False, comercial=True, secreto=('CLOUDFLARE_ACCOUNT
 def _zerogpu(prompt, frame, dur):
     from gradio_client import Client, handle_file
     space = os.environ.get('HF_VIDEO_SPACE') or 'zerogpu-aoti/wan2-2-fp8da-aoti-faster'
-    c = Client(space, hf_token=os.environ['HF_TOKEN'])
+    c = Client(space, token=os.environ["HF_TOKEN"])
     res = c.predict(input_image=handle_file(frame), prompt=prompt, duration_seconds=min(dur, 5), api_name='/generate_video')
     ruta = res[0] if isinstance(res, (list, tuple)) else res
     if isinstance(ruta, dict): ruta = ruta.get('video') or ruta.get('path')
@@ -138,7 +138,7 @@ registra('zerogpu', libre=True, comercial=True, secreto=('HF_TOKEN',), envia=_ze
 def _ltx(prompt, frame, dur):
     from gradio_client import Client, handle_file
     space = os.environ.get('HF_LTX_SPACE') or 'Lightricks/LTX-2-3'
-    c = Client(space, hf_token=os.environ['HF_TOKEN'])
+    c = Client(space, token=os.environ["HF_TOKEN"])
     res = c.predict(handle_file(frame), prompt, api_name='/generate')
     ruta = res[0] if isinstance(res, (list, tuple)) else res
     if isinstance(ruta, dict): ruta = ruta.get('video') or ruta.get('path')

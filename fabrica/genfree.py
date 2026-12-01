@@ -73,7 +73,7 @@ def zerogpu(prompt):
     """FLUX.1 schnell en un Space de Hugging Face con ZeroGPU (5 min de GPU al día)."""
     from gradio_client import Client
     space = os.environ.get('HF_IMG_SPACE') or 'black-forest-labs/FLUX.1-schnell'
-    c = Client(space, hf_token=os.environ['HF_TOKEN'])
+    c = Client(space, token=os.environ["HF_TOKEN"])
     res = c.predict(prompt=prompt + REFUERZO, seed=0, randomize_seed=True,
                     width=W, height=H, num_inference_steps=4, api_name='/infer')
     ruta = res[0] if isinstance(res, (list, tuple)) else res

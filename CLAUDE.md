@@ -9,3 +9,5 @@
 - CC BY-SA está permitido en imagen y vídeo con crédito (19-11-2026), no en música ni en la miniatura.
 - Coherencia imagen-locución: cada plano debe enseñar lo que dice la frase. Después del casting ejecuta `fabrica/coherencia.py` y revisa TODAS las hojas `cast_NN.jpg`. Lo que no tenga material coherente pasa a imagen IA (escenas, sin caras reconocibles) o a mapa/tarjeta (datos y cifras). Nunca relleno genérico ni rótulo de lugar sobre algo que no es ese lugar.
 - Tras el render, revisa todas las `sincronia_NN.jpg`: si hay planos que no encajan con la frase, corrige y vuelve a renderizar antes de publicar.
+- Navegador: usa SIEMPRE el Chrome externo para las plataformas de IA (Leonardo, Ideogram, Flow, Kling, Dreamina, PixVerse, Grok, Higgsfield, TikTok...). Ahí están las sesiones. El navegador interno de Claude solo para Canva y poco más.
+- Destinos de publicación: YouTube, Shorts, TikTok, iVoox y Spotify.

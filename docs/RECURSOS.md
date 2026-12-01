@@ -201,3 +201,28 @@ tiene GPU.
 **Añadir un proveedor nuevo**: una entrada en `CATALOGO` de `genvideo.py` con su función de
 envío, su secreto en el workflow y su ficha en `GENERADORES` de `licencias.py`. Nada más.
 La cascada pone primero lo que se renueva solo y deja lo de pago para el final.
+
+## 12. Router de fuentes: quién decide qué lleva cada plano
+`fabrica/router.py` lee la frase que se locuta y decide la clase de material, **sin una sola
+llamada a un modelo**. Ese es el punto: con 18 generadores dados de alta, decidir plano a plano
+conversando son cientos de decisiones y un gasto enorme. Aquí se resuelve con reglas sobre el
+texto y solo quedan a mano los planos que el router no ve claros.
+
+Detalle que importa: el guion es para locución, así que **los números van escritos con letra**
+(«treinta y ocho por ciento»). Buscar dígitos no detectaría nada.
+
+| Clase | Señal en la frase | A dónde va |
+|---|---|---|
+| `datos` | «por ciento», «cifras», «coma», números en letra, verbos de medición | Tarjeta o gráfico animado. Máxima prioridad: un número dicho sin imagen es la ocasión perdida más cara |
+| `mapa` | Movimiento geográfico: «cruzó el Ebro», «partieron en dos», topónimos | Mapa animado |
+| `ia` | Condicional y subjuntivo: «habría», «hubiera», «pudo ser», «imagina» | Ilustración IA + parallax. Lo que no pasó no tiene archivo, por definición |
+| `archivo` | Fechas, nombres propios reales, hechos datables | Metraje o foto de archivo. Gratis e ilimitado |
+
+Sale `plan_fuentes.json` con la clase y una confianza de 0 a 1 por unidad. Por debajo de 0,25
+se revisa a mano: en el episodio «¿Y si la República hubiera ganado?» fueron 14 de 81.
+
+**Capa de datos y mapas.** El plugin `lemo-opuscar` (lemomo-ai/lemo-opuscar) genera animación
+por código, sin modelos de vídeo, con 99 estilos en 15 estaciones de las que la 15 es
+«Data & Maps». Salida 1920×1080 a 24 fps. Encaja exactamente en las clases `datos` y `mapa`,
+no en la cascada de vídeo. Sin cuota, sin cuenta y sin reloj de recarga.
+Pendiente: leer su fichero de licencia antes de usarlo en un episodio que se publica.

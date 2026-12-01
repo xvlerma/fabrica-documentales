@@ -151,30 +151,54 @@ registra('ltx', libre=True, comercial=True, secreto=('HF_TOKEN',), envia=_ltx, o
          nota='LTX-2.x: gratis por debajo de 10 M$ de facturación anual')
 
 
-# --- WaveSpeedAI: bono inicial de un solo uso, pero tiene API
+# --- WaveSpeedAI: API asíncrona; la imagen va por URL pública, no en base64.
+# Como el repo es público, el fotograma se le pasa por raw.githubusercontent.
+def _url_frame(frame):
+    repo = os.environ.get('GITHUB_REPOSITORY')
+    if not repo:
+        import subprocess
+        r = subprocess.run(['git', 'remote', 'get-url', 'origin'], capture_output=True, text=True).stdout.strip()
+        repo = r.split('github.com')[-1].lstrip(':/').removesuffix('.git')
+    ref = os.environ.get('GITHUB_SHA', 'main')
+    rel = os.path.relpath(frame, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))).replace(os.sep, '/')
+    return f'https://raw.githubusercontent.com/{repo}/{ref}/{rel}'
+
+
 def _wavespeed(prompt, frame, dur):
     tok = os.environ['WAVESPEED_API_KEY']
-    modelo = os.environ.get('WAVESPEED_MODEL', 'wavespeed-ai/wan-2.2/i2v-480p')
+    res = os.environ.get('WAVESPEED_RES', '480p')          # 480p ≈ 0,15 $ / 5 s · 720p ≈ 0,30 $
+    modelo = os.environ.get('WAVESPEED_MODEL', 'wavespeed-ai/wan-2.2/image-to-video')
     r = _post(f'https://api.wavespeed.ai/api/v3/{modelo}',
-              {'prompt': prompt, 'image': 'data:image/jpeg;base64,' + _b64(frame), 'duration': int(round(dur))},
+              {'prompt': prompt, 'image': _url_frame(frame), 'resolution': res,
+               'duration': max(5, int(round(dur))), 'seed': -1},
               {'Authorization': f'Bearer {tok}'})
-    u = _saca_video(r)
-    if not u:  # algunos endpoints devuelven un id y hay que sondear el resultado
-        rid = (r.get('data') or {}).get('id')
-        if not rid: raise RuntimeError(str(r)[:300])
-        for _ in range(60):
-            time.sleep(5)
-            req = urllib.request.Request(f'https://api.wavespeed.ai/api/v3/predictions/{rid}/result',
-                                         headers={'Authorization': f'Bearer {tok}'})
+    d = r.get('data') or r
+    rid = d.get('id')
+    if not rid: raise RuntimeError('sin id de predicción: ' + str(r)[:300])
+    for _ in range(90):                                     # sondeo cada 4 s, hasta 6 min
+        time.sleep(4)
+        req = urllib.request.Request(f'https://api.wavespeed.ai/api/v3/predictions/{rid}/result',
+                                     headers={'Authorization': f'Bearer {tok}'})
+        try:
             with urllib.request.urlopen(req, timeout=60) as resp:
-                u = _saca_video(json.loads(resp.read()))
-            if u: break
-    if not u: raise RuntimeError('sin resultado')
-    return _descarga(u)
+                p = json.loads(resp.read()); pd = p.get('data') or p
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503): continue
+            raise
+        est = pd.get('status')
+        if est == 'completed':
+            outs = pd.get('outputs') or []
+            if not outs: raise RuntimeError('completado sin salida')
+            return _descarga(outs[0] if isinstance(outs[0], str) else outs[0].get('url'))
+        if est == 'failed':
+            raise RuntimeError('fallo en el proveedor: ' + str(pd.get('error'))[:200])
+    raise RuntimeError('se agotó la espera')
 
 
 registra('wavespeed', libre=False, comercial=True, secreto=('WAVESPEED_API_KEY',), envia=_wavespeed, orden=60,
-         url='https://wavespeed.ai/pricing', cuota='1 $ inicial para cuentas elegibles, de un solo uso')
+         url='https://wavespeed.ai/pricing',
+         cuota='1 $ inicial para cuentas elegibles, de un solo uso: ~6 clips a 480p o ~3 a 720p',
+         nota='Wan 2.2 i2v. 5 s a 480p ≈ 0,15 $, a 720p ≈ 0,30 $. La imagen se le pasa por URL del repo público')
 
 
 # --- Replicate: pruebas gratuitas de modelos concretos, luego prepago

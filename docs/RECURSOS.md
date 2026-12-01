@@ -166,16 +166,33 @@ archivo real: es gratis, ilimitado, históricamente cierto y no gasta cuota. El 
 lo que no tiene archivo posible (un contrafactual, una escena imposible) o para un plano
 concreto que el archivo no da. Nunca como relleno.
 
-| Proveedor | Capa gratuita | Comercial | Vía |
+Todos los de abajo están dados de alta en `CATALOGO` de `genvideo.py`, también los que no
+tienen API: esos entran con `via='navegador'` y salen en la hoja `video_pasada/prompts.md`
+ordenados por cuota, con el aviso de a cuál saltar cuando la anterior se agota.
+
+### Con API (la fábrica los llama sola)
+| Proveedor | Capa gratuita | Comercial | Secreto |
 |---|---|---|---|
-| **Hugging Face ZeroGPU** (Wan 2.2, Apache 2.0) | 5 min de GPU al día en cuenta gratuita (2 sin autenticar, 40 en PRO); se renueva 24 h después del primer uso. Hay además un tope por número de ejecuciones | Sí (según el modelo del Space) | API (`HF_TOKEN`) |
-| **Google Flow** (Veo) | 50 créditos al día, no acumulables | Revisar | navegador |
-| **Dreamina** (Seedance) | Créditos diarios según región; sin confirmación para España | Revisar | navegador |
-| **Kling AI** | Créditos diarios que se renuevan cada 24 h | No | navegador |
-| **PixVerse** | Plan Basic: créditos iniciales más recarga diaria | No, y marca de agua | navegador |
-| **Adobe Firefly** | El vídeo es función premium: pocas generaciones de cortesía, no un grifo diario | Sí en sus modelos propios | navegador |
-| **Cloudflare AI** | **Ninguna.** Sus modelos de vídeo son de terceros y se facturan aparte de las neuronas gratis: devuelven 402 sin saldo (comprobado el 01-12-2026) | Sí | API (con saldo) |
-| APIs de pago (fal.ai, Replicate, DeepInfra, Novita, SiliconFlow) | Solo bono de registro de un uso: a 0,05-0,20 $/s de vídeo son unos pocos planos en total | Sí | API (con saldo) |
+| **Hugging Face ZeroGPU · Wan 2.2** | 5 min de GPU/día en cuenta gratuita (2 sin autenticar, 40 en PRO); hay además un tope por nº de ejecuciones. Recarga 24 h después del primer uso | Sí (Apache 2.0) | `HF_TOKEN` |
+| **Hugging Face ZeroGPU · LTX 2.3** | Comparte los mismos 5 min diarios de la cuenta | Sí, por debajo de 10 M$/año | `HF_TOKEN` |
+| **WaveSpeedAI** | 1 $ inicial para cuentas elegibles, de un solo uso | Sí | `WAVESPEED_API_KEY` |
+| **Replicate** | Pruebas gratuitas de modelos concretos, luego prepago | Sí | `REPLICATE_API_TOKEN` |
+| **Cloudflare AI** | **Ninguna.** Sus modelos de vídeo son de terceros y se facturan aparte de las neuronas gratis: 402 sin saldo (comprobado el 01-12-2026) | Sí | `CLOUDFLARE_*` |
+
+### De navegador (pasada manual, en este orden)
+| # | Plataforma | Cuota | Recarga | Comercial |
+|---|---|---|---|---|
+| 1 | **Google Flow** (Veo 3.1 Lite) | 50 créditos/día en España, no acumulables: hasta 5 clips de 4, 6 u 8 s a 720p | diaria | Revisar; la marca visible se puede quitar, SynthID no |
+| 2 | **Adobe Firefly** | Generaciones diarias limitadas de clips de 5 s, sin cifra publicada | diaria | Sí en sus modelos propios |
+| 3 | **Leonardo.ai** | 150 tokens/día | diaria | No; las creaciones son públicas |
+| 4 | **Dreamina** (Seedance 2.0) | 120 créditos/día confirmados en EE. UU.; España por confirmar | diaria | No |
+| 5 | **Kling AI** | Créditos diarios | 24 h | No |
+| 6 | **PixVerse** | 30 créditos/día, hasta 540p | 00:00 UTC | No, y marca de agua |
+| 7 | **LoreMotion** | Gratuito sin límite publicado y sin marca de agua, financiado con anuncios | — | Por confirmar |
+| 8 | **Magic Hour** | 3 solicitudes/día sin registro, compartidas por red; 3 s a 480p | diaria | No; la cuota va por IP, poco fiable |
+| 9 | **Grok Imagine** | xAI no publica cuota gratuita de vídeo para España | — | No |
+| 10 | **LTX Studio** | 800 créditos web, una sola vez | — | No |
+| 11 | **Runway** | 125 créditos web, una sola vez | — | No, marca de agua |
 
 **Descartados.** HunyuanVideo: su licencia prohíbe el uso en la UE, Reino Unido y Corea del Sur.
 Autoalojar Wan 2.2 en local: la variante más ligera pide 8 GB de VRAM y el runner de Actions no

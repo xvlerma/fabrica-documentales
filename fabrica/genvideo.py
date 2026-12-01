@@ -45,8 +45,17 @@ class Quota(Exception):
 CATALOGO = {}
 
 
-def registra(nombre, secreto, libre, comercial, envia, nota=''):
-    CATALOGO[nombre] = dict(secreto=secreto, libre=libre, comercial=comercial, envia=envia, nota=nota)
+def registra(nombre, libre, comercial, via='api', secreto=(), envia=None,
+             url='', cuota='', reset='', orden=50, nota=''):
+    """Da de alta un generador.
+
+    via='api'       -> se llama sola; necesita `secreto` y `envia`.
+    via='navegador' -> no tiene API utilizable: entra en la hoja de la pasada manual
+                       con su cuota y su hora de recarga, en el orden indicado.
+    orden: menor = se usa antes. La cascada gasta primero lo que se renueva solo.
+    """
+    CATALOGO[nombre] = dict(secreto=tuple(secreto), libre=libre, comercial=comercial, via=via,
+                            envia=envia, url=url, cuota=cuota, reset=reset, orden=orden, nota=nota)
 
 
 def _b64(ruta):
@@ -102,8 +111,9 @@ def _cloudflare(prompt, frame, dur):
     return _descarga(u)
 
 
-registra('cloudflare', ('CLOUDFLARE_ACCOUNT_ID', 'CLOUDFLARE_API_TOKEN'), libre=False, comercial=True,
-         envia=_cloudflare, nota='modelos de vídeo de terceros: se facturan aparte de las neuronas gratis (402 sin saldo)')
+registra('cloudflare', libre=False, comercial=True, secreto=('CLOUDFLARE_ACCOUNT_ID', 'CLOUDFLARE_API_TOKEN'),
+         envia=_cloudflare, orden=80,
+         nota='modelos de vídeo de terceros: se facturan aparte de las neuronas gratis (402 sin saldo)')
 
 
 # --- Hugging Face ZeroGPU (cuota diaria de GPU; Space Gradio, no API REST estable)
@@ -117,37 +127,173 @@ def _zerogpu(prompt, frame, dur):
     return open(ruta, 'rb').read()
 
 
-registra('zerogpu', ('HF_TOKEN',), libre=True, comercial=True,
-         envia=_zerogpu, nota='5 min de GPU al día en cuenta gratuita; el modelo del Space manda la licencia (Wan 2.2 es Apache 2.0)')
+registra('zerogpu', libre=True, comercial=True, secreto=('HF_TOKEN',), envia=_zerogpu, orden=10,
+         url='https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster',
+         cuota='5 min de GPU/día (2 sin autenticar, 40 en PRO); hay además un tope por nº de ejecuciones',
+         reset='24 h después del primer uso',
+         nota='Wan 2.2, Apache 2.0. La licencia la marca el modelo del Space')
+
+
+# --- LTX 2.3 en ZeroGPU: mismo mecanismo Gradio, comparte la cuota de la cuenta
+def _ltx(prompt, frame, dur):
+    from gradio_client import Client, handle_file
+    space = os.environ.get('HF_LTX_SPACE', 'Lightricks/LTX-2-3')
+    c = Client(space, hf_token=os.environ['HF_TOKEN'])
+    res = c.predict(handle_file(frame), prompt, api_name='/generate')
+    ruta = res[0] if isinstance(res, (list, tuple)) else res
+    if isinstance(ruta, dict): ruta = ruta.get('video') or ruta.get('path')
+    return open(ruta, 'rb').read()
+
+
+registra('ltx', libre=True, comercial=True, secreto=('HF_TOKEN',), envia=_ltx, orden=20,
+         url='https://huggingface.co/spaces/Lightricks/LTX-2-3',
+         cuota='comparte los 5 min diarios de la cuenta de Hugging Face', reset='24 h después del primer uso',
+         nota='LTX-2.x: gratis por debajo de 10 M$ de facturación anual')
+
+
+# --- WaveSpeedAI: bono inicial de un solo uso, pero tiene API
+def _wavespeed(prompt, frame, dur):
+    tok = os.environ['WAVESPEED_API_KEY']
+    modelo = os.environ.get('WAVESPEED_MODEL', 'wavespeed-ai/wan-2.2/i2v-480p')
+    r = _post(f'https://api.wavespeed.ai/api/v3/{modelo}',
+              {'prompt': prompt, 'image': 'data:image/jpeg;base64,' + _b64(frame), 'duration': int(round(dur))},
+              {'Authorization': f'Bearer {tok}'})
+    u = _saca_video(r)
+    if not u:  # algunos endpoints devuelven un id y hay que sondear el resultado
+        rid = (r.get('data') or {}).get('id')
+        if not rid: raise RuntimeError(str(r)[:300])
+        for _ in range(60):
+            time.sleep(5)
+            req = urllib.request.Request(f'https://api.wavespeed.ai/api/v3/predictions/{rid}/result',
+                                         headers={'Authorization': f'Bearer {tok}'})
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                u = _saca_video(json.loads(resp.read()))
+            if u: break
+    if not u: raise RuntimeError('sin resultado')
+    return _descarga(u)
+
+
+registra('wavespeed', libre=False, comercial=True, secreto=('WAVESPEED_API_KEY',), envia=_wavespeed, orden=60,
+         url='https://wavespeed.ai/pricing', cuota='1 $ inicial para cuentas elegibles, de un solo uso')
+
+
+# --- Replicate: pruebas gratuitas de modelos concretos, luego prepago
+def _replicate(prompt, frame, dur):
+    tok = os.environ['REPLICATE_API_TOKEN']
+    modelo = os.environ.get('REPLICATE_MODEL', 'wan-video/wan-2.2-i2v-fast')
+    r = _post(f'https://api.replicate.com/v1/models/{modelo}/predictions',
+              {'input': {'prompt': prompt, 'image': 'data:image/jpeg;base64,' + _b64(frame)}},
+              {'Authorization': f'Bearer {tok}', 'Prefer': 'wait'})
+    u = _saca_video(r)
+    if not u: raise RuntimeError(str(r)[:300])
+    return _descarga(u)
+
+
+registra('replicate', libre=False, comercial=True, secreto=('REPLICATE_API_TOKEN',), envia=_replicate, orden=65,
+         url='https://replicate.com/collections/try-for-free', cuota='pruebas gratuitas de modelos concretos, luego prepago')
+
+
+# ---------------------------------------------------------------- navegador
+# Sin API utilizable. Entran igual en el registro: la hoja de la pasada manual las
+# ordena por cuota y dice a cuál saltar cuando la anterior se agota.
+registra('flow', libre=True, comercial=False, via='navegador', orden=11,
+         url='https://labs.google/fx/es/tools/flow',
+         cuota='50 créditos/día en España, no acumulables: hasta 5 clips de 4, 6 u 8 s a 720p con Veo 3.1 Lite',
+         reset='diario', nota='la marca visible se puede desactivar; SynthID permanece')
+registra('firefly', libre=True, comercial=True, via='navegador', orden=12,
+         url='https://www.adobe.com/es/products/firefly.html',
+         cuota='generaciones diarias limitadas de clips de 5 s; Adobe no publica cuántas',
+         reset='diario', nota='uso comercial permitido en sus modelos propios; el vídeo es función premium')
+registra('leonardo', libre=True, comercial=False, via='navegador', orden=13,
+         url='https://app.leonardo.ai/', cuota='150 tokens/día; el coste varía por modelo',
+         reset='diario', nota='las creaciones del plan gratuito son públicas')
+registra('dreamina', libre=True, comercial=False, via='navegador', orden=14,
+         url='https://dreamina.capcut.com/',
+         cuota='120 créditos/día con Seedance 2.0 confirmados en EE. UU.; España por confirmar', reset='diario')
+registra('kling', libre=True, comercial=False, via='navegador', orden=15,
+         url='https://app.klingai.com/', cuota='créditos diarios que se renuevan cada 24 h', reset='24 h')
+registra('pixverse', libre=True, comercial=False, via='navegador', orden=16,
+         url='https://app.pixverse.ai/', cuota='30 créditos/día al entrar; hasta 540p',
+         reset='00:00 UTC', nota='marca de agua y uso no comercial')
+registra('loremotion', libre=True, comercial=False, via='navegador', orden=17,
+         url='https://loremotion.com/pricing/',
+         cuota='generación gratuita sin límite publicado y sin marca de agua, financiada con anuncios',
+         reset='—', nota='anunciado por el proveedor, pendiente de probar')
+registra('magichour', libre=True, comercial=False, via='navegador', orden=18,
+         url='https://magichour.ai/products/text-to-video',
+         cuota='3 solicitudes/día sin registro, compartidas por red; clips de 3 s a 480p',
+         reset='diario', nota='marca de agua; la cuota va por IP, así que no es fiable como fuente')
+registra('grok', libre=False, comercial=False, via='navegador', orden=19,
+         url='https://grok.com/imagine',
+         cuota='xAI no publica cuota gratuita de vídeo para España; su API de vídeo es de pago')
+registra('ltxstudio', libre=False, comercial=False, via='navegador', orden=70,
+         url='https://ltx.studio/', cuota='800 créditos web, una sola vez')
+registra('runway', libre=False, comercial=False, via='navegador', orden=71,
+         url='https://runwayml.com/', cuota='125 créditos web, una sola vez', nota='marca de agua en el nivel gratuito')
 
 
 def activos():
-    out = []
-    for n, d in CATALOGO.items():
-        if all(os.environ.get(s) for s in d['secreto']): out.append((n, d))
-    out.sort(key=lambda x: (not x[1]['libre'],))  # primero lo que se renueva solo
+    """Proveedores de API con su secreto puesto, en orden de uso."""
+    out = [(n, d) for n, d in CATALOGO.items()
+           if d['via'] == 'api' and d['secreto'] and all(os.environ.get(s) for s in d['secreto'])]
+    out.sort(key=lambda x: (not x[1]['libre'], x[1]['orden']))
+    return out
+
+
+def navegador():
+    """Plataformas sin API, en el orden en que conviene gastarlas."""
+    out = [(n, d) for n, d in CATALOGO.items() if d['via'] == 'navegador']
+    out.sort(key=lambda x: (not x[1]['libre'], x[1]['orden']))
     return out
 
 
 # ---------------------------------------------------------------- pasada manual
 def plan(job, PL, hechos):
-    """Prepara la pasada de navegador: prompt y fotograma de cada plano pendiente."""
+    """Prepara la pasada de navegador: reparte los planos pendientes entre las
+    plataformas por orden de cuota y deja el prompt y el fotograma de cada uno.
+
+    Lleva cuenta en video_pasada/gastado.json de qué se generó en cada plataforma
+    y cuándo, para no volver a mandarte a una que ya agotaste hoy.
+    """
+    import datetime, shutil
     d = os.path.join(job, 'video_pasada')
     os.makedirs(d, exist_ok=True)
     falt = [k for k in PL if k not in hechos]
-    lineas = []
+    gp = os.path.join(d, 'gastado.json')
+    G = json.load(open(gp)) if os.path.exists(gp) else {}
+    hoy = datetime.date.today().isoformat()
+    usados_hoy = {}
+    for k, v in G.items():
+        if v.get('fecha') == hoy: usados_hoy[v['plataforma']] = usados_hoy.get(v['plataforma'], 0) + 1
+
     for k in falt:
         frame = os.path.join(job, 'ai_free', k + '.jpg')
-        if os.path.exists(frame):
-            import shutil; shutil.copy(frame, os.path.join(d, k + '_frame.jpg'))
-        lineas.append(f'### {k}\nfotograma: video_pasada/{k}_frame.jpg\nprompt: {estilo.prompt_video(PL[k])}\n')
-    open(os.path.join(d, 'prompts.md'), 'w').write(
-        '# Pasada de navegador · vídeo\n\n'
-        'Sube el fotograma como imagen de partida, pega el prompt, descarga el clip y\n'
-        'guárdalo con el nombre de la clave (u12_0.mp4). Luego:\n'
-        '    python3 fabrica/ingesta.py <job> <carpeta> --fuente <web>\n\n' + '\n'.join(lineas))
+        if os.path.exists(frame): shutil.copy(frame, os.path.join(d, k + '_frame.jpg'))
+
+    L = ['# Pasada de navegador · vídeo', '',
+         f'{len(falt)} plano(s) pendientes · {hoy}', '',
+         'Cada clip arranca del fotograma que tienes al lado: súbelo como imagen de partida,',
+         'pega el prompt, descarga el clip y guárdalo con el nombre de la clave (u12_0.mp4).',
+         'Al terminar con una plataforma:', '',
+         '    python3 fabrica/ingesta.py <job> <carpeta> --fuente <plataforma>', '',
+         '## Orden de plataformas', '',
+         'Gasta de arriba abajo. Cuando una se quede sin créditos, pasa a la siguiente.', '']
+    for n, pr in navegador():
+        marca = '' if pr['libre'] else '  (bono de un solo uso)'
+        hecho = f"  · hoy ya has sacado {usados_hoy[n]} aquí" if n in usados_hoy else ''
+        L.append(f"- **{n}**{marca} — {pr['cuota']}")
+        L.append(f"  {pr['url']}" + (f" · recarga: {pr['reset']}" if pr['reset'] else ''))
+        if pr['nota']: L.append(f"  _{pr['nota']}_")
+        if not pr['comercial']: L.append('  ⚠ uso no comercial en el plan gratuito: se marcará para rehacer al monetizar')
+        if hecho: L.append(hecho)
+        L.append('')
+    L += ['## Planos', '']
+    for k in falt:
+        L += [f'### {k}', f'fotograma: `{k}_frame.jpg`', '', '```', estilo.prompt_video(PL[k]), '```', '']
+    open(os.path.join(d, 'prompts.md'), 'w').write('\n'.join(L))
     open(os.path.join(job, 'pendientes_video.txt'), 'w').write('\n'.join(falt) + ('\n' if falt else ''))
     print(f'pasada preparada: {len(falt)} plano(s) en {d}/prompts.md')
+    print('orden de plataformas:', ' > '.join(n for n, _ in navegador()))
 
 
 def main():

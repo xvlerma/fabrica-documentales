@@ -185,7 +185,7 @@ ordenados por cuota, con el aviso de a cuál saltar cuando la anterior se agota.
 | 1 | **Google Flow** (Veo 3.1 Lite) | 50 créditos/día en España, no acumulables: hasta 5 clips de 4, 6 u 8 s a 720p | diaria | Revisar; la marca visible se puede quitar, SynthID no |
 | 2 | **Adobe Firefly** | Generaciones diarias limitadas de clips de 5 s, sin cifra publicada | diaria | Sí en sus modelos propios |
 | 3 | **Leonardo.ai** | 150 tokens/día | diaria | No; las creaciones son públicas |
-| 4 | **Dreamina** (Seedance 2.0) | 120 créditos/día confirmados en EE. UU.; España por confirmar | diaria | No |
+| 4 | **Dreamina** (Seedance 2.0) | 216 créditos de saldo comprobados en España (01-12-2026); la recarga diaria real está por medir | diaria | No |
 | 5 | **Kling AI** | Créditos diarios | 24 h | No |
 | 6 | **PixVerse** | 30 créditos/día, hasta 540p | 00:00 UTC | No, y marca de agua |
 | 7 | **LoreMotion** | Gratuito sin límite publicado y sin marca de agua, financiado con anuncios | — | Por confirmar |

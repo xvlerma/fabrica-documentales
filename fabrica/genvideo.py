@@ -212,7 +212,9 @@ registra('leonardo', libre=True, comercial=False, via='navegador', orden=13,
          reset='diario', nota='las creaciones del plan gratuito son públicas')
 registra('dreamina', libre=True, comercial=False, via='navegador', orden=14,
          url='https://dreamina.capcut.com/',
-         cuota='120 créditos/día con Seedance 2.0 confirmados en EE. UU.; España por confirmar', reset='diario')
+         cuota='216 créditos de saldo comprobados en España el 01-12-2026 (anuncian 120/día en EE. UU.)',
+         reset='diario, cantidad por confirmar',
+         nota='comprobar en la segunda sesión cuánto recarga de verdad al día en España')
 registra('kling', libre=True, comercial=False, via='navegador', orden=15,
          url='https://app.klingai.com/', cuota='créditos diarios que se renuevan cada 24 h', reset='24 h')
 registra('pixverse', libre=True, comercial=False, via='navegador', orden=16,

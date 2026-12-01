@@ -76,6 +76,45 @@ AUDIO_KINDS = ('música', 'sonido')
 VETADAS_SEGURO = ('pexels', 'coverr', 'pixabay_music', 'openverse', 'youtube_std')
 PROPIOS = ('ia', 'elevenlabs', 'docuvox', 'narrador')  # material propio: no va a los créditos públicos ni se revisa
 
+# Generadores de ilustración IA. `comercial` dice si su plan gratuito permite uso comercial.
+# El canal no monetiza hoy, así que ninguno bloquea; pero el día que monetice hay que
+# regenerar los planos marcados comercial=False. Qué plano salió de dónde se guarda en
+# jobs/<id>/ai_fuentes.json y el informe sale en licencias_estado.txt.
+GENERADORES = {
+    'cloudflare': dict(nombre='Cloudflare Workers AI (FLUX.1 schnell)', comercial=True,
+                       nota='modelo Apache 2.0; sin exigencias sobre metadatos'),
+    'canva':      dict(nombre='Canva (Magic Media)', comercial=True,
+                       nota='AI Product Terms: la imagen es tuya y vale para uso comercial, pero prohíbe quitar sus '
+                            'etiquetas de procedencia C2PA. El original se guarda intacto en ai_src/ y el vídeo declara IA.'),
+    'leonardo':   dict(nombre='Leonardo.ai (plan gratuito)', comercial=False,
+                       nota='el plan gratuito es de uso no comercial y publica las generaciones'),
+    'ideogram':   dict(nombre='Ideogram (plan gratuito)', comercial=False,
+                       nota='el plan gratuito es de uso no comercial'),
+    'weave':      dict(nombre='Figma Weave (Nano Banana)', comercial=True),
+    'ia':         dict(nombre='Ilustración IA', comercial=True),
+}
+
+
+def informe_generadores(job_dir):
+    """Resumen de qué generador hizo cada ilustración y cuáles habría que rehacer al monetizar."""
+    import os
+    p = os.path.join(job_dir, 'ai_fuentes.json')
+    if not os.path.exists(p): return []
+    F = json.load(open(p))
+    por = {}
+    for k, g in F.items(): por.setdefault(g, []).append(k)
+    out, rehacer = [], []
+    for g, keys in sorted(por.items()):
+        d = GENERADORES.get(g) or dict(nombre=g, comercial=True)
+        marca = '' if d['comercial'] else '  ← rehacer si monetizas'
+        out.append(f"- {d['nombre']}: {len(keys)} plano(s){marca}")
+        if d.get('nota'): out.append(f"    {d['nota']}")
+        if not d['comercial']: rehacer += sorted(keys)
+    if rehacer:
+        out += ['', 'Para rehacerlos con un generador comercial:',
+                f"    python3 fabrica/genfree.py {job_dir} --solo {','.join(rehacer)} --prov cloudflare"]
+    return ['ILUSTRACIÓN IA (no va a los créditos públicos):'] + out + ['']
+
 
 def detecta(c):
     """Nombre de la fuente de un recurso (campo 'fuente' o dominio de la página / URL)."""
@@ -183,6 +222,7 @@ def escribe(out_dir, credits, job=None):
     est = [f"PUBLICAR: {'SÍ' if ok else 'NO'}", f"modo: {'seguro' if (job or {}).get('seguro', True) else 'normal'} · recursos revisados: {len(fichas)} · créditos públicos: {len(lines)}", '']
     if bloq: est += ['BLOQUEOS (corregir antes de publicar):'] + [f'- {b}' for b in bloq] + ['']
     if avis: est += ['AVISOS (revisar):'] + [f'- {a}' for a in avis] + ['']
+    if (job or {}).get('dir'): est += informe_generadores(job['dir'])
     est += ['Si llega una reclamación de Content ID: disputa con la ficha del recurso en licencias.json (página, licencia y fecha).',
             'Antes de publicar: pega creditos_publicos.txt en la descripción de YouTube y de iVoox, sube en privado y revisa las comprobaciones de Studio.']
     open(f'{out_dir}/licencias_estado.txt', 'w').write('\n'.join(est) + '\n')

@@ -116,3 +116,31 @@ Los créditos públicos no mencionan voces sintéticas ni ElevenLabs.
 ## Sin verificar (reglas prudentes ya aplicadas)
 - Si la licencia vigente de Sonniss es la v2.0 de agosto de 2026.
 - Si Incompetech exige locutar el crédito en pódcast.
+
+## 10. Ilustración IA (material propio)
+No va a los créditos públicos (`PROPIOS` en `fabrica/licencias.py`) y nunca se menciona en la descripción.
+El estilo y el tamaño de todas las ilustraciones salen de `fabrica/estilo.py`, sea cual sea el generador:
+si se añade una plataforma nueva, hereda el mismo sufijo de prompt y el mismo 1344×768.
+
+| Generador | Uso comercial | Condición | Cómo entra |
+|---|---|---|---|
+| Cloudflare Workers AI (FLUX.1 schnell) | Sí | Modelo Apache 2.0, sin exigencias sobre metadatos. 10.000 neuronas/día gratis (≈100 imágenes), se renueva a las 00:00 UTC | `fabrica/genfree.py` (API) |
+| Figma Weave (Nano Banana) | Sí | 3 créditos por imagen | MCP de Figma |
+| Canva (Magic Media) | Sí | Sus AI Product Terms prohíben quitar las etiquetas de procedencia C2PA: el original se guarda intacto en `jobs/<id>/ai_src/` y el episodio declara IA en el destino que lo pida | pasada de navegador + `fabrica/ingesta.py` |
+| Leonardo.ai (plan gratuito) | **No** | Plan gratuito de uso no comercial, y publica las generaciones | pasada de navegador + `fabrica/ingesta.py` |
+| Ideogram (plan gratuito) | **No** | Plan gratuito de uso no comercial | pasada de navegador + `fabrica/ingesta.py` |
+
+**Pasada de navegador.** Las webs sin API no se pueden automatizar en GitHub Actions: haría falta guardar las cookies
+de sesión como secreto, hay detección de bots y la interfaz cambia sin avisar. El reparto es este:
+
+1. `fabrica/genfree.py` genera por API todo lo que puede y deja lo que falta en `jobs/<id>/pendientes_ai.txt`.
+2. Esas claves se generan a mano en la web, con el prompt de `aprompts_manual.json` (o el que da `estilo.prompt()`),
+   y se descargan a una carpeta con el nombre de la clave: `u90_1.png`.
+3. `python3 fabrica/ingesta.py jobs/<id> <carpeta> --fuente leonardo` las normaliza, guarda el original en `ai_src/`,
+   las registra en `recursos.json` y apunta el generador en `ai_fuentes.json`.
+
+**Al monetizar.** `out/licencias_estado.txt` lista qué planos salieron de un generador no comercial y da el comando
+exacto para rehacerlos con uno que sí lo sea. No hay que repetir el episodio: solo esos planos y volver a renderizar.
+
+**Identidad en el máster.** El MP4 final se escribe con `-map_metadata -1`: no arrastra cuenta, software, autor,
+GPS ni fechas de cámara de ningún archivo de origen. Solo lleva el título y `DocuVox`.

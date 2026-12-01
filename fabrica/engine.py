@@ -647,6 +647,7 @@ def make_thumbs(job, out_dir):
 # ================= PRINCIPAL =================
 def run(job_dir):
     job = json.load(open(f'{job_dir}/job.json')); U = job['units']
+    job.setdefault('dir', job_dir)  # para el informe de generadores IA en licencias_estado.txt
     out_dir = f'{job_dir}/out'; wd = '/tmp/fabrica_work'; os.makedirs(out_dir, exist_ok=True); os.makedirs(f'{wd}/shots', exist_ok=True)
     random.seed(job.get('seed', 7)); credits = []; MUST[:] = job.get('must', [])
     SRC.SEGURO = job.get('seguro', True)  # modo seguro por defecto (docs/RECURSOS.md)
@@ -759,7 +760,11 @@ def run(job_dir):
             *[x for x in ENC if x != '-an'], '-c:a', 'aac', '-b:a', ABR, '-ar', '48000', '-ac', '2', q]); norm.append(q)
     open(f'{wd}/final.txt', 'w').write(''.join(f"file '{p}'\n" for p in norm))
     final = f'{out_dir}/{job["id"]}.mp4'
-    sh(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{wd}/final.txt', '-c', 'copy', '-movflags', '+faststart', final])
+    # -map_metadata -1 borra lo que arrastran los archivos de origen (cuenta, software, autor, GPS, fecha de cámara).
+    # El máster que se sube no lleva más identificación que el nombre del canal.
+    sh(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{wd}/final.txt', '-c', 'copy',
+        '-map_metadata', '-1', '-metadata', 'title=' + str(job.get('titulo') or job['id']), '-metadata', 'artist=DocuVox',
+        '-fflags', '+bitexact', '-movflags', '+faststart', final])
     # desplazamientos de tiempo por intro e inserciones (para subtítulos y capítulos)
     def dur(p): return float(sh(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p]).strip())
     intro_d = sum(dur(fetch(p)) for p in job.get('intro', ['assets/intro/docuvox.mp4'])); ins_d = [dur(c[1]) for c in cuts]

@@ -18,7 +18,10 @@ import urllib.request, urllib.error
 
 from PIL import Image
 
-W, H = 1344, 768
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import estilo
+
+W, H = estilo.W, estilo.H
 PROVIDERS = []  # (nombre, funcion)
 
 
@@ -54,8 +57,7 @@ def _find_b64(o):
     return best
 
 
-REFUERZO = (' Vintage 1940s-1950s era, no modern objects or vehicles. Absolutely no text, no letters, no numbers, '
-            'no signs, no posters, no writing anywhere. Hand-painted gouache brushwork, visible paper texture, flat matte colours.')
+REFUERZO = estilo.SUFIJO
 
 
 def cloudflare(prompt, seed=None):
@@ -88,7 +90,11 @@ if os.environ.get('TOGETHER_API_KEY'): PROVIDERS.append(('together', together))
 if os.environ.get('GEMINI_API_KEY'): PROVIDERS.append(('gemini', gemini))
 
 
-def to_16x9(raw, out):
+def to_16x9(raw, out):  # conservado por compatibilidad; delega en estilo.normaliza
+    return estilo.normaliza(raw, out)
+
+
+def _viejo_to_16x9(raw, out):
     im = Image.open(io.BytesIO(raw)).convert('RGB')
     w, h = im.size
     # recorte centrado a 16:9 (FLUX schnell en Cloudflare puede devolver cuadrado)
@@ -111,6 +117,8 @@ def main():
     mp = os.path.join(job, 'aprompts_manual.json')
     if os.path.exists(mp): P.update(json.load(open(mp)))  # prompts revisados a mano
     ai = R.setdefault('ai', {})
+    fup = os.path.join(job, 'ai_fuentes.json')
+    FU = json.load(open(fup)) if os.path.exists(fup) else {}
     os.makedirs(os.path.join(job, 'ai_free'), exist_ok=True)
     if not PROVIDERS:
         sys.exit('No hay ningún secreto de proveedor configurado.')
@@ -137,6 +145,7 @@ def main():
                 out = os.path.join(job, 'ai_free', key + '.jpg')
                 dims = to_16x9(raw, out)
                 ai[key] = out.replace(os.sep, '/')
+                FU[key] = name; json.dump(FU, open(fup, 'w'), ensure_ascii=False, indent=1)
                 print(f'OK  {key} <- {name} (origen {dims[0]}x{dims[1]})'); ok = True; hechas += 1
                 break
             except Quota as e:

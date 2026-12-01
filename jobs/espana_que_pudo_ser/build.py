@@ -5,6 +5,34 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import lib
 for p in ('guion_p1', 'guion_p2'): importlib.import_module(p)
 U = lib.U; RES = lib.R_
+
+# --- guion visual denso: visual.py sustituye los planos de las unidades que cubre.
+# Sin esto, las 168 ilustraciones generadas no entran en el montaje y cada unidad
+# se queda solo con las busquedas de archivo del guion.
+try:
+    from visual import VIS
+except Exception as _e:
+    VIS = {}; print('aviso: sin visual.py, se usan solo los planos del guion', _e)
+if VIS:
+    _ai = _c = _k = 0
+    for _n, _lista in VIS.items():
+        if not (0 <= _n < len(U)): continue
+        _u = U[_n]
+        if _u.get('k') not in ('N', 'R'): continue
+        _prev = list(_u.get('shots') or [])
+        _nuevos = []
+        for _j, _e2 in enumerate(_lista):
+            if _e2 == 'k':                                   # conserva las tarjetas de la unidad
+                _nuevos += [x for x in _prev if 'card' in x]; _k += 1
+            elif _e2.startswith('a:'):                       # ilustracion IA por clave uN_j
+                _nuevos.append(lib.ai(f'u{_n}_{_j}')); _ai += 1
+            elif _e2.startswith('c:'):                       # archivo real de Commons
+                _cuerpo = _e2[2:]
+                _f, _, _rot = _cuerpo.partition('|')
+                _lt = [x for x in _rot.split(';')] if _rot else None
+                _nuevos.append(lib._clean(dict(commons=_f, lt=_lt or None))); _c += 1
+        if _nuevos: _u['shots'] = _nuevos
+    print(f'guion visual: {_ai} ilustraciones IA, {_c} de archivo, {_k} unidades que conservan tarjeta')
 stage = sys.argv[1] if len(sys.argv) > 1 else 'cast'
 
 def words(t): return len(re.sub(r'\[[^\]]*\]', ' ', t).split())

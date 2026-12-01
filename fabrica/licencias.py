@@ -83,6 +83,9 @@ PROPIOS = ('ia', 'elevenlabs', 'docuvox', 'narrador')  # material propio: no va 
 GENERADORES = {
     'cloudflare': dict(nombre='Cloudflare Workers AI (FLUX.1 schnell)', comercial=True,
                        nota='modelo Apache 2.0; sin exigencias sobre metadatos'),
+    'canva_stock': dict(nombre='Canva (biblioteca de archivo)', comercial=True,
+                       nota='Content License Agreement: no permite el uso «suelto» del recurso. Un plano a pantalla '
+                            'completa durante segundos roza ese límite: usar integrado, no como plano único'),
     'canva':      dict(nombre='Canva (Magic Media)', comercial=True,
                        nota='AI Product Terms: la imagen es tuya y vale para uso comercial, pero prohíbe quitar sus '
                             'etiquetas de procedencia C2PA. El original se guarda intacto en ai_src/ y el vídeo declara IA.'),
@@ -106,7 +109,8 @@ GENERADORES = {
     'replicate':  dict(nombre='Replicate', comercial=True, nota='pruebas gratuitas de modelos concretos'),
     'loremotion': dict(nombre='LoreMotion', comercial=False, nota='gratuito financiado con anuncios; condiciones por confirmar'),
     'magichour':  dict(nombre='Magic Hour', comercial=False, nota='nivel gratuito no comercial, con marca de agua'),
-    'grok':       dict(nombre='Grok Imagine', comercial=False),
+    'grok':       dict(nombre='Grok Imagine', comercial=False,
+                       nota='solo imagen en el nivel gratuito español (comprobado 01-12-2026); revisar antes de monetizar'),
     'ltxstudio':  dict(nombre='LTX Studio', comercial=False, nota='bono web de un solo uso'),
     'runway':     dict(nombre='Runway', comercial=False, nota='nivel gratuito con marca de agua'),
     'firefly':    dict(nombre='Adobe Firefly', comercial=True,

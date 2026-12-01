@@ -253,9 +253,18 @@ registra('magichour', libre=True, comercial=False, via='navegador', orden=18,
          url='https://magichour.ai/products/text-to-video',
          cuota='3 solicitudes/día sin registro, compartidas por red; clips de 3 s a 480p',
          reset='diario', nota='marca de agua; la cuota va por IP, así que no es fiable como fuente')
-registra('grok', libre=False, comercial=False, via='navegador', orden=19,
+registra('grok', libre=True, comercial=False, via='navegador', orden=40,
          url='https://grok.com/imagine',
-         cuota='xAI no publica cuota gratuita de vídeo para España; su API de vídeo es de pago')
+         cuota='SOLO IMAGEN. Comprobado el 01-12-2026 con cuenta española: genera imágenes, el vídeo no deja',
+         nota='sirve como generador de ilustración, no de clip. Revisar condiciones antes de monetizar')
+registra('canva', libre=True, comercial=True, via='navegador', orden=41,
+         url='https://www.canva.com/',
+         cuota='Canva Pro (cuenta personal, no la educativa): imagen IA, vídeo IA y biblioteca de archivo',
+         nota=('AI Product Terms: la salida es tuya y vale para uso comercial, pero prohíben quitar sus etiquetas '
+               'de procedencia C2PA, y el render de un vídeo las destruye por fuerza. El original se guarda intacto '
+               'en ai_src/. Su estilo es pictórico con profundidad y NO casa con el plano del resto del episodio: '
+               'usar para miniatura, recurso suelto o archivo, no para planos del montaje. '
+               'Su biblioteca de archivo no permite uso «suelto»: un plano a pantalla completa durante 6 s roza ese límite.'))
 registra('higgsfield', libre=False, comercial=True, via='navegador', orden=69,
          url='https://higgsfield.ai/',
          cuota='el plan gratuito NO tiene créditos (ni diarios ni mensuales) desde nov-2026: solo sirve el saldo comprado',

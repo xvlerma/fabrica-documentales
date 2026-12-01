@@ -108,6 +108,8 @@ def main():
     nvar = int(sys.argv[sys.argv.index('--variantes') + 1]) if '--variantes' in sys.argv else 0
     rp, pp = os.path.join(job, 'recursos.json'), os.path.join(job, 'aprompts.json')
     R, P = json.load(open(rp)), json.load(open(pp))
+    mp = os.path.join(job, 'aprompts_manual.json')
+    if os.path.exists(mp): P.update(json.load(open(mp)))  # prompts revisados a mano
     ai = R.setdefault('ai', {})
     os.makedirs(os.path.join(job, 'ai_free'), exist_ok=True)
     if not PROVIDERS:

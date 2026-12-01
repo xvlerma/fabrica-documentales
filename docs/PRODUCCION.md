@@ -45,7 +45,7 @@ decide el reparto del guion.
 ### Puerta 1 · Guion
 - Gancho en los primeros 15 segundos: una colisión concreta, no una introducción.
 - Cada bloque abre con una pregunta y la cierra; ninguno se alarga sin giro.
-- Cliffhanger resuelto justo después de cada mid-roll, nunca antes.
+- El mid-roll va **justo después de un cliffhanger resuelto**, nunca en mitad de la tensión: Studio marca como interruptivo un corte en mitad de una frase o una acción.
 - Las cifras se dicen una vez y aparecen en pantalla a la vez.
 - Los casos reales de otros países son la prueba que sostiene cada afirmación, repartidos por el
   episodio, no un capítulo al final.

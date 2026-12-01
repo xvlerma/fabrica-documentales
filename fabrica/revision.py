@@ -15,14 +15,24 @@ Si devuelve código 1, el workflow para.
 import json, os, sys
 
 # Reparto de pantalla de un documental que no aburre. Son mínimos, no adornos.
-LIMITES = {
-    'tarjetas_max':      0.30,   # texto sobre fondo: pasa de aquí y parece barato
-    'citas_max':         0.10,   # tarjeta de cita: condimento, no plato
-    'archivo_min':       0.12,   # metraje y foto reales: es lo que da autoridad
-    'movimiento_min':    0.25,   # vídeo IA + archivo en movimiento + animación
-    'grafismo_min':      0.05,   # mapas, contadores, líneas de tiempo, barras
-    'marca_max_por_min': 0.15,   # rótulos de marca: uno cada 7 min, no cada minuto
+# El reparto depende del tipo de episodio. Un documental de archivo puede y debe
+# apoyarse en metraje real; un contrafactual no, porque de lo que NO ocurrió no existe
+# archivo por definición: nadie filmó una España que no pasó. Aplicarle el reparto de
+# archivo es lo que empuja al motor a tapar el hueco con tarjetas de texto.
+PERFILES = {
+    'archivo': dict(tarjetas_max=0.30, citas_max=0.10, archivo_min=0.55,
+                    movimiento_min=0.50, metraje_min=0.15, grafismo_min=0.05, marca_max_por_min=0.15),
+    'contrafactual': dict(tarjetas_max=0.30, citas_max=0.10, archivo_min=0.12,
+                          movimiento_min=0.50, metraje_min=0.05, grafismo_min=0.10, marca_max_por_min=0.15),
+    'mixto': dict(tarjetas_max=0.30, citas_max=0.10, archivo_min=0.30,
+                  movimiento_min=0.50, metraje_min=0.10, grafismo_min=0.08, marca_max_por_min=0.15),
 }
+LIMITES = PERFILES['archivo']
+
+# Un plano fijo con parallax 2.5D SÍ es movimiento, pero no equivale a metraje real:
+# cuenta a mitad de precio. Así un episodio todo-parallax no pasa la puerta por
+# acumulación, y a la vez un contrafactual con el vídeo IA congelado no queda sin salida.
+PESO_PARALLAX = 0.5
 TEXTO = ('quote', 'title', 'recap', 'list')
 GRAFISMO = ('map', 'counter', 'timeline', 'versus', 'chart', 'bars')
 
@@ -31,7 +41,7 @@ def analiza(edl):
     E = json.load(open(edl)) if isinstance(edl, str) else edl
     tot = sum(s['d'] for s in E) or 1
     acc = dict(tarjetas=0.0, citas=0.0, archivo=0.0, ilustracion=0.0,
-               movimiento=0.0, grafismo=0.0, marca=0, titulo=0)
+               movimiento=0.0, metraje=0.0, grafismo=0.0, parallax=0.0, marca=0, titulo=0)
     for s in E:
         sp = s['spec']; d = s['d']; c = sp.get('card') or {}
         t = c.get('type')
@@ -44,7 +54,8 @@ def analiza(edl):
             if t == 'quote': acc['citas'] += d
             if t == 'title': acc['titulo'] += 1; acc['marca'] += 1
         elif 'video' in sp or 'video_ia' in sp:
-            acc['movimiento'] += d; acc['archivo' if 'video' in sp else 'ilustracion'] += d
+            acc['movimiento'] += d; acc['metraje'] += d
+            acc['archivo' if 'video' in sp else 'ilustracion'] += d
         elif 'commons' in sp or 'photo' in sp:
             acc['archivo'] += d
             if sp.get('move') != 'flat': acc['movimiento'] += d   # el motor da parallax/cámara a toda foto no «flat»
@@ -54,7 +65,17 @@ def analiza(edl):
     return acc, tot
 
 
-def revisa(job_dir, edl):
+def perfil_de(job_dir):
+    p = os.path.join(job_dir, 'job.json')
+    if os.path.exists(p):
+        try: return json.load(open(p)).get('perfil', 'archivo')
+        except Exception: pass
+    return 'archivo'
+
+
+def revisa(job_dir, edl, perfil=None):
+    global LIMITES
+    LIMITES = PERFILES.get(perfil or perfil_de(job_dir), PERFILES['archivo'])
     acc, tot = analiza(edl)
     mins = tot / 60
     r = {
@@ -62,6 +83,7 @@ def revisa(job_dir, edl):
         'citas':      acc['citas'] / tot,
         'archivo':    acc['archivo'] / tot,
         'movimiento': acc['movimiento'] / tot,
+        'metraje':    acc['metraje'] / tot,
         'grafismo':   acc['grafismo'] / tot,
         'marca_min':  acc['marca'] / mins,
     }
@@ -74,6 +96,9 @@ def revisa(job_dir, edl):
         fallos.append(f"archivo real {r['archivo']*100:.0f} % (mínimo {LIMITES['archivo_min']*100:.0f} %): sin metraje real no hay autoridad documental")
     if r['movimiento'] < LIMITES['movimiento_min']:
         fallos.append(f"material en movimiento {r['movimiento']*100:.0f} % (mínimo {LIMITES['movimiento_min']*100:.0f} %): todo quieto cansa")
+    if r['metraje'] < LIMITES['metraje_min']:
+        fallos.append(f"metraje de verdad {r['metraje']*100:.0f} % (mínimo {LIMITES['metraje_min']*100:.0f} %): "
+                      f"parallax sobre foto fija no es movimiento real; hace falta vídeo de archivo o clip")
     if r['grafismo'] < LIMITES['grafismo_min']:
         fallos.append(f"grafismo de datos {r['grafismo']*100:.0f} % (mínimo {LIMITES['grafismo_min']*100:.0f} %): las cifras habladas se pierden")
     if r['marca_min'] > LIMITES['marca_max_por_min']:
@@ -83,9 +108,10 @@ def revisa(job_dir, edl):
 
 def main():
     job, edl = sys.argv[1].rstrip('/'), sys.argv[2]
-    r, fallos, acc = revisa(job, edl)
-    print('REPARTO DE PANTALLA')
-    for k in ('archivo', 'ilustracion', 'movimiento', 'grafismo', 'tarjetas', 'citas'):
+    perfil = sys.argv[3] if len(sys.argv) > 3 else None
+    r, fallos, acc = revisa(job, edl, perfil)
+    print(f'REPARTO DE PANTALLA · perfil: {perfil or perfil_de(job)}')
+    for k in ('archivo', 'ilustracion', 'movimiento', 'metraje', 'grafismo', 'tarjetas', 'citas'):
         v = r.get(k, acc.get(k, 0) / 1)
         if k in r: print(f'  {k:12} {r[k]*100:5.1f} %')
     print(f"  rótulos de marca: {acc['marca']}")

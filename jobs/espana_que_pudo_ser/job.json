@@ -1,0 +1,2396 @@
+{
+ "id": "espana_que_pudo_ser",
+ "title": "¿Y si la República hubiera ganado la Guerra Civil? La España real vs. la que pudo ser",
+ "channel": "DocuVox",
+ "stage": "cast",
+ "align": true,
+ "align_model": "small",
+ "no_pad": true,
+ "reuse": {
+  "max": 1
+ },
+ "auto_sfx": {},
+ "sfx_max": 5,
+ "max_shot": 6.5,
+ "min_shot": 1.6,
+ "anchor_lead": 0.1,
+ "bando": {
+  "real": [
+   196,
+   150,
+   84
+  ],
+  "posible": [
+   88,
+   128,
+   176
+  ]
+ },
+ "glossary": [
+  {
+   "term": "pucherazo",
+   "on": "pucherazo",
+   "def": "fraude electoral: manipular el resultado de unas elecciones"
+  },
+  {
+   "term": "POUM",
+   "on": "POUM",
+   "def": "Partido Obrero de Unificación Marxista, comunista antiestalinista"
+  },
+  {
+   "term": "Consejo Nacional de Defensa",
+   "on": "Consejo Nacional de Defensa",
+   "def": "junta que se alzó contra el Gobierno de Negrín en marzo de 1939"
+  },
+  {
+   "term": "autarquía",
+   "on": "autarquía",
+   "def": "política de aislamiento y autosuficiencia económica"
+  }
+ ],
+ "theme": {
+  "base": "guerra_moderna",
+  "grade": "neutro"
+ },
+ "music": {
+  "tema": {
+   "mixkit": "https://assets.mixkit.co/music/22/22.mp3",
+   "title": "Piano Reflections",
+   "min_secs": 90
+  },
+  "tension": {
+   "mixkit": "https://assets.mixkit.co/music/79/79.mp3",
+   "title": "The Journey",
+   "min_secs": 60
+  }
+ },
+ "audio": {
+  "voice_db": -20,
+  "bed_db": {
+   "tema": -36,
+   "tension": -37
+  },
+  "inter_db": -22,
+  "pause_stretch": 0.45,
+  "pause_cap": 0.6,
+  "gap_n": 1.5,
+  "gap_q": 1.0
+ },
+ "tempo": 0.9,
+ "parts": 4,
+ "codec": "hevc",
+ "max_kbps": 750,
+ "audio_kbps": "112k",
+ "intro": [
+  "assets/intro/docuvox.mp4"
+ ],
+ "seed": 36,
+ "qpicks": {},
+ "picks": {},
+ "rev": 1,
+ "units": [
+  {
+   "k": "B",
+   "track": "tension"
+  },
+  {
+   "k": "N",
+   "text": "[serious] Primero de abril de mil novecientos treinta y nueve. Franco firma el último parte de la Guerra Civil española. La República ha perdido. [short pause] Pero imagina por un momento que no. Que aquella primavera la bandera tricolor sigue ondeando sobre Madrid.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Madrid 1939 Spanish Civil War end",
+     "src": "commons",
+     "at": "Primero de abril",
+     "lt": [
+      "Madrid",
+      "1 de abril de 1939",
+      "real"
+     ]
+    },
+    {
+     "photo": "Spanish Second Republic flag tricolor",
+     "src": "commons",
+     "at": "la bandera tricolor"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    0.0,
+    14.72
+   ],
+   "gen": "n0bOT6EypjvLJbQ4M2YU"
+  },
+  {
+   "k": "N",
+   "text": "[softly] ¿Habría sido una España mejor? ¿Peor? ¿O habría pasado algo que casi nadie cuenta: que la guerra no terminaba ahí?",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spanish Republic 1936 Madrid street crowd",
+     "src": "commons",
+     "at": "Habría sido"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    15.32,
+    8.16
+   ],
+   "gen": "ABq5LAJm9COnoWvvCbtt"
+  },
+  {
+   "k": "N",
+   "text": "[serious] Hoy vamos a comparar dos Españas. La que fue, con datos. Y la que pudo ser, con lo que los historiadores consideran plausible. Sin héroes de cartón y sin paraísos perdidos.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Dos Españas",
+      "left": {
+       "name": "La España real",
+       "color": [
+        196,
+        150,
+        84
+       ],
+       "lines": [
+        "lo que pasó",
+        "con datos verificados"
+       ]
+      },
+      "right": {
+       "name": "La España que pudo ser",
+       "color": [
+        88,
+        128,
+        176
+       ],
+       "lines": [
+        "lo que pudo pasar",
+        "según los historiadores"
+       ]
+      }
+     },
+     "at": "comparar dos Españas"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    24.08,
+    11.04
+   ],
+   "gen": "6KvmKAAxGV4pjTHOGBW2"
+  },
+  {
+   "k": "N",
+   "text": "Tres preguntas. ¿Cómo habría ganado la República? ¿Qué habría pasado con los vencidos? [pause] Y la última, la que casi nadie hace: ¿quién habría ganado la paz?",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spanish Civil War Ebro 1938 soldiers",
+     "src": "commons",
+     "at": "Cómo habría ganado"
+    },
+    {
+     "photo": "Spanish Civil War prisoners 1939",
+     "src": "commons",
+     "at": "los vencidos"
+    },
+    {
+     "photo": "Casado Madrid 1939",
+     "src": "commons",
+     "at": "quién habría ganado la paz"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    35.72,
+    11.6
+   ],
+   "gen": "HT8LCxyZFtUkWSZBYJOk"
+  },
+  {
+   "k": "T",
+   "secs": 5.5,
+   "sting": "tema",
+   "chapter": false,
+   "text": "[dramatically] ¿Y si la República hubiera ganado la Guerra Civil?",
+   "voice": "NAR",
+   "card": {
+    "type": "title",
+    "title": "¿Y si la República hubiera ganado la Guerra Civil?",
+    "sub": "La España real frente a la que pudo ser"
+   },
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    47.92,
+    2.96
+   ],
+   "gen": "9OxI6PIbsXKReGgQvcSh"
+  },
+  {
+   "k": "B",
+   "track": "tema"
+  },
+  {
+   "k": "T",
+   "secs": 4.0,
+   "sting": "tema",
+   "chapter": true,
+   "card": {
+    "type": "title",
+    "title": "Capítulo 1",
+    "sub": "Lo que se jugaba en 1939"
+   }
+  },
+  {
+   "k": "N",
+   "text": "Para entender el «y si», hay que saber desde dónde se juega la partida. Julio de mil novecientos treinta y seis: parte del Ejército se subleva contra el Gobierno de la Segunda República. El golpe fracasa en media España, y lo que debía ser un golpe de Estado se convierte en una guerra civil.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spanish Civil War July 1936 militia",
+     "src": "commons",
+     "at": "Julio de mil",
+     "lt": [
+      "La sublevación",
+      "julio de 1936",
+      "real"
+     ]
+    },
+    {
+     "photo": "Spanish Civil War map 1936 zones",
+     "src": "commons",
+     "at": "media España"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    51.48,
+    17.6
+   ],
+   "gen": "oicpyVcAaACZ2grdA2CS"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "Una guerra con dos bandos y muchas Españas dentro. En el lado republicano convivían republicanos liberales, socialistas, comunistas, anarquistas y nacionalistas catalanes y vascos. Querían cosas muy distintas, y a veces opuestas.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "CNT FAI militia Barcelona 1936",
+     "src": "commons",
+     "at": "anarquistas"
+    },
+    {
+     "photo": "Manuel Azana 1936",
+     "src": "commons",
+     "at": "republicanos liberales",
+     "lt": [
+      "Manuel Azaña",
+      "Presidente de la República",
+      "posible"
+     ]
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    69.68,
+    15.44
+   ],
+   "gen": "q5AKilxe4oRSBuFkuebw"
+  },
+  {
+   "k": "N",
+   "text": "Fíjate en la lista. No era un frente único. Era una coalición de fuerzas con proyectos incompatibles entre sí, unidas por un enemigo común.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "card": {
+      "type": "recap",
+      "title": "Dentro del bando republicano",
+      "items": [
+       "Republicanos liberales",
+       "Socialistas",
+       "Comunistas",
+       "Anarquistas",
+       "Nacionalistas catalanes y vascos"
+      ]
+     }
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    85.72,
+    8.72
+   ],
+   "gen": "N6KBgb8Tp1PeRs3mkeHI"
+  },
+  {
+   "k": "N",
+   "text": "En mayo de mil novecientos treinta y siete, el socialista Juan Negrín se convirtió en jefe del Gobierno. Era un médico y fisiólogo formado en Alemania, y tenía una idea fija: resistir. No porque la guerra se pudiera ganar en el frente, sino por lo que podía pasar fuera de España.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Juan Negrin 1938",
+     "src": "commons",
+     "at": "Juan Negrín",
+     "lt": [
+      "Juan Negrín",
+      "Jefe del Gobierno · 1937-1939",
+      "posible"
+     ]
+    },
+    {
+     "photo": "Spanish Civil War Valencia government 1937",
+     "src": "commons",
+     "at": "resistir"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    95.04,
+    16.88
+   ],
+   "gen": "aWBvAnPRL5zTOuLbkrnz"
+  },
+  {
+   "k": "N",
+   "text": "[serious] Negrín pensaba que la guerra de España acabaría fundiéndose con la guerra de Europa. Si Hitler y Mussolini chocaban con Francia y Gran Bretaña, las democracias tendrían que ayudar a la República. Resistir era ganar tiempo hasta ese momento.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Hitler Mussolini 1937",
+     "src": "commons",
+     "at": "Hitler y Mussolini"
+    },
+    {
+     "photo": "Chamberlain Munich 1938",
+     "src": "commons",
+     "at": "Francia y Gran Bretaña"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    112.52,
+    14.32
+   ],
+   "gen": "QXpKpCF2W4hIGGXoMkHN"
+  },
+  {
+   "k": "N",
+   "text": "El treinta de abril de mil novecientos treinta y ocho, su Consejo de Ministros aprobó un programa de trece puntos. Era su carta de presentación al mundo.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spanish Civil War Barcelona 1938",
+     "src": "commons",
+     "at": "treinta de abril",
+     "lt": [
+      "Barcelona",
+      "30 de abril de 1938",
+      "posible"
+     ]
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Los Trece Puntos de Negrín (30-4-1938)",
+      "items": [
+       "Independencia de España",
+       "Salida de las tropas extranjeras",
+       "República democrática",
+       "Plebiscito sobre el futuro del Estado",
+       "Libertad de conciencia",
+       "Protección de la propiedad legítima",
+       "Amnistía para quien quiera reconstruir el país"
+      ]
+     },
+     "at": "trece puntos"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    127.44,
+    8.48
+   ],
+   "gen": "DMxvneHZwmjtIGQKhegT"
+  },
+  {
+   "k": "R",
+   "text": "Plebiscito para que el pueblo decida la estructura jurídica y social de la República. Libertad de conciencia. Garantía de la propiedad legítima. Y una amplia amnistía para todos los españoles que quieran colaborar en la reconstrucción de España.",
+   "voice": "DOC",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Una amplia amnistía para quienes quieran contribuir a reconstruir el país.",
+      "attrib": "Trece Puntos del Gobierno de la República, 30 de abril de 1938"
+     },
+     "at": "Plebiscito"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    136.52,
+    14.32
+   ],
+   "gen": "3uyaz70Gi3CqxFl1hRC3"
+  },
+  {
+   "k": "N",
+   "text": "[serious] ¿Era sincero? ¿Era un escaparate para ganar apoyos extranjeros? Los historiadores no se ponen de acuerdo. Los defensores de Negrín lo ven como un programa de reconciliación. Sus críticos, como el socialista Indalecio Prieto, que había salido de su Gobierno aquella misma primavera, discrepaban de la política de resistir.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Indalecio Prieto 1936",
+     "src": "commons",
+     "at": "Indalecio Prieto",
+     "lt": [
+      "Indalecio Prieto",
+      "Socialista · ministro hasta abril de 1938",
+      "real"
+     ]
+    },
+    {
+     "photo": "Negrin Azana Barcelona 1938",
+     "src": "commons",
+     "at": "Los historiadores"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    151.44,
+    18.08
+   ],
+   "gen": "BKOwy4tUehD9eTKiJ9go"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "[softly] Y aquí está el primer punto del marcador. La apuesta de Negrín tiene lógica estratégica. Pero depende de algo que no controla: que Europa estalle a tiempo. [short pause] ¿Estalló?",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Europe 1939 map outbreak war",
+     "src": "commons",
+     "at": "Europa estalle"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    170.12,
+    11.36
+   ],
+   "gen": "SGHsMmBqN0MIosFoDxn9"
+  },
+  {
+   "k": "N",
+   "text": "Estalló. El primero de septiembre de mil novecientos treinta y nueve, Alemania invadió Polonia. Cinco meses después de que la República cayera. Cinco meses.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Germany invasion of Poland 1939",
+     "src": "commons",
+     "at": "primero de septiembre",
+     "lt": [
+      "Polonia",
+      "1 de septiembre de 1939",
+      "real"
+     ]
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 5,
+      "label": "meses entre el final de la guerra y la guerra mundial"
+     },
+     "at": "Cinco meses"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    182.08,
+    9.92
+   ],
+   "gen": "AgxOljj2vGveVc7rGwXH"
+  },
+  {
+   "k": "M",
+   "track": "tension",
+   "secs": 6
+  },
+  {
+   "k": "T",
+   "secs": 4.0,
+   "sting": "tema",
+   "chapter": true,
+   "card": {
+    "type": "title",
+    "title": "Capítulo 2",
+    "sub": "Cómo se gana una guerra que se iba perdiendo"
+   }
+  },
+  {
+   "k": "N",
+   "text": "[serious] Para que la República ganara, o al menos no perdiera, tenían que alinearse varias cosas a la vez. Y ninguna dependía solo de ella.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spanish Civil War Teruel 1937 winter",
+     "src": "commons",
+     "at": "tenían que alinearse"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    192.6,
+    8.08
+   ],
+   "gen": "KwN4enxAOm3P9Dv0zAQA"
+  },
+  {
+   "k": "N",
+   "text": "Primera: que la guerra europea empezara antes. Segunda: que Francia y Gran Bretaña dejaran de aplicar la política de no intervención, que impedía vender armas a la República mientras Alemania e Italia seguían ayudando a Franco. Tercera: que el Ejército republicano aguantara hasta entonces.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Non-Intervention Committee London 1936",
+     "src": "commons",
+     "at": "no intervención",
+     "lt": [
+      "Comité de No Intervención",
+      "Londres · 1936",
+      "posible"
+     ]
+    },
+    {
+     "photo": "Condor Legion Spain 1937",
+     "src": "commons",
+     "at": "Alemania e Italia"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    201.28,
+    18.72
+   ],
+   "gen": "KYIcHlFbCB0v8eHnF3X2"
+  },
+  {
+   "k": "N",
+   "text": "En el verano de mil novecientos treinta y ocho parecía que podía pasar. El veinticinco de julio, el Ejército Popular de la República cruzó el río Ebro. Era la mayor ofensiva republicana de la guerra.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Ebro river 1938 Spanish Civil War crossing",
+     "src": "commons",
+     "at": "veinticinco de julio",
+     "lt": [
+      "Batalla del Ebro",
+      "25 de julio de 1938",
+      "real"
+     ]
+    },
+    {
+     "card": {
+      "type": "map",
+      "title": "La batalla del Ebro · julio-noviembre de 1938",
+      "bbox": [
+       -3,
+       39,
+       3,
+       43
+      ],
+      "points": [
+       {
+        "name": "Ebro",
+        "lon": 0.6,
+        "lat": 41.1,
+        "at": 0.3,
+        "pulse": 1,
+        "big": 1
+       }
+      ]
+     },
+     "at": "río Ebro"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    220.6,
+    11.44
+   ],
+   "gen": "ttLEhanXjMEemqRlQLwv"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "[serious] Durante cuatro meses, la República resistió allí. Si en ese tiempo hubiera estallado una crisis europea, la historia habría podido ser otra. Y en septiembre, de hecho, estuvo a punto. Alemania exigía los Sudetes a Checoslovaquia y Europa contuvo la respiración.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Sudetenland crisis 1938 Hitler",
+     "src": "commons",
+     "at": "Sudetes"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    232.64,
+    16.96
+   ],
+   "gen": "6ccgCwiFJesnKAxlBvVi"
+  },
+  {
+   "k": "N",
+   "text": "Pero se firmó el Acuerdo de Múnich. Francia y Gran Bretaña cedieron. Y la apuesta de Negrín, justo cuando parecía a punto de ganarse, se hundió. [pause] La República se quedó sola.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Munich Agreement 1938 Daladier Chamberlain",
+     "src": "commons",
+     "at": "Acuerdo de Múnich",
+     "lt": [
+      "Acuerdo de Múnich",
+      "30 de septiembre de 1938",
+      "real"
+     ]
+    },
+    {
+     "photo": "Spanish republican soldiers 1938 retreat",
+     "src": "commons",
+     "at": "se quedó sola"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    250.2,
+    11.84
+   ],
+   "gen": "rFWqeEzBOPmXjJGsDLAU"
+  },
+  {
+   "k": "N",
+   "text": "El quince de noviembre de mil novecientos treinta y ocho terminó la batalla del Ebro. Había sido la más larga y una de las más duras de la guerra. Y el ejército republicano salió de ella agotado.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Ebro 1938 battlefield",
+     "src": "commons",
+     "at": "quince de noviembre"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    262.64,
+    11.2
+   ],
+   "gen": "ib55xsdds6NLc0Jnm5oC"
+  },
+  {
+   "k": "N",
+   "text": "En octubre de aquel año, la República había retirado de sus filas a las Brigadas Internacionales, los voluntarios extranjeros que luchaban a su lado. Era un gesto para demostrar que cumplía las reglas de la no intervención. El bando de Franco, en cambio, no licenció de verdad a sus tropas extranjeras.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "International Brigades farewell parade Barcelona 1938",
+     "src": "commons",
+     "at": "Brigadas Internacionales",
+     "lt": [
+      "Las Brigadas Internacionales",
+      "octubre de 1938",
+      "real"
+     ]
+    },
+    {
+     "photo": "Italian Corpo Truppe Volontarie Spain 1937",
+     "src": "commons",
+     "at": "tropas extranjeras"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    274.44,
+    16.88
+   ],
+   "gen": "iki44c5s7HJhfW80WCod"
+  },
+  {
+   "k": "N",
+   "text": "A finales de diciembre de mil novecientos treinta y ocho, el representante británico en Barcelona, el señor Stevenson, escribía a Londres que al Gobierno español le resultaría difícil resistir a las presiones para hacer la paz, siempre que Franco ofreciera condiciones razonables. [short pause] Condiciones razonables.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Barcelona December 1938 British diplomat",
+     "src": "commons",
+     "at": "representante británico",
+     "lt": [
+      "Barcelona",
+      "diciembre de 1938",
+      "real"
+     ]
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    291.92,
+    18.88
+   ],
+   "gen": "TPrkC9hqg5AMHc83CtW6"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "Esas dos palabras importan. Porque si Franco hubiera ofrecido condiciones razonables, la guerra habría terminado por negociación y no por rendición. Pero esa oferta no llegó. Franco exigía la rendición sin condiciones, y eso reforzó la idea de Negrín de que solo cabía resistir.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Franco Burgos 1938 headquarters",
+     "src": "commons",
+     "at": "Franco exigía"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    311.4,
+    17.04
+   ],
+   "gen": "K0alhbMQKXsFr6rv26DM"
+  },
+  {
+   "k": "N",
+   "text": "[serious] Los críticos de Negrín replicaban con una pregunta incómoda: ¿y si Europa no estallaba nunca? Resistir significaba más bombardeos, más hambre y más muertos, sin ninguna garantía de que el mundo acudiera en su ayuda. Esa pregunta es seria. Y tiene una respuesta que solo se conoció después.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Barcelona bombing 1938 civilians",
+     "src": "commons",
+     "at": "más bombardeos"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    329.04,
+    19.2
+   ],
+   "gen": "1mkqHf1MIQsS2Tf2zXII"
+  },
+  {
+   "k": "N",
+   "text": "[serious] No es la primera vez que alguien se imagina otra España. En mil novecientos setenta y seis, un año después de la muerte de Franco, se publicaron dos libros que imaginaban una victoria republicana: «El desfile de la Victoria», de Fernando Díaz-Plaja, y «En el día de hoy», de Jesús Torbado.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spain 1976 books publishing transition",
+     "src": "commons",
+     "at": "mil novecientos setenta y seis",
+     "lt": [
+      "Dos novelas",
+      "1976",
+      "real"
+     ]
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    348.84,
+    17.04
+   ],
+   "gen": "HCc3RkTFKO9E0IfqRuPH"
+  },
+  {
+   "k": "N",
+   "text": "[softly] En dos mil cuatro, varios historiadores españoles publicaron un libro de historia virtual con esta clase de preguntas. Según una reseña académica, la hipótesis de una victoria republicana apunta a una probable política de compromiso. Y advierte de que su éxito no estaba garantizado.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Una probable política de compromiso cuyo éxito no estaba garantizado.",
+      "attrib": "Reseña de «Historia virtual de España (1870-2004)», Taurus, 2004"
+     },
+     "at": "historia virtual"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    366.48,
+    16.96
+   ],
+   "gen": "jwG07F30ZpgOZ9VCyJeN"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "Esa palabra, «compromiso», es la clave de todo lo que viene. Porque una cosa es ganar la guerra. Y otra, muy distinta, es ponerse de acuerdo después entre los que la ganaron.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spanish Civil War Republican leaders 1938 council",
+     "src": "commons",
+     "at": "ponerse de acuerdo"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    384.04,
+    11.04
+   ],
+   "gen": "QZX3Fy0jUDnufdHr3SRU"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 6
+  },
+  {
+   "k": "T",
+   "secs": 4.0,
+   "sting": "tema",
+   "chapter": true,
+   "card": {
+    "type": "title",
+    "title": "Capítulo 3",
+    "sub": "La guerra de los vencedores"
+   }
+  },
+  {
+   "k": "N",
+   "text": "Hay un episodio que sirve de aviso. No lo escribe nadie en un libro de historia virtual: ocurrió de verdad. Mayo de mil novecientos treinta y siete, Barcelona. En plena guerra, dentro del bando republicano, las fuerzas del Gobierno se enfrentan a anarquistas y marxistas del POUM durante varios días.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Barcelona May 1937 barricades",
+     "src": "commons",
+     "at": "Mayo de mil",
+     "lt": [
+      "Barcelona",
+      "mayo de 1937",
+      "real"
+     ]
+    },
+    {
+     "photo": "POUM CNT Barcelona 1937",
+     "src": "commons",
+     "at": "anarquistas"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    395.68,
+    18.16
+   ],
+   "gen": "pdkAbmfb1Yu4l4WvEmYv"
+  },
+  {
+   "k": "N",
+   "text": "[serious] Esos enfrentamientos no los provocó Franco. Los provocó la pregunta de qué había que hacer primero: ¿ganar la guerra o hacer la revolución? [short pause] Y esa pregunta seguía sin respuesta en el último día de la guerra.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spanish revolution Barcelona 1936 collectivization",
+     "src": "commons",
+     "at": "hacer la revolución"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    414.44,
+    12.96
+   ],
+   "gen": "xMkHnnZ66wLhHfH3OKfy"
+  },
+  {
+   "k": "N",
+   "text": "Antes del Ebro, la República ya había sufrido un golpe duro. En abril de mil novecientos treinta y ocho, las tropas de Franco llegaron al Mediterráneo y partieron en dos el territorio republicano. Cataluña quedó aislada de Valencia y de Madrid.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "card": {
+      "type": "map",
+      "title": "El territorio republicano partido en dos · abril de 1938",
+      "bbox": [
+       -3,
+       37,
+       3.5,
+       42.5
+      ],
+      "points": [
+       {
+        "name": "Barcelona",
+        "lon": 2.17,
+        "lat": 41.39,
+        "at": 0.2,
+        "pulse": 1,
+        "big": 1
+       },
+       {
+        "name": "Valencia",
+        "lon": -0.38,
+        "lat": 39.47,
+        "at": 0.4
+       },
+       {
+        "name": "Madrid",
+        "lon": -3.7,
+        "lat": 40.42,
+        "at": 0.6
+       }
+      ]
+     },
+     "at": "partieron en dos"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    428.0,
+    13.84
+   ],
+   "gen": "5aV7htMOQCBPM2bFGxix"
+  },
+  {
+   "k": "N",
+   "text": "Fíjate en el calendario. Febrero de mil novecientos treinta y nueve: Cataluña ha caído. Una parte del Ejército republicano está convencida de que la guerra está perdida. Y el coronel Segismundo Casado, jefe del Ejército del Centro, decide actuar por su cuenta.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Fall of Barcelona January 1939",
+     "src": "commons",
+     "at": "Cataluña ha caído",
+     "lt": [
+      "Barcelona",
+      "enero de 1939",
+      "real"
+     ]
+    },
+    {
+     "photo": "Segismundo Casado",
+     "src": "commons",
+     "at": "Segismundo Casado",
+     "lt": [
+      "Segismundo Casado",
+      "Coronel · Ejército del Centro",
+      "real"
+     ]
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    442.44,
+    15.2
+   ],
+   "gen": "ukipxcJiC9Mrj5kz0oOU"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "[dramatically] En la noche del cinco de marzo de mil novecientos treinta y nueve, Casado se sublevó contra el Gobierno de Negrín. Contaba con el apoyo del Ejército y de los partidos y sindicatos republicanos. Menos los comunistas.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Madrid March 1939 Casado coup",
+     "src": "commons",
+     "at": "cinco de marzo",
+     "lt": [
+      "El golpe de Casado",
+      "5 de marzo de 1939",
+      "real"
+     ]
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Marzo de 1939",
+      "events": [
+       [
+        "5-6 mar",
+        "Golpe de Casado"
+       ],
+       [
+        "7 mar",
+        "Negrín sale de España"
+       ],
+       [
+        "8-12 mar",
+        "Combates en Madrid"
+       ],
+       [
+        "26 mar",
+        "Ofensiva final"
+       ],
+       [
+        "1 abr",
+        "Fin de la guerra"
+       ]
+      ]
+     },
+     "at": "cinco de marzo"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    458.24,
+    12.4
+   ],
+   "gen": "MWjVnV53H6nNXY4jt9cv"
+  },
+  {
+   "k": "N",
+   "text": "El Consejo Nacional de Defensa, con el socialista Julián Besteiro entre sus figuras, anunció que tomaba el poder. Negrín y varios ministros, junto a los principales dirigentes comunistas, volaron desde un aeródromo de Monóvar, en Alicante.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Julian Besteiro",
+     "src": "commons",
+     "at": "Julián Besteiro",
+     "lt": [
+      "Julián Besteiro",
+      "Consejo Nacional de Defensa",
+      "real"
+     ]
+    },
+    {
+     "photo": "Monovar airfield 1939 Negrin leaves Spain",
+     "src": "commons",
+     "at": "Monóvar"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    471.24,
+    13.92
+   ],
+   "gen": "V33mJQp9Vv5o8Xvj4NWe"
+  },
+  {
+   "k": "N",
+   "text": "Durante varios días, soldados que habían defendido juntos Madrid se dispararon entre sí. Comunistas contra anarquistas, socialistas y republicanos, en las calles de la capital. Una guerra civil dentro de la guerra civil.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Madrid 1939 fighting Casado communists",
+     "src": "commons",
+     "at": "dispararon entre sí"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    485.76,
+    14.0
+   ],
+   "gen": "Xz1GdoVMw7ndCtYbwYKy"
+  },
+  {
+   "k": "N",
+   "text": "Los partidarios de Casado sostenían que la guerra estaba perdida y que cada semana más solo significaba más muertos. Los partidarios de Negrín sostenían que cada semana ganada acercaba la guerra europea, y que Franco no iba a ser generoso. [short pause] Los dos bandos republicanos tenían argumentos. Y la historia ha dado la razón, en parte, a cada uno.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spanish Civil War Madrid trench 1939",
+     "src": "commons",
+     "at": "Los partidarios de Casado"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    500.36,
+    22.64
+   ],
+   "gen": "4NxGaH7Yz5SH06mr53wQ"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "[serious] Casado creía que Franco sería generoso. Pensaba que los militares de los dos bandos podían abrazarse y poner fin a la guerra con una paz honrosa. El veintitrés de marzo, sus enviados se reunieron con los de Franco. Y la respuesta fue la rendición sin condiciones.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Burgos Franco 1939 headquarters",
+     "src": "commons",
+     "at": "veintitrés de marzo",
+     "lt": [
+      "Los últimos días",
+      "marzo de 1939",
+      "real"
+     ]
+    },
+    {
+     "photo": "Spanish Civil War surrender Alicante port 1939",
+     "src": "commons",
+     "at": "rendición"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    523.6,
+    15.36
+   ],
+   "gen": "iBpWUJaQVKchRt28eETK"
+  },
+  {
+   "k": "N",
+   "text": "[softly] Este es el dato que cambia el «y si». Cuando la República tuvo que decidir si resistir o negociar, no hubo consenso. Se dividió y se disparó a sí misma. ¿Habría sido distinta una República vencedora, con el enemigo común ya derrotado? [pause] Es la gran incógnita.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spanish Republican exiles 1939 Pyrenees",
+     "src": "commons",
+     "at": "enemigo común"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    539.56,
+    18.24
+   ],
+   "gen": "mQ8DWqezyVOjgylWZqcs"
+  },
+  {
+   "k": "N",
+   "text": "Ahora piensa en esto como piensan los historiadores. Si el enemigo común era Franco, y desaparece, ¿qué mantiene unidos a un liberal, a un anarquista y a un comunista? La victoria suele ser el momento en que las alianzas de guerra dejan de tener sentido. Y eso pasó muchas veces en el siglo veinte.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spanish Republic coalition Popular Front 1936 rally",
+     "src": "commons",
+     "at": "enemigo común"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    558.4,
+    18.56
+   ],
+   "gen": "u070yJc2Am92dsG4SP2X"
+  },
+  {
+   "k": "N",
+   "text": "Y aquí aparece el segundo punto del marcador. No es una opinión, es un hecho medible: en marzo de mil novecientos treinta y nueve, la unidad de la República ya se había roto. Un contrafactual honesto tiene que contar con eso.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Primer marcador",
+      "left": {
+       "name": "La España real",
+       "color": [
+        196,
+        150,
+        84
+       ],
+       "lines": [
+        "La República se divide",
+        "y negocia con Franco"
+       ]
+      },
+      "right": {
+       "name": "La España que pudo ser",
+       "color": [
+        88,
+        128,
+        176
+       ],
+       "lines": [
+        "¿Unidad tras la victoria?",
+        "No hay datos que lo prueben"
+       ]
+      }
+     },
+     "at": "segundo punto"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    577.56,
+    13.28
+   ],
+   "gen": "PNc5HaKsibxYTuZGJRPA"
+  },
+  {
+   "k": "M",
+   "track": "tension",
+   "secs": 6
+  },
+  {
+   "k": "T",
+   "secs": 4.0,
+   "sting": "tema",
+   "chapter": true,
+   "card": {
+    "type": "title",
+    "title": "Capítulo 4",
+    "sub": "Qué pasa con los vencidos"
+   }
+  },
+  {
+   "k": "N",
+   "text": "[serious] Ahora, la pregunta más delicada. En una guerra civil, quien gana decide qué pasa con quien pierde. Y eso, en España, sí se puede medir. Con una advertencia: las cifras siguen en revisión.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spanish Civil War prisoners 1939 camp",
+     "src": "commons",
+     "at": "quien gana"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    591.44,
+    12.72
+   ],
+   "gen": "5r0lz2Be0ndqqV2RwHzB"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "Según los investigadores más recientes, la represión durante la guerra causó unas ciento cincuenta mil víctimas mortales. Unas cien mil en la zona controlada por los sublevados, y algo menos de cincuenta mil en la zona republicana. [short pause] Son cifras aproximadas, y seguirán cambiando.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 150000,
+      "label": "víctimas de la represión durante la guerra (cifra aproximada)"
+     },
+     "at": "ciento cincuenta mil"
+    },
+    {
+     "card": {
+      "type": "versus",
+      "title": "La represión en la retaguardia",
+      "left": {
+       "name": "Zona sublevada",
+       "color": [
+        196,
+        150,
+        84
+       ],
+       "lines": [
+        "≈ 100.000 víctimas",
+        "cifra aproximada"
+       ]
+      },
+      "right": {
+       "name": "Zona republicana",
+       "color": [
+        88,
+        128,
+        176
+       ],
+       "lines": [
+        "< 50.000 víctimas",
+        "cifra aproximada"
+       ]
+      }
+     },
+     "at": "Unas cien mil"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    604.76,
+    16.64
+   ],
+   "gen": "za70jSFyBWpcjk6SGzEC"
+  },
+  {
+   "k": "N",
+   "text": "Contar víctimas es difícil. En la zona republicana, la mayoría de los muertos quedaron inscritos en el Registro Civil, y eso facilitó su recuento: el historiador José Luis Ledesma, uno de los mayores especialistas, cifra el total en unas cuarenta y nueve mil. En la zona sublevada, muchas víctimas no quedaron registradas, o se inscribieron décadas después.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spain civil registry book 1939",
+     "src": "commons",
+     "at": "Registro Civil"
+    },
+    {
+     "photo": "Spain mass grave exhumation",
+     "src": "commons",
+     "at": "décadas después",
+     "lt": [
+      "Fosas",
+      "hoy",
+      "real"
+     ]
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    622.0,
+    21.28
+   ],
+   "gen": "yg37yfRXWf6PrdLTmDXp"
+  },
+  {
+   "k": "N",
+   "text": "El historiador Paul Preston distingue entre dos tipos de violencia. La de los sublevados fue organizada desde arriba. La republicana, sobre todo en los primeros meses, fue más espontánea. Otros historiadores matizan o discrepan, y el debate sigue abierto.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spanish Civil War 1936 rearguard",
+     "src": "commons",
+     "at": "sobre todo en los primeros meses"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    643.88,
+    16.0
+   ],
+   "gen": "5KU73iqbLIQAmcijoqPh"
+  },
+  {
+   "k": "N",
+   "text": "Y después de la guerra, la violencia no paró. Los investigadores calculan unas cincuenta mil ejecuciones más una vez terminada la guerra, además de cárceles, campos de trabajo y exilio. Esto no es contrafactual. Esto pasó.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spanish prisoners 1939 Franco prison",
+     "src": "commons",
+     "at": "después de la guerra",
+     "lt": [
+      "Posguerra",
+      "1939-1945",
+      "real"
+     ]
+    },
+    {
+     "photo": "Spanish republican refugees France 1939",
+     "src": "commons",
+     "at": "exilio",
+     "lt": [
+      "El exilio",
+      "febrero de 1939",
+      "real"
+     ]
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 50000,
+      "label": "ejecuciones tras la guerra (cifra aproximada)"
+     },
+     "at": "cincuenta mil ejecuciones"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    660.48,
+    13.6
+   ],
+   "gen": "uvezsMA75RTyrBujBwiD"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "[serious] ¿Y si hubiera ganado la República? Aquí no hay datos, porque no pasó. Hay una promesa: los Trece Puntos hablaban de una amplia amnistía para quien quisiera reconstruir el país. Pero entre una promesa escrita en plena guerra y lo que realmente se hace tras ganarla, hay un largo trecho.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spanish republican government 1938 meeting",
+     "src": "commons",
+     "at": "una promesa"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Una amplia amnistía para quienes quieran contribuir a reconstruir el país.",
+      "attrib": "Trece Puntos, 30 de abril de 1938"
+     },
+     "at": "una amplia amnistía"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    674.68,
+    17.12
+   ],
+   "gen": "1yI3WULcjEGf7BOuwtJa"
+  },
+  {
+   "k": "N",
+   "text": "La propia guerra enseña por qué hay que desconfiar de las promesas. En el verano del treinta y seis, en la zona republicana hubo miles de ejecuciones extrajudiciales, que el Gobierno no controlaba del todo. Después se fue imponiendo un cierto orden, pero la violencia ya se había cobrado muchas vidas.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spanish Civil War Republican tribunals 1937",
+     "src": "commons",
+     "at": "ejecuciones extrajudiciales"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    692.4,
+    17.04
+   ],
+   "gen": "xQcFTM2eDYhSjRbGkAsz"
+  },
+  {
+   "k": "N",
+   "text": "En agosto de mil novecientos treinta y seis, la República creó los tribunales populares, para sustituir los asesinatos incontrolados por juicios. Fue un intento de recuperar el control de la justicia. Con muchos defectos, pero un intento.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spanish Popular Tribunal 1936 court",
+     "src": "commons",
+     "at": "tribunales populares"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    710.04,
+    14.16
+   ],
+   "gen": "14Uln6EnH8ap4FURW2T6"
+  },
+  {
+   "k": "N",
+   "text": "[softly] Por eso nadie puede afirmar con rigor qué habría pasado con los vencidos. Dependía de quién mandara tras la victoria, y de si se imponía la legalidad republicana o la venganza. No lo sabemos. Y es mejor decirlo que inventarlo.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spanish Cortes 1938 Barcelona session",
+     "src": "commons",
+     "at": "Estado de derecho"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    724.8,
+    14.16
+   ],
+   "gen": "utlXJwzynTkVbt8UYARy"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "Segundo punto del marcador, esta vez con datos: la España real tuvo una posguerra de represión y miedo medida en decenas de miles de víctimas. La España que pudo ser, no podemos medirla. [short pause] Y esa es la diferencia entre un dato y una hipótesis.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Marcador · Capítulo 4",
+      "left": {
+       "name": "La España real",
+       "color": [
+        196,
+        150,
+        84
+       ],
+       "lines": [
+        "≈ 50.000 ejecuciones",
+        "después de la guerra"
+       ]
+      },
+      "right": {
+       "name": "La España que pudo ser",
+       "color": [
+        88,
+        128,
+        176
+       ],
+       "lines": [
+        "Sin datos",
+        "solo hipótesis"
+       ]
+      }
+     },
+     "at": "Segundo punto"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    739.56,
+    15.52
+   ],
+   "gen": "S9SiC23Th2fGKGNSU4gC"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 6
+  },
+  {
+   "k": "T",
+   "secs": 4.0,
+   "sting": "tema",
+   "chapter": true,
+   "card": {
+    "type": "title",
+    "title": "Capítulo 5",
+    "sub": "Lo que pasó en otros países"
+   }
+  },
+  {
+   "k": "N",
+   "text": "Los historiadores llaman a esto método comparado. Si no puedes repetir el experimento, miras otros experimentos. Y en los casos que vamos a ver aparece un patrón poco romántico: la guerra la decide quien tiene el ejército, pero la paz la decide quien controla el Estado y cuenta con apoyo exterior.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Europe civil wars twentieth century map",
+     "src": "commons",
+     "at": "método comparado"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    755.68,
+    18.96
+   ],
+   "gen": "WnoXfIzs6uQFpLXVASVj"
+  },
+  {
+   "k": "N",
+   "text": "[serious] Cuando no hay datos de un país, los historiadores miran a otros. No para copiar, sino para ver qué suele pasar. Primer caso: Checoslovaquia. Un país que, curiosamente, ayudó a la República española durante la guerra.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Prague 1948 Czechoslovakia",
+     "src": "commons",
+     "at": "Checoslovaquia",
+     "lt": [
+      "Checoslovaquia",
+      "Praga",
+      "real"
+     ]
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    775.24,
+    13.92
+   ],
+   "gen": "i5g7FzwTq9M5SrNEOqNf"
+  },
+  {
+   "k": "N",
+   "text": "En mil novecientos cuarenta y seis, Checoslovaquia celebró elecciones libres. El Partido Comunista sacó el treinta y ocho por ciento de los votos, el mejor resultado de un partido comunista en unas elecciones libres de Europa. El presidente, Edvard Beneš, formó un gobierno de coalición con el líder comunista, Klement Gottwald, como primer ministro.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Klement Gottwald 1946",
+     "src": "commons",
+     "at": "Klement Gottwald",
+     "lt": [
+      "Klement Gottwald",
+      "Primer ministro · 1946-1948",
+      "real"
+     ]
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 38,
+      "prefix": "",
+      "label": "% de los votos para el Partido Comunista en 1946"
+     },
+     "at": "treinta y ocho por ciento"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    789.76,
+    20.48
+   ],
+   "gen": "zJN24YoWh63aODGnRia0"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "[dramatically] Pero en febrero de mil novecientos cuarenta y ocho, tras meses de tensión, los comunistas dieron un golpe de Estado, con el respaldo directo de la Unión Soviética. En cuatro días, entre el veintiuno y el veinticinco de febrero, un país con tradición democrática dejó de serlo. Beneš, temiendo una guerra civil y la intervención soviética, capituló.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Prague coup 1948 Gottwald Beneš",
+     "src": "commons",
+     "at": "febrero de mil",
+     "lt": [
+      "El golpe de Praga",
+      "21-25 de febrero de 1948",
+      "real"
+     ]
+    },
+    {
+     "photo": "Edvard Benes",
+     "src": "commons",
+     "at": "Beneš",
+     "lt": [
+      "Edvard Beneš",
+      "Presidente de Checoslovaquia",
+      "real"
+     ]
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    810.84,
+    20.96
+   ],
+   "gen": "APTEUCQ6LcGmRvxdG8VW"
+  },
+  {
+   "k": "N",
+   "text": "Hubo un detalle más. En el verano de mil novecientos cuarenta y siete, el Gobierno checoslovaco había aceptado la invitación para participar en el Plan Marshall, la ayuda económica estadounidense para reconstruir Europa. Moscú le exigió que rechazara la oferta.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Marshall Plan 1947 Europe poster",
+     "src": "commons",
+     "at": "Plan Marshall",
+     "lt": [
+      "El Plan Marshall",
+      "julio de 1947",
+      "real"
+     ]
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    832.4,
+    15.04
+   ],
+   "gen": "s6UU9OouyFIgBERyEqBt"
+  },
+  {
+   "k": "N",
+   "text": "[serious] Stalin convocó en Moscú al presidente Gottwald y al ministro de Exteriores, Jan Masaryk, y les dio unas horas para rechazar la oferta. Masaryk dijo a su regreso que había ido a Moscú como ministro de un Estado libre y volvía como un esclavo de Stalin.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Jan Masaryk",
+     "src": "commons",
+     "at": "Jan Masaryk",
+     "lt": [
+      "Jan Masaryk",
+      "Ministro de Exteriores de Checoslovaquia",
+      "real"
+     ]
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    848.04,
+    14.96
+   ],
+   "gen": "SzoaSPwxLUCmCWfNcl0S"
+  },
+  {
+   "k": "N",
+   "text": "Fíjate en lo que no pasó. No hubo una batalla decisiva. Ganó quien tenía el control del Estado y el respaldo de una gran potencia. La democracia checoslovaca no cayó en el frente: cayó en los despachos.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Prague 1948 demonstration",
+     "src": "commons",
+     "at": "despachos"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    863.6,
+    13.44
+   ],
+   "gen": "mf1dmK3aTya0o4ZcRqSn"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "Segundo caso: Grecia. Entre mil novecientos cuarenta y seis y cuarenta y nueve, otra guerra civil enfrentó a los comunistas con el Gobierno. Aquí ganó el Gobierno, con ayuda exterior de Occidente. Y de nuevo, el resultado lo marcó un contexto internacional: el comienzo de la Guerra Fría.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Greek Civil War 1947",
+     "src": "commons",
+     "at": "Grecia",
+     "lt": [
+      "Grecia",
+      "1946-1949",
+      "real"
+     ]
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    877.64,
+    16.72
+   ],
+   "gen": "FNr6ai1yB6zYwmcZr5YX"
+  },
+  {
+   "k": "N",
+   "text": "[serious] ¿Qué enseñan estos casos? Que ganar una guerra no es lo mismo que ganar el poder. Y que, tras las guerras, el reparto de fuerzas internacionales pesa tanto como el reparto de fuerzas interiores. Una España republicana vencedora en mil novecientos treinta y nueve habría tenido que sobrevivir a una guerra mundial y entrar después en la Guerra Fría.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Europe 1945 Yalta map",
+     "src": "commons",
+     "at": "guerra mundial"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    894.96,
+    20.64
+   ],
+   "gen": "VLYn5t503xWQAouHTCDz"
+  },
+  {
+   "k": "N",
+   "text": "¿Habría acabado como Checoslovaquia? ¿Como una democracia liberal? ¿Como algo distinto? [short pause] Sin datos, nadie puede responder con rigor. Pero hay algo que sí consta: la cuestión de quién iba a mandar después de ganar no estaba resuelta, como demuestra el golpe de Casado.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spanish Republic exile Mexico 1939",
+     "src": "commons",
+     "at": "quién iba a mandar"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    916.2,
+    16.72
+   ],
+   "gen": "0F0REJNg9g5cnYYIq2WG"
+  },
+  {
+   "k": "N",
+   "text": "Tercer punto del marcador. En la España real, el poder lo tuvo uno solo, el vencedor. En la España posible, el poder lo habrían disputado varios. Y las disputas de poder tras una guerra pueden ser pacíficas o terminar en otra guerra. No lo sabemos.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Marcador · Capítulo 5",
+      "left": {
+       "name": "La España real",
+       "color": [
+        196,
+        150,
+        84
+       ],
+       "lines": [
+        "Un solo vencedor",
+        "sin oposición política"
+       ]
+      },
+      "right": {
+       "name": "La España que pudo ser",
+       "color": [
+        88,
+        128,
+        176
+       ],
+       "lines": [
+        "Varios vencedores",
+        "riesgo de otra disputa"
+       ]
+      }
+     },
+     "at": "Tercer punto"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    933.52,
+    16.32
+   ],
+   "gen": "XFxYl9x7HwIETGE2OjKC"
+  },
+  {
+   "k": "M",
+   "track": "tension",
+   "secs": 6
+  },
+  {
+   "k": "T",
+   "secs": 4.0,
+   "sting": "tema",
+   "chapter": true,
+   "card": {
+    "type": "title",
+    "title": "Capítulo 6",
+    "sub": "El precio de cada España"
+   }
+  },
+  {
+   "k": "N",
+   "text": "Hay un terreno donde sí hay números: la economía. El historiador económico Leandro Prados de la Escosura y su colega Jorge Sanz calculan que el producto por habitante cayó con la guerra a un ritmo del tres coma cuatro por ciento anual, y que el nivel de antes de la guerra no se recuperó hasta mil novecientos cincuenta y cuatro.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spain 1940s ration card posguerra",
+     "src": "commons",
+     "at": "Leandro Prados de la Escosura",
+     "lt": [
+      "La posguerra",
+      "años cuarenta",
+      "real"
+     ]
+    },
+    {
+     "card": {
+      "type": "title",
+      "title": "1954",
+      "sub": "Año en que se recupera la renta por habitante de antes de la guerra"
+     },
+     "at": "mil novecientos cincuenta y cuatro"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    950.44,
+    17.76
+   ],
+   "gen": "rB2V3czCdQht9PFm7zgL"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "[softly] Otra forma de medirlo: antes de la guerra, España tenía una renta por habitante de alrededor del sesenta y siete por ciento de la de Europa occidental. En mil novecientos cuarenta había caído al cincuenta por ciento. Y no recuperó esa distancia hasta mil novecientos setenta y dos. Treinta y siete años perdidos.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Renta por habitante de España respecto a Europa occidental",
+      "events": [
+       [
+        "1935",
+        "67 %"
+       ],
+       [
+        "1938",
+        "43 %"
+       ],
+       [
+        "1940",
+        "50 %"
+       ],
+       [
+        "1972",
+        "68 %"
+       ]
+      ]
+     },
+     "at": "sesenta y siete por ciento"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    968.8,
+    18.32
+   ],
+   "gen": "saLSlwrx8KOOvs6zBITU"
+  },
+  {
+   "k": "N",
+   "text": "Estos números tienen una parte de guerra y otra de posguerra. La guerra destruyó una parte enorme de la economía, con independencia de quién ganara. Pero los economistas Pablo Martín Aceña y Joan Rosés señalan que la política de aislamiento de los años cuarenta, la autarquía, fue una política elegida, y dañina.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spain autarky 1940s industry INI",
+     "src": "commons",
+     "at": "la autarquía"
+    },
+    {
+     "photo": "Spain 1950s modernization Plan Estabilizacion",
+     "src": "commons",
+     "at": "dañina"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    987.72,
+    18.16
+   ],
+   "gen": "xvfzAFV2lEwxsAxsi9Lh"
+  },
+  {
+   "k": "N",
+   "text": "Una advertencia sobre estos datos. El historiador económico Jordi Catalán recuerda que las cifras oficiales de contabilidad nacional empiezan en mil novecientos cincuenta y cuatro, y que los cálculos anteriores son hipotéticos. Los economistas trabajan con estimaciones, no con certezas.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spain economic statistics 1950s INE",
+     "src": "commons",
+     "at": "Jordi Catalán"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1006.48,
+    17.04
+   ],
+   "gen": "vee7P1XvKn0HI0T58a7P"
+  },
+  {
+   "k": "N",
+   "text": "Prados de la Escosura y Sanz añaden otro dato: durante los años cuarenta, la renta por habitante casi no creció, a un ritmo del cero coma dos por ciento anual. En los cincuenta, el crecimiento por habitante fue mucho más sustancial, a medida que se relajaba el aislamiento. Y la gran aceleración llegó tras la reforma de mil novecientos cincuenta y nueve.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Renta por habitante en España",
+      "events": [
+       [
+        "1940-49",
+        "Casi estancada"
+       ],
+       [
+        "1950-58",
+        "Crece al relajarse el aislamiento"
+       ],
+       [
+        "1959",
+        "Gran reforma económica"
+       ]
+      ]
+     },
+     "at": "años cuarenta"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1024.12,
+    20.56
+   ],
+   "gen": "y98dU9BfiTeSVTsBTfTg"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "Hay otro factor del que casi nadie habla. Una República vencedora en mil novecientos treinta y nueve habría tenido como enemigos recientes a la Alemania nazi y a la Italia fascista, que habían ayudado a Franco. Y como vecinos prudentes a una Francia y una Gran Bretaña que no la habían ayudado. Es un punto de partida muy difícil para entrar en una guerra mundial.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spain 1939 Pyrenees border France refugees",
+     "src": "commons",
+     "at": "enemigos recientes"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1045.28,
+    21.68
+   ],
+   "gen": "ihM7rpMYNqI2fZPmo5eF"
+  },
+  {
+   "k": "N",
+   "text": "Y hay un contraste con el caso checoslovaco. Checoslovaquia no recibió la ayuda del Plan Marshall porque se lo impidió Moscú. España tampoco recibió ayuda del Plan Marshall, porque quedó aislada de los países que la repartieron. Dos países distintos, dos razones distintas, y un mismo resultado: reconstruirse sin ese dinero.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spain 1948 Franco isolation United Nations",
+     "src": "commons",
+     "at": "tampoco recibió"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1067.56,
+    19.52
+   ],
+   "gen": "9QQw5RhQR7s6wIvEPlzR"
+  },
+  {
+   "k": "N",
+   "text": "[serious] ¿Y una España republicana? Aquí hay que ser honestos: no hay forma de medirlo. Habría salido de la guerra igual de destruida. Habría tenido que sobrevivir a una guerra mundial. Y no sabemos si habría escogido la apertura o la intervención del Estado.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Ruins Spain 1939 city destruction",
+     "src": "commons",
+     "at": "igual de destruida"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1087.68,
+    14.96
+   ],
+   "gen": "5OzPkQsxPM2og8j8XGbN"
+  },
+  {
+   "k": "N",
+   "text": "Cuarto punto del marcador. Lo que sabemos de la España real es un coste medido. De la España posible solo sabemos que habría pagado también el coste de la guerra, y que nadie puede decirnos el resto. Es un empate de incertidumbre, con una pérdida medida de un lado y ninguna prueba del otro.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Marcador · Capítulo 6",
+      "left": {
+       "name": "La España real",
+       "color": [
+        196,
+        150,
+        84
+       ],
+       "lines": [
+        "37 años de retraso",
+        "medidos por los economistas"
+       ]
+      },
+      "right": {
+       "name": "La España que pudo ser",
+       "color": [
+        88,
+        128,
+        176
+       ],
+       "lines": [
+        "Sin medir",
+        "depende de lo que hubiera elegido"
+       ]
+      }
+     },
+     "at": "Cuarto punto"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1103.24,
+    17.04
+   ],
+   "gen": "oRfcvowmn1Nv8y9zbLEm"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 6
+  },
+  {
+   "k": "T",
+   "secs": 4.0,
+   "sting": "tema",
+   "chapter": true,
+   "card": {
+    "type": "title",
+    "title": "El veredicto",
+    "sub": "Quién habría ganado la paz"
+   }
+  },
+  {
+   "k": "N",
+   "text": "[softly] Y aquí es donde necesito pedirte algo. Esto que estás viendo es el primer capítulo de una serie que se llama «La España que pudo ser», donde comparamos con rigor lo que pasó con lo que pudo pasar. Si quieres ver la siguiente entrega, suscríbete: el próximo vídeo pregunta qué habría pasado si Indalecio Prieto hubiera aceptado gobernar en mayo de mil novecientos treinta y seis.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Indalecio Prieto portrait 1936",
+     "src": "commons",
+     "at": "Indalecio Prieto"
+    },
+    {
+     "photo": "Spain May 1936 Cortes",
+     "src": "commons",
+     "at": "mayo de mil"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1120.88,
+    22.0
+   ],
+   "gen": "LpWht4K5RG5shiHikHQR"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 7
+  },
+  {
+   "k": "N",
+   "text": "[serious] Volvemos a la pregunta con la que empezamos. ¿Quién habría ganado la paz? [pause] La respuesta honesta es que no lo sabemos. Pero sí sabemos tres cosas.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spain 1939 Madrid after war",
+     "src": "commons",
+     "at": "Quién habría ganado la paz"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1143.48,
+    9.92
+   ],
+   "gen": "M4HlGJ5RtWKDXRO7uB1M"
+  },
+  {
+   "k": "N",
+   "text": "Primera. La victoria militar no habría resuelto quién mandaba. La República llegó a marzo de mil novecientos treinta y nueve dividida, y una República vencedora habría tenido que decidir cuestiones que la guerra aplazó. Segunda. Lo que pasó de verdad tuvo un coste medido: decenas de miles de ejecuciones y casi cuatro décadas de retraso. Tercera. No se puede probar que lo otro habría sido mejor.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "card": {
+      "type": "recap",
+      "title": "Tres cosas que sabemos",
+      "items": [
+       "La República llegó dividida a marzo de 1939",
+       "La España real tuvo un coste medido",
+       "Lo otro no se puede probar"
+      ]
+     }
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1154.0,
+    26.48
+   ],
+   "gen": "9AD9Ry8pRou5Nvzz8IaE"
+  },
+  {
+   "k": "N",
+   "text": "Piensa en lo que el propio Negrín intentó hacer. Si el tiempo hubiera jugado a su favor, habría llegado a la paz con un país destrozado, con una guerra mundial a punto de empezar o ya empezada, y con la tarea de reconstruir una España entera. No era un camino fácil. Era un camino distinto.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spanish republican exile Mexico 1939 ship",
+     "src": "commons",
+     "at": "exiliados",
+     "lt": [
+      "El exilio",
+      "1939",
+      "real"
+     ]
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1181.08,
+    17.2
+   ],
+   "gen": "Tf16LGmEhJbbYkpWmMy9"
+  },
+  {
+   "k": "N",
+   "text": "Y hay una cosa más. Si este ejercicio se hace con cuidado, el resultado no es una España feliz ni una España destruida, sino una España que tenía que resolver, por fin, lo que no había resuelto en la década anterior. Quién manda, quién decide y cómo se convive.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spanish Cortes Madrid 1931 constituent",
+     "src": "commons",
+     "at": "década anterior"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1198.88,
+    16.48
+   ],
+   "gen": "zrJWzVoechKAKwFLGYhr"
+  },
+  {
+   "k": "N",
+   "text": "[softly] Durante décadas, cada bando contó la historia con sus propios héroes y villanos. El régimen de Franco la contó como una cruzada. El exilio republicano la contó como una traición de Europa. Los dos relatos tenían una parte de verdad, y los dos dejaban fuera lo que no les convenía.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spanish exile publications Mexico Paris 1940s",
+     "src": "commons",
+     "at": "cada bando"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1215.96,
+    17.36
+   ],
+   "gen": "RAJBxD2e17rNgspV2FQy"
+  },
+  {
+   "k": "N",
+   "text": "Quiero decirte qué mide este marcador y qué no. Mide hechos: cifras, fechas, golpes de Estado, ejecuciones. No mide a las personas, que sufrieron en los dos bandos, ni decide quién tenía razón. Eso corresponde a cada espectador, con los datos delante.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spanish Civil War memorial victims",
+     "src": "commons",
+     "at": "No mide a las personas"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1233.92,
+    16.16
+   ],
+   "gen": "G9mOLBSTzXsA5iTqnyyq"
+  },
+  {
+   "k": "N",
+   "text": "El marcador final no tiene ganador. Tiene una conclusión: la comparación entre las dos Españas no se resuelve con una frase de bar, ni con un dato. Se resuelve mirando qué pasó cuando otros países se hicieron la misma pregunta.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Marcador final",
+      "left": {
+       "name": "La España real",
+       "color": [
+        196,
+        150,
+        84
+       ],
+       "lines": [
+        "Costes medidos",
+        "por los historiadores"
+       ]
+      },
+      "right": {
+       "name": "La España que pudo ser",
+       "color": [
+        88,
+        128,
+        176
+       ],
+       "lines": [
+        "Riesgos reales",
+        "y ninguna prueba"
+       ]
+      }
+     },
+     "at": "marcador final"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1250.68,
+    13.52
+   ],
+   "gen": "4YslCg0kQHKgj1e8vZpw"
+  },
+  {
+   "k": "N",
+   "text": "[softly] «Resistir es vencer», decía Negrín. Quizá la pregunta que deja este vídeo es la otra: vencer, ¿para qué? ¿Y con quién? [pause] Cuéntamelo en los comentarios: ¿qué España habrías elegido?",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Juan Negrin Resistir es vencer",
+     "src": "commons",
+     "at": "Resistir es vencer"
+    },
+    {
+     "photo": "Spain 1936 Madrid",
+     "src": "commons,met,cleveland",
+     "kw": "¿QUÉ ESPAÑA?",
+     "at": "¿Qué España",
+     "kw_at": 0.4,
+     "kw_dur": 2.2
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1264.8,
+    13.28
+   ],
+   "gen": "wm4ObxJvqoZjud9co2iw"
+  },
+  {
+   "k": "N",
+   "text": "Esta serie intentará hacer siempre lo mismo: comparar lo que pasó con lo que pudo pasar, usar datos cuando los hay y decir «no lo sabemos» cuando no los hay. Sin héroes de cartón y sin paraísos perdidos.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "photo": "Spain 1939 Madrid library historians",
+     "src": "commons",
+     "at": "Esta serie"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1278.68,
+    13.6
+   ],
+   "gen": "3uRzwGeH6udMI8HOYZVa"
+  },
+  {
+   "k": "N",
+   "text": "En la pantalla tienes el episodio que cuenta cómo empezó todo: el pucherazo del treinta y seis. Y el recomendado para ti. Hasta la próxima entrega de «La España que pudo ser».",
+   "voice": "NAR",
+   "shots": [
+    {
+     "photo": "Spain 1936 elections ballot box",
+     "src": "commons",
+     "at": "pucherazo del treinta y seis"
+    }
+   ],
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
+   "clip": [
+    1292.88,
+    10.72
+   ],
+   "gen": "q19d29SdFldyoD5VJjX0"
+  },
+  {
+   "k": "M",
+   "track": "tema",
+   "secs": 10,
+   "end": true
+  }
+ ]
+}

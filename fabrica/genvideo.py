@@ -170,7 +170,8 @@ def _wavespeed(prompt, frame, dur):
     modelo = os.environ.get('WAVESPEED_MODEL') or 'wavespeed-ai/wan-2.2/image-to-video'
     r = _post(f'https://api.wavespeed.ai/api/v3/{modelo}',
               {'prompt': prompt, 'image': _url_frame(frame), 'resolution': res,
-               'duration': max(5, int(round(dur))), 'seed': -1},
+               'duration': 5 if dur <= 5 else 8,   # Wan 2.2 en WaveSpeed solo admite 5 u 8
+               'seed': -1},
               {'Authorization': f'Bearer {tok}'})
     d = r.get('data') or r
     rid = d.get('id')
@@ -255,6 +256,11 @@ registra('magichour', libre=True, comercial=False, via='navegador', orden=18,
 registra('grok', libre=False, comercial=False, via='navegador', orden=19,
          url='https://grok.com/imagine',
          cuota='xAI no publica cuota gratuita de vídeo para España; su API de vídeo es de pago')
+registra('higgsfield', libre=False, comercial=True, via='navegador', orden=69,
+         url='https://higgsfield.ai/',
+         cuota='el plan gratuito NO tiene créditos (ni diarios ni mensuales) desde nov-2026: solo sirve el saldo comprado',
+         nota='saldo propio de pago en la cuenta de Joaquín; los créditos comprados siguen disponibles en el plan '
+              'gratuito hasta que caduquen. Gastar solo en un plano que lo merezca de verdad')
 registra('ltxstudio', libre=False, comercial=False, via='navegador', orden=70,
          url='https://ltx.studio/', cuota='800 créditos web, una sola vez')
 registra('runway', libre=False, comercial=False, via='navegador', orden=71,

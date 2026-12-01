@@ -58,10 +58,12 @@ def analiza(edl):
             acc['archivo' if 'video' in sp else 'ilustracion'] += d
         elif 'commons' in sp or 'photo' in sp:
             acc['archivo'] += d
-            if sp.get('move') != 'flat': acc['movimiento'] += d   # el motor da parallax/cámara a toda foto no «flat»
+            if sp.get('move') != 'flat':   # el motor da parallax/cámara a toda foto no «flat»
+                acc['parallax'] += d; acc['movimiento'] += d * PESO_PARALLAX
         else:
             acc['ilustracion'] += d
-            if sp.get('move') != 'flat': acc['movimiento'] += d
+            if sp.get('move') != 'flat':
+                acc['parallax'] += d; acc['movimiento'] += d * PESO_PARALLAX
     return acc, tot
 
 

@@ -252,14 +252,14 @@ En este orden. Cada etapa deja un fichero que la siguiente lee.
 
 | Métrica | Límite | Nota |
 |---|---|---|
-| Texto sobre fondo (tarjetas de texto: `quote`, `title`, `recap`, `list`…) | ≤ 30 % | Ver el aviso de abajo sobre cómo lo cuenta el código |
+| Texto sobre fondo (tarjetas de texto: `quote`, `title`, `recap`, `list`…) | ≤ 30 % | Ver «Cómo cuenta la puerta» |
 | Tarjetas de cita | ≤ 10 % | Condimento, no plato |
 | Archivo real (foto o metraje) | ≥ 12 % | Mínimo duro. El objetivo en documentales de archivo sigue siendo 55-65 % (sección 10.1); en un contrafactual, el mínimo manda |
-| Material en movimiento | ≥ 25 % | Ver el aviso de abajo |
+| Material en movimiento (vídeo, fotos e ilustraciones con cámara o parallax, tarjetas de datos animadas) | ≥ 25 % | Ver «Cómo cuenta la puerta» |
 | Grafismo de datos | ≥ 5 % | Las cifras habladas se pierden |
 | Rótulos de marca | ≤ 1 cada ~7 min | Cartel de marca al principio y al final; los rótulos de nombre solo si ese nombre suena en ±2 s |
 
-**Avisos de validación (código del repositorio a 01-12-2026).** (a) `revision.py` cuenta **toda** tarjeta, también `map`, `counter` y `timeline`, como «texto sobre fondo»: un episodio con 40 % de mapas y contadores y 10 % de citas aparece con «texto sobre fondo 50 %» y se bloquea, y choca con la regla de grafismo denso de la sección 9.2. Parche probado en `revision_parche.diff`: las tarjetas de datos pasan a contar solo como grafismo. (b) El «material en movimiento» solo cuenta `video` y `video_ia`, no el parallax ni las tarjetas animadas, aunque su descripción dice «vídeo IA + archivo en movimiento + animación»; con el vídeo IA congelado (sección 10.5), un episodio sin metraje de archivo no puede alcanzar el 25 %. Hasta decidir cómo contar el parallax, la puerta se interpreta con criterio y se anota en el informe; no se desactiva.
+**Cómo cuenta la puerta (corregido el 01-12-2026 tras validarla contra el código).** (a) Las tarjetas de datos (`map`, `counter`, `timeline`, `versus`, `chart`, `bars`) cuentan como **grafismo y como movimiento**, no como «texto sobre fondo»: antes, un episodio con 40 % de mapas y contadores se bloqueaba por error y chocaba con la regla de grafismo denso (sección 9.2). (b) Toda foto o ilustración cuenta como **movimiento** salvo que lleve `move: "flat"`, porque el motor le aplica parallax o cámara por defecto; así un contrafactual sin vídeo IA (congelado, sección 10.5) puede cumplir el 25 %. El «texto sobre fondo» es solo `quote`, `title`, `recap`, `list` y similares. Probado con dos casos: el desastre original (91 % de citas y fotos «flat») sigue bloqueado; un contrafactual con ilustraciones, fotos y mapas pasa.
 
 **Música (puerta previa).** Cada capa musical corresponde a la emoción de su tramo (una capa que no cambia en diez minutos aplana el episodio), baja bajo la voz y respira en los silencios marcados. Se elige antes que nada visual porque marca el ritmo del montaje.
 
@@ -1072,5 +1072,5 @@ Al fusionar las versiones v6 a v11 se resolvieron estos choques; lo de la column
 | Numeración | «v10–v13» eran hitos del motor | Hitos F10–F13; el documento es una sola versión |
 | Mid-roll y cliffhanger | `docs/PRODUCCION.md`: cliffhanger resuelto después del mid-roll; v9: mid-roll tras cliffhanger resuelto | Tras cliffhanger resuelto; la variante del manual se prueba (3.4, 3.9) |
 | Reparto de pantalla | Archivo 55-65 % (v6) frente a ≥ 12 % (`revision.py`) | ≥ 12 % es el mínimo duro; 55-65 % el objetivo en documentales de archivo |
-| Tarjetas de datos | Contadas como «texto sobre fondo» por `revision.py` | Cuentan como grafismo (parche en `revision_parche.diff`) |
+| Tarjetas de datos y parallax | `revision.py` los contaba como texto y no contaba el parallax como movimiento | Tarjetas de datos = grafismo y movimiento; fotos e ilustraciones con cámara = movimiento (corregido en `revision.py`) |
 | «Sin IA en créditos» | Convivía con «declarar IA» | Los créditos no mencionan IA; el campo de plataforma se marca igual |

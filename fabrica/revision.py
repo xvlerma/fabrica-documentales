@@ -38,6 +38,7 @@ def analiza(edl):
         if t:
             if t in GRAFISMO:
                 acc['grafismo'] += d   # mapa, contador, cronología: son datos, no «texto sobre fondo»
+                acc['movimiento'] += d # y se animan
             else:
                 acc['tarjetas'] += d
             if t == 'quote': acc['citas'] += d
@@ -46,8 +47,10 @@ def analiza(edl):
             acc['movimiento'] += d; acc['archivo' if 'video' in sp else 'ilustracion'] += d
         elif 'commons' in sp or 'photo' in sp:
             acc['archivo'] += d
+            if sp.get('move') != 'flat': acc['movimiento'] += d   # el motor da parallax/cámara a toda foto no «flat»
         else:
             acc['ilustracion'] += d
+            if sp.get('move') != 'flat': acc['movimiento'] += d
     return acc, tot
 
 

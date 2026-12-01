@@ -2,7 +2,7 @@
 
 ## Briefing (opciones recomendadas, sin turno de preguntas)
 - **Duración:** 32 min (≈3.700 palabras; ≈23.000 créditos de voz) · público divulgativo · formato C (investigación por pruebas) con estructura «dos Españas en paralelo» · publicar: sí.
-- **Carpeta:** C:\Users\verge\Desktop\CLAUDE\DocuVox\¿Y si la República hubiera ganado la Guerra Civil? (título sin signos en el nombre de carpeta: `Y si la Republica hubiera ganado`).
+- **Carpeta:** <carpeta DocuVox del creador>\¿Y si la República hubiera ganado la Guerra Civil? (título sin signos en el nombre de carpeta: `Y si la Republica hubiera ganado`).
 
 ## Validación previa (Adenda v9 §0, medida el 01-12-2026)
 - Outlier 1: «¿Y si la República hubiera ganado la Guerra Civil?» (Alex-Explica, hace 3 sem.): 145 K visitas, canal de 281 suscriptores y 5 vídeos, 15:21; sus otros vídeos 127-3,1 K. **El tema funciona, no el canal.**

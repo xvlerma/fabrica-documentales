@@ -87,7 +87,7 @@
  "seed": 36,
  "qpicks": {},
  "picks": {},
- "rev": 1,
+ "rev": 2,
  "units": [
   {
    "k": "B",
@@ -99,19 +99,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Madrid 1939 Spanish Civil War end",
-     "src": "commons",
-     "at": "Primero de abril",
-     "lt": [
-      "Madrid",
-      "1 de abril de 1939",
-      "real"
-     ]
+     "photo": "u1_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "Spanish Second Republic flag tricolor",
-     "src": "commons",
-     "at": "la bandera tricolor"
+     "photo": "u1_1",
+     "src": "met,cleveland,commons",
+     "at": "parte de la"
+    },
+    {
+     "photo": "u1_2",
+     "src": "met,cleveland,commons",
+     "at": "un momento que"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -127,9 +126,13 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spanish Republic 1936 Madrid street crowd",
-     "src": "commons",
-     "at": "Habría sido"
+     "photo": "u2_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u2_1",
+     "src": "met,cleveland,commons",
+     "at": "que casi nadie"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -189,19 +192,18 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spanish Civil War Ebro 1938 soldiers",
-     "src": "commons",
-     "at": "Cómo habría ganado"
+     "photo": "u4_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "Spanish Civil War prisoners 1939",
-     "src": "commons",
-     "at": "los vencidos"
+     "photo": "u4_1",
+     "src": "met,cleveland,commons",
+     "at": "habría pasado con"
     },
     {
-     "photo": "Casado Madrid 1939",
-     "src": "commons",
-     "at": "quién habría ganado la paz"
+     "photo": "u4_2",
+     "src": "met,cleveland,commons",
+     "at": "que casi nadie"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -251,19 +253,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spanish Civil War July 1936 militia",
-     "src": "commons",
-     "at": "Julio de mil",
-     "lt": [
-      "La sublevación",
-      "julio de 1936",
-      "real"
-     ]
+     "photo": "u8_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "Spanish Civil War map 1936 zones",
-     "src": "commons",
-     "at": "media España"
+     "photo": "u8_1",
+     "src": "met,cleveland,commons",
+     "at": "treinta y seis"
+    },
+    {
+     "photo": "u8_2",
+     "src": "met,cleveland,commons",
+     "at": "en media España"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -284,19 +285,22 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "CNT FAI militia Barcelona 1936",
-     "src": "commons",
-     "at": "anarquistas"
+     "photo": "u9_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "Manuel Azana 1936",
-     "src": "commons",
-     "at": "republicanos liberales",
+     "commons": "File:Manuel Azaña, 1933.jpg",
+     "at": "el lado republicano",
      "lt": [
       "Manuel Azaña",
       "Presidente de la República",
-      "posible"
+      "real"
      ]
+    },
+    {
+     "photo": "u9_2",
+     "src": "met,cleveland,commons",
+     "at": "catalanes y vascos"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -338,19 +342,22 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Juan Negrin 1938",
-     "src": "commons",
-     "at": "Juan Negrín",
+     "commons": "File:Juan Negrín 1938 (cropped).jpg",
      "lt": [
       "Juan Negrín",
       "Jefe del Gobierno · 1937-1939",
-      "posible"
+      "real"
      ]
     },
     {
-     "photo": "Spanish Civil War Valencia government 1937",
-     "src": "commons",
-     "at": "resistir"
+     "photo": "u11_1",
+     "src": "met,cleveland,commons",
+     "at": "Gobierno Era un"
+    },
+    {
+     "photo": "u11_2",
+     "src": "met,cleveland,commons",
+     "at": "la guerra se"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -366,14 +373,26 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Hitler Mussolini 1937",
-     "src": "commons",
-     "at": "Hitler y Mussolini"
+     "commons": "File:Benito Mussolini and Adolf Hitler.jpg",
+     "lt": [
+      "Hitler y Mussolini",
+      "Aliados de Franco",
+      "real"
+     ]
     },
     {
-     "photo": "Chamberlain Munich 1938",
-     "src": "commons",
-     "at": "Francia y Gran Bretaña"
+     "commons": "File:Bundesarchiv Bild 183-R69173, Münchener Abkommen, Staatschefs.jpg",
+     "at": "Europa Si Hitler",
+     "lt": [
+      "Múnich",
+      "Septiembre de 1938",
+      "real"
+     ]
+    },
+    {
+     "photo": "u12_2",
+     "src": "met,cleveland,commons",
+     "at": "tendrían que ayudar"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -389,14 +408,8 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spanish Civil War Barcelona 1938",
-     "src": "commons",
-     "at": "treinta de abril",
-     "lt": [
-      "Barcelona",
-      "30 de abril de 1938",
-      "posible"
-     ]
+     "photo": "u13_0",
+     "src": "met,cleveland,commons"
     },
     {
      "card": {
@@ -449,9 +462,7 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Indalecio Prieto 1936",
-     "src": "commons",
-     "at": "Indalecio Prieto",
+     "commons": "File:Indalecio Prieto, 1936.jpg",
      "lt": [
       "Indalecio Prieto",
       "Socialista · ministro hasta abril de 1938",
@@ -459,9 +470,18 @@
      ]
     },
     {
-     "photo": "Negrin Azana Barcelona 1938",
-     "src": "commons",
-     "at": "Los historiadores"
+     "photo": "u15_1",
+     "src": "met,cleveland,commons",
+     "at": "Los defensores de"
+    },
+    {
+     "commons": "File:Negrin, Prieto and general Rojo.jpg",
+     "at": "Indalecio Prieto que",
+     "lt": [
+      "Negrín, Prieto y Rojo",
+      "Gobierno republicano",
+      "real"
+     ]
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -482,9 +502,13 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Europe 1939 map outbreak war",
-     "src": "commons",
-     "at": "Europa estalle"
+     "photo": "u16_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u16_1",
+     "src": "met,cleveland,commons",
+     "at": "estratégica Pero depende"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -500,14 +524,8 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Germany invasion of Poland 1939",
-     "src": "commons",
-     "at": "primero de septiembre",
-     "lt": [
-      "Polonia",
-      "1 de septiembre de 1939",
-      "real"
-     ]
+     "photo": "u17_0",
+     "src": "met,cleveland,commons"
     },
     {
      "card": {
@@ -547,9 +565,13 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spanish Civil War Teruel 1937 winter",
-     "src": "commons",
-     "at": "tenían que alinearse"
+     "photo": "u20_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u20_1",
+     "src": "met,cleveland,commons",
+     "at": "alinearse varias cosas"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -565,19 +587,23 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Non-Intervention Committee London 1936",
-     "src": "commons",
-     "at": "no intervención",
-     "lt": [
-      "Comité de No Intervención",
-      "Londres · 1936",
-      "posible"
-     ]
+     "photo": "u21_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "Condor Legion Spain 1937",
-     "src": "commons",
-     "at": "Alemania e Italia"
+     "photo": "u21_1",
+     "src": "met,cleveland,commons",
+     "at": "Gran Bretaña dejaran"
+    },
+    {
+     "photo": "u21_2",
+     "src": "met,cleveland,commons",
+     "at": "impedía vender armas"
+    },
+    {
+     "photo": "u21_3",
+     "src": "met,cleveland,commons",
+     "at": "ayudando a Franco"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -593,14 +619,8 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Ebro river 1938 Spanish Civil War crossing",
-     "src": "commons",
-     "at": "veinticinco de julio",
-     "lt": [
-      "Batalla del Ebro",
-      "25 de julio de 1938",
-      "real"
-     ]
+     "photo": "u22_0",
+     "src": "met,cleveland,commons"
     },
     {
      "card": {
@@ -644,9 +664,18 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Sudetenland crisis 1938 Hitler",
-     "src": "commons",
-     "at": "Sudetes"
+     "photo": "u23_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u23_1",
+     "src": "met,cleveland,commons",
+     "at": "una crisis europea"
+    },
+    {
+     "photo": "u23_2",
+     "src": "met,cleveland,commons",
+     "at": "estuvo a punto"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -662,19 +691,17 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Munich Agreement 1938 Daladier Chamberlain",
-     "src": "commons",
-     "at": "Acuerdo de Múnich",
+     "commons": "File:Bundesarchiv Bild 183-R69173, Münchener Abkommen, Staatschefs.jpg",
      "lt": [
-      "Acuerdo de Múnich",
-      "30 de septiembre de 1938",
+      "Múnich",
+      "29 de septiembre de 1938",
       "real"
      ]
     },
     {
-     "photo": "Spanish republican soldiers 1938 retreat",
-     "src": "commons",
-     "at": "se quedó sola"
+     "photo": "u24_1",
+     "src": "met,cleveland,commons",
+     "at": "de Negrín justo"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -690,9 +717,13 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Ebro 1938 battlefield",
-     "src": "commons",
-     "at": "quince de noviembre"
+     "photo": "u25_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u25_1",
+     "src": "met,cleveland,commons",
+     "at": "más larga y"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -708,19 +739,22 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "International Brigades farewell parade Barcelona 1938",
-     "src": "commons",
-     "at": "Brigadas Internacionales",
+     "commons": "File:Juan Negrín international brigade farewell 1938.jpg",
      "lt": [
-      "Las Brigadas Internacionales",
-      "octubre de 1938",
+      "Despedida de las Brigadas Internacionales",
+      "Barcelona, 1938",
       "real"
      ]
     },
     {
-     "photo": "Italian Corpo Truppe Volontarie Spain 1937",
-     "src": "commons",
-     "at": "tropas extranjeras"
+     "photo": "u26_1",
+     "src": "met,cleveland,commons",
+     "at": "voluntarios extranjeros que"
+    },
+    {
+     "photo": "u26_2",
+     "src": "met,cleveland,commons",
+     "at": "la no intervención"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -736,14 +770,22 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Barcelona December 1938 British diplomat",
-     "src": "commons",
-     "at": "representante británico",
+     "photo": "u27_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "commons": "File:Bombardeo Barcelona 17-03-1938.jpg",
+     "at": "Barcelona el señor",
      "lt": [
       "Barcelona",
-      "diciembre de 1938",
+      "Bombardeo de 1938",
       "real"
      ]
+    },
+    {
+     "photo": "u27_2",
+     "src": "met,cleveland,commons",
+     "at": "a las presiones"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -764,9 +806,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Franco Burgos 1938 headquarters",
-     "src": "commons",
-     "at": "Franco exigía"
+     "photo": "u28_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u28_1",
+     "src": "met,cleveland,commons",
+     "at": "terminado por negociación"
+    },
+    {
+     "photo": "u28_2",
+     "src": "met,cleveland,commons",
+     "at": "rendición sin condiciones"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -782,9 +833,22 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Barcelona bombing 1938 civilians",
-     "src": "commons",
-     "at": "más bombardeos"
+     "commons": "File:Negrin, Prieto and general Rojo.jpg",
+     "lt": [
+      "Los críticos de Negrín",
+      "Republicanos divididos",
+      "real"
+     ]
+    },
+    {
+     "photo": "u29_1",
+     "src": "met,cleveland,commons",
+     "at": "significaba más bombardeos"
+    },
+    {
+     "photo": "u29_2",
+     "src": "met,cleveland,commons",
+     "at": "en su ayuda"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -800,14 +864,18 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spain 1976 books publishing transition",
-     "src": "commons",
-     "at": "mil novecientos setenta y seis",
-     "lt": [
-      "Dos novelas",
-      "1976",
-      "real"
-     ]
+     "photo": "u30_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u30_1",
+     "src": "met,cleveland,commons",
+     "at": "un año después"
+    },
+    {
+     "photo": "u30_2",
+     "src": "met,cleveland,commons",
+     "at": "El desfile de"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -822,6 +890,10 @@
    "text": "[softly] En dos mil cuatro, varios historiadores españoles publicaron un libro de historia virtual con esta clase de preguntas. Según una reseña académica, la hipótesis de una victoria republicana apunta a una probable política de compromiso. Y advierte de que su éxito no estaba garantizado.",
    "voice": "NEW",
    "shots": [
+    {
+     "photo": "u31_0",
+     "src": "met,cleveland,commons"
+    },
     {
      "card": {
       "type": "quote",
@@ -849,9 +921,13 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spanish Civil War Republican leaders 1938 council",
-     "src": "commons",
-     "at": "ponerse de acuerdo"
+     "photo": "u32_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u32_1",
+     "src": "met,cleveland,commons",
+     "at": "la guerra Y"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -883,19 +959,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Barcelona May 1937 barricades",
-     "src": "commons",
-     "at": "Mayo de mil",
-     "lt": [
-      "Barcelona",
-      "mayo de 1937",
-      "real"
-     ]
+     "photo": "u35_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "POUM CNT Barcelona 1937",
-     "src": "commons",
-     "at": "anarquistas"
+     "photo": "u35_1",
+     "src": "met,cleveland,commons",
+     "at": "virtual ocurrió de"
+    },
+    {
+     "photo": "u35_2",
+     "src": "met,cleveland,commons",
+     "at": "bando republicano las"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -911,9 +986,13 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spanish revolution Barcelona 1936 collectivization",
-     "src": "commons",
-     "at": "hacer la revolución"
+     "photo": "u36_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u36_1",
+     "src": "met,cleveland,commons",
+     "at": "guerra o hacer"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -928,6 +1007,10 @@
    "text": "Antes del Ebro, la República ya había sufrido un golpe duro. En abril de mil novecientos treinta y ocho, las tropas de Franco llegaron al Mediterráneo y partieron en dos el territorio republicano. Cataluña quedó aislada de Valencia y de Madrid.",
    "voice": "NAR",
    "shots": [
+    {
+     "photo": "u37_0",
+     "src": "met,cleveland,commons"
+    },
     {
      "card": {
       "type": "map",
@@ -977,24 +1060,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Fall of Barcelona January 1939",
-     "src": "commons",
-     "at": "Cataluña ha caído",
-     "lt": [
-      "Barcelona",
-      "enero de 1939",
-      "real"
-     ]
+     "photo": "u38_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "Segismundo Casado",
-     "src": "commons",
-     "at": "Segismundo Casado",
-     "lt": [
-      "Segismundo Casado",
-      "Coronel · Ejército del Centro",
-      "real"
-     ]
+     "photo": "u38_1",
+     "src": "met,cleveland,commons",
+     "at": "Una parte del"
+    },
+    {
+     "photo": "u38_2",
+     "src": "met,cleveland,commons",
+     "at": "el coronel Segismundo"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1015,14 +1092,13 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Madrid March 1939 Casado coup",
-     "src": "commons",
-     "at": "cinco de marzo",
-     "lt": [
-      "El golpe de Casado",
-      "5 de marzo de 1939",
-      "real"
-     ]
+     "photo": "u39_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u39_1",
+     "src": "met,cleveland,commons",
+     "at": "Gobierno de Negrín"
     },
     {
      "card": {
@@ -1067,19 +1143,22 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Julian Besteiro",
-     "src": "commons",
-     "at": "Julián Besteiro",
+     "commons": "File:Julián Besteiro (cropped).jpg",
      "lt": [
       "Julián Besteiro",
-      "Consejo Nacional de Defensa",
+      "Presidente del Consejo Nacional de Defensa",
       "real"
      ]
     },
     {
-     "photo": "Monovar airfield 1939 Negrin leaves Spain",
-     "src": "commons",
-     "at": "Monóvar"
+     "photo": "u40_1",
+     "src": "met,cleveland,commons",
+     "at": "figuras anunció que"
+    },
+    {
+     "photo": "u40_2",
+     "src": "met,cleveland,commons",
+     "at": "los principales dirigentes"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1095,9 +1174,18 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Madrid 1939 fighting Casado communists",
-     "src": "commons",
-     "at": "dispararon entre sí"
+     "photo": "u41_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u41_1",
+     "src": "met,cleveland,commons",
+     "at": "entre sí Comunistas"
+    },
+    {
+     "photo": "u41_2",
+     "src": "met,cleveland,commons",
+     "at": "de la capital"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1113,9 +1201,23 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spanish Civil War Madrid trench 1939",
-     "src": "commons",
-     "at": "Los partidarios de Casado"
+     "photo": "u42_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u42_1",
+     "src": "met,cleveland,commons",
+     "at": "más solo significaba"
+    },
+    {
+     "photo": "u42_2",
+     "src": "met,cleveland,commons",
+     "at": "la guerra europea"
+    },
+    {
+     "photo": "u42_3",
+     "src": "met,cleveland,commons",
+     "at": "republicanos tenían argumentos"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1136,19 +1238,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Burgos Franco 1939 headquarters",
-     "src": "commons",
-     "at": "veintitrés de marzo",
-     "lt": [
-      "Los últimos días",
-      "marzo de 1939",
-      "real"
-     ]
+     "photo": "u43_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "Spanish Civil War surrender Alicante port 1939",
-     "src": "commons",
-     "at": "rendición"
+     "photo": "u43_1",
+     "src": "met,cleveland,commons",
+     "at": "abrazarse y poner"
+    },
+    {
+     "photo": "u43_2",
+     "src": "met,cleveland,commons",
+     "at": "sus enviados se"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1164,9 +1265,18 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spanish Republican exiles 1939 Pyrenees",
-     "src": "commons",
-     "at": "enemigo común"
+     "photo": "u44_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u44_1",
+     "src": "met,cleveland,commons",
+     "at": "si resistir o"
+    },
+    {
+     "photo": "u44_2",
+     "src": "met,cleveland,commons",
+     "at": "Habría sido distinta"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1182,9 +1292,18 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spanish Republic coalition Popular Front 1936 rally",
-     "src": "commons",
-     "at": "enemigo común"
+     "photo": "u45_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u45_1",
+     "src": "met,cleveland,commons",
+     "at": "unidos a un"
+    },
+    {
+     "photo": "u45_2",
+     "src": "met,cleveland,commons",
+     "at": "que las alianzas"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1260,9 +1379,13 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spanish Civil War prisoners 1939 camp",
-     "src": "commons",
-     "at": "quien gana"
+     "photo": "u49_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u49_1",
+     "src": "met,cleveland,commons",
+     "at": "pierde Y eso"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1335,19 +1458,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spain civil registry book 1939",
-     "src": "commons",
-     "at": "Registro Civil"
+     "photo": "u51_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "Spain mass grave exhumation",
-     "src": "commons",
-     "at": "décadas después",
-     "lt": [
-      "Fosas",
-      "hoy",
-      "real"
-     ]
+     "photo": "u51_1",
+     "src": "met,cleveland,commons",
+     "at": "y eso facilitó"
+    },
+    {
+     "photo": "u51_2",
+     "src": "met,cleveland,commons",
+     "at": "unas cuarenta y"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1363,9 +1485,18 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spanish Civil War 1936 rearguard",
-     "src": "commons",
-     "at": "sobre todo en los primeros meses"
+     "photo": "u52_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u52_1",
+     "src": "met,cleveland,commons",
+     "at": "sublevados fue organizada"
+    },
+    {
+     "photo": "u52_2",
+     "src": "met,cleveland,commons",
+     "at": "fue más espontánea"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1381,24 +1512,13 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spanish prisoners 1939 Franco prison",
-     "src": "commons",
-     "at": "después de la guerra",
-     "lt": [
-      "Posguerra",
-      "1939-1945",
-      "real"
-     ]
+     "photo": "u53_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "Spanish republican refugees France 1939",
-     "src": "commons",
-     "at": "exilio",
-     "lt": [
-      "El exilio",
-      "febrero de 1939",
-      "real"
-     ]
+     "photo": "u53_1",
+     "src": "met,cleveland,commons",
+     "at": "vez terminada la"
     },
     {
      "card": {
@@ -1427,9 +1547,13 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spanish republican government 1938 meeting",
-     "src": "commons",
-     "at": "una promesa"
+     "photo": "u54_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u54_1",
+     "src": "met,cleveland,commons",
+     "at": "quien quisiera reconstruir"
     },
     {
      "card": {
@@ -1453,9 +1577,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spanish Civil War Republican tribunals 1937",
-     "src": "commons",
-     "at": "ejecuciones extrajudiciales"
+     "photo": "u55_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u55_1",
+     "src": "met,cleveland,commons",
+     "at": "y seis en"
+    },
+    {
+     "photo": "u55_2",
+     "src": "met,cleveland,commons",
+     "at": "todo Después se"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1471,9 +1604,13 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spanish Popular Tribunal 1936 court",
-     "src": "commons",
-     "at": "tribunales populares"
+     "photo": "u56_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u56_1",
+     "src": "met,cleveland,commons",
+     "at": "incontrolados por juicios"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1489,9 +1626,13 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spanish Cortes 1938 Barcelona session",
-     "src": "commons",
-     "at": "Estado de derecho"
+     "photo": "u57_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u57_1",
+     "src": "met,cleveland,commons",
+     "at": "y de si"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1572,9 +1713,18 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Europe civil wars twentieth century map",
-     "src": "commons",
-     "at": "método comparado"
+     "photo": "u61_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u61_1",
+     "src": "met,cleveland,commons",
+     "at": "en los casos"
+    },
+    {
+     "photo": "u61_2",
+     "src": "met,cleveland,commons",
+     "at": "tiene el ejército"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1590,14 +1740,13 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Prague 1948 Czechoslovakia",
-     "src": "commons",
-     "at": "Checoslovaquia",
-     "lt": [
-      "Checoslovaquia",
-      "Praga",
-      "real"
-     ]
+     "photo": "u62_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u62_1",
+     "src": "met,cleveland,commons",
+     "at": "qué suele pasar"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1613,12 +1762,19 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Klement Gottwald 1946",
-     "src": "commons",
-     "at": "Klement Gottwald",
+     "commons": "File:K Gottwald.jpg",
      "lt": [
       "Klement Gottwald",
-      "Primer ministro · 1946-1948",
+      "Primer ministro checoslovaco",
+      "real"
+     ]
+    },
+    {
+     "commons": "File:Edvard Beneš-1945.jpg",
+     "at": "un partido comunista",
+     "lt": [
+      "Edvard Beneš",
+      "Presidente de Checoslovaquia",
       "real"
      ]
     },
@@ -1650,24 +1806,23 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Prague coup 1948 Gottwald Beneš",
-     "src": "commons",
-     "at": "febrero de mil",
-     "lt": [
-      "El golpe de Praga",
-      "21-25 de febrero de 1948",
-      "real"
-     ]
+     "photo": "u64_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "Edvard Benes",
-     "src": "commons",
-     "at": "Beneš",
-     "lt": [
-      "Edvard Beneš",
-      "Presidente de Checoslovaquia",
-      "real"
-     ]
+     "photo": "u64_1",
+     "src": "met,cleveland,commons",
+     "at": "comunistas dieron un"
+    },
+    {
+     "photo": "u64_2",
+     "src": "met,cleveland,commons",
+     "at": "En cuatro días"
+    },
+    {
+     "photo": "u64_3",
+     "src": "met,cleveland,commons",
+     "at": "tradición democrática dejó"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1683,14 +1838,22 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Marshall Plan 1947 Europe poster",
-     "src": "commons",
-     "at": "Plan Marshall",
+     "commons": "File:Europe Plan Marshall. Poster 1947.JPG",
      "lt": [
-      "El Plan Marshall",
-      "julio de 1947",
+      "Plan Marshall",
+      "Ayuda económica estadounidense",
       "real"
      ]
+    },
+    {
+     "photo": "u65_1",
+     "src": "met,cleveland,commons",
+     "at": "el Gobierno checoslovaco"
+    },
+    {
+     "photo": "u65_2",
+     "src": "met,cleveland,commons",
+     "at": "la ayuda económica"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1706,14 +1869,22 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Jan Masaryk",
-     "src": "commons",
-     "at": "Jan Masaryk",
+     "commons": "File:Jan Masaryk.jpg",
      "lt": [
       "Jan Masaryk",
       "Ministro de Exteriores de Checoslovaquia",
       "real"
      ]
+    },
+    {
+     "photo": "u66_1",
+     "src": "met,cleveland,commons",
+     "at": "les dio unas"
+    },
+    {
+     "photo": "u66_2",
+     "src": "met,cleveland,commons",
+     "at": "ido a Moscú"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1729,9 +1900,13 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Prague 1948 demonstration",
-     "src": "commons",
-     "at": "despachos"
+     "photo": "u67_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u67_1",
+     "src": "met,cleveland,commons",
+     "at": "y el respaldo"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1752,14 +1927,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Greek Civil War 1947",
-     "src": "commons",
-     "at": "Grecia",
-     "lt": [
-      "Grecia",
-      "1946-1949",
-      "real"
-     ]
+     "photo": "u68_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u68_1",
+     "src": "met,cleveland,commons",
+     "at": "enfrentó a los"
+    },
+    {
+     "photo": "u68_2",
+     "src": "met,cleveland,commons",
+     "at": "Y de nuevo"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1775,9 +1954,18 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Europe 1945 Yalta map",
-     "src": "commons",
-     "at": "guerra mundial"
+     "photo": "u69_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u69_1",
+     "src": "met,cleveland,commons",
+     "at": "las guerras el"
+    },
+    {
+     "photo": "u69_2",
+     "src": "met,cleveland,commons",
+     "at": "mil novecientos treinta"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1793,9 +1981,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spanish Republic exile Mexico 1939",
-     "src": "commons",
-     "at": "quién iba a mandar"
+     "photo": "u70_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u70_1",
+     "src": "met,cleveland,commons",
+     "at": "puede responder con"
+    },
+    {
+     "photo": "u70_2",
+     "src": "met,cleveland,commons",
+     "at": "iba a mandar"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1871,14 +2068,13 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spain 1940s ration card posguerra",
-     "src": "commons",
-     "at": "Leandro Prados de la Escosura",
-     "lt": [
-      "La posguerra",
-      "años cuarenta",
-      "real"
-     ]
+     "photo": "u74_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u74_1",
+     "src": "met,cleveland,commons",
+     "at": "la guerra a"
     },
     {
      "card": {
@@ -1906,6 +2102,15 @@
    "text": "[softly] Otra forma de medirlo: antes de la guerra, España tenía una renta por habitante de alrededor del sesenta y siete por ciento de la de Europa occidental. En mil novecientos cuarenta había caído al cincuenta por ciento. Y no recuperó esa distancia hasta mil novecientos setenta y dos. Treinta y siete años perdidos.",
    "voice": "NEW",
    "shots": [
+    {
+     "photo": "u75_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u75_1",
+     "src": "met,cleveland,commons",
+     "at": "occidental En mil"
+    },
     {
      "card": {
       "type": "timeline",
@@ -1945,14 +2150,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spain autarky 1940s industry INI",
-     "src": "commons",
-     "at": "la autarquía"
+     "photo": "u76_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "Spain 1950s modernization Plan Estabilizacion",
-     "src": "commons",
-     "at": "dañina"
+     "photo": "u76_1",
+     "src": "met,cleveland,commons",
+     "at": "de la economía"
+    },
+    {
+     "photo": "u76_2",
+     "src": "met,cleveland,commons",
+     "at": "señalan que la"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1968,9 +2177,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spain economic statistics 1950s INE",
-     "src": "commons",
-     "at": "Jordi Catalán"
+     "photo": "u77_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u77_1",
+     "src": "met,cleveland,commons",
+     "at": "cifras oficiales de"
+    },
+    {
+     "photo": "u77_2",
+     "src": "met,cleveland,commons",
+     "at": "que los cálculos"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -1985,6 +2203,15 @@
    "text": "Prados de la Escosura y Sanz añaden otro dato: durante los años cuarenta, la renta por habitante casi no creció, a un ritmo del cero coma dos por ciento anual. En los cincuenta, el crecimiento por habitante fue mucho más sustancial, a medida que se relajaba el aislamiento. Y la gran aceleración llegó tras la reforma de mil novecientos cincuenta y nueve.",
    "voice": "NEW",
    "shots": [
+    {
+     "photo": "u78_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u78_1",
+     "src": "met,cleveland,commons",
+     "at": "los cincuenta el"
+    },
     {
      "card": {
       "type": "timeline",
@@ -2025,9 +2252,23 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spain 1939 Pyrenees border France refugees",
-     "src": "commons",
-     "at": "enemigos recientes"
+     "photo": "u79_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u79_1",
+     "src": "met,cleveland,commons",
+     "at": "nueve habría tenido"
+    },
+    {
+     "photo": "u79_2",
+     "src": "met,cleveland,commons",
+     "at": "habían ayudado a"
+    },
+    {
+     "photo": "u79_3",
+     "src": "met,cleveland,commons",
+     "at": "no la habían"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -2043,9 +2284,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spain 1948 Franco isolation United Nations",
-     "src": "commons",
-     "at": "tampoco recibió"
+     "photo": "u80_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u80_1",
+     "src": "met,cleveland,commons",
+     "at": "se lo impidió"
+    },
+    {
+     "photo": "u80_2",
+     "src": "met,cleveland,commons",
+     "at": "que la repartieron"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -2061,9 +2311,18 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Ruins Spain 1939 city destruction",
-     "src": "commons",
-     "at": "igual de destruida"
+     "photo": "u81_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u81_1",
+     "src": "met,cleveland,commons",
+     "at": "Habría salido de"
+    },
+    {
+     "photo": "u81_2",
+     "src": "met,cleveland,commons",
+     "at": "guerra mundial Y"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -2078,6 +2337,10 @@
    "text": "Cuarto punto del marcador. Lo que sabemos de la España real es un coste medido. De la España posible solo sabemos que habría pagado también el coste de la guerra, y que nadie puede decirnos el resto. Es un empate de incertidumbre, con una pérdida medida de un lado y ninguna prueba del otro.",
    "voice": "NAR",
    "shots": [
+    {
+     "photo": "u82_0",
+     "src": "met,cleveland,commons"
+    },
     {
      "card": {
       "type": "versus",
@@ -2139,14 +2402,27 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Indalecio Prieto portrait 1936",
-     "src": "commons",
-     "at": "Indalecio Prieto"
+     "photo": "u85_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "Spain May 1936 Cortes",
-     "src": "commons",
-     "at": "mayo de mil"
+     "commons": "File:Indalecio Prieto, 1936.jpg",
+     "at": "una serie que",
+     "lt": [
+      "Indalecio Prieto",
+      "Mayo de 1936",
+      "real"
+     ]
+    },
+    {
+     "photo": "u85_2",
+     "src": "met,cleveland,commons",
+     "at": "con lo que"
+    },
+    {
+     "photo": "u85_3",
+     "src": "met,cleveland,commons",
+     "at": "qué habría pasado"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -2167,9 +2443,13 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spain 1939 Madrid after war",
-     "src": "commons",
-     "at": "Quién habría ganado la paz"
+     "photo": "u86_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u86_1",
+     "src": "met,cleveland,commons",
+     "at": "La respuesta honesta"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -2184,6 +2464,15 @@
    "text": "Primera. La victoria militar no habría resuelto quién mandaba. La República llegó a marzo de mil novecientos treinta y nueve dividida, y una República vencedora habría tenido que decidir cuestiones que la guerra aplazó. Segunda. Lo que pasó de verdad tuvo un coste medido: decenas de miles de ejecuciones y casi cuatro décadas de retraso. Tercera. No se puede probar que lo otro habría sido mejor.",
    "voice": "NEW",
    "shots": [
+    {
+     "photo": "u87_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u87_1",
+     "src": "met,cleveland,commons",
+     "at": "aplazó Segunda Lo"
+    },
     {
      "card": {
       "type": "recap",
@@ -2209,14 +2498,22 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spanish republican exile Mexico 1939 ship",
-     "src": "commons",
-     "at": "exiliados",
+     "commons": "File:Negrin speaking 1938.png",
      "lt": [
-      "El exilio",
-      "1939",
+      "Juan Negrín",
+      "Discurso de 1938",
       "real"
      ]
+    },
+    {
+     "photo": "u88_1",
+     "src": "met,cleveland,commons",
+     "at": "llegado a la"
+    },
+    {
+     "photo": "u88_2",
+     "src": "met,cleveland,commons",
+     "at": "empezada y con"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -2232,9 +2529,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spanish Cortes Madrid 1931 constituent",
-     "src": "commons",
-     "at": "década anterior"
+     "photo": "u89_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u89_1",
+     "src": "met,cleveland,commons",
+     "at": "una España feliz"
+    },
+    {
+     "photo": "u89_2",
+     "src": "met,cleveland,commons",
+     "at": "lo que no"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -2250,9 +2556,18 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spanish exile publications Mexico Paris 1940s",
-     "src": "commons",
-     "at": "cada bando"
+     "photo": "u90_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u90_1",
+     "src": "met,cleveland,commons",
+     "at": "Franco la contó"
+    },
+    {
+     "photo": "u90_2",
+     "src": "met,cleveland,commons",
+     "at": "dos relatos tenían"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -2268,9 +2583,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spanish Civil War memorial victims",
-     "src": "commons",
-     "at": "No mide a las personas"
+     "photo": "u91_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u91_1",
+     "src": "met,cleveland,commons",
+     "at": "de Estado ejecuciones"
+    },
+    {
+     "photo": "u91_2",
+     "src": "met,cleveland,commons",
+     "at": "ni decide quién"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -2330,17 +2654,13 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Juan Negrin Resistir es vencer",
-     "src": "commons",
-     "at": "Resistir es vencer"
+     "photo": "u93_0",
+     "src": "met,cleveland,commons"
     },
     {
-     "photo": "Spain 1936 Madrid",
-     "src": "commons,met,cleveland",
-     "kw": "¿QUÉ ESPAÑA?",
-     "at": "¿Qué España",
-     "kw_at": 0.4,
-     "kw_dur": 2.2
+     "photo": "u93_1",
+     "src": "met,cleveland,commons",
+     "at": "otra vencer para"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -2356,9 +2676,13 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Spain 1939 Madrid library historians",
-     "src": "commons",
-     "at": "Esta serie"
+     "photo": "u94_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u94_1",
+     "src": "met,cleveland,commons",
+     "at": "los hay y"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",
@@ -2374,9 +2698,13 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Spain 1936 elections ballot box",
-     "src": "commons",
-     "at": "pucherazo del treinta y seis"
+     "photo": "u95_0",
+     "src": "met,cleveland,commons"
+    },
+    {
+     "photo": "u95_1",
+     "src": "met,cleveland,commons",
+     "at": "seis Y el"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/content_asset/42MPxVFMxDXqdWdm23ym/asset_preview.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=odYx39sygTSAmtzDPLIfKBY5nYA=",

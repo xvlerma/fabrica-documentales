@@ -135,3 +135,6 @@ se hace es pasar una puerta a ojo. Un episodio publicado a medias se queda publi
 Puerta de revisión previa al render: `fabrica/revision.py` debe fallar (código 1) si dos planos contiguos usan el mismo archivo/clip/imagen, incluidas las continuaciones de un plano dividido. Excepción solo si el creador la pide. Lista de otras observaciones del creador: pendiente (las dará el 3-12-2026); anótalas aquí.
 
 **Puerta automática anti-repetición (implementada 2-12-2026).** `fabrica/revision.py` (`repeticiones()`) falla si el mismo clip, imagen IA, foto, tarjeta o animación reaparece en los 3 planos siguientes. `fabrica/engine.py` la ejecuta tras construir el guion visual: escribe `out/repeticiones.txt` y, fuera del casting, ABORTA el render. Solo se salta con `"permitir_repeticion": true` en el job, y solo si lo pide el creador. `partir_largos: "misma"` ya no es válida salvo que el otro movimiento de cámara cuente como plano distinto: usa otro material.
+
+### Línea editorial (2-12-2026)
+Puerta de guion y de revisión cruzada (rol «guion y retención»): comprobar que el tono sigue la línea del creador (conservador/centro-derecha, perceptible, sin fanatismo) y que NO hay datos sin fuente ni atribuciones inventadas. Un dato dudoso bloquea, tenga el sesgo que tenga. Ver `CLAUDE.md`.

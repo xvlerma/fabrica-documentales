@@ -1,0 +1,41 @@
+{
+ "criterio": "Tensión sostenida estilo Breaking Bad / Ozark: drones, pulsos graves, nada alegre ni épico. Mixkit Music (Mixkit License), sin crédito obligatorio. Todas pertenecen a categorías oscuras/misteriosas de Mixkit.",
+ "music": {
+  "tema": {
+   "mixkit": "https://assets.mixkit.co/music/565/565.mp3",
+   "title": "Fallen (Asper)",
+   "artist": "Eugenio Mininni",
+   "min_secs": 120
+  },
+  "tension": {
+   "mixkit": "https://assets.mixkit.co/music/605/605.mp3",
+   "title": "Delirium",
+   "artist": "Eugenio Mininni",
+   "min_secs": 120
+  },
+  "clima": {
+   "mixkit": "https://assets.mixkit.co/music/188/188.mp3",
+   "title": "Echoes",
+   "artist": "Andrew Ev",
+   "min_secs": 120
+  },
+  "guerra": {
+   "mixkit": "https://assets.mixkit.co/music/597/597.mp3",
+   "title": "Vertigo",
+   "artist": "Eugenio Mininni",
+   "min_secs": 90
+  }
+ },
+ "capas_por_unidad": {
+  "1-5": "tema (gancho, bajo y quieto)",
+  "6-12": "tema (mito 1: pucherazo y violencia)",
+  "13-19": "tension (mito 2: franquismo, cifras)",
+  "20-22": "tension (pista: Negrín y Casado)",
+  "23-41": "clima (escenarios: quién manda, vencidos, economía)",
+  "42-55": "guerra (septiembre de 1939; pulso grave, más tenso)",
+  "56-62": "clima (1945 y Guerra Fría)",
+  "63-64": "tema (cierre, sin fanfarria)"
+ },
+ "revisado": false,
+ "nota_licencia": "Las cinco pistas aparecen en las páginas de categoría de Mixkit (atmospheres, dark, mysterious, disturbing, sombre) bajo la Mixkit License. Falta abrir la ficha propia de cada una y anotar la URL; hasta entonces revisado=false y no se publica."
+}

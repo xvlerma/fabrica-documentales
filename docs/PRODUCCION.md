@@ -126,3 +126,7 @@ precisamente la mitad que justifica el episodio.
 
 Se avanza todo lo que las puertas permitan y se dice con números qué falta y por qué. Lo que no
 se hace es pasar una puerta a ojo. Un episodio publicado a medias se queda publicado.
+
+## Credenciales y SEO (norma fija del usuario, 2-12-2026)
+- Todas las credenciales/sesiones están en el Chrome externo. Nunca pidas secretos: entra por Chrome.
+- Todo lo publicable va optimizado para máxima viralidad, retención y conversión en seguidores (ver CLAUDE.md).

@@ -1,5 +1,7 @@
 name: genfree
 on:
+  push:
+    paths: ['jobs/*/.genfree']
   workflow_dispatch:
     inputs:
       job:
@@ -31,6 +33,11 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: job desde push
+        run: |
+          if [ -z "${{ github.event.inputs.job }}" ]; then F=$(git diff --name-only HEAD~1 HEAD | grep '/.genfree$' | head -1); echo "JOB_PUSH=$(basename $(dirname $F))" >> $GITHUB_ENV; else echo "JOB_PUSH=${{ github.event.inputs.job }}" >> $GITHUB_ENV; fi
       - name: dependencias
         run: pip install -q pillow gradio_client
       - name: generar ilustraciones gratuitas
@@ -52,11 +59,11 @@ jobs:
           [ -n "${{ github.event.inputs.variantes }}" ] && ARGS="$ARGS --variantes ${{ github.event.inputs.variantes }}"
           [ -n "${{ github.event.inputs.prov }}" ] && ARGS="$ARGS --prov ${{ github.event.inputs.prov }}"
           [ -n "${{ github.event.inputs.solo }}" ] && ARGS="$ARGS --solo ${{ github.event.inputs.solo }}"
-          python3 fabrica/genfree.py jobs/${{ github.event.inputs.job }} $ARGS 2>&1 | tee /tmp/genfree.log
+          python3 fabrica/genfree.py jobs/$JOB_PUSH $ARGS 2>&1 | tee /tmp/genfree.log
       - name: guardar resultado
         run: |
           git config user.name "fabrica"; git config user.email "fabrica@users.noreply.github.com"
-          git add jobs/${{ github.event.inputs.job }}/ai_free jobs/${{ github.event.inputs.job }}/recursos.json jobs/${{ github.event.inputs.job }}/pendientes_ai.txt || true
+          git add jobs/$JOB_PUSH/ai_free jobs/$JOB_PUSH/recursos.json jobs/$JOB_PUSH/pendientes_ai.txt || true
           git diff --cached --quiet || git commit -m "genfree: ilustraciones gratuitas ${{ github.event.inputs.job }}"
           git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }}
       - name: subir log

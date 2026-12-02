@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np, librosa, soundfile as sf
 from PIL import Image, ImageFilter, ImageEnhance
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import sources as SRC, cards as CARDS, parallax as PX, align as AL, licencias as LIC
+import puertas as PU, sources as SRC, cards as CARDS, parallax as PX, align as AL, licencias as LIC
 
 SR, FPS, W, H = 44100, 25, 1920, 1080
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -742,7 +742,9 @@ def run(job_dir):
     if os.path.exists(f'{job_dir}/castq.json'): qsrc = json.load(open(f'{job_dir}/castq.json'))
     for k_, v_ in qp.items():
         QPICKS[k_] = [qsrc[k_][x] if isinstance(x, int) else x for x in v_ if not isinstance(x, int) or (k_ in qsrc and x < len(qsrc[k_]))]
-    if job.get('stage') == 'cast': return cast(job, U, shots, out_dir, wd)
+    PU.exige(job_dir, job, 'casting' if job.get('stage') == 'cast' else 'render')
+    if job.get('stage') == 'cast':
+        r_ = cast(job, U, shots, out_dir, wd); PU.marca(job_dir, 'casting_ok'); PU.marca(job_dir, 'revision_ok', False); return r_
     picks = job.get('picks', {})
     global ENC, ABR
     if job.get('codec') == 'hevc': ENC = enc_hevc(job.get('max_kbps', 750)); ABR = job.get('audio_kbps', '112k')
@@ -891,6 +893,7 @@ def run(job_dir):
     except Exception as e: log('  aviso hoja de sincronía:', e)
     make_thumbs(job, out_dir)
     log(f'FIN: {final} · {D/60:.1f} min · {os.path.getsize(final)/1e6:.0f} MB')
+    PU.marca(job_dir, 'render_hecho')
     open(f'{out_dir}/informe.txt', 'w').write('\n'.join(LOG) + '\n')
 
 if __name__ == '__main__':

@@ -145,6 +145,12 @@ def revisa(job_dir, edl, perfil=None):
     return r, fallos, acc
 
 
+def _marca(job, on):
+    try:
+        import puertas; puertas.marca(job, 'revision_ok', on)
+    except Exception as e: print('aviso puertas:', e)
+
+
 def main():
     job, edl = sys.argv[1].rstrip('/'), sys.argv[2]
     perfil = sys.argv[3] if len(sys.argv) > 3 else None
@@ -158,8 +164,8 @@ def main():
         print('\nNO RENDERIZAR. Lo que falla:')
         for f in fallos: print('  ✗', f)
         print('\nCorrige el guion visual y vuelve a lanzar el casting.')
-        sys.exit(1)
-    print('\nREVISIÓN: OK, se puede renderizar.')
+        _marca(job, False); sys.exit(1)
+    _marca(job, True); print('\nREVISIÓN: OK, se puede renderizar.')
 
 
 if __name__ == '__main__':

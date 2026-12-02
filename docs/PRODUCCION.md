@@ -138,3 +138,6 @@ Puerta de revisión previa al render: `fabrica/revision.py` debe fallar (código
 
 ### Línea editorial (2-12-2026)
 Puerta de guion y de revisión cruzada (rol «guion y retención»): comprobar que el tono sigue la línea del creador (conservador/centro-derecha, perceptible, sin fanatismo) y que NO hay datos sin fuente ni atribuciones inventadas. Un dato dudoso bloquea, tenga el sesgo que tenga. Ver `CLAUDE.md`.
+
+### Puertas de orden (código, 2-12-2026)
+`fabrica/puertas.py` + hooks en `engine.py` y `revision.py`: recursos completos -> casting -> `revision.py` OK -> UN render. Ver `CLAUDE.md`. Estado en cualquier momento: `python3 fabrica/puertas.py estado jobs/<id>`.

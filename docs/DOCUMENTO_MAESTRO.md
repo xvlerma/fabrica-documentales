@@ -677,6 +677,35 @@ Nunca resolver el mismo plano con dos técnicas «por si acaso».
 
 Comprobar la licencia en su tarjeta o repositorio y anotarlo en el Historial (sección 15.1). Si algo falla en Actions por falta de GPU, usar Weave o Kaggle/Colab gratis; no pagar herramientas nuevas.
 
+### 11.10 Dictamen de recurso por situación (qué usar en cada caso)
+
+Esta tabla es lo que decide `router.py` + `resolutor.py` y lo que se anota en `plan.md` como **«Dictamen»** antes de producir. Regla de fondo: **el recurso más barato que haga ver lo que dice la frase; el siguiente solo si el anterior no existe o no sirve; nunca dos para el mismo plano.** Lo que sube de coste se justifica por su función (11.1), no por variedad.
+
+| Situación en la frase | 1.ª opción | Si no hay / no sirve | Prohibido |
+| --- | --- | --- | --- |
+| Persona, objeto o hecho con archivo real | Foto o vídeo de archivo (Commons, Archive) + parallax si queda fijo más de 4 s + grado | Otro archivo coherente; después ilustración IA | Vídeo IA sobre algo que tiene archivo |
+| Escena de época o lugar sin archivo | Ilustración IA (1344×768, sin caras reconocibles) + parallax | Mapa o tarjeta si es dato; texto sobre fondo solo como último recurso | Rótulo de lugar sobre una imagen que no es ese lugar |
+| Acción, huida, batalla, clímax | Vídeo IA imagen→vídeo con tope por episodio (**solo tras 3 episodios medidos**) | Hasta entonces: ilustración + parallax con cámara marcada + hoja de sonido | Texto a vídeo; clip de más de 6,5 s |
+| Mecanismo, proceso, sistema (escaños, impuestos, flujos) | Manim (`fabrica/anim`, cuando exista); hoy `cards.py` (`seats`, `bars`, `chart`) | Tarjeta de datos | Decorar con animación que no explica |
+| Cifra, evolución, comparación | `counter`, `bars`, `chart`, `versus` | Cronología | Cifra sin fuente en `fuentes.md` |
+| Dónde, ruta, frente, expansión | Mapa animado propio (`cards.py` hoy; MapLibre en fase 2) | Mapa estático con cámara | Mapa de otro lugar o época |
+| Orografía o batalla en terreno | Blender con elevación abierta (fase 2) | Mapa con relieve + ilustración | Blender para personas u objetos complejos |
+| Lugar actual protagonista | Earth Studio (fase 3), rotulado «Hoy» | Foto actual con parallax | Usarlo en historia donde el paisaje actual engaña |
+| Cita textual | Audio o vídeo original si existe | Tarjeta `quote` (≤10 % del episodio) | Más de una tarjeta de cita seguida |
+| Capítulo o título | Rótulo de cadena (Remotion o `title`) | Tarjeta `title` | Más de un efecto tipográfico distinto por episodio; un rótulo de marca cada menos de 7 min |
+| Archivo de baja resolución | Real-ESRGAN o RIFE solo sobre fotos fijas | Dejarlo con grado y grano | Tocar caras |
+| Giro, revelación, peso emocional | Silencio o música sola, archivo sobrio, sin animación | Plano fijo con parallax mínimo | Animación compleja que compita con la frase |
+
+**El ritmo lo manda la secuencia, no el plano.** Para que no aburra:
+- Ningún tramo de más de **45 s** con el mismo tipo de imagen; ningún plano sin vídeo de más de **6,5 s**; máximo **2 animaciones complejas seguidas**, después archivo o respiración.
+- **Los primeros 30 s llevan el mejor material del episodio** (la imagen más fuerte, no la más cómoda de encontrar). Cada 2-3 min, un micro-gancho visual o sonoro.
+- **Una técnica estrella por episodio** (11.5), reservada para el clímax y el gancho de apertura; el resto es archivo y parallax bien hechos.
+- El cambio de tipo cae sobre una palabra (`at`), nunca a mitad de frase por reloj.
+
+**Puerta de ritmo:** `python3 fabrica/ritmo.py out/edl.json` junto a `revision.py`, antes del render. Avisa de tramos largos sin cambio, animaciones complejas seguidas, planos fijos de más de 6,5 s y un tipo que ocupe más del 60 %. Con `--estricto` sale con código 1 ante un aviso grave. Los umbrales son heurísticas por calibrar con los datos del canal (sección 17.2).
+
+**Quién dictamina:** las reglas deterministas las aplica el `resolutor`; los casos de baja confianza (<0,25) salen a `revisar.json` y los decide Claude con la hoja `cast_NN.jpg` delante, anotando el porqué en el Historial. Ningún recurso entra por variedad: entra si cumple una función o no entra.
+
 ---
 
 ## 12. Manual de audio
@@ -987,6 +1016,7 @@ Campos base: `id`, `title`, `stage`, `theme`, `brand`, `music`, `audio`, `intro`
 | Miniatura DocuVox | Hecha | `python fabrica/thumb.py salida.jpg --foto … --grande … --caja … --sub … [--fondo …] [--recorte x0,y0,x1,y1]`; genera también `_mini.jpg` |
 | Re-render parcial `only` | Pendiente | Mientras tanto, parche por superposición con una sola recodificación |
 | `router.py`, `resolutor.py`, `genvideo.py`, `genfree.py`, `ingesta.py`, `estilo.py`, `coherencia.py`, `revision.py` | Hechos (comprobado en el repositorio el 01-12-2026) | Sección 14, 5.2 y 17.4 |
+| `ritmo.py` (puerta de ritmo, avisos) | Hecho (01-12-2026, probado con EDL sintético; sin calibrar con episodios reales) | Sección 11.10 |
 | `fabrica/anim/` (plantillas Manim) y `anim.json` | **No existe en el repositorio a 01-12-2026** | Hasta crearlo, los mecanismos y datos se resuelven con `cards.py` y los mapas propios; Manim sigue siendo la norma para cuando exista |
 
 Hitos del motor (no son versiones del documento): F10 `estilo.py`, `ingesta.py`, informe de generadores y limpieza de metadatos; F11 `genvideo.py`, formato único de clip, fichas de licencia de vídeo; F12 los 18 generadores dados de alta; F13 `router.py` y `resolutor.py`.
@@ -994,6 +1024,7 @@ Hitos del motor (no son versiones del documento): F10 `estilo.py`, `ingesta.py`,
 ### 17.4 Comandos
 
 - `python3 fabrica/revision.py jobs/ID out/edl.json` puerta de reparto de pantalla: código 1 = no renderizar.
+- `python3 fabrica/ritmo.py out/edl.json` avisos de ritmo (tramos sin cambio, animaciones seguidas); `--estricto` para bloquear.
 - `python3 fabrica/router.py jobs/ID` clasifica cada plano.
 - `python3 fabrica/resolutor.py jobs/ID --sondeo --escribe` resuelve con lo disponible.
 - `python3 fabrica/genvideo.py jobs/ID --plan` prepara la pasada de navegador sin gastar cuota; `--prov zerogpu` genera con un proveedor concreto.

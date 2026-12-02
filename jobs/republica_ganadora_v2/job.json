@@ -2,7 +2,7 @@
  "id": "republica_ganadora_v2",
  "title": "¿Y si la República hubiera ganado la Guerra Civil?",
  "channel": "DocuVox",
- "stage": "cast",
+ "stage": "render",
  "perfil": "contrafactual",
  "align": true,
  "align_model": "small",
@@ -95,79 +95,189 @@
  "seed": 41,
  "qpicks": {
   "photo:Manuel Portela Valladares 1936": [
-   {
-    "kind": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Manuel_Portela_Valladares_1935_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "w": 464,
-    "h": 694,
-    "dur": 0,
-    "title": "File:Manuel Portela Valladares 1935 (cropped).jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/20/Manuel_Portela_Valladares_1935_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "Unknown authorUnknown author",
-    "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Manuel_Portela_Valladares_1935_(cropped).jpg",
-    "id": "wm81230282"
-   }
+   0,
+   1
   ],
   "photo:Segismundo Casado 1939 Consejo Nacional de Defensa": [
-   {
-    "kind": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Los_l%C3%ADderes_del_Consejo_Nacional_de_Defensa_a_su_llegada_al_Reino_Unido_%28Segismundo_Casado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "w": 998,
-    "h": 1330,
-    "dur": 0,
-    "title": "File:Los líderes del Consejo Nacional de Defensa a su llegada al Reino Unido (Segismundo Casado).jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Los_l%C3%ADderes_del_Consejo_Nacional_de_Defensa_a_su_llegada_al_Reino_Unido_%28Segismundo_Casado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "Unknown authorUnknown author",
-    "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Los_l%C3%ADderes_del_Consejo_Nacional_de_Defensa_a_su_llegada_al_Reino_Unido_(Segismundo_Casado).jpg",
-    "id": "wm57595294"
-   }
+   0
   ],
   "photo:Klement Gottwald 1948": [
-   {
-    "kind": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Klement_Gottwald%2C_p%C5%99edseda_vl%C3%A1dy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "w": 633,
-    "h": 900,
-    "dur": 0,
-    "title": "File:Klement Gottwald, předseda vlády.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Klement_Gottwald%2C_p%C5%99edseda_vl%C3%A1dy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "Unknown authorUnknown author",
-    "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Klement_Gottwald,_p%C5%99edseda_vl%C3%A1dy.jpg",
-    "id": "wm115906248"
-   }
+   0
   ],
   "photo:Conferencia de Yalta 1945 aliados": [
-   {
-    "kind": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Jalta-confer.jpg/1920px-Jalta-confer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 7031,
-    "h": 5630,
-    "dur": 0,
-    "title": "File:Jalta-confer.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Jalta-confer.jpg/1920px-Jalta-confer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "US Army Signal Corps",
-    "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Jalta-confer.jpg",
-    "id": "wm8012154"
-   }
+   6
   ],
   "photo:Guerra Fría 1947 telón de acero Europa bloques": [
-   {
-    "kind": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Atlas_Abierto_-_La_Guerra_Fr%C3%ADa_-_1945%E2%80%931949_-_Dos_bloques_frente_a_frente.png/1920px-Atlas_Abierto_-_La_Guerra_Fr%C3%ADa_-_1945%E2%80%931949_-_Dos_bloques_frente_a_frente.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 2668,
-    "h": 1602,
-    "dur": 0,
-    "title": "File:Atlas Abierto - La Guerra Fría - 1945–1949 - Dos bloques frente a frente.png",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Atlas_Abierto_-_La_Guerra_Fr%C3%ADa_-_1945%E2%80%931949_-_Dos_bloques_frente_a_frente.png/1920px-Atlas_Abierto_-_La_Guerra_Fr%C3%ADa_-_1945%E2%80%931949_-_Dos_bloques_frente_a_frente.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Atlasabierto",
-    "license": "CC BY 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Atlas_Abierto_-_La_Guerra_Fr%C3%ADa_-_1945%E2%80%931949_-_Dos_bloques_frente_a_frente.png",
-    "id": "wm202829414"
-   }
+   0
+  ],
+  "photo:Guerra Civil Española 1939": [
+   1
+  ],
+  "photo:Spanish Civil War poster": [
+   1
+  ],
+  "photo:Madrid 1936": [
+   6
+  ],
+  "photo:Elecciones 1936 España": [
+   0
+  ],
+  "photo:iglesia quemada 1936": [
+   2
+  ],
+  "photo:José Calvo Sotelo": [
+   1
+  ],
+  "photo:golpe 18 julio 1936": [
+   5
+  ],
+  "photo:ruinas Guerra Civil": [
+   0
+  ],
+  "photo:Posguerra española racionamiento": [
+   0
+  ],
+  "photo:cartilla racionamiento": [
+   4
+  ],
+  "photo:Cartilla de racionamiento": [
+   3
+  ],
+  "photo:SEAT 600": [
+   3,
+   0
+  ],
+  "photo:refugiados españoles 1939": [
+   0
+  ],
+  "photo:Franco Eisenhower 1959": [
+   1
+  ],
+  "photo:Juan Negrín": [
+   2
+  ],
+  "photo:Negrín 1938": [
+   3
+  ],
+  "photo:Julián Besteiro": [
+   3
+  ],
+  "photo:Segismundo Casado": [
+   4
+  ],
+  "photo:Indalecio Prieto": [
+   0
+  ],
+  "photo:Dolores Ibárruri": [
+   7
+  ],
+  "photo:Barcelona 1936": [
+   6
+  ],
+  "photo:Partido Comunista España 1937": [
+   2
+  ],
+  "photo:Ejército Popular República": [
+   0
+  ],
+  "photo:Golpe de Praga 1948": [
+   3
+  ],
+  "photo:Edvard Beneš": [
+   2
+  ],
+  "photo:Gottwald 1948": [
+   0
+  ],
+  "photo:Bombardeo de Barcelona 1938": [
+   0
+  ],
+  "photo:oro Banco de España": [
+   5
+  ],
+  "photo:Banco de España 1936": [
+   4
+  ],
+  "photo:Neville Chamberlain": [
+   5
+  ],
+  "photo:Daladier 1938": [
+   1
+  ],
+  "photo:campesinos Andalucía": [
+   1
+  ],
+  "photo:Francisco Franco 1939": [
+   2
+  ],
+  "photo:Pétain Burgos 1939": [
+   1
+  ],
+  "photo:Madrid 1939": [
+   0
+  ],
+  "photo:Édouard Daladier": [
+   2
+  ],
+  "photo:Hitler 1939": [
+   0
+  ],
+  "photo:Mussolini 1939": [
+   6
+  ],
+  "photo:Madrid ruinas 1939": [
+   0
+  ],
+  "photo:Francisco Franco 1940": [
+   5
+  ],
+  "photo:Franco 1940": [
+   2
+  ],
+  "photo:Entrevista de Hendaya": [
+   1
+  ],
+  "photo:Línea Maginot": [
+   7
+  ],
+  "photo:Mussolini 1940": [
+   3
+  ],
+  "photo:Gibraltar 1940": [
+   1
+  ],
+  "photo:bombardeo Barcelona 1938": [
+   1
+  ],
+  "photo:liberación de París 1944": [
+   1
+  ],
+  "photo:Yalta 1945": [
+   6
+  ],
+  "photo:Plan Marshall": [
+   3
+  ],
+  "photo:conferencia de San Francisco 1945": [
+   7
+  ],
+  "photo:Stalin 1945": [
+   2
+  ],
+  "photo:bloqueo de Berlín": [
+   1
+  ],
+  "video:Berlin airlift": [
+   2
+  ],
+  "photo:Francia Cuarta República": [
+   4
+  ],
+  "photo:Retirada republicana 1939": [
+   2
+  ],
+  "photo:Segunda República 1931": [
+   1
   ]
  },
  "picks": {},
@@ -202,7 +312,7 @@
      "free": true
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/iEBh71JKejXQsvnKZiYR/XBjUKtDo1OUr5MgIqQrt/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=HASOKTN7egNNt1fFv8JfF6O8GFw=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/iEBh71JKejXQsvnKZiYR/XBjUKtDo1OUr5MgIqQrt/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=HI42udJ3UGLP6tVuh9f04271iFo=",
    "gen": "XBjUKtDo1OUr5MgIqQrt"
   },
   {
@@ -225,7 +335,7 @@
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/oqNOghSqce3dUV4kRfqb/nf8qwGvMoVdOSMzHm7LS/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=BXDH9jiM3U57ZzHFUWljuF1AJx4=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/oqNOghSqce3dUV4kRfqb/nf8qwGvMoVdOSMzHm7LS/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=yfLLcxsvzHH6LtCw1hsAQpqADEw=",
    "gen": "nf8qwGvMoVdOSMzHm7LS"
   },
   {
@@ -259,13 +369,9 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u3_1.jpg"
-    },
-    {
-     "photo": "Cortes Segunda República",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/pAjQjPc2dyqUH5izqnlG/ARapf9ZWUjFlHC8fUBmV/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=rRR4u5E_Si98eGEHN1LSkB3BINQ=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/pAjQjPc2dyqUH5izqnlG/ARapf9ZWUjFlHC8fUBmV/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=9xD5TA3idyEvNgd5UkcRUwCbggQ=",
    "gen": "ARapf9ZWUjFlHC8fUBmV"
   },
   {
@@ -303,19 +409,9 @@
        }
       ]
      }
-    },
-    {
-     "video": "Europe 1939 newsreel",
-     "src": "commons,archive",
-     "old": true,
-     "free": true
-    },
-    {
-     "photo": "Europa 1939",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/mmrRlaRIOHDc08mzqrNr/atOSeELj8cFacw3qVaoq/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=C45ciF7rrjkicRBDQ0cUdnhHsF0=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/mmrRlaRIOHDc08mzqrNr/atOSeELj8cFacw3qVaoq/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=whgvYI6yg00a6pdS_g5LvCZMKz4=",
    "gen": "atOSeELj8cFacw3qVaoq"
   },
   {
@@ -330,7 +426,7 @@
     "title": "¿Y si la República hubiera ganado la Guerra Civil?",
     "sub": "La España real frente a la que pudo ser"
    },
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/hLIUFTbk7q4ZxFYS9XDJ/UXIZaJnE1WmccLQTMoI6/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=HGbnruFr48FlFJ9eGkBNakCwCfE=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/hLIUFTbk7q4ZxFYS9XDJ/UXIZaJnE1WmccLQTMoI6/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=6foHlbPJlNQHRkV8-IfHf_nmjok=",
    "gen": "UXIZaJnE1WmccLQTMoI6"
   },
   {
@@ -351,7 +447,7 @@
      "ai": "jobs/republica_ganadora_v2/ai_free/u6_3.jpg"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/ru6taBrfIBee5evq2H1q/AlCt6lrK9SyRcub4Bo9q/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=v74jOUl4OfhvY8a7abeKL-hNuu0=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/ru6taBrfIBee5evq2H1q/AlCt6lrK9SyRcub4Bo9q/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=C20WB8fepTp4h9lMM9zX_Qyrdpo=",
    "gen": "AlCt6lrK9SyRcub4Bo9q"
   },
   {
@@ -389,17 +485,9 @@
     {
      "photo": "Elecciones 1936 España",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "urna electoral 1936",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Cortes 1936",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/wzi4QxPM8qSzbSnpVt4e/MkoG6B2cJHd1AMO0uxYd/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=kYVh3Ao-1SzrchZU-sTkbMgwfJ8=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/wzi4QxPM8qSzbSnpVt4e/MkoG6B2cJHd1AMO0uxYd/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=lE3LDIDJmgFYZqKA2PlXbT4vNMI=",
    "gen": "MkoG6B2cJHd1AMO0uxYd"
   },
   {
@@ -416,13 +504,9 @@
       "text": "Los historiadores discrepan sobre si el fraude cambió el resultado.",
       "attrib": "Resumen del debate académico de 2017-2018"
      }
-    },
-    {
-     "photo": "Madrid 1936 calle",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/jgdehWQDxRb91pTZQkiN/74i8XqYKFsVH8YfbiqoI/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=vPdmOvcslDlO47c4XNGzzYhRx-s=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/jgdehWQDxRb91pTZQkiN/74i8XqYKFsVH8YfbiqoI/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=TBb_Zb5BeJsUhGmavJdOsQUdxRQ=",
    "gen": "74i8XqYKFsVH8YfbiqoI"
   },
   {
@@ -435,13 +519,9 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u9_1.jpg"
-    },
-    {
-     "photo": "elecciones España 1933",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/Q3Zhq70Iawlrg0kMYRzA/scYVQpaDGtQccViTNNo0/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=tx_0qhgAmmm95JNh2PppeN1GNxY=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/Q3Zhq70Iawlrg0kMYRzA/scYVQpaDGtQccViTNNo0/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=sBCDNknKzclDCx0ODWO595BpbAA=",
    "gen": "scYVQpaDGtQccViTNNo0"
   },
   {
@@ -457,22 +537,14 @@
      }
     },
     {
-     "photo": "Madrid 1936 calle",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "ai": "jobs/republica_ganadora_v2/ai_free/u10_2.jpg"
-    },
-    {
-     "photo": "Madrid julio 1936",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "photo": "iglesia quemada 1936",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/sfSWPZ4BLrV7ncivQnou/FzQB8osiQ7FTjgP3vwrW/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=sOWHKXdVZCi4PMLVBxV2MngRnMo=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/sfSWPZ4BLrV7ncivQnou/FzQB8osiQ7FTjgP3vwrW/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=BPRT86hwXvrWQIUH8jTzxUVZ9ig=",
    "gen": "FzQB8osiQ7FTjgP3vwrW"
   },
   {
@@ -492,13 +564,9 @@
     {
      "file": "jobs/republica_ganadora_v2/video_ia/u11_2.mp4",
      "video_ia": "u11_2"
-    },
-    {
-     "photo": "Calvo Sotelo",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/djZjmtPTY0NSmBfwDs63/Xn6LTrp3NsXaifkTLhsz/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=ifE3sKtVKI9NXL1miwgl8UpX4mU=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/djZjmtPTY0NSmBfwDs63/Xn6LTrp3NsXaifkTLhsz/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=Z4sTbSbJJ-q4pqVrs60NL6YR_yE=",
    "gen": "Xn6LTrp3NsXaifkTLhsz"
   },
   {
@@ -515,15 +583,9 @@
     {
      "photo": "golpe 18 julio 1936",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "video": "Madrid julio 1936",
-     "src": "commons,archive",
-     "old": true,
-     "free": true
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/U8mSifc5pN2RnDFVb2vl/jhFIs0v4nExjChxf0Qd1/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=I0YW7bhgi2Vwf_VE6geCWEY3qzg=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/U8mSifc5pN2RnDFVb2vl/jhFIs0v4nExjChxf0Qd1/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=xdlb7p5Rvneka2NYeypx9IGezGk=",
    "gen": "jhFIs0v4nExjChxf0Qd1"
   },
   {
@@ -546,7 +608,7 @@
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/KYejBbm1aYUTBJqz0ohh/hfVnOT1GqBiLjHNKMG2F/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=huIE7Q1WEiT0PiYiXxoZy0J5drY=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/KYejBbm1aYUTBJqz0ohh/hfVnOT1GqBiLjHNKMG2F/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=juwQ9TQO5CeBbP92e5yiqhX2AH8=",
    "gen": "hfVnOT1GqBiLjHNKMG2F"
   },
   {
@@ -579,15 +641,11 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Madrid posguerra",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "photo": "cartilla racionamiento",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/yQw6JSpHU3kCmpjsrwNA/TKZFqOxBfSdM4Zn48sxI/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=mpp1sSkGBwpIR60OGtuuyd6kqog=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/yQw6JSpHU3kCmpjsrwNA/TKZFqOxBfSdM4Zn48sxI/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=bIXIPIK1XD2O2E5-nm0L2c6BeMM=",
    "gen": "TKZFqOxBfSdM4Zn48sxI"
   },
   {
@@ -620,19 +678,11 @@
      }
     },
     {
-     "photo": "España años 60 turismo",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "photo": "SEAT 600",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "España 1959",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/blGAREN3iNCNxyplSH2B/j4vm2sosE33wubLLnq5h/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=zWUV8nFWlhV-mGrKK_rAc9Dv5aA=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/blGAREN3iNCNxyplSH2B/j4vm2sosE33wubLLnq5h/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=miMxhRvbqg9eqHVGPGaUzew3hSw=",
    "gen": "j4vm2sosE33wubLLnq5h"
   },
   {
@@ -663,17 +713,9 @@
     {
      "photo": "SEAT 600",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Benidorm años 60",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "SEAT 600 1960",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/jW1Y1d3YffOW7j14zssR/SYLIIoSo5taFksJ1KDyx/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=IGHNd0lFbyiZz2WxwIl0ns_NJXs=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/jW1Y1d3YffOW7j14zssR/SYLIIoSo5taFksJ1KDyx/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=Nozlvsg3X1elaxSJW1L9P2o1xuI=",
    "gen": "SYLIIoSo5taFksJ1KDyx"
   },
   {
@@ -686,13 +728,9 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u17_1.jpg"
-    },
-    {
-     "photo": "Madrid años 60",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/OW05McJb6HzRdjB7J5KV/VxpTS59IFpV2CO656Qk7/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=LeGfJBVGFAdkAXCiAZ2QtRiv9KM=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/OW05McJb6HzRdjB7J5KV/VxpTS59IFpV2CO656Qk7/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=4WbpmGGwXDN1XZYo_sYq6FymW9E=",
    "gen": "VxpTS59IFpV2CO656Qk7"
   },
   {
@@ -729,22 +767,14 @@
      }
     },
     {
-     "photo": "Prisioneros republicanos 1939",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "ai": "jobs/republica_ganadora_v2/ai_free/u18_2.jpg"
-    },
-    {
-     "photo": "exilio republicano Francia",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "photo": "refugiados españoles 1939",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/eXjvgN2SNmsBquK9nnAw/BYDYBNKRdA5h60hYI3x8/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=K0hvc2YLYY1CYcUv_0fyVz7Inps=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/eXjvgN2SNmsBquK9nnAw/BYDYBNKRdA5h60hYI3x8/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=pyVeT7MDVuI5D4hzMYlO2qbGjtI=",
    "gen": "BYDYBNKRdA5h60hYI3x8"
   },
   {
@@ -761,15 +791,9 @@
     {
      "photo": "Franco Eisenhower 1959",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "video": "Franco 1959",
-     "src": "commons,archive",
-     "old": true,
-     "free": true
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/dUuMhyXvemQ2REDApWhh/2PLXk0cs0AzkWlnLBUTz/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=sG61NWr3RiZebQ3Gf52vQ5HuH-4=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/dUuMhyXvemQ2REDApWhh/2PLXk0cs0AzkWlnLBUTz/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=hzjwNrbAnC1_FXWsDP6Isq9f8Hg=",
    "gen": "2PLXk0cs0AzkWlnLBUTz"
   },
   {
@@ -794,7 +818,7 @@
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/3KZrbtHR0XC9d3ottu1X/i5KjQGJ5Hf0nssI36xqt/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=hLi7jQR_vWl02w7FYZPY1C4-crc=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/3KZrbtHR0XC9d3ottu1X/i5KjQGJ5Hf0nssI36xqt/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=AsWShTslVFUhQbUpkC2Q-ke2kL4=",
    "gen": "i5KjQGJ5Hf0nssI36xqt"
   },
   {
@@ -819,10 +843,6 @@
       "Socialista",
       "real"
      ]
-    },
-    {
-     "photo": "Madrid 1939 guerra civil",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -882,7 +902,7 @@
      }
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/zlWqusxwudnPnwDn9kD1/uZhdcFhAHLSQRFInXFLu/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=Ly6YhJ0YPTdU5b_nOexK4AVY0_U=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/zlWqusxwudnPnwDn9kD1/uZhdcFhAHLSQRFInXFLu/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=P2Q738XG1CBVDdvRNThrffEJD-E=",
    "gen": "uZhdcFhAHLSQRFInXFLu"
   },
   {
@@ -899,13 +919,9 @@
     {
      "photo": "Segismundo Casado",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Madrid marzo 1939",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/JNWpjn3jrRW1nDz1kXw3/I71aR4kffXClzpql7VlA/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=FaIB31bxSuVnsAlvoHHn7KJn7cA=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/JNWpjn3jrRW1nDz1kXw3/I71aR4kffXClzpql7VlA/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=dv8GowaSONAuo6RZEQlYVJAmflQ=",
    "gen": "I71aR4kffXClzpql7VlA"
   },
   {
@@ -994,7 +1010,7 @@
      }
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/T2XCuoTFFKHSbDyUk8xq/rGGZpADatL4fOvNsx83F/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=qEk22nEhI4U0AMIxS2wuszj6PRw=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/T2XCuoTFFKHSbDyUk8xq/rGGZpADatL4fOvNsx83F/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=xqe_QWisSPwOLYexTJkSUFi5_o8=",
    "gen": "rGGZpADatL4fOvNsx83F"
   },
   {
@@ -1007,13 +1023,9 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u24_1.jpg"
-    },
-    {
-     "photo": "Consejo de Defensa Madrid 1939",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/6QZhrJWd5C12vdM4SAIM/hiYYClpLJtH7mM2Z5sT5/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=-ymm8EqS4pJnjv7HRKjhNIClxJU=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/6QZhrJWd5C12vdM4SAIM/hiYYClpLJtH7mM2Z5sT5/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=E_echwnFp3hqLrIDiYEWWTUra00=",
    "gen": "hiYYClpLJtH7mM2Z5sT5"
   },
   {
@@ -1050,7 +1062,7 @@
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/DXVKnkZaBZLgJs2Vchth/03Nnb3K1kVGCHONn6A87/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=LElMpfVs3-MamYw4p7gEVxZEWs8=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/DXVKnkZaBZLgJs2Vchth/03Nnb3K1kVGCHONn6A87/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=0MH0uH-NF26S9mMhpyZgLa2Uo50=",
    "gen": "03Nnb3K1kVGCHONn6A87"
   },
   {
@@ -1065,10 +1077,6 @@
      "ai": "jobs/republica_ganadora_v2/ai_free/u26_1.jpg"
     },
     {
-     "photo": "CNT milicias 1936",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "photo": "Barcelona 1936",
      "src": "commons,loc,europeana,smithsonian"
     },
@@ -1077,7 +1085,7 @@
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/L33CMKQzVW1tP7pWFmeF/wcVgXgQ6ZJBDpAwU6g03/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=4UlbLVtP-XlxgPOZsy1UOWktTkw=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/L33CMKQzVW1tP7pWFmeF/wcVgXgQ6ZJBDpAwU6g03/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=9IBD7mD0fsqCpgxQI_mP_Bfom0M=",
    "gen": "wcVgXgQ6ZJBDpAwU6g03"
   },
   {
@@ -1093,13 +1101,9 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u27_2.jpg"
-    },
-    {
-     "photo": "prisioneros Guerra Civil",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/Qdwt1f6kqxguFY5tJz8M/1n56ag2fa4vedTB56kRR/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=V3dQLoZJ4UthvVgO33kbAbOzD0c=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/Qdwt1f6kqxguFY5tJz8M/1n56ag2fa4vedTB56kRR/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=cvk10jI_ib44m3G97mslsbHRPy4=",
    "gen": "1n56ag2fa4vedTB56kRR"
   },
   {
@@ -1114,7 +1118,7 @@
      "ai": "jobs/republica_ganadora_v2/ai_free/u28_1.jpg"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/8j2nChmZ2oYdEQIyFx4w/rBot7qbfNn965fmSdbYU/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=QnG6YfjG-VHV5_QYO3KcLlZso0o=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/8j2nChmZ2oYdEQIyFx4w/rBot7qbfNn965fmSdbYU/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=AfFnDMhxw1x1WyIQVl1K5hwW7hQ=",
    "gen": "rBot7qbfNn965fmSdbYU"
   },
   {
@@ -1196,17 +1200,9 @@
     {
      "photo": "Ejército Popular República",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Brigadas Internacionales",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "batalla del Ebro",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/TQUDYanmddhEF1i4kVGM/EplwRQNWlxtElht0Mfi2/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=ulLYXjc3hlDQA1GEAQh2uC4nbdU=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/TQUDYanmddhEF1i4kVGM/EplwRQNWlxtElht0Mfi2/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=FiL-pKaT45GYmjgALewbvTH08i4=",
    "gen": "EplwRQNWlxtElht0Mfi2"
   },
   {
@@ -1221,7 +1217,7 @@
      "ai": "jobs/republica_ganadora_v2/ai_free/u30_1.jpg"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/hJbTsGMvrxVXySwwMxZP/RGIiRg51dg4eEfkphFkg/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=F5nPFgwXA3GVmA-fI7pXj1mI5FA=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/hJbTsGMvrxVXySwwMxZP/RGIiRg51dg4eEfkphFkg/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=i8SUWEy94DuUh6nrtZQ4cbVMleU=",
    "gen": "RGIiRg51dg4eEfkphFkg"
   },
   {
@@ -1291,19 +1287,9 @@
       "Presidente",
       "real"
      ]
-    },
-    {
-     "photo": "Praga 1948",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "video": "Prague 1948",
-     "src": "commons,archive",
-     "old": true,
-     "free": true
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/T98PyPgSRBHPJMVhdlth/So1yY3Cs2gOpSqGralhN/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=NN683CUxP6N4x5RzNVEcehf__iQ=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/T98PyPgSRBHPJMVhdlth/So1yY3Cs2gOpSqGralhN/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=7dDOT_BY61XnBbpCEz8EqNfFr1g=",
    "gen": "So1yY3Cs2gOpSqGralhN"
   },
   {
@@ -1322,7 +1308,7 @@
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/rtFWCpXNcr0zcgmIbIsc/fHB8XzV8DLSi5PxnL7Es/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=B9ed2UvDnN3XcoJPfvyKbxbeuSY=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/rtFWCpXNcr0zcgmIbIsc/fHB8XzV8DLSi5PxnL7Es/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=H4BaPPghFJTxd-_cPDhPZ5Hmnk0=",
    "gen": "fHB8XzV8DLSi5PxnL7Es"
   },
   {
@@ -1362,7 +1348,7 @@
      }
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/CZchaiw5tUH2CacJQ5T8/B4aTHA96sLtrgtZpRJXf/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=JSPuvMIXoCVSeA2W9XJblR21ZY8=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/CZchaiw5tUH2CacJQ5T8/B4aTHA96sLtrgtZpRJXf/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=bOYfw-w4g7wuWEeh5i7sV5Y1XO8=",
    "gen": "B4aTHA96sLtrgtZpRJXf"
   },
   {
@@ -1377,7 +1363,7 @@
      "ai": "jobs/republica_ganadora_v2/ai_free/u34_1.jpg"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/Oc1Dqeyk8qXDIQFGdDtL/Y0Kbp38joeDWTbMY6KMH/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=SX0ED0UPFSLXTd1u3UlolUSBW9Y=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/Oc1Dqeyk8qXDIQFGdDtL/Y0Kbp38joeDWTbMY6KMH/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=-ZWZ9Z8OS-AnCqo_N0_LJESTbRs=",
    "gen": "Y0Kbp38joeDWTbMY6KMH"
   },
   {
@@ -1386,18 +1372,10 @@
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Bombardeo de Madrid guerra civil",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "ai": "jobs/republica_ganadora_v2/ai_free/u35_2.jpg"
-    },
-    {
-     "photo": "hambre posguerra España",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/K7vOPfe2ut772TGoHM5O/IAtOSV0Ftz4147bPbK83/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=8mWFhZG7h70tju7M3uR9RzFGSV4=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/K7vOPfe2ut772TGoHM5O/IAtOSV0Ftz4147bPbK83/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=asNp0CFlX_LRsOxeE35Cbep9Tik=",
    "gen": "IAtOSV0Ftz4147bPbK83"
   },
   {
@@ -1418,13 +1396,9 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u36_2.jpg"
-    },
-    {
-     "photo": "Barcelona 1939",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/npfnrRIi3Io7pcQXePih/BNes9mMqrwShrNeftf9R/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=x7sD-OHO-4s7VcokqOSQQGPQ7u0=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/npfnrRIi3Io7pcQXePih/BNes9mMqrwShrNeftf9R/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=R7k1RoW5OhTNTYfC-3sY60efd7o=",
    "gen": "BNes9mMqrwShrNeftf9R"
   },
   {
@@ -1438,10 +1412,6 @@
       "to": 510,
       "label": "toneladas de oro enviadas a Moscú · octubre de 1936"
      }
-    },
-    {
-     "photo": "Oro de Moscú",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -1506,13 +1476,9 @@
     {
      "photo": "oro Banco de España",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Moscú 1936",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/0RQwhzU4HBLuGzc8zXHu/7YxiDzPyoyjMM8zz0QQI/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=e7wy2MeZeVuXg0Qqpw2clCCx-_E=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/0RQwhzU4HBLuGzc8zXHu/7YxiDzPyoyjMM8zz0QQI/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=LwWhz1X2VVUh075iN4FQl9AQVYc=",
    "gen": "7YxiDzPyoyjMM8zz0QQI"
   },
   {
@@ -1531,7 +1497,7 @@
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/4GB4JWrEzMvDbSccptPD/NRJbP7nwDMUhqUJAu3ur/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=2VRtgux98UqMZ0gQvqWgCASi3bc=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/4GB4JWrEzMvDbSccptPD/NRJbP7nwDMUhqUJAu3ur/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=LdHg09_5vAHVV4q6aEcn9QKL3l0=",
    "gen": "NRJbP7nwDMUhqUJAu3ur"
   },
   {
@@ -1630,13 +1596,9 @@
     {
      "photo": "Daladier 1938",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "No Intervención 1936",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/ruW5rJir7NJ3euhHcxO6/aEDijfcassSSTCvrAGV9/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=mq2pYvgs6EpeIj5eVUQAaDkWB4o=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/ruW5rJir7NJ3euhHcxO6/aEDijfcassSSTCvrAGV9/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=9T3u8CF1QiHpjF39alRcqUhX9TQ=",
    "gen": "aEDijfcassSSTCvrAGV9"
   },
   {
@@ -1651,15 +1613,11 @@
      "ai": "jobs/republica_ganadora_v2/ai_free/u40_1.jpg"
     },
     {
-     "photo": "reforma agraria 1936",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "photo": "campesinos Andalucía",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/jNbYrAqd2vIayxLqrN4B/jWfCGHb4uYUVgaTmu2XP/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=aSp45-psRt6Fag0oddDKge9itK0=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/jNbYrAqd2vIayxLqrN4B/jWfCGHb4uYUVgaTmu2XP/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=V2MtKsRaeU2YdDkGD37hCFIZ78Y=",
    "gen": "jWfCGHb4uYUVgaTmu2XP"
   },
   {
@@ -1699,7 +1657,7 @@
      "ai": "jobs/republica_ganadora_v2/ai_free/u41_1.jpg"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/J6LJOXd51SAxFoKFozNb/zUKFTvwDnts8ytEoSl8F/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=ju5Dt0NXqWaqSvZtr_im4eN1V9s=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/J6LJOXd51SAxFoKFozNb/zUKFTvwDnts8ytEoSl8F/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=3mh_DO7a8LOmvz5QdJFU0WyxSKU=",
    "gen": "zUKFTvwDnts8ytEoSl8F"
   },
   {
@@ -1802,7 +1760,7 @@
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/UV2E8P5zMaAI5nisZwh9/wyWRqkFB5WDAAUgxKXcx/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=CHIoLVvPzY4Ce3S_xLZ7mq64D3c=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/UV2E8P5zMaAI5nisZwh9/wyWRqkFB5WDAAUgxKXcx/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=qtXCdlmRJjqjhNjBwsr-JzfGM5Q=",
    "gen": "wyWRqkFB5WDAAUgxKXcx"
   },
   {
@@ -1821,7 +1779,7 @@
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/T9ShkyGpzJKAIXNl4fNE/THdCqJ33tkItlTAjfhvG/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=m2wijBAf08IrWDPQpdZFXEglxEY=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/T9ShkyGpzJKAIXNl4fNE/THdCqJ33tkItlTAjfhvG/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=k-2r93m2vvuuMmO58pqgG9SJoAA=",
    "gen": "THdCqJ33tkItlTAjfhvG"
   },
   {
@@ -1861,15 +1819,9 @@
        ]
       ]
      }
-    },
-    {
-     "video": "Molotov Ribbentrop 1939",
-     "src": "commons,archive",
-     "old": true,
-     "free": true
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/DESHl2ankE1itcAxdDoa/VxaaGO9vC7ofgWXv5MmS/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=laOi5dYwbqkmzxbN8GFYFI4A2vI=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/DESHl2ankE1itcAxdDoa/VxaaGO9vC7ofgWXv5MmS/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=4RQvO5lCBZ9UvNRfnRH9dZR1hYI=",
    "gen": "VxaaGO9vC7ofgWXv5MmS"
   },
   {
@@ -1937,7 +1889,7 @@
      }
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/oJgllmop65w6LQktmaUL/6bZz0cyUx06ybitUBZ91/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=F1Y4gsZUsCzuFdpoHDFNP2vvL28=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/oJgllmop65w6LQktmaUL/6bZz0cyUx06ybitUBZ91/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=zP5HsFje_1O6BvQblgQyr20fyMU=",
    "gen": "6bZz0cyUx06ybitUBZ91"
   },
   {
@@ -2020,15 +1972,9 @@
     {
      "photo": "Mussolini 1939",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "video": "invasión Polonia 1939",
-     "src": "commons,archive",
-     "old": true,
-     "free": true
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/bBcKqVpYZHp5Z3rgDEPo/31XvbiTeoTpk88CMTFxB/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=nFmcPleJusp_ZhPy9MzfNmZKDFc=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/bBcKqVpYZHp5Z3rgDEPo/31XvbiTeoTpk88CMTFxB/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=Yt8qYyA8boVreqXdzQdrldcEo_A=",
    "gen": "31XvbiTeoTpk88CMTFxB"
   },
   {
@@ -2047,7 +1993,7 @@
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/bk4NrfPmUtqq1A2GvEPF/q9Cw1JORoLFfqP3fznVF/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=cw10wnCsZNqjD1IsaiCk1mSfcy4=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/bk4NrfPmUtqq1A2GvEPF/q9Cw1JORoLFfqP3fznVF/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=SNnoxqbmDbUjGm67eVpo7kQmuTM=",
    "gen": "q9Cw1JORoLFfqP3fznVF"
   },
   {
@@ -2083,7 +2029,7 @@
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/BIooZzfUvHi7aQrGBEZq/gvHT1oDlx7xRzogF8Mv4/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=-o7qDPb3sYk5BMFDrC_W188Akyc=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/BIooZzfUvHi7aQrGBEZq/gvHT1oDlx7xRzogF8Mv4/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=mGMNE-D1KjbZlB5U7YmGYgX7R0U=",
    "gen": "gvHT1oDlx7xRzogF8Mv4"
   },
   {
@@ -2134,7 +2080,7 @@
      }
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/oATHv96SfmwKDcjO4VS6/WlHUADyzlwOPcXNfx5cf/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=OUm2pjxKMZNb1orgcYbHdJkOQsM=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/oATHv96SfmwKDcjO4VS6/WlHUADyzlwOPcXNfx5cf/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=657vKhoIjeuiI4gdRb8SauLjxEs=",
    "gen": "WlHUADyzlwOPcXNfx5cf"
   },
   {
@@ -2147,13 +2093,9 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u50_1.jpg"
-    },
-    {
-     "photo": "Franco 1941",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/tu0M2T5MI01c2AYpPpe9/5TKqxvNB6OLZvnNvmGmO/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=52wowx9EX0Lw-K0LgGJui5N2Iu0=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/tu0M2T5MI01c2AYpPpe9/5TKqxvNB6OLZvnNvmGmO/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=eGsyQDuE_z35R1yOAVeeYg2TP88=",
    "gen": "5TKqxvNB6OLZvnNvmGmO"
   },
   {
@@ -2244,13 +2186,9 @@
     {
      "photo": "Línea Maginot",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Pirineos frontera",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/xFGKqMTx8mpGgXse554F/EQTTK17wFvWW2RQsREQQ/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=tuTZzoiW_N80o3t9P-GKwC7-faE=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/xFGKqMTx8mpGgXse554F/EQTTK17wFvWW2RQsREQQ/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=_iCbBqA8_TtXXF15Wo-aYhv5Gk4=",
    "gen": "EQTTK17wFvWW2RQsREQQ"
   },
   {
@@ -2323,15 +2261,11 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "flota italiana 1940",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "photo": "Gibraltar 1940",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/VuHjkFSNLqO93k1BE8qJ/CGtE7AXoOzqWcC8af8J7/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=pHn2Ao41y1tpK1-fByQZ3obQlZM=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/VuHjkFSNLqO93k1BE8qJ/CGtE7AXoOzqWcC8af8J7/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=_20PKlrsft7cQAhQBjSDbAsJ1to=",
    "gen": "CGtE7AXoOzqWcC8af8J7"
   },
   {
@@ -2354,7 +2288,7 @@
      "ai": "jobs/republica_ganadora_v2/ai_free/u53_1.jpg"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/IvaxvhxUgPtQoHV5n60G/fpLH08vRBx4gHvIvdr62/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=vkmBa2k5o9ECmQkstA3x8tmGZU8=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/IvaxvhxUgPtQoHV5n60G/fpLH08vRBx4gHvIvdr62/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=GKz_2FhAjviZMiy1DampvEhBgok=",
    "gen": "fpLH08vRBx4gHvIvdr62"
   },
   {
@@ -2388,13 +2322,9 @@
     {
      "photo": "bombardeo Barcelona 1938",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Gibraltar",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/4Vdh0ZRRP1YqePkPkX2G/52MMmMRsmvOb5ZwlL8DB/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=O5ByhDLby8uOf_xYgHdD6QfgXJo=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/4Vdh0ZRRP1YqePkPkX2G/52MMmMRsmvOb5ZwlL8DB/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=SkQWxo8RQ2oIbcEXgkipo4tNby8=",
    "gen": "52MMmMRsmvOb5ZwlL8DB"
   },
   {
@@ -2409,7 +2339,7 @@
      "ai": "jobs/republica_ganadora_v2/ai_free/u55_1.jpg"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/lynzfm8TswC2dcdAWy3B/mMHXRg2h7aZhxPywRhNz/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=jTvQLOg6_V4zxYMF0tK8S5rutl8=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/lynzfm8TswC2dcdAWy3B/mMHXRg2h7aZhxPywRhNz/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=qoRJGhzKW_GGrhehlGCmgfDEZLs=",
    "gen": "mMHXRg2h7aZhxPywRhNz"
   },
   {
@@ -2495,15 +2425,9 @@
     {
      "photo": "Yalta 1945",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "video": "Liberation Paris 1944",
-     "src": "commons,archive",
-     "old": true,
-     "free": true
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/RPU5t6AhcOGQe0YCzkjE/j3bI0zBOUO3P5S55KNZg/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=1EX5Tiu0lEf3_3BtHW-3JEhvD1M=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/RPU5t6AhcOGQe0YCzkjE/j3bI0zBOUO3P5S55KNZg/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=00wRDSC0ftMcxdXRpPV9_Agd3y8=",
    "gen": "j3bI0zBOUO3P5S55KNZg"
   },
   {
@@ -2537,19 +2461,11 @@
      }
     },
     {
-     "photo": "España Naciones Unidas 1955",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "photo": "Plan Marshall",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "ONU 1955",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/74oJ6yc4p2mfQcD4BMjt/MWBCBTbM5UzJQxmukuti/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=lB2gLHUiPKtOqEQSFx8hfaVQyOk=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/74oJ6yc4p2mfQcD4BMjt/MWBCBTbM5UzJQxmukuti/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=SRXgLNmuFEShmOwSiHocvj6vqlE=",
    "gen": "MWBCBTbM5UzJQxmukuti"
   },
   {
@@ -2564,15 +2480,11 @@
      "ai": "jobs/republica_ganadora_v2/ai_free/u58_1.jpg"
     },
     {
-     "photo": "Plan Marshall cartel",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "photo": "conferencia de San Francisco 1945",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/TvvRCxpV8Qfu0RbD2a8a/ZpdlkBj40N0NgIRf4arO/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=1br3MA9cHLVFQlKMye2ClPlVoEY=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/TvvRCxpV8Qfu0RbD2a8a/ZpdlkBj40N0NgIRf4arO/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=gflj8SyjZH0n0AuLH3DIWLx_TuY=",
    "gen": "ZpdlkBj40N0NgIRf4arO"
   },
   {
@@ -2656,7 +2568,7 @@
      "free": true
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/YOAdYdnLNwowD6CNArTc/swSk4qynfLYESxIEhnee/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=jqC7_280a-9r6RPbjN1n1leMbsc=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/YOAdYdnLNwowD6CNArTc/swSk4qynfLYESxIEhnee/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=4-2qPKpocKe0B8EFoGAe-YAEvso=",
    "gen": "swSk4qynfLYESxIEhnee"
   },
   {
@@ -2681,13 +2593,9 @@
     {
      "photo": "Francia Cuarta República",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Helsinki 1946",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/vhRxFYgN3YeCTTlu0UnR/nP39fkgp1kPGMcO9Khvg/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=3cyzWSYCPRb-s-xfFKqCmU1e4wo=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/vhRxFYgN3YeCTTlu0UnR/nP39fkgp1kPGMcO9Khvg/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=Fn6iW4j8MHnjTiPz-r8DgKSH4Js=",
    "gen": "nP39fkgp1kPGMcO9Khvg"
   },
   {
@@ -2700,13 +2608,9 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u61_1.jpg"
-    },
-    {
-     "photo": "Madrid 1936 República",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/flxGuAGGsSJX2FVh2J9C/7N9O8KXzVOTJ9swI8lv5/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=T3nhiKiGCynXk3wG9lkq8KWREXA=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/flxGuAGGsSJX2FVh2J9C/7N9O8KXzVOTJ9swI8lv5/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=oWFzSbw-mRBbrJ0GXEoQ1aT0t9E=",
    "gen": "7N9O8KXzVOTJ9swI8lv5"
   },
   {
@@ -2729,7 +2633,7 @@
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/WZVs1PBUVZ7nSfXnD18F/xPZWPiQBIAfHh5xONPv3/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=BZHWYg5jh7QnkPoTVscP-lNJ8UU=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/WZVs1PBUVZ7nSfXnD18F/xPZWPiQBIAfHh5xONPv3/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=pfw4c5CKDx1YzF9lzYEWxnV7DfE=",
    "gen": "xPZWPiQBIAfHh5xONPv3"
   },
   {
@@ -2750,7 +2654,7 @@
      "video_ia": "u63_1"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/d3JmER6m29NHUtsoeHtF/iJjxgnljvNPDvzobQtXP/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=2kCIsXFzNuqka6Nha3vAwOgYfCc=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/d3JmER6m29NHUtsoeHtF/iJjxgnljvNPDvzobQtXP/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=cGIxoWPbBxCDZZAKe82xf4iz4fM=",
    "gen": "iJjxgnljvNPDvzobQtXP"
   },
   {
@@ -2766,7 +2670,7 @@
      "ai": "jobs/republica_ganadora_v2/ai_free/u64_1.jpg"
     }
    ],
-   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/oePSDl62W2YZMlmcWQ5Y/53gDyciyMTUQnyTph9L0/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=dhTwLUJPCnGnVdBjlbsvzJjsbmE=",
+   "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/oePSDl62W2YZMlmcWQ5Y/53gDyciyMTUQnyTph9L0/content.mp3?Expires=1796234400&KeyName=assets-cdn-key-1&Signature=siMV_iQTj3U0YnjARurEO1k5V5w=",
    "gen": "53gDyciyMTUQnyTph9L0"
   }
  ]

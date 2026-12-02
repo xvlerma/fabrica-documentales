@@ -90,7 +90,8 @@ DATA = {
  'u53_0': lst('Tres caminos (hipótesis)', 'España entra con los aliados', 'España se queda fuera', 'España es invadida'),
 }
 
-QUITAR = {'elecciones generales España febrero 1936 Frente Popular', 'Guardia de Asalto Madrid 1936', 'Manuel Azaña presidente de la República 1936'}  # el casting no dio material coherente
+QUITAR = {'Cortes 1936', 'España Naciones Unidas 1955', 'No Intervención 1936', 'Brigadas Internacionales', 'hambre posguerra España', 'elecciones generales España febrero 1936 Frente Popular', 'Europa 1939', 'Gibraltar', 'Plan Marshall cartel', 'España años 60 turismo', 'Helsinki 1946', 'Moscú 1936', 'Manuel Azaña presidente de la República 1936', 'prisioneros Guerra Civil', 'batalla del Ebro', 'Madrid posguerra', 'Calvo Sotelo', 'elecciones España 1933', 'Guardia de Asalto Madrid 1936', 'Madrid años 60', 'Franco 1941', 'Madrid julio 1936', 'Praga 1948', 'Madrid 1939 guerra civil', 'Madrid marzo 1939', 'Madrid 1936 calle', 'flota italiana 1940', 'SEAT 600 1960', 'CNT milicias 1936', 'exilio republicano Francia', 'Barcelona 1939', 'Cortes Segunda República', 'Oro de Moscú', 'Prisioneros republicanos 1939', 'Bombardeo de Madrid guerra civil', 'Benidorm años 60', 'Pirineos frontera', 'Madrid 1936 República', 'reforma agraria 1936', 'ONU 1955', 'Consejo de Defensa Madrid 1939', 'España 1959', 'urna electoral 1936'}  # el casting no dio material coherente
+QUITAR_V = {'Franco 1959', 'Prague 1948', 'Europe 1939 newsreel', 'Liberation Paris 1944', 'Madrid julio 1936', 'Molotov Ribbentrop 1939', 'invasión Polonia 1939'}
 
 def shot(n, j, s):
     key = f'u{n}_{j}'; t = s[0]
@@ -99,6 +100,7 @@ def shot(n, j, s):
         lt = s[2].split(';') if len(s) > 2 and s[2] else None
         return _c(dict(photo=s[1], src='commons,loc,europeana,smithsonian', lt=lt))
     if t == 'pv':
+        if s[1] in QUITAR_V: return None
         return _c(dict(video=s[1], src='commons,archive', old=True, free=True))
     if t == 'a': return {'ai': AI[key]} if key in AI else None
     if t == 'v':

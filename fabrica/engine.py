@@ -399,10 +399,15 @@ def parte_largos(shots, job):
         d2 = s_['d'] - d1
         if d2 < 1.6: out.append(s_); continue
         a = dict(s_); a['d'] = d1; a['fadeout'] = 0
-        b = dict(s_, spec={'card': {'type': 'quote', 'text': frase}}, t=s_['t'] + d1, d=d2,
-                 lt=None, tr_in=None, fadein=0)
+        if job.get('partir_largos') == 'misma':
+            # misma imagen, otro movimiento de cámara: no se llena el montaje de tarjetas de texto
+            sp2 = {k: v for k, v in sp.items() if not k.startswith('gloss') and k not in ('lt', 'brand')}
+            b = dict(s_, spec=sp2, t=s_['t'] + d1, d=d2, lt=None, tr_in=None, fadein=0)
+        else:
+            b = dict(s_, spec={'card': {'type': 'quote', 'text': frase}}, t=s_['t'] + d1, d=d2,
+                     lt=None, tr_in=None, fadein=0)
         out += [a, b]; hechas += 1
-    if hechas: log(f'  {hechas} planos largos partidos con tarjeta de cita')
+    if hechas: log('  %d planos largos partidos (%s)' % (hechas, 'misma imagen' if job.get('partir_largos') == 'misma' else 'con tarjeta de cita'))
     return out
 
 

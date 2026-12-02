@@ -13,6 +13,7 @@
  "auto_sfx": {},
  "sfx_max": 5,
  "max_shot": 6.5,
+ "partir_largos": "misma",
  "min_shot": 1.6,
  "anchor_lead": 0.1,
  "bando": {
@@ -102,7 +103,83 @@
   "assets/intro/docuvox.mp4"
  ],
  "seed": 41,
- "qpicks": {},
+ "qpicks": {
+  "photo:Manuel Portela Valladares 1936": [
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Manuel_Portela_Valladares_1935_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 464,
+    "h": 694,
+    "dur": 0,
+    "title": "File:Manuel Portela Valladares 1935 (cropped).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/20/Manuel_Portela_Valladares_1935_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Manuel_Portela_Valladares_1935_(cropped).jpg",
+    "id": "wm81230282"
+   }
+  ],
+  "photo:Segismundo Casado 1939 Consejo Nacional de Defensa": [
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Los_l%C3%ADderes_del_Consejo_Nacional_de_Defensa_a_su_llegada_al_Reino_Unido_%28Segismundo_Casado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 998,
+    "h": 1330,
+    "dur": 0,
+    "title": "File:Los líderes del Consejo Nacional de Defensa a su llegada al Reino Unido (Segismundo Casado).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Los_l%C3%ADderes_del_Consejo_Nacional_de_Defensa_a_su_llegada_al_Reino_Unido_%28Segismundo_Casado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Los_l%C3%ADderes_del_Consejo_Nacional_de_Defensa_a_su_llegada_al_Reino_Unido_(Segismundo_Casado).jpg",
+    "id": "wm57595294"
+   }
+  ],
+  "photo:Klement Gottwald 1948": [
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Klement_Gottwald%2C_p%C5%99edseda_vl%C3%A1dy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 633,
+    "h": 900,
+    "dur": 0,
+    "title": "File:Klement Gottwald, předseda vlády.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Klement_Gottwald%2C_p%C5%99edseda_vl%C3%A1dy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Klement_Gottwald,_p%C5%99edseda_vl%C3%A1dy.jpg",
+    "id": "wm115906248"
+   }
+  ],
+  "photo:Conferencia de Yalta 1945 aliados": [
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Jalta-confer.jpg/1920px-Jalta-confer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 7031,
+    "h": 5630,
+    "dur": 0,
+    "title": "File:Jalta-confer.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Jalta-confer.jpg/1920px-Jalta-confer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "US Army Signal Corps",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Jalta-confer.jpg",
+    "id": "wm8012154"
+   }
+  ],
+  "photo:Guerra Fría 1947 telón de acero Europa bloques": [
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Atlas_Abierto_-_La_Guerra_Fr%C3%ADa_-_1945%E2%80%931949_-_Dos_bloques_frente_a_frente.png/1920px-Atlas_Abierto_-_La_Guerra_Fr%C3%ADa_-_1945%E2%80%931949_-_Dos_bloques_frente_a_frente.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2668,
+    "h": 1602,
+    "dur": 0,
+    "title": "File:Atlas Abierto - La Guerra Fría - 1945–1949 - Dos bloques frente a frente.png",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Atlas_Abierto_-_La_Guerra_Fr%C3%ADa_-_1945%E2%80%931949_-_Dos_bloques_frente_a_frente.png/1920px-Atlas_Abierto_-_La_Guerra_Fr%C3%ADa_-_1945%E2%80%931949_-_Dos_bloques_frente_a_frente.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Atlasabierto",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Atlas_Abierto_-_La_Guerra_Fr%C3%ADa_-_1945%E2%80%931949_-_Dos_bloques_frente_a_frente.png",
+    "id": "wm202829414"
+   }
+  ]
+ },
  "picks": {},
  "rev": 1,
  "units": [
@@ -116,11 +193,18 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Madrid abril 1939 fin de la Guerra Civil entrada tropas",
-     "src": "commons,met,cleveland"
+     "photo": "Guerra Civil Española 1939",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "ai": "jobs/republica_ganadora_v2/ai_free/u1_2.jpg"
+     "file": "jobs/republica_ganadora_v2/video_ia/u1_2.mp4",
+     "video_ia": "u1_2"
+    },
+    {
+     "video": "Spanish Civil War 1939",
+     "src": "commons,archive",
+     "old": true,
+     "free": true
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/iEBh71JKejXQsvnKZiYR/XBjUKtDo1OUr5MgIqQrt/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=HASOKTN7egNNt1fFv8JfF6O8GFw=",
@@ -136,6 +220,14 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u2_1.jpg"
+    },
+    {
+     "photo": "Spanish Civil War poster",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Madrid 1936",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/oqNOghSqce3dUV4kRfqb/nf8qwGvMoVdOSMzHm7LS/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=BXDH9jiM3U57ZzHFUWljuF1AJx4=",
@@ -172,6 +264,10 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u3_1.jpg"
+    },
+    {
+     "photo": "Cortes Segunda República",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/pAjQjPc2dyqUH5izqnlG/ARapf9ZWUjFlHC8fUBmV/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=rRR4u5E_Si98eGEHN1LSkB3BINQ=",
@@ -183,7 +279,8 @@
    "voice": "NEW",
    "shots": [
     {
-     "ai": "jobs/republica_ganadora_v2/ai_free/u4_0.jpg"
+     "file": "jobs/republica_ganadora_v2/video_ia/u4_0.mp4",
+     "video_ia": "u4_0"
     },
     {
      "card": {
@@ -211,6 +308,16 @@
        }
       ]
      }
+    },
+    {
+     "video": "Europe 1939 newsreel",
+     "src": "commons,archive",
+     "old": true,
+     "free": true
+    },
+    {
+     "photo": "Europa 1939",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/mmrRlaRIOHDc08mzqrNr/atOSeELj8cFacw3qVaoq/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=C45ciF7rrjkicRBDQ0cUdnhHsF0=",
@@ -232,28 +339,13 @@
    "gen": "UXIZaJnE1WmccLQTMoI6"
   },
   {
-   "k": "T",
-   "secs": 4.0,
-   "sting": "tema",
-   "chapter": true,
-   "card": {
-    "type": "title",
-    "title": "La República que se recuerda",
-    "sub": "Febrero de 1936"
-   }
-  },
-  {
    "k": "N",
    "text": "Dieciséis de febrero de mil novecientos treinta y seis. Gana el Frente Popular. El presidente del Gobierno, Manuel Portela Valladares, dimite el diecinueve, antes de que acabe el recuento.",
    "voice": "DOC",
    "shots": [
     {
-     "photo": "elecciones generales España febrero 1936 Frente Popular",
-     "src": "commons,met,cleveland"
-    },
-    {
      "photo": "Manuel Portela Valladares 1936",
-     "src": "commons,met,cleveland",
+     "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Portela Valladares",
       "Presidente del Gobierno",
@@ -300,8 +392,16 @@
      }
     },
     {
-     "photo": "colegio electoral España 1936 votantes cola",
-     "src": "commons,met,cleveland"
+     "photo": "Elecciones 1936 España",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "urna electoral 1936",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Cortes 1936",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/wzi4QxPM8qSzbSnpVt4e/MkoG6B2cJHd1AMO0uxYd/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=kYVh3Ao-1SzrchZU-sTkbMgwfJ8=",
@@ -321,6 +421,10 @@
       "text": "Los historiadores discrepan sobre si el fraude cambió el resultado.",
       "attrib": "Resumen del debate académico de 2017-2018"
      }
+    },
+    {
+     "photo": "Madrid 1936 calle",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/jgdehWQDxRb91pTZQkiN/74i8XqYKFsVH8YfbiqoI/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=vPdmOvcslDlO47c4XNGzzYhRx-s=",
@@ -336,6 +440,10 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u9_1.jpg"
+    },
+    {
+     "photo": "elecciones España 1933",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/Q3Zhq70Iawlrg0kMYRzA/scYVQpaDGtQccViTNNo0/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=tx_0qhgAmmm95JNh2PppeN1GNxY=",
@@ -354,11 +462,19 @@
      }
     },
     {
-     "photo": "Madrid 1936 disturbios calle primavera Guardia de Asalto",
-     "src": "commons,met,cleveland"
+     "photo": "Madrid 1936 calle",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u10_2.jpg"
+    },
+    {
+     "photo": "Madrid julio 1936",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "iglesia quemada 1936",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/sfSWPZ4BLrV7ncivQnou/FzQB8osiQ7FTjgP3vwrW/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=sOWHKXdVZCi4PMLVBxV2MngRnMo=",
@@ -370,8 +486,8 @@
    "voice": "DOC",
    "shots": [
     {
-     "photo": "José Calvo Sotelo diputado 1936",
-     "src": "commons,met,cleveland",
+     "photo": "José Calvo Sotelo",
+     "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Calvo Sotelo",
       "Diputado monárquico",
@@ -379,11 +495,12 @@
      ]
     },
     {
-     "photo": "Guardia de Asalto Madrid 1936",
-     "src": "commons,met,cleveland"
+     "file": "jobs/republica_ganadora_v2/video_ia/u11_2.mp4",
+     "video_ia": "u11_2"
     },
     {
-     "ai": "jobs/republica_ganadora_v2/ai_free/u11_2.jpg"
+     "photo": "Calvo Sotelo",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/djZjmtPTY0NSmBfwDs63/Xn6LTrp3NsXaifkTLhsz/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=ifE3sKtVKI9NXL1miwgl8UpX4mU=",
@@ -399,6 +516,16 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u12_1.jpg"
+    },
+    {
+     "photo": "golpe 18 julio 1936",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "video": "Madrid julio 1936",
+     "src": "commons,archive",
+     "old": true,
+     "free": true
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/U8mSifc5pN2RnDFVb2vl/jhFIs0v4nExjChxf0Qd1/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=I0YW7bhgi2Vwf_VE6geCWEY3qzg=",
@@ -418,21 +545,14 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u13_1.jpg"
+    },
+    {
+     "photo": "ruinas Guerra Civil",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/KYejBbm1aYUTBJqz0ohh/hfVnOT1GqBiLjHNKMG2F/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=huIE7Q1WEiT0PiYiXxoZy0J5drY=",
    "gen": "hfVnOT1GqBiLjHNKMG2F"
-  },
-  {
-   "k": "T",
-   "secs": 4.0,
-   "sting": "tema",
-   "chapter": true,
-   "card": {
-    "type": "title",
-    "title": "La dictadura que se recuerda",
-    "sub": "Solo una lacra"
-   }
   },
   {
    "k": "N",
@@ -460,8 +580,16 @@
      }
     },
     {
-     "photo": "España posguerra hambre cola racionamiento 1940",
-     "src": "commons,met,cleveland"
+     "photo": "Posguerra española racionamiento",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Madrid posguerra",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "cartilla racionamiento",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/yQw6JSpHU3kCmpjsrwNA/TKZFqOxBfSdM4Zn48sxI/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=mpp1sSkGBwpIR60OGtuuyd6kqog=",
@@ -473,8 +601,8 @@
    "voice": "DOC",
    "shots": [
     {
-     "photo": "España autarquía racionamiento cartilla 1940s",
-     "src": "commons,met,cleveland"
+     "photo": "Cartilla de racionamiento",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -497,8 +625,16 @@
      }
     },
     {
-     "photo": "Plan de Estabilización 1959 España turismo desarrollo años 60",
-     "src": "commons,met,cleveland"
+     "photo": "España años 60 turismo",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "SEAT 600",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "España 1959",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/blGAREN3iNCNxyplSH2B/j4vm2sosE33wubLLnq5h/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=zWUV8nFWlhV-mGrKK_rAc9Dv5aA=",
@@ -530,8 +666,16 @@
      }
     },
     {
-     "photo": "España años 60 SEAT 600 autopista industria Seat Pamplona",
-     "src": "commons,met,cleveland"
+     "photo": "SEAT 600",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Benidorm años 60",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "SEAT 600 1960",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/jW1Y1d3YffOW7j14zssR/SYLIIoSo5taFksJ1KDyx/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=IGHNd0lFbyiZz2WxwIl0ns_NJXs=",
@@ -547,6 +691,10 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u17_1.jpg"
+    },
+    {
+     "photo": "Madrid años 60",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/OW05McJb6HzRdjB7J5KV/VxpTS59IFpV2CO656Qk7/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=LeGfJBVGFAdkAXCiAZ2QtRiv9KM=",
@@ -586,11 +734,19 @@
      }
     },
     {
-     "photo": "España cárcel prisioneros republicanos 1939 campos concentración",
-     "src": "commons,met,cleveland"
+     "photo": "Prisioneros republicanos 1939",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u18_2.jpg"
+    },
+    {
+     "photo": "exilio republicano Francia",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "refugiados españoles 1939",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/eXjvgN2SNmsBquK9nnAw/BYDYBNKRdA5h60hYI3x8/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=K0hvc2YLYY1CYcUv_0fyVz7Inps=",
@@ -606,21 +762,20 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u19_1.jpg"
+    },
+    {
+     "photo": "Franco Eisenhower 1959",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "video": "Franco 1959",
+     "src": "commons,archive",
+     "old": true,
+     "free": true
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/dUuMhyXvemQ2REDApWhh/2PLXk0cs0AzkWlnLBUTz/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=sG61NWr3RiZebQ3Gf52vQ5HuH-4=",
    "gen": "2PLXk0cs0AzkWlnLBUTz"
-  },
-  {
-   "k": "T",
-   "secs": 4.0,
-   "sting": "tema",
-   "chapter": true,
-   "card": {
-    "type": "title",
-    "title": "La pista",
-    "sub": "Cómo se comportaba el bando republicano"
-   }
   },
   {
    "k": "N",
@@ -628,8 +783,8 @@
    "voice": "DOC",
    "shots": [
     {
-     "photo": "Juan Negrín 1938 Barcelona gobierno",
-     "src": "commons,met,cleveland",
+     "photo": "Juan Negrín",
+     "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Juan Negrín",
       "Jefe del Gobierno",
@@ -638,6 +793,10 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u20_2.jpg"
+    },
+    {
+     "photo": "Negrín 1938",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/3KZrbtHR0XC9d3ottu1X/i5KjQGJ5Hf0nssI36xqt/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=hLi7jQR_vWl02w7FYZPY1C4-crc=",
@@ -650,7 +809,7 @@
    "shots": [
     {
      "photo": "Segismundo Casado 1939 Consejo Nacional de Defensa",
-     "src": "commons,met,cleveland",
+     "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Segismundo Casado",
       "Coronel",
@@ -658,8 +817,8 @@
      ]
     },
     {
-     "photo": "Julián Besteiro Consejo Nacional de Defensa Madrid 1939",
-     "src": "commons,met,cleveland",
+     "photo": "Julián Besteiro",
+     "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Julián Besteiro",
       "Socialista",
@@ -667,8 +826,8 @@
      ]
     },
     {
-     "photo": "Madrid marzo 1939 guerra civil combates Madrid golpe de Casado",
-     "src": "commons,met,cleveland"
+     "photo": "Madrid 1939 guerra civil",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -741,6 +900,14 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u22_1.jpg"
+    },
+    {
+     "photo": "Segismundo Casado",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Madrid marzo 1939",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/JNWpjn3jrRW1nDz1kXw3/I71aR4kffXClzpql7VlA/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=FaIB31bxSuVnsAlvoHHn7KJn7cA=",
@@ -749,17 +916,6 @@
   {
    "k": "B",
    "track": "clima"
-  },
-  {
-   "k": "T",
-   "secs": 4.0,
-   "sting": "tema",
-   "chapter": true,
-   "card": {
-    "type": "title",
-    "title": "Escenario 1",
-    "sub": "Si la República hubiera ganado"
-   }
   },
   {
    "k": "N",
@@ -800,7 +956,8 @@
      }
     },
     {
-     "ai": "jobs/republica_ganadora_v2/ai_free/u23_2.jpg"
+     "file": "jobs/republica_ganadora_v2/video_ia/u23_2.mp4",
+     "video_ia": "u23_2"
     },
     {
      "card": {
@@ -855,6 +1012,10 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u24_1.jpg"
+    },
+    {
+     "photo": "Consejo de Defensa Madrid 1939",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/6QZhrJWd5C12vdM4SAIM/hiYYClpLJtH7mM2Z5sT5/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=-ymm8EqS4pJnjv7HRKjhNIClxJU=",
@@ -882,13 +1043,16 @@
      "ai": "jobs/republica_ganadora_v2/ai_free/u25_1.jpg"
     },
     {
-     "photo": "Manuel Azaña presidente de la República 1936",
-     "src": "commons,met,cleveland",
-     "lt": [
-      "Manuel Azaña",
-      "Presidente de la República",
-      "real"
-     ]
+     "photo": "Indalecio Prieto",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Julián Besteiro",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Dolores Ibárruri",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/DXVKnkZaBZLgJs2Vchth/03Nnb3K1kVGCHONn6A87/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=LElMpfVs3-MamYw4p7gEVxZEWs8=",
@@ -904,6 +1068,18 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u26_1.jpg"
+    },
+    {
+     "photo": "CNT milicias 1936",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Barcelona 1936",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Partido Comunista España 1937",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/L33CMKQzVW1tP7pWFmeF/wcVgXgQ6ZJBDpAwU6g03/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=4UlbLVtP-XlxgPOZsy1UOWktTkw=",
@@ -922,6 +1098,10 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u27_2.jpg"
+    },
+    {
+     "photo": "prisioneros Guerra Civil",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/Qdwt1f6kqxguFY5tJz8M/1n56ag2fa4vedTB56kRR/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=V3dQLoZJ4UthvVgO33kbAbOzD0c=",
@@ -1017,6 +1197,18 @@
        }
       ]
      }
+    },
+    {
+     "photo": "Ejército Popular República",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Brigadas Internacionales",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "batalla del Ebro",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/TQUDYanmddhEF1i4kVGM/EplwRQNWlxtElht0Mfi2/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=ulLYXjc3hlDQA1GEAQh2uC4nbdU=",
@@ -1043,8 +1235,8 @@
    "voice": "DOC",
    "shots": [
     {
-     "photo": "Checoslovaquia 1948 Praga golpe comunista manifestación",
-     "src": "commons,met,cleveland"
+     "photo": "Golpe de Praga 1948",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -1089,7 +1281,7 @@
     },
     {
      "photo": "Klement Gottwald 1948",
-     "src": "commons,met,cleveland",
+     "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Klement Gottwald",
       "Primer ministro",
@@ -1097,13 +1289,23 @@
      ]
     },
     {
-     "photo": "Edvard Beneš 1945 presidente Checoslovaquia",
-     "src": "commons,met,cleveland",
+     "photo": "Edvard Beneš",
+     "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Edvard Beneš",
       "Presidente",
       "real"
      ]
+    },
+    {
+     "photo": "Praga 1948",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "video": "Prague 1948",
+     "src": "commons,archive",
+     "old": true,
+     "free": true
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/T98PyPgSRBHPJMVhdlth/So1yY3Cs2gOpSqGralhN/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=NN683CUxP6N4x5RzNVEcehf__iQ=",
@@ -1119,6 +1321,10 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u32_1.jpg"
+    },
+    {
+     "photo": "Gottwald 1948",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/rtFWCpXNcr0zcgmIbIsc/fHB8XzV8DLSi5PxnL7Es/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=B9ed2UvDnN3XcoJPfvyKbxbeuSY=",
@@ -1180,27 +1386,20 @@
    "gen": "Y0Kbp38joeDWTbMY6KMH"
   },
   {
-   "k": "T",
-   "secs": 4.0,
-   "sting": "tema",
-   "chapter": true,
-   "card": {
-    "type": "title",
-    "title": "Escenario 2",
-    "sub": "La paz y el hambre"
-   }
-  },
-  {
    "k": "N",
    "text": "[softly] Pasemos del poder a la comida. Porque ganar una guerra no repara un país.",
    "voice": "NEW",
    "shots": [
     {
-     "photo": "Madrid bombardeado 1938 calle destruida ciudad",
-     "src": "commons,met,cleveland"
+     "photo": "Bombardeo de Madrid guerra civil",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u35_2.jpg"
+    },
+    {
+     "photo": "hambre posguerra España",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/K7vOPfe2ut772TGoHM5O/IAtOSV0Ftz4147bPbK83/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=8mWFhZG7h70tju7M3uR9RzFGSV4=",
@@ -1219,11 +1418,15 @@
      }
     },
     {
-     "photo": "Barcelona bombardeo 1938 destrucción civiles",
-     "src": "commons,met,cleveland"
+     "photo": "Bombardeo de Barcelona 1938",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u36_2.jpg"
+    },
+    {
+     "photo": "Barcelona 1939",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/npfnrRIi3Io7pcQXePih/BNes9mMqrwShrNeftf9R/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=x7sD-OHO-4s7VcokqOSQQGPQ7u0=",
@@ -1242,8 +1445,8 @@
      }
     },
     {
-     "photo": "oro del Banco de España Cartagena octubre 1936 cajas Moscú",
-     "src": "commons,met,cleveland"
+     "photo": "Oro de Moscú",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -1304,6 +1507,14 @@
        }
       ]
      }
+    },
+    {
+     "photo": "oro Banco de España",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Moscú 1936",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/0RQwhzU4HBLuGzc8zXHu/7YxiDzPyoyjMM8zz0QQI/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=e7wy2MeZeVuXg0Qqpw2clCCx-_E=",
@@ -1319,6 +1530,10 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u38_1.jpg"
+    },
+    {
+     "photo": "Banco de España 1936",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/4GB4JWrEzMvDbSccptPD/NRJbP7nwDMUhqUJAu3ur/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=2VRtgux98UqMZ0gQvqWgCASi3bc=",
@@ -1412,6 +1627,18 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u39_1.jpg"
+    },
+    {
+     "photo": "Neville Chamberlain",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Daladier 1938",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "No Intervención 1936",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/ruW5rJir7NJ3euhHcxO6/aEDijfcassSSTCvrAGV9/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=mq2pYvgs6EpeIj5eVUQAaDkWB4o=",
@@ -1427,6 +1654,14 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u40_1.jpg"
+    },
+    {
+     "photo": "reforma agraria 1936",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "campesinos Andalucía",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/jNbYrAqd2vIayxLqrN4B/jWfCGHb4uYUVgaTmu2XP/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=aSp45-psRt6Fag0oddDKge9itK0=",
@@ -1477,24 +1712,13 @@
    "track": "guerra"
   },
   {
-   "k": "T",
-   "secs": 4.0,
-   "sting": "tema",
-   "chapter": true,
-   "card": {
-    "type": "title",
-    "title": "Escenario 3",
-    "sub": "Septiembre de 1939"
-   }
-  },
-  {
    "k": "N",
    "text": "El veintisiete de febrero de mil novecientos treinta y nueve, Francia y el Reino Unido reconocen el Gobierno de Franco. Las democracias abandonan a la República antes de que acabe la guerra.",
    "voice": "DOC",
    "shots": [
     {
-     "photo": "reconocimiento Francia Reino Unido gobierno de Franco febrero 1939 Jordana Bérard",
-     "src": "commons,met,cleveland"
+     "photo": "Francisco Franco 1939",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -1577,6 +1801,10 @@
        }
       ]
      }
+    },
+    {
+     "photo": "Pétain Burgos 1939",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/UV2E8P5zMaAI5nisZwh9/wyWRqkFB5WDAAUgxKXcx/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=CHIoLVvPzY4Ce3S_xLZ7mq64D3c=",
@@ -1592,6 +1820,10 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u43_1.jpg"
+    },
+    {
+     "photo": "Madrid 1939",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/T9ShkyGpzJKAIXNl4fNE/THdCqJ33tkItlTAjfhvG/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=m2wijBAf08IrWDPQpdZFXEglxEY=",
@@ -1603,8 +1835,8 @@
    "voice": "DOC",
    "shots": [
     {
-     "photo": "Pacto Ribbentrop Molotov 23 agosto 1939 firma Stalin",
-     "src": "commons,met,cleveland",
+     "photo": "Pacto Mólotov-Ribbentrop",
+     "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Pacto germano-soviético",
       "23 de agosto de 1939",
@@ -1612,8 +1844,8 @@
      ]
     },
     {
-     "photo": "Partido Comunista Francés 1939 pacto disolución Daladier",
-     "src": "commons,met,cleveland"
+     "photo": "Édouard Daladier",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -1634,6 +1866,12 @@
        ]
       ]
      }
+    },
+    {
+     "video": "Molotov Ribbentrop 1939",
+     "src": "commons,archive",
+     "old": true,
+     "free": true
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/DESHl2ankE1itcAxdDoa/VxaaGO9vC7ofgWXv5MmS/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=laOi5dYwbqkmzxbN8GFYFI4A2vI=",
@@ -1645,7 +1883,8 @@
    "voice": "NEW",
    "shots": [
     {
-     "ai": "jobs/republica_ganadora_v2/ai_free/u45_0.jpg"
+     "file": "jobs/republica_ganadora_v2/video_ia/u45_0.mp4",
+     "video_ia": "u45_0"
     },
     {
      "card": {
@@ -1778,6 +2017,20 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u46_1.jpg"
+    },
+    {
+     "photo": "Hitler 1939",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Mussolini 1939",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "video": "invasión Polonia 1939",
+     "src": "commons,archive",
+     "old": true,
+     "free": true
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/bBcKqVpYZHp5Z3rgDEPo/31XvbiTeoTpk88CMTFxB/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=nFmcPleJusp_ZhPy9MzfNmZKDFc=",
@@ -1793,6 +2046,10 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u47_1.jpg"
+    },
+    {
+     "photo": "Madrid ruinas 1939",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/bk4NrfPmUtqq1A2GvEPF/q9Cw1JORoLFfqP3fznVF/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=cw10wnCsZNqjD1IsaiCk1mSfcy4=",
@@ -1804,8 +2061,8 @@
    "voice": "DOC",
    "shots": [
     {
-     "photo": "Franco neutralidad no beligerancia junio 1940 Italia guerra",
-     "src": "commons,met,cleveland"
+     "photo": "Francisco Franco 1940",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -1825,6 +2082,10 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u48_2.jpg"
+    },
+    {
+     "photo": "Franco 1940",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/BIooZzfUvHi7aQrGBEZq/gvHT1oDlx7xRzogF8Mv4/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=-o7qDPb3sYk5BMFDrC_W188Akyc=",
@@ -1836,8 +2097,8 @@
    "voice": "DOC",
    "shots": [
     {
-     "photo": "entrevista Hendaya Franco Hitler 23 octubre 1940 estación",
-     "src": "commons,met,cleveland",
+     "photo": "Entrevista de Hendaya",
+     "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Hendaya",
       "23 de octubre de 1940",
@@ -1891,6 +2152,10 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u50_1.jpg"
+    },
+    {
+     "photo": "Franco 1941",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/tu0M2T5MI01c2AYpPpe9/5TKqxvNB6OLZvnNvmGmO/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=52wowx9EX0Lw-K0LgGJui5N2Iu0=",
@@ -1980,6 +2245,14 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u51_2.jpg"
+    },
+    {
+     "photo": "Línea Maginot",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Pirineos frontera",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/xFGKqMTx8mpGgXse554F/EQTTK17wFvWW2RQsREQQ/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=tuTZzoiW_N80o3t9P-GKwC7-faE=",
@@ -2049,6 +2322,18 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u52_1.jpg"
+    },
+    {
+     "photo": "Mussolini 1940",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "flota italiana 1940",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Gibraltar 1940",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/VuHjkFSNLqO93k1BE8qJ/CGtE7AXoOzqWcC8af8J7/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=pHn2Ao41y1tpK1-fByQZ3obQlZM=",
@@ -2104,6 +2389,14 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u54_1.jpg"
+    },
+    {
+     "photo": "bombardeo Barcelona 1938",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Gibraltar",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/4Vdh0ZRRP1YqePkPkX2G/52MMmMRsmvOb5ZwlL8DB/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=O5ByhDLby8uOf_xYgHdD6QfgXJo=",
@@ -2129,24 +2422,13 @@
    "track": "clima"
   },
   {
-   "k": "T",
-   "secs": 4.0,
-   "sting": "tema",
-   "chapter": true,
-   "card": {
-    "type": "title",
-    "title": "Escenario 4",
-    "sub": "1945"
-   }
-  },
-  {
    "k": "N",
    "text": "[serious] Supongamos que, de una manera o de otra, llega mil novecientos cuarenta y cinco con los Aliados vencedores. La pregunta vuelve a cambiar.",
    "voice": "NAR",
    "shots": [
     {
      "photo": "Conferencia de Yalta 1945 aliados",
-     "src": "commons,met,cleveland"
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -2210,6 +2492,20 @@
        }
       ]
      }
+    },
+    {
+     "photo": "liberación de París 1944",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Yalta 1945",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "video": "Liberation Paris 1944",
+     "src": "commons,archive",
+     "old": true,
+     "free": true
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/RPU5t6AhcOGQe0YCzkjE/j3bI0zBOUO3P5S55KNZg/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=1EX5Tiu0lEf3_3BtHW-3JEhvD1M=",
@@ -2221,8 +2517,8 @@
    "voice": "DOC",
    "shots": [
     {
-     "photo": "Plan Marshall cartel 1947 Europa ayuda",
-     "src": "commons,met,cleveland",
+     "photo": "Plan Marshall",
+     "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Plan Marshall",
       "1947",
@@ -2246,8 +2542,16 @@
      }
     },
     {
-     "photo": "España ingreso ONU 14 diciembre 1955 Naciones Unidas",
-     "src": "commons,met,cleveland"
+     "photo": "España Naciones Unidas 1955",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Plan Marshall",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "ONU 1955",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/74oJ6yc4p2mfQcD4BMjt/MWBCBTbM5UzJQxmukuti/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=lB2gLHUiPKtOqEQSFx8hfaVQyOk=",
@@ -2263,6 +2567,14 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u58_1.jpg"
+    },
+    {
+     "photo": "Plan Marshall cartel",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "conferencia de San Francisco 1945",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/TvvRCxpV8Qfu0RbD2a8a/ZpdlkBj40N0NgIRf4arO/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=1br3MA9cHLVFQlKMye2ClPlVoEY=",
@@ -2275,7 +2587,7 @@
    "shots": [
     {
      "photo": "Guerra Fría 1947 telón de acero Europa bloques",
-     "src": "commons,met,cleveland"
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u59_1.jpg"
@@ -2333,6 +2645,20 @@
        }
       ]
      }
+    },
+    {
+     "photo": "Stalin 1945",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "bloqueo de Berlín",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "video": "Berlin airlift",
+     "src": "commons,archive",
+     "old": true,
+     "free": true
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/YOAdYdnLNwowD6CNArTc/swSk4qynfLYESxIEhnee/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=jqC7_280a-9r6RPbjN1n1leMbsc=",
@@ -2356,6 +2682,14 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u60_1.jpg"
+    },
+    {
+     "photo": "Francia Cuarta República",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Helsinki 1946",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/vhRxFYgN3YeCTTlu0UnR/nP39fkgp1kPGMcO9Khvg/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=3cyzWSYCPRb-s-xfFKqCmU1e4wo=",
@@ -2371,6 +2705,10 @@
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u61_1.jpg"
+    },
+    {
+     "photo": "Madrid 1936 República",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/flxGuAGGsSJX2FVh2J9C/7N9O8KXzVOTJ9swI8lv5/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=T3nhiKiGCynXk3wG9lkq8KWREXA=",
@@ -2388,8 +2726,12 @@
      "ai": "jobs/republica_ganadora_v2/ai_free/u62_1.jpg"
     },
     {
-     "photo": "España 1936 1939 guerra civil fotografía familia exilio refugiados",
-     "src": "commons,met,cleveland"
+     "photo": "Retirada republicana 1939",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Segunda República 1931",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/WZVs1PBUVZ7nSfXnD18F/xPZWPiQBIAfHh5xONPv3/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=BZHWYg5jh7QnkPoTVscP-lNJ8UU=",
@@ -2417,7 +2759,8 @@
    "voice": "NAR",
    "shots": [
     {
-     "ai": "jobs/republica_ganadora_v2/ai_free/u64_0.jpg"
+     "file": "jobs/republica_ganadora_v2/video_ia/u64_0.mp4",
+     "video_ia": "u64_0"
     },
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u64_1.jpg"

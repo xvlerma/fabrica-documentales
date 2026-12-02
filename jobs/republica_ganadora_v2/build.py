@@ -90,11 +90,16 @@ DATA = {
  'u53_0': lst('Tres caminos (hipótesis)', 'España entra con los aliados', 'España se queda fuera', 'España es invadida'),
 }
 
+QUITAR = {'elecciones generales España febrero 1936 Frente Popular', 'Guardia de Asalto Madrid 1936', 'Manuel Azaña presidente de la República 1936'}  # el casting no dio material coherente
+
 def shot(n, j, s):
     key = f'u{n}_{j}'; t = s[0]
+    if t == 'p' and s[1] in QUITAR: return None
     if t == 'p':
         lt = s[2].split(';') if len(s) > 2 and s[2] else None
-        return _c(dict(photo=s[1], src='commons,met,cleveland', lt=lt))
+        return _c(dict(photo=s[1], src='commons,loc,europeana,smithsonian', lt=lt))
+    if t == 'pv':
+        return _c(dict(video=s[1], src='commons,archive', old=True, free=True))
     if t == 'a': return {'ai': AI[key]} if key in AI else None
     if t == 'v':
         if VID.get(key): return {'file': VID[key], 'video_ia': key}
@@ -122,9 +127,7 @@ for u in V:
     n = u['n']
     if n in bed_at: U.append(dict(k='B', track=bed_at[n]))
     shots_def = VIS.get(n, [])
-    for s in shots_def:                       # títulos de capítulo antes de la unidad
-        if s[0] == 't' and u['k'] != 'T':
-            U.append(dict(k='T', secs=4.0, sting='tema', chapter=True, card=dict(type='title', title=s[1], sub=s[2])))
+    # sin rótulos de marca a mitad de episodio (orden del creador): se retiran los títulos de capítulo
     shots = []
     for j, s in enumerate(shots_def):
         if s[0] == 't': continue
@@ -142,7 +145,7 @@ for u in V:
 job = {
     'id': 'republica_ganadora_v2', 'title': '¿Y si la República hubiera ganado la Guerra Civil?', 'channel': 'DocuVox', 'stage': stage, 'perfil': 'contrafactual',
     'align': True, 'align_model': 'small', 'no_pad': True, 'reuse': {'max': 1}, 'auto_sfx': {}, 'sfx_max': 5,
-    'max_shot': 6.5, 'min_shot': 1.6, 'anchor_lead': 0.1,
+    'max_shot': 6.5, 'partir_largos': 'misma', 'min_shot': 1.6, 'anchor_lead': 0.1,
     'bando': {'real': RE_, 'posible': PO},
     'glossary': [dict(term='pucherazo', on='pucherazo', **{'def': 'fraude electoral: manipular el resultado de unas elecciones'}),
                  dict(term='POUM', on='POUM', **{'def': 'Partido Obrero de Unificación Marxista, comunista antiestalinista'}),

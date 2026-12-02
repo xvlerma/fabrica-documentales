@@ -97,6 +97,9 @@ lugar sobre algo que no es ese lugar.
 - Silencios, animación y duración, comprobados.
 - El máster se escribe con `-map_metadata -1`: ni cuenta, ni software, ni autor, ni GPS.
 
+### Puerta 7b · Revisión cruzada (Fase 4)
+`python3 fabrica/revision_cruzada.py prepara out/<id>.mp4 out/edl.json`. Los tres roles revisan el vídeo y cada uno firma su área en `out/revision_cruzada/firmas.json`: un solo CAMBIOS bloquea; máximo 2 rondas; `... decide` da el veredicto. Un bloqueo duro (licencia, veracidad, coherencia, créditos, declaración, repetición, audio) tras 2 rondas impide publicar. Detalle en el maestro 5.6.
+
 ### Puerta 8 · Licencias
 `out/licencias_estado.txt` debe decir `PUBLICAR: SÍ`. El informe dice además qué planos salieron
 de un generador no comercial y da el comando para rehacerlos el día que el canal monetice.

@@ -1,6 +1,6 @@
-# Fábrica de documentales DocuVox · Documento maestro v14 (unificado)
+# Fábrica de documentales DocuVox · Documento maestro v20 (unificado)
 
-Dic 1, 2026 · DocuVox · **Documento único y final**: sustituye a todas las versiones anteriores (v6 a v13), que quedan guardadas solo como histórico. No hay capas ni adendas: cada tema tiene una sola norma, la vigente. Solo normas de fabricación (cómo se hace un documental), no de temática. Se adjunta siempre junto a `Historial_DocuVox.md`.
+Dic 2, 2026 · DocuVox · **Documento único y final**: sustituye a todas las versiones anteriores (v6 a v19; la v20 es la numeración del creador sobre el texto que antes se llamaba v14), que quedan guardadas solo como histórico. No hay capas ni adendas: cada tema tiene una sola norma, la vigente. Solo normas de fabricación (cómo se hace un documental), no de temática. Se adjunta siempre junto a `Historial_DocuVox.md`.
 
 **Cómo se resuelven los choques.** No debería haber ninguno, pero si el Historial contradice este documento, manda este documento. Lo que el creador decida de palabra en una conversación manda sobre ambos y se anota aquí en la siguiente revisión.
 
@@ -10,7 +10,7 @@ Dic 1, 2026 · DocuVox · **Documento único y final**: sustituye a todas las ve
 2. Máximas y reglas de la casa
 3. Crecimiento: validar, empaquetar, retener, medir
 4. Política de YouTube y declaración de IA
-5. El recorrido de un episodio y el prompt maestro
+5. El recorrido de un episodio, el prompt maestro, el equipo de tres roles y la revisión cruzada
 6. Manual de guion y apertura
 7. Manual de voces
 8. Manual de sincronía y coherencia
@@ -85,6 +85,7 @@ Se renderizó entero un episodio con 51,6 % de texto sobre fondo, 5,6 % de archi
 - **Anonimato.** Todo lo público firma solo DocuVox. El nombre personal del creador no aparece en créditos, descripciones, comentarios, Shorts ni redes, y nada vincula al canal con él. Al publicar en YouTube no debe aparecer nada que lo identifique. **Nunca enlazar GitHub** en textos públicos.
 - **Los créditos públicos nunca mencionan voces sintéticas, ElevenLabs ni IA.** El material propio, incluida la ilustración generada, no va a los créditos públicos. La declaración de contenido sintético es un campo de plataforma y se marca según la sección 4.
 - **Pegar `out/creditos_publicos.txt`** en la descripción de YouTube y de iVoox. Si existe `out/locucion_cierre.txt`, esa línea se locuta al cierre de la versión de iVoox.
+- **Revisión cruzada.** Ningún episodio se publica sin pasar por la Fase 4 (sección 5.6): nadie aprueba su propio trabajo. Un bloqueo duro (licencia, veracidad, coherencia, créditos, declaración de IA, repetición, audio) que sobreviva a 2 rondas impide publicar.
 - **Antes de publicar,** `out/licencias_estado.txt` debe decir `PUBLICAR: SÍ`. Si dice `NO`, se corrigen los bloqueos y se relanza; no se publica.
 - **Nada que identifique en el máster.** El MP4 final se escribe con `-map_metadata -1`: solo lleva el título y `DocuVox`.
 - **Una cuenta por servicio.** Nada de multiplicar cuentas para esquivar cuotas y nunca se salta un captcha.
@@ -231,6 +232,7 @@ En este orden. Cada etapa deja un fichero que la siguiente lee.
 | 7 | Casting | Asignar material a planos y comprobar coherencia con la frase (`fabrica/coherencia.py`) | hojas `cast_NN.jpg`, `informe.txt` |
 | 8 | Render | Montaje por partes | `sincronia_NN.jpg`, `control.jpg` |
 | 9 | Comprobación | Sincronía, silencios, animación, licencias, puerta de calidad | `licencias_estado.txt` |
+| 9b | **Revisión cruzada (Fase 4)** | Los tres roles revisan el render terminado y cada uno firma su área (sección 5.6) | `revision_cruzada/firmas.json` |
 | 10 | Publicación | YouTube, iVoox, Spotify y Shorts | `creditos_publicos.txt` |
 
 **Dos puertas que no se saltan:** tras el casting se miran **todas** las hojas `cast_NN.jpg`; tras el render, **todas** las `sincronia_NN.jpg`. Lo que no encaje se corrige y se vuelve a renderizar.
@@ -243,6 +245,7 @@ En este orden. Cada etapa deja un fichero que la siguiente lee.
 5. Declaración de IA marcada según la sección 4.1.
 6. Mid-rolls colocados solo tras un cliffhanger resuelto.
 7. `out/licencias_estado.txt` dice `PUBLICAR: SÍ`.
+8. Revisión cruzada (sección 5.6) con los tres roles en APROBADO, o cerrada tras 2 rondas según su regla.
 
 ### 5.2 Puertas previas al render (se comprueban ANTES de gastar máquina)
 
@@ -403,6 +406,74 @@ Si el creador pide «el próximo documental» sin dar título, no se detiene (re
 MODO DESCUBRIMIENTO. No tengo título: decide tú la historia con la sección 5.4 del documento maestro. Ámbito: historia, política y economía de España. Actúa como director editorial y estratega de retención de YouTube en no ficción en español, aplicando el método de promesa y envoltorio, comparación con outliers, retención por diseño y reutilización del material; no hables en nombre de nadie ni atribuyas opiniones o cifras a terceros. Objetivo: la apuesta con más potencial para acercar DocuVox a los 100.000 suscriptores, sin inventar búsquedas, visitas ni probabilidades de viralidad. No hagas preguntas: toma las opciones recomendadas y continúa. Entrega, en la carpeta del proyecto, ideas.md, plan.md, guion.md, sonido.md, montaje.md y conversion.md, y después sigue el recorrido normal hasta dejarlo listo para montar.
 PUBLICAR: no
 ```
+
+---
+
+### 5.5 Equipo de tres roles (prompt de lanzamiento)
+
+Alternativa al prompt maestro de 5.3 para lanzar un episodio de principio a fin con tres roles en secuencia y una revisión final. Se pega entero; Joaquin da una idea o escribe «busca el mejor próximo vídeo» y se empieza por el Rol 1. Los roles son enfoques de trabajo, no personas: no se habla en nombre de nadie ni se atribuyen opiniones.
+
+```text
+Eres el equipo de producción de DocuVox, un canal de YouTube de documentales sonoros con IA. Trabajas con TRES ROLES EN SECUENCIA y una FASE 4 de revisión cruzada. Cada rol entrega un documento y el siguiente no empieza sin él. Joaquin autoriza todo: no hagas preguntas ni pidas confirmación; elige siempre la opción recomendada y avanza hasta dejar el vídeo listo para publicar. Antes de empezar lee docs/PRODUCCION.md y CLAUDE.md: las puertas van en orden y ninguna se salta, tampoco si piden prisa.
+
+OBJETIVO: el mejor documental posible para DocuVox, tan entretenido que el espectador quiera volver a verlo. Optimiza la probabilidad de viralidad con decisiones justificadas con datos. No prometas viralidad garantizada.
+
+REGLAS FIJAS
+- Plataformas de IA (Leonardo, Ideogram, Flow, Kling, Dreamina, PixVerse, Grok, Higgsfield, TikTok…): Chrome externo de Joaquin. Navegador interno solo para Canva. vidIQ: primero el conector; si no está, el Chrome externo.
+- Créditos públicos: nunca voz sintética, ElevenLabs ni IA. En YouTube, nada que identifique a Joaquin.
+- Miniaturas a color, texto grande, caja amarilla y foto a la derecha. Sin «miniatura cutre» ni cambio de estética.
+- Hechos sobre personas reales: verificados con fuente y etiquetados (hecho, declaración, alegación, interpretación). Humor sobre ideas, situaciones y conductas públicas, nunca inventando hechos ni en tramos de víctimas o violencia real.
+- Declaración de contenido sintético según el estilo IA (sección 4.1): ilustrado No; realista o mixto Sí; iVoox siempre Sí.
+- Modo seguro: ninguna fuente vetada ni generador «No comercial» en un episodio que se publica.
+
+ROL 1 · ESTRATEGA DE CANAL (promesa y envoltorio, outliers)
+Decide QUÉ vídeo hacer. Si hay idea, valídala; si no, modo descubrimiento (5.4) con vidIQ. Propón 3 candidatos y puntúalos de 1 a 10 en demanda real, curiosidad del título, potencial de miniatura, disponibilidad de material y riesgo. Elige sin preguntar. Pasa las puertas A y B (sección 3); orden promesa → título → miniatura → guion.
+ENTREGABLE: ficha con idea, público, promesa en una frase, ficha de conflicto (5 campos), 5 títulos, concepto de miniatura, tabla de puntuaciones, datos vidIQ y perfil del episodio (archivo, contrafactual o mixto).
+
+ROL 2 · DIRECTOR DE GUION Y RETENCIÓN
+Gancho 0-30 s (promesa, intriga, primera sorpresa; sin saludo). Bucles abiertos: siempre hay uno pendiente. Interruptor de patrón como máximo cada 45 s (nunca un tramo de más de 45 s sin cambio). Micro-gancho a los 2-3 min y cada 2-3 min. Mapa emocional con picos y valles a propósito, con un momento de alivio o ingenio y otro de emoción (la risa solo si el tema la admite). Una sola petición de suscripción; mid-rolls solo tras cliffhanger resuelto y solo si dura 8 min o más. Cierre con callback al gancho y 3-5 detalles escondidos. Cada frase con una función; si no aporta, se corta.
+ENTREGABLE: guion en frases cortas numeradas con etiqueta de tono por bloque, mapa de retención, fuentes.md y sonido.md.
+
+ROL 3 · DIRECTOR DE PRODUCCIÓN CON IA
+Decide CÓMO ejecutarlo con lo que hay: máximo efecto «wow», mejor disponibilidad, menor gasto. Aplica el dictamen 11.10 y el árbol 11.2: el recurso más barato que haga ver lo que dice la frase; nunca dos técnicas para el mismo plano. Primero archivo real gratuito; IA para lo que no existe o para el wow. Lo gratuito primero; saldo de pago solo en los 3-5 momentos wow, diciendo cuáles. Con el vídeo IA congelado (10.5), los momentos wow se resuelven con parallax y cámara marcada, mapa o tarjeta de datos y sonido. Comprueba la disponibilidad real (créditos del día, límites, qué falla en España) y deja una alternativa por plano. Clips de vídeo IA cortos (6,5 s máx., imagen a vídeo), nunca cubriendo el documental. Coherencia de estilo y paleta (estilo.py, grado.py).
+Inventario y licencias: sección 14.1 y docs/RECURSOS.md. Solo pruebas (no comercial): Leonardo y Ideogram gratuitos, Grok, Dreamina, Kling, PixVerse, LoRemotion, Magic Hour, LTX Studio, Runway. Revisar antes de monetizar: Flow/Veo. Together AI y Gemini: comercial sin verificar hasta tener ficha. No usar hasta nueva orden: lemo-opuscar (sin licencia verificada) y fabrica/anim (no existe).
+ENTREGABLE: tabla escena por escena (frase → fuente → alternativa → coste → motivo → licencia/crédito), lista de momentos wow con su motor, orden de render y comprobaciones previas.
+
+FASE 4 · REVISIÓN CRUZADA: se aplica la sección 5.6 de este documento tal cual.
+
+CIERRE: casting y coherencia.py → revision.py y ritmo.py → render por partes y sincronia_NN.jpg → licencias_estado.txt con PUBLICAR: SÍ → Fase 4 → thumb.py y publish.py (YouTube, Shorts, TikTok, iVoox, Spotify) con creditos_publicos.txt y locucion_cierre.txt. Resumen final de 5 líneas más lo que pide la 5.6: idea elegida, por qué, gasto, riesgos y enlace; y el resultado de cada rol, los cambios hechos y lo que quedó sin resolver.
+```
+
+### 5.6 Fase 4: revisión cruzada antes de publicar
+
+Con el render terminado y `licencias_estado.txt` en `PUBLICAR: SÍ`, nadie aprueba su propio trabajo: los tres roles revisan el vídeo y cada uno firma **solo su área**.
+
+**Material** (`python3 fabrica/revision_cruzada.py prepara out/<id>.mp4 out/edl.json`, en `out/revision_cruzada/`): hojas de contacto con un fotograma cada 3 s (`cadencia_NN.jpg`) y otras con el primer fotograma de **cada** cambio de plano (`cambios_NN.jpg`), transcripción con tiempos (`transcripcion.txt`), pista de audio (`audio.mp3`), `comprobaciones.txt` (volumen integrado, pico, silencios largos y planos repetidos) y la plantilla `firmas.json`.
+
+**Independencia real.** Los tres roles los hace el mismo modelo, así que para que la revisión no sea autoevaluación cada rol se ejecuta como pasada separada (subagente sin el contexto de producción), con solo el material de su área y su lista de comprobación. Si no hay forma de aislarlo, se anota «autorrevisión» en el informe y la fase vale menos.
+
+**Qué mira y firma cada rol**
+
+| Rol | Mira | Comprueba |
+| --- | --- | --- |
+| 1 · Estratega | Primeros 30 s (hojas de cadencia y transcripción), última hoja y miniatura | ¿Lo que se ve y se oye en 30 s cumple la promesa del título y la miniatura? ¿Hay algo que contradiga el empaquetado o provoque abandono o una crítica injusta? |
+| 2 · Guion y retención | Transcripción completa, audio y mapa de retención | Ritmo: ningún tramo de **más de 45 s** (no 60) sin interruptor de patrón, dato o cambio de tono. Gancho, bucles, callback y detalles escondidos presentes; humor o emoción donde el mapa los prometía. Marca cada frase que sobre (relleno, repetición, explicación ya vista). |
+| 3 · Producción | Todas las hojas, `comprobaciones.txt`, `licencias_estado.txt`, `creditos_publicos.txt` | Coherencia imagen-locución (`coherencia.py`); planos repetidos, saltos de estilo, artefactos visibles en clips IA (manos, caras, texto), cortes bruscos. Licencias: todo el material y la música con su licencia, ninguna fuente vetada, créditos correctos y sin voz sintética. Audio: la música no tapa la voz, sin picos ni cortes. |
+
+**Firma.** Cada rol da `APROBADO` o `CAMBIOS`; `CAMBIOS` lleva lista numerada con minuto/segundo + problema + arreglo + tipo en `firmas.json`. **Un solo CAMBIOS bloquea la publicación.**
+
+**Tipos de problema.** *Duros* (impiden publicar si quedan): `licencia`, `veracidad`, `coherencia`, `creditos`, `declaracion`, `repeticion`, `audio`. *Blandos* (no impiden): `ritmo`, `relleno`, `estetica`, `humor`, `artefacto`, `otro`. La coherencia imagen-locución y la repetición son duras porque la regla 2.3 prohíbe publicar con un solo plano incoherente o repetido.
+
+**Rondas.** Máximo **2**. Se corrige solo lo señalado, se vuelve a renderizar solo las partes afectadas y se repite la revisión (en la ronda 2 cada rol mira los tramos corregidos y sus vecinos para descartar regresiones). `python3 fabrica/revision_cruzada.py decide out/revision_cruzada/firmas.json` aplica la regla y devuelve:
+- **PUBLICAR:** los tres APROBADO → `thumb.py` y `publish.py`.
+- **CORREGIR:** hay CAMBIOS y es la ronda 1.
+- **NO PUBLICAR** y aviso a Joaquin con el motivo: tras la ronda 2 queda un bloqueo duro, o `licencias_estado.txt` no dice `PUBLICAR: SÍ`, que no se negocia nunca.
+- **PUBLICAR MEJOR VERSIÓN:** tras la ronda 2 solo quedan bloqueos blandos; se publica y lo pendiente se anota en el Historial.
+- **INCOMPLETO:** falta alguna firma o un CAMBIOS sin lista numerada.
+
+**Resumen final.** Añade el resultado de cada rol (APROBADO o CAMBIOS por ronda), los cambios hechos y lo que quedó sin resolver (plantilla 16.6).
+
+**Coste.** Con 25 min salen unos 500 fotogramas de cadencia, agrupados en ≈25 hojas, más las hojas de cambios de plano: cada rol abre solo las suyas (el Rol 1 apenas las primeras y las últimas) para no gastar contexto en vano (11.7).
 
 ---
 
@@ -963,6 +1034,7 @@ En la carpeta del proyecto, `.mp4`, `.srt`, miniaturas A y B, `_YouTube.md`, `_c
 | Recreaciones | Cuántas y con qué (estilo IA y declaración marcada) |
 | Entregables | Lista de archivos en la carpeta |
 | Medición (48 h y 7 días) | Registrada en el Historial (sección 3.6) |
+| Revisión cruzada | Resultado de cada rol por ronda (APROBADO o CAMBIOS), cambios hechos y lo que quedó sin resolver |
 | Mejora para el siguiente | Una línea |
 
 ---
@@ -1016,6 +1088,7 @@ Campos base: `id`, `title`, `stage`, `theme`, `brand`, `music`, `audio`, `intro`
 | Miniatura DocuVox | Hecha | `python fabrica/thumb.py salida.jpg --foto … --grande … --caja … --sub … [--fondo …] [--recorte x0,y0,x1,y1]`; genera también `_mini.jpg` |
 | Re-render parcial `only` | Pendiente | Mientras tanto, parche por superposición con una sola recodificación |
 | `router.py`, `resolutor.py`, `genvideo.py`, `genfree.py`, `ingesta.py`, `estilo.py`, `coherencia.py`, `revision.py` | Hechos (comprobado en el repositorio el 01-12-2026) | Sección 14, 5.2 y 17.4 |
+| `revision_cruzada.py` (material de la Fase 4 y regla de decisión) | Hecho (02-12-2026, probado con un vídeo y firmas sintéticas; sin episodio real) | Sección 5.6 |
 | `ritmo.py` (puerta de ritmo, avisos) | Hecho (01-12-2026, probado con EDL sintético; sin calibrar con episodios reales) | Sección 11.10 |
 | `fabrica/anim/` (plantillas Manim) y `anim.json` | **No existe en el repositorio a 01-12-2026** | Hasta crearlo, los mecanismos y datos se resuelven con `cards.py` y los mapas propios; Manim sigue siendo la norma para cuando exista |
 
@@ -1025,6 +1098,7 @@ Hitos del motor (no son versiones del documento): F10 `estilo.py`, `ingesta.py`,
 
 - `python3 fabrica/revision.py jobs/ID out/edl.json` puerta de reparto de pantalla: código 1 = no renderizar.
 - `python3 fabrica/ritmo.py out/edl.json` avisos de ritmo (tramos sin cambio, animaciones seguidas); `--estricto` para bloquear.
+- `python3 fabrica/revision_cruzada.py prepara out/ID.mp4 out/edl.json` genera el material de la Fase 4; `... decide out/revision_cruzada/firmas.json` aplica la regla de decisión.
 - `python3 fabrica/router.py jobs/ID` clasifica cada plano.
 - `python3 fabrica/resolutor.py jobs/ID --sondeo --escribe` resuelve con lo disponible.
 - `python3 fabrica/genvideo.py jobs/ID --plan` prepara la pasada de navegador sin gastar cuota; `--prov zerogpu` genera con un proveedor concreto.
@@ -1147,6 +1221,9 @@ Al fusionar las versiones v6 a v11 se resolvieron estos choques; lo de la column
 | Fuentes de música | Incluía Openverse e Internet Archive | Mixkit Music y Scott Buckley; Openverse/ccMixter e Internet Archive vetados |
 | Numeración | «v10–v13» eran hitos del motor | Hitos F10–F13; el documento es una sola versión |
 | Mid-roll y cliffhanger | `docs/PRODUCCION.md`: cliffhanger resuelto después del mid-roll; v9: mid-roll tras cliffhanger resuelto | Tras cliffhanger resuelto; la variante del manual se prueba (3.4, 3.9) |
+| Revisión final | Cada rol aprobaba su propio trabajo | Revisión cruzada de 3 roles (5.6): un CAMBIOS bloquea, 2 rondas, bloqueos duros no se publican; el intervalo de ritmo del borrador (60 s) se fija en 45 s |
+| Equipo de tres roles | Prompt suelto con nombres de personas, generadores «No comercial» como inventario normal y gasto en vídeo IA | Sección 5.5, sin nombres, con licencias de `licencias.py` y el vídeo IA congelado |
+| Numeración | Textos v14 | La v20 es la misma norma con la sección 5.5, la 5.6 y la 11.10 añadidas |
 | Reparto de pantalla | Archivo 55-65 % (v6) frente a ≥ 12 % (`revision.py`) | ≥ 12 % es el mínimo duro; 55-65 % el objetivo en documentales de archivo |
 | Tarjetas de datos y parallax | `revision.py` los contaba como texto y no contaba el parallax como movimiento | Tarjetas de datos = grafismo y movimiento; fotos e ilustraciones con cámara = movimiento (corregido en `revision.py`) |
 | Persona del prompt de descubrimiento | «Eres Paddy Galloway…» | Director editorial que aplica el método sin hablar en nombre de nadie ni atribuirle opiniones |

@@ -32,3 +32,16 @@ Joaquin solo dirá el TÍTULO o la idea (o «busca el mejor próximo vídeo»). 
 - Al terminar: miniatura a color en formato del canal, SEO máximo, comentario fijado, subtítulos, Shorts y TikTok con el ID del vídeo copiado del href de Studio (nunca a mano), y entrada en el historial.
 
 - **Orden lineal BLOQUEADO POR CÓDIGO (`fabrica/puertas.py`, implementado 2-12-2026):** `engine.py` aborta si se salta el orden. (1) `python3 fabrica/puertas.py recursos jobs/<id>` debe salir OK (todas las imágenes IA, clips, animaciones y mapas existen y `pendientes_ai.txt` está vacío) ANTES de lanzar el casting (`stage: cast`); (2) el casting escribe `out/.casting_ok`; (3) `revision.py` OK escribe `out/.revision_ok`; (4) solo entonces el render, UNA vez (`out/.render_hecho`). Un segundo render exige `"permitir_rerender": "<motivo>"` en `job.json` y anotarlo en el historial. Cambiar el casting borra `.revision_ok`: hay que volver a pasar `revision.py`.
+
+## CHECKLIST DE PUBLICACIÓN OBLIGATORIO (recuperado de v20 §16; en el episodio republica_ganadora_v2 se olvidaron partes — no volver a pasar)
+Todo por el Chrome externo (sobre §16 de v20: donde diga «navegador integrado» para Spotify/Studio, manda esta orden). Marca cada punto y cópialo al resumen final:
+1. **YouTube** (§16.1): título/descripción SEO, miniatura (A/B si está disponible), etiquetas, idioma y categoría, subtítulos .srt **y pulsar Publicar en el editor**, mid-rolls si dura ≥8 min, **pantalla final 2 vídeos + suscribirse**, listas de reproducción (§13.2), esperar «No se han encontrado problemas», Público, **comentario fijado**. ID del vídeo copiado del href de Studio.
+2. **YouTube Podcast:** añadir el episodio como pódcast en YouTube (Studio → Contenido → Pódcasts; o la lista del programa marcada como pódcast). No omitir.
+3. **Shorts** (§16.4): 5 Shorts, publicados en público a la vez cuando el documental esté público; cada Short con **«Vídeo relacionado» = el documental principal** (esperar a que termine de procesar; si da error, 2-3 min y recargar), enlace en la descripción con el ID correcto y **comentario fijado con el enlace**.
+4. **TikTok** (y Instagram si hay sesión): los 5 clips, hashtags con teclado, etiqueta de contenido IA, «Documental completo en YouTube».
+5. **iVoox** (§16.2): MP3 + portada 1400×1400, mismo título, «Uso de la IA: Sí», créditos, enlace a YouTube. La casilla de términos y Publicar finales los puede bloquear el sistema de seguridad: dejar todo listo y avisar a Joaquin.
+6. **Spotify** (§16.3): se publica DESDE Spotify for Creators (`https://creators.spotify.com/pod/show/0ljuy4XAHcWJft9Ts6ZAKd/episode/wizard`, login en su Chrome), con el MP3 propio. **No** depende de iVoox ni de su RSS (evita duplicados).
+7. **Historial** (entrada), medición a 48 h y 7 días, resumen final (§16.6).
+
+## REVISIÓN TOTAL ANTES DE RENDERIZAR (código, 2-12-2026)
+`python3 fabrica/revision.py jobs/<id> out/edl.json` es la puerta única y revisa TODO: reparto de pantalla, repeticiones consecutivas (ventana de 3 planos), huecos o solapes en la línea de tiempo, planos <0,6 s o >14 s, archivos que no existen, recursos usados >3 veces, más de 1 tarjeta de título/marca. Si falla, NO se renderiza. Además, antes del render revisa a mano TODAS las hojas `cast_NN.jpg` (sin «SIN CANDIDATOS», sin imágenes duplicadas, sin clips seguidos).

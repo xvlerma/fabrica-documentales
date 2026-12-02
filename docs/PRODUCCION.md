@@ -141,3 +141,6 @@ Puerta de guion y de revisión cruzada (rol «guion y retención»): comprobar q
 
 ### Puertas de orden (código, 2-12-2026)
 `fabrica/puertas.py` + hooks en `engine.py` y `revision.py`: recursos completos -> casting -> `revision.py` OK -> UN render. Ver `CLAUDE.md`. Estado en cualquier momento: `python3 fabrica/puertas.py estado jobs/<id>`.
+
+### Checklist de publicación y revisión total (2-12-2026)
+Ver `CLAUDE.md`: checklist de publicación (YouTube, YouTube Podcast, Shorts con «Vídeo relacionado» y comentario fijado, TikTok, iVoox, Spotify desde Spotify for Creators) y revisión total previa al render en `revision.py`.

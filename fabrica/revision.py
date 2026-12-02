@@ -99,6 +99,39 @@ def repeticiones(edl):
     return out
 
 
+def auditoria(edl, root='.'):
+    """Revisión total previa al render (orden del creador, 2-12-2026): además del reparto de pantalla
+    y las repeticiones, falla por huecos/solapes en la línea de tiempo, planos absurdamente cortos o
+    largos, archivos que no existen, el mismo recurso demasiado reutilizado y rótulos de título de más."""
+    E = json.load(open(edl)) if isinstance(edl, str) else edl
+    f = []
+    huecos = []
+    for a, b in zip(E, E[1:]):
+        gap = b['t'] - (a['t'] + a['d'])
+        if abs(gap) > 0.15: huecos.append((a.get('n'), round(gap, 2)))
+    if huecos: f.append(f"{len(huecos)} huecos/solapes en la línea de tiempo (plano, segundos): {huecos[:6]}")
+    cortos = [s.get('n') for s in E if s['d'] < 0.6]
+    largos = [(s.get('n'), round(s['d'])) for s in E if s['d'] > 14 and not (s['spec'].get('card') or {}).get('type')]
+    if cortos: f.append(f"planos de menos de 0,6 s (parpadeo): {cortos[:8]}")
+    if largos: f.append(f"planos de más de 14 s sobre un mismo recurso (se hacen pesados): {largos[:8]}")
+    falt = []
+    usos = {}
+    for s in E:
+        sp = s['spec']
+        for k in ('file', 'video', 'video_ia'):
+            v = sp.get(k)
+            if isinstance(v, str) and ('/' in v or v.endswith(('.mp4', '.jpg', '.png'))):
+                if not os.path.exists(os.path.join(root, v)): falt.append(v)
+        k = clave_material(sp)
+        if k and k[0] != 'card': usos[k] = usos.get(k, 0) + 1
+    if falt: f.append(f"{len(set(falt))} archivos referenciados que no existen: {sorted(set(falt))[:5]}")
+    abuso = [(k[1][:50], n) for k, n in usos.items() if n > 3]
+    if abuso: f.append(f"recursos usados más de 3 veces en todo el episodio: {abuso[:5]}")
+    marcas = sum(1 for s in E if (s['spec'].get('card') or {}).get('type') in ('title', 'brand'))
+    if marcas > 1: f.append(f"{marcas} tarjetas de título/marca (el creador no quiere tarjetas de título DocuVox en mitad del episodio; máximo 1)")
+    return f
+
+
 def perfil_de(job_dir):
     p = os.path.join(job_dir, 'job.json')
     if os.path.exists(p):
@@ -142,6 +175,7 @@ def revisa(job_dir, edl, perfil=None):
         ej = '; '.join(f"plano {i} repite el {j} (t={t:.0f}s, {m})" for j, i, t, m in rep[:5])
         fallos.append(f"{len(rep)} planos repiten material de hace menos de {VENTANA_REPETICION} planos: {ej}. "
                       f"Nunca el mismo clip o imagen dos veces seguidas: cambia de plano o de encuadre")
+    fallos += auditoria(edl)
     return r, fallos, acc
 
 

@@ -111,10 +111,10 @@ def shot(n, j, s):
     if t == 'd': return {'card': DATA[key]} if key in DATA else None
     if t == 'q': return {'card': dict(type='quote', text=s[1], attrib=s[2])}
     if t == 'e':
-        if EARTH.get(key): return {'file': EARTH[key], 'earth': key}
+        if EARTH.get(key): return {'file': EARTH[key], 'earth': key, 'video_ia': key}
         return {'card': dict(type='mapfly', **EARTHFB[key])} if key in EARTHFB else None
     if t == 'x':
-        if ANIM.get(key): return {'file': ANIM[key], 'anim': key}
+        if ANIM.get(key): return {'file': ANIM[key], 'anim': key, 'video_ia': key}
         return None
     return None
 
@@ -147,9 +147,7 @@ job = {
     'align': True, 'align_model': 'small', 'no_pad': True, 'reuse': {'max': 1}, 'auto_sfx': {}, 'sfx_max': 5,
     'max_shot': 6.5, 'partir_largos': 'misma', 'min_shot': 1.6, 'anchor_lead': 0.1,
     'bando': {'real': RE_, 'posible': PO},
-    'glossary': [dict(term='pucherazo', on='pucherazo', **{'def': 'fraude electoral: manipular el resultado de unas elecciones'}),
-                 dict(term='POUM', on='POUM', **{'def': 'Partido Obrero de Unificación Marxista, comunista antiestalinista'}),
-                 dict(term='autarquía', on='autarquía', **{'def': 'política de aislamiento y autosuficiencia económica'}),
+    'glossary': [dict(term='autarquía', on='autarquía', **{'def': 'política de aislamiento y autosuficiencia económica'}),
                  dict(term='no beligerancia', on='no beligerancia', **{'def': 'apoyar a un bando en una guerra sin combatir'})],
     'theme': {'base': 'guerra_moderna', 'grade': 'neutro'},
     'music': MUS['music'],

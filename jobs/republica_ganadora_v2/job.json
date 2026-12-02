@@ -30,16 +30,6 @@
  },
  "glossary": [
   {
-   "term": "pucherazo",
-   "on": "pucherazo",
-   "def": "fraude electoral: manipular el resultado de unas elecciones"
-  },
-  {
-   "term": "POUM",
-   "on": "POUM",
-   "def": "Partido Obrero de Unificación Marxista, comunista antiestalinista"
-  },
-  {
    "term": "autarquía",
    "on": "autarquía",
    "def": "política de aislamiento y autosuficiencia económica"
@@ -192,6 +182,11 @@
    "text": "[serious] El uno de abril de mil novecientos treinta y nueve, la Guerra Civil terminó. Ganó Franco. Y desde entonces se repiten dos relatos sin pensar.",
    "voice": "NAR",
    "shots": [
+    {
+     "file": "jobs/republica_ganadora_v2/anim/u1_0.mp4",
+     "anim": "u1_0",
+     "video_ia": "u1_0"
+    },
     {
      "photo": "Guerra Civil Española 1939",
      "src": "commons,loc,europeana,smithsonian"
@@ -2748,6 +2743,11 @@
    "shots": [
     {
      "ai": "jobs/republica_ganadora_v2/ai_free/u63_0.jpg"
+    },
+    {
+     "file": "jobs/republica_ganadora_v2/anim/u63_1.mp4",
+     "anim": "u63_1",
+     "video_ia": "u63_1"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/d3JmER6m29NHUtsoeHtF/iJjxgnljvNPDvzobQtXP/content.mp3?Expires=1796216400&KeyName=assets-cdn-key-1&Signature=2kCIsXFzNuqka6Nha3vAwOgYfCc=",

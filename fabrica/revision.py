@@ -67,6 +67,38 @@ def analiza(edl):
     return acc, tot
 
 
+VENTANA_REPETICION = 3   # el mismo material no puede volver a verse en los 3 planos siguientes
+
+
+def clave_material(sp):
+    """Identidad del material de un plano: dos planos con la misma clave enseñan lo mismo."""
+    c = sp.get('card') or {}
+    if c:
+        return ('card', json.dumps(c, sort_keys=True, ensure_ascii=False))
+    for k in ('video', 'video_ia', 'anim', 'file', 'ai', 'photo'):
+        if sp.get(k):
+            v = sp[k]
+            return (k, v if isinstance(v, str) else json.dumps(v, sort_keys=True))
+    return None
+
+
+def repeticiones(edl):
+    """Planos que repiten material ya visto hace menos de VENTANA_REPETICION planos.
+    Regla del creador (2-12-2026): nunca el mismo clip o imagen dos veces seguidas.
+    Incluye las 'continuaciones' de un plano partido: para el espectador es repetición."""
+    E = json.load(open(edl)) if isinstance(edl, str) else edl
+    vistos, out = [], []
+    for i, s in enumerate(E):
+        k = clave_material(s['spec'])
+        if k is not None:
+            for j in range(max(0, i - VENTANA_REPETICION), i):
+                if vistos[j] == k:
+                    out.append((j, i, s.get('t', 0), k[1][:60]))
+                    break
+        vistos.append(k)
+    return out
+
+
 def perfil_de(job_dir):
     p = os.path.join(job_dir, 'job.json')
     if os.path.exists(p):
@@ -105,6 +137,11 @@ def revisa(job_dir, edl, perfil=None):
         fallos.append(f"grafismo de datos {r['grafismo']*100:.0f} % (mínimo {LIMITES['grafismo_min']*100:.0f} %): las cifras habladas se pierden")
     if r['marca_min'] > LIMITES['marca_max_por_min']:
         fallos.append(f"{acc['marca']} rótulos de marca en {mins:.0f} min: uno cada {mins/max(acc['marca'],1):.1f} min, cansa")
+    rep = repeticiones(edl)
+    if rep:
+        ej = '; '.join(f"plano {i} repite el {j} (t={t:.0f}s, {m})" for j, i, t, m in rep[:5])
+        fallos.append(f"{len(rep)} planos repiten material de hace menos de {VENTANA_REPETICION} planos: {ej}. "
+                      f"Nunca el mismo clip o imagen dos veces seguidas: cambia de plano o de encuadre")
     return r, fallos, acc
 
 

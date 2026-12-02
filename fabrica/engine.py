@@ -728,6 +728,16 @@ def run(job_dir):
     log('== 2/5 guion visual'); shots = build_edl_sync(job, U, A) if job.get('align') else build_edl(job, U, A)
     if SYNC: open(f'{out_dir}/sincronia.txt', 'w').write('\n'.join(SYNC) + '\n')
     log(f'   {len(shots)} planos')
+    # PUERTA ANTI-REPETICIÓN (regla del creador, 2-12-2026): nunca el mismo clip o imagen dos veces seguidas.
+    import revision as REV
+    rep = REV.repeticiones([dict(t=x['t'], spec=x['spec']) for x in shots])
+    if rep:
+        txt = '\n'.join(f'plano {i} repite el {j} (t={t:.0f}s): {m}' for j, i, t, m in rep)
+        open(f'{out_dir}/repeticiones.txt', 'w').write(txt + '\n')
+        log(f'  ✗ {len(rep)} planos repiten material de los {REV.VENTANA_REPETICION} anteriores (ver out/repeticiones.txt)')
+        if job.get('stage') != 'cast' and not job.get('permitir_repeticion'):
+            open(f'{out_dir}/informe.txt', 'w').write('\n'.join(LOG) + '\n')
+            raise SystemExit('NO RENDERIZAR: hay planos que repiten el mismo clip/imagen. Corrige el casting (picks/reuse/partir_largos) y relanza.')
     qp = job.get('qpicks', {}); qsrc = {}
     if os.path.exists(f'{job_dir}/castq.json'): qsrc = json.load(open(f'{job_dir}/castq.json'))
     for k_, v_ in qp.items():

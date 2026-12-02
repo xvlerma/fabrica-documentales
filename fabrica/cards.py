@@ -227,6 +227,20 @@ def f_map(spec, t, D):
     bbox = spec['bbox']; lon0, lat0, lon1, lat1 = fit_bbox(bbox)
     def P(lon, lat): return ((lon - lon0) / (lon1 - lon0) * W, (lat1 - lat) / (lat1 - lat0) * H)
     fr = _map_base(bbox, spec.get('seed', 61)); d = ImageDraw.Draw(fr)
+    # zonas: países que se tiñen de un color a otro. [{'paises': ['Spain'], 'color': [r,g,b], 'desde': s, 'dur': s, 'alfa': 0-255}]
+    for z in spec.get('zonas', []):
+        k = ease((t - z.get('desde', .5)) / z.get('dur', 1.6))
+        if k <= 0: continue
+        lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay); col = tuple(z['color'])[:3] + (int(z.get('alfa', 150) * k),)
+        want = set(z['paises'])
+        for f in _geo('ne_50m_admin_0_countries')['features']:
+            pr = f['properties']
+            if not (want & {pr.get('ADMIN'), pr.get('NAME'), pr.get('NAME_EN')}): continue
+            g = f['geometry']; polys = g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]
+            for poly in polys:
+                pts = [P(x, y) for x, y in poly[0]]
+                if len(pts) > 2: ld.polygon(pts, fill=col, outline=col[:3] + (min(255, col[3] + 60),))
+        fr.alpha_composite(lay)
     if spec.get('title'):
         band = Image.new('RGBA', (W, 170), (0, 0, 0, 0)); bd = ImageDraw.Draw(band)
         for yy in range(170): bd.line([(0, yy), (W, yy)], fill=(8, 8, 10, int(200 * (1 - yy / 170) ** 1.2)))

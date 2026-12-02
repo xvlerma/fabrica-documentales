@@ -395,6 +395,19 @@ def parte_largos(shots, job):
         frase = ' '.join(str(s_['heard']).split())
         if len(frase) < 28: out.append(s_); continue
         if len(frase) > 120: frase = frase[:117].rsplit(' ', 1)[0] + '...'
+        if job.get('partir_largos') == 'misma':
+            # varias partes iguales (ninguna pasa de max_shot): mismo recurso, otro movimiento de cámara
+            import math
+            n = max(2, math.ceil(s_['d'] / maxd)); dd = s_['d'] / n
+            if dd < 1.6: out.append(s_); continue
+            sp2 = {k: v for k, v in sp.items() if not k.startswith('gloss') and k not in ('lt', 'brand')}
+            for i in range(n):
+                if i == 0: a = dict(s_); a['d'] = dd; a['fadeout'] = 0 if n > 1 else s_.get('fadeout', 0); out.append(a)
+                else:
+                    b = dict(s_, spec=sp2, t=s_['t'] + dd * i, d=dd, lt=None, tr_in=None, fadein=0)
+                    if i < n - 1: b['fadeout'] = 0
+                    out.append(b)
+            hechas += 1; continue
         d1 = max(maxd * .55, s_['d'] - maxd * .55)       # la imagen se queda con la mayor parte
         d2 = s_['d'] - d1
         if d2 < 1.6: out.append(s_); continue

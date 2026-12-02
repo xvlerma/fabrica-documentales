@@ -178,6 +178,8 @@ def _viejo_to_16x9(raw, out):
 
 def main():
     job = sys.argv[1].rstrip('/')
+    global REFUERZO
+    if os.path.exists(os.path.join(job, 'estilo.json')): REFUERZO = ''  # el prompt del job ya lleva su propio estilo (aprompts.json)
     mx = int(sys.argv[sys.argv.index('--max') + 1]) if '--max' in sys.argv else 10 ** 6
     solo = sys.argv[sys.argv.index('--solo') + 1].split(',') if '--solo' in sys.argv else None
     prov = sys.argv[sys.argv.index('--prov') + 1] if '--prov' in sys.argv else 'cloudflare'

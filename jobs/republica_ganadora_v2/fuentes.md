@@ -42,3 +42,8 @@ Que la República de 1939 habría entrado en la IIGM; que existiera un plan sovi
 | Oct. 1936: 510 toneladas de oro (72,6 % de las reservas del Banco de España) a la URSS; ≈193 t a Francia | Wikipedia «Moscow gold»; Hispanopedia (CC BY-SA); Banco de España/March (610 t aprox. de reserva) | verificado; cifra exacta debatida, el guion dice «casi tres cuartas partes» |
 | España excluida del Plan Marshall (1948) | Delgado, *Arbor* 669 (2001), CSIC | verificado |
 | Ingreso de España en la ONU el 14-12-1955 | Ministerio de Exteriores; UNRIC | verificado |
+
+## Verificaciones de 02-12-2026 (antes de casting)
+- **484 muertos y 3,18 al día (feb-jul 1936) vs 1,08 de media en todo el periodo republicano**: Fernando del Rey y Manuel Álvarez Tardío, *Fuego cruzado. La primavera de 1936* (Galaxia Gutenberg, 2024). Comprobado en The Objective (3-5-2024), Diario de León, reseñas en Hispania (CSIC, 2024) y El Español/El Cultural: 977 episodios, 484 muertos, 1.659 heridos graves. ✔ Se atribuye a los autores, no se presenta como dato indiscutido.
+- **Violencia contra civiles en la retaguardia republicana, sobre todo los primeros meses («terror caliente»)**: José Luis Ledesma, «Qué violencia para qué retaguardia», *Ayer* 76 (2009); Historia Actual Online 40 (2016). ✔ Consenso historiográfico de dos fases.
+- **No beligerancia el 12-6-1940 tras la caída de Francia**: consenso historiográfico (Egido, Moradiellos). ✔ Hendaya (23-10-1940) se mantiene como «según algunos historiadores».

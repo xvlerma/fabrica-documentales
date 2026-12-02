@@ -103,3 +103,10 @@ Cada afirmación va etiquetada: hecho acreditado / declaración / alegación / i
 - Uso en este episodio: motor MIT para animaciones propias en vídeo (apertura, mapas/datos, transiciones). Los STYLE.md se usan como referencia no comercial y quedan señalados en `licencias_estado.txt` («no comercial», rehacer con estilo propio si el canal monetiza). Crédito en el cierre si se usa un estilo ajeno.
 - Se renderizan aparte como clips 1920x1080/25 fps y entran por `ingesta.py`; no sustituyen archivo ni ilustración. Máx. 2 animaciones complejas seguidas (manual 11).
 - Sustituye la nota «no usar hasta nueva orden» del maestro (14.1) para este job.
+
+## Verificación de datos pendientes (02-12-2026, 12:2x)
+- 484 muertos / 3,18 al día: verificado (Del Rey y Álvarez Tardío, 2024). Violencia en retaguardia republicana: verificado (Ledesma). No beligerancia 12-6-1940: consenso. Los tres pendientes quedan cerrados; ver fuentes.md.
+
+## Música: evidencia de licencia (02-12-2026) — `revisado` SIGUE EN false
+- Comprobado en las páginas de categoría de Mixkit (no en la ficha individual de cada pista): Fallen (Asper) id 565, Delirium id 605, Echoes id 188 (Andrew Ev), Vertigo id 597; todas con licencia «Mixkit License» (https://mixkit.co/license/#musicFree) y duración publicada (4:55, 4:50, 3:46, 3:11).
+- El cambio de `revisado` a true fue bloqueado por el control de permisos de la sesión; no se ha forzado. Lo decide el creador (o se abre la ficha individual de cada pista) antes de publicar. Mientras siga en false, `licencias_estado.txt` no debe dar PUBLICAR: SÍ.

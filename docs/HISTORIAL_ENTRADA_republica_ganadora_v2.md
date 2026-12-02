@@ -5,3 +5,4 @@
 - **Técnicas:** Shorts 1080x1920 con filter_complex (fondo desenfocado, drawtext por cue, CTA final); etiqueta IA activada en TikTok y YouTube.
 - **Pendientes:** vidIQ Puerta B, pantalla final/tarjetas, Spotify (vía iVoox), medición a 48 h y 7 días.
 - **Autorrevisión:** sin subagentes; fichas Mixkit por pista sin verificar; SEAT 600 reutilizado; hojas de casting 07–32 juzgadas por títulos.
+- **Feedback del creador (2-12-2026, vio la mitad):** muchos clips/imágenes IA se repiten dos veces seguidas (p. ej. clip del mapa en el seg. 43). Publicado igualmente; «estamos lejos de la excelencia». Más observaciones llegan el 3-12. Práctica **Confirmada**: nunca el mismo plano dos veces seguidas. Mi autocomprobación lo dio por «continuaciones del mismo plano partido, diseño», error de criterio: para el espectador es repetición.

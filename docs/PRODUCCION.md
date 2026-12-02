@@ -130,3 +130,6 @@ se hace es pasar una puerta a ojo. Un episodio publicado a medias se queda publi
 ## Credenciales y SEO (norma fija del usuario, 2-12-2026)
 - Todas las credenciales/sesiones están en el Chrome externo. Nunca pidas secretos: entra por Chrome.
 - Todo lo publicable va optimizado para máxima viralidad, retención y conversión en seguidores (ver CLAUDE.md).
+
+### Regla añadida 2-12-2026: cero repeticiones consecutivas
+Puerta de revisión previa al render: `fabrica/revision.py` debe fallar (código 1) si dos planos contiguos usan el mismo archivo/clip/imagen, incluidas las continuaciones de un plano dividido. Excepción solo si el creador la pide. Lista de otras observaciones del creador: pendiente (las dará el 3-12-2026); anótalas aquí.

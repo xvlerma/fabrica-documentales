@@ -1,0 +1,3471 @@
+[
+{
+"n": 0,
+"t": 0.0,
+"d": 2.96,
+"unit": 1,
+"heard": "El uno de abril de mil novecientos treinta y nueve,",
+"spec": {
+"file": "jobs/republica_ganadora_v2/anim/u1_0.mp4",
+"anim": "u1_0",
+"video_ia": "u1_0"
+}
+},
+{
+"n": 1,
+"t": 2.96,
+"d": 2.96,
+"unit": 1,
+"heard": "la Guerra Civil terminó. Ganó Franco.",
+"spec": {
+"photo": "Guerra Civil Española 1939",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 2,
+"t": 5.91,
+"d": 2.96,
+"unit": 1,
+"heard": "Y desde entonces se repiten dos relatos",
+"spec": {
+"file": "jobs/republica_ganadora_v2/video_ia/u1_2.mp4",
+"video_ia": "u1_2"
+}
+},
+{
+"n": 3,
+"t": 8.87,
+"d": 2.96,
+"unit": 1,
+"heard": "relatos sin pensar.",
+"spec": {
+"video": "Spanish Civil War 1939",
+"src": "commons,archive",
+"old": true,
+"free": true
+}
+},
+{
+"n": 4,
+"t": 11.83,
+"d": 2.95,
+"unit": 2,
+"heard": "El primero dice que el franquismo fue una lacra y",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u2_0.jpg"
+}
+},
+{
+"n": 5,
+"t": 14.77,
+"d": 2.95,
+"unit": 2,
+"heard": "y nada más. El segundo,",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u2_1.jpg"
+}
+},
+{
+"n": 6,
+"t": 17.72,
+"d": 2.95,
+"unit": 2,
+"heard": "que la República era la democracia limpia que unos militares",
+"spec": {
+"photo": "Spanish Civil War poster",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 7,
+"t": 20.66,
+"d": 2.95,
+"unit": 2,
+"heard": "destruyeron.",
+"spec": {
+"photo": "Madrid 1936",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 8,
+"t": 23.61,
+"d": 3.78,
+"unit": 3,
+"heard": "Hoy los ponemos a prueba, con fechas, con cifras y",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Dos relatos",
+"left": {
+"name": "La dictadura fue solo una lacra",
+"lines": [],
+"color": [
+196,
+150,
+84
+]
+},
+"right": {
+"name": "La República era la democracia limpia",
+"lines": [],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 9,
+"t": 27.39,
+"d": 3.78,
+"unit": 3,
+"heard": "y con historiadores de los dos lados.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u3_1.jpg"
+}
+},
+{
+"n": 10,
+"t": 31.18,
+"d": 3.61,
+"unit": 4,
+"heard": "Y después hacemos la pregunta que casi nadie se atreve a hacer. Si la República hubiera ganado,",
+"spec": {
+"file": "jobs/republica_ganadora_v2/video_ia/u4_0.mp4",
+"video_ia": "u4_0"
+}
+},
+{
+"n": 11,
+"t": 34.79,
+"d": 3.61,
+"unit": 4,
+"heard": "Y después hacemos la pregunta que casi nadie se atreve a hacer. Si la República hubiera ganado,",
+"spec": {
+"file": "jobs/republica_ganadora_v2/video_ia/u4_0.mp4",
+"video_ia": "u4_0"
+}
+},
+{
+"n": 12,
+"t": 38.41,
+"d": 7.23,
+"unit": 4,
+"heard": "¿qué España habría salido? ¿Y habría acabado dentro de la Segunda Guerra Mundial?",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-12,
+34,
+32,
+58
+],
+"title": "¿Y si…?",
+"zonas": [
+{
+"paises": [
+"Spain"
+],
+"color": [
+88,
+128,
+176
+],
+"alfa": 175,
+"desde": 0.8,
+"dur": 2.0
+}
+]
+}
+}
+},
+{
+"n": 13,
+"t": 45.63,
+"d": 5.5,
+"unit": 5,
+"heard": "¿Y si la República hubiera ganado la Guerra Civil?",
+"spec": {
+"card": {
+"type": "title",
+"title": "¿Y si la República hubiera ganado la Guerra Civil?",
+"sub": "La España real frente a la que pudo ser"
+},
+"tr": null
+}
+},
+{
+"n": 14,
+"t": 51.13,
+"d": 3.63,
+"unit": 6,
+"heard": "Dieciséis de febrero de mil novecientos treinta y seis. Gana el Frente Popular. El presidente del Gobierno,",
+"spec": {
+"photo": "Manuel Portela Valladares 1936",
+"src": "commons,loc,europeana,smithsonian",
+"lt": null
+}
+},
+{
+"n": 15,
+"t": 54.76,
+"d": 3.63,
+"unit": 6,
+"heard": "Dieciséis de febrero de mil novecientos treinta y seis. Gana el Frente Popular. El presidente del Gobierno,",
+"spec": {
+"photo": "Manuel Portela Valladares 1936",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 16,
+"t": 58.4,
+"d": 3.63,
+"unit": 6,
+"heard": "Manuel Portela Valladares, dimite el diecinueve, antes de que acabe el recuento.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u6_3.jpg"
+}
+},
+{
+"n": 17,
+"t": 62.03,
+"d": 3.63,
+"unit": 6,
+"heard": "Manuel Portela Valladares, dimite el diecinueve, antes de que acabe el recuento.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u6_3.jpg"
+}
+},
+{
+"n": 18,
+"t": 65.66,
+"d": 4.12,
+"unit": 7,
+"heard": "Los historiadores Manuel Álvarez Tardío y Roberto Villa García publicaron en dos mil diecisiete un libro sobre aquellas elecciones.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u7_0.jpg"
+}
+},
+{
+"n": 19,
+"t": 69.77,
+"d": 4.12,
+"unit": 7,
+"heard": "Los historiadores Manuel Álvarez Tardío y Roberto Villa García publicaron en dos mil diecisiete un libro sobre aquellas elecciones.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u7_0.jpg"
+}
+},
+{
+"n": 20,
+"t": 73.89,
+"d": 8.23,
+"unit": 7,
+"heard": "Sostienen que la votación fue en general limpia, pero que el recuento se adulteró, y que la Comisión de Actas de las Cortes,",
+"spec": {
+"card": {
+"type": "list",
+"header": "Libro de 2017 · Álvarez Tardío y Villa García",
+"items": [
+[
+"Votación",
+"en general limpia"
+],
+[
+"Recuento",
+"adulterado, según los autores"
+],
+[
+"Comisión de Actas",
+"cambió la mayoría: Cuenca y Granada"
+],
+[
+"Se discute",
+"si el fraude cambió el resultado"
+]
+]
+}
+}
+},
+{
+"n": 21,
+"t": 82.12,
+"d": 4.12,
+"unit": 7,
+"heard": "controlada por el Frente Popular, cambió la mayoría con anulaciones como las de Cuenca y Granada.",
+"spec": {
+"photo": "Elecciones 1936 España",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 22,
+"t": 86.24,
+"d": 4.12,
+"unit": 7,
+"heard": "controlada por el Frente Popular, cambió la mayoría con anulaciones como las de Cuenca y Granada.",
+"spec": {
+"photo": "Elecciones 1936 España",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 23,
+"t": 90.36,
+"d": 4.83,
+"unit": 8,
+"heard": "Es el argumento más duro contra la imagen de una República inmaculada. Pero hay respuesta: Eduardo González Calleja y Francisco Sánchez Pérez",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u8_0.jpg"
+}
+},
+{
+"n": 24,
+"t": 95.19,
+"d": 4.83,
+"unit": 8,
+"heard": "Es el argumento más duro contra la imagen de una República inmaculada. Pero hay respuesta: Eduardo González Calleja y Francisco Sánchez Pérez",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u8_0.jpg"
+}
+},
+{
+"n": 25,
+"t": 100.02,
+"d": 9.66,
+"unit": 8,
+"heard": "Pérez discuten en dos mil dieciocho que el fraude fuera decisivo y recuerdan la amenaza de golpe que pesaba sobre Portela.",
+"spec": {
+"card": {
+"type": "quote",
+"text": "Los historiadores discrepan sobre si el fraude cambió el resultado.",
+"attrib": "Resumen del debate académico de 2017-2018"
+}
+}
+},
+{
+"n": 26,
+"t": 109.67,
+"d": 5.31,
+"unit": 9,
+"heard": "Lo honesto es esto. Que hubo irregularidades se discute con datos.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u9_0.jpg"
+}
+},
+{
+"n": 27,
+"t": 114.99,
+"d": 5.31,
+"unit": 9,
+"heard": "Si cambiaron el resultado, no está resuelto.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u9_1.jpg"
+}
+},
+{
+"n": 28,
+"t": 120.3,
+"d": 6.01,
+"unit": 10,
+"heard": "Lo que sí se mide es la violencia. Fernando del Rey y Manuel Álvarez Tardío cuentan",
+"spec": {
+"card": {
+"type": "counter",
+"to": 484,
+"label": "muertos políticos · febrero–julio de 1936 · 3,18 al día"
+}
+}
+},
+{
+"n": 29,
+"t": 126.31,
+"d": 6.01,
+"unit": 10,
+"heard": "cuatrocientos ochenta y cuatro muertos políticos en cinco meses de primavera, a más de tres",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u10_2.jpg"
+}
+},
+{
+"n": 30,
+"t": 132.31,
+"d": 6.01,
+"unit": 10,
+"heard": "tres al día, frente a poco más de uno de media en toda la República.",
+"spec": {
+"photo": "iglesia quemada 1936",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 31,
+"t": 138.32,
+"d": 5.48,
+"unit": 11,
+"heard": "El trece de julio agentes de la Guardia de Asalto matan al diputado monárquico José Calvo",
+"spec": {
+"photo": "José Calvo Sotelo",
+"src": "commons,loc,europeana,smithsonian",
+"lt": [
+"Calvo Sotelo",
+"Diputado monárquico",
+"real"
+]
+}
+},
+{
+"n": 32,
+"t": 143.8,
+"d": 5.48,
+"unit": 11,
+"heard": "Calvo Sotelo. Cinco días después, el golpe.",
+"spec": {
+"file": "jobs/republica_ganadora_v2/video_ia/u11_2.mp4",
+"video_ia": "u11_2"
+}
+},
+{
+"n": 33,
+"t": 149.28,
+"d": 2.75,
+"unit": 12,
+"heard": "Eso no justifica un golpe de Estado.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u12_0.jpg"
+}
+},
+{
+"n": 34,
+"t": 152.02,
+"d": 2.75,
+"unit": 12,
+"heard": "Pero desmonta la imagen de un remanso de",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u12_1.jpg"
+}
+},
+{
+"n": 35,
+"t": 154.77,
+"d": 2.75,
+"unit": 12,
+"heard": "de paz y legalidad.",
+"spec": {
+"photo": "golpe 18 julio 1936",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 36,
+"t": 157.52,
+"d": 2.87,
+"unit": 14,
+"heard": "«Una lacra y nada más» es un",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u13_0.jpg"
+}
+},
+{
+"n": 37,
+"t": 160.38,
+"d": 2.87,
+"unit": 14,
+"heard": "un juicio moral. Como análisis,",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u13_1.jpg"
+}
+},
+{
+"n": 38,
+"t": 163.25,
+"d": 2.87,
+"unit": 14,
+"heard": "se queda corto.",
+"spec": {
+"photo": "ruinas Guerra Civil",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 39,
+"t": 166.12,
+"d": 7.24,
+"unit": 15,
+"heard": "Antes de la guerra, la renta por habitante de España era el sesenta y siete por ciento de la de Europa occidental.",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "Renta por habitante · % de Europa occidental",
+"events": [
+[
+"1935",
+"67 %"
+],
+[
+"1940",
+"50 %"
+],
+[
+"1954",
+"Recupera la renta de preguerra"
+]
+]
+}
+}
+},
+{
+"n": 40,
+"t": 173.36,
+"d": 3.62,
+"unit": 15,
+"heard": "En mil novecientos cuarenta, el cincuenta. España no recuperó la renta de preguerra hasta mil novecientos",
+"spec": {
+"photo": "Posguerra española racionamiento",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 41,
+"t": 176.98,
+"d": 3.62,
+"unit": 15,
+"heard": "En mil novecientos cuarenta, el cincuenta. España no recuperó la renta de preguerra hasta mil novecientos",
+"spec": {
+"photo": "Posguerra española racionamiento",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 42,
+"t": 180.6,
+"d": 3.62,
+"unit": 15,
+"heard": "cincuenta y cuatro. Fue el último país de Europa occidental en conseguirlo.",
+"spec": {
+"photo": "cartilla racionamiento",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 43,
+"t": 184.22,
+"d": 3.62,
+"unit": 15,
+"heard": "cincuenta y cuatro. Fue el último país de Europa occidental en conseguirlo.",
+"spec": {
+"photo": "cartilla racionamiento",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 44,
+"t": 187.84,
+"d": 3.36,
+"unit": 16,
+"heard": "Fueron dos décadas de autarquía, racionamiento y estraperlo. Y después, en mil novecientos cincuenta y nueve,",
+"spec": {
+"photo": "Cartilla de racionamiento",
+"src": "commons,loc,europeana,smithsonian",
+"gloss": [
+"autarquía",
+"política de aislamiento y autosuficiencia económica"
+],
+"gloss_at": 1.26,
+"gloss_dur": 4.5
+}
+},
+{
+"n": 45,
+"t": 191.21,
+"d": 3.36,
+"unit": 16,
+"heard": "Fueron dos décadas de autarquía, racionamiento y estraperlo. Y después, en mil novecientos cincuenta y nueve,",
+"spec": {
+"photo": "Cartilla de racionamiento",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 46,
+"t": 194.57,
+"d": 6.73,
+"unit": 16,
+"heard": "el Plan de Estabilización. La inflación bajó del doce con seis por ciento al dos con cuatro.",
+"spec": {
+"card": {
+"type": "list",
+"header": "Plan de Estabilización · 1959",
+"items": [
+[
+"Inflación",
+"del 12,6 % al 2,4 %"
+],
+[
+"Inversión extranjera",
+"llega al país"
+],
+[
+"Crecimiento",
+"el más rápido de su historia"
+]
+]
+}
+}
+},
+{
+"n": 47,
+"t": 201.3,
+"d": 3.36,
+"unit": 16,
+"heard": "Llegó inversión extranjera y el crecimiento más rápido de la historia de España.",
+"spec": {
+"photo": "SEAT 600",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 48,
+"t": 204.67,
+"d": 3.36,
+"unit": 16,
+"heard": "Llegó inversión extranjera y el crecimiento más rápido de la historia de España.",
+"spec": {
+"photo": "SEAT 600",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 49,
+"t": 208.03,
+"d": 4.3,
+"unit": 17,
+"heard": "En mil novecientos setenta y dos, la renta por habitante volvió al sesenta",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "Renta por habitante · % de Europa occidental",
+"events": [
+[
+"1940",
+"50 %"
+],
+[
+"1954",
+"Renta de preguerra"
+],
+[
+"1972",
+"68 %"
+]
+]
+}
+}
+},
+{
+"n": 50,
+"t": 212.33,
+"d": 4.3,
+"unit": 17,
+"heard": "y ocho por ciento del nivel europeo.",
+"spec": {
+"photo": "SEAT 600",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 51,
+"t": 216.63,
+"d": 6.49,
+"unit": 18,
+"heard": "Quien dice que fue solo una lacra debe explicar por qué esa dictadura creó una clase media. Y",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u17_0.jpg"
+}
+},
+{
+"n": 52,
+"t": 223.12,
+"d": 6.49,
+"unit": 18,
+"heard": "Y quien dice que fue buena porque creció, debe explicar a quién costó.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u17_1.jpg"
+}
+},
+{
+"n": 53,
+"t": 229.62,
+"d": 6.67,
+"unit": 19,
+"heard": "Porque la otra cuenta existe. La historiadora Ángeles Egido calcula más de setenta y dos mil víctimas",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Víctimas de la represión · Ángeles Egido",
+"left": {
+"name": "Bando perdedor",
+"lines": [
+"más de 72.000"
+],
+"color": [
+196,
+150,
+84
+]
+},
+"right": {
+"name": "Bando ganador",
+"lines": [
+"más de 37.000"
+],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 54,
+"t": 236.29,
+"d": 3.34,
+"unit": 19,
+"heard": "víctimas del bando perdedor y más de treinta y siete mil del ganador. Y el auto de Garzón de dos mil ocho habló",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u18_2.jpg"
+}
+},
+{
+"n": 55,
+"t": 239.63,
+"d": 3.34,
+"unit": 19,
+"heard": "víctimas del bando perdedor y más de treinta y siete mil del ganador. Y el auto de Garzón de dos mil ocho habló",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u18_2.jpg"
+}
+},
+{
+"n": 56,
+"t": 242.96,
+"d": 3.34,
+"unit": 19,
+"heard": "habló de ciento catorce mil desaparecidos, una cifra muy discutida.",
+"spec": {
+"photo": "refugiados españoles 1939",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 57,
+"t": 246.3,
+"d": 3.34,
+"unit": 19,
+"heard": "habló de ciento catorce mil desaparecidos, una cifra muy discutida.",
+"spec": {
+"photo": "refugiados españoles 1939",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 58,
+"t": 249.64,
+"d": 3.57,
+"unit": 20,
+"heard": "Una dictadura que reprimió, que empobreció a una generación",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u19_0.jpg"
+}
+},
+{
+"n": 59,
+"t": 253.21,
+"d": 3.57,
+"unit": 20,
+"heard": "una generación y que luego creció. Las tres",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u19_1.jpg"
+}
+},
+{
+"n": 60,
+"t": 256.78,
+"d": 3.57,
+"unit": 20,
+"heard": "tres cosas son ciertas a la vez.",
+"spec": {
+"photo": "Franco Eisenhower 1959",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 61,
+"t": 260.34,
+"d": 4.81,
+"unit": 21,
+"heard": "El treinta de abril de mil novecientos treinta y ocho, el Gobierno de Juan Negrín aprueba",
+"spec": {
+"photo": "Juan Negrín",
+"src": "commons,loc,europeana,smithsonian",
+"lt": [
+"Juan Negrín",
+"Jefe del Gobierno",
+"real"
+]
+}
+},
+{
+"n": 62,
+"t": 265.16,
+"d": 4.81,
+"unit": 21,
+"heard": "aprueba los Trece Puntos: independencia, república democrática y",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u20_2.jpg"
+}
+},
+{
+"n": 63,
+"t": 269.97,
+"d": 4.81,
+"unit": 21,
+"heard": "paz negociada. Franco no negoció.",
+"spec": {
+"photo": "Negrín 1938",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 64,
+"t": 274.78,
+"d": 5.48,
+"unit": 22,
+"heard": "El cinco de marzo de mil novecientos treinta y nueve, el coronel Casado, con el socialista Julián",
+"spec": {
+"photo": "Segismundo Casado 1939 Consejo Nacional de Defensa",
+"src": "commons,loc,europeana,smithsonian",
+"lt": [
+"Segismundo Casado",
+"Coronel",
+"real"
+]
+}
+},
+{
+"n": 65,
+"t": 280.25,
+"d": 5.48,
+"unit": 22,
+"heard": "Julián Besteiro, se alza contra Negrín. Unidades comunistas marchan sobre Madrid.",
+"spec": {
+"photo": "Julián Besteiro",
+"src": "commons,loc,europeana,smithsonian",
+"lt": [
+"Julián Besteiro",
+"Socialista",
+"real"
+]
+}
+},
+{
+"n": 66,
+"t": 285.73,
+"d": 5.48,
+"unit": 22,
+"heard": "Madrid. Una guerra civil dentro de la guerra civil.",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-6,
+38.5,
+1,
+42
+],
+"title": "Madrid, marzo de 1939",
+"points": [
+{
+"name": "Madrid",
+"lon": -3.7,
+"lat": 40.42
+}
+],
+"arrows": [
+{
+"path": [
+[
+-1.2,
+40.0
+],
+[
+-3.4,
+40.35
+]
+],
+"color": [
+170,
+50,
+45
+],
+"label": "Unidades comunistas"
+},
+{
+"path": [
+[
+-5.6,
+40.9
+],
+[
+-3.9,
+40.45
+]
+],
+"color": [
+88,
+128,
+176
+],
+"label": "Consejo de Casado"
+}
+]
+}
+}
+},
+{
+"n": 67,
+"t": 291.21,
+"d": 3.47,
+"unit": 23,
+"heard": "Guarden esa imagen. Es la pista más real que",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u22_0.jpg"
+}
+},
+{
+"n": 68,
+"t": 294.68,
+"d": 3.47,
+"unit": 23,
+"heard": "que tenemos de cómo se comportaba el bando republicano cuando",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u22_1.jpg"
+}
+},
+{
+"n": 69,
+"t": 298.15,
+"d": 3.47,
+"unit": 23,
+"heard": "el enemigo ya no lo unía.",
+"spec": {
+"photo": "Segismundo Casado",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 70,
+"t": 301.63,
+"d": 5.84,
+"unit": 25,
+"heard": "Imaginemos que la apuesta de Negrín funciona. La resistencia aguanta. El",
+"spec": {
+"card": {
+"type": "mapfly",
+"keys": [
+[
+-30,
+20,
+30,
+62
+],
+[
+-10,
+35.5,
+4.5,
+44.5
+],
+[
+-1.5,
+40.2,
+2.5,
+42.4
+]
+],
+"title": "El valle del Ebro",
+"points": [
+{
+"name": "Ebro",
+"lon": 0.5,
+"lat": 41.1
+}
+]
+}
+}
+},
+{
+"n": 71,
+"t": 307.46,
+"d": 5.84,
+"unit": 25,
+"heard": "El Ejército Popular no se rompe en el Ebro ni en Cataluña. En el verano de mil novecientos treinta y nueve,",
+"spec": {
+"file": "jobs/republica_ganadora_v2/video_ia/u23_2.mp4",
+"video_ia": "u23_2"
+}
+},
+{
+"n": 72,
+"t": 313.3,
+"d": 5.84,
+"unit": 25,
+"heard": "y nueve, la República sigue en pie y el enemigo se retira.",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-10,
+35.5,
+4.5,
+44.5
+],
+"title": "Verano de 1939 (hipótesis)",
+"zonas": [
+{
+"paises": [
+"Spain"
+],
+"color": [
+88,
+128,
+176
+],
+"alfa": 150,
+"desde": 0.6,
+"dur": 1.8
+}
+],
+"points": [
+{
+"name": "Ebro",
+"lon": 0.35,
+"lat": 41.1
+},
+{
+"name": "Cataluña",
+"lon": 1.5,
+"lat": 41.9
+}
+]
+}
+}
+},
+{
+"n": 73,
+"t": 319.14,
+"d": 5.48,
+"unit": 26,
+"heard": "La primera pregunta no sería quién ganó. Sería quién manda. Y",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u24_0.jpg"
+}
+},
+{
+"n": 74,
+"t": 324.61,
+"d": 5.48,
+"unit": 26,
+"heard": "Y ahí la guerra civil dentro de la guerra civil se vuelve decisiva.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u24_1.jpg"
+}
+},
+{
+"n": 75,
+"t": 330.09,
+"d": 4.1,
+"unit": 27,
+"heard": "Tendrían que repartirse el poder socialistas de Besteiro",
+"spec": {
+"card": {
+"type": "list",
+"header": "Quién se reparte el poder",
+"items": [
+"Socialistas",
+"Republicanos",
+"Anarquistas (CNT)",
+"Comunistas (PCE)",
+"Nacionalistas vascos y catalanes"
+]
+}
+}
+},
+{
+"n": 76,
+"t": 334.19,
+"d": 4.1,
+"unit": 27,
+"heard": "y de Prieto, republicanos de Azaña, anarquistas de la",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u25_1.jpg"
+}
+},
+{
+"n": 77,
+"t": 338.29,
+"d": 4.1,
+"unit": 27,
+"heard": "la CNT, comunistas del PCE, nacionalistas vascos",
+"spec": {
+"photo": "Indalecio Prieto",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 78,
+"t": 342.38,
+"d": 4.1,
+"unit": 27,
+"heard": "y catalanes. Todos compartían un enemigo y ninguno",
+"spec": {
+"photo": "Julián Besteiro",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 79,
+"t": 346.48,
+"d": 4.1,
+"unit": 27,
+"heard": "ninguno compartía el país que querían.",
+"spec": {
+"photo": "Dolores Ibárruri",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 80,
+"t": 350.58,
+"d": 4.56,
+"unit": 28,
+"heard": "Los anarquistas querían una revolución social. Los republicanos,",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u26_0.jpg"
+}
+},
+{
+"n": 81,
+"t": 355.14,
+"d": 4.56,
+"unit": 28,
+"heard": "un Estado liberal. Los comunistas, un Estado fuerte con el Ejército",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u26_1.jpg"
+}
+},
+{
+"n": 82,
+"t": 359.7,
+"d": 4.56,
+"unit": 28,
+"heard": "y la policía bajo su control. Los nacionalistas, autogobierno.",
+"spec": {
+"photo": "Barcelona 1936",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 83,
+"t": 364.25,
+"d": 4.56,
+"unit": 28,
+"heard": "No hay forma de contentar a todos a la vez.",
+"spec": {
+"photo": "Partido Comunista España 1937",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 84,
+"t": 368.81,
+"d": 3.54,
+"unit": 29,
+"heard": "Hay una segunda pregunta, más incómoda. ¿Qué pasa con los vencidos?",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u27_0.jpg"
+}
+},
+{
+"n": 85,
+"t": 372.35,
+"d": 3.54,
+"unit": 29,
+"heard": "Hay una segunda pregunta, más incómoda. ¿Qué pasa con los vencidos?",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u27_0.jpg"
+}
+},
+{
+"n": 86,
+"t": 375.89,
+"d": 3.54,
+"unit": 29,
+"heard": "En la zona republicana hubo violencia contra civiles, sobre todo en los primeros meses, y una parte de la izquierda",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u27_1.jpg"
+}
+},
+{
+"n": 87,
+"t": 379.42,
+"d": 3.54,
+"unit": 29,
+"heard": "En la zona republicana hubo violencia contra civiles, sobre todo en los primeros meses, y una parte de la izquierda",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u27_1.jpg"
+}
+},
+{
+"n": 88,
+"t": 382.96,
+"d": 3.54,
+"unit": 29,
+"heard": "quería ajustar cuentas con los militares sublevados, con el clero y con la derecha.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u27_2.jpg"
+}
+},
+{
+"n": 89,
+"t": 386.5,
+"d": 3.54,
+"unit": 29,
+"heard": "quería ajustar cuentas con los militares sublevados, con el clero y con la derecha.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u27_2.jpg"
+}
+},
+{
+"n": 90,
+"t": 390.04,
+"d": 4.62,
+"unit": 30,
+"heard": "Un Estado republicano fuerte y victorioso habría podido optar por tribunales y amnistía, o por la venganza. Nadie sabe cuál.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u28_0.jpg"
+}
+},
+{
+"n": 91,
+"t": 394.66,
+"d": 4.62,
+"unit": 30,
+"heard": "Un Estado republicano fuerte y victorioso habría podido optar por tribunales y amnistía, o por la venganza. Nadie sabe cuál.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u28_0.jpg"
+}
+},
+{
+"n": 92,
+"t": 399.29,
+"d": 4.62,
+"unit": 30,
+"heard": "Lo que sí sabemos es que ni Negrín ni Azaña habrían tenido el control completo de todos los que habían ganado la guerra con ellos.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u28_1.jpg"
+}
+},
+{
+"n": 93,
+"t": 403.91,
+"d": 4.62,
+"unit": 30,
+"heard": "Lo que sí sabemos es que ni Negrín ni Azaña habrían tenido el control completo de todos los que habían ganado la guerra con ellos.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u28_1.jpg"
+}
+},
+{
+"n": 94,
+"t": 408.54,
+"d": 3.88,
+"unit": 31,
+"heard": "Quedarían también tres problemas heredados. El Ejército, que la sublevación había partido en dos.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u29_0.jpg"
+}
+},
+{
+"n": 95,
+"t": 412.41,
+"d": 3.88,
+"unit": 31,
+"heard": "Quedarían también tres problemas heredados. El Ejército, que la sublevación había partido en dos.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u29_0.jpg"
+}
+},
+{
+"n": 96,
+"t": 416.29,
+"d": 3.88,
+"unit": 31,
+"heard": "La Iglesia, que había sufrido persecución en la zona republicana y que seguiría siendo un actor social enorme. Y",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u29_1.jpg"
+}
+},
+{
+"n": 97,
+"t": 420.16,
+"d": 3.88,
+"unit": 31,
+"heard": "La Iglesia, que había sufrido persecución en la zona republicana y que seguiría siendo un actor social enorme. Y",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u29_1.jpg"
+}
+},
+{
+"n": 98,
+"t": 424.04,
+"d": 7.75,
+"unit": 31,
+"heard": "Y Cataluña y el País Vasco, que querrían autogobierno pleno a cambio de lo que habían dado en la guerra.",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-10,
+35.5,
+4.5,
+44.5
+],
+"title": "La cuestión territorial (hipótesis)",
+"points": [
+{
+"name": "Madrid",
+"lon": -3.7,
+"lat": 40.42
+},
+{
+"name": "Cataluña",
+"lon": 2.17,
+"lat": 41.39
+},
+{
+"name": "País Vasco",
+"lon": -2.93,
+"lat": 43.26
+}
+],
+"arrows": [
+{
+"path": [
+[
+2.0,
+41.4
+],
+[
+-3.4,
+40.5
+]
+],
+"color": [
+214,
+150,
+60
+]
+},
+{
+"path": [
+[
+-2.9,
+43.2
+],
+[
+-3.5,
+40.6
+]
+],
+"color": [
+214,
+150,
+60
+]
+}
+]
+}
+}
+},
+{
+"n": 99,
+"t": 431.79,
+"d": 3.9,
+"unit": 32,
+"heard": "Cualquiera de los tres podía haber provocado una segunda crisis en el primer año de paz. Un Gobierno recién ganador, con",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u30_0.jpg"
+}
+},
+{
+"n": 100,
+"t": 435.69,
+"d": 3.9,
+"unit": 32,
+"heard": "Cualquiera de los tres podía haber provocado una segunda crisis en el primer año de paz. Un Gobierno recién ganador, con",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u30_0.jpg"
+}
+},
+{
+"n": 101,
+"t": 439.58,
+"d": 3.9,
+"unit": 32,
+"heard": "con un aparato de Estado aún sin reconstruir, habría tenido que pagar a la vez todas las deudas de la guerra.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u30_1.jpg"
+}
+},
+{
+"n": 102,
+"t": 443.48,
+"d": 3.9,
+"unit": 32,
+"heard": "con un aparato de Estado aún sin reconstruir, habría tenido que pagar a la vez todas las deudas de la guerra.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u30_1.jpg"
+}
+},
+{
+"n": 103,
+"t": 447.38,
+"d": 5.97,
+"unit": 33,
+"heard": "Hay un caso real, de otro país, que nos sirve de aviso. Checoslovaquia, mil novecientos",
+"spec": {
+"photo": "Golpe de Praga 1948",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 104,
+"t": 453.35,
+"d": 5.97,
+"unit": 33,
+"heard": "cuarenta y seis. Los comunistas ganan las elecciones con el treinta y ocho por ciento.",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+5,
+42,
+40,
+58
+],
+"title": "Checoslovaquia, 1946-1948",
+"zonas": [
+{
+"paises": [
+"Poland",
+"Hungary",
+"Romania",
+"Bulgaria",
+"Czechia",
+"Czech Republic",
+"Slovakia",
+"Russia"
+],
+"color": [
+170,
+50,
+45
+],
+"alfa": 120,
+"desde": 0.8,
+"dur": 2.4
+}
+],
+"points": [
+{
+"name": "Praga",
+"lon": 14.42,
+"lat": 50.08
+}
+]
+}
+}
+},
+{
+"n": 105,
+"t": 459.32,
+"d": 5.97,
+"unit": 33,
+"heard": "El veintiuno de febrero de mil novecientos cuarenta y ocho dimiten doce ministros no comunistas.",
+"spec": {
+"photo": "Klement Gottwald 1948",
+"src": "commons,loc,europeana,smithsonian",
+"lt": null
+}
+},
+{
+"n": 106,
+"t": 465.29,
+"d": 5.97,
+"unit": 33,
+"heard": "comunistas. Y el veinticinco, el presidente Beneš cede.",
+"spec": {
+"photo": "Edvard Beneš",
+"src": "commons,loc,europeana,smithsonian",
+"lt": [
+"Edvard Beneš",
+"Presidente",
+"real"
+]
+}
+},
+{
+"n": 107,
+"t": 471.26,
+"d": 4.52,
+"unit": 34,
+"heard": "No prueba que en España habría pasado lo mismo. Es una advertencia:",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u32_0.jpg"
+}
+},
+{
+"n": 108,
+"t": 475.78,
+"d": 4.52,
+"unit": 34,
+"heard": "lo que ocurre cuando una parte de la coalición controla la policía",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u32_1.jpg"
+}
+},
+{
+"n": 109,
+"t": 480.3,
+"d": 4.52,
+"unit": 34,
+"heard": "y tiene detrás a una potencia extranjera.",
+"spec": {
+"photo": "Gottwald 1948",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 110,
+"t": 484.81,
+"d": 5.25,
+"unit": 35,
+"heard": "¿Habría sido el PCE de mil novecientos treinta y nueve el partido comunista checoslovaco de mil novecientos cuarenta y ocho? Algunos de sus rivales en el propio bando",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u33_0.jpg"
+}
+},
+{
+"n": 111,
+"t": 490.06,
+"d": 5.25,
+"unit": 35,
+"heard": "¿Habría sido el PCE de mil novecientos treinta y nueve el partido comunista checoslovaco de mil novecientos cuarenta y ocho? Algunos de sus rivales en el propio bando",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u33_0.jpg"
+}
+},
+{
+"n": 112,
+"t": 495.31,
+"d": 10.49,
+"unit": 35,
+"heard": "republicano lo temían. Sus defensores dicen que ese miedo fue propaganda. Es un debate abierto y no tiene prueba.",
+"spec": {
+"card": {
+"type": "versus",
+"title": "¿Praga o Madrid?",
+"left": {
+"name": "Checoslovaquia 1948",
+"lines": [
+"hecho histórico"
+],
+"color": [
+196,
+150,
+84
+]
+},
+"right": {
+"name": "España 1939 (hipótesis)",
+"lines": [
+"debate abierto, sin prueba"
+],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 113,
+"t": 505.8,
+"d": 3.7,
+"unit": 36,
+"heard": "Hay una conclusión prudente. Una España republicana victoriosa no tenía por qué haber tenido un dictador, pero tampoco",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u34_0.jpg"
+}
+},
+{
+"n": 114,
+"t": 509.5,
+"d": 3.7,
+"unit": 36,
+"heard": "Hay una conclusión prudente. Una España republicana victoriosa no tenía por qué haber tenido un dictador, pero tampoco",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u34_0.jpg"
+}
+},
+{
+"n": 115,
+"t": 513.2,
+"d": 3.7,
+"unit": 36,
+"heard": "tampoco tenía la democracia garantizada. Habría dependido de quién ganara la lucha por la paz.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u34_1.jpg"
+}
+},
+{
+"n": 116,
+"t": 516.89,
+"d": 3.7,
+"unit": 36,
+"heard": "tampoco tenía la democracia garantizada. Habría dependido de quién ganara la lucha por la paz.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u34_1.jpg"
+}
+},
+{
+"n": 117,
+"t": 520.59,
+"d": 3.78,
+"unit": 37,
+"heard": "Pasemos del poder a la comida. Porque ganar una guerra no repara un país.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u35_2.jpg"
+}
+},
+{
+"n": 118,
+"t": 524.37,
+"d": 3.78,
+"unit": 37,
+"heard": "Pasemos del poder a la comida. Porque ganar una guerra no repara un país.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u35_2.jpg"
+}
+},
+{
+"n": 119,
+"t": 528.15,
+"d": 5.25,
+"unit": 38,
+"heard": "En mil novecientos treinta y ocho la renta por habitante española era el cuarenta y tres por",
+"spec": {
+"card": {
+"type": "counter",
+"to": 43,
+"label": "% de la renta europea · 1938"
+}
+}
+},
+{
+"n": 120,
+"t": 533.4,
+"d": 5.25,
+"unit": 38,
+"heard": "por ciento de la europea. Las ciudades estaban bombardeadas y la economía, destrozada.",
+"spec": {
+"photo": "Bombardeo de Barcelona 1938",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 121,
+"t": 538.65,
+"d": 5.25,
+"unit": 38,
+"heard": "destrozada. Eso, ganara quien ganara.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u36_2.jpg"
+}
+},
+{
+"n": 122,
+"t": 543.89,
+"d": 6.83,
+"unit": 39,
+"heard": "Y hay otro detalle que casi nunca se cuenta. En octubre de mil novecientos treinta y seis, el Gobierno republicano",
+"spec": {
+"card": {
+"type": "counter",
+"to": 510,
+"label": "toneladas de oro enviadas a Moscú · octubre de 1936"
+}
+}
+},
+{
+"n": 123,
+"t": 550.72,
+"d": 6.83,
+"unit": 39,
+"heard": "envió casi tres cuartas partes de las reservas de oro del Banco de España a la Unión Soviética.",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-8,
+33,
+40,
+48
+],
+"title": "La ruta del oro",
+"points": [
+{
+"name": "Cartagena",
+"lon": -0.99,
+"lat": 37.6
+},
+{
+"name": "Odesa",
+"lon": 30.72,
+"lat": 46.48
+}
+],
+"arrows": [
+{
+"path": [
+[
+-0.99,
+37.6
+],
+[
+9,
+37.4
+],
+[
+20,
+35.6
+],
+[
+27,
+38.5
+],
+[
+29,
+42
+],
+[
+30.4,
+46.2
+]
+],
+"color": [
+214,
+150,
+60
+],
+"label": "Oro del Banco de España"
+}
+]
+}
+}
+},
+{
+"n": 124,
+"t": 557.54,
+"d": 3.41,
+"unit": 39,
+"heard": "Eso pagó armas durante la guerra. Y dejó las arcas casi vacías.",
+"spec": {
+"photo": "oro Banco de España",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 125,
+"t": 560.96,
+"d": 3.41,
+"unit": 39,
+"heard": "Eso pagó armas durante la guerra. Y dejó las arcas casi vacías.",
+"spec": {
+"photo": "oro Banco de España",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 126,
+"t": 564.37,
+"d": 4.73,
+"unit": 40,
+"heard": "Una República victoriosa habría empezado la posguerra sin oro, sin crédito exterior",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u38_0.jpg"
+}
+},
+{
+"n": 127,
+"t": 569.1,
+"d": 4.73,
+"unit": 40,
+"heard": "exterior y con un ejército enorme al que desmovilizar. Para reconstruir",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u38_1.jpg"
+}
+},
+{
+"n": 128,
+"t": 573.83,
+"d": 4.73,
+"unit": 40,
+"heard": "habría tenido que pedir dinero. ¿A quién?",
+"spec": {
+"photo": "Banco de España 1936",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 129,
+"t": 578.56,
+"d": 4.23,
+"unit": 41,
+"heard": "A Francia y al Reino Unido, que habían mantenido la no intervención",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-12,
+34,
+45,
+60
+],
+"title": "Dos acreedores posibles (hipótesis)",
+"zonas": [
+{
+"paises": [
+"France",
+"United Kingdom"
+],
+"color": [
+88,
+128,
+176
+],
+"alfa": 110,
+"desde": 0.6,
+"dur": 1.6
+},
+{
+"paises": [
+"Russia"
+],
+"color": [
+170,
+50,
+45
+],
+"alfa": 110,
+"desde": 1.0,
+"dur": 1.6
+}
+],
+"arrows": [
+{
+"path": [
+[
+1.5,
+47.5
+],
+[
+-2.5,
+41.5
+]
+],
+"color": [
+88,
+128,
+176
+]
+},
+{
+"path": [
+[
+32,
+52
+],
+[
+14,
+46
+],
+[
+-1.5,
+40.5
+]
+],
+"color": [
+170,
+50,
+45
+]
+}
+]
+}
+}
+},
+{
+"n": 130,
+"t": 582.78,
+"d": 4.23,
+"unit": 41,
+"heard": "y no se fiaban de un Gobierno con comunistas. O a la Unión Soviética,",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u39_1.jpg"
+}
+},
+{
+"n": 131,
+"t": 587.01,
+"d": 4.23,
+"unit": 41,
+"heard": "que ya tenía el oro y querría influencia a cambio. Esa",
+"spec": {
+"photo": "Neville Chamberlain",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 132,
+"t": 591.23,
+"d": 4.23,
+"unit": 41,
+"heard": "Esa segunda opción nos devuelve a Praga.",
+"spec": {
+"photo": "Daladier 1938",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 133,
+"t": 595.46,
+"d": 4.88,
+"unit": 42,
+"heard": "Una economía de guerra tendría que reorientarse. Tierra para el campesino, sí, pero en un país donde la cuestión agraria había sido uno de los grandes conflictos",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u40_0.jpg"
+}
+},
+{
+"n": 134,
+"t": 600.34,
+"d": 4.88,
+"unit": 42,
+"heard": "Una economía de guerra tendría que reorientarse. Tierra para el campesino, sí, pero en un país donde la cuestión agraria había sido uno de los grandes conflictos",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u40_0.jpg"
+}
+},
+{
+"n": 135,
+"t": 605.22,
+"d": 4.88,
+"unit": 42,
+"heard": "de la República. Colectivizaciones, según quién mandara. Y con esa mezcla, la producción habría caído antes de subir.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u40_1.jpg"
+}
+},
+{
+"n": 136,
+"t": 610.1,
+"d": 4.88,
+"unit": 42,
+"heard": "de la República. Colectivizaciones, según quién mandara. Y con esa mezcla, la producción habría caído antes de subir.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u40_1.jpg"
+}
+},
+{
+"n": 137,
+"t": 614.98,
+"d": 9.62,
+"unit": 43,
+"heard": "Es posible que el país hubiera crecido más rápido que con la autarquía de Franco, porque no habría estado aislado del comercio europeo. También es posible",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Una apuesta, no una cifra",
+"left": {
+"name": "Crecer más rápido",
+"lines": [
+"sin aislamiento comercial"
+],
+"color": [
+196,
+150,
+84
+]
+},
+"right": {
+"name": "Crecer más despacio",
+"lines": [
+"por la inestabilidad política"
+],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 138,
+"t": 624.6,
+"d": 4.81,
+"unit": 43,
+"heard": "que hubiera crecido más despacio, por la inestabilidad política. Sin datos reales, es una apuesta, no una cifra.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u41_1.jpg"
+}
+},
+{
+"n": 139,
+"t": 629.41,
+"d": 4.81,
+"unit": 43,
+"heard": "que hubiera crecido más despacio, por la inestabilidad política. Sin datos reales, es una apuesta, no una cifra.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u41_1.jpg"
+}
+},
+{
+"n": 140,
+"t": 634.22,
+"d": 4.64,
+"unit": 45,
+"heard": "El veintisiete de febrero de mil novecientos treinta y nueve, Francia y el Reino",
+"spec": {
+"photo": "Francisco Franco 1939",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 141,
+"t": 638.87,
+"d": 4.64,
+"unit": 45,
+"heard": "el Reino Unido reconocen el Gobierno de Franco. Las democracias abandonan",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-12,
+34,
+12,
+56
+],
+"title": "Febrero de 1939",
+"zonas": [
+{
+"paises": [
+"France",
+"United Kingdom"
+],
+"color": [
+88,
+128,
+176
+],
+"alfa": 110,
+"desde": 0.6,
+"dur": 1.6
+}
+],
+"points": [
+{
+"name": "Londres",
+"lon": -0.13,
+"lat": 51.5
+},
+{
+"name": "París",
+"lon": 2.35,
+"lat": 48.86
+},
+{
+"name": "Burgos",
+"lon": -3.7,
+"lat": 42.34
+}
+],
+"arrows": [
+{
+"path": [
+[
+2.35,
+48.4
+],
+[
+-3.5,
+42.6
+]
+],
+"color": [
+214,
+150,
+60
+],
+"label": "Reconocen a Franco"
+},
+{
+"path": [
+[
+-0.3,
+51.2
+],
+[
+-3.7,
+42.7
+]
+],
+"color": [
+214,
+150,
+60
+]
+}
+]
+}
+}
+},
+{
+"n": 142,
+"t": 643.51,
+"d": 4.64,
+"unit": 45,
+"heard": "a la República antes de que acabe la guerra.",
+"spec": {
+"photo": "Pétain Burgos 1939",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 143,
+"t": 648.15,
+"d": 4.95,
+"unit": 46,
+"heard": "En nuestro escenario eso no ocurre, o llega más tarde.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u43_0.jpg"
+}
+},
+{
+"n": 144,
+"t": 653.1,
+"d": 4.95,
+"unit": 46,
+"heard": "Una República todavía viva sería, en septiembre, un Estado que ya",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u43_1.jpg"
+}
+},
+{
+"n": 145,
+"t": 658.05,
+"d": 4.95,
+"unit": 46,
+"heard": "ya había combatido a Italia y a Alemania sobre el terreno.",
+"spec": {
+"photo": "Madrid 1939",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 146,
+"t": 663.0,
+"d": 4.02,
+"unit": 47,
+"heard": "Pero el veintitrés de agosto, Molotov y Ribbentrop firman el pacto germano-soviético. Los partidos comunistas de todo",
+"spec": {
+"photo": "Pacto Mólotov-Ribbentrop",
+"src": "commons,loc,europeana,smithsonian",
+"lt": [
+"Pacto germano-soviético",
+"23 de agosto de 1939",
+"real"
+]
+}
+},
+{
+"n": 147,
+"t": 667.02,
+"d": 4.02,
+"unit": 47,
+"heard": "Pero el veintitrés de agosto, Molotov y Ribbentrop firman el pacto germano-soviético. Los partidos comunistas de todo",
+"spec": {
+"photo": "Pacto Mólotov-Ribbentrop",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 148,
+"t": 671.04,
+"d": 4.02,
+"unit": 47,
+"heard": "el mundo giran en pocos días. En Francia, el Partido Comunista es disuelto en septiembre y no entra en la Resistencia",
+"spec": {
+"photo": "Édouard Daladier",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 149,
+"t": 675.06,
+"d": 4.02,
+"unit": 47,
+"heard": "el mundo giran en pocos días. En Francia, el Partido Comunista es disuelto en septiembre y no entra en la Resistencia",
+"spec": {
+"photo": "Édouard Daladier",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 150,
+"t": 679.08,
+"d": 8.04,
+"unit": 47,
+"heard": "hasta que Hitler ataca a la Unión Soviética, el veintidós de junio de mil novecientos cuarenta y uno.",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "Agosto de 1939 – junio de 1941",
+"events": [
+[
+"23 ago 1939",
+"Pacto Molotov-Ribbentrop"
+],
+[
+"Sep 1939",
+"Los comunistas giran; el PCF es disuelto"
+],
+[
+"22 jun 1941",
+"Hitler ataca a la URSS"
+]
+]
+}
+}
+},
+{
+"n": 151,
+"t": 687.11,
+"d": 4.92,
+"unit": 48,
+"heard": "Si el PCE era un partido influyente en el Gobierno, ¿qué habría hecho aquella España entre agosto de mil novecientos treinta y nueve y junio de mil novecientos cuarenta y uno? Moscú pedía no apoyar una guerra de",
+"spec": {
+"file": "jobs/republica_ganadora_v2/video_ia/u45_0.mp4",
+"video_ia": "u45_0"
+}
+},
+{
+"n": 152,
+"t": 692.04,
+"d": 4.92,
+"unit": 48,
+"heard": "Si el PCE era un partido influyente en el Gobierno, ¿qué habría hecho aquella España entre agosto de mil novecientos treinta y nueve y junio de mil novecientos cuarenta y uno? Moscú pedía no apoyar una guerra de",
+"spec": {
+"file": "jobs/republica_ganadora_v2/video_ia/u45_0.mp4",
+"video_ia": "u45_0"
+}
+},
+{
+"n": 153,
+"t": 696.96,
+"d": 4.92,
+"unit": 48,
+"heard": "Si el PCE era un partido influyente en el Gobierno, ¿qué habría hecho aquella España entre agosto de mil novecientos treinta y nueve y junio de mil novecientos cuarenta y uno? Moscú pedía no apoyar una guerra de",
+"spec": {
+"file": "jobs/republica_ganadora_v2/video_ia/u45_0.mp4",
+"video_ia": "u45_0"
+}
+},
+{
+"n": 154,
+"t": 701.89,
+"d": 14.77,
+"unit": 48,
+"heard": "de potencias imperialistas. Es la contradicción más extraña del escenario: una república antifascista cuyo partido más ligado a Moscú recibía la consigna de no apoyar aquella guerra.",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-12,
+34,
+32,
+58
+],
+"title": "Europa, septiembre de 1939 (hipótesis)",
+"zonas": [
+{
+"paises": [
+"Germany",
+"Italy"
+],
+"color": [
+170,
+50,
+45
+],
+"alfa": 125,
+"desde": 0.6,
+"dur": 1.6
+},
+{
+"paises": [
+"France",
+"United Kingdom"
+],
+"color": [
+88,
+128,
+176
+],
+"alfa": 125,
+"desde": 1.0,
+"dur": 1.6
+},
+{
+"paises": [
+"Spain"
+],
+"color": [
+214,
+150,
+60
+],
+"alfa": 125,
+"desde": 1.6,
+"dur": 1.6
+}
+]
+}
+}
+},
+{
+"n": 155,
+"t": 716.66,
+"d": 3.91,
+"unit": 49,
+"heard": "Los argumentos para que España entrara son fuertes. Alemania",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-12,
+34,
+20,
+52
+],
+"title": "Los argumentos a favor de entrar (hipótesis)",
+"points": [
+{
+"name": "Gibraltar",
+"lon": -5.35,
+"lat": 36.14
+}
+],
+"arrows": [
+{
+"path": [
+[
+8,
+50
+],
+[
+2,
+45
+],
+[
+-1.5,
+42.8
+]
+],
+"color": [
+170,
+50,
+45
+],
+"label": "Alemania"
+},
+{
+"path": [
+[
+12,
+42
+],
+[
+5,
+40.4
+],
+[
+1.2,
+39.6
+]
+],
+"color": [
+170,
+50,
+45
+],
+"label": "Italia"
+}
+]
+}
+}
+},
+{
+"n": 156,
+"t": 720.57,
+"d": 3.91,
+"unit": 49,
+"heard": "e Italia eran enemigos declarados. Francia y el Reino",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u46_1.jpg"
+}
+},
+{
+"n": 157,
+"t": 724.48,
+"d": 3.91,
+"unit": 49,
+"heard": "Unido, aunque la hubieran dejado caer, necesitaban un aliado en",
+"spec": {
+"photo": "Hitler 1939",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 158,
+"t": 728.39,
+"d": 3.91,
+"unit": 49,
+"heard": "en el sur y una base frente a Italia.",
+"spec": {
+"photo": "Mussolini 1939",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 159,
+"t": 732.3,
+"d": 3.85,
+"unit": 50,
+"heard": "Los argumentos en contra son más prosaicos y más pesados. Un país arruinado, con las ciudades destruidas y",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u47_0.jpg"
+}
+},
+{
+"n": 160,
+"t": 736.16,
+"d": 3.85,
+"unit": 50,
+"heard": "Los argumentos en contra son más prosaicos y más pesados. Un país arruinado, con las ciudades destruidas y",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u47_0.jpg"
+}
+},
+{
+"n": 161,
+"t": 740.01,
+"d": 3.85,
+"unit": 50,
+"heard": "y sin oro, no podía declarar la guerra a nadie. Un ejército de millones de hombres cansados que había que desmovilizar.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u47_1.jpg"
+}
+},
+{
+"n": 162,
+"t": 743.86,
+"d": 3.85,
+"unit": 50,
+"heard": "y sin oro, no podía declarar la guerra a nadie. Un ejército de millones de hombres cansados que había que desmovilizar.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u47_1.jpg"
+}
+},
+{
+"n": 163,
+"t": 747.72,
+"d": 3.85,
+"unit": 50,
+"heard": "Y un Gobierno dividido entre quienes querían la guerra y quienes no podían permitírsela.",
+"spec": {
+"photo": "Madrid ruinas 1939",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 164,
+"t": 751.57,
+"d": 3.85,
+"unit": 50,
+"heard": "Y un Gobierno dividido entre quienes querían la guerra y quienes no podían permitírsela.",
+"spec": {
+"photo": "Madrid ruinas 1939",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 165,
+"t": 755.42,
+"d": 5.44,
+"unit": 51,
+"heard": "El dato que lo cambia todo es este. La España de Franco, afín al Eje,",
+"spec": {
+"photo": "Francisco Franco 1940",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 166,
+"t": 760.87,
+"d": 5.44,
+"unit": 51,
+"heard": "tampoco entró. Declaró primero la neutralidad. El doce de junio de mil novecientos",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "España de Franco",
+"events": [
+[
+"Sep 1939",
+"Neutralidad"
+],
+[
+"12 jun 1940",
+"No beligerancia"
+]
+]
+}
+}
+},
+{
+"n": 167,
+"t": 766.31,
+"d": 5.44,
+"unit": 51,
+"heard": "novecientos cuarenta, tras la caída de Francia, pasó a la no beligerancia, que no",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u48_2.jpg"
+}
+},
+{
+"n": 168,
+"t": 771.75,
+"d": 5.44,
+"unit": 51,
+"heard": "no era neutralidad: apoyaba al Eje sin combatir.",
+"spec": {
+"photo": "Franco 1940",
+"src": "commons,loc,europeana,smithsonian",
+"gloss": [
+"no beligerancia",
+"apoyar a un bando en una guerra sin combatir"
+],
+"gloss_at": 0.2,
+"gloss_dur": 4.5
+}
+},
+{
+"n": 169,
+"t": 777.19,
+"d": 4.67,
+"unit": 52,
+"heard": "En Hendaya, en octubre de mil novecientos cuarenta, Franco se comprometió, según algunos historiadores, a entrar en la guerra cuando estuviera preparado.",
+"spec": {
+"photo": "Entrevista de Hendaya",
+"src": "commons,loc,europeana,smithsonian",
+"lt": [
+"Hendaya",
+"23 de octubre de 1940",
+"real"
+]
+}
+},
+{
+"n": 170,
+"t": 781.86,
+"d": 4.67,
+"unit": 52,
+"heard": "En Hendaya, en octubre de mil novecientos cuarenta, Franco se comprometió, según algunos historiadores, a entrar en la guerra cuando estuviera preparado.",
+"spec": {
+"photo": "Entrevista de Hendaya",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 171,
+"t": 786.53,
+"d": 9.33,
+"unit": 52,
+"heard": "preparado. Nunca lo estuvo. Mandó la División Azul en mil novecientos cuarenta y uno, y solo a Rusia.",
+"spec": {
+"card": {
+"type": "mapfly",
+"keys": [
+[
+-30,
+20,
+30,
+62
+],
+[
+-10,
+35.5,
+6,
+48
+],
+[
+-2.2,
+42.8,
+-1.2,
+43.6
+]
+],
+"title": "Hendaya",
+"points": [
+{
+"name": "Hendaya",
+"lon": -1.77,
+"lat": 43.37
+}
+]
+}
+}
+},
+{
+"n": 172,
+"t": 795.86,
+"d": 6.15,
+"unit": 53,
+"heard": "Lo que frenó a Franco, dicen varios historiadores, no fue la prudencia. Fue la ruina y",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u50_0.jpg"
+}
+},
+{
+"n": 173,
+"t": 802.01,
+"d": 6.15,
+"unit": 53,
+"heard": "y la falta de medios. Y esa ruina habría sido parecida con la República.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u50_1.jpg"
+}
+},
+{
+"n": 174,
+"t": 808.16,
+"d": 5.73,
+"unit": 54,
+"heard": "Hay una variable más, y es la que más pesa. Alemania. Con",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-6,
+38,
+14,
+52
+],
+"title": "Alemania mira al sur",
+"zonas": [
+{
+"paises": [
+"France"
+],
+"color": [
+170,
+50,
+45
+],
+"alfa": 110,
+"desde": 0.8,
+"dur": 2.0
+}
+],
+"arrows": [
+{
+"path": [
+[
+8,
+50
+],
+[
+3,
+46
+],
+[
+0.5,
+43
+]
+],
+"color": [
+170,
+50,
+45
+],
+"label": "Wehrmacht"
+}
+]
+}
+}
+},
+{
+"n": 175,
+"t": 813.89,
+"d": 5.73,
+"unit": 54,
+"heard": "Con una República viva al sur de los Pirineos, Hitler habría tenido en la primavera de mil novecientos cuarenta",
+"spec": {
+"card": {
+"type": "mapfly",
+"keys": [
+[
+-30,
+20,
+30,
+62
+],
+[
+-10,
+38,
+10,
+50
+],
+[
+-3,
+42,
+3.5,
+43.4
+]
+],
+"title": "Los Pirineos"
+}
+}
+},
+{
+"n": 176,
+"t": 819.62,
+"d": 5.73,
+"unit": 54,
+"heard": "cuarenta un frente incómodo a la espalda de Francia. Podía forzarle a distraer divisiones,",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u51_2.jpg"
+}
+},
+{
+"n": 177,
+"t": 825.34,
+"d": 5.73,
+"unit": 54,
+"heard": "o empujar a la República a un acuerdo para que se quedara quieta.",
+"spec": {
+"photo": "Línea Maginot",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 178,
+"t": 831.07,
+"d": 5.42,
+"unit": 55,
+"heard": "Y Mussolini, con una flota potente en el Mediterráneo, tenía motivos propios",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-8,
+34,
+18,
+46
+],
+"title": "El Mediterráneo (hipótesis)",
+"zonas": [
+{
+"paises": [
+"Spain"
+],
+"color": [
+88,
+128,
+176
+],
+"alfa": 125,
+"desde": 0.6,
+"dur": 1.6
+},
+{
+"paises": [
+"Italy"
+],
+"color": [
+170,
+50,
+45
+],
+"alfa": 125,
+"desde": 1.0,
+"dur": 1.6
+}
+],
+"points": [
+{
+"name": "Baleares",
+"lon": 2.9,
+"lat": 39.6
+},
+{
+"name": "Cerdeña",
+"lon": 9.0,
+"lat": 40.0
+},
+{
+"name": "Estrecho",
+"lon": -5.6,
+"lat": 36.0
+}
+]
+}
+}
+},
+{
+"n": 179,
+"t": 836.49,
+"d": 5.42,
+"unit": 55,
+"heard": "para querer que la República cayera antes de que pudiera servir de base a los británicos o a los franceses.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u52_1.jpg"
+}
+},
+{
+"n": 180,
+"t": 841.91,
+"d": 5.42,
+"unit": 55,
+"heard": "los franceses. La guerra de España no habría terminado en abril de mil novecientos treinta",
+"spec": {
+"photo": "Mussolini 1940",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 181,
+"t": 847.33,
+"d": 5.42,
+"unit": 55,
+"heard": "treinta y nueve. Solo habría cambiado de forma.",
+"spec": {
+"photo": "Gibraltar 1940",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 182,
+"t": 852.75,
+"d": 12.7,
+"unit": 56,
+"heard": "Tres caminos posibles. Uno: España entra en septiembre del treinta y nueve, aliada de Francia y del Reino Unido, y se convierte en frente del sur. Dos: España se queda fuera,",
+"spec": {
+"card": {
+"type": "list",
+"header": "Tres caminos (hipótesis)",
+"items": [
+"España entra con los aliados",
+"España se queda fuera",
+"España es invadida"
+]
+}
+}
+},
+{
+"n": 183,
+"t": 865.45,
+"d": 6.35,
+"unit": 56,
+"heard": "fuera, agotada, y negocia su neutralidad con unos y otros. Tres: España entra tarde, en mil novecientos cuarenta y uno, empujada por el giro de Moscú.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u53_1.jpg"
+}
+},
+{
+"n": 184,
+"t": 871.8,
+"d": 6.35,
+"unit": 56,
+"heard": "fuera, agotada, y negocia su neutralidad con unos y otros. Tres: España entra tarde, en mil novecientos cuarenta y uno, empujada por el giro de Moscú.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u53_1.jpg"
+}
+},
+{
+"n": 185,
+"t": 878.15,
+"d": 6.38,
+"unit": 57,
+"heard": "Cada uno de esos caminos tiene un coste distinto. En el primero, bombardeos y una guerra nueva con",
+"spec": {
+"card": {
+"type": "list",
+"header": "El coste de cada camino",
+"items": [
+[
+"Camino 1",
+"bombardeos y frente sur"
+],
+[
+"Camino 2",
+"hambre y aislamiento"
+],
+[
+"Camino 3",
+"invasión y ocupación"
+]
+]
+}
+}
+},
+{
+"n": 186,
+"t": 884.54,
+"d": 6.38,
+"unit": 57,
+"heard": "con un país sin reponer. En el segundo, hambre y aislamiento parecidos a los de Franco.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u54_1.jpg"
+}
+},
+{
+"n": 187,
+"t": 890.92,
+"d": 6.38,
+"unit": 57,
+"heard": "En el tercero, una guerra que llega justo cuando el país empezaba a levantarse.",
+"spec": {
+"photo": "bombardeo Barcelona 1938",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 188,
+"t": 897.3,
+"d": 4.89,
+"unit": 58,
+"heard": "Con los datos que tenemos, quien te diga que habría entrado y quien te diga que no,",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u55_0.jpg"
+}
+},
+{
+"n": 189,
+"t": 902.19,
+"d": 4.89,
+"unit": 58,
+"heard": "te está dando una opinión, no un hecho.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u55_1.jpg"
+}
+},
+{
+"n": 190,
+"t": 907.08,
+"d": 2.74,
+"unit": 60,
+"heard": "Supongamos que, de una manera o de otra,",
+"spec": {
+"photo": "Conferencia de Yalta 1945 aliados",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 191,
+"t": 909.83,
+"d": 2.74,
+"unit": 60,
+"heard": "llega mil novecientos cuarenta y cinco con los",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-12,
+34,
+45,
+62
+],
+"title": "Europa, 1945 (hipótesis)",
+"zonas": [
+{
+"paises": [
+"Poland",
+"Hungary",
+"Romania",
+"Bulgaria",
+"Czechia",
+"Czech Republic",
+"Slovakia",
+"Russia"
+],
+"color": [
+170,
+50,
+45
+],
+"alfa": 115,
+"desde": 0.6,
+"dur": 1.8
+},
+{
+"paises": [
+"France",
+"United Kingdom",
+"Germany",
+"Italy"
+],
+"color": [
+88,
+128,
+176
+],
+"alfa": 115,
+"desde": 1.2,
+"dur": 1.8
+},
+{
+"paises": [
+"Spain"
+],
+"color": [
+214,
+150,
+60
+],
+"alfa": 125,
+"desde": 2.0,
+"dur": 1.6
+}
+]
+}
+}
+},
+{
+"n": 192,
+"t": 912.57,
+"d": 2.74,
+"unit": 60,
+"heard": "los Aliados vencedores. La pregunta vuelve",
+"spec": {
+"photo": "liberación de París 1944",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 193,
+"t": 915.32,
+"d": 2.74,
+"unit": 60,
+"heard": "vuelve a cambiar.",
+"spec": {
+"photo": "Yalta 1945",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 194,
+"t": 918.06,
+"d": 2.87,
+"unit": 61,
+"heard": "La España de Franco quedó fuera del Plan Marshall",
+"spec": {
+"photo": "Plan Marshall",
+"src": "commons,loc,europeana,smithsonian",
+"lt": [
+"Plan Marshall",
+"1947",
+"real"
+]
+}
+},
+{
+"n": 195,
+"t": 920.93,
+"d": 2.87,
+"unit": 61,
+"heard": "y no entró en la ONU hasta mil novecientos cincuenta y",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "España tras 1945",
+"events": [
+[
+"1948-51",
+"Fuera del Plan Marshall"
+],
+[
+"1955",
+"Entra en la ONU"
+]
+]
+}
+}
+},
+{
+"n": 196,
+"t": 923.79,
+"d": 2.87,
+"unit": 61,
+"heard": "y cinco.",
+"spec": {
+"photo": "Plan Marshall",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 197,
+"t": 926.66,
+"d": 4.56,
+"unit": 62,
+"heard": "Una República del lado vencedor habría podido aspirar a las dos cosas.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u58_0.jpg"
+}
+},
+{
+"n": 198,
+"t": 931.22,
+"d": 4.56,
+"unit": 62,
+"heard": "Habría tenido acceso a crédito, a comercio y a reconocimiento.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u58_1.jpg"
+}
+},
+{
+"n": 199,
+"t": 935.78,
+"d": 4.56,
+"unit": 62,
+"heard": "Eso habría sido una ventaja enorme.",
+"spec": {
+"photo": "conferencia de San Francisco 1945",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 200,
+"t": 940.35,
+"d": 3.48,
+"unit": 63,
+"heard": "Pero también habría tenido a su lado a la Unión Soviética,",
+"spec": {
+"photo": "Guerra Fría 1947 telón de acero Europa bloques",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 201,
+"t": 943.82,
+"d": 3.48,
+"unit": 63,
+"heard": "justo cuando empezaba la Guerra Fría. Y entonces",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u59_1.jpg"
+}
+},
+{
+"n": 202,
+"t": 947.3,
+"d": 3.48,
+"unit": 63,
+"heard": "el paralelo de Praga vuelve a ser plausible.",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-12,
+34,
+40,
+55
+],
+"title": "Dos influencias (hipótesis)",
+"arrows": [
+{
+"path": [
+[
+2,
+47
+],
+[
+-2,
+41.5
+]
+],
+"color": [
+88,
+128,
+176
+],
+"label": "Occidente"
+},
+{
+"path": [
+[
+26,
+46
+],
+[
+10,
+42
+],
+[
+1.5,
+39.5
+]
+],
+"color": [
+170,
+50,
+45
+],
+"label": "Unión Soviética"
+}
+]
+}
+}
+},
+{
+"n": 203,
+"t": 950.78,
+"d": 3.48,
+"unit": 63,
+"heard": "Una República de posguerra que tuviera que elegir bando,",
+"spec": {
+"photo": "Stalin 1945",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 204,
+"t": 954.25,
+"d": 3.48,
+"unit": 63,
+"heard": "con el PCE dentro del Gobierno y Estados Unidos",
+"spec": {
+"photo": "bloqueo de Berlín",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 205,
+"t": 957.73,
+"d": 3.48,
+"unit": 63,
+"heard": "mirando desde el Atlántico.",
+"spec": {
+"video": "Berlin airlift",
+"src": "commons,archive",
+"old": true,
+"free": true
+}
+},
+{
+"n": 206,
+"t": 961.2,
+"d": 9.92,
+"unit": 64,
+"heard": "Podría haber sido una democracia occidental, como la Francia de la Cuarta República. Podría haber sido una democracia tutelada, como la Finlandia de la posguerra.",
+"spec": {
+"card": {
+"type": "list",
+"header": "Tres modelos posibles",
+"items": [
+"Cuarta República francesa",
+"Finlandia de la posguerra",
+"Checoslovaquia 1948"
+]
+}
+}
+},
+{
+"n": 207,
+"t": 971.12,
+"d": 4.96,
+"unit": 64,
+"heard": "Podría haber sido una democracia popular, como Checoslovaquia. Podría haberse roto otra vez en una nueva guerra civil.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u60_1.jpg"
+}
+},
+{
+"n": 208,
+"t": 976.08,
+"d": 4.96,
+"unit": 64,
+"heard": "Podría haber sido una democracia popular, como Checoslovaquia. Podría haberse roto otra vez en una nueva guerra civil.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u60_1.jpg"
+}
+},
+{
+"n": 209,
+"t": 981.04,
+"d": 3.42,
+"unit": 65,
+"heard": "No lo sabemos. Lo que sí podemos decir es que tampoco había una sola República posible.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u61_0.jpg"
+}
+},
+{
+"n": 210,
+"t": 984.47,
+"d": 3.42,
+"unit": 65,
+"heard": "No lo sabemos. Lo que sí podemos decir es que tampoco había una sola República posible.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u61_0.jpg"
+}
+},
+{
+"n": 211,
+"t": 987.89,
+"d": 3.42,
+"unit": 65,
+"heard": "Había varias, y se estaban peleando entre sí desde antes de que acabara la guerra.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u61_1.jpg"
+}
+},
+{
+"n": 212,
+"t": 991.31,
+"d": 3.42,
+"unit": 65,
+"heard": "Había varias, y se estaban peleando entre sí desde antes de que acabara la guerra.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u61_1.jpg"
+}
+},
+{
+"n": 213,
+"t": 994.74,
+"d": 4.11,
+"unit": 66,
+"heard": "Esa es la lección que ninguno de los dos relatos quiere oír.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u62_0.jpg"
+}
+},
+{
+"n": 214,
+"t": 998.84,
+"d": 4.11,
+"unit": 66,
+"heard": "La República no era un paraíso ni el franquismo fue solo una lacra.",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u62_1.jpg"
+}
+},
+{
+"n": 215,
+"t": 1002.95,
+"d": 4.11,
+"unit": 66,
+"heard": "Y una victoria republicana no habría garantizado la democracia, ni",
+"spec": {
+"photo": "Retirada republicana 1939",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 216,
+"t": 1007.06,
+"d": 4.11,
+"unit": 66,
+"heard": "ni la libertad, ni siquiera la paz.",
+"spec": {
+"photo": "Segunda República 1931",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 217,
+"t": 1011.17,
+"d": 4.66,
+"unit": 68,
+"heard": "Si quieres más documentales que te enseñan los hechos y te dejan sacar tus conclusiones,",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u63_0.jpg"
+}
+},
+{
+"n": 218,
+"t": 1015.83,
+"d": 4.66,
+"unit": 68,
+"heard": "suscríbete a DocuVox.",
+"spec": {
+"file": "jobs/republica_ganadora_v2/anim/u63_1.mp4",
+"anim": "u63_1",
+"video_ia": "u63_1"
+}
+},
+{
+"n": 219,
+"t": 1020.5,
+"d": 5.72,
+"unit": 69,
+"heard": "Y cuéntanos en los comentarios: ¿qué habrías hecho tú, en septiembre de mil novecientos treinta",
+"spec": {
+"file": "jobs/republica_ganadora_v2/video_ia/u64_0.mp4",
+"video_ia": "u64_0"
+}
+},
+{
+"n": 220,
+"t": 1026.22,
+"d": 5.72,
+"unit": 69,
+"heard": "treinta y nueve?",
+"spec": {
+"ai": "jobs/republica_ganadora_v2/ai_free/u64_1.jpg"
+}
+}
+]

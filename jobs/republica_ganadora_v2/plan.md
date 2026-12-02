@@ -110,3 +110,7 @@ Cada afirmación va etiquetada: hecho acreditado / declaración / alegación / i
 ## Música: evidencia de licencia (02-12-2026) — `revisado` SIGUE EN false
 - Comprobado en las páginas de categoría de Mixkit (no en la ficha individual de cada pista): Fallen (Asper) id 565, Delirium id 605, Echoes id 188 (Andrew Ev), Vertigo id 597; todas con licencia «Mixkit License» (https://mixkit.co/license/#musicFree) y duración publicada (4:55, 4:50, 3:46, 3:11).
 - El cambio de `revisado` a true fue bloqueado por el control de permisos de la sesión; no se ha forzado. Lo decide el creador (o se abre la ficha individual de cada pista) antes de publicar. Mientras siga en false, `licencias_estado.txt` no debe dar PUBLICAR: SÍ.
+
+## Clips de IA (02-12-2026, 12:5x)
+- Flow (Veo 3.1 Lite, 8 s, 720p, cuenta con 40 créditos; sin 1080p sin pagar): 4 clips generados; Flow no respetó bien la imagen de origen en 2. Válidos: u64_0 (taza con vapor) y u23_2 (patrulla en la loma con humo, clip titulado «Smoke drifting along avenue»). Descartados: «Aerial pan across river valley» (figuras ante mapamundi y salto de plano) y «Camera pushing toward map» (acaba en mapamundi).
+- Créditos de Flow agotados. Restan 10 clips (u1_2, u4_0, u11_2, u19_1, u27_1, u30_1, u45_0, u53_1, u59_1, u62_1) para otras plataformas con créditos gratis (Kling, Dreamina, PixVerse, Grok) en Chrome externo. Los clips que no lleguen quedan como imagen con parallax.

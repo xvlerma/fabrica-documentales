@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "mcp__Figma__weave_run_model|mcp__Figma__weave_get_model_run_output",
+        "hooks": [ { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/fabrica/weave_hook/hook.py\"" } ]
+      }
+    ]
+  }
+}

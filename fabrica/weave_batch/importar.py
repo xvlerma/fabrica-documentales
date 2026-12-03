@@ -18,7 +18,8 @@ ap = argparse.ArgumentParser()
 ap.add_argument('job'); ap.add_argument('origen')
 ap.add_argument('--csv', default=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pendientes_cortes.csv'))
 ap.add_argument('--orden', choices=['nombre', 'fecha'], default='nombre')
-ap.add_argument('--parcial', type=int); ap.add_argument('--seco', action='store_true')
+ap.add_argument('--parcial', type=int); ap.add_argument('--saltar', type=int, default=0)  # ignora las N primeras por orden (p. ej. imagenes de prueba)
+ap.add_argument('--seco', action='store_true')
 a = ap.parse_args()
 filas = list(csv.DictReader(open(a.csv, encoding='utf-8')))
 claves = [f['clave'] for f in filas]; prompt = {f['clave']: f['prompt'] for f in filas}
@@ -45,11 +46,11 @@ if len(por_clave) == len(arch):
     asign = por_clave; modo = 'por nombre (clave en el archivo)'
 else:
     objetivo = claves[:a.parcial] if a.parcial else claves
-    if len(arch) != len(objetivo):
+    if len(arch) - a.saltar != len(objetivo):
         sys.exit(f'ABORTO: {len(arch)} imagenes y {len(objetivo)} escenas esperadas. No escribo nada. '
                  f'Usa --parcial N si es un lote parcial, o renombra con la clave.')
     nums = lambda s: [int(x) for x in re.findall(r'\d+', s)]
-    orden = sorted(arch, key=(lambda t: nums(t[0]) + [0]) if a.orden == 'nombre' else (lambda t: t[1]))
+    orden = sorted(arch, key=(lambda t: nums(t[0]) + [0]) if a.orden == 'nombre' else (lambda t: t[1]))[a.saltar:]
     asign = {k: (n, b) for k, (n, m, b) in zip(objetivo, orden)}; modo = f'por orden ({a.orden}), conteo verificado'
 print('Correspondencia:', modo, '|', len(asign), 'imagenes')
 if a.seco: [print(k, '<-', asign[k][0]) for k in asign]; sys.exit(0)

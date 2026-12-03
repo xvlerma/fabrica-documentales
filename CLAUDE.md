@@ -50,3 +50,6 @@ Todo por el Chrome externo (sobre §16 de v20: donde diga «navegador integrado�
 
 - **Prompt maestro vigente: `docs/PROMPT_DOCUVOX_FUSIONADO.md` (03-12-2026).** Con solo un TÍTULO, léelo junto a este archivo y al maestro v20 y ejecuta todo hasta publicar. Chrome externo para TODAS las herramientas salvo Canva: el navegador interno no funciona con las demás sesiones.
 - **Antes de publicar lee `docs/LECCIONES_PUBLICACION.md`** (recetas TikTok/iVoox/Spotify/YouTube y errores a no repetir). Declaración de IA en plataformas: siempre veraz (TikTok «Contenido generado por IA» ON).
+
+- **Carpeta local (4-12-2026):** todo lo que se cree en local de un documental va en `C:\Users\verge\Desktop\CLAUDE\DocuVox\<nombre del documental>` (una carpeta por documental). Las descargas del navegador caen en Descargas y hay que traspasarlas a esa carpeta del proyecto.
+- **Imagenes IA por lotes con Weave:** sigue `docs/WEAVE_LOTES.md`. Descarga SIN dialogos con `fabrica/weave_batch/descargar_weave.js` (no usar «Download all»: abre un «Guardar como» que bloquea el trabajo desatendido), luego traspasar de Descargas a la carpeta del proyecto e importar con `fabrica/weave_batch/importar.py`.

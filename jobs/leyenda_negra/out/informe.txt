@@ -12,7 +12,7 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
   sincronía: plano 106 t=580.5s: rótulo "Alonso de Salazar Frías" sin mención: retirado
   sincronía: plano 128 t=708.2s: rótulo "Duque de Alba" sin mención: retirado
    226 planos
-  ✗ 3 planos repiten material de los 3 anteriores (ver out/repeticiones.txt)
+  ✗ 2 planos repiten material de los 3 anteriores (ver out/repeticiones.txt)
 == casting: buscando candidatos
    plano 1 t=6s photo="Theodor de Bry engraving America" -> 6 candidatos
    plano 3 t=19s ai="jobs/leyenda_negra/ai_free/u1_3.jpg" -> 1 candidatos
@@ -35,8 +35,7 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 29 t=160s photo="Frankfurt am Main Merian 1646" -> 6 candidatos
    plano 31 t=170s ai="jobs/leyenda_negra/ai_free/u8_4.jpg" -> 1 candidatos
    plano 33 t=180s ai="jobs/leyenda_negra/ai_free/u9_1.jpg" -> 1 candidatos
-   plano 37 t=200s ai="jobs/leyenda_negra/ai_free/u10_0.jpg" -> 1 candidatos
-   plano 38 t=205s photo="Felipe II El Escorial" -> 7 candidatos
+   plano 37 t=200s photo="Felipe II El Escorial" -> 7 candidatos
    plano 40 t=215s photo="Emilia Pardo Bazán retrato" -> 4 candidatos
    plano 41 t=220s ai="jobs/leyenda_negra/ai_free/u10_4.jpg" -> 1 candidatos
    plano 42 t=225s photo="Julián Juderías" -> 6 candidatos
@@ -50,7 +49,7 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 56 t=304s ai="jobs/leyenda_negra/ai_free/u15_1.jpg" -> 1 candidatos
    plano 58 t=319s ai="jobs/leyenda_negra/ai_free/u16_0.jpg" -> 1 candidatos
    plano 60 t=328s ai="jobs/leyenda_negra/ai_free/u16_2.jpg" -> 1 candidatos
-   plano 61 t=333s ai="jobs/leyenda_negra/ai_free/u16_3.jpg" -> 1 candidatos
+   plano 61 t=333s photo="Santo Domingo Zona Colonial" -> 6 candidatos
    plano 62 t=337s ai="jobs/leyenda_negra/ai_free/u16_4.jpg" -> 1 candidatos
    plano 63 t=342s ai="jobs/leyenda_negra/ai_free/u17_0.jpg" -> 1 candidatos
    plano 64 t=347s ai="jobs/leyenda_negra/ai_free/u17_1.jpg" -> 1 candidatos
@@ -66,7 +65,6 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 79 t=429s photo="Colegio de San Gregorio Valladolid" -> 6 candidatos
    plano 81 t=440s photo="Juan Ginés de Sepúlveda retrato" -> 5 candidatos
    plano 82 t=445s photo="Valladolid Colegio de San Gregorio" -> 7 candidatos
-   plano 83 t=450s ai="jobs/leyenda_negra/ai_free/u21_2.jpg" -> 1 candidatos
    plano 85 t=461s photo="Charles V portrait" -> 7 candidatos
    plano 87 t=471s ai="jobs/leyenda_negra/ai_free/u22_0.jpg" -> 1 candidatos
    plano 89 t=482s ai="jobs/leyenda_negra/ai_free/u23_0.jpg" -> 1 candidatos
@@ -87,19 +85,21 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 119 t=657s photo="Auto de fe Rizi Plaza Mayor" -> 6 candidatos
    plano 120 t=662s photo="Sambenito Inquisition" -> 6 candidatos
    plano 121 t=668s photo="Toledo Jewish quarter" -> 5 candidatos
-   plano 122 t=673s ai="jobs/leyenda_negra/ai_free/u32_1.jpg" -> 1 candidatos
    plano 123 t=678s ai="jobs/leyenda_negra/ai_free/u32_2.jpg" -> 1 candidatos
    plano 125 t=690s photo="Palace of the Inquisition Cartagena" -> 6 candidatos
    plano 127 t=703s photo="Bruegel Hunters in the Snow" -> 6 candidatos
    plano 128 t=708s photo="Duque de Alba retrato Antonio Moro" -> 2 candidatos
    plano 130 t=719s photo="Council of Troubles Alba" -> 6 candidatos
+   plano 131 t=724s ai="jobs/leyenda_negra/ai_free/u35_3.jpg" -> 1 candidatos
    plano 135 t=745s photo="Execution of Egmond and Horn" -> 5 candidatos
    plano 136 t=751s photo="Count of Egmont portrait" -> 6 candidatos
+   plano 137 t=757s ai="jobs/leyenda_negra/ai_free/u37_0.jpg" -> 1 candidatos
    plano 140 t=776s photo="Philip II Titian portrait" -> 7 candidatos
    plano 142 t=784s ai="jobs/leyenda_negra/ai_free/u38_2.jpg" -> 1 candidatos
   aviso fuente: smithsonian Furia española Amberes 1576 Hogenberg HTTP Error 429: Too Many Requests
    plano 143 t=789s photo="Furia española Amberes 1576 Hogenberg" -> 1 candidatos
    plano 147 t=809s photo="Spanish Fury Antwerp 1576" -> 6 candidatos
+   plano 148 t=816s ai="jobs/leyenda_negra/ai_free/u39_2.jpg" -> 1 candidatos
    plano 149 t=822s ai="jobs/leyenda_negra/ai_free/u40_0.jpg" -> 1 candidatos
    plano 151 t=835s ai="jobs/leyenda_negra/ai_free/u40_2.jpg" -> 1 candidatos
    plano 152 t=841s ai="jobs/leyenda_negra/ai_free/u40_3.jpg" -> 1 candidatos
@@ -118,7 +118,6 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 175 t=971s ai="jobs/leyenda_negra/ai_free/u46_4.jpg" -> 1 candidatos
    plano 177 t=985s ai="jobs/leyenda_negra/ai_free/u48_0.jpg" -> 1 candidatos
    plano 178 t=990s ai="jobs/leyenda_negra/ai_free/u48_1.jpg" -> 1 candidatos
-   plano 179 t=994s photo="Santo Domingo Zona Colonial" -> 6 candidatos
    plano 182 t=1010s ai="jobs/leyenda_negra/ai_free/u49_3.jpg" -> 1 candidatos
    plano 183 t=1016s photo="Harvard Yard" -> 6 candidatos
    plano 185 t=1025s photo="Ciudad de México siglo XVII plaza mayor" -> 6 candidatos
@@ -140,6 +139,7 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 207 t=1138s ai="jobs/leyenda_negra/ai_free/u56_1.jpg" -> 1 candidatos
    plano 208 t=1144s ai="jobs/leyenda_negra/ai_free/u56_2.jpg" -> 1 candidatos
    plano 209 t=1150s ai="jobs/leyenda_negra/ai_free/u56_3.jpg" -> 1 candidatos
+   plano 211 t=1163s ai="jobs/leyenda_negra/ai_free/u58_0.jpg" -> 1 candidatos
    plano 212 t=1168s ai="jobs/leyenda_negra/ai_free/u58_1.jpg" -> 1 candidatos
    plano 213 t=1173s ai="jobs/leyenda_negra/ai_free/u58_2.jpg" -> 1 candidatos
    plano 216 t=1188s ai="jobs/leyenda_negra/ai_free/u59_1.jpg" -> 1 candidatos

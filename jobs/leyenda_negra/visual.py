@@ -287,3 +287,9 @@ for _n, _j in [(35,3),(37,0),(39,2),(58,0)]:
 
 for _n, _j, _q in [(32,1,'Toledo Jewish quarter'),(10,0,'Felipe II El Escorial'),(21,2,'Ortelius world map 1570'),(16,3,'Santo Domingo Zona Colonial')]:
     assert VIS[_n][_j][0]=='a'; VIS[_n][_j]=('p',_q,None)
+
+# --- 4.ª ronda ---
+for _n, _j in [(10,0),(32,1)]:
+    assert VIS[_n][_j][0]=='p'; VIS[_n][_j]=('a', {(10,0):'an empty royal office in a monastery palace, a heavy desk with papers and no clerk, austere',(32,1):'a narrow Toledo street at dusk, shuttered windows, a man peering from a doorway in shadow'}[(_n,_j)])
+for _n, _j, _q in [(18,2,'Cerro Rico Potosí'),(49,3,'University of San Marcos Lima')]:
+    assert VIS[_n][_j][0]=='a'; VIS[_n][_j]=('p',_q,None)

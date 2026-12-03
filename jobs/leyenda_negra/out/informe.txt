@@ -12,8 +12,9 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
   sincronía: plano 106 t=580.5s: rótulo "Alonso de Salazar Frías" sin mención: retirado
   sincronía: plano 128 t=708.2s: rótulo "Duque de Alba" sin mención: retirado
    226 planos
+  ✗ 3 planos repiten material de los 3 anteriores (ver out/repeticiones.txt)
 == casting: buscando candidatos
-   plano 1 t=6s ai="jobs/leyenda_negra/ai_free/u1_1.jpg" -> 1 candidatos
+   plano 1 t=6s photo="Theodor de Bry engraving America" -> 6 candidatos
    plano 3 t=19s ai="jobs/leyenda_negra/ai_free/u1_3.jpg" -> 1 candidatos
    plano 7 t=40s ai="jobs/leyenda_negra/ai_free/u2_2.jpg" -> 1 candidatos
    plano 9 t=48s ai="jobs/leyenda_negra/ai_free/u3_0.jpg" -> 1 candidatos
@@ -32,7 +33,6 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 26 t=145s photo="Felipe II retrato Tiziano" -> 6 candidatos
    plano 27 t=151s ai="jobs/leyenda_negra/ai_free/u8_0.jpg" -> 1 candidatos
    plano 29 t=160s photo="Frankfurt am Main Merian 1646" -> 6 candidatos
-   plano 30 t=165s photo="Theodor de Bry engraving America" -> 6 candidatos
    plano 31 t=170s ai="jobs/leyenda_negra/ai_free/u8_4.jpg" -> 1 candidatos
    plano 33 t=180s ai="jobs/leyenda_negra/ai_free/u9_1.jpg" -> 1 candidatos
    plano 37 t=200s ai="jobs/leyenda_negra/ai_free/u10_0.jpg" -> 1 candidatos
@@ -54,7 +54,6 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 62 t=337s ai="jobs/leyenda_negra/ai_free/u16_4.jpg" -> 1 candidatos
    plano 63 t=342s ai="jobs/leyenda_negra/ai_free/u17_0.jpg" -> 1 candidatos
    plano 64 t=347s ai="jobs/leyenda_negra/ai_free/u17_1.jpg" -> 1 candidatos
-   plano 66 t=357s ai="jobs/leyenda_negra/ai_free/u17_3.jpg" -> 1 candidatos
    plano 67 t=362s ai="jobs/leyenda_negra/ai_free/u18_0.jpg" -> 1 candidatos
    plano 68 t=369s ai="jobs/leyenda_negra/ai_free/u18_1.jpg" -> 1 candidatos
    plano 69 t=377s ai="jobs/leyenda_negra/ai_free/u18_2.jpg" -> 1 candidatos
@@ -94,16 +93,13 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 127 t=703s photo="Bruegel Hunters in the Snow" -> 6 candidatos
    plano 128 t=708s photo="Duque de Alba retrato Antonio Moro" -> 2 candidatos
    plano 130 t=719s photo="Council of Troubles Alba" -> 6 candidatos
-   plano 131 t=724s ai="jobs/leyenda_negra/ai_free/u35_3.jpg" -> 1 candidatos
    plano 135 t=745s photo="Execution of Egmond and Horn" -> 5 candidatos
    plano 136 t=751s photo="Count of Egmont portrait" -> 6 candidatos
-   plano 137 t=757s ai="jobs/leyenda_negra/ai_free/u37_0.jpg" -> 1 candidatos
    plano 140 t=776s photo="Philip II Titian portrait" -> 7 candidatos
    plano 142 t=784s ai="jobs/leyenda_negra/ai_free/u38_2.jpg" -> 1 candidatos
   aviso fuente: smithsonian Furia española Amberes 1576 Hogenberg HTTP Error 429: Too Many Requests
    plano 143 t=789s photo="Furia española Amberes 1576 Hogenberg" -> 1 candidatos
    plano 147 t=809s photo="Spanish Fury Antwerp 1576" -> 6 candidatos
-   plano 148 t=816s ai="jobs/leyenda_negra/ai_free/u39_2.jpg" -> 1 candidatos
    plano 149 t=822s ai="jobs/leyenda_negra/ai_free/u40_0.jpg" -> 1 candidatos
    plano 151 t=835s ai="jobs/leyenda_negra/ai_free/u40_2.jpg" -> 1 candidatos
    plano 152 t=841s ai="jobs/leyenda_negra/ai_free/u40_3.jpg" -> 1 candidatos
@@ -125,11 +121,10 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 179 t=994s photo="Santo Domingo Zona Colonial" -> 6 candidatos
    plano 182 t=1010s ai="jobs/leyenda_negra/ai_free/u49_3.jpg" -> 1 candidatos
    plano 183 t=1016s photo="Harvard Yard" -> 6 candidatos
-   plano 185 t=1025s photo="Ciudad de México siglo XVII plaza mayor" -> 5 candidatos
+   plano 185 t=1025s photo="Ciudad de México siglo XVII plaza mayor" -> 6 candidatos
    plano 186 t=1029s photo="University of San Marcos Lima" -> 7 candidatos
   aviso fuente: smithsonian Lima plano ciudad siglo XVII HTTP Error 429: Too Many Requests
    plano 187 t=1034s photo="Lima plano ciudad siglo XVII" -> 2 candidatos
-   plano 189 t=1045s ai="jobs/leyenda_negra/ai_free/u51_2.jpg" -> 1 candidatos
    plano 190 t=1051s photo="Cerro Rico Potosí" -> 5 candidatos
    plano 194 t=1073s ai="jobs/leyenda_negra/ai_free/u53_1.jpg" -> 1 candidatos
    plano 195 t=1079s ai="jobs/leyenda_negra/ai_free/u54_0.jpg" -> 1 candidatos
@@ -145,7 +140,6 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 207 t=1138s ai="jobs/leyenda_negra/ai_free/u56_1.jpg" -> 1 candidatos
    plano 208 t=1144s ai="jobs/leyenda_negra/ai_free/u56_2.jpg" -> 1 candidatos
    plano 209 t=1150s ai="jobs/leyenda_negra/ai_free/u56_3.jpg" -> 1 candidatos
-   plano 211 t=1163s ai="jobs/leyenda_negra/ai_free/u58_0.jpg" -> 1 candidatos
    plano 212 t=1168s ai="jobs/leyenda_negra/ai_free/u58_1.jpg" -> 1 candidatos
    plano 213 t=1173s ai="jobs/leyenda_negra/ai_free/u58_2.jpg" -> 1 candidatos
    plano 216 t=1188s ai="jobs/leyenda_negra/ai_free/u59_1.jpg" -> 1 candidatos
@@ -158,4 +152,4 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 224 t=1230s ai="jobs/leyenda_negra/ai_free/u61_0.jpg" -> 1 candidatos
   aviso miniatura: eu_592_https___hispana_mcu_es_lod_oai_bibliotecavirtual_larioja_org_2235_ent0 HTTP Error 403: Forbidden
   aviso miniatura: eu_109_https___hispana_mcu_es_lod_oai_bvpb_mcu_es_434454_ent0 HTTP Error 429: Too Many Requests
-FIN CASTING: 23 hojas, 138 planos con material
+FIN CASTING: 22 hojas, 131 planos con material

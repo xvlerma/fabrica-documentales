@@ -275,3 +275,15 @@ for _l in VIS.values():
 # --- restauraciones a archivo con consultas ya revisadas en hojas (3-12-2026, 2.ª ronda) ---
 for _n, _j, _q in [(37,0,'Execution of Egmond and Horn'),(39,2,'Spanish Fury Antwerp 1576'),(35,3,'Council of Troubles Alba'),(51,2,'Santo Domingo Zona Colonial'),(17,3,'Bartolomé de las Casas retrato'),(1,1,'Theodor de Bry engraving America'),(58,0,'Theodor de Bry engraving America')]:
     assert VIS[_n][_j][0]=='a'; VIS[_n][_j]=('p',_q,None)
+
+
+_CONV2 = {(35,3):'a dark tribunal room in Brussels with black drapes and a table heaped with papers, candles',
+(37,0):'a Brussels square at dawn with a wooden scaffold draped in black, fog, silent crowd far away',
+(39,2):'a street of Antwerp with houses ablaze and abandoned goods in the road, night, orange glow, no faces',
+(58,0):'dark engraving-style scene of armed soldiers in silhouette on a jungle shore facing villagers, smoke rising, no faces'}
+# --- 3.ª ronda: evitar repeticiones cercanas y >3 usos ---
+for _n, _j in [(35,3),(37,0),(39,2),(58,0)]:
+    assert VIS[_n][_j][0]=='p'; VIS[_n][_j]=('a', _CONV2[(_n,_j)])
+
+for _n, _j, _q in [(32,1,'Toledo Jewish quarter'),(10,0,'Felipe II El Escorial'),(21,2,'Ortelius world map 1570'),(16,3,'Santo Domingo Zona Colonial')]:
+    assert VIS[_n][_j][0]=='a'; VIS[_n][_j]=('p',_q,None)

@@ -1,0 +1,27 @@
+name: fetchurls
+on:
+  push:
+    paths: ['jobs/*/.fetch']
+permissions:
+  contents: write
+concurrency:
+  group: fetchurls
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: pip install -q pillow
+      - name: descargar
+        run: |
+          F=$(git diff --name-only HEAD~1 HEAD | grep '/.fetch$' | head -1); J=$(dirname $F)
+          python3 fabrica/fetchurls.py $J
+      - name: guardar
+        run: |
+          git config user.name "fabrica"; git config user.email "fabrica@users.noreply.github.com"
+          git add jobs/*/ai_free jobs/*/recursos.json jobs/*/pendientes_ai.txt || true
+          git diff --cached --quiet || git commit -m "fetchurls: imágenes Weave"
+          git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }}

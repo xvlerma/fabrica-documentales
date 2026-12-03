@@ -1,0 +1,3495 @@
+[
+{
+"n": 0,
+"t": 0.0,
+"d": 6.19,
+"unit": 1,
+"heard": "Mil quinientos noventa y ocho. Un grabador flamenco enseña a Europa una imagen: soldados",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u1_0.mp4",
+"video_ia": "u1_0"
+}
+},
+{
+"n": 1,
+"t": 6.19,
+"d": 6.19,
+"unit": 1,
+"heard": "soldados españoles descuartizando indios, colgándolos de un árbol, echándolos a los perros.",
+"spec": {
+"photo": "Theodor de Bry Americae grabado conquistadores",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 2,
+"t": 12.39,
+"d": 6.19,
+"unit": 1,
+"heard": "Esa imagen sigue hoy en libros de texto, en documentales y en miles de vídeos de internet.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u1_2.mp4",
+"video_ia": "u1_2"
+}
+},
+{
+"n": 3,
+"t": 18.58,
+"d": 6.19,
+"unit": 1,
+"heard": "Y tiene un problema. No es una prueba. Es un anuncio.",
+"spec": {
+"photo": "De Bry Brevissima relatio Las Casas 1598 engraving",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 4,
+"t": 24.77,
+"d": 3.88,
+"unit": 2,
+"heard": "Durante cuatrocientos años España ha sido el acusado de un juicio sin defensa. Genocida, inquisitorial,",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u2_0.mp4",
+"video_ia": "u2_0"
+}
+},
+{
+"n": 5,
+"t": 28.65,
+"d": 3.88,
+"unit": 2,
+"heard": "Durante cuatrocientos años España ha sido el acusado de un juicio sin defensa. Genocida, inquisitorial,",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u2_0.mp4",
+"video_ia": "u2_0"
+}
+},
+{
+"n": 6,
+"t": 32.53,
+"d": 7.76,
+"unit": 2,
+"heard": "avariciosa, atrasada. Hoy abrimos ese juicio. Cinco acusaciones, una por",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Cuatro siglos de acusación",
+"left": {
+"name": "Genocida · Inquisitorial",
+"lines": [],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "Avariciosa · Atrasada",
+"lines": [
+"Hoy abrimos el juicio"
+],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 7,
+"t": 40.29,
+"d": 3.88,
+"unit": 2,
+"heard": "una. Y de cada una diremos si es una mentira, una exageración o una verdad.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u2_2.jpg"
+}
+},
+{
+"n": 8,
+"t": 44.17,
+"d": 3.88,
+"unit": 2,
+"heard": "una. Y de cada una diremos si es una mentira, una exageración o una verdad.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u2_2.jpg"
+}
+},
+{
+"n": 9,
+"t": 48.04,
+"d": 5.33,
+"unit": 3,
+"heard": "Porque hay una parte de esta historia que le va a incomodar a quien odia a España. Y",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u3_0.jpg"
+}
+},
+{
+"n": 10,
+"t": 53.37,
+"d": 5.33,
+"unit": 3,
+"heard": "Y otra que le va a incomodar a quien la defiende sin pensar.",
+"spec": {
+"photo": "Escudo de España siglo XVI Habsburgo",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 11,
+"t": 58.7,
+"d": 8.63,
+"unit": 4,
+"heard": "La Leyenda Negra: la mentira más grande contra España… y lo que sí fue verdad",
+"spec": {
+"card": {
+"type": "title",
+"title": "La Leyenda Negra: la mentira más grande contra España… y lo que sí fue verdad",
+"sub": "Cinco acusaciones. Cinco veredictos."
+},
+"tr": null
+}
+},
+{
+"n": 12,
+"t": 67.33,
+"d": 5.8,
+"unit": 6,
+"heard": "Empecemos por lo que casi nadie cuenta. Esta mentira tuvo autores.",
+"spec": {
+"photo": "Bartolomé de las Casas retrato",
+"src": "commons,loc,europeana,smithsonian",
+"lt": null
+}
+},
+{
+"n": 13,
+"t": 73.13,
+"d": 5.8,
+"unit": 6,
+"heard": "Con nombre, con fecha y con interés. El primero, y el más incómodo,",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u5_1.jpg"
+}
+},
+{
+"n": 14,
+"t": 78.92,
+"d": 5.8,
+"unit": 6,
+"heard": "es español. Fray Bartolomé de las Casas, dominico, escribe en",
+"spec": {
+"photo": "Indias Nuevas Mundo siglo XVI mapa Ortelius",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 15,
+"t": 84.72,
+"d": 5.8,
+"unit": 6,
+"heard": "en mil quinientos cuarenta y dos una denuncia de lo que ha visto en las Indias.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u5_3.jpg"
+}
+},
+{
+"n": 16,
+"t": 90.51,
+"d": 5.35,
+"unit": 7,
+"heard": "Se publica en Sevilla en mil quinientos cincuenta y dos con el título Brevísima relación de",
+"spec": {
+"photo": "Brevísima relación de la destrucción de las Indias Sevilla 1552 portada",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 17,
+"t": 95.86,
+"d": 5.35,
+"unit": 7,
+"heard": "de la destrucción de las Indias. En Sevilla. En España. Anótenlo,",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-10,
+35.5,
+4.5,
+44.5
+],
+"title": "Sevilla, 1552",
+"points": [
+{
+"name": "Sevilla",
+"lon": -5.98,
+"lat": 37.39
+}
+],
+"zonas": [
+{
+"paises": [
+"Spain"
+],
+"color": [
+200,
+160,
+100
+],
+"alfa": 120,
+"desde": 0.6,
+"dur": 1.6
+}
+]
+}
+}
+},
+{
+"n": 18,
+"t": 101.22,
+"d": 5.35,
+"unit": 7,
+"heard": "Anótenlo, porque es el primer dato que rompe el cuento. Un imperio que deja imprimir",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u6_2.jpg"
+}
+},
+{
+"n": 19,
+"t": 106.57,
+"d": 5.35,
+"unit": 7,
+"heard": "en su propia capital la acusación más dura contra sí mismo.",
+"spec": {
+"photo": "Sevilla siglo XVI vista grabado",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 20,
+"t": 111.92,
+"d": 5.51,
+"unit": 8,
+"heard": "Y entonces la acusación sale de España. Se traduce al holandés, al francés,",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u7_0.jpg"
+}
+},
+{
+"n": 21,
+"t": 117.43,
+"d": 5.51,
+"unit": 8,
+"heard": "al inglés, al alemán y al latín. Los enemigos de Felipe Segundo han",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-12,
+36,
+12,
+56
+],
+"title": "La acusación viaja",
+"points": [
+{
+"name": "Sevilla",
+"lon": -5.98,
+"lat": 37.39
+},
+{
+"name": "Londres",
+"lon": -0.13,
+"lat": 51.5
+},
+{
+"name": "Ámsterdam",
+"lon": 4.9,
+"lat": 52.37
+},
+{
+"name": "Fráncfort",
+"lon": 8.68,
+"lat": 50.11
+}
+],
+"arrows": [
+{
+"path": [
+[
+-5.9,
+37.5
+],
+[
+-1,
+45
+],
+[
+4.7,
+52.2
+]
+],
+"color": [
+214,
+150,
+60
+],
+"label": "Traducciones"
+},
+{
+"path": [
+[
+-5.9,
+37.5
+],
+[
+-0.3,
+50.8
+]
+],
+"color": [
+214,
+150,
+60
+]
+},
+{
+"path": [
+[
+4.9,
+52.2
+],
+[
+8.5,
+50.3
+]
+],
+"color": [
+214,
+150,
+60
+]
+}
+]
+}
+}
+},
+{
+"n": 22,
+"t": 122.94,
+"d": 5.51,
+"unit": 8,
+"heard": "han encontrado su mejor munición, y es de la casa. En mil",
+"spec": {
+"photo": "Guillermo de Orange retrato",
+"src": "commons,loc,europeana,smithsonian",
+"lt": [
+"Guillermo de Orange",
+"Líder de la rebelión de los Países Bajos",
+"real"
+]
+}
+},
+{
+"n": 23,
+"t": 128.46,
+"d": 5.51,
+"unit": 8,
+"heard": "mil quinientos ochenta y uno, Guillermo de Orange, el líder de la rebelión de los Países Bajos,",
+"spec": {
+"photo": "Apología Guillermo de Orange 1581 Apologie",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 24,
+"t": 133.97,
+"d": 5.51,
+"unit": 8,
+"heard": "publica su Apología. Es un texto de combate contra Felipe Segundo.",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "La leyenda se publica",
+"events": [
+[
+"1542",
+"Las Casas escribe la denuncia"
+],
+[
+"1552",
+"Se imprime en Sevilla"
+],
+[
+"1581",
+"Apología de Orange"
+]
+]
+}
+}
+},
+{
+"n": 25,
+"t": 139.48,
+"d": 5.51,
+"unit": 8,
+"heard": "Según la historiografía, fija los temas fijos de la leyenda: la Inquisición,",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u7_5.jpg"
+}
+},
+{
+"n": 26,
+"t": 144.99,
+"d": 5.51,
+"unit": 8,
+"heard": "el plan de dominar el mundo y la crueldad.",
+"spec": {
+"photo": "Felipe II retrato Tiziano",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 27,
+"t": 150.51,
+"d": 4.98,
+"unit": 9,
+"heard": "Atención al motivo. Orange no escribía un tratado de historia.",
+"spec": {
+"photo": "Guerra de los Ochenta Años grabado Países Bajos",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 28,
+"t": 155.49,
+"d": 4.98,
+"unit": 9,
+"heard": "Estaba en guerra contra el rey de España y necesitaba que Europa viera a ese rey como un",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u8_1.jpg"
+}
+},
+{
+"n": 29,
+"t": 160.48,
+"d": 4.98,
+"unit": 9,
+"heard": "como un monstruo. Y en mil quinientos noventa y ocho, el grabador protestante Teodoro",
+"spec": {
+"photo": "Frankfurt am Main Merian 1646",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 30,
+"t": 165.46,
+"d": 4.98,
+"unit": 9,
+"heard": "Teodoro de Bry y sus hijos publican en Fráncfort una edición con diecisiete grabados.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u8_3.jpg"
+}
+},
+{
+"n": 31,
+"t": 170.44,
+"d": 4.98,
+"unit": 9,
+"heard": "De ahí sale la escena que hemos visto al principio.",
+"spec": {
+"photo": "Theodor de Bry retrato",
+"src": "commons,loc,europeana,smithsonian",
+"lt": null
+}
+},
+{
+"n": 32,
+"t": 175.43,
+"d": 4.86,
+"unit": 10,
+"heard": "De Bry nunca cruzó el Atlántico. Trabajó con textos y dibujos",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-90,
+8,
+16,
+56
+],
+"title": "De Bry no cruzó el Atlántico",
+"points": [
+{
+"name": "Fráncfort",
+"lon": 8.68,
+"lat": 50.11
+},
+{
+"name": "Caribe",
+"lon": -70,
+"lat": 19
+}
+],
+"arrows": [
+{
+"path": [
+[
+8.4,
+49.8
+],
+[
+-30,
+38
+],
+[
+-68,
+20
+]
+],
+"color": [
+170,
+50,
+45
+],
+"label": "Nunca viajó"
+}
+]
+}
+}
+},
+{
+"n": 33,
+"t": 180.29,
+"d": 4.86,
+"unit": 10,
+"heard": "de otros, y con lo que su público quería ver. Dato escondido",
+"spec": {
+"photo": "Theodor de Bry Grands Voyages America grabado indios",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 34,
+"t": 185.15,
+"d": 4.86,
+"unit": 10,
+"heard": "escondido para quien vuelva a ver este vídeo. El grabador murió en marzo de mil",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u9_2.jpg"
+}
+},
+{
+"n": 35,
+"t": 190.01,
+"d": 4.86,
+"unit": 10,
+"heard": "mil quinientos noventa y ocho. Felipe Segundo, en septiembre del mismo año.",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "Dos muertes en 1598",
+"events": [
+[
+"Marzo 1598",
+"Muere De Bry"
+],
+[
+"Septiembre 1598",
+"Muere Felipe II"
+]
+]
+}
+}
+},
+{
+"n": 36,
+"t": 194.87,
+"d": 4.86,
+"unit": 10,
+"heard": "Y la imagen sobrevivió a los dos.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u9_4.mp4",
+"video_ia": "u9_4"
+}
+},
+{
+"n": 37,
+"t": 199.73,
+"d": 4.96,
+"unit": 11,
+"heard": "Y aquí viene el chiste involuntario de la historia. El imperio más poderoso",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u10_0.jpg"
+}
+},
+{
+"n": 38,
+"t": 204.69,
+"d": 4.96,
+"unit": 11,
+"heard": "de su tiempo no tenía un departamento de comunicación. Según un manual universitario",
+"spec": {
+"photo": "Felipe II El Escorial",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 39,
+"t": 209.65,
+"d": 4.96,
+"unit": 11,
+"heard": "de historia de España, Felipe Segundo hizo poco para contrarrestarla y",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u10_2.mp4",
+"video_ia": "u10_2"
+}
+},
+{
+"n": 40,
+"t": 214.6,
+"d": 4.96,
+"unit": 11,
+"heard": "la consideró de poca importancia. El nombre se lo dieron mucho después.",
+"spec": {
+"photo": "Emilia Pardo Bazán retrato",
+"src": "commons,loc,europeana,smithsonian",
+"lt": null
+}
+},
+{
+"n": 41,
+"t": 219.56,
+"d": 4.96,
+"unit": 11,
+"heard": "La expresión leyenda negra aparece en mil ochocientos noventa y nueve en",
+"spec": {
+"photo": "París 1899 conferencia Ateneo",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 42,
+"t": 224.52,
+"d": 4.96,
+"unit": 11,
+"heard": "una conferencia de la escritora Emilia Pardo Bazán, en París. Y la populariza",
+"spec": {
+"photo": "Julián Juderías La leyenda negra 1914",
+"src": "commons,loc,europeana,smithsonian",
+"lt": [
+"Julián Juderías",
+"Autor de «La leyenda negra»",
+"real"
+]
+}
+},
+{
+"n": 43,
+"t": 229.48,
+"d": 4.96,
+"unit": 11,
+"heard": "en mil novecientos catorce Julián Juderías.",
+"spec": {
+"card": {
+"type": "quote",
+"text": "Un ambiente creado por relatos fantásticos y descripciones grotescas sobre España.",
+"attrib": "Julián Juderías · 1914"
+}
+}
+},
+{
+"n": 44,
+"t": 234.44,
+"d": 6.08,
+"unit": 12,
+"heard": "Juderías la definió como el ambiente creado por relatos fantásticos y descripciones grotescas sobre",
+"spec": {
+"photo": "La leyenda negra y la verdad histórica Juderías portada",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 45,
+"t": 240.52,
+"d": 6.08,
+"unit": 12,
+"heard": "sobre España. Hechos, decía, exagerados, mal interpretados o falsos",
+"spec": {
+"card": {
+"type": "versus",
+"title": "La palabra clave",
+"left": {
+"name": "Hechos exagerados",
+"lines": [
+"mal interpretados"
+],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "No todo es falso: esa distinción guía el juicio",
+"lines": [],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 46,
+"t": 246.6,
+"d": 6.08,
+"unit": 12,
+"heard": "del todo. Fíjense en la palabra exagerados. No dice que todo fuera",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u11_2.jpg"
+}
+},
+{
+"n": 47,
+"t": 252.68,
+"d": 6.08,
+"unit": 12,
+"heard": "falso. Esa distinción es la que vamos a usar en el juicio.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u11_3.jpg"
+}
+},
+{
+"n": 48,
+"t": 258.76,
+"d": 3.18,
+"unit": 14,
+"heard": "Primera acusación.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u12_0.jpg"
+}
+},
+{
+"n": 49,
+"t": 261.94,
+"d": 3.39,
+"unit": 15,
+"heard": "La acusación es esta. España llegó, mató a millones y borró un continente.",
+"spec": {
+"photo": "Conquista de América siglo XVI grabado",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 50,
+"t": 265.33,
+"d": 3.39,
+"unit": 15,
+"heard": "La acusación es esta. España llegó, mató a millones y borró un continente.",
+"spec": {
+"photo": "Conquista de América siglo XVI grabado",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 51,
+"t": 268.71,
+"d": 6.77,
+"unit": 15,
+"heard": "Y no es una cifra cualquiera. Es la que más se repite en internet.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 90,
+"label": "La cifra que más se repite · % de caída de la población indígena"
+}
+}
+},
+{
+"n": 52,
+"t": 275.49,
+"d": 5.39,
+"unit": 16,
+"heard": "Empecemos por ella, que es real. Los historiadores coinciden en que la",
+"spec": {
+"photo": "Antillas La Española siglo XVI mapa",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 53,
+"t": 280.87,
+"d": 5.39,
+"unit": 16,
+"heard": "la población indígena de América cayó hasta un noventa por ciento tras la llegada de los europeos.",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-86,
+15,
+-60,
+24
+],
+"title": "Las Antillas",
+"points": [
+{
+"name": "La Española",
+"lon": -70.2,
+"lat": 19.0
+},
+{
+"name": "Cuba",
+"lon": -79.5,
+"lat": 22.0
+},
+{
+"name": "Puerto Rico",
+"lon": -66.5,
+"lat": 18.2
+}
+]
+}
+}
+},
+{
+"n": 54,
+"t": 286.26,
+"d": 5.39,
+"unit": 16,
+"heard": "Las Antillas fueron el caso más brutal. Allí quedó, según la investigación",
+"spec": {
+"card": {
+"type": "counter",
+"to": 10,
+"label": "Antillas: lo que quedó · % de la población aborigen"
+}
+}
+},
+{
+"n": 55,
+"t": 291.65,
+"d": 5.39,
+"unit": 16,
+"heard": "demográfica, una décima parte de la población aborigen.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u14_3.mp4",
+"video_ia": "u14_3"
+}
+},
+{
+"n": 56,
+"t": 297.04,
+"d": 3.65,
+"unit": 17,
+"heard": "Una caída así parece una masacre planificada. Pero los demógrafos señalan otra cosa.",
+"spec": {
+"photo": "Códice Florentino viruela epidemia",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 57,
+"t": 300.69,
+"d": 3.65,
+"unit": 17,
+"heard": "Una caída así parece una masacre planificada. Pero los demógrafos señalan otra cosa.",
+"spec": {
+"photo": "Códice Florentino viruela epidemia",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 58,
+"t": 304.35,
+"d": 3.65,
+"unit": 17,
+"heard": "Como explica la historiadora Linda Newson, y repiten otros demógrafos, el principal factor del desplome fueron las enfermedades",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u15_1.jpg"
+}
+},
+{
+"n": 59,
+"t": 308.0,
+"d": 3.65,
+"unit": 17,
+"heard": "Como explica la historiadora Linda Newson, y repiten otros demógrafos, el principal factor del desplome fueron las enfermedades",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u15_1.jpg"
+}
+},
+{
+"n": 60,
+"t": 311.65,
+"d": 3.65,
+"unit": 17,
+"heard": "enfermedades que llegaron de Europa. La viruela, el sarampión, el tifus.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u15_2.mp4",
+"video_ia": "u15_2"
+}
+},
+{
+"n": 61,
+"t": 315.31,
+"d": 3.65,
+"unit": 17,
+"heard": "enfermedades que llegaron de Europa. La viruela, el sarampión, el tifus.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u15_2.mp4",
+"video_ia": "u15_2"
+}
+},
+{
+"n": 62,
+"t": 318.96,
+"d": 4.61,
+"unit": 18,
+"heard": "Contra esas enfermedades los indígenas no tenían defensas. Algunas",
+"spec": {
+"photo": "Códice Florentino viruela enfermos",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 63,
+"t": 323.57,
+"d": 4.61,
+"unit": 18,
+"heard": "Algunas epidemias de viruela se llevaron a un tercio, o a la mitad, de una región",
+"spec": {
+"card": {
+"type": "versus",
+"title": "La viruela",
+"left": {
+"name": "Epidemias de viruela: de un tercio a la mitad de una región",
+"lines": [],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "Nadie en el siglo XVI sabía qué era un virus",
+"lines": [],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 64,
+"t": 328.17,
+"d": 4.61,
+"unit": 18,
+"heard": "región entera. Esto no es una excusa. Nadie en el siglo dieciséis",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u16_2.jpg"
+}
+},
+{
+"n": 65,
+"t": 332.78,
+"d": 4.61,
+"unit": 18,
+"heard": "dieciséis sabía qué era un virus. Y la mayoría de los historiadores no ve una",
+"spec": {
+"photo": "Carlos V emperador retrato Tiziano",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 66,
+"t": 337.38,
+"d": 4.61,
+"unit": 18,
+"heard": "ve una política de exterminio dictada desde la Corona.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u16_4.jpg"
+}
+},
+{
+"n": 67,
+"t": 341.99,
+"d": 5.07,
+"unit": 19,
+"heard": "Pero cuidado. Si nos quedamos ahí, estamos contando solo la mitad.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u17_0.jpg"
+}
+},
+{
+"n": 68,
+"t": 347.06,
+"d": 5.07,
+"unit": 19,
+"heard": "Porque un estudio publicado en la Revista de Indias admite que algunos indígenas,",
+"spec": {
+"photo": "Revista de Indias CSIC estudio demografía indígena",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 69,
+"t": 352.14,
+"d": 5.07,
+"unit": 19,
+"heard": "bastantes, murieron por la violencia directa y por los abusos de la conquista.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u17_2.mp4",
+"video_ia": "u17_2"
+}
+},
+{
+"n": 70,
+"t": 357.21,
+"d": 5.07,
+"unit": 19,
+"heard": "En eso, Las Casas tenía razón.",
+"spec": {
+"photo": "Las Casas Brevísima relación grabado violencia conquistadores",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 71,
+"t": 362.29,
+"d": 3.57,
+"unit": 20,
+"heard": "Hubo matanzas. Hubo esclavitud. Hubo encomenderos que trataron a las personas como ganado.",
+"spec": {
+"photo": "Encomienda trabajo indígena Nueva España códice",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 72,
+"t": 365.86,
+"d": 3.57,
+"unit": 20,
+"heard": "Hubo matanzas. Hubo esclavitud. Hubo encomenderos que trataron a las personas como ganado.",
+"spec": {
+"photo": "Encomienda trabajo indígena Nueva España códice",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 73,
+"t": 369.44,
+"d": 3.57,
+"unit": 20,
+"heard": "Eso es verdad y se puede documentar. Detrás de cada porcentaje hay familias. Pueblos enteros",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u18_1.jpg"
+}
+},
+{
+"n": 74,
+"t": 373.01,
+"d": 3.57,
+"unit": 20,
+"heard": "Eso es verdad y se puede documentar. Detrás de cada porcentaje hay familias. Pueblos enteros",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u18_1.jpg"
+}
+},
+{
+"n": 75,
+"t": 376.58,
+"d": 3.57,
+"unit": 20,
+"heard": "enteros que dejaron de existir en una generación. Eso no se compensa con ninguna ley.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u18_2.jpg"
+}
+},
+{
+"n": 76,
+"t": 380.16,
+"d": 3.57,
+"unit": 20,
+"heard": "enteros que dejaron de existir en una generación. Eso no se compensa con ninguna ley.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u18_2.jpg"
+}
+},
+{
+"n": 77,
+"t": 383.73,
+"d": 5.06,
+"unit": 21,
+"heard": "Y por eso importa tanto saber qué pasó de verdad. Quien lo reduce todo",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u19_0.jpg"
+}
+},
+{
+"n": 78,
+"t": 388.79,
+"d": 5.06,
+"unit": 21,
+"heard": "todo a epidemias les quita su dignidad a las víctimas. Quien lo reduce todo",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u19_1.jpg"
+}
+},
+{
+"n": 79,
+"t": 393.86,
+"d": 5.06,
+"unit": 21,
+"heard": "todo a un plan de exterminio, se la quita a la historia. Y la Corona lo sabía.",
+"spec": {
+"photo": "Leyes de Burgos 1512 Fernando el Católico",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 80,
+"t": 398.92,
+"d": 5.06,
+"unit": 21,
+"heard": "sabía. Por eso existen las Leyes de Burgos, promulgadas el veintisiete de diciembre",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-10,
+35.5,
+4.5,
+44.5
+],
+"title": "Burgos, 1512",
+"points": [
+{
+"name": "Burgos",
+"lon": -3.7,
+"lat": 42.34
+},
+{
+"name": "Sevilla",
+"lon": -5.98,
+"lat": 37.39
+}
+],
+"arrows": [
+{
+"path": [
+[
+-3.7,
+42.0
+],
+[
+-5.9,
+37.6
+]
+],
+"color": [
+214,
+150,
+60
+],
+"label": "Hacia las Indias"
+}
+]
+}
+}
+},
+{
+"n": 81,
+"t": 403.99,
+"d": 5.06,
+"unit": 21,
+"heard": "diciembre de mil quinientos doce. Son el primer conjunto de normas escrito para regular",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "Las leyes que regulan la conquista",
+"events": [
+[
+"1512",
+"Leyes de Burgos"
+],
+[
+"1542",
+"Leyes Nuevas"
+],
+[
+"1550-51",
+"Debate de Valladolid"
+]
+]
+}
+}
+},
+{
+"n": 82,
+"t": 409.05,
+"d": 5.06,
+"unit": 21,
+"heard": "cómo debían tratar los españoles a los indígenas.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u19_5.jpg"
+}
+},
+{
+"n": 83,
+"t": 414.12,
+"d": 5.09,
+"unit": 22,
+"heard": "El veinte de noviembre de mil quinientos cuarenta y dos, Carlos Quinto firma las Leyes",
+"spec": {
+"photo": "Leyes Nuevas 1542 Carlos V",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 84,
+"t": 419.21,
+"d": 5.09,
+"unit": 22,
+"heard": "Nuevas. Prohíben esclavizar a los indios y acaban con la herencia de las encomiendas.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u20_1.jpg"
+}
+},
+{
+"n": 85,
+"t": 424.29,
+"d": 5.09,
+"unit": 22,
+"heard": "Y entre mil quinientos cincuenta y mil quinientos cincuenta y uno, en Valladolid,",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "Las Leyes Nuevas",
+"events": [
+[
+"20-11-1542",
+"Carlos V firma las Leyes Nuevas"
+],
+[
+"Prohíben",
+"esclavizar a los indios"
+],
+[
+"Acaban",
+"con la herencia de las encomiendas"
+]
+]
+}
+}
+},
+{
+"n": 86,
+"t": 429.38,
+"d": 5.09,
+"unit": 22,
+"heard": "la Corona convoca un debate público entre Las Casas y Sepúlveda sobre si los",
+"spec": {
+"photo": "Colegio de San Gregorio Valladolid",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 87,
+"t": 434.47,
+"d": 5.09,
+"unit": 22,
+"heard": "los indios eran capaces de razón y qué derechos tenían.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u20_4.mp4",
+"video_ia": "u20_4"
+}
+},
+{
+"n": 88,
+"t": 439.56,
+"d": 5.31,
+"unit": 23,
+"heard": "Párense en eso un momento. Un imperio en plena expansión, discutiendo",
+"spec": {
+"photo": "Juan Ginés de Sepúlveda retrato",
+"src": "commons,loc,europeana,smithsonian",
+"lt": null
+}
+},
+{
+"n": 89,
+"t": 444.86,
+"d": 5.31,
+"unit": 23,
+"heard": "en público si tiene derecho a lo que está haciendo. No era lo habitual en los",
+"spec": {
+"photo": "Valladolid Controversia Las Casas Sepúlveda",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 90,
+"t": 450.17,
+"d": 5.31,
+"unit": 23,
+"heard": "los imperios de su tiempo. El otro lado tiene aquí su mejor argumento, y",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u21_2.jpg"
+}
+},
+{
+"n": 91,
+"t": 455.48,
+"d": 5.31,
+"unit": 23,
+"heard": "y hay que escucharlo. Esas leyes se incumplían. Los encomenderos presionaron.",
+"spec": {
+"card": {
+"type": "quote",
+"text": "Un imperio en plena expansión, discutiendo en público si tiene derecho a lo que hace.",
+"attrib": "Valladolid · 1550-1551"
+}
+}
+},
+{
+"n": 92,
+"t": 460.78,
+"d": 5.31,
+"unit": 23,
+"heard": "En mil quinientos cuarenta y cinco, Carlos Quinto revocó las cláusulas de las",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u21_4.jpg"
+}
+},
+{
+"n": 93,
+"t": 466.09,
+"d": 5.31,
+"unit": 23,
+"heard": "de las Leyes Nuevas que acababan con la herencia de las encomiendas.",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "La Corona cede",
+"events": [
+[
+"1542",
+"Leyes Nuevas"
+],
+[
+"1545",
+"Carlos V revoca la herencia de las encomiendas"
+]
+]
+}
+}
+},
+{
+"n": 94,
+"t": 471.39,
+"d": 5.11,
+"unit": 24,
+"heard": "Es cierto. La Corona cedió ante quienes la presionaban desde América.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u22_0.jpg"
+}
+},
+{
+"n": 95,
+"t": 476.5,
+"d": 5.11,
+"unit": 24,
+"heard": "Que la ley existiera no significa que se cumpliera.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u22_1.mp4",
+"video_ia": "u22_1"
+}
+},
+{
+"n": 96,
+"t": 481.62,
+"d": 5.98,
+"unit": 25,
+"heard": "Veredicto. Que España planeó exterminar a los indios es una mentira.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u23_0.jpg"
+}
+},
+{
+"n": 97,
+"t": 487.6,
+"d": 5.98,
+"unit": 25,
+"heard": "Que no hubo violencia y abuso es otra mentira. La verdad, como casi siempre,",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Veredicto",
+"left": {
+"name": "Plan de exterminio: MENTIRA",
+"lines": [],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "Sin violencia ni abuso: MENTIRA",
+"lines": [
+"La verdad, entre las dos, y menos cómoda"
+],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 98,
+"t": 493.58,
+"d": 5.98,
+"unit": 25,
+"heard": "siempre, está entre las dos, y es mucho menos cómoda.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u23_2.jpg"
+}
+},
+{
+"n": 99,
+"t": 499.56,
+"d": 3.51,
+"unit": 26,
+"heard": "Pero antes de seguir, una pregunta. Si todo esto se discutía en España, ¿por qué se",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u24_0.jpg"
+}
+},
+{
+"n": 100,
+"t": 503.07,
+"d": 3.51,
+"unit": 26,
+"heard": "Pero antes de seguir, una pregunta. Si todo esto se discutía en España, ¿por qué se",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u24_0.jpg"
+}
+},
+{
+"n": 101,
+"t": 506.58,
+"d": 3.51,
+"unit": 26,
+"heard": "se oye tan poco? Porque la siguiente acusación es todavía más famosa.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u24_1.mp4",
+"video_ia": "u24_1"
+}
+},
+{
+"n": 102,
+"t": 510.09,
+"d": 3.51,
+"unit": 26,
+"heard": "se oye tan poco? Porque la siguiente acusación es todavía más famosa.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u24_1.mp4",
+"video_ia": "u24_1"
+}
+},
+{
+"n": 103,
+"t": 513.6,
+"d": 6.26,
+"unit": 28,
+"heard": "La Inquisición española. Hogueras, torturas, millones de muertos. Esa",
+"spec": {
+"photo": "Auto de fe Plaza Mayor Madrid Francisco Rizi",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 104,
+"t": 519.86,
+"d": 6.26,
+"unit": 28,
+"heard": "Esa es la imagen. Vamos a los datos. En los años setenta, los historiadores Jaime Contreras",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u25_1.mp4",
+"video_ia": "u25_1"
+}
+},
+{
+"n": 105,
+"t": 526.12,
+"d": 6.26,
+"unit": 28,
+"heard": "y Gustav Henningsen reunieron las causas del Santo Oficio entre mil quinientos cuarenta y mil setecientos.",
+"spec": {
+"photo": "Inquisición española instrumentos tormento grabado",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 106,
+"t": 532.38,
+"d": 6.26,
+"unit": 28,
+"heard": "setecientos. Cuarenta y cuatro mil seiscientos setenta y cuatro procesos.",
+"spec": {
+"photo": "Gustav Henningsen retrato",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 107,
+"t": 538.64,
+"d": 5.73,
+"unit": 29,
+"heard": "De ellos, mil seiscientos cuatro acabaron en pena de muerte. Es el tres",
+"spec": {
+"card": {
+"type": "counter",
+"to": 44674,
+"label": "Procesos del Santo Oficio, 1540-1700 · procesos"
+}
+}
+},
+{
+"n": 108,
+"t": 544.37,
+"d": 5.73,
+"unit": 29,
+"heard": "coma cinco por ciento, según su recuento. Y ese tribunal existió de mil cuatrocientos",
+"spec": {
+"card": {
+"type": "counter",
+"to": 1604,
+"label": "Condenas a muerte (según Contreras y Henningsen) · relajados · 3,5 %"
+}
+}
+},
+{
+"n": 109,
+"t": 550.1,
+"d": 5.73,
+"unit": 29,
+"heard": "setenta y ocho a mil ochocientos treinta y cuatro. Más de tres siglos.",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "Más de tres siglos",
+"events": [
+[
+"1478",
+"Se funda el tribunal"
+],
+[
+"1834",
+"Se suprime"
+],
+[
+"",
+"Más de 350 años de actividad"
+]
+]
+}
+}
+},
+{
+"n": 110,
+"t": 555.83,
+"d": 5.73,
+"unit": 29,
+"heard": "Con un tribunal tan largo, cualquier número sin fecha engaña.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u26_3.jpg"
+}
+},
+{
+"n": 111,
+"t": 561.55,
+"d": 4.73,
+"unit": 30,
+"heard": "Son cifras terribles si pensamos en personas. Pero son cifras que",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Cifras reales frente a leyenda",
+"left": {
+"name": "Datos: miles de ejecutados",
+"lines": [],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "Leyenda: millones",
+"lines": [
+"Tres siglos de actividad"
+],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 112,
+"t": 566.28,
+"d": 4.73,
+"unit": 30,
+"heard": "que no se parecen en nada a los millones de la leyenda. Las estimaciones de los historiadores",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u27_1.jpg"
+}
+},
+{
+"n": 113,
+"t": 571.0,
+"d": 4.73,
+"unit": 30,
+"heard": "los historiadores para toda la vida del tribunal se cuentan en miles, no en millones.",
+"spec": {
+"photo": "Archivo Histórico Nacional Inquisición procesos legajos",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 114,
+"t": 575.73,
+"d": 4.73,
+"unit": 30,
+"heard": "Y ese tribunal duró tres siglos.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u27_3.jpg"
+}
+},
+{
+"n": 115,
+"t": 580.46,
+"d": 5.95,
+"unit": 31,
+"heard": "Hay un caso que muestra mejor que ninguno cómo funcionaba. Brujería.",
+"spec": {
+"photo": "Alonso de Salazar Frías inquisidor",
+"src": "commons,loc,europeana,smithsonian",
+"lt": null
+}
+},
+{
+"n": 116,
+"t": 586.41,
+"d": 5.95,
+"unit": 31,
+"heard": "Entre mil seiscientos once y mil seiscientos doce, el inquisidor Alonso de Salazar Frías investiga",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-4.5,
+41.8,
+0.5,
+44
+],
+"title": "País Vasco, 1611-1612",
+"points": [
+{
+"name": "Logroño",
+"lon": -2.45,
+"lat": 42.47
+},
+{
+"name": "Zugarramurdi",
+"lon": -1.57,
+"lat": 43.27
+}
+]
+}
+}
+},
+{
+"n": 117,
+"t": 592.36,
+"d": 5.95,
+"unit": 31,
+"heard": "investiga las acusaciones de brujería en el País Vasco. No se deja arrastrar por el pánico.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u28_2.jpg"
+}
+},
+{
+"n": 118,
+"t": 598.31,
+"d": 5.95,
+"unit": 31,
+"heard": "Entrevista, comprueba y duda. Sus ideas inspiran las instrucciones de mil",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u28_3.mp4",
+"video_ia": "u28_3"
+}
+},
+{
+"n": 119,
+"t": 604.26,
+"d": 5.95,
+"unit": 31,
+"heard": "mil seiscientos catorce, que fueron influyentes en la Europa católica.",
+"spec": {
+"photo": "Instrucciones Inquisición 1614 brujería",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 120,
+"t": 610.21,
+"d": 3.57,
+"unit": 32,
+"heard": "La Inquisición española fue una de las primeras instituciones europeas que se pronunció contra la pena de muerte para las supuestas brujas.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u29_0.jpg"
+}
+},
+{
+"n": 121,
+"t": 613.78,
+"d": 3.57,
+"unit": 32,
+"heard": "La Inquisición española fue una de las primeras instituciones europeas que se pronunció contra la pena de muerte para las supuestas brujas.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u29_0.jpg"
+}
+},
+{
+"n": 122,
+"t": 617.35,
+"d": 7.14,
+"unit": 32,
+"heard": "brujas. Guarden ese nombre, Salazar Frías. Volverá al final.",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "Brujería",
+"events": [
+[
+"1611-12",
+"Salazar Frías investiga"
+],
+[
+"1614",
+"Instrucciones influyentes en la Europa católica"
+]
+]
+}
+}
+},
+{
+"n": 123,
+"t": 624.5,
+"d": 5.33,
+"unit": 33,
+"heard": "Mientras tanto, según un estudio de los economistas Leeson y Russ, la caza",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-12,
+40,
+20,
+60
+],
+"title": "Caza de brujas en Europa",
+"zonas": [
+{
+"paises": [
+"Germany",
+"United Kingdom",
+"France"
+],
+"color": [
+170,
+50,
+45
+],
+"alfa": 115,
+"desde": 0.6,
+"dur": 1.8
+}
+]
+}
+}
+},
+{
+"n": 124,
+"t": 629.82,
+"d": 5.33,
+"unit": 33,
+"heard": "caza de brujas fue más intensa en los países donde la disputa entre católicos y protestantes fue",
+"spec": {
+"photo": "Caza de brujas Alemania grabado Bamberg",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 125,
+"t": 635.15,
+"d": 5.33,
+"unit": 33,
+"heard": "más dura. Alemania, Inglaterra, Francia, Escocia.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u30_2.mp4",
+"video_ia": "u30_2"
+}
+},
+{
+"n": 126,
+"t": 640.48,
+"d": 5.33,
+"unit": 33,
+"heard": "La gran caza de brujas europea no fue la española.",
+"spec": {
+"photo": "Witch trials Scotland North Berwick woodcut",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 127,
+"t": 645.81,
+"d": 5.44,
+"unit": 34,
+"heard": "Aquí está el truco de la leyenda. Se cuenta la hoguera española y se olvida la",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u31_0.mp4",
+"video_ia": "u31_0"
+}
+},
+{
+"n": 128,
+"t": 651.25,
+"d": 5.44,
+"unit": 34,
+"heard": "la hoguera del resto. Pero tampoco vamos a hacer de esto un homenaje. Mil seiscientas condenas",
+"spec": {
+"card": {
+"type": "counter",
+"to": 1600,
+"label": "Mil seiscientas personas · condenas a muerte: personas"
+}
+}
+},
+{
+"n": 129,
+"t": 656.69,
+"d": 5.44,
+"unit": 34,
+"heard": "condenas a muerte son mil seiscientas personas. Y a eso se suma el miedo, la",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u31_2.jpg"
+}
+},
+{
+"n": 130,
+"t": 662.13,
+"d": 5.44,
+"unit": 34,
+"heard": "la denuncia, el tormento y el estigma de familias enteras.",
+"spec": {
+"photo": "San Benito sambenito penitentes Inquisición",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 131,
+"t": 667.57,
+"d": 5.2,
+"unit": 35,
+"heard": "En sus primeras décadas, el Santo Oficio vigiló sobre todo a los conversos,",
+"spec": {
+"photo": "Judíos conversos Toledo siglo XV",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 132,
+"t": 672.77,
+"d": 5.2,
+"unit": 35,
+"heard": "los judíos bautizados de los que se sospechaba que seguían en su fe. Para ellos no",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u32_1.jpg"
+}
+},
+{
+"n": 133,
+"t": 677.98,
+"d": 5.2,
+"unit": 35,
+"heard": "no era un tribunal. Era una amenaza.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u32_2.jpg"
+}
+},
+{
+"n": 134,
+"t": 683.18,
+"d": 7.11,
+"unit": 36,
+"heard": "Veredicto. Que fue una máquina de matar millones es una exageración sin base. Que fue una",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Veredicto",
+"left": {
+"name": "Máquina de matar millones: EXAGERACIÓN",
+"lines": [],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "Institución de miedo y vigilancia: VERDAD",
+"lines": [
+"Las dos cosas a la vez"
+],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 135,
+"t": 690.29,
+"d": 3.55,
+"unit": 36,
+"heard": "una institución de miedo, que vigilaba conciencias y condenaba por pensar, es verdad.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u33_1.jpg"
+}
+},
+{
+"n": 136,
+"t": 693.84,
+"d": 3.55,
+"unit": 36,
+"heard": "una institución de miedo, que vigilaba conciencias y condenaba por pensar, es verdad.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u33_1.jpg"
+}
+},
+{
+"n": 137,
+"t": 697.39,
+"d": 5.42,
+"unit": 37,
+"heard": "Y ahora, la acusación que más duele a los españoles. Porque esta no está",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u34_0.mp4",
+"video_ia": "u34_0"
+}
+},
+{
+"n": 138,
+"t": 702.81,
+"d": 5.42,
+"unit": 37,
+"heard": "está en Flandes ni en los libros. Está en los hechos.",
+"spec": {
+"photo": "Flandes Países Bajos siglo XVI paisaje Brueghel",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 139,
+"t": 708.23,
+"d": 5.17,
+"unit": 39,
+"heard": "Esta acusación nace en los Países Bajos. Y aquí la leyenda",
+"spec": {
+"photo": "Duque de Alba retrato Antonio Moro",
+"src": "commons,loc,europeana,smithsonian",
+"lt": null
+}
+},
+{
+"n": 140,
+"t": 713.4,
+"d": 5.17,
+"unit": 39,
+"heard": "tiene razón más veces de las que nos gustaría. El nueve de septiembre de mil",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+1,
+49,
+8,
+54
+],
+"title": "Países Bajos, 1567",
+"points": [
+{
+"name": "Bruselas",
+"lon": 4.35,
+"lat": 50.85
+},
+{
+"name": "Amberes",
+"lon": 4.4,
+"lat": 51.22
+}
+]
+}
+}
+},
+{
+"n": 141,
+"t": 718.56,
+"d": 5.17,
+"unit": 39,
+"heard": "mil quinientos sesenta y siete, el duque de Alba crea un tribunal especial para castigar",
+"spec": {
+"photo": "Council of Troubles Tribunal de la Sangre grabado Bruselas",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 142,
+"t": 723.73,
+"d": 5.17,
+"unit": 39,
+"heard": "la rebelión. En español, el Tribunal de los Tumultos.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u35_3.jpg"
+}
+},
+{
+"n": 143,
+"t": 728.9,
+"d": 5.17,
+"unit": 39,
+"heard": "Los holandeses lo llamaron el Tribunal de la Sangre.",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "El Tribunal de los Tumultos",
+"events": [
+[
+"9-9-1567",
+"El duque de Alba lo crea"
+],
+[
+"",
+"Los holandeses: «Tribunal de la Sangre»"
+]
+]
+}
+}
+},
+{
+"n": 144,
+"t": 734.07,
+"d": 5.65,
+"unit": 40,
+"heard": "Según el historiador Jonathan Israel, casi nueve mil personas fueron condenadas por herejía",
+"spec": {
+"card": {
+"type": "counter",
+"to": 9000,
+"label": "Condenados por herejía o traición · casi 9.000 personas (Jonathan Israel)"
+}
+}
+},
+{
+"n": 145,
+"t": 739.72,
+"d": 5.65,
+"unit": 40,
+"heard": "o traición, la mayoría en ausencia. Alrededor de mil sentencias se ejecutaron.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 1000,
+"label": "Sentencias ejecutadas · alrededor de 1.000"
+}
+}
+},
+{
+"n": 146,
+"t": 745.37,
+"d": 5.65,
+"unit": 40,
+"heard": "ejecutaron. El cinco de junio de mil quinientos sesenta y ocho, los condes de Egmont y de Horn,",
+"spec": {
+"photo": "Ejecución Egmont Horn Bruselas 1568 Grand Place",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 147,
+"t": 751.02,
+"d": 5.65,
+"unit": 40,
+"heard": "de Horn, dos nobles católicos, fueron ejecutados en Bruselas.",
+"spec": {
+"photo": "Lamoral Egmont retrato",
+"src": "commons,loc,europeana,smithsonian",
+"lt": [
+"Conde de Egmont",
+"Noble católico",
+"real"
+]
+}
+},
+{
+"n": 148,
+"t": 756.68,
+"d": 6.3,
+"unit": 41,
+"heard": "Esa ejecución no ganó la guerra. La perdió. Convirtió a media nobleza en enemigos",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u37_0.jpg"
+}
+},
+{
+"n": 149,
+"t": 762.98,
+"d": 6.3,
+"unit": 41,
+"heard": "y regaló a Guillermo de Orange su mejor argumento. Pero hay un detalle sobre Amberes que",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u37_1.mp4",
+"video_ia": "u37_1"
+}
+},
+{
+"n": 150,
+"t": 769.28,
+"d": 6.3,
+"unit": 41,
+"heard": "que cambia cómo se cuenta esta historia. Y casi nadie lo menciona.",
+"spec": {
+"photo": "Guillermo de Orange Rebelión de los Países Bajos grabado",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 151,
+"t": 775.58,
+"d": 4.42,
+"unit": 42,
+"heard": "Felipe Segundo había declarado la bancarrota en septiembre de mil quinientos setenta",
+"spec": {
+"photo": "Felipe II bancarrota 1575 documento",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 152,
+"t": 780.0,
+"d": 4.42,
+"unit": 42,
+"heard": "y cinco. Había soldados que llevaban hasta seis años sin cobrar.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 6,
+"label": "Soldados sin cobrar · años sin cobrar (algunos tercios)"
+}
+}
+},
+{
+"n": 153,
+"t": 784.43,
+"d": 4.42,
+"unit": 42,
+"heard": "El cuatro de noviembre de mil quinientos setenta y seis, tropas",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u38_2.jpg"
+}
+},
+{
+"n": 154,
+"t": 788.85,
+"d": 4.42,
+"unit": 42,
+"heard": "españolas amotinadas entran en Amberes. Tres días de saqueo.",
+"spec": {
+"photo": "Furia española Amberes 1576 Hogenberg",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 155,
+"t": 793.28,
+"d": 4.42,
+"unit": 42,
+"heard": "Las cifras más altas que se citan hablan de hasta diecisiete mil muertos",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u38_4.mp4",
+"video_ia": "u38_4"
+}
+},
+{
+"n": 156,
+"t": 797.7,
+"d": 4.42,
+"unit": 42,
+"heard": "y de unos mil edificios incendiados.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 17000,
+"label": "Amberes, 4-6 noviembre de 1576 · las cifras más altas citan hasta 17.000 muertos"
+}
+}
+},
+{
+"n": 157,
+"t": 802.12,
+"d": 6.69,
+"unit": 43,
+"heard": "Fue la Furia Española. El nombre se popularizó en la propaganda holandesa. El hecho",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+2.5,
+50.4,
+6.5,
+52.4
+],
+"title": "Amberes, 1576",
+"points": [
+{
+"name": "Amberes",
+"lon": 4.4,
+"lat": 51.22
+}
+]
+}
+}
+},
+{
+"n": 158,
+"t": 808.81,
+"d": 3.34,
+"unit": 43,
+"heard": "hecho no. El hecho ocurrió. Y no lo ordenó el rey. Lo cometieron hombres armados",
+"spec": {
+"photo": "Furia española Amberes grabado Frans Hogenberg",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 159,
+"t": 812.16,
+"d": 3.34,
+"unit": 43,
+"heard": "hecho no. El hecho ocurrió. Y no lo ordenó el rey. Lo cometieron hombres armados",
+"spec": {
+"photo": "Furia española Amberes grabado Frans Hogenberg",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 160,
+"t": 815.5,
+"d": 3.34,
+"unit": 43,
+"heard": "y sin cobrar. Lo cual es una explicación. No una disculpa.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u39_2.jpg"
+}
+},
+{
+"n": 161,
+"t": 818.85,
+"d": 3.34,
+"unit": 43,
+"heard": "y sin cobrar. Lo cual es una explicación. No una disculpa.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u39_2.jpg"
+}
+},
+{
+"n": 162,
+"t": 822.19,
+"d": 6.4,
+"unit": 44,
+"heard": "El historiador estadounidense Philip Powell sostuvo en los años setenta que cuando ingleses, holandeses o franceses",
+"spec": {
+"photo": "Geoffrey Parker historian",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 163,
+"t": 828.59,
+"d": 6.4,
+"unit": 44,
+"heard": "o franceses hacían algo parecido, se llamaba unificar la nación o defenderla de la traición. Cuando",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u40_1.mp4",
+"video_ia": "u40_1"
+}
+},
+{
+"n": 164,
+"t": 834.99,
+"d": 6.4,
+"unit": 44,
+"heard": "Cuando lo hacían los españoles, se llamaba crueldad. Tiene parte de razón. Pero",
+"spec": {
+"photo": "Philip Wayne Powell Tree of Hate",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 165,
+"t": 841.39,
+"d": 6.4,
+"unit": 44,
+"heard": "los hechos de Bruselas y de Amberes no los inventó nadie. Pasaron.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u40_3.jpg"
+}
+},
+{
+"n": 166,
+"t": 847.79,
+"d": 5.93,
+"unit": 45,
+"heard": "Veredicto. Que los tercios fueron crueles en Flandes es verdad. Que",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Veredicto",
+"left": {
+"name": "Fueron crueles en Flandes: VERDAD",
+"lines": [],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "Los únicos crueles de Europa: MENTIRA",
+"lines": [
+"Propaganda sobre hechos reales"
+],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 167,
+"t": 853.72,
+"d": 5.93,
+"unit": 45,
+"heard": "fueran los únicos crueles de Europa es una mentira de propaganda.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u41_1.mp4",
+"video_ia": "u41_1"
+}
+},
+{
+"n": 168,
+"t": 859.65,
+"d": 5.59,
+"unit": 46,
+"heard": "Y esta es la mejor noticia para quien quiera juzgar con justicia. Se puede reconocer",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u42_0.jpg"
+}
+},
+{
+"n": 169,
+"t": 865.24,
+"d": 5.59,
+"unit": 46,
+"heard": "reconocer lo que fue verdad sin aceptar el cuento entero. Siguiente acusación.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u42_1.jpg"
+}
+},
+{
+"n": 170,
+"t": 870.83,
+"d": 5.59,
+"unit": 46,
+"heard": "acusación. Esta la van a oír en cualquier debate.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u42_2.jpg"
+}
+},
+{
+"n": 171,
+"t": 876.42,
+"d": 5.24,
+"unit": 48,
+"heard": "El treinta y uno de marzo de mil cuatrocientos noventa y dos, en la Alhambra, los Reyes Católicos",
+"spec": {
+"photo": "Alhambra Palacio de los Leones Granada",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 172,
+"t": 881.66,
+"d": 5.24,
+"unit": 48,
+"heard": "Católicos firman el decreto de expulsión. Los judíos tienen hasta el treinta y uno de",
+"spec": {
+"photo": "Edicto de la Alhambra 1492 Reyes Católicos",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 173,
+"t": 886.91,
+"d": 5.24,
+"unit": 48,
+"heard": "de julio para convertirse o marcharse. Hubo en realidad dos decretos,",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-10,
+35.5,
+4.5,
+44.5
+],
+"title": "Granada, 31 de marzo de 1492",
+"points": [
+{
+"name": "Granada",
+"lon": -3.6,
+"lat": 37.18
+}
+],
+"zonas": [
+{
+"paises": [
+"Spain"
+],
+"color": [
+200,
+160,
+100
+],
+"alfa": 110,
+"desde": 0.6,
+"dur": 1.6
+}
+]
+}
+}
+},
+{
+"n": 174,
+"t": 892.15,
+"d": 5.24,
+"unit": 48,
+"heard": "el de Castilla y el de Aragón, con textos distintos.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u43_3.mp4",
+"video_ia": "u43_3"
+}
+},
+{
+"n": 175,
+"t": 897.4,
+"d": 5.78,
+"unit": 49,
+"heard": "Los números se discuten. El historiador Joseph Pérez habla de menos de ciento cincuenta",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Judíos en España, según los historiadores",
+"left": {
+"name": "Pérez: menos de 150.000",
+"lines": [
+"Kamen: ≈80.000 y emigraron ≈40.000"
+],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "Estimaciones modernas: de 40.000 a 200.000",
+"lines": [],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 176,
+"t": 903.18,
+"d": 5.78,
+"unit": 49,
+"heard": "mil judíos en toda España. Henry Kamen calcula unos ochenta mil, y que",
+"spec": {
+"card": {
+"type": "counter",
+"to": 800000,
+"label": "La cifra de la leyenda · expulsados (exageración antigua)"
+}
+}
+},
+{
+"n": 177,
+"t": 908.96,
+"d": 5.78,
+"unit": 49,
+"heard": "que emigraron unos cuarenta mil. Las cifras que se manejan van de cuarenta mil a doscientos mil.",
+"spec": {
+"photo": "Expulsión de los judíos de España 1492 Sefarad",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 178,
+"t": 914.74,
+"d": 5.78,
+"unit": 49,
+"heard": "mil. Las cifras de la leyenda, ochocientos mil o trescientos mil expulsados, fueron",
+"spec": {
+"photo": "Sinagoga del Tránsito Toledo",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 179,
+"t": 920.52,
+"d": 5.78,
+"unit": 49,
+"heard": "fueron exageraciones antiguas. Pero el hecho no se discute.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u44_4.mp4",
+"video_ia": "u44_4"
+}
+},
+{
+"n": 180,
+"t": 926.3,
+"d": 5.86,
+"unit": 50,
+"heard": "Y en mil seiscientos nueve, Felipe Tercero decreta la expulsión de los moriscos. Entre mil",
+"spec": {
+"photo": "Felipe III retrato",
+"src": "commons,loc,europeana,smithsonian",
+"lt": [
+"Felipe III",
+"Rey de España",
+"real"
+]
+}
+},
+{
+"n": 181,
+"t": 932.16,
+"d": 5.86,
+"unit": 50,
+"heard": "mil seiscientos nueve y mil seiscientos catorce salen del país entre trescientos mil y medio millón de personas,",
+"spec": {
+"photo": "Expulsión de los moriscos Vicente Mostre puerto Denia",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 182,
+"t": 938.01,
+"d": 5.86,
+"unit": 50,
+"heard": "personas, según las estimaciones. Esa es la parte que ningún orgullo patriótico puede borrar.",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-3,
+36.5,
+3,
+40.5
+],
+"title": "Los puertos de la expulsión, 1609",
+"points": [
+{
+"name": "Valencia",
+"lon": -0.38,
+"lat": 39.47
+},
+{
+"name": "Dénia",
+"lon": 0.11,
+"lat": 38.84
+},
+{
+"name": "Cartagena",
+"lon": -0.99,
+"lat": 37.6
+}
+]
+}
+}
+},
+{
+"n": 183,
+"t": 943.87,
+"d": 5.86,
+"unit": 50,
+"heard": "Fue una decisión política, religiosa y cruel.",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Moriscos expulsados, 1609-1614",
+"left": {
+"name": "Entre 300.000 y medio millón de personas",
+"lines": [],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "Una decisión política, religiosa y cruel",
+"lines": [],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 184,
+"t": 949.72,
+"d": 5.38,
+"unit": 51,
+"heard": "Pero la historiografía añade algo que casi nadie cuenta. Las expulsiones",
+"spec": {
+"photo": "Expulsión de los judíos Inglaterra 1290 Eduardo I",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 185,
+"t": 955.1,
+"d": 5.38,
+"unit": 51,
+"heard": "de judíos eran cosas comunes en la Europa de la época. Se habían producido desde el",
+"spec": {
+"photo": "Expulsión de los judíos Francia 1306 Felipe IV",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 186,
+"t": 960.48,
+"d": 5.38,
+"unit": 51,
+"heard": "siglo trece. Lo que llama la atención es lo tarde que llegó la española.",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "Las expulsiones, comunes en Europa",
+"events": [
+[
+"1290",
+"Inglaterra"
+],
+[
+"1306",
+"Francia"
+],
+[
+"1492",
+"España (la más tardía)"
+]
+]
+}
+}
+},
+{
+"n": 187,
+"t": 965.85,
+"d": 5.38,
+"unit": 51,
+"heard": "Eso no la hace buena. La hace común. Y esa palabra,",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u46_3.mp4",
+"video_ia": "u46_3"
+}
+},
+{
+"n": 188,
+"t": 971.23,
+"d": 5.38,
+"unit": 51,
+"heard": "común, es la que la leyenda negra siempre borra.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u46_4.jpg"
+}
+},
+{
+"n": 189,
+"t": 976.61,
+"d": 8.49,
+"unit": 52,
+"heard": "Veredicto. Verdad. Y con atenuante, pero atenuante no es absolución.",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Veredicto",
+"left": {
+"name": "Las expulsiones: VERDAD",
+"lines": [],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "Con atenuante, no con absolución",
+"lines": [
+"Común no significa bueno"
+],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 190,
+"t": 985.09,
+"d": 4.56,
+"unit": 54,
+"heard": "Nos queda una última acusación, y es la más curiosa.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u48_0.jpg"
+}
+},
+{
+"n": 191,
+"t": 989.65,
+"d": 4.56,
+"unit": 54,
+"heard": "Porque es la que dice que España no aportó nada.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u48_1.jpg"
+}
+},
+{
+"n": 192,
+"t": 994.22,
+"d": 5.4,
+"unit": 55,
+"heard": "Es la acusación de fondo. España fue la oscuridad frente a la luz del norte",
+"spec": {
+"photo": "Universidad Santo Tomás de Aquino Santo Domingo 1538",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 193,
+"t": 999.62,
+"d": 5.4,
+"unit": 55,
+"heard": "de Europa. Miren este dato. En mil quinientos treinta y ocho se funda",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-105,
+-16,
+-60,
+24
+],
+"title": "Universidades de América",
+"points": [
+{
+"name": "Santo Domingo",
+"lon": -69.9,
+"lat": 18.5
+},
+{
+"name": "Lima",
+"lon": -77.04,
+"lat": -12.05
+},
+{
+"name": "México",
+"lon": -99.13,
+"lat": 19.43
+}
+]
+}
+}
+},
+{
+"n": 194,
+"t": 1005.02,
+"d": 5.4,
+"unit": 55,
+"heard": "funda en Santo Domingo la primera universidad de América. En mil quinientos cincuenta y uno, se",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "Las primeras universidades de América",
+"events": [
+[
+"1538",
+"Santo Domingo"
+],
+[
+"1551",
+"Lima"
+],
+[
+"1551",
+"México"
+]
+]
+}
+}
+},
+{
+"n": 195,
+"t": 1010.42,
+"d": 5.4,
+"unit": 55,
+"heard": "se fundan por orden de la Corona las de Lima y México.",
+"spec": {
+"photo": "Universidad Nacional Mayor de San Marcos Lima 1551 Carlos V",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 196,
+"t": 1015.82,
+"d": 4.43,
+"unit": 56,
+"heard": "La de Lima se funda ochenta y cinco años antes que Harvard. Lo que",
+"spec": {
+"photo": "Harvard College 1636 grabado",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 197,
+"t": 1020.25,
+"d": 4.43,
+"unit": 56,
+"heard": "que importa no son las universidades en sí. Lo que importa es lo que significan.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 85,
+"label": "Lima antes que Harvard · años de diferencia (1551 frente a 1636)"
+}
+}
+},
+{
+"n": 198,
+"t": 1024.68,
+"d": 4.43,
+"unit": 56,
+"heard": "Un imperio que llevaba su ley, su lengua, sus ciudades",
+"spec": {
+"photo": "Ciudad de México siglo XVII plaza mayor",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 199,
+"t": 1029.11,
+"d": 4.43,
+"unit": 56,
+"heard": "ciudades y sus aulas, y que se quedó allí.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u50_3.jpg"
+}
+},
+{
+"n": 200,
+"t": 1033.54,
+"d": 5.78,
+"unit": 57,
+"heard": "Y en aquellas ciudades se legislaba, se rezaba y se hablaba ya en español.",
+"spec": {
+"photo": "Lima plano ciudad siglo XVII",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 201,
+"t": 1039.32,
+"d": 5.78,
+"unit": 57,
+"heard": "Una lengua que hoy hablan cientos de millones de personas. No hace falta idealizarlo.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 500,
+"label": "Hispanohablantes hoy · millones de personas"
+}
+}
+},
+{
+"n": 202,
+"t": 1045.1,
+"d": 5.78,
+"unit": 57,
+"heard": "Hubo minas, hubo mitas, hubo castas. Pero la imagen de un territorio vacío",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u51_2.jpg"
+}
+},
+{
+"n": 203,
+"t": 1050.88,
+"d": 5.78,
+"unit": 57,
+"heard": "vacío que España solo exprimió tampoco resiste los hechos.",
+"spec": {
+"photo": "Potosí Cerro Rico mina siglo XVI",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 204,
+"t": 1056.67,
+"d": 5.23,
+"unit": 58,
+"heard": "Que hubiera universidades no borra las minas ni las castas. Pero demuestra que",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u52_0.jpg"
+}
+},
+{
+"n": 205,
+"t": 1061.9,
+"d": 5.23,
+"unit": 58,
+"heard": "que el imperio también construyó cosas que duraron más que él.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u52_1.mp4",
+"video_ia": "u52_1"
+}
+},
+{
+"n": 206,
+"t": 1067.13,
+"d": 5.92,
+"unit": 59,
+"heard": "Veredicto. Mentira. La imagen de un imperio que solo destruyó es una",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Veredicto",
+"left": {
+"name": "Un imperio que solo destruyó: MENTIRA",
+"lines": [],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "Uno que solo construyó: MENTIRA",
+"lines": [
+"Ni una cosa ni otra"
+],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 207,
+"t": 1073.05,
+"d": 5.92,
+"unit": 59,
+"heard": "una mentira. La de uno que solo construyó, también.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u53_1.jpg"
+}
+},
+{
+"n": 208,
+"t": 1078.98,
+"d": 5.03,
+"unit": 61,
+"heard": "Tenemos que parar aquí, porque queda la parte más difícil. El juicio",
+"spec": {
+"photo": "Ricardo García Cárcel historiador",
+"src": "commons,loc,europeana,smithsonian",
+"lt": null
+}
+},
+{
+"n": 209,
+"t": 1084.01,
+"d": 5.03,
+"unit": 61,
+"heard": "juicio a los que defienden la tesis de la leyenda negra. La historiografía",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u54_1.jpg"
+}
+},
+{
+"n": 210,
+"t": 1089.04,
+"d": 5.03,
+"unit": 61,
+"heard": "académica lleva décadas diciendo algo parecido. Ricardo García Cárcel,",
+"spec": {
+"photo": "El demonio del Sur La leyenda negra de Felipe II portada",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 211,
+"t": 1094.07,
+"d": 5.03,
+"unit": 61,
+"heard": "uno de los historiadores que más han estudiado el tema, advierte que hay que analizar la",
+"spec": {
+"card": {
+"type": "quote",
+"text": "Hay que analizar la leyenda negra con cautelas, para evitar el partidismo.",
+"attrib": "Ricardo García Cárcel (resumen)"
+}
+}
+},
+{
+"n": 212,
+"t": 1099.09,
+"d": 5.03,
+"unit": 61,
+"heard": "la leyenda negra con cautelas para evitar el partidismo.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u54_4.jpg"
+}
+},
+{
+"n": 213,
+"t": 1104.12,
+"d": 4.54,
+"unit": 62,
+"heard": "Este es el reproche que se hace a quien abusa de la etiqueta. Cuando todo lo",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u55_0.jpg"
+}
+},
+{
+"n": 214,
+"t": 1108.66,
+"d": 4.54,
+"unit": 62,
+"heard": "lo que se dice contra España es leyenda negra, ya no se puede criticar nada.",
+"spec": {
+"card": {
+"type": "versus",
+"title": "La etiqueta convertida en escudo",
+"left": {
+"name": "Todo es leyenda negra",
+"lines": [],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "Ya no se puede criticar nada",
+"lines": [
+"Contar solo la historia que conviene"
+],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 215,
+"t": 1113.2,
+"d": 4.54,
+"unit": 62,
+"heard": "La etiqueta se convierte en escudo. Y tiene razón.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u55_2.jpg"
+}
+},
+{
+"n": 216,
+"t": 1117.74,
+"d": 4.54,
+"unit": 62,
+"heard": "Una persona que dice «eso es leyenda negra» para no escuchar a Las Casas,",
+"spec": {
+"photo": "Bartolomé de las Casas Brevísima relación edición 1552",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 217,
+"t": 1122.28,
+"d": 4.54,
+"unit": 62,
+"heard": "a los holandeses o a los moriscos, acaba haciendo lo mismo que la propaganda.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u55_4.jpg"
+}
+},
+{
+"n": 218,
+"t": 1126.82,
+"d": 4.54,
+"unit": 62,
+"heard": "Contar solo la historia que le conviene.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u55_5.jpg"
+}
+},
+{
+"n": 219,
+"t": 1131.36,
+"d": 6.28,
+"unit": 63,
+"heard": "Hasta Juderías, el hombre que le dio nombre, dijo que se proponía examinar con calma su",
+"spec": {
+"photo": "La leyenda negra y la verdad histórica Juderías 1914 edición",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 220,
+"t": 1137.63,
+"d": 6.28,
+"unit": 63,
+"heard": "su origen y su verosimilitud. No pidió aplausos. Pidió examen.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u56_1.jpg"
+}
+},
+{
+"n": 221,
+"t": 1143.91,
+"d": 6.28,
+"unit": 63,
+"heard": "Y la tentación contraria es la historia oficial de cada bando, la que dice que fuimos héroes sin sombra.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u56_2.jpg"
+}
+},
+{
+"n": 222,
+"t": 1150.19,
+"d": 6.28,
+"unit": 63,
+"heard": "Esa también es propaganda, solo que mirando hacia dentro.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u56_3.jpg"
+}
+},
+{
+"n": 223,
+"t": 1156.46,
+"d": 3.41,
+"unit": 64,
+"heard": "Esa es la línea que vamos a seguir. La verdad no pertenece a ningún bando.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u57_0.mp4",
+"video_ia": "u57_0"
+}
+},
+{
+"n": 224,
+"t": 1159.87,
+"d": 3.41,
+"unit": 64,
+"heard": "Esa es la línea que vamos a seguir. La verdad no pertenece a ningún bando.",
+"spec": {
+"file": "jobs/leyenda_negra/video_ia/u57_0.mp4",
+"video_ia": "u57_0"
+}
+},
+{
+"n": 225,
+"t": 1163.28,
+"d": 5.04,
+"unit": 66,
+"heard": "Volvamos al grabado del principio. Esa imagen de mil quinientos noventa y ocho.",
+"spec": {
+"photo": "Theodor de Bry Americae grabado conquistadores",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 226,
+"t": 1168.33,
+"d": 5.04,
+"unit": 66,
+"heard": "ocho. Sabemos quién la hizo, cuándo, para quién y a partir de qué texto.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u58_1.jpg"
+}
+},
+{
+"n": 227,
+"t": 1173.37,
+"d": 5.04,
+"unit": 66,
+"heard": "Una parte de lo que enseña pasó. Una parte, no.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u58_2.jpg"
+}
+},
+{
+"n": 228,
+"t": 1178.41,
+"d": 5.04,
+"unit": 66,
+"heard": "Y la mezcla de las dos es lo que la hace peligrosa.",
+"spec": {
+"card": {
+"type": "versus",
+"title": "La mezcla es lo peligroso",
+"left": {
+"name": "Una parte pasó",
+"lines": [
+"una parte no"
+],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "Quién la hizo, cuándo, para quién y de qué texto",
+"lines": [],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 229,
+"t": 1183.46,
+"d": 4.78,
+"unit": 67,
+"heard": "Salazar Frías, el inquisidor, dudó de lo que todos daban por cierto,",
+"spec": {
+"photo": "Alonso de Salazar Frías inquisidor",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 230,
+"t": 1188.24,
+"d": 4.78,
+"unit": 67,
+"heard": "comprobó y cambió una política. Hagan lo mismo con cada",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u59_1.jpg"
+}
+},
+{
+"n": 231,
+"t": 1193.03,
+"d": 4.78,
+"unit": 67,
+"heard": "cada vídeo, con cada libro y con este también. Si llega algún día a un",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u59_2.jpg"
+}
+},
+{
+"n": 232,
+"t": 1197.81,
+"d": 4.78,
+"unit": 67,
+"heard": "un debate con alguien que le dice que España fue la peor, o la mejor, pregúntele de",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u59_3.jpg"
+}
+},
+{
+"n": 233,
+"t": 1202.59,
+"d": 4.78,
+"unit": 67,
+"heard": "de qué acusación habla. Y cuál es su veredicto.",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Pregúntele",
+"left": {
+"name": "«España fue la peor»",
+"lines": [],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "«España fue la mejor»",
+"lines": [
+"¿De qué acusación hablas? ¿Cuál es tu veredicto?"
+],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 234,
+"t": 1207.38,
+"d": 5.63,
+"unit": 68,
+"heard": "Porque la historia de un país no se defiende con un escudo ni se juzga con un martillo.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u60_0.jpg"
+}
+},
+{
+"n": 235,
+"t": 1213.01,
+"d": 5.63,
+"unit": 68,
+"heard": "Se juzga como acabamos de hacerlo. Con fechas, con cifras",
+"spec": {
+"card": {
+"type": "versus",
+"title": "Cinco acusaciones",
+"left": {
+"name": "Indios · Inquisición · Flandes",
+"lines": [],
+"color": [
+200,
+160,
+100
+]
+},
+"right": {
+"name": "Expulsiones · Atraso",
+"lines": [
+"Con fechas, cifras y los dos lados"
+],
+"color": [
+88,
+128,
+176
+]
+}
+}
+}
+},
+{
+"n": 236,
+"t": 1218.64,
+"d": 5.63,
+"unit": 68,
+"heard": "y con los dos lados. Si este juicio le ha parecido justo, suscríbase.",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u60_2.jpg"
+}
+},
+{
+"n": 237,
+"t": 1224.28,
+"d": 5.63,
+"unit": 68,
+"heard": "suscríbase. El próximo caso también lo va a incomodar.",
+"spec": {
+"photo": "Biblioteca Real Escorial interior",
+"src": "commons,loc,europeana,smithsonian"
+}
+},
+{
+"n": 238,
+"t": 1229.91,
+"d": 5.06,
+"unit": 69,
+"heard": "Y deje abajo su veredicto. ¿Cuál de las cinco acusaciones le ha sorprendido más?",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u61_0.jpg"
+}
+},
+{
+"n": 239,
+"t": 1234.97,
+"d": 5.06,
+"unit": 69,
+"heard": "Y deje abajo su veredicto. ¿Cuál de las cinco acusaciones le ha sorprendido más?",
+"spec": {
+"ai": "jobs/leyenda_negra/ai_free/u61_0.jpg"
+}
+}
+]

@@ -68,7 +68,7 @@ for u in V:
 job = {
  'id': 'leyenda_negra', 'title': 'La Leyenda Negra: la mentira más grande contra España… y lo que sí fue verdad', 'channel': 'DocuVox', 'stage': stage, 'perfil': 'mixto',
  'align': True, 'align_model': 'small', 'no_pad': True, 'reuse': {'max': 1}, 'auto_sfx': {}, 'sfx_max': 5,
- 'max_shot': 6.5, 'partir_largos': 'misma', 'min_shot': 1.6, 'anchor_lead': 0.1,
+ 'max_shot': 7.5, 'partir_largos': True, 'min_shot': 1.6, 'anchor_lead': 0.1,
  'bando': {'real': SEP, 'posible': AZ},
  'glossary': [dict(term='relajado', on='relajados', **{'def': 'condenado entregado al brazo secular para ser ejecutado'}),
               dict(term='encomienda', on='encomienda', **{'def': 'derecho a recibir trabajo o tributo de un grupo de indígenas'})],

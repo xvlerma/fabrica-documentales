@@ -12,8 +12,8 @@
  },
  "auto_sfx": {},
  "sfx_max": 5,
- "max_shot": 6.5,
- "partir_largos": "misma",
+ "max_shot": 7.5,
+ "partir_largos": true,
  "min_shot": 1.6,
  "anchor_lead": 0.1,
  "bando": {
@@ -95,7 +95,7 @@
  "seed": 43,
  "qpicks": {},
  "picks": {},
- "rev": 5,
+ "rev": 6,
  "units": [
   {
    "k": "B",

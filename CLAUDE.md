@@ -45,3 +45,5 @@ Todo por el Chrome externo (sobre §16 de v20: donde diga «navegador integrado�
 
 ## REVISIÓN TOTAL ANTES DE RENDERIZAR (código, 2-12-2026)
 `python3 fabrica/revision.py jobs/<id> out/edl.json` es la puerta única y revisa TODO: reparto de pantalla, repeticiones consecutivas (ventana de 3 planos), huecos o solapes en la línea de tiempo, planos <0,6 s o >14 s, archivos que no existen, recursos usados >3 veces, más de 1 tarjeta de título/marca. Si falla, NO se renderiza. Además, antes del render revisa a mano TODAS las hojas `cast_NN.jpg` (sin «SIN CANDIDATOS», sin imágenes duplicadas, sin clips seguidos).
+
+- **Shorts (nuevo flujo, 3-12-2026):** se recortan del documental ya renderizado con `python3 fabrica/shorts.py jobs/<id> --dir out` desde `jobs/<id>/shorts.json` (0 renders y 0 voces nuevas). Sigue `docs/SHORTS.md`: mini-historia autónoma, gancho en el primer fotograma, subtítulos en zona segura, cierre con pregunta, versión `_yt` y versión `_tt` (sin logo ni «YouTube»). «Vídeo relacionado» en Studio es obligatorio; el enlace no lo sustituye.

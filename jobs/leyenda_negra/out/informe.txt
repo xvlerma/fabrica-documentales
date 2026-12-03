@@ -16,20 +16,20 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    226 planos
 == casting: buscando candidatos
    plano 1 t=6s photo="Theodor de Bry Americae grabado conquistadores" -> 4 candidatos
-   plano 3 t=19s photo="De Bry Brevissima relatio Las Casas 1598 engraving" -> 0 candidatos
+   plano 3 t=19s ai="jobs/leyenda_negra/ai_free/u1_3.jpg" -> 1 candidatos
    plano 7 t=40s ai="jobs/leyenda_negra/ai_free/u2_2.jpg" -> 1 candidatos
    plano 9 t=48s ai="jobs/leyenda_negra/ai_free/u3_0.jpg" -> 1 candidatos
    plano 10 t=53s photo="Escudo de España siglo XVI Habsburgo" -> 3 candidatos
    plano 12 t=67s photo="Bartolomé de las Casas retrato" -> 8 candidatos
    plano 13 t=73s ai="jobs/leyenda_negra/ai_free/u5_1.jpg" -> 1 candidatos
-   plano 14 t=79s photo="Indias Nuevas Mundo siglo XVI mapa Ortelius" -> 0 candidatos
+   plano 14 t=79s ai="jobs/leyenda_negra/ai_free/u5_2.jpg" -> 1 candidatos
    plano 15 t=85s ai="jobs/leyenda_negra/ai_free/u5_3.jpg" -> 1 candidatos
    plano 16 t=91s photo="Brevísima relación de la destrucción de las Indias Sevilla 1552 portada" -> 1 candidatos
    plano 18 t=101s ai="jobs/leyenda_negra/ai_free/u6_2.jpg" -> 1 candidatos
    plano 19 t=107s photo="Sevilla siglo XVI vista grabado" -> 8 candidatos
    plano 20 t=112s ai="jobs/leyenda_negra/ai_free/u7_0.jpg" -> 1 candidatos
    plano 22 t=123s photo="Guillermo de Orange retrato" -> 8 candidatos
-   plano 23 t=128s photo="Apología Guillermo de Orange 1581 Apologie" -> 0 candidatos
+   plano 23 t=128s ai="jobs/leyenda_negra/ai_free/u7_3.jpg" -> 1 candidatos
    plano 25 t=139s ai="jobs/leyenda_negra/ai_free/u7_5.jpg" -> 1 candidatos
    plano 26 t=145s photo="Felipe II retrato Tiziano" -> 8 candidatos
    plano 27 t=151s photo="Guerra de los Ochenta Años grabado Países Bajos" -> 1 candidatos
@@ -37,153 +37,114 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 29 t=160s photo="Frankfurt am Main Merian 1646" -> 8 candidatos
    plano 30 t=165s ai="jobs/leyenda_negra/ai_free/u8_3.jpg" -> 1 candidatos
    plano 31 t=170s photo="Theodor de Bry retrato" -> 8 candidatos
-   plano 33 t=180s photo="Theodor de Bry Grands Voyages America grabado indios" -> 0 candidatos
+   plano 33 t=180s ai="jobs/leyenda_negra/ai_free/u9_1.jpg" -> 1 candidatos
    plano 34 t=185s ai="jobs/leyenda_negra/ai_free/u9_2.jpg" -> 1 candidatos
    plano 37 t=200s ai="jobs/leyenda_negra/ai_free/u10_0.jpg" -> 1 candidatos
    plano 38 t=205s photo="Felipe II El Escorial" -> 8 candidatos
    plano 40 t=215s photo="Emilia Pardo Bazán retrato" -> 6 candidatos
-   plano 41 t=220s photo="París 1899 conferencia Ateneo" -> 0 candidatos
-  aviso fuente: smithsonian Julián Juderías La leyenda negra 1914 HTTP Error 429: Too Many Requests
-   plano 42 t=225s photo="Julián Juderías La leyenda negra 1914" -> 0 candidatos
-  aviso fuente: smithsonian La leyenda negra y la verdad histórica Juderías portada HTTP Error 429: Too Many Requests
-   plano 44 t=234s photo="La leyenda negra y la verdad histórica Juderías portada" -> 0 candidatos
+   plano 41 t=220s ai="jobs/leyenda_negra/ai_free/u10_4.jpg" -> 1 candidatos
+   plano 42 t=225s ai="jobs/leyenda_negra/ai_free/u10_5.jpg" -> 1 candidatos
+   plano 44 t=234s ai="jobs/leyenda_negra/ai_free/u11_0.jpg" -> 1 candidatos
    plano 46 t=247s ai="jobs/leyenda_negra/ai_free/u11_2.jpg" -> 1 candidatos
    plano 47 t=253s ai="jobs/leyenda_negra/ai_free/u11_3.jpg" -> 1 candidatos
    plano 48 t=259s ai="jobs/leyenda_negra/ai_free/u12_0.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Conquista de América siglo XVI grabado HTTP Error 429: Too Many Requests
    plano 49 t=262s photo="Conquista de América siglo XVI grabado" -> 1 candidatos
-  aviso fuente: smithsonian Antillas La Española siglo XVI mapa HTTP Error 429: Too Many Requests
    plano 51 t=275s photo="Antillas La Española siglo XVI mapa" -> 1 candidatos
-  aviso fuente: smithsonian Códice Florentino viruela epidemia HTTP Error 429: Too Many Requests
-   plano 55 t=297s photo="Códice Florentino viruela epidemia" -> 0 candidatos
+   plano 55 t=297s ai="jobs/leyenda_negra/ai_free/u15_0.jpg" -> 1 candidatos
    plano 56 t=304s ai="jobs/leyenda_negra/ai_free/u15_1.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Códice Florentino viruela enfermos HTTP Error 429: Too Many Requests
-   plano 58 t=319s photo="Códice Florentino viruela enfermos" -> 0 candidatos
+   plano 58 t=319s ai="jobs/leyenda_negra/ai_free/u16_0.jpg" -> 1 candidatos
    plano 60 t=328s ai="jobs/leyenda_negra/ai_free/u16_2.jpg" -> 1 candidatos
    plano 61 t=333s photo="Carlos V emperador retrato Tiziano" -> 8 candidatos
    plano 62 t=337s ai="jobs/leyenda_negra/ai_free/u16_4.jpg" -> 1 candidatos
    plano 63 t=342s ai="jobs/leyenda_negra/ai_free/u17_0.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Revista de Indias CSIC estudio demografía indígena HTTP Error 429: Too Many Requests
-   plano 64 t=347s photo="Revista de Indias CSIC estudio demografía indígena" -> 0 candidatos
-  aviso fuente: smithsonian Las Casas Brevísima relación grabado violencia conquistadores HTTP Error 429: Too Many Requests
-   plano 66 t=357s photo="Las Casas Brevísima relación grabado violencia conquistadores" -> 0 candidatos
-  aviso fuente: smithsonian Encomienda trabajo indígena Nueva España códice HTTP Error 429: Too Many Requests
-   plano 67 t=362s photo="Encomienda trabajo indígena Nueva España códice" -> 0 candidatos
+   plano 64 t=347s ai="jobs/leyenda_negra/ai_free/u17_1.jpg" -> 1 candidatos
+   plano 66 t=357s ai="jobs/leyenda_negra/ai_free/u17_3.jpg" -> 1 candidatos
+   plano 67 t=362s ai="jobs/leyenda_negra/ai_free/u18_0.jpg" -> 1 candidatos
    plano 68 t=369s ai="jobs/leyenda_negra/ai_free/u18_1.jpg" -> 1 candidatos
    plano 69 t=377s ai="jobs/leyenda_negra/ai_free/u18_2.jpg" -> 1 candidatos
    plano 70 t=384s ai="jobs/leyenda_negra/ai_free/u19_0.jpg" -> 1 candidatos
    plano 71 t=389s ai="jobs/leyenda_negra/ai_free/u19_1.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Leyes de Burgos 1512 Fernando el Católico HTTP Error 429: Too Many Requests
-   plano 72 t=394s photo="Leyes de Burgos 1512 Fernando el Católico" -> 0 candidatos
+   plano 72 t=394s ai="jobs/leyenda_negra/ai_free/u19_2.jpg" -> 1 candidatos
    plano 75 t=409s ai="jobs/leyenda_negra/ai_free/u19_5.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Leyes Nuevas 1542 Carlos V HTTP Error 429: Too Many Requests
-   plano 76 t=414s photo="Leyes Nuevas 1542 Carlos V" -> 0 candidatos
+   plano 76 t=414s ai="jobs/leyenda_negra/ai_free/u20_0.jpg" -> 1 candidatos
    plano 77 t=419s ai="jobs/leyenda_negra/ai_free/u20_1.jpg" -> 1 candidatos
    plano 79 t=429s photo="Colegio de San Gregorio Valladolid" -> 8 candidatos
-  aviso fuente: smithsonian Juan Ginés de Sepúlveda retrato HTTP Error 429: Too Many Requests
    plano 81 t=440s photo="Juan Ginés de Sepúlveda retrato" -> 5 candidatos
-  aviso fuente: smithsonian Valladolid Controversia Las Casas Sepúlveda HTTP Error 429: Too Many Requests
-   plano 82 t=445s photo="Valladolid Controversia Las Casas Sepúlveda" -> 0 candidatos
+   plano 82 t=445s ai="jobs/leyenda_negra/ai_free/u21_1.jpg" -> 1 candidatos
    plano 83 t=450s ai="jobs/leyenda_negra/ai_free/u21_2.jpg" -> 1 candidatos
    plano 85 t=461s ai="jobs/leyenda_negra/ai_free/u21_4.jpg" -> 1 candidatos
    plano 87 t=471s ai="jobs/leyenda_negra/ai_free/u22_0.jpg" -> 1 candidatos
    plano 89 t=482s ai="jobs/leyenda_negra/ai_free/u23_0.jpg" -> 1 candidatos
    plano 91 t=494s ai="jobs/leyenda_negra/ai_free/u23_2.jpg" -> 1 candidatos
    plano 92 t=500s ai="jobs/leyenda_negra/ai_free/u24_0.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Auto de fe Plaza Mayor Madrid Francisco Rizi HTTP Error 429: Too Many Requests
    plano 94 t=514s photo="Auto de fe Plaza Mayor Madrid Francisco Rizi" -> 7 candidatos
-  aviso fuente: smithsonian Inquisición española instrumentos tormento grabado HTTP Error 429: Too Many Requests
-   plano 96 t=526s photo="Inquisición española instrumentos tormento grabado" -> 0 candidatos
-  aviso fuente: smithsonian Gustav Henningsen retrato HTTP Error 429: Too Many Requests
-   plano 97 t=532s photo="Gustav Henningsen retrato" -> 0 candidatos
+   plano 96 t=526s ai="jobs/leyenda_negra/ai_free/u25_2.jpg" -> 1 candidatos
+   plano 97 t=532s ai="jobs/leyenda_negra/ai_free/u25_3.jpg" -> 1 candidatos
    plano 101 t=556s ai="jobs/leyenda_negra/ai_free/u26_3.jpg" -> 1 candidatos
    plano 103 t=566s ai="jobs/leyenda_negra/ai_free/u27_1.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Archivo Histórico Nacional Inquisición procesos legajos HTTP Error 429: Too Many Requests
-   plano 104 t=571s photo="Archivo Histórico Nacional Inquisición procesos legajos" -> 0 candidatos
+   plano 104 t=571s ai="jobs/leyenda_negra/ai_free/u27_2.jpg" -> 1 candidatos
    plano 105 t=576s ai="jobs/leyenda_negra/ai_free/u27_3.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Alonso de Salazar Frías inquisidor HTTP Error 429: Too Many Requests
    plano 106 t=580s photo="Alonso de Salazar Frías inquisidor" -> 2 candidatos
    plano 108 t=592s ai="jobs/leyenda_negra/ai_free/u28_2.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Instrucciones Inquisición 1614 brujería HTTP Error 429: Too Many Requests
-   plano 110 t=604s photo="Instrucciones Inquisición 1614 brujería" -> 0 candidatos
+   plano 110 t=604s ai="jobs/leyenda_negra/ai_free/u28_4.jpg" -> 1 candidatos
    plano 111 t=610s ai="jobs/leyenda_negra/ai_free/u29_0.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Caza de brujas Alemania grabado Bamberg HTTP Error 429: Too Many Requests
-   plano 114 t=630s photo="Caza de brujas Alemania grabado Bamberg" -> 0 candidatos
-  aviso fuente: smithsonian Witch trials Scotland North Berwick woodcut HTTP Error 429: Too Many Requests
-   plano 116 t=640s photo="Witch trials Scotland North Berwick woodcut" -> 0 candidatos
+   plano 114 t=630s ai="jobs/leyenda_negra/ai_free/u30_1.jpg" -> 1 candidatos
+   plano 116 t=640s ai="jobs/leyenda_negra/ai_free/u30_3.jpg" -> 1 candidatos
    plano 119 t=657s ai="jobs/leyenda_negra/ai_free/u31_2.jpg" -> 1 candidatos
-  aviso fuente: smithsonian San Benito sambenito penitentes Inquisición HTTP Error 429: Too Many Requests
-   plano 120 t=662s photo="San Benito sambenito penitentes Inquisición" -> 0 candidatos
-  aviso fuente: smithsonian Judíos conversos Toledo siglo XV HTTP Error 429: Too Many Requests
-   plano 121 t=668s photo="Judíos conversos Toledo siglo XV" -> 0 candidatos
+   plano 120 t=662s ai="jobs/leyenda_negra/ai_free/u31_3.jpg" -> 1 candidatos
+   plano 121 t=668s ai="jobs/leyenda_negra/ai_free/u32_0.jpg" -> 1 candidatos
    plano 122 t=673s ai="jobs/leyenda_negra/ai_free/u32_1.jpg" -> 1 candidatos
    plano 123 t=678s ai="jobs/leyenda_negra/ai_free/u32_2.jpg" -> 1 candidatos
    plano 125 t=690s ai="jobs/leyenda_negra/ai_free/u33_1.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Flandes Países Bajos siglo XVI paisaje Brueghel HTTP Error 429: Too Many Requests
-   plano 127 t=703s photo="Flandes Países Bajos siglo XVI paisaje Brueghel" -> 0 candidatos
+   plano 127 t=703s ai="jobs/leyenda_negra/ai_free/u34_1.jpg" -> 1 candidatos
   aviso fuente: smithsonian Duque de Alba retrato Antonio Moro HTTP Error 429: Too Many Requests
    plano 128 t=708s photo="Duque de Alba retrato Antonio Moro" -> 2 candidatos
-  aviso fuente: smithsonian Council of Troubles Tribunal de la Sangre grabado Bruselas HTTP Error 429: Too Many Requests
-   plano 130 t=719s photo="Council of Troubles Tribunal de la Sangre grabado Bruselas" -> 0 candidatos
+   plano 130 t=719s ai="jobs/leyenda_negra/ai_free/u35_2.jpg" -> 1 candidatos
    plano 131 t=724s ai="jobs/leyenda_negra/ai_free/u35_3.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Ejecución Egmont Horn Bruselas 1568 Grand Place HTTP Error 429: Too Many Requests
-   plano 135 t=745s photo="Ejecución Egmont Horn Bruselas 1568 Grand Place" -> 0 candidatos
-  aviso fuente: smithsonian Lamoral Egmont retrato HTTP Error 429: Too Many Requests
-   plano 136 t=751s photo="Lamoral Egmont retrato" -> 0 candidatos
+   plano 135 t=745s ai="jobs/leyenda_negra/ai_free/u36_2.jpg" -> 1 candidatos
+   plano 136 t=751s ai="jobs/leyenda_negra/ai_free/u36_3.jpg" -> 1 candidatos
    plano 137 t=757s ai="jobs/leyenda_negra/ai_free/u37_0.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Guillermo de Orange Rebelión de los Países Bajos grabado HTTP Error 429: Too Many Requests
-   plano 139 t=769s photo="Guillermo de Orange Rebelión de los Países Bajos grabado" -> 0 candidatos
-  aviso fuente: smithsonian Felipe II bancarrota 1575 documento HTTP Error 429: Too Many Requests
-   plano 140 t=776s photo="Felipe II bancarrota 1575 documento" -> 0 candidatos
+   plano 139 t=769s ai="jobs/leyenda_negra/ai_free/u37_2.jpg" -> 1 candidatos
+   plano 140 t=776s ai="jobs/leyenda_negra/ai_free/u38_0.jpg" -> 1 candidatos
    plano 142 t=784s ai="jobs/leyenda_negra/ai_free/u38_2.jpg" -> 1 candidatos
   aviso fuente: smithsonian Furia española Amberes 1576 Hogenberg HTTP Error 429: Too Many Requests
    plano 143 t=789s photo="Furia española Amberes 1576 Hogenberg" -> 1 candidatos
-  aviso fuente: smithsonian Furia española Amberes grabado Frans Hogenberg HTTP Error 429: Too Many Requests
-   plano 147 t=809s photo="Furia española Amberes grabado Frans Hogenberg" -> 0 candidatos
+   plano 147 t=809s ai="jobs/leyenda_negra/ai_free/u39_1.jpg" -> 1 candidatos
    plano 148 t=816s ai="jobs/leyenda_negra/ai_free/u39_2.jpg" -> 1 candidatos
    plano 149 t=822s photo="Geoffrey Parker historian" -> 8 candidatos
-  aviso fuente: smithsonian Philip Wayne Powell Tree of Hate HTTP Error 429: Too Many Requests
-   plano 151 t=835s photo="Philip Wayne Powell Tree of Hate" -> 0 candidatos
+   plano 151 t=835s ai="jobs/leyenda_negra/ai_free/u40_2.jpg" -> 1 candidatos
    plano 152 t=841s ai="jobs/leyenda_negra/ai_free/u40_3.jpg" -> 1 candidatos
    plano 155 t=860s ai="jobs/leyenda_negra/ai_free/u42_0.jpg" -> 1 candidatos
    plano 156 t=865s ai="jobs/leyenda_negra/ai_free/u42_1.jpg" -> 1 candidatos
    plano 157 t=871s ai="jobs/leyenda_negra/ai_free/u42_2.jpg" -> 1 candidatos
    plano 158 t=876s photo="Alhambra Palacio de los Leones Granada" -> 8 candidatos
-  aviso fuente: smithsonian Edicto de la Alhambra 1492 Reyes Católicos HTTP Error 429: Too Many Requests
-   plano 159 t=882s photo="Edicto de la Alhambra 1492 Reyes Católicos" -> 0 candidatos
-  aviso fuente: smithsonian Expulsión de los judíos de España 1492 Sefarad HTTP Error 429: Too Many Requests
-   plano 164 t=909s photo="Expulsión de los judíos de España 1492 Sefarad" -> 0 candidatos
+   plano 159 t=882s ai="jobs/leyenda_negra/ai_free/u43_1.jpg" -> 1 candidatos
+   plano 164 t=909s ai="jobs/leyenda_negra/ai_free/u44_2.jpg" -> 1 candidatos
    plano 165 t=915s photo="Sinagoga del Tránsito Toledo" -> 8 candidatos
    plano 167 t=926s photo="Felipe III retrato" -> 8 candidatos
-  aviso fuente: smithsonian Expulsión de los moriscos Vicente Mostre puerto Denia HTTP Error 429: Too Many Requests
-   plano 168 t=932s photo="Expulsión de los moriscos Vicente Mostre puerto Denia" -> 0 candidatos
+   plano 168 t=932s ai="jobs/leyenda_negra/ai_free/u45_1.jpg" -> 1 candidatos
   aviso fuente: smithsonian Expulsión de los judíos Inglaterra 1290 Eduardo I HTTP Error 429: Too Many Requests
    plano 171 t=950s photo="Expulsión de los judíos Inglaterra 1290 Eduardo I" -> 6 candidatos
-  aviso fuente: smithsonian Expulsión de los judíos Francia 1306 Felipe IV HTTP Error 429: Too Many Requests
-   plano 172 t=955s photo="Expulsión de los judíos Francia 1306 Felipe IV" -> 0 candidatos
+   plano 172 t=955s ai="jobs/leyenda_negra/ai_free/u46_1.jpg" -> 1 candidatos
    plano 175 t=971s ai="jobs/leyenda_negra/ai_free/u46_4.jpg" -> 1 candidatos
    plano 177 t=985s ai="jobs/leyenda_negra/ai_free/u48_0.jpg" -> 1 candidatos
    plano 178 t=990s ai="jobs/leyenda_negra/ai_free/u48_1.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Universidad Santo Tomás de Aquino Santo Domingo 1538 HTTP Error 429: Too Many Requests
-   plano 179 t=994s photo="Universidad Santo Tomás de Aquino Santo Domingo 1538" -> 0 candidatos
+   plano 179 t=994s ai="jobs/leyenda_negra/ai_free/u49_0.jpg" -> 1 candidatos
   aviso fuente: smithsonian Universidad Nacional Mayor de San Marcos Lima 1551 Carlos V HTTP Error 429: Too Many Requests
    plano 182 t=1010s photo="Universidad Nacional Mayor de San Marcos Lima 1551 Carlos V" -> 1 candidatos
-  aviso fuente: smithsonian Harvard College 1636 grabado HTTP Error 429: Too Many Requests
-   plano 183 t=1016s photo="Harvard College 1636 grabado" -> 0 candidatos
+   plano 183 t=1016s ai="jobs/leyenda_negra/ai_free/u50_0.jpg" -> 1 candidatos
    plano 185 t=1025s photo="Ciudad de México siglo XVII plaza mayor" -> 8 candidatos
    plano 186 t=1029s ai="jobs/leyenda_negra/ai_free/u50_3.jpg" -> 1 candidatos
   aviso fuente: smithsonian Lima plano ciudad siglo XVII HTTP Error 429: Too Many Requests
    plano 187 t=1034s photo="Lima plano ciudad siglo XVII" -> 2 candidatos
    plano 189 t=1045s ai="jobs/leyenda_negra/ai_free/u51_2.jpg" -> 1 candidatos
-  aviso fuente: smithsonian Potosí Cerro Rico mina siglo XVI HTTP Error 429: Too Many Requests
-   plano 190 t=1051s photo="Potosí Cerro Rico mina siglo XVI" -> 0 candidatos
+   plano 190 t=1051s ai="jobs/leyenda_negra/ai_free/u51_3.jpg" -> 1 candidatos
    plano 191 t=1057s ai="jobs/leyenda_negra/ai_free/u52_0.jpg" -> 1 candidatos
    plano 194 t=1073s ai="jobs/leyenda_negra/ai_free/u53_1.jpg" -> 1 candidatos
   aviso fuente: smithsonian Ricardo García Cárcel historiador HTTP Error 429: Too Many Requests
    plano 195 t=1079s photo="Ricardo García Cárcel historiador" -> 1 candidatos
    plano 196 t=1084s ai="jobs/leyenda_negra/ai_free/u54_1.jpg" -> 1 candidatos
-  aviso fuente: smithsonian El demonio del Sur La leyenda negra de Felipe II portada HTTP Error 429: Too Many Requests
-   plano 197 t=1089s photo="El demonio del Sur La leyenda negra de Felipe II portada" -> 0 candidatos
+   plano 197 t=1089s ai="jobs/leyenda_negra/ai_free/u54_2.jpg" -> 1 candidatos
    plano 199 t=1099s ai="jobs/leyenda_negra/ai_free/u54_4.jpg" -> 1 candidatos
    plano 200 t=1104s ai="jobs/leyenda_negra/ai_free/u55_0.jpg" -> 1 candidatos
    plano 202 t=1113s ai="jobs/leyenda_negra/ai_free/u55_2.jpg" -> 1 candidatos
@@ -191,8 +152,7 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 203 t=1118s photo="Bartolomé de las Casas Brevísima relación edición 1552" -> 2 candidatos
    plano 204 t=1122s ai="jobs/leyenda_negra/ai_free/u55_4.jpg" -> 1 candidatos
    plano 205 t=1127s ai="jobs/leyenda_negra/ai_free/u55_5.jpg" -> 1 candidatos
-  aviso fuente: smithsonian La leyenda negra y la verdad histórica Juderías 1914 edición HTTP Error 429: Too Many Requests
-   plano 206 t=1131s photo="La leyenda negra y la verdad histórica Juderías 1914 edición" -> 0 candidatos
+   plano 206 t=1131s ai="jobs/leyenda_negra/ai_free/u56_0.jpg" -> 1 candidatos
    plano 207 t=1138s ai="jobs/leyenda_negra/ai_free/u56_1.jpg" -> 1 candidatos
    plano 208 t=1144s ai="jobs/leyenda_negra/ai_free/u56_2.jpg" -> 1 candidatos
    plano 209 t=1150s ai="jobs/leyenda_negra/ai_free/u56_3.jpg" -> 1 candidatos

@@ -95,7 +95,7 @@
  "seed": 43,
  "qpicks": {},
  "picks": {},
- "rev": 8,
+ "rev": 9,
  "units": [
   {
    "k": "B",
@@ -220,7 +220,8 @@
      "ai": "jobs/leyenda_negra/ai_free/u5_1.jpg"
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u5_2.jpg"
+     "photo": "Ortelius world map 1570",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/leyenda_negra/ai_free/u5_3.jpg"
@@ -393,7 +394,8 @@
      ]
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u7_3.jpg"
+     "photo": "William the Silent portrait",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -570,7 +572,8 @@
      "ai": "jobs/leyenda_negra/ai_free/u10_4.jpg"
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u10_5.jpg"
+     "photo": "Julián Juderías",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -722,7 +725,8 @@
    "voice": "NEW",
    "shots": [
     {
-     "ai": "jobs/leyenda_negra/ai_free/u15_0.jpg"
+     "photo": "Aztec smallpox Florentine Codex",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/leyenda_negra/ai_free/u15_1.jpg"
@@ -912,7 +916,8 @@
    "voice": "NAR",
    "shots": [
     {
-     "ai": "jobs/leyenda_negra/ai_free/u20_0.jpg"
+     "photo": "Charles V Titian portrait",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/leyenda_negra/ai_free/u20_1.jpg"
@@ -964,7 +969,8 @@
      ]
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u21_1.jpg"
+     "photo": "Valladolid Colegio de San Gregorio",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/leyenda_negra/ai_free/u21_2.jpg"
@@ -1090,7 +1096,8 @@
      "video_ia": "u25_1"
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u25_2.jpg"
+     "photo": "Spanish Inquisition",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/leyenda_negra/ai_free/u25_3.jpg"
@@ -1180,7 +1187,8 @@
      "ai": "jobs/leyenda_negra/ai_free/u27_1.jpg"
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u27_2.jpg"
+     "photo": "Archivo Histórico Nacional Madrid",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/leyenda_negra/ai_free/u27_3.jpg"
@@ -1304,14 +1312,16 @@
      }
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u30_1.jpg"
+     "photo": "Bamberg witch trial",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "file": "jobs/leyenda_negra/video_ia/u30_2.mp4",
      "video_ia": "u30_2"
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u30_3.jpg"
+     "photo": "Witch trials North Berwick",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/UZSjfeLNsdMWDNFWyAAl/U9vB6B7XTCnkBr2mz117/content.mp3?Expires=1796288400&KeyName=assets-cdn-key-1&Signature=BcEuFOLEtXWgT1OL0FQIpTAd55M=",
@@ -1337,7 +1347,8 @@
      "ai": "jobs/leyenda_negra/ai_free/u31_2.jpg"
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u31_3.jpg"
+     "photo": "Sambenito Inquisition",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/Oqb4CVJIM2VzLn8IkgBx/AdrFYodboEQNb7ERYeHi/content.mp3?Expires=1796288400&KeyName=assets-cdn-key-1&Signature=ofAZX2qXhAT-xHG78C6HiLXWLxQ=",
@@ -1349,7 +1360,8 @@
    "voice": "NEW",
    "shots": [
     {
-     "ai": "jobs/leyenda_negra/ai_free/u32_0.jpg"
+     "photo": "Toledo Jewish quarter",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/leyenda_negra/ai_free/u32_1.jpg"
@@ -1409,7 +1421,8 @@
      "video_ia": "u34_0"
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u34_1.jpg"
+     "photo": "Bruegel Hunters in the Snow",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/2WNB6ubMeLo5g3TYbZtG/jgGYg9GONgUiSu7YN5hG/content.mp3?Expires=1796288400&KeyName=assets-cdn-key-1&Signature=Ryeb17gZq3JzmeJYPl9vQS06lPw=",
@@ -1458,7 +1471,8 @@
      }
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u35_2.jpg"
+     "photo": "Council of Troubles Alba",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/leyenda_negra/ai_free/u35_3.jpg"
@@ -1503,10 +1517,12 @@
      }
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u36_2.jpg"
+     "photo": "Execution of Egmond and Horn",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u36_3.jpg"
+     "photo": "Count of Egmont portrait",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/o9PHtbmkmvtyQrbpFSeY/xY0vhEAwoGYGJD76gXl0/content.mp3?Expires=1796288400&KeyName=assets-cdn-key-1&Signature=s6LrbdNedYhNU4vtnMuaBHTGjV4=",
@@ -1525,7 +1541,8 @@
      "video_ia": "u37_1"
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u37_2.jpg"
+     "photo": "William the Silent portrait",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/kplmeAX7oOjn37smmpLq/iu6JbGlMvZk6mK4VfhBm/content.mp3?Expires=1796288400&KeyName=assets-cdn-key-1&Signature=bt2MULnjfpMW1nIW1Xq0exIMnEU=",
@@ -1537,7 +1554,8 @@
    "voice": "NAR",
    "shots": [
     {
-     "ai": "jobs/leyenda_negra/ai_free/u38_0.jpg"
+     "photo": "Philip II Titian portrait",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -1593,7 +1611,8 @@
      }
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u39_1.jpg"
+     "photo": "Spanish Fury Antwerp 1576",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/leyenda_negra/ai_free/u39_2.jpg"
@@ -1696,7 +1715,8 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u43_1.jpg"
+     "photo": "Alhambra decree 1492",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -1779,7 +1799,8 @@
      }
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u44_2.jpg"
+     "photo": "Expulsion of the Jews from Spain",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "photo": "Sinagoga del Tránsito Toledo",
@@ -1808,7 +1829,8 @@
      ]
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u45_1.jpg"
+     "photo": "Expulsion of the Moriscos port",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -1877,7 +1899,8 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u46_1.jpg"
+     "photo": "Expulsion Jews France 1306",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -1970,7 +1993,8 @@
    "voice": "NEW",
    "shots": [
     {
-     "ai": "jobs/leyenda_negra/ai_free/u49_0.jpg"
+     "photo": "Santo Domingo Zona Colonial",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -2035,7 +2059,8 @@
    "voice": "NAR",
    "shots": [
     {
-     "ai": "jobs/leyenda_negra/ai_free/u50_0.jpg"
+     "photo": "Harvard Yard",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -2075,7 +2100,8 @@
      "ai": "jobs/leyenda_negra/ai_free/u51_2.jpg"
     },
     {
-     "ai": "jobs/leyenda_negra/ai_free/u51_3.jpg"
+     "photo": "Cerro Rico Potosí",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "https://elevenlabsusercontent.com/database/workspace/7b4fe3a6bf44426a98da0b2e9ea701e0/content_generation/HMBGDQByat8cBXjPQqsc/FnpprbEIi7T5SIxTfa80/content.mp3?Expires=1796288400&KeyName=assets-cdn-key-1&Signature=zF2OiWuNsYF0ntL_fleWGSfsWJo=",

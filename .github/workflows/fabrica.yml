@@ -115,7 +115,7 @@ jobs:
           J=${{ needs.setup.outputs.id }}; O=jobs/$J/out; mkdir -p $O
           git config --global user.name fabrica; git config --global user.email fabrica@users.noreply.github.com
           mkdir /tmp/r && cd /tmp/r && git init -q && git checkout -q -b out-$J
-          cp $GITHUB_WORKSPACE/$O/* . 2>/dev/null || true; cp /tmp/run.log . 2>/dev/null || true
+          cp -a $GITHUB_WORKSPACE/$O/. . 2>/dev/null || true; cp /tmp/run.log . 2>/dev/null || true
           if [ -f $J.mp4 ]; then split -b 90M -d $J.mp4 $J.mp4.part; rm $J.mp4; fi
           git add -A; git commit -qm "salida $J"
           git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} out-$J

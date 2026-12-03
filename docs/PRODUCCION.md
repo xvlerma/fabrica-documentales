@@ -144,3 +144,9 @@ Puerta de guion y de revisión cruzada (rol «guion y retención»): comprobar q
 
 ### Checklist de publicación y revisión total (2-12-2026)
 Ver `CLAUDE.md`: checklist de publicación (YouTube, YouTube Podcast, Shorts con «Vídeo relacionado» y comentario fijado, TikTok, iVoox, Spotify desde Spotify for Creators) y revisión total previa al render en `revision.py`.
+
+### Puerta 9 · Shorts (3-12-2026)
+Tras el render y la revisión de sincronía: `python3 fabrica/shorts.py jobs/<id> --dir out` desde `jobs/<id>/shorts.json` (5 Shorts recortados del documental ya renderizado; 0 renders, 0 voces nuevas). Reglas en `docs/SHORTS.md`. Cada Short sale en `_yt` (YouTube) y `_tt` (TikTok, sin «YouTube»), AMBOS con logo DocuVox arriba. Para TikTok se genera además `_tt_720.mp4` (≤3,8 MB) que se sube con `file_upload`. Criterio: mini-historia autónoma, gancho en el primer fotograma, subtítulos en zona segura, cierre con pregunta y CTA. Revisa `out/shorts/fichas.md` y mira cada Short antes de publicar.
+
+### Lecciones de publicación de leyenda_negra (3-12-2026): `docs/LECCIONES_PUBLICACION.md`
+Léelo antes de publicar: recetas probadas (TikTok, iVoox, Spotify, YouTube) y errores a no repetir.

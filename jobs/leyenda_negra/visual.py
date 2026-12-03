@@ -243,3 +243,13 @@ VIS = {
       ('p', 'Biblioteca Real Escorial interior', None)],
  61: [('a', 'a long table with five identical sealed envelopes under a lamp, one slightly open, warm light')],
 }
+
+
+# --- ajuste 3-12-2026: más archivo real (perfil mixto exige ≥30 %) con consultas cortas comprobadas en Commons ---
+for _n, _j, _q in [(8, 3, 'Theodor de Bry engraving America'), (21, 4, 'Charles V portrait'), (27, 3, 'Spanish Inquisition'),
+                   (28, 2, 'Zugarramurdi'), (28, 4, 'Inquisition auto da fe'), (31, 2, 'Auto de fe Rizi Plaza Mayor'),
+                   (50, 3, 'University of San Marcos Lima'), (56, 0, 'Julián Juderías'), (60, 0, 'Coat of arms of Spain Habsburg'),
+                   (8, 1, 'William the Silent portrait'), (33, 1, 'Palace of the Inquisition Cartagena'),
+                   (9, 2, 'Theodor de Bry engraving America'), (52, 0, 'University of San Marcos Lima')]:
+    assert VIS[_n][_j][0] == 'a', (_n, _j)
+    VIS[_n][_j] = ('p', _q, None)

@@ -115,6 +115,14 @@ def build_audio(job, U):
             if not os.path.exists(cp): sh(['ffmpeg', '-loglevel', 'error', '-y', '-ss', f'{a_:.3f}', '-t', f'{d_:.3f}', '-i', src, '-ar', str(SR), cp])
             src = cp
         return gain_to(stretch_pauses(trimv(load(tempo(src, u.get('tempo', job.get('tempo', 0.96)))))), VOICE - (0 if u['k'] in ('N', 'T') else 1)), True
+    _bad = []
+    for _i, _u in enumerate(U):
+        if _u.get('url', '').startswith('http'):
+            try: fetch(_u['url'], '.mp3')
+            except Exception as _e: _bad.append((_i, _u.get('text', '')[:40], str(_e)))
+    if _bad:
+        for _b in _bad: log('  VOZ CON ERROR:', _b)
+        raise SystemExit(f'{len(_bad)} voces no se descargan: revisar firmas')
     t = 0.0; bed = None; bedstart = 0; used = {}; words = 0; vsec = 0
     for i, u in enumerate(U):
         k = u['k']

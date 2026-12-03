@@ -55,7 +55,7 @@ NA. [H] Entonces Cortés marcha hacia Cempoala, una ciudad de los totonacas, a p
 NB. [H] Los españoles lo llaman el cacique gordo. Es un señor corpulento y nervioso, que recibe a Cortés lloriqueando. Le cuenta cómo los mexicas se llevan cada año a sus jóvenes y a sus hijas.
 CAC. [DR] Señor, los mexicas son crueles. Nos quitan el maíz, nos quitan las mantas, nos quitan a nuestros hijos. ¿Qué podemos hacer?
 COR. [DR] Yo vengo a deshacer agravios y a defender a los que sufren. Estaré a vuestro lado.
-NA. [H] Pocos días después, cinco recaudadores de Moctezuma llegan a Cempoala a cobrar el tributo. Los totonacas se quedan paralizados. El cacique gordo está al borde del desmayo.
+NA. [H] Pocos días después, en Quiahuiztlan, cinco recaudadores de Moctezuma llegan a cobrar el tributo ante los caciques totonacas. Los totonacas se quedan paralizados. El cacique gordo está al borde del desmayo.
 NB. [H] Cortés les propone algo inaudito. Que los detengan.
 COR. [DR] Atadlos. Que sepan que ya no pagáis tributo a nadie.
 NA. [H] Es una provocación abierta. Una declaración de guerra. Y en medio de la noche, Cortés hace algo todavía más hábil.

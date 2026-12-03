@@ -2,7 +2,7 @@
 
 NA. [H] Tenochtitlan está construida sobre un lago. No se puede conquistar con caballos ni con infantería. Solo hay una manera de tomarla. Desde el agua.
 NB. [H] Cortés encarga a un maestro carpintero, Martín López, construir trece bergantines. Barcos pequeños, de vela y remo, con cañones.
-NA. [H] Se cortan en Tlaxcala, a unos cien kilómetros del lago. Y se desmontan pieza por pieza.
+NA. [H] Se cortan en Tlaxcala, a unas catorce leguas del lago, unos setenta kilómetros. Y se desmontan pieza por pieza.
 NB. [H] Los tlaxcaltecas, que tienen sus propias cuentas pendientes con los mexicas, cargan la madera, los mástiles, las velas, los clavos. Miles de cargadores, en una columna de varios kilómetros.
 NA. [I] Una escena que parece sacada de una película. Una procesión de miles de indios cruzando las montañas, llevando a hombros los barcos que van a hundir un imperio.
 NA. [H] Mientras tanto, Cortés recorre el valle ganando aliados. Algunos por la fuerza. Otros por convencimiento. Texcoco, la segunda ciudad de la Triple Alianza, cambia de bando.

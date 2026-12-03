@@ -99,7 +99,7 @@ NA. [H] Entonces Cortés marcha hacia Cempoala, una ciudad de los totonacas, a p
 NB. [H] Los españoles lo llaman el cacique gordo. Es un señor corpulento y nervioso, que recibe a Cortés lloriqueando. Le cuenta cómo los mexicas se llevan cada año a sus jóvenes y a sus hijas.
 CAC. [DR] Señor, los mexicas son crueles. Nos quitan el maíz, nos quitan las mantas, nos quitan a nuestros hijos. ¿Qué podemos hacer?
 COR. [DR] Yo vengo a deshacer agravios y a defender a los que sufren. Estaré a vuestro lado.
-NA. [H] Pocos días después, cinco recaudadores de Moctezuma llegan a Cempoala a cobrar el tributo. Los totonacas se quedan paralizados. El cacique gordo está al borde del desmayo.
+NA. [H] Pocos días después, en Quiahuiztlan, cinco recaudadores de Moctezuma llegan a cobrar el tributo ante los caciques totonacas. Los totonacas se quedan paralizados. El cacique gordo está al borde del desmayo.
 NB. [H] Cortés les propone algo inaudito. Que los detengan.
 COR. [DR] Atadlos. Que sepan que ya no pagáis tributo a nadie.
 NA. [H] Es una provocación abierta. Una declaración de guerra. Y en medio de la noche, Cortés hace algo todavía más hábil.
@@ -187,7 +187,7 @@ NA. [H] Les alojan en el palacio de Axayácatl, el padre de Moctezuma. Les dan c
 NB. [H] Cortés y Moctezuma se visitan casi a diario. Hablan de religión, de reyes, de dioses. Se regalan collares.
 NA. [H] Un día, Cortés pide subir al Templo Mayor. Y lo que ve le deja sin palabras.
 NB. [H] En lo alto, dos santuarios. Huitzilopochtli, dios de la guerra. Tláloc, dios de la lluvia. Altares manchados. Sacerdotes con los cabellos apelmazados de sangre. Y al pie, una plataforma con cráneos ensartados en palos.
-NA. [A] Andrés de Tapia, soldado de Cortés, aseguró haber contado más de cien mil. Los historiadores discuten esa cifra. Las excavaciones modernas del Huei Tzompantli han encontrado cientos de cráneos reales.
+NA. [A] Andrés de Tapia, soldado de Cortés, aseguró haber contado ciento treinta y seis mil cráneos. Los historiadores consideran la cifra exagerada. Pero las excavaciones modernas del Huei Tzompantli han hallado más de seiscientos cincuenta, y una torre circular que encaja con su descripción.
 NB. [D] Bernal Díaz cuenta que sintieron un olor insoportable, y que los españoles se santiguaron más de una vez.
 COR. [DR] Señor, nuestro Dios es el único verdadero. Os pido que dejéis estos ídolos. Dejadnos poner una cruz en vuestro templo.
 MOC. [DR] No podemos abandonar a nuestros dioses. Ellos nos han dado todo.
@@ -204,7 +204,7 @@ NB. [H] En abril de mil quinientos veinte, aparece en la costa una nueva flota. 
 NA. [I] Ahora Cortés está entre dos fuegos. Delante, un imperio que lo odia. Detrás, sus propios compatriotas, que vienen a arrestarlo.
 NA. [H] Y toma una decisión increíble. Deja ochenta hombres en Tenochtitlan, al mando de Pedro de Alvarado. Y marcha con unos doscientos sesenta contra novecientos.
 COR. [DR] Alvarado, os dejo al mando. Que nadie toque a Moctezuma. Y por Dios, no hagáis tonterías.
-NA. [H] En la noche del veintiocho de mayo, bajo la lluvia, Cortés ataca el campamento de Narváez en Cempoala.
+NA. [H] En la noche del veintisiete de mayo, bajo la lluvia, Cortés ataca el campamento de Narváez en Cempoala.
 NB. [H] Ataca de noche, con rapidez, con la ayuda de las luciérnagas, que los soldados de Narváez confunden con mechas de arcabuz. En una hora, todo ha terminado. Narváez pierde un ojo.
 NA. [H] Y en lugar de matar a sus prisioneros, Cortés les ofrece algo mejor. Oro, tierras, una parte del botín. Y casi todos los hombres de Narváez se pasan a su bando.
 NA. [I] Un hombre que fue a Veracruz con quinientos soldados vuelve ahora con mil trescientos. Casi sin gastar una gota de sangre.
@@ -231,7 +231,7 @@ NB. [H] Los españoles caen al agua. Muchos se ahogan por el peso del oro que ll
 SOL. [DR] ¡Ayuda! ¡Que no me deje nadie! ¡Que me hundo!
 NA. [H] Alvarado, en la retaguardia, queda atrapado en un canal. Según la tradición, apoya su lanza en el fondo y salta al otro lado, el famoso salto de Alvarado.
 NB. [A] La leyenda no está probada. Pero lo que no admite discusión es la mortandad. Murieron centenares de españoles, y miles de aliados tlaxcaltecas. Casi todos los caballos. Casi todo el oro.
-NA. [H] Al amanecer, Cortés llega a Popotla, en la orilla. Se sienta bajo un ahuehuete. Y cuentan los cronistas que, al contar a los supervivientes, llora.
+NA. [H] Al amanecer, Cortés llega a Popotla, en la orilla. Según la tradición, se sienta bajo un ahuehuete y llora al contar a los supervivientes. El árbol es leyenda; el dolor, no.
 NB. [I] Ha perdido casi todo. Ha perdido la ciudad. Ha perdido amigos. Y lo único que le queda es la voluntad.
 NA. [H] Pero lo peor aún no ha pasado. Los supervivientes, heridos, sin comida, deben cruzar un valle lleno de enemigos para llegar a Tlaxcala.
 NB. [H] Durante una semana, caminan acosados por todas partes. Duermen en los campos. Comen maíz crudo y hierbas. Y el siete de julio, en el valle de Otumba, los esperan.
@@ -259,7 +259,7 @@ NA. [I] Ese es el plan. Esa es la idea que cambiará la guerra.
 
 NA. [H] Tenochtitlan está construida sobre un lago. No se puede conquistar con caballos ni con infantería. Solo hay una manera de tomarla. Desde el agua.
 NB. [H] Cortés encarga a un maestro carpintero, Martín López, construir trece bergantines. Barcos pequeños, de vela y remo, con cañones.
-NA. [H] Se cortan en Tlaxcala, a unos cien kilómetros del lago. Y se desmontan pieza por pieza.
+NA. [H] Se cortan en Tlaxcala, a unas catorce leguas del lago, unos setenta kilómetros. Y se desmontan pieza por pieza.
 NB. [H] Los tlaxcaltecas, que tienen sus propias cuentas pendientes con los mexicas, cargan la madera, los mástiles, las velas, los clavos. Miles de cargadores, en una columna de varios kilómetros.
 NA. [I] Una escena que parece sacada de una película. Una procesión de miles de indios cruzando las montañas, llevando a hombros los barcos que van a hundir un imperio.
 NA. [H] Mientras tanto, Cortés recorre el valle ganando aliados. Algunos por la fuerza. Otros por convencimiento. Texcoco, la segunda ciudad de la Triple Alianza, cambia de bando.
@@ -320,4 +320,3 @@ NB. [I] Había perdido casi todo. Y trece meses después, esa ciudad era suya.
 NA. [I] No fue solo con acero. Fue con una lengua, la de Malintzin. Con un náufrago, Aguilar. Con un pueblo, Tlaxcala. Con trece barcos llevados a hombros por una montaña. Y con una voluntad que se negó a rendirse.
 NB. [I] Esa es la hazaña. Esa es la historia de Hernán Cortés. Y el origen de un país que hoy hablan cientos de millones de personas.
 NA. [I] Si has llegado hasta aquí, cuéntanos en los comentarios qué escena te ha impresionado más. Y si quieres seguir viajando por la historia sin filtros, suscríbete a DocuVox.
-

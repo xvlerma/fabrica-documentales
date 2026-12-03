@@ -15,7 +15,7 @@ NA. [H] Les alojan en el palacio de Axayácatl, el padre de Moctezuma. Les dan c
 NB. [H] Cortés y Moctezuma se visitan casi a diario. Hablan de religión, de reyes, de dioses. Se regalan collares.
 NA. [H] Un día, Cortés pide subir al Templo Mayor. Y lo que ve le deja sin palabras.
 NB. [H] En lo alto, dos santuarios. Huitzilopochtli, dios de la guerra. Tláloc, dios de la lluvia. Altares manchados. Sacerdotes con los cabellos apelmazados de sangre. Y al pie, una plataforma con cráneos ensartados en palos.
-NA. [A] Andrés de Tapia, soldado de Cortés, aseguró haber contado más de cien mil. Los historiadores discuten esa cifra. Las excavaciones modernas del Huei Tzompantli han encontrado cientos de cráneos reales.
+NA. [A] Andrés de Tapia, soldado de Cortés, aseguró haber contado ciento treinta y seis mil cráneos. Los historiadores consideran la cifra exagerada. Pero las excavaciones modernas del Huei Tzompantli han hallado más de seiscientos cincuenta, y una torre circular que encaja con su descripción.
 NB. [D] Bernal Díaz cuenta que sintieron un olor insoportable, y que los españoles se santiguaron más de una vez.
 COR. [DR] Señor, nuestro Dios es el único verdadero. Os pido que dejéis estos ídolos. Dejadnos poner una cruz en vuestro templo.
 MOC. [DR] No podemos abandonar a nuestros dioses. Ellos nos han dado todo.
@@ -32,7 +32,7 @@ NB. [H] En abril de mil quinientos veinte, aparece en la costa una nueva flota. 
 NA. [I] Ahora Cortés está entre dos fuegos. Delante, un imperio que lo odia. Detrás, sus propios compatriotas, que vienen a arrestarlo.
 NA. [H] Y toma una decisión increíble. Deja ochenta hombres en Tenochtitlan, al mando de Pedro de Alvarado. Y marcha con unos doscientos sesenta contra novecientos.
 COR. [DR] Alvarado, os dejo al mando. Que nadie toque a Moctezuma. Y por Dios, no hagáis tonterías.
-NA. [H] En la noche del veintiocho de mayo, bajo la lluvia, Cortés ataca el campamento de Narváez en Cempoala.
+NA. [H] En la noche del veintisiete de mayo, bajo la lluvia, Cortés ataca el campamento de Narváez en Cempoala.
 NB. [H] Ataca de noche, con rapidez, con la ayuda de las luciérnagas, que los soldados de Narváez confunden con mechas de arcabuz. En una hora, todo ha terminado. Narváez pierde un ojo.
 NA. [H] Y en lugar de matar a sus prisioneros, Cortés les ofrece algo mejor. Oro, tierras, una parte del botín. Y casi todos los hombres de Narváez se pasan a su bando.
 NA. [I] Un hombre que fue a Veracruz con quinientos soldados vuelve ahora con mil trescientos. Casi sin gastar una gota de sangre.

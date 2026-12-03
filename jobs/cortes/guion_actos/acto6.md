@@ -13,7 +13,7 @@ NB. [H] Los españoles caen al agua. Muchos se ahogan por el peso del oro que ll
 SOL. [DR] ¡Ayuda! ¡Que no me deje nadie! ¡Que me hundo!
 NA. [H] Alvarado, en la retaguardia, queda atrapado en un canal. Según la tradición, apoya su lanza en el fondo y salta al otro lado, el famoso salto de Alvarado.
 NB. [A] La leyenda no está probada. Pero lo que no admite discusión es la mortandad. Murieron centenares de españoles, y miles de aliados tlaxcaltecas. Casi todos los caballos. Casi todo el oro.
-NA. [H] Al amanecer, Cortés llega a Popotla, en la orilla. Se sienta bajo un ahuehuete. Y cuentan los cronistas que, al contar a los supervivientes, llora.
+NA. [H] Al amanecer, Cortés llega a Popotla, en la orilla. Según la tradición, se sienta bajo un ahuehuete y llora al contar a los supervivientes. El árbol es leyenda; el dolor, no.
 NB. [I] Ha perdido casi todo. Ha perdido la ciudad. Ha perdido amigos. Y lo único que le queda es la voluntad.
 NA. [H] Pero lo peor aún no ha pasado. Los supervivientes, heridos, sin comida, deben cruzar un valle lleno de enemigos para llegar a Tlaxcala.
 NB. [H] Durante una semana, caminan acosados por todas partes. Duermen en los campos. Comen maíz crudo y hierbas. Y el siete de julio, en el valle de Otumba, los esperan.

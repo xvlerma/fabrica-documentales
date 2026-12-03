@@ -270,3 +270,8 @@ _CONV = {
 for _l in VIS.values():
     for _j, _s in enumerate(_l):
         if _s[0] == 'p' and _s[1] in _CONV: _l[_j] = ('a', _CONV[_s[1]])
+
+
+# --- restauraciones a archivo con consultas ya revisadas en hojas (3-12-2026, 2.ª ronda) ---
+for _n, _j, _q in [(37,0,'Execution of Egmond and Horn'),(39,2,'Spanish Fury Antwerp 1576'),(35,3,'Council of Troubles Alba'),(51,2,'Santo Domingo Zona Colonial'),(17,3,'Bartolomé de las Casas retrato'),(1,1,'Theodor de Bry engraving America'),(58,0,'Theodor de Bry engraving America')]:
+    assert VIS[_n][_j][0]=='a'; VIS[_n][_j]=('p',_q,None)

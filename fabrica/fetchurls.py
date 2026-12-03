@@ -11,6 +11,7 @@ for k, u in urls.items():
     dst = f'{job}/ai_free/{k}.jpg'
     if os.path.exists(dst) and k in R['ai']: continue
     try:
+        u = u if u.startswith('http') else 'https://s3-alpha-sig.figma.com/img/' + u
         raw = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60).read()
         estilo.normaliza(raw, dst); R['ai'][k] = dst; ok += 1
     except Exception as e: mal.append(f'{k} {e}')

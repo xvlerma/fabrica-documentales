@@ -86,16 +86,15 @@ def construye(spec, short, outdir, version, cues):
     f = [f'[0:v]split[b][p];[b]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,boxblur=12:3,eq=brightness=-0.25,scale={W}:{H}[bg];'
          f'[p]scale={W}:-2[fg];[bg][fg]overlay=0:(H-h)/2-80[o1]']
     last = 'o1'
-    if not tt:
-        f.append('[1:v]scale=420:-1[lg];[o1][lg]overlay=(W-w)/2:150[o2]')
-        last = 'o2'
+    f.append('[1:v]scale=420:-1[lg];[o1][lg]overlay=(W-w)/2:150[o2]')  # logo propio en ambas versiones
+    last = 'o2'
     f.append(f'[{last}]ass={assf}:fontsdir={FONT_DIR}[vout]')
-    cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-i', cat]
-    if not tt:
-        cmd += ['-i', LOGO]
+    cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-i', cat, '-i', LOGO]
     cmd += ['-filter_complex', ';'.join(f), '-map', '[vout]', '-map', '0:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24',
             '-pix_fmt', 'yuv420p', '-r', '30', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', f'{outdir}/{short["id"]}_{version}.mp4']
     subprocess.run(cmd, check=True)
+    if tt:  # copia ligera 720p (<3,8 MB) para subir con file_upload
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{outdir}/{short["id"]}_tt.mp4', '-vf', 'scale=720:-2', '-c:v', 'libx264', '-preset', 'veryfast', '-b:v', '520k', '-maxrate', '600k', '-bufsize', '1200k', '-c:a', 'aac', '-b:a', '64k', '-ac', '1', '-movflags', '+faststart', f'{outdir}/{short["id"]}_tt_720.mp4'], check=True)
     for p in parts + [lst, cat]:
         os.remove(p)
     return dur

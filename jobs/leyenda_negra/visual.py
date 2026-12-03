@@ -253,3 +253,20 @@ for _n, _j, _q in [(8, 3, 'Theodor de Bry engraving America'), (21, 4, 'Charles 
                    (9, 2, 'Theodor de Bry engraving America'), (52, 0, 'University of San Marcos Lima')]:
     assert VIS[_n][_j][0] == 'a', (_n, _j)
     VIS[_n][_j] = ('p', _q, None)
+
+
+# --- revisión de hojas de casting (3-12-2026): sin candidato coherente -> imagen IA (escena, sin caras) ---
+_CONV = {
+ 'Theodor de Bry Americae grabado conquistadores': 'dark engraving-style scene of armed soldiers in silhouette on a jungle shore facing villagers, smoke rising, no faces',
+ 'Sevilla siglo XVI vista grabado': 'a 16th century Seville riverside seen from across the Guadalquivir with ships, the Torre del Oro and cathedral spires in warm dusk haze',
+ 'Guerra de los Ochenta Años grabado Países Bajos': 'a Dutch battlefield at dawn with banners, pikemen in silhouette and a burning farmstead, flooded fields',
+ 'Theodor de Bry retrato': 'a 16th century printmaker workshop with a craftsman seen from behind working at a wooden press, window light',
+ 'Geoffrey Parker historian': 'a 1970s university lecture hall with a lone lecturer in silhouette at a podium before a projected map, warm lamps',
+ 'Archivo Histórico Nacional Madrid': 'a grand neoclassical archive reading room with rows of tables and green lamps, tall windows, stacked bundles of documents',
+ 'Universidad Nacional Mayor de San Marcos Lima 1551 Carlos V': 'a colonial Lima university cloister with arches and a bell tower, warm afternoon light, students as tiny silhouettes',
+ 'Ricardo García Cárcel historiador': 'a modern historian study with piles of books, a laptop and a window onto a city skyline at dusk, no people',
+ 'Carlos V emperador retrato Tiziano': 'a Caribbean harbor at dusk with a 16th century ship unloading crates and sacks, silhouettes of sailors, mist',
+}
+for _l in VIS.values():
+    for _j, _s in enumerate(_l):
+        if _s[0] == 'p' and _s[1] in _CONV: _l[_j] = ('a', _CONV[_s[1]])

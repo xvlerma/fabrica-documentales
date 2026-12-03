@@ -33,12 +33,10 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 25 t=139s ai="jobs/leyenda_negra/ai_free/u7_5.jpg" -> 1 candidatos
    plano 26 t=145s photo="Felipe II retrato Tiziano" -> 8 candidatos
    plano 27 t=151s photo="Guerra de los Ochenta Años grabado Países Bajos" -> 1 candidatos
-   plano 28 t=155s ai="jobs/leyenda_negra/ai_free/u8_1.jpg" -> 1 candidatos
    plano 29 t=160s photo="Frankfurt am Main Merian 1646" -> 8 candidatos
-   plano 30 t=165s ai="jobs/leyenda_negra/ai_free/u8_3.jpg" -> 1 candidatos
+   plano 30 t=165s photo="Theodor de Bry engraving America" -> 8 candidatos
    plano 31 t=170s photo="Theodor de Bry retrato" -> 8 candidatos
    plano 33 t=180s ai="jobs/leyenda_negra/ai_free/u9_1.jpg" -> 1 candidatos
-   plano 34 t=185s ai="jobs/leyenda_negra/ai_free/u9_2.jpg" -> 1 candidatos
    plano 37 t=200s ai="jobs/leyenda_negra/ai_free/u10_0.jpg" -> 1 candidatos
    plano 38 t=205s photo="Felipe II El Escorial" -> 8 candidatos
    plano 40 t=215s photo="Emilia Pardo Bazán retrato" -> 6 candidatos
@@ -72,7 +70,7 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 81 t=440s photo="Juan Ginés de Sepúlveda retrato" -> 5 candidatos
    plano 82 t=445s photo="Valladolid Colegio de San Gregorio" -> 8 candidatos
    plano 83 t=450s ai="jobs/leyenda_negra/ai_free/u21_2.jpg" -> 1 candidatos
-   plano 85 t=461s ai="jobs/leyenda_negra/ai_free/u21_4.jpg" -> 1 candidatos
+   plano 85 t=461s photo="Charles V portrait" -> 8 candidatos
    plano 87 t=471s ai="jobs/leyenda_negra/ai_free/u22_0.jpg" -> 1 candidatos
    plano 89 t=482s ai="jobs/leyenda_negra/ai_free/u23_0.jpg" -> 1 candidatos
    plano 91 t=494s ai="jobs/leyenda_negra/ai_free/u23_2.jpg" -> 1 candidatos
@@ -83,22 +81,22 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 101 t=556s ai="jobs/leyenda_negra/ai_free/u26_3.jpg" -> 1 candidatos
    plano 103 t=566s ai="jobs/leyenda_negra/ai_free/u27_1.jpg" -> 1 candidatos
    plano 104 t=571s photo="Archivo Histórico Nacional Madrid" -> 8 candidatos
-   plano 105 t=576s ai="jobs/leyenda_negra/ai_free/u27_3.jpg" -> 1 candidatos
   aviso fuente: smithsonian Alonso de Salazar Frías inquisidor HTTP Error 429: Too Many Requests
    plano 106 t=580s photo="Alonso de Salazar Frías inquisidor" -> 2 candidatos
-   plano 108 t=592s ai="jobs/leyenda_negra/ai_free/u28_2.jpg" -> 1 candidatos
-   plano 110 t=604s ai="jobs/leyenda_negra/ai_free/u28_4.jpg" -> 1 candidatos
+   plano 108 t=592s photo="Zugarramurdi" -> 8 candidatos
+   plano 110 t=604s photo="Inquisition auto da fe" -> 8 candidatos
    plano 111 t=610s ai="jobs/leyenda_negra/ai_free/u29_0.jpg" -> 1 candidatos
   aviso fuente: smithsonian Bamberg witch trial HTTP Error 429: Too Many Requests
    plano 114 t=630s photo="Bamberg witch trial" -> 5 candidatos
   aviso fuente: smithsonian Witch trials North Berwick HTTP Error 429: Too Many Requests
    plano 116 t=640s photo="Witch trials North Berwick" -> 4 candidatos
-   plano 119 t=657s ai="jobs/leyenda_negra/ai_free/u31_2.jpg" -> 1 candidatos
+  aviso fuente: smithsonian Auto de fe Rizi Plaza Mayor HTTP Error 429: Too Many Requests
+   plano 119 t=657s photo="Auto de fe Rizi Plaza Mayor" -> 7 candidatos
    plano 120 t=662s photo="Sambenito Inquisition" -> 8 candidatos
    plano 121 t=668s photo="Toledo Jewish quarter" -> 8 candidatos
    plano 122 t=673s ai="jobs/leyenda_negra/ai_free/u32_1.jpg" -> 1 candidatos
    plano 123 t=678s ai="jobs/leyenda_negra/ai_free/u32_2.jpg" -> 1 candidatos
-   plano 125 t=690s ai="jobs/leyenda_negra/ai_free/u33_1.jpg" -> 1 candidatos
+   plano 125 t=690s photo="Palace of the Inquisition Cartagena" -> 8 candidatos
    plano 127 t=703s photo="Bruegel Hunters in the Snow" -> 8 candidatos
   aviso fuente: smithsonian Duque de Alba retrato Antonio Moro HTTP Error 429: Too Many Requests
    plano 128 t=708s photo="Duque de Alba retrato Antonio Moro" -> 2 candidatos
@@ -138,12 +136,11 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 182 t=1010s photo="Universidad Nacional Mayor de San Marcos Lima 1551 Carlos V" -> 1 candidatos
    plano 183 t=1016s photo="Harvard Yard" -> 8 candidatos
    plano 185 t=1025s photo="Ciudad de México siglo XVII plaza mayor" -> 8 candidatos
-   plano 186 t=1029s ai="jobs/leyenda_negra/ai_free/u50_3.jpg" -> 1 candidatos
+   plano 186 t=1029s photo="University of San Marcos Lima" -> 8 candidatos
   aviso fuente: smithsonian Lima plano ciudad siglo XVII HTTP Error 429: Too Many Requests
    plano 187 t=1034s photo="Lima plano ciudad siglo XVII" -> 2 candidatos
    plano 189 t=1045s ai="jobs/leyenda_negra/ai_free/u51_2.jpg" -> 1 candidatos
    plano 190 t=1051s photo="Cerro Rico Potosí" -> 8 candidatos
-   plano 191 t=1057s ai="jobs/leyenda_negra/ai_free/u52_0.jpg" -> 1 candidatos
    plano 194 t=1073s ai="jobs/leyenda_negra/ai_free/u53_1.jpg" -> 1 candidatos
   aviso fuente: smithsonian Ricardo García Cárcel historiador HTTP Error 429: Too Many Requests
    plano 195 t=1079s photo="Ricardo García Cárcel historiador" -> 1 candidatos
@@ -156,7 +153,6 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 203 t=1118s photo="Bartolomé de las Casas Brevísima relación edición 1552" -> 2 candidatos
    plano 204 t=1122s ai="jobs/leyenda_negra/ai_free/u55_4.jpg" -> 1 candidatos
    plano 205 t=1127s ai="jobs/leyenda_negra/ai_free/u55_5.jpg" -> 1 candidatos
-   plano 206 t=1131s ai="jobs/leyenda_negra/ai_free/u56_0.jpg" -> 1 candidatos
    plano 207 t=1138s ai="jobs/leyenda_negra/ai_free/u56_1.jpg" -> 1 candidatos
    plano 208 t=1144s ai="jobs/leyenda_negra/ai_free/u56_2.jpg" -> 1 candidatos
    plano 209 t=1150s ai="jobs/leyenda_negra/ai_free/u56_3.jpg" -> 1 candidatos
@@ -165,11 +161,11 @@ voz: 19.0 min, 2707 palabras narrador, total 20.6 min
    plano 216 t=1188s ai="jobs/leyenda_negra/ai_free/u59_1.jpg" -> 1 candidatos
    plano 217 t=1193s ai="jobs/leyenda_negra/ai_free/u59_2.jpg" -> 1 candidatos
    plano 218 t=1198s ai="jobs/leyenda_negra/ai_free/u59_3.jpg" -> 1 candidatos
-   plano 220 t=1207s ai="jobs/leyenda_negra/ai_free/u60_0.jpg" -> 1 candidatos
+   plano 220 t=1207s photo="Coat of arms of Spain Habsburg" -> 8 candidatos
    plano 222 t=1219s ai="jobs/leyenda_negra/ai_free/u60_2.jpg" -> 1 candidatos
   aviso fuente: smithsonian Biblioteca Real Escorial interior HTTP Error 429: Too Many Requests
    plano 223 t=1224s photo="Biblioteca Real Escorial interior" -> 2 candidatos
    plano 224 t=1230s ai="jobs/leyenda_negra/ai_free/u61_0.jpg" -> 1 candidatos
   aviso miniatura: eu_592_https___hispana_mcu_es_lod_oai_bibliotecavirtual_larioja_org_2235_ent0 HTTP Error 403: Forbidden
   aviso miniatura: eu_109_https___hispana_mcu_es_lod_oai_bvpb_mcu_es_434454_ent0 HTTP Error 429: Too Many Requests
-FIN CASTING: 24 hojas, 142 planos con material
+FIN CASTING: 23 hojas, 137 planos con material

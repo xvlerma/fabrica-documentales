@@ -77,7 +77,7 @@ job = {
  'audio': {'voice_db': -20, 'bed_db': {'tema': -37, 'tension': -37, 'clima': -38, 'cierre': -38}, 'inter_db': -22, 'pause_stretch': 0.45, 'pause_cap': 0.6, 'gap_n': 1.5, 'gap_q': 1.0},
  'tempo': 0.9, 'parts': 4, 'codec': 'hevc', 'max_kbps': 750, 'audio_kbps': '112k',
  'intro': ['assets/intro/docuvox.mp4'], 'seed': 43,
- 'qpicks': R.get('qpicks', {}), 'picks': R.get('picks', {}), 'rev': R.get('rev', 1), 'units': U,
+ 'qpicks': J('qpicks.json'), 'picks': R.get('picks', {}), 'rev': R.get('rev', 1), 'units': U,
 }
 json.dump(job, open(os.path.join(HERE, 'job.json'), 'w'), ensure_ascii=False, indent=1)
 print(f'unidades {len(U)} · planos {sum(len(u.get("shots", [])) for u in U)} · sin material: {faltan or "ninguno"}')

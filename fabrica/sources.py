@@ -27,8 +27,9 @@ def _get(url, headers=None, tries=7):
         except Exception as e:
             if i == tries - 1: raise
             code = getattr(e, 'code', 0)
-            if code in (400, 401, 403, 404, 410, 424): raise
-            time.sleep((15 * (i + 1)) if code == 429 else (2 + 3 * i))
+            if code in (400, 401, 403, 404, 410, 424) or isinstance(e, ValueError): raise
+            if code == 429 and i >= 2: raise  # rápido: no bloquear el casting horas
+            time.sleep((8 * (i + 1)) if code == 429 else (2 + 3 * i))
 
 def _json(url, headers=None): return json.loads(_get(url, headers))
 

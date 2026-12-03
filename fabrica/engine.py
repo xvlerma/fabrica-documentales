@@ -605,7 +605,8 @@ def srt_time(x):
 def _thumb(c, wd):
     from PIL import ImageOps
     try:
-        if c.get('thumb'): p = SRC.download(c['thumb'], '.jpg')
+        if c.get('kind') == 'image' and os.path.exists(str(c.get('url', ''))): p = c['url']
+        elif c.get('thumb'): p = SRC.download(c['thumb'], '.jpg')
         elif c['kind'] == 'image': p = SRC.download(c['url'], '.jpg')
         else:
             p = f"{wd}/th_{c['id']}.jpg"

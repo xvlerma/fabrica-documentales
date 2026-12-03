@@ -1,0 +1,65 @@
+{
+ "criterio": "Épica orquestal con percusión (Mixkit Stock Music Free License; YouTube/podcast permitidos, sin crédito obligatorio); Gold Virginia (World) para el lado mexica.",
+ "music": {
+  "tema": {
+   "mixkit": "https://assets.mixkit.co/music/678/678.mp3",
+   "title": "Epical Drums 03",
+   "artist": "Grigoriy Nuzhny",
+   "min_secs": 90
+  },
+  "tension": {
+   "mixkit": "https://assets.mixkit.co/music/679/679.mp3",
+   "title": "Epical Drums 04",
+   "artist": "Grigoriy Nuzhny",
+   "min_secs": 90
+  },
+  "combate": {
+   "mixkit": "https://assets.mixkit.co/music/680/680.mp3",
+   "title": "Epical Drums 05",
+   "artist": "Grigoriy Nuzhny",
+   "min_secs": 90
+  },
+  "clima": {
+   "mixkit": "https://assets.mixkit.co/music/184/184.mp3",
+   "title": "Vastness",
+   "artist": "Andrew Ev",
+   "min_secs": 90
+  },
+  "azteca": {
+   "mixkit": "https://assets.mixkit.co/music/578/578.mp3",
+   "title": "Gold Virginia",
+   "artist": "Eugenio Mininni",
+   "min_secs": 90
+  },
+  "triste": {
+   "mixkit": "https://assets.mixkit.co/music/614/614.mp3",
+   "title": "Silent Descent",
+   "artist": "Eugenio Mininni",
+   "min_secs": 90
+  },
+  "cierre": {
+   "mixkit": "https://assets.mixkit.co/music/598/598.mp3",
+   "title": "We Will Get It",
+   "artist": "Eugenio Mininni",
+   "min_secs": 90
+  }
+ },
+ "capas": {
+  "1": "tema",
+  "4": "clima",
+  "19": "tension",
+  "29": "combate",
+  "36": "azteca",
+  "44": "clima",
+  "51": "combate",
+  "54": "triste",
+  "57": "combate",
+  "59": "clima",
+  "62": "tension",
+  "66": "combate",
+  "70": "triste",
+  "73": "cierre"
+ },
+ "revisado": true,
+ "nota_licencia": "Misma ficha Mixkit Stock Music Free License comprobada el 3-12-2026 en el Chrome externo (mixkit.co/license): YouTube y podcasts permitidos; las siete pistas figuran en fabrica/mixkit_catalogo.json con esa licencia."
+}

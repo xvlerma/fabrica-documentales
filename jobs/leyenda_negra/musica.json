@@ -1,0 +1,42 @@
+{
+ "criterio": "Documental sombrío con tensión contenida; Mixkit Stock Music Free License (permite YouTube y podcasts, sin crédito obligatorio).",
+ "music": {
+  "tema": {
+   "mixkit": "https://assets.mixkit.co/music/565/565.mp3",
+   "title": "Fallen (Asper)",
+   "artist": "Eugenio Mininni",
+   "min_secs": 120
+  },
+  "tension": {
+   "mixkit": "https://assets.mixkit.co/music/605/605.mp3",
+   "title": "Delirium",
+   "artist": "Eugenio Mininni",
+   "min_secs": 120
+  },
+  "clima": {
+   "mixkit": "https://assets.mixkit.co/music/188/188.mp3",
+   "title": "Echoes",
+   "artist": "Andrew Ev",
+   "min_secs": 120
+  },
+  "cierre": {
+   "mixkit": "https://assets.mixkit.co/music/594/594.mp3",
+   "title": "River Flow",
+   "artist": "Eugenio Mininni",
+   "min_secs": 120
+  }
+ },
+ "capas_por_unidad": {
+  "1-4": "tema",
+  "5-11": "clima",
+  "12-24": "tension",
+  "25-34": "tema",
+  "35-42": "tension",
+  "43-47": "clima",
+  "48-53": "cierre",
+  "54-57": "clima",
+  "58-61": "cierre"
+ },
+ "revisado": true,
+ "nota_licencia": "Comprobado 3-12-2026 en el Chrome externo: ventana «Stock Music Free License» de mixkit.co/license: permitido podcasts, redes, anuncios, educación y vídeos de YouTube; no permitido CDs/DVD, radio/TV ni videojuegos; sin crédito obligatorio. Las cuatro pistas figuran en el catálogo de Mixkit (mixkit_catalogo.json) con esa licencia."
+}

@@ -23,5 +23,6 @@ for l in os.environ.get('CLIPS', '').splitlines():
         except Exception as e: err = str(e); time.sleep(2 ** i)
     if not (os.path.exists(out) and dur(out) > 2): mal.append(n); continue
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', str(dur(out) * .6), '-i', out, '-frames:v', '1', '-vf', 'scale=960:-2', f'{d}/_frames/{n}.jpg'])
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', out, '-frames:v', '1', '-vf', 'scale=320:-2', f'{d}/_frames/{n}_f0.jpg'])  # para emparejar con su imagen de origen
     print('ok', n, round(dur(out), 1))
 print('fallos', mal); sys.exit(1 if mal else 0)

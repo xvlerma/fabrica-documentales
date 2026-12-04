@@ -64,3 +64,13 @@ Se aplica a todos los documentales. Incidente: en «Hernan Cortes» las tandas d
 6. Modelo segun dificultad: Flux Fast para paisajes/ambientes; Flux Fast con validacion reforzada para soldados, batallas y arquitectura; modelo superior con referencias SOLO para las escenas donde el modelo barato falle sistematicamente, con el coste comunicado antes.
 7. Sin duplicados: registrar claves y hashes; no descargar, importar ni regenerar lo que ya existe bien.
 8. Los gastos de pago se comunican antes y no se encadenan tandas sin revisar la anterior.
+
+## PROTOCOLO PERMANENTE DE AUTONOMÍA (autorización expresa del creador, 4-12-2026)
+Joaquin autoriza de forma vigente, salvo revocación expresa: crear/modificar/ejecutar código y scripts; modificar workflows de GitHub Actions; commits y pushes; descargar, generar, procesar y transferir multimedia; usar sus cuentas y servicios; crear claves API cuando sea necesario y esté permitido; configurar secretos de Actions sin exponer credenciales en código, logs ni archivos versionados; consumir créditos contratados sin gastos innecesarios; auditorías, correcciones, renders y publicaciones; sustituir procedimientos rotos por alternativas viables.
+1. No volver a pedir autorizaciones ya concedidas.
+2. Si algo falla: diagnosticar y resolver con alternativas permitidas; si una herramienta no funciona, usar otra; si una automatización falla, corregirla y relanzarla.
+3. Bloqueos de seguridad obligatorios del entorno: nunca eludirlos; buscar una alternativa legítima.
+4. Si una parte queda bloqueada, seguir con todas las tareas independientes.
+5. Informar de una incidencia no es pedir permiso: implementar, probar y verificar antes de afirmar que funciona.
+6. Interrumpir a Joaquin solo si su intervención es imprescindible, hay una decisión irreversible no autorizada o se han agotado las alternativas razonables.
+- Voces ElevenLabs (lección 4-12-2026): el CDN `elevenlabsusercontent.com` responde 403 a los runners de Actions. Las voces se descargan en el Chrome externo desde una pestaña del propio CDN y se versionan como MP3 en `jobs/<id>/voces/`; el `job.json` apunta a esas rutas (sin URLs firmadas).

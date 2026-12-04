@@ -1,18 +1,19 @@
 # Paquete de publicación · Hernán Cortés (cortes)
 
-## Título (docs/MINIATURAS.md: «Gancho: subtítulo | DocuVox», ≤60)
-Hernán Cortés: cómo cayó Tenochtitlan | DocuVox  (47 caracteres)
-(«Historia completa», «conquista de México» y demás palabras clave van en la descripción y las etiquetas)
+## Título (docs/MINIATURAS.md §6: «Tema: subtítulo | DocuVox», ≤70)
+Hernán Cortés: la caída de Tenochtitlan | DocuVox  (49 caracteres)
 
-## Miniatura · entrega según docs/MINIATURAS.md §6
-(a) Plantilla **B · Escena**: el episodio es la caída de una ciudad; no hay retrato fiable de Cortés que no sea un óleo posterior, y la regla prohíbe generar su cara con IA sin referencia. Un lugar con identidad (Tenochtitlan en el lago, con los volcanes) es un único punto focal.
-(b) Gancho «TENOCHTITLAN» · caja «CAYÓ EN 2 AÑOS» (4 palabras). Cifra sustentada en el vídeo: entrada el 8-11-1519, caída el 13-08-1521.
-(c) Imagen: IA ya aprobada en la auditoría imagen a imagen (u41_1, Flux/GPT Image, biblia visual de cortes): conquistadores de espaldas o de perfil, morriones y petos de c. 1520, Tenochtitlan con el Templo Mayor doble, calzadas, chinampas y canoas, Popocatépetl e Iztaccíhuatl al fondo. Comprobado sin anacronismos (sin uniformes modernos, sin pagodas, sin armas de fuego posteriores). Sin caras reconocibles en primer plano.
-(d) Título: Hernán Cortés: cómo cayó Tenochtitlan | DocuVox
-(e) Variante B (test, **H1**: archivo real frente a IA): MISMO layout y texto con el mapa de Tenochtitlan de 1524 (Núremberg, Friedrich Peypus, dominio público, Wikimedia Commons). Solo cambia la imagen.
-(f) Notas propias: jerarquía 8 (un foco, dos niveles de texto) · legibilidad a 170 px 8 (gancho y caja se leen en _170.jpg) · saturación 7 (grading común aplicado; la IA sigue algo cálida) · coherencia con el catálogo 8 (mismo sistema, sin fórmula de clic) · sensación de IA 6 en A (escena IA cuidada, pero se nota) / 9 en B (archivo real).
-Lista de control: palabras 4 ≤ 6 ✓ · una caja ✓ · legible a 170 px ✓ · grading y grano ✓ · sin fórmula de clic ✓ · sin anacronismos ✓ · sin imagen repetida de episodios recientes ✓ · sin elementos identificativos ✓
-Archivos: publicar/cortes_miniatura_A.jpg (IA) · publicar/cortes_miniatura_B.jpg (mapa 1524) · publicar/cortes_portada_1400.jpg (iVoox/Spotify)
+## Miniatura · Modo episodio (docs/MINIATURAS.md Capa 2-B)
+1. Promesa: cómo un puñado de españoles y miles de aliados indígenas derribaron Tenochtitlan entre 1519 y 1521 (fiel al guion).
+2. Plantilla C (dato/mapa): el foco es un documento real, el mapa de Tenochtitlan impreso en Núremberg en 1524; domina el documento, el texto va en la zona 64-704 sobre velo oscuro.
+3. Etiqueta: DOCUMENTAL (una palabra, 107 px, pestaña negra con texto amarillo pegada al titular).
+4. Titular «CORTÉS» · caja «1519-1521» (2 palabras; sin el bloqueado «cayó en N años»).
+5. Título: Hernán Cortés: la caída de Tenochtitlan | DocuVox (complementa: miniatura = quién y cuándo; título = qué pasó).
+6. Zonas: texto x 64-704; transición 704-780 sin texto; foco (la ciudad y el recinto sagrado del mapa) en x 780-1216; reserva de duración libre.
+7. Fuente (nivel 1, VERIFICADO en la ficha de Commons el 4-12-2026): «Map of Tenochtitlan, 1524», Friedrich Peypus (Núremberg, 1524), probablemente según un dibujo de un hombre de Cortés · dominio público · https://commons.wikimedia.org/wiki/File:Map_of_Tenochtitlan,_1524.jpg · manifiesto: publicar/manifiesto_A.json. Pie en la descripción.
+8. Elementos: VERIFICADO fecha y lugar de impresión (ficha de Commons); PENDIENTE DE REVISIÓN la autoría exacta del dibujo original (la ficha dice «probablemente»).
+9. 170 px: publicar/cortes_miniatura_A_170.jpg. Reglas duras (fabrica/miniatura_check.py): OK. Alertas: ninguna. Segundo pase: titular y caja legibles a 170 px; el texto no tapa el recinto central; sin rasgos sintéticos (documento auténtico). Apariencia sintética 1/10.
+10. Variante B (test de Studio, **H1** documento real frente a reconstrucción IA): mismo layout y textos sobre la escena IA aprobada u41_1 (conquistadores de espaldas ante Tenochtitlan). Registro de puerta en publicar/manifiesto_B.json. Apariencia sintética 6/10 (luz uniforme, arquitectura idealizada). Studio decide por tiempo de visualización; no cambiar miniatura ni título durante la prueba.
 
 ## Descripción (YouTube)
 ¿Cómo pudieron unos quinientos españoles derribar en dos años el imperio más poderoso de América? Hernán Cortés, Moctezuma, Malintzin y Tenochtitlan: la historia completa de la conquista de México, de la salida de Cuba en 1519 a la caída de la ciudad el 13 de agosto de 1521.

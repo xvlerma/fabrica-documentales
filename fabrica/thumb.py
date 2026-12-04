@@ -52,6 +52,7 @@ def make(out, foto, grande, caja, sub='', fondo=None, recorte=None, fondo_recort
 
 # ===================== Design System DocuVox v2 (docs/MINIATURAS.md, 4-12-2026) =====================
 NEGRO = (11, 11, 12)
+PILA = {}   # cajas reales de etiqueta, gancho y caja (las lee miniatura_check.py)
 def _grade(p):
     """Grading común: contraste +12 %, saturación al 85 %, temperatura +4 cálida, negro mínimo #0B0B0C, grano monocromo 3 %."""
     import random
@@ -74,37 +75,43 @@ def make2(out, foto, gancho, caja, plantilla='B', etiqueta=None, recorte=None, c
     if plantilla == 'A':
         for x in range(int(W * .55)): gd.line([(x, 0), (x, H)], fill=int(255 * .88 * (1 - x / (W * .55))))
     else:   # degradado izquierdo + inferior para el texto abajo a la izquierda
-        for x in range(int(W * .55)): gd.line([(x, 0), (x, H)], fill=int(255 * .70 * (1 - x / (W * .55))))
+        for x in range(int(W * .55)): gd.line([(x, 0), (x, H)], fill=int(255 * .88 * (1 - x / (W * .55)) ** .7))
         g2 = Image.new('L', (W, H)); g2d = ImageDraw.Draw(g2)
-        for y in range(int(H * .45), H): g2d.line([(0, y), (W, y)], fill=int(255 * .80 * (y - H * .45) / (H * .55)))
+        for y in range(int(H * .45), H): g2d.line([(0, y), (W, y)], fill=int(255 * .88 * (y - H * .45) / (H * .55)))
         from PIL import ImageChops; g = ImageChops.lighter(g, g2)
     im = Image.composite(Image.new('RGB', (W, H), NEGRO), im, g); d = ImageDraw.Draw(im)
     F = lambda n, s: ImageFont.truetype(f'{KIT}/BarlowCondensed-{n}.ttf', s)
-    maxw = int(W * (.58 if plantilla == 'A' else .70)) - M
+    maxw = (704 if W == 1280 else int(W * .55)) - M   # zona de texto x 64-704 (docs/MINIATURAS.md §2)
     # caja (2.ª línea, 120 px, relleno 0,18 em)
     sc = 120
-    while d.textlength(caja, font=F('ExtraBold', sc)) > maxw - 2 * int(sc * .18) and sc > 80: sc -= 4
+    while d.textlength(caja, font=F('ExtraBold', sc)) > maxw - 2 * int(sc * .18) and sc > 107: sc -= 5
     fc = F('ExtraBold', sc); bb = d.textbbox((0, 0), caja, font=fc); pad = int(sc * .18)
     cw, ch = bb[2] - bb[0] + 2 * pad, bb[3] - bb[1] + 2 * pad
     cy = H - M - ch if plantilla != 'A' else 380
     # gancho (170 px, o número de 260 px en C), blanco, máx. 2 líneas, interlineado 0,9
     sg = 260 if plantilla == 'C' else 170
     lineas = [gancho]
-    while d.textlength(max(lineas, key=len), font=F('Black', sg)) > maxw and sg > 110: sg -= 6
+    while d.textlength(max(lineas, key=len), font=F('Black', sg)) > maxw and sg > 107: sg -= 5
     if d.textlength(gancho, font=F('Black', sg)) > maxw and ' ' in gancho:
         w = gancho.split(); k = len(w) // 2; lineas = [' '.join(w[:k]), ' '.join(w[k:])]
-    fg = F('Black', sg); lh = int(sg * .9)
+    fg = F('Black', sg); lh = int(sg * .9); PILA.clear()
     gy = cy - 18 - lh * len(lineas)
-    if plantilla == 'D' and etiqueta:
-        fe = F('ExtraBold', 56); eb = d.textbbox((0, 0), etiqueta, font=fe)
-        d.rectangle([M, gy - 90, M + eb[2] - eb[0] + 28, gy - 90 + eb[3] - eb[1] + 22], fill=NEGRO)
-        d.text((M + 14, gy - 90 + 11 - eb[1]), etiqueta, font=fe, fill=Y)
+    sc_ = Image.new('L', (W, H), 0); ImageDraw.Draw(sc_).rectangle([0, gy - 170, 760, H], fill=200)   # velo local tras la pila de texto (contraste ≥4,5:1)
+    im = Image.composite(Image.new('RGB', (W, H), NEGRO), im, sc_.filter(ImageFilter.GaussianBlur(70))); d = ImageDraw.Draw(im)
+    if etiqueta:   # pestaña negra con texto amarillo, UNA palabra, >=107 px, pegada al borde superior izquierdo del gancho
+        fe = F('Bold', 107) if os.path.exists(f'{KIT}/BarlowCondensed-Bold.ttf') else F('ExtraBold', 107)
+        eb = d.textbbox((0, 0), etiqueta, font=fe); ew, eh = eb[2] - eb[0] + 36, eb[3] - eb[1] + 28
+        d.rectangle([M, gy - eh + 6, M + ew, gy + 6], fill=NEGRO)
+        d.text((M + 18 - eb[0], gy - eh + 6 + 14 - eb[1]), etiqueta, font=fe, fill=Y)
+        PILA['etiqueta'] = (M, gy - eh + 6, M + ew, gy + 6, fe.size)
     for i, l in enumerate(lineas):
         y = gy + i * lh - fg.getbbox(l)[1] + 8
         d.text((M + 4, y + 4), l, font=fg, fill=(0, 0, 0)); d.text((M, y), l, font=fg, fill=(247, 245, 240))
     d.rectangle([M, cy, M + cw, cy + ch], fill=Y); d.text((M + pad - bb[0], cy + pad - bb[1]), caja, font=fc, fill=NEGRO)
+    PILA.update(gancho=(M, gy, M + int(max(d.textlength(l, font=fg) for l in lineas)), gy + lh * len(lineas), sg), caja=(M, cy, M + cw, cy + ch, sc))
     logo = Image.open(f'{KIT}/DocuVox_Logo_Horizontal_Amarillo-Blanco.png').convert('RGBA'); lw = 190
     logo = logo.resize((lw, int(logo.height * lw / logo.width)), Image.LANCZOS); im.paste(logo, (M, 48), logo)
+    import json; json.dump(dict(PILA, textos=[etiqueta or '', gancho, caja]), open(os.path.splitext(out)[0] + '_pila.json', 'w'))
     im.save(out, quality=93)
     im.resize((170, 96), Image.LANCZOS).save(os.path.splitext(out)[0] + '_170.jpg', quality=92)
     return out

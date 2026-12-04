@@ -5,8 +5,8 @@
 - YouTube Podcast: incluido en la lista pódcast del programa.
 - Shorts (públicos, con «Vídeo relacionado» = documental, enlace en descripción y comentario fijado): naves 16SgCccrF6Q · presagios tkEqpGES7I8 · tenochtitlan QYM4ItvhRjc · noche_triste Jv0KgLJSk9A · bergantines 6Kg6-dz5SK0.
 - TikTok: los 5 clips (versión _tt_720), hashtags, «Contenido generado por IA» ON.
-- iVoox: episodio preparado (MP3 por input, portada 1400, título, descripción, IA «Sí», género/categoría, 5 etiquetas); FALTA que el creador marque «Acepto los términos» y pulse Publicar (el sistema de seguridad bloquea esa casilla).
-- Spotify for Creators: PENDIENTE; la sesión había caducado (pide login). MP3 en rama pub-cortes.
+- iVoox: publicado 4-12-2026 (https://go.ivoox.com/rf/184856877), con términos aceptados por autorización expresa del creador.
+- Spotify for Creators: publicado 4-12-2026 (episodio 6Rm3Hl4S3Wh0zlbfSykdee), portada propia corregida tras publicar.
 
 ## Renders y por qué (permitir_rerender)
 1. Render 1: ~20 tarjetas DOCUVOX de relleno (búsquedas sin candidatos) e identidades equivocadas (Meninas por Diego Velázquez, golondrina por Moctezuma, mapa moderno…). Motor corregido: nunca relleno de marca.

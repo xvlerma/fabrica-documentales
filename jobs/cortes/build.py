@@ -73,11 +73,18 @@ EVT = [('feb 1519', 'Sale de Cuba'), ('mar 1519', 'Centla'), ('abr 1519', 'San J
        ('30 jun 1520', 'Noche Triste'), ('7 jul 1520', 'Otumba'), ('abr 1521', 'Bergantines'), ('13 ago 1521', 'Cae Tenochtitlan')]
 HITO = [(1, 0), (9, 1), (19, 2), (27, 3), (30, 4), (33, 5), (38, 6), (51, 7), (55, 8), (61, 9), (64, 10), (72, 11)]
 FECHA = re.compile(r'mil quinientos|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre', re.I)
+TL_HECHOS = set()
+# La cronología solo sale cuando la frase habla de ESE hito (su lugar o su mes).
+TL_CLAVE = ['febrero de mil quinientos diecinueve|zarpa', 'Centla', 'Ulúa|abril de mil quinientos diecinueve', 'Villa Rica', 'Tlaxcala', 'Cholula',
+            'ocho de noviembre', 'Tóxcatl|veintisiete de mayo', 'treinta de junio|Noche Triste', 'Otumba', 'bergantines', 'trece de agosto']
 def hito(n): return max(i for u, i in HITO if u <= n) if n >= 1 else 0
 def timeline(n):
     i = hito(n); a = max(0, i - 3)
     return {'card': dict(type='timeline', header='La conquista, paso a paso', events=[list(e) for e in EVT[a:i + 1]])}
 MAPS2 = {
+ 'medel': dict(bbox=[-10, 35.5, 4, 44], title='Medellín, Extremadura', points=[pt('Medellín', -5.96, 38.96), pt('Sevilla', -5.98, 37.39), pt('Salamanca', -5.66, 40.97)]),
+ 'antillas': dict(bbox=[-86, 16, -66, 24], title='Las Antillas, 1504-1518', points=[pt('La Española', -70.5, 19.0), pt('Cuba', -79.0, 21.7)]),
+ 'lago': dict(bbox=[-99.4, 19.2, -98.8, 19.6], title='Tenochtitlan, noviembre de 1519', points=[pt('Tenochtitlan', -99.13, 19.43), pt('Iztapalapa', -99.06, 19.36), pt('Texcoco', -98.88, 19.51)]),
  'tlax': dict(bbox=[-99.5, 18.6, -97.4, 19.9], title='Tlaxcala y Cholula', points=[pt('Tlaxcala', -98.24, 19.31), pt('Cholula', -98.3, 19.06), pt('Tenochtitlan', -99.13, 19.43)]),
  'otum': dict(bbox=[-99.4, 19.3, -98.3, 19.9], title='De la Noche Triste a Otumba', points=[pt('Tenochtitlan', -99.13, 19.43), pt('Otumba', -98.76, 19.7), pt('Tlaxcala', -98.24, 19.31)],
               arrows=[dict(path=[(-99.1, 19.45), (-98.9, 19.62), (-98.76, 19.69), (-98.3, 19.33)], color=ROJO, label='La retirada')]),
@@ -85,6 +92,9 @@ MAPS2 = {
                arrows=[dict(path=[(-98.9, 19.5), (-99.1, 19.44)], color=AMB, label='Bergantines')]),
 }
 def mapa_extra(n, t):
+    if re.search(r'Medell|Extremadura', t) and 4 <= n <= 5: return 'medel'
+    if re.search(r'Española|Cuba', t) and 5 <= n <= 8: return 'antillas'
+    if re.search(r'Iztapalapa|calzada|Tenochtitlan', t) and 44 <= n <= 50: return 'lago'
     if re.search(r'Tlaxcal|Cholula', t) and 30 <= n <= 37: return 'tlax'
     if re.search(r'Otumba|retirada|Noche', t) and 55 <= n <= 62: return 'otum'
     if re.search(r'bergant|cerco|asedio|calzada', t) and n >= 64: return 'sitio'
@@ -117,7 +127,9 @@ LUGARES = [
 VCUENTA = {}
 CONT = {8: [(11, 'Barcos de la flota'), (500, 'Soldados españoles')], 27: [(400, 'Soldados hacia el interior'), (1300, 'Guerreros totonacas')],
         28: [(300, 'Kilómetros hasta Tenochtitlan')], 35: [(10000, 'Hombres de Tlaxcala')], 41: [(200000, 'Habitantes de Tenochtitlan')],
-        49: [(900, 'Hombres de Narváez')], 51: [(1300, 'Españoles con Cortés')], 62: [(13, 'Bergantines')], 36: [(20, 'Días en Cholula')]}
+        49: [(900, 'Hombres de Narváez')], 51: [(1300, 'Españoles con Cortés')], 62: [(13, 'Bergantines')], 36: [(20, 'Días en Cholula')],
+        10: [(8, 'Años de náufrago')], 22: [(8, 'Presagios')], 47: [(650, 'Cráneos hallados en el Huei Tzompantli')],
+        50: [(400, 'Españoles en la ciudad')], 52: [(80, 'Hombres con Alvarado')], 76: [(75, 'Días de asedio')]}
 def capa(n, t, base):
     extra = []; usados = set()
     for b in base:
@@ -146,7 +158,8 @@ def capa(n, t, base):
         if i % 2 == 1: out.append(next(ia, None))
     out += list(ia); out = [x for x in out if x]
     g = []
-    if FECHA.search(t): g.append(timeline(n))
+    # Cronología solo UNA vez por hito, en la primera unidad del hito que dice la fecha; nunca en el prólogo (unidades 1-3).
+    if n >= 4 and hito(n) not in TL_HECHOS and re.search(TL_CLAVE[hito(n)], t, re.I): TL_HECHOS.add(hito(n)); g.append(timeline(n))
     for v, lab in CONT.get(n, []): g.append({'card': dict(type='counter', to=v, label=lab)})
     m = mapa_extra(n, t)
     if m: g.append({'card': dict(type='map', **MAPS2[m])})
@@ -175,7 +188,7 @@ job = {
  'music': MUS['music'],
  'audio': {'voice_db': -20, 'bed_db': {k: -37 for k in MUS['music']}, 'inter_db': -22, 'pause_stretch': 0.45, 'pause_cap': 0.6, 'gap_n': 1.5, 'gap_q': 1.0},
  'tempo': 0.9, 'parts': 4, 'codec': 'hevc', 'max_kbps': 750, 'audio_kbps': '112k',
- 'intro': ['assets/intro/docuvox.mp4'], 'permitir_rerender': 'Render 1 (4-12-2026): ~20 tarjetas DOCUVOX de relleno por búsquedas sin candidatos e imágenes equivocadas (Meninas por Diego Velázquez, golondrina por Moctezuma, mapa moderno, gráfico por mapa de Upsala). Motor corregido (sin relleno de marca) y búsquedas malas retiradas; casting 2 revisado a mano: qpicks.json descarta candidatos equivocados. Render 2: rótulo CUAUHTÉMOC sobre mujer del Códice Azcatitlan, João V por Carlos V, Fernández Varela por Cortés, grabado inglés de Portsmouth por Cozumel: corregidos en qpicks; render 3.', 'seed': 43, 'qpicks': json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'qpicks.json'))) if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)),'qpicks.json')) else {}, 'picks': R.get('picks', {}), 'rev': R.get('rev', 1), 'units': U,
+ 'intro': ['assets/intro/docuvox.mp4'], 'permitir_rerender': 'Render 1 (4-12-2026): ~20 tarjetas DOCUVOX de relleno por búsquedas sin candidatos e imágenes equivocadas (Meninas por Diego Velázquez, golondrina por Moctezuma, mapa moderno, gráfico por mapa de Upsala). Motor corregido (sin relleno de marca) y búsquedas malas retiradas; casting 2 revisado a mano; cronologías limitadas a una por hito (render 2 metía «Sale de Cuba» 4 veces en el prólogo): qpicks.json descarta candidatos equivocados. Render 2: rótulo CUAUHTÉMOC sobre mujer del Códice Azcatitlan, João V por Carlos V, Fernández Varela por Cortés, grabado inglés de Portsmouth por Cozumel: corregidos en qpicks; render 3.', 'seed': 43, 'qpicks': json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'qpicks.json'))) if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)),'qpicks.json')) else {}, 'picks': R.get('picks', {}), 'rev': R.get('rev', 1), 'units': U,
 }
 json.dump(job, open(os.path.join(HERE, 'job.json'), 'w'), ensure_ascii=False, indent=1)
 print(f'unidades {len(U)} · planos {sum(len(u.get("shots", [])) for u in U)} · sin material: {faltan or "ninguno"}')

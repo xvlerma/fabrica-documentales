@@ -2,7 +2,7 @@
  "id": "cortes",
  "title": "Hernán Cortés y Tenochtitlan: la caída de un imperio en 2 años",
  "channel": "DocuVox",
- "stage": "render",
+ "stage": "cast",
  "perfil": "mixto",
  "align": true,
  "align_model": "small",
@@ -102,7 +102,7 @@
  "intro": [
   "assets/intro/docuvox.mp4"
  ],
- "permitir_rerender": "Render 1 (4-12-2026): ~20 tarjetas DOCUVOX de relleno por búsquedas sin candidatos e imágenes equivocadas (Meninas por Diego Velázquez, golondrina por Moctezuma, mapa moderno, gráfico por mapa de Upsala). Motor corregido (sin relleno de marca) y búsquedas malas retiradas; casting 2 revisado a mano: qpicks.json descarta candidatos equivocados. Render 2: rótulo CUAUHTÉMOC sobre mujer del Códice Azcatitlan, João V por Carlos V, Fernández Varela por Cortés, grabado inglés de Portsmouth por Cozumel: corregidos en qpicks; render 3.",
+ "permitir_rerender": "Render 1 (4-12-2026): ~20 tarjetas DOCUVOX de relleno por búsquedas sin candidatos e imágenes equivocadas (Meninas por Diego Velázquez, golondrina por Moctezuma, mapa moderno, gráfico por mapa de Upsala). Motor corregido (sin relleno de marca) y búsquedas malas retiradas; casting 2 revisado a mano; cronologías limitadas a una por hito (render 2 metía «Sale de Cuba» 4 veces en el prólogo): qpicks.json descarta candidatos equivocados. Render 2: rótulo CUAUHTÉMOC sobre mujer del Códice Azcatitlan, João V por Carlos V, Fernández Varela por Cortés, grabado inglés de Portsmouth por Cozumel: corregidos en qpicks; render 3.",
  "seed": 43,
  "qpicks": {
   "video:fire flames night": [
@@ -1631,18 +1631,6 @@
      "video_ia": "u1_0"
     },
     {
-     "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "feb 1519",
-        "Sale de Cuba"
-       ]
-      ]
-     }
-    },
-    {
      "file": "jobs/cortes/clips_ia/u1_1.mp4",
      "video_ia": "u1_1"
     },
@@ -1698,18 +1686,6 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u3_0.jpg"
-    },
-    {
-     "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "feb 1519",
-        "Sale de Cuba"
-       ]
-      ]
-     }
     },
     {
      "file": "jobs/cortes/clips_ia/u3_1.mp4",
@@ -1788,13 +1764,30 @@
    "shots": [
     {
      "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "feb 1519",
-        "Sale de Cuba"
-       ]
+      "type": "map",
+      "bbox": [
+       -10,
+       35.5,
+       4,
+       44
+      ],
+      "title": "Medellín, Extremadura",
+      "points": [
+       {
+        "name": "Medellín",
+        "lon": -5.96,
+        "lat": 38.96
+       },
+       {
+        "name": "Sevilla",
+        "lon": -5.98,
+        "lat": 37.39
+       },
+       {
+        "name": "Salamanca",
+        "lon": -5.66,
+        "lat": 40.97
+       }
       ]
      }
     },
@@ -2022,6 +2015,30 @@
      "ai": "jobs/cortes/ai_free/u8_4.jpg"
     },
     {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -86,
+       16,
+       -66,
+       24
+      ],
+      "title": "Las Antillas, 1504-1518",
+      "points": [
+       {
+        "name": "La Española",
+        "lon": -70.5,
+        "lat": 19.0
+       },
+       {
+        "name": "Cuba",
+        "lon": -79.0,
+        "lat": 21.7
+       }
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u8_5.jpg"
     },
     {
@@ -2076,22 +2093,6 @@
     {
      "photo": "Cozumel Yucatán isla mapa",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "feb 1519",
-        "Sale de Cuba"
-       ],
-       [
-        "mar 1519",
-        "Centla"
-       ]
-      ]
-     }
     },
     {
      "ai": "jobs/cortes/ai_free/u9_1.jpg"
@@ -2194,6 +2195,13 @@
     {
      "file": "jobs/cortes/clips_ia/u10_0.mp4",
      "video_ia": "u10_0"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 8,
+      "label": "Años de náufrago"
+     }
     },
     {
      "photo": "Tizoc stone",
@@ -2803,6 +2811,13 @@
      "ai": "jobs/cortes/ai_free/u22_0.jpg"
     },
     {
+     "card": {
+      "type": "counter",
+      "to": 8,
+      "label": "Presagios"
+     }
+    },
+    {
      "photo": "Codex Tlatelolco",
      "src": "commons,loc,europeana,smithsonian"
     },
@@ -2822,26 +2837,6 @@
     {
      "file": "jobs/cortes/clips_ia/u23_0.mp4",
      "video_ia": "u23_0"
-    },
-    {
-     "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "feb 1519",
-        "Sale de Cuba"
-       ],
-       [
-        "mar 1519",
-        "Centla"
-       ],
-       [
-        "abr 1519",
-        "San Juan de Ulúa"
-       ]
-      ]
-     }
     },
     {
      "file": "jobs/cortes/clips_ia/u23_1.mp4",
@@ -2991,26 +2986,9 @@
     },
     {
      "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "feb 1519",
-        "Sale de Cuba"
-       ],
-       [
-        "mar 1519",
-        "Centla"
-       ],
-       [
-        "abr 1519",
-        "San Juan de Ulúa"
-       ],
-       [
-        "jun 1519",
-        "Villa Rica"
-       ]
-      ]
+      "type": "counter",
+      "to": 400,
+      "label": "Soldados hacia el interior"
      }
     },
     {
@@ -3025,8 +3003,8 @@
     {
      "card": {
       "type": "counter",
-      "to": 400,
-      "label": "Soldados hacia el interior"
+      "to": 1300,
+      "label": "Guerreros totonacas"
      }
     },
     {
@@ -3055,13 +3033,6 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u27_3.jpg"
-    },
-    {
-     "card": {
-      "type": "counter",
-      "to": 1300,
-      "label": "Guerreros totonacas"
-     }
     },
     {
      "photo": "Hernando Cortés grabado",
@@ -3199,30 +3170,6 @@
      "video_ia": "u29_0"
     },
     {
-     "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "feb 1519",
-        "Sale de Cuba"
-       ],
-       [
-        "mar 1519",
-        "Centla"
-       ],
-       [
-        "abr 1519",
-        "San Juan de Ulúa"
-       ],
-       [
-        "jun 1519",
-        "Villa Rica"
-       ]
-      ]
-     }
-    },
-    {
      "file": "jobs/cortes/video_ia/u29_1.mp4",
      "kenburns": "u29_1"
     },
@@ -3337,6 +3284,38 @@
     },
     {
      "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "mar 1519",
+        "Centla"
+       ],
+       [
+        "abr 1519",
+        "San Juan de Ulúa"
+       ],
+       [
+        "jun 1519",
+        "Villa Rica"
+       ],
+       [
+        "sep 1519",
+        "Tlaxcala"
+       ]
+      ]
+     }
+    },
+    {
+     "ai": "jobs/cortes/ai_free/u32_1.jpg"
+    },
+    {
+     "video": "Mexican highlands clouds",
+     "src": "pixabay",
+     "free": true
+    },
+    {
+     "card": {
       "type": "map",
       "bbox": [
        -99.5,
@@ -3363,14 +3342,6 @@
        }
       ]
      }
-    },
-    {
-     "ai": "jobs/cortes/ai_free/u32_1.jpg"
-    },
-    {
-     "video": "Mexican highlands clouds",
-     "src": "pixabay",
-     "free": true
     },
     {
      "ai": "jobs/cortes/ai_free/u32_2.jpg"
@@ -3624,30 +3595,6 @@
      "ai": "jobs/cortes/ai_free/u38_0.jpg"
     },
     {
-     "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "jun 1519",
-        "Villa Rica"
-       ],
-       [
-        "sep 1519",
-        "Tlaxcala"
-       ],
-       [
-        "oct 1519",
-        "Cholula"
-       ],
-       [
-        "8 nov 1519",
-        "Tenochtitlan"
-       ]
-      ]
-     }
-    },
-    {
      "ai": "jobs/cortes/ai_free/u38_1.jpg"
     },
     {
@@ -3800,26 +3747,9 @@
     },
     {
      "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "jun 1519",
-        "Villa Rica"
-       ],
-       [
-        "sep 1519",
-        "Tlaxcala"
-       ],
-       [
-        "oct 1519",
-        "Cholula"
-       ],
-       [
-        "8 nov 1519",
-        "Tenochtitlan"
-       ]
-      ]
+      "type": "counter",
+      "to": 200000,
+      "label": "Habitantes de Tenochtitlan"
      }
     },
     {
@@ -3830,13 +3760,6 @@
      "video": "stormy sea waves",
      "src": "pixabay",
      "free": true
-    },
-    {
-     "card": {
-      "type": "counter",
-      "to": 200000,
-      "label": "Habitantes de Tenochtitlan"
-     }
     },
     {
      "ai": "jobs/cortes/ai_free/u41_2.jpg"
@@ -3951,30 +3874,6 @@
      }
     },
     {
-     "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "jun 1519",
-        "Villa Rica"
-       ],
-       [
-        "sep 1519",
-        "Tlaxcala"
-       ],
-       [
-        "oct 1519",
-        "Cholula"
-       ],
-       [
-        "8 nov 1519",
-        "Tenochtitlan"
-       ]
-      ]
-     }
-    },
-    {
      "ai": "jobs/cortes/ai_free/u44_1.jpg"
     },
     {
@@ -4054,6 +3953,13 @@
      "ai": "jobs/cortes/ai_free/u47_0.jpg"
     },
     {
+     "card": {
+      "type": "counter",
+      "to": 650,
+      "label": "Cráneos hallados en el Huei Tzompantli"
+     }
+    },
+    {
      "file": "jobs/cortes/clips_ia/u47_1.mp4",
      "video_ia": "u47_1"
     },
@@ -4095,26 +4001,9 @@
     },
     {
      "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "jun 1519",
-        "Villa Rica"
-       ],
-       [
-        "sep 1519",
-        "Tlaxcala"
-       ],
-       [
-        "oct 1519",
-        "Cholula"
-       ],
-       [
-        "8 nov 1519",
-        "Tenochtitlan"
-       ]
-      ]
+      "type": "counter",
+      "to": 900,
+      "label": "Hombres de Narváez"
      }
     },
     {
@@ -4127,9 +4016,31 @@
     },
     {
      "card": {
-      "type": "counter",
-      "to": 900,
-      "label": "Hombres de Narváez"
+      "type": "map",
+      "bbox": [
+       -99.4,
+       19.2,
+       -98.8,
+       19.6
+      ],
+      "title": "Tenochtitlan, noviembre de 1519",
+      "points": [
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       },
+       {
+        "name": "Iztapalapa",
+        "lon": -99.06,
+        "lat": 19.36
+       },
+       {
+        "name": "Texcoco",
+        "lon": -98.88,
+        "lat": 19.51
+       }
+      ]
      }
     },
     {
@@ -4183,6 +4094,13 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u50_0.jpg"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 400,
+      "label": "Españoles en la ciudad"
+     }
     }
    ],
    "url": "jobs/cortes/voces/v50.mp3",
@@ -4305,6 +4223,13 @@
      "ai": "jobs/cortes/ai_free/u52_0.jpg"
     },
     {
+     "card": {
+      "type": "counter",
+      "to": 80,
+      "label": "Hombres con Alvarado"
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u52_1.jpg"
     },
     {
@@ -4359,30 +4284,6 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u54_0.jpg"
-    },
-    {
-     "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "sep 1519",
-        "Tlaxcala"
-       ],
-       [
-        "oct 1519",
-        "Cholula"
-       ],
-       [
-        "8 nov 1519",
-        "Tenochtitlan"
-       ],
-       [
-        "may 1520",
-        "Tóxcatl"
-       ]
-      ]
-     }
     },
     {
      "file": "jobs/cortes/video_ia/u54_1.mp4",
@@ -4446,37 +4347,6 @@
     },
     {
      "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "oct 1519",
-        "Cholula"
-       ],
-       [
-        "8 nov 1519",
-        "Tenochtitlan"
-       ],
-       [
-        "may 1520",
-        "Tóxcatl"
-       ],
-       [
-        "30 jun 1520",
-        "Noche Triste"
-       ]
-      ]
-     }
-    },
-    {
-     "ai": "jobs/cortes/ai_free/u56_1.jpg"
-    },
-    {
-     "photo": "Batalla de Otumba",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "card": {
       "type": "map",
       "bbox": [
        -99.4,
@@ -4531,6 +4401,13 @@
        }
       ]
      }
+    },
+    {
+     "ai": "jobs/cortes/ai_free/u56_1.jpg"
+    },
+    {
+     "photo": "Batalla de Otumba",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u56_2.jpg"
@@ -4590,37 +4467,6 @@
     },
     {
      "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "oct 1519",
-        "Cholula"
-       ],
-       [
-        "8 nov 1519",
-        "Tenochtitlan"
-       ],
-       [
-        "may 1520",
-        "Tóxcatl"
-       ],
-       [
-        "30 jun 1520",
-        "Noche Triste"
-       ]
-      ]
-     }
-    },
-    {
-     "ai": "jobs/cortes/ai_free/u58_1.jpg"
-    },
-    {
-     "photo": "Templo Mayor Tenochtitlan reconstruction",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "card": {
       "type": "map",
       "bbox": [
        -99.4,
@@ -4675,6 +4521,13 @@
        }
       ]
      }
+    },
+    {
+     "ai": "jobs/cortes/ai_free/u58_1.jpg"
+    },
+    {
+     "photo": "Templo Mayor Tenochtitlan reconstruction",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "file": "jobs/cortes/clips_ia/u58_2.mp4",
@@ -4810,26 +4663,9 @@
     },
     {
      "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "8 nov 1519",
-        "Tenochtitlan"
-       ],
-       [
-        "may 1520",
-        "Tóxcatl"
-       ],
-       [
-        "30 jun 1520",
-        "Noche Triste"
-       ],
-       [
-        "7 jul 1520",
-        "Otumba"
-       ]
-      ]
+      "type": "counter",
+      "to": 13,
+      "label": "Bergantines"
      }
     },
     {
@@ -4840,13 +4676,6 @@
      "video": "Popocatepetl eruption smoke",
      "src": "pixabay",
      "free": true
-    },
-    {
-     "card": {
-      "type": "counter",
-      "to": 13,
-      "label": "Bergantines"
-     }
     },
     {
      "ai": "jobs/cortes/ai_free/u62_2.jpg"
@@ -5101,37 +4930,6 @@
     },
     {
      "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "may 1520",
-        "Tóxcatl"
-       ],
-       [
-        "30 jun 1520",
-        "Noche Triste"
-       ],
-       [
-        "7 jul 1520",
-        "Otumba"
-       ],
-       [
-        "abr 1521",
-        "Bergantines"
-       ]
-      ]
-     }
-    },
-    {
-     "ai": "jobs/cortes/ai_free/u66_1.jpg"
-    },
-    {
-     "photo": "Tenochtitlan painting",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "card": {
       "type": "map",
       "bbox": [
        -99.35,
@@ -5183,6 +4981,13 @@
        }
       ]
      }
+    },
+    {
+     "ai": "jobs/cortes/ai_free/u66_1.jpg"
+    },
+    {
+     "photo": "Tenochtitlan painting",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "file": "jobs/cortes/video_ia/u66_2.mp4",
@@ -5317,37 +5122,6 @@
     },
     {
      "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "may 1520",
-        "Tóxcatl"
-       ],
-       [
-        "30 jun 1520",
-        "Noche Triste"
-       ],
-       [
-        "7 jul 1520",
-        "Otumba"
-       ],
-       [
-        "abr 1521",
-        "Bergantines"
-       ]
-      ]
-     }
-    },
-    {
-     "ai": "jobs/cortes/ai_free/u70_1.jpg"
-    },
-    {
-     "photo": "Tenochtitlan painting",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "card": {
       "type": "map",
       "bbox": [
        -99.35,
@@ -5399,6 +5173,13 @@
        }
       ]
      }
+    },
+    {
+     "ai": "jobs/cortes/ai_free/u70_1.jpg"
+    },
+    {
+     "photo": "Tenochtitlan painting",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u70_2.jpg"
@@ -5458,30 +5239,6 @@
      "ai": "jobs/cortes/ai_free/u72_0.jpg"
     },
     {
-     "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "30 jun 1520",
-        "Noche Triste"
-       ],
-       [
-        "7 jul 1520",
-        "Otumba"
-       ],
-       [
-        "abr 1521",
-        "Bergantines"
-       ],
-       [
-        "13 ago 1521",
-        "Cae Tenochtitlan"
-       ]
-      ]
-     }
-    },
-    {
      "ai": "jobs/cortes/ai_free/u72_1.jpg"
     },
     {
@@ -5498,30 +5255,6 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u73_0.jpg"
-    },
-    {
-     "card": {
-      "type": "timeline",
-      "header": "La conquista, paso a paso",
-      "events": [
-       [
-        "30 jun 1520",
-        "Noche Triste"
-       ],
-       [
-        "7 jul 1520",
-        "Otumba"
-       ],
-       [
-        "abr 1521",
-        "Bergantines"
-       ],
-       [
-        "13 ago 1521",
-        "Cae Tenochtitlan"
-       ]
-      ]
-     }
     },
     {
      "ai": "jobs/cortes/ai_free/u73_1.jpg"

@@ -1,0 +1,38 @@
+name: voces
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: 'id del trabajo (carpeta en jobs/)'
+        required: true
+      voces:
+        description: 'líneas "<n> <url firmada>" (no se guardan en el repo)'
+        required: true
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: voces
+  cancel-in-progress: false
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: descargar y validar
+        env:
+          VOCES: ${{ inputs.voces }}
+        run: python3 fabrica/voces.py jobs/${{ inputs.job }}
+      - name: guardar (lanza el workflow fabrica al cambiar job.json)
+        run: |
+          ! grep -q elevenlabsusercontent jobs/${{ inputs.job }}/job.json
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add jobs/${{ inputs.job }}/voces jobs/${{ inputs.job }}/job.json
+          git commit -qm "voces: ${{ inputs.job }} descargadas al repo"
+          git pull -q --rebase origin main && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:main
+      - name: lanzar la fábrica
+        run: |
+          curl -s -X POST -H "Authorization: Bearer ${{ github.token }}" -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/${{ github.repository }}/actions/workflows/fabrica.yml/dispatches \
+            -d '{"ref":"main","inputs":{"job":"${{ inputs.job }}"}}' -w '%{http_code}\n'

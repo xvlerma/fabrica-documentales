@@ -28,6 +28,7 @@ jobs:
         run: |
           if [ -n "${{ github.event.inputs.job }}" ]; then J="${{ github.event.inputs.job }}";
           else J=$(git diff --name-only HEAD~1 HEAD | grep -m1 '^jobs/.*/job.json$' | cut -d/ -f2); fi
+          if grep -q '"voz:' jobs/$J/job.json; then echo "::error::faltan voces: lanza el workflow voces (fabrica/voces.py)"; exit 1; fi
           P=$(python3 -c "import json;j=json.load(open('jobs/$J/job.json'));print(j.get('parts',1) if j.get('stage')!='cast' else 1)")
           L=$(python3 -c "print(list(range($P)))")
           echo "id=$J" >> $GITHUB_OUTPUT; echo "parts=$P" >> $GITHUB_OUTPUT; echo "list=$L" >> $GITHUB_OUTPUT

@@ -8,7 +8,9 @@ VIS = {**VIS_A, **VIS_B}
 stage = sys.argv[1] if len(sys.argv) > 1 else 'cast'
 J = lambda f: json.load(open(os.path.join(HERE, f)))
 VP = J('voz_plan.json'); MUS = J('musica.json')
-URLS = J('voz_urls.json') if os.path.exists(os.path.join(HERE, 'voz_urls.json')) else {}
+def _voz(n):  # voz versionada en el repo si ya se descargó; si no, marcador que rellena fabrica/voces.py (nunca URLs firmadas)
+    rel = f'jobs/cortes/voces/v{int(n):02d}.mp3'
+    return rel if os.path.exists(os.path.join(HERE, 'voces', f'v{int(n):02d}.mp3')) else f'voz:{int(n):02d}'
 R = J('recursos.json'); AI = R.get('ai', {})
 SEP = [200, 160, 100]; ROJO = [170, 50, 45]; AMB = [214, 150, 60]; AZ = [88, 128, 176]
 def pt(n, lo, la): return dict(name=n, lon=lo, lat=la)
@@ -50,7 +52,7 @@ for u in VP['units']:
         sp = shot(n, j, s)
         if sp: shots.append(sp)
         elif s[0] in 'avmd': faltan.append(f'u{n}_{j}')
-    U.append(_c(dict(k='N', text=u['t'], voice=u['sp'], shots=shots, url=URLS.get(str(n)), gen=u.get('gen'))))
+    U.append(_c(dict(k='N', text=u['t'], voice=u['sp'], shots=shots, url=_voz(n), gen=u.get('gen'))))
 job = {
  'id': 'cortes', 'title': 'Hernán Cortés y Tenochtitlan: la caída de un imperio en 2 años', 'channel': 'DocuVox', 'stage': stage, 'perfil': 'mixto',
  'align': True, 'align_model': 'small', 'no_pad': True, 'reuse': {'max': 1}, 'auto_sfx': {}, 'sfx_max': 5,

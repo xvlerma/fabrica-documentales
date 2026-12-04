@@ -1775,6 +1775,25 @@
    "shots": [
     {
      "card": {
+      "type": "counter",
+      "to": 781,
+      "label": "Años de Reconquista (711-1492)"
+     }
+    },
+    {
+     "ai": "jobs/cortes/ai_free/u4_1.jpg"
+    },
+    {
+     "video": "Cuba coast",
+     "src": "pixabay",
+     "free": true,
+     "lt": [
+      "Cuba",
+      "hoy"
+     ]
+    },
+    {
+     "card": {
       "type": "map",
       "bbox": [
        -10,
@@ -1801,18 +1820,6 @@
        }
       ]
      }
-    },
-    {
-     "ai": "jobs/cortes/ai_free/u4_1.jpg"
-    },
-    {
-     "video": "Cuba coast",
-     "src": "pixabay",
-     "free": true,
-     "lt": [
-      "Cuba",
-      "hoy"
-     ]
     },
     {
      "photo": "Salamanca universidad siglo XVI",
@@ -3606,6 +3613,35 @@
      "ai": "jobs/cortes/ai_free/u38_0.jpg"
     },
     {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -99.5,
+       18.6,
+       -97.4,
+       19.9
+      ],
+      "title": "Tlaxcala y Cholula",
+      "points": [
+       {
+        "name": "Tlaxcala",
+        "lon": -98.24,
+        "lat": 19.31
+       },
+       {
+        "name": "Cholula",
+        "lon": -98.3,
+        "lat": 19.06
+       },
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       }
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u38_1.jpg"
     },
     {
@@ -3696,6 +3732,35 @@
      "video": "Cholula pyramid",
      "src": "pixabay",
      "free": true
+    },
+    {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -99.5,
+       18.6,
+       -97.4,
+       19.9
+      ],
+      "title": "Tlaxcala y Cholula",
+      "points": [
+       {
+        "name": "Tlaxcala",
+        "lon": -98.24,
+        "lat": 19.31
+       },
+       {
+        "name": "Cholula",
+        "lon": -98.3,
+        "lat": 19.06
+       },
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       }
+      ]
+     }
     },
     {
      "ai": "jobs/cortes/ai_free/u40_2.jpg"
@@ -4177,6 +4242,35 @@
      "video_ia": "u51_3"
     },
     {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -99.4,
+       19.2,
+       -98.8,
+       19.6
+      ],
+      "title": "Tenochtitlan, noviembre de 1519",
+      "points": [
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       },
+       {
+        "name": "Iztapalapa",
+        "lon": -99.06,
+        "lat": 19.36
+       },
+       {
+        "name": "Texcoco",
+        "lon": -98.88,
+        "lat": 19.51
+       }
+      ]
+     }
+    },
+    {
      "photo": "Tenochtitlan Codex Mendoza",
      "src": "commons,loc,europeana,smithsonian"
     },
@@ -4247,6 +4341,13 @@
      "ai": "jobs/cortes/ai_free/u52_2.jpg"
     },
     {
+     "card": {
+      "type": "counter",
+      "to": 260,
+      "label": "Con Cortés contra Narváez"
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u52_3.jpg"
     },
     {
@@ -4270,6 +4371,35 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u53_0.jpg"
+    },
+    {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -99.4,
+       19.2,
+       -98.8,
+       19.6
+      ],
+      "title": "Tenochtitlan, noviembre de 1519",
+      "points": [
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       },
+       {
+        "name": "Iztapalapa",
+        "lon": -99.06,
+        "lat": 19.36
+       },
+       {
+        "name": "Texcoco",
+        "lon": -98.88,
+        "lat": 19.51
+       }
+      ]
+     }
     },
     {
      "video": "bonfire night embers",

@@ -94,8 +94,8 @@ MAPS2 = {
 def mapa_extra(n, t):
     if re.search(r'Medell|Extremadura', t) and 4 <= n <= 5: return 'medel'
     if re.search(r'Española|Cuba', t) and 5 <= n <= 8: return 'antillas'
-    if re.search(r'Iztapalapa|calzada|Tenochtitlan', t) and 44 <= n <= 50: return 'lago'
-    if re.search(r'Tlaxcal|Cholula', t) and 30 <= n <= 37: return 'tlax'
+    if re.search(r'Iztapalapa|calzada|Tenochtitlan', t) and 44 <= n <= 53: return 'lago'
+    if re.search(r'Tlaxcal|Cholula', t) and 30 <= n <= 43: return 'tlax'
     if re.search(r'Otumba|retirada|Noche', t) and 55 <= n <= 62: return 'otum'
     if re.search(r'bergant|cerco|asedio|calzada', t) and n >= 64: return 'sitio'
 VAR = {
@@ -128,8 +128,8 @@ VCUENTA = {}
 CONT = {8: [(11, 'Barcos de la flota'), (500, 'Soldados españoles')], 27: [(400, 'Soldados hacia el interior'), (1300, 'Guerreros totonacas')],
         28: [(300, 'Kilómetros hasta Tenochtitlan')], 35: [(10000, 'Hombres de Tlaxcala')], 41: [(200000, 'Habitantes de Tenochtitlan')],
         49: [(900, 'Hombres de Narváez')], 51: [(1300, 'Españoles con Cortés')], 62: [(13, 'Bergantines')], 36: [(20, 'Días en Cholula')],
-        10: [(8, 'Años de náufrago')], 22: [(8, 'Presagios')], 47: [(650, 'Cráneos hallados en el Huei Tzompantli')],
-        50: [(400, 'Españoles en la ciudad')], 52: [(80, 'Hombres con Alvarado')], 76: [(75, 'Días de asedio')]}
+        10: [(8, 'Años de náufrago')], 4: [(781, 'Años de Reconquista (711-1492)')], 22: [(8, 'Presagios')], 47: [(650, 'Cráneos hallados en el Huei Tzompantli')],
+        50: [(400, 'Españoles en la ciudad')], 52: [(80, 'Hombres con Alvarado'), (260, 'Con Cortés contra Narváez')], 76: [(75, 'Días de asedio')]}
 def capa(n, t, base):
     extra = []; usados = set()
     for b in base:

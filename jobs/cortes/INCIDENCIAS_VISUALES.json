@@ -695,6 +695,18 @@
    "rechazadas": 11,
    "causa": "iglesias/catedral barroca al fondo en escenas post-conquista y Tenochtitlan",
    "accion": "refuerzo anti-iglesia en tandas 3-7; rechazadas en tanda_09"
+  },
+  {
+   "tanda": 3,
+   "aprobadas90": 34,
+   "rechazadas": 13,
+   "causa": "el refuerzo \"Tenochtitlan sin iglesias\" se aplico tambien a escenas de Espana/Cuba/Maya: aparecio Tenochtitlan al fondo y vestuario mexica en Maya",
+   "accion": "refuerzos por ubicacion (u<=8 Espana/Cuba, 9-13 Maya, >=36 Tenochtitlan); rechazadas a tanda_09"
   }
+ ],
+ "lecciones": [
+  "No reintentar un Run Model sin comprobar antes el estado (contador/creditos): un \"undefined\" no significa que no se ejecutara. Se pagaron 2 series.",
+  "Todo refuerzo de ambientacion debe depender de la ubicacion de la escena, no aplicarse en bloque.",
+  "El carrusel de Weave acumula resultados y puede recibir resultados tardios: esperar a que el total sea estable antes de descargar."
  ]
 }

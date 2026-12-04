@@ -108,12 +108,10 @@ def toma(q, n):
 LUGARES = [
  (r'volc|Popocat|Iztac|sierra|montañ', ['Popocatepetl volcano', 'Popocatepetl eruption smoke', 'Iztaccihuatl mountain'], 'Popocatépetl;hoy'),
  (r'Cholula', ['Cholula pyramid', 'Cholula church volcano'], 'Cholula;hoy'),
- (r'Tenochtit|lago|canal|canoa|calzada', ['Xochimilco canals boats', 'Xochimilco trajinera', 'Mexico lake reeds water'], 'Mexico;hoy'),
- (r'Templo Mayor|templo|pirámide', ['Mexico City cathedral Zocalo', 'Teotihuacan pyramid', 'Teotihuacan aerial'], 'México;hoy'),
  (r'Veracruz|costa|playa|naves|barcos|flota|mar\b', ['sea waves ocean', 'ocean waves rocks', 'caribbean sea coast', 'stormy sea waves'], None),
  (r'Cozumel', ['Cozumel beach'], 'Cozumel;hoy'),
  (r'selva|Tabasco|Centla|río', ['tropical river jungle', 'jungle river aerial', 'rainforest mist'], None),
- (r'Tlaxcal|marcha|camino', ['Mexico mountains landscape', 'Mexico valley aerial', 'Mexican highlands clouds'], None),
+ (r'Tlaxcal|marcha|camino', ['Mexico mountains landscape', 'Mexican highlands clouds'], None),
  (r'Cuba', ['Cuba coast'], 'Cuba;hoy'),
  (r'noche|fuego|antorch|incendi', ['fire flames night', 'bonfire night embers'], None),
 ]

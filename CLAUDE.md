@@ -53,3 +53,14 @@ Todo por el Chrome externo (sobre §16 de v20: donde diga «navegador integrado�
 
 - **Carpeta local (4-12-2026):** todo lo que se cree en local de un documental va en `C:\Users\verge\Desktop\CLAUDE\DocuVox\<nombre del documental>` (una carpeta por documental). Las descargas del navegador caen en Descargas y hay que traspasarlas a esa carpeta del proyecto.
 - **Imagenes IA por lotes con Weave:** sigue `docs/WEAVE_LOTES.md`. Descarga SIN dialogos con `fabrica/weave_batch/descargar_weave.js` (no usar «Download all»: abre un «Guardar como» que bloquea el trabajo desatendido), luego traspasar de Descargas a la carpeta del proyecto e importar con `fabrica/weave_batch/importar.py`.
+
+## IMAGENES IA: TOLERANCIA CERO A ERRORES HISTORICOS (regla permanente, 4-12-2026)
+Se aplica a todos los documentales. Incidente: en «Hernan Cortes» las tandas de 50 con Flux Fast salieron con romanos, fusiles, gafas, pagodas y uniformes modernos (40 % rechazado o revisable en la tanda 1; ~60 % en la 2).
+1. **Calidad ANTES de generar:** prohibido lanzar una tanda de 50 sin validar antes con 5 escenas dificiles (soldados de la epoca, guerreros del otro bando, personaje femenino clave, protagonista, arquitectura clave). Solo se escala el tamano de tanda si esas pruebas pasan.
+2. Cada prompt es autosuficiente: ano aproximado, territorio, civilizacion, vestuario, armamento, arquitectura. Prohibido «ancient soldiers/warriors/empire/royal palace» sin civilizacion y periodo. No basta una coletilla generica al final.
+3. Biblioteca de referencias historicas verificadas por documental (`docs/BIBLIA_VISUAL_<id>.md`) con bloques de personaje INVARIABLES, reutilizados literalmente.
+4. QC imagen a imagen (rigor historico, fidelidad a la escena, identidad, continuidad, anatomia, composicion). Las hojas de contacto son solo la primera pasada; inspeccionar las dudosas. Se revisa tambien el material ya existente: descargada no es aprobada.
+5. Lo RECHAZADO o REVISABLE se mueve a `ai_free_cuarentena/` y vuelve a `pendientes_ai.txt`: nunca entra en recursos ni en el montaje hasta aprobarse.
+6. Modelo segun dificultad: Flux Fast para paisajes/ambientes; Flux Fast con validacion reforzada para soldados, batallas y arquitectura; modelo superior con referencias SOLO para las escenas donde el modelo barato falle sistematicamente, con el coste comunicado antes.
+7. Sin duplicados: registrar claves y hashes; no descargar, importar ni regenerar lo que ya existe bien.
+8. Los gastos de pago se comunican antes y no se encadenan tandas sin revisar la anterior.

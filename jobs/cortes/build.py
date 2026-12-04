@@ -106,15 +106,16 @@ def toma(q, n):
         if CUENTA.get(v, 0) < 3 and n - ULT.get(v, -9) >= 2:
             CUENTA[v] = CUENTA.get(v, 0) + 1; ULT[v] = n; return v
 LUGARES = [
- (r'volc|Popocat|Iztac|sierra|montañ', 'Popocatepetl volcano', 'Popocatépetl;hoy'),
- (r'Cholula', 'Cholula pyramid', 'Cholula;hoy'),
- (r'Tenochtit|lago|canal|canoa|calzada', 'Xochimilco canals boats', 'Canales de Xochimilco;hoy'),
- (r'Templo Mayor|templo', 'Mexico City cathedral Zocalo', 'Ciudad de México;hoy'),
- (r'Veracruz|costa|playa|naves|barcos|flota', 'sea waves ocean', None),
- (r'Cozumel', 'Cozumel beach', 'Cozumel;hoy'),
- (r'selva|Tabasco|Centla|río', 'tropical river jungle', None),
- (r'Tlaxcal', 'Mexico mountains landscape', None),
- (r'Cuba', 'Cuba coast', 'Cuba;hoy'),
+ (r'volc|Popocat|Iztac|sierra|montañ', ['Popocatepetl volcano', 'Popocatepetl eruption smoke', 'Iztaccihuatl mountain'], 'Popocatépetl;hoy'),
+ (r'Cholula', ['Cholula pyramid', 'Cholula church volcano'], 'Cholula;hoy'),
+ (r'Tenochtit|lago|canal|canoa|calzada', ['Xochimilco canals boats', 'Xochimilco trajinera', 'Mexico lake reeds water'], 'Mexico;hoy'),
+ (r'Templo Mayor|templo|pirámide', ['Mexico City cathedral Zocalo', 'Teotihuacan pyramid', 'Teotihuacan aerial'], 'México;hoy'),
+ (r'Veracruz|costa|playa|naves|barcos|flota|mar\b', ['sea waves ocean', 'ocean waves rocks', 'caribbean sea coast', 'stormy sea waves'], None),
+ (r'Cozumel', ['Cozumel beach'], 'Cozumel;hoy'),
+ (r'selva|Tabasco|Centla|río', ['tropical river jungle', 'jungle river aerial', 'rainforest mist'], None),
+ (r'Tlaxcal|marcha|camino', ['Mexico mountains landscape', 'Mexico valley aerial', 'Mexican highlands clouds'], None),
+ (r'Cuba', ['Cuba coast'], 'Cuba;hoy'),
+ (r'noche|fuego|antorch|incendi', ['fire flames night', 'bonfire night embers'], None),
 ]
 VCUENTA = {}
 CONT = {8: [(11, 'Barcos de la flota'), (500, 'Soldados españoles')], 27: [(400, 'Soldados hacia el interior'), (1300, 'Guerreros totonacas')],
@@ -133,10 +134,14 @@ def capa(n, t, base):
     while len(extra) < k and i < 16:
         v = toma(FALLBACK[(n + i) % len(FALLBACK)], n); i += 1
         if v: extra.append(dict(photo=v, src='commons,loc,europeana,smithsonian'))
-    for rx, q, lt in LUGARES:
-        if re.search(rx, t, re.I) and VCUENTA.get(q, 0) < 4:
-            VCUENTA[q] = VCUENTA.get(q, 0) + 1
-            extra.insert(0, _c(dict(video=q, src='pixabay', free=True, lt=lt.split(';') if lt else None))); break
+    nv = 0
+    for rx, qs, lt in LUGARES:
+        if nv >= (2 if len(base) >= 5 else 1): break
+        if re.search(rx, t, re.I):
+            q = next((x for x in qs if VCUENTA.get(x, 0) < 3), None)
+            if q:
+                VCUENTA[q] = VCUENTA.get(q, 0) + 1; nv += 1
+                extra.insert(0, _c(dict(video=q, src='pixabay', free=True, lt=lt.split(';') if lt and VCUENTA[q] == 1 else None)))
     extra = extra[:k + 1]
     out = []; ia = iter(extra)
     for i, s in enumerate(base):

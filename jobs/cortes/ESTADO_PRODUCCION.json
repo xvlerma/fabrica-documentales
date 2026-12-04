@@ -36,12 +36,16 @@
   {
    "id": "F05",
    "nombre": "Motor de prompts 6C + selector de modelo + catalogo de modelos/precios",
-   "estado": "pendiente"
+   "estado": "en_ejecucion",
+   "evidencia": "fabrica/modelos_imagen.json",
+   "nota": "falta motor de prompts por categoria"
   },
   {
    "id": "F06",
    "nombre": "Validacion experimental por categoria (muestra -> evaluar -> corregir -> revalidar -> escalar)",
-   "estado": "pendiente"
+   "estado": "en_ejecucion",
+   "evidencia": "Flux Fast 2/5; GPT Image 2.6 3/3 en categorias dificiles",
+   "nota": "faltan categorias: protagonistas Moctezuma/Cuauhtemoc/Alvarado, barcos, caballeria, batalla"
   },
   {
    "id": "F07",
@@ -158,5 +162,5 @@
    "estado": "pendiente"
   }
  ],
- "actualizado": "2026-12-04 01:12"
+ "actualizado": "2026-12-04 01:19"
 }

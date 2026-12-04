@@ -1,0 +1,19 @@
+{
+ "_nota": "Catalogo vivo de modelos de imagen (Weave). Actualizar tras cada validacion. Precio = creditos por imagen a ajustes por defecto.",
+ "elegir_por_dificultad": {
+  "baja (paisaje, objeto, atmosfera sin personas)": "Flux Fast (0.4) si la muestra pasa; si no, GPT Image 2.6",
+  "media (arquitectura, reconstruccion, escena colectiva)": "GPT Image 2.6 (2)",
+  "alta (protagonistas, batallas, uniformes, primeros planos, armas de epoca)": "GPT Image 2.6 (2); Nano Banana (3) como alternativa"
+ },
+ "modelos": {
+  "Flux Fast": {"id":"zE9WAgeGgEYnZmIspEGn","precio":0.4,"estado":"RESTRINGIDO",
+    "observado":"Validacion 4-12-2026: FALLA en soldados (cascos griegos/romanos, fusiles modernos), guerreros mexicas (armaduras romanas, escudos metalicos) y Tenochtitlan (piramide maya + tejas europeas). 40-60% de rechazo en tandas de 50. OK en retratos de Cortes y Malintzin y en paisajes. Sin imagen de referencia."},
+  "GPT Image 2.6": {"id":"96f53e1c-465d-44d6-90fd-38bcb9fada66","precio":2,"estado":"RECOMENDADO",
+    "params":{"size":"1536x864","quality":"medium","output_format":"jpeg"},
+    "observado":"Validacion 4-12-2026: 3/3 escenas dificiles correctas (morriones, arcabuz, ballesta, estoque; guerreros aguila con tlahuiztli, chimalli y macuahuitl; Tenochtitlan con Templo Mayor rojo y azul, calzadas, chinampas, volcanes). Admite imagen de referencia (image_1..16)."},
+  "Nano Banana": {"id":"cXDqkhpo0Ul0hhWb5zFA","precio":3,"estado":"ALTERNATIVA",
+    "observado":"Soldados correctos pero cascos genericos; guerreros en silueta; Tenochtitlan aerea de aspecto moderno. Admite referencias."},
+  "Flux 2 Pro": {"id":"e1c97d9d-2911-484f-a557-1436c5c9341f","precio":5,"estado":"DESCARTADO",
+    "observado":"Un prompt de soldados con arcabuces bloqueado por el filtro de contenido; resultados con tricornios y volcan tipo Fuji."}
+ }
+}

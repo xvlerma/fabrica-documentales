@@ -662,5 +662,21 @@
    "accion": "cuarentena",
    "coste_creditos": 0.4
   }
+ ],
+ "validaciones": [
+  {
+   "fecha": "2026-12-04",
+   "categoria": "5 escenas dificiles",
+   "modelo": "Flux Fast",
+   "resultado": "2/5 (Cortes, Malintzin OK; soldados, guerreros, Tenochtitlan RECHAZADAS)",
+   "creditos": 2
+  },
+  {
+   "fecha": "2026-12-04",
+   "categoria": "soldados, guerreros, Tenochtitlan (prompts v2 positivos)",
+   "modelo": "GPT Image 2.6 / Nano Banana / Flux 2 Pro",
+   "resultado": "GPT Image 2.6 3/3 aprobadas; Nano Banana parcial; Flux 2 Pro descartado",
+   "creditos": 25
+  }
  ]
 }

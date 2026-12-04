@@ -1,5 +1,5 @@
 # CHECKLIST MAESTRA — HERNAN CORTES - LA CONQUISTA DE MEXICO (HISTORIA COMPLETA)
-_Actualizada: 2026-12-04 01:12 · solo 'validada' cuenta como entregable_
+_Actualizada: 2026-12-04 01:19 · solo 'validada' cuenta como entregable_
 
 | Fase | Estado | Descripcion | Evidencia / nota |
 |---|---|---|---|
@@ -8,8 +8,8 @@ _Actualizada: 2026-12-04 01:12 · solo 'validada' cuenta como entregable_
 | F02 | completada | Guion completo y verificado (hechos, cifras, fechas, fuentes; linea editorial conservadora no fanatica) | jobs/cortes/guion.md verificacion de hechos final en F28 |
 | F03 | en_ejecucion | Preproduccion visual: biblia historica y visual, fichas de personajes/lugares, catalogo vestuario-armas-arquitectura-transporte, paleta, mapa de continuidad, catalogo de anacronismos | docs/BIBLIA_VISUAL_cortes.md (parcial)  |
 | F04 | validada | Auditoria retrospectiva de las imagenes existentes (hoja a hoja, cuarentena) | 210 imagenes revisadas en 11 hojas; 71 a cuarentena (registro_incidencias.jsonl)  |
-| F05 | pendiente | Motor de prompts 6C + selector de modelo + catalogo de modelos/precios |   |
-| F06 | pendiente | Validacion experimental por categoria (muestra -> evaluar -> corregir -> revalidar -> escalar) |   |
+| F05 | en_ejecucion | Motor de prompts 6C + selector de modelo + catalogo de modelos/precios | fabrica/modelos_imagen.json falta motor de prompts por categoria |
+| F06 | en_ejecucion | Validacion experimental por categoria (muestra -> evaluar -> corregir -> revalidar -> escalar) | Flux Fast 2/5; GPT Image 2.6 3/3 en categorias dificiles faltan categorias: protagonistas Moctezuma/Cuauhtemoc/Alvarado, barcos, caballeria, batalla |
 | F07 | en_ejecucion | Generacion de imagenes pendientes |  137+ pendientes; no lanzar tanda sin F06 |
 | F08 | pendiente | Regeneracion de rechazadas |   |
 | F09 | pendiente | Auditoria visual definitiva 0-100 (ninguna rechazada en montaje) |   |

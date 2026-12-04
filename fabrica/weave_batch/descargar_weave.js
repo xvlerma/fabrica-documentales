@@ -18,7 +18,7 @@ const btn=a=>document.querySelector(`button[aria-label="${a}"]`);
 const idx=()=>+counter().textContent.split('/')[0], total=+counter().textContent.split('/')[1];
 let g=0; while(idx()>cfg.start&&g++<400){ev(btn('Previous item'));await sleep(120);}
 g=0; while(idx()<cfg.start&&g++<400){ev(btn('Next item'));await sleep(120);}
-const full=async()=>{for(let t=0;t<40;t++){const im=[...document.querySelectorAll('img')].find(i=>i.naturalWidth==1344);if(im)return im;await sleep(250);}throw new Error('sin imagen 1344 en '+idx());};
+const full=async()=>{for(let t=0;t<40;t++){const im=[...document.querySelectorAll('img')].find(i=>i.naturalWidth>=1000);if(im)return im;await sleep(250);}throw new Error('sin imagen full-res en '+idx());};
 const T=new Uint32Array(256).map((_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^(n>>>1):n>>>1;return n>>>0;});
 const crc=u=>{let c=~0;for(const b of u)c=T[(c^b)&255]^(c>>>8);return ~c>>>0;};
 const files=[]; const N=total-cfg.start+1;

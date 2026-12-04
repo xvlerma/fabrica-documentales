@@ -27,6 +27,9 @@ def faltan_recursos(job_dir):
         if not os.path.exists(f'{job_dir}/video_ia/{i}.mp4'): f.append(f'clip de vídeo IA {i}')
     for i in _j(f'{job_dir}/anim_planos.json'):
         if not os.path.exists(f'{job_dir}/anim/{i}.mp4'): f.append(f'animación {i}')
+    if os.path.exists(f'{job_dir}/auditoria_visual.json') or os.path.exists(f'{job_dir}/ai_free_cuarentena'):
+        import subprocess, sys
+        if subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'auditor_visual.py'), 'verificar', job_dir], capture_output=True).returncode: f.append('auditoria visual: hay imagenes sin auditar/rechazadas/revisables (auditor_visual.py verificar)')
     p = f'{job_dir}/pendientes_ai.txt'
     if os.path.exists(p) and open(p).read().strip(): f.append('pendientes_ai.txt no está vacío')
     return f

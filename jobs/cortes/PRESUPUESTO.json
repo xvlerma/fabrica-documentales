@@ -1,8 +1,8 @@
 {
  "moneda": "creditos Weave (Figma)",
  "inicio_sesion": 1971,
- "saldo_ultimo_leido": 1503,
- "gastado_en_sesion": 452.2,
+ "saldo_ultimo_leido": 1407,
+ "gastado_en_sesion": 548.2,
  "coste_flux_fast_16_9": 0.4,
  "autorizado": "consumir creditos de suscripciones actuales optimizando coste; NO nuevas suscripciones ni cargos extra",
  "historico": [
@@ -38,6 +38,11 @@
    "fecha": "2026-12-04",
    "concepto": "tanda 3 GPT x48 EJECUTADA DOS VECES por error de reintento (2x94 cr aprox). Segunda serie descartada (duplicados)",
    "saldo": 1503
+  },
+  {
+   "fecha": "2026-12-04",
+   "concepto": "tanda 4 GPT x48 (96 cr)",
+   "saldo": 1407
   }
  ]
 }

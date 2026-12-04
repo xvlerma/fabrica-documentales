@@ -1,12 +1,18 @@
 # Paquete de publicación · Hernán Cortés (cortes)
 
-## Títulos
-- **A (principal):** Hernán Cortés y Tenochtitlan: la caída de un imperio en 2 años
-- **B (test A/B):** Hernán Cortés - La conquista de México (Historia completa)
+## Título (docs/MINIATURAS.md: «Gancho: subtítulo | DocuVox», ≤60)
+Hernán Cortés: cómo cayó Tenochtitlan | DocuVox  (47 caracteres)
+(«Historia completa», «conquista de México» y demás palabras clave van en la descripción y las etiquetas)
 
-## Miniatura
-- A: «CORTÉS» / caja «500 CONTRA UN IMPERIO» / «LA CAÍDA DE TENOCHTITLAN» (cortes_miniatura_A.jpg)
-- B: «TENOCHTITLAN» / caja «CAYÓ EN 2 AÑOS» (cortes_miniatura_B.jpg)
+## Miniatura · entrega según docs/MINIATURAS.md §6
+(a) Plantilla **B · Escena**: el episodio es la caída de una ciudad; no hay retrato fiable de Cortés que no sea un óleo posterior, y la regla prohíbe generar su cara con IA sin referencia. Un lugar con identidad (Tenochtitlan en el lago, con los volcanes) es un único punto focal.
+(b) Gancho «TENOCHTITLAN» · caja «CAYÓ EN 2 AÑOS» (4 palabras). Cifra sustentada en el vídeo: entrada el 8-11-1519, caída el 13-08-1521.
+(c) Imagen: IA ya aprobada en la auditoría imagen a imagen (u41_1, Flux/GPT Image, biblia visual de cortes): conquistadores de espaldas o de perfil, morriones y petos de c. 1520, Tenochtitlan con el Templo Mayor doble, calzadas, chinampas y canoas, Popocatépetl e Iztaccíhuatl al fondo. Comprobado sin anacronismos (sin uniformes modernos, sin pagodas, sin armas de fuego posteriores). Sin caras reconocibles en primer plano.
+(d) Título: Hernán Cortés: cómo cayó Tenochtitlan | DocuVox
+(e) Variante B (test, **H1**: archivo real frente a IA): MISMO layout y texto con el mapa de Tenochtitlan de 1524 (Núremberg, Friedrich Peypus, dominio público, Wikimedia Commons). Solo cambia la imagen.
+(f) Notas propias: jerarquía 8 (un foco, dos niveles de texto) · legibilidad a 170 px 8 (gancho y caja se leen en _170.jpg) · saturación 7 (grading común aplicado; la IA sigue algo cálida) · coherencia con el catálogo 8 (mismo sistema, sin fórmula de clic) · sensación de IA 6 en A (escena IA cuidada, pero se nota) / 9 en B (archivo real).
+Lista de control: palabras 4 ≤ 6 ✓ · una caja ✓ · legible a 170 px ✓ · grading y grano ✓ · sin fórmula de clic ✓ · sin anacronismos ✓ · sin imagen repetida de episodios recientes ✓ · sin elementos identificativos ✓
+Archivos: publicar/cortes_miniatura_A.jpg (IA) · publicar/cortes_miniatura_B.jpg (mapa 1524) · publicar/cortes_portada_1400.jpg (iVoox/Spotify)
 
 ## Descripción (YouTube)
 ¿Cómo pudieron unos quinientos españoles derribar en dos años el imperio más poderoso de América? Hernán Cortés, Moctezuma, Malintzin y Tenochtitlan: la historia completa de la conquista de México, de la salida de Cuba en 1519 a la caída de la ciudad el 13 de agosto de 1521.

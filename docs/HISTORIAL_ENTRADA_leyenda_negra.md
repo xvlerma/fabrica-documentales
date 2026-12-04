@@ -12,3 +12,10 @@
 - iVoox: términos marcados; pendiente captcha del usuario y portada.
 - Pendiente: A/B de miniatura, vidIQ, Instagram, listas extra, medición a 48 h y 7 días.
 - Lecciones y recetas: `docs/LECCIONES_PUBLICACION.md`.
+
+## Actualización 4-12-2026
+- iVoox: episodio enviado y creado (términos aceptados con autorización de Joaquin; sin captcha esta vez). Sin portada propia (usa la del programa); categoría Historia, castellano.
+- Test A/B de miniatura iniciado en YouTube Studio (A = actual, B = `jobs/leyenda_negra/miniaturas/B.jpg`), estado «En curso». Medir resultado cuando Studio lo cierre.
+- El vídeo ya estaba en 2 listas de reproducción.
+- TikTok: los 5 Shorts publicados con etiqueta de IA.
+- Pendiente: sustituir Shorts antiguos de YouTube (no borrados), vidIQ, Instagram, medición 48 h y 7 días.

@@ -179,6 +179,8 @@ for u in VP['units']:
     shots = capa(n, u['t'], shots)
     shots = [x for x in shots if not any(b in str(x.get('photo', '')) for b in MALAS)]
     U.append(_c(dict(k='N', text=u['t'], voice=u['sp'], shots=shots, url=_voz(n), gen=u.get('gen'))))
+    if n == 3:  # título del documental tras el prólogo (petición del creador, 4-12-2026)
+        U.append(dict(k='T', secs=5.5, sting='tema', chapter=False, card=dict(type='title', title='Hernán Cortés', sub='La conquista de México · La historia completa')))
 job = {
  'id': 'cortes', 'title': 'Hernán Cortés y Tenochtitlan: la caída de un imperio en 2 años', 'channel': 'DocuVox', 'stage': stage, 'perfil': 'mixto',
  'align': True, 'align_model': 'small', 'no_pad': True, 'reuse': {'max': 1}, 'auto_sfx': {}, 'sfx_max': 5,

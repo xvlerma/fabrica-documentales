@@ -22,7 +22,11 @@ def _get(url, headers=None, tries=7):
             if w > 0: time.sleep(w)
             _last[host] = time.time()
         try:
-            req = urllib.request.Request(url, headers={'User-Agent': UA, **(headers or {})})
+            _h = {'User-Agent': UA}
+            if 'elevenlabsusercontent.com' in host:  # el CDN firmado rechaza clientes sin cabeceras de navegador
+                _h = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36',
+                      'Accept': '*/*', 'Referer': 'https://elevenlabs.io/', 'Origin': 'https://elevenlabs.io'}
+            req = urllib.request.Request(url, headers={**_h, **(headers or {})})
             with urllib.request.urlopen(req, timeout=60) as r: return r.read()
         except Exception as e:
             if i == tries - 1: raise

@@ -21,3 +21,8 @@ CLAUDE.md exige declaración veraz. La orden «YouTube: IA NO» choca con eso: e
 
 ## Incidente de seguridad
 `jobs/cortes/weave_urls.json` (URLs firmadas de Weave, caducan ~10-12-2026) estuvo versionado en commits antiguos. Ya sacado del seguimiento y en .gitignore; el historial lo conserva hasta que caduquen. No reescribir historia sin orden del creador.
+
+## Estado 2026-12-04 (tras tanda 11)
+- Imagenes IA COMPLETAS: pendientes_ai.txt vacio, auditor_visual verificar OK (F07-F09 validadas). Saldo Weave ~993 (1017 - 24 de prueba de clip).
+- F10 clips (23): prueba con Weave "Wan Video" (24 cr, 832x480, id jI2d0iV6d31kakRAx1XV, entrada image=URL raw de ai_free + prompt) funciona, pero (a) baja resolucion, (b) la shell NO alcanza blobs.figma.com (403) y (c) la descarga por Chrome (a.click con blob) del mp4 NO llega a Descargas (si funciono con el zip de imagenes). Veo 3.1 = 90 cr c/u (23 = 2070, no cabe). Opciones: Hailuo/PixVerse/Dreamina/Kling en el Chrome externo (sesiones de suscripcion) con su boton de descarga; o investigar por que falla la descarga del blob mp4.
+- Lo demas sigue pendiente: F11 mapas, F12 licencias, F13 locucion, F14 musica, casting, revision, render unico, publicacion.

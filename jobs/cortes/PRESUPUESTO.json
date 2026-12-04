@@ -1,8 +1,8 @@
 {
  "moneda": "creditos Weave (Figma)",
  "inicio_sesion": 1971,
- "saldo_ultimo_leido": 1311,
- "gastado_en_sesion": 644.2,
+ "saldo_ultimo_leido": 1215,
+ "gastado_en_sesion": 740.2,
  "coste_flux_fast_16_9": 0.4,
  "autorizado": "consumir creditos de suscripciones actuales optimizando coste; NO nuevas suscripciones ni cargos extra",
  "historico": [
@@ -48,6 +48,11 @@
    "fecha": "2026-12-04",
    "concepto": "tanda 5 GPT x48 (96 cr)",
    "saldo": 1311
+  },
+  {
+   "fecha": "2026-12-04",
+   "concepto": "tanda 6 GPT x48 (96 cr)",
+   "saldo": "~1215"
   }
  ]
 }

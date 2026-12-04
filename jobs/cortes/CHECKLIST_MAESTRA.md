@@ -1,5 +1,5 @@
 # CHECKLIST MAESTRA — HERNAN CORTES - LA CONQUISTA DE MEXICO (HISTORIA COMPLETA)
-_Actualizada: 2026-12-04 01:25 · solo 'validada' cuenta como entregable_
+_Actualizada: 2026-12-04 01:31 · solo 'validada' cuenta como entregable_
 
 | Fase | Estado | Descripcion | Evidencia / nota |
 |---|---|---|---|
@@ -10,7 +10,7 @@ _Actualizada: 2026-12-04 01:25 · solo 'validada' cuenta como entregable_
 | F04 | validada | Auditoria retrospectiva de las imagenes existentes (hoja a hoja, cuarentena) | 210 imagenes revisadas en 11 hojas; 71 a cuarentena (registro_incidencias.jsonl)  |
 | F05 | validada | Motor de prompts 6C + selector de modelo + catalogo de modelos/precios | fabrica/motor_prompts.py + kit_epoca.json + modelos_imagen.json + docs/WEAVE_LOTES.md falta motor de prompts por categoria |
 | F06 | validada | Validacion experimental por categoria (muestra -> evaluar -> corregir -> revalidar -> escalar) | GPT Image 2.6: 3/3 dificiles + 10/10 categorias (hoja de 10) faltan categorias: protagonistas Moctezuma/Cuauhtemoc/Alvarado, barcos, caballeria, batalla |
-| F07 | en_ejecucion | Generacion de imagenes pendientes |  tanda 1/7 lanzada (48 img, 96 cr). Plan: 197 pendientes + 139 regeneradas con GPT para homogeneidad |
+| F07 | en_ejecucion | Generacion de imagenes pendientes |  tanda1 importada+auditada (40x90,4x85 rev,4 rech); tandas 2-7 pendientes + tanda_08 (4 rechazadas reforzadas) |
 | F08 | pendiente | Regeneracion de rechazadas |   |
 | F09 | pendiente | Auditoria visual definitiva 0-100 (ninguna rechazada en montaje) |   |
 | F10 | pendiente | Clips IA (23) y animaciones |   |

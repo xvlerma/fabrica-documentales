@@ -677,6 +677,16 @@
    "modelo": "GPT Image 2.6 / Nano Banana / Flux 2 Pro",
    "resultado": "GPT Image 2.6 3/3 aprobadas; Nano Banana parcial; Flux 2 Pro descartado",
    "creditos": 25
+  },
+  {
+   "tanda": 1,
+   "modelo": "GPT Image 2.6",
+   "n": 48,
+   "aprobadas90": 40,
+   "revisadas85": 4,
+   "rechazadas": 4,
+   "causa": "cupulas/catedral barroca en fondo (Cholula/Tenochtitlan)",
+   "accion": "anadir negativo \"no churches/domes\" y regenerar en tanda 8"
   }
  ]
 }

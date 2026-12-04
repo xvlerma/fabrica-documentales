@@ -102,7 +102,7 @@
  "intro": [
   "assets/intro/docuvox.mp4"
  ],
- "permitir_rerender": "Render 1 (4-12-2026): ~20 tarjetas DOCUVOX de relleno por búsquedas sin candidatos e imágenes equivocadas (Meninas por Diego Velázquez, golondrina por Moctezuma, mapa moderno, gráfico por mapa de Upsala). Motor corregido (sin relleno de marca) y búsquedas malas retiradas; casting 2 revisado a mano: qpicks.json descarta candidatos equivocados.",
+ "permitir_rerender": "Render 1 (4-12-2026): ~20 tarjetas DOCUVOX de relleno por búsquedas sin candidatos e imágenes equivocadas (Meninas por Diego Velázquez, golondrina por Moctezuma, mapa moderno, gráfico por mapa de Upsala). Motor corregido (sin relleno de marca) y búsquedas malas retiradas; casting 2 revisado a mano: qpicks.json descarta candidatos equivocados. Render 2: rótulo CUAUHTÉMOC sobre mujer del Códice Azcatitlan, João V por Carlos V, Fernández Varela por Cortés, grabado inglés de Portsmouth por Cozumel: corregidos en qpicks; render 3.",
  "seed": 43,
  "qpicks": {
   "video:fire flames night": [
@@ -386,29 +386,16 @@
    },
    {
     "kind": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Cowdray_engraving-full-lowres.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "w": 750,
-    "h": 250,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Frol_de_la_mar_in_roteiro_de_malaca.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 1422,
+    "h": 1817,
     "dur": 0,
-    "title": "File:Cowdray engraving-full-lowres.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/63/Cowdray_engraving-full-lowres.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "James Basire",
+    "title": "File:Frol de la mar in roteiro de malaca.jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Frol_de_la_mar_in_roteiro_de_malaca.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Francisco RodriguesJoaquim de Mello (book author)",
     "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Cowdray_engraving-full-lowres.jpg",
-    "id": "wm8891204"
-   },
-   {
-    "kind": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Cowdray_engraving-straightened.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "w": 728,
-    "h": 224,
-    "dur": 0,
-    "title": "File:Cowdray engraving-straightened.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/04/Cowdray_engraving-straightened.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "James Basire",
-    "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Cowdray_engraving-straightened.jpg",
-    "id": "wm158322751"
+    "page": "https://commons.wikimedia.org/wiki/File:Frol_de_la_mar_in_roteiro_de_malaca.jpeg",
+    "id": "wm18170481"
    }
   ],
   "video:Cozumel beach": [
@@ -452,12 +439,32 @@
    7
   ],
   "photo:carrack 16th century engraving": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Frol_de_la_mar_in_roteiro_de_malaca.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 1422,
+    "h": 1817,
+    "dur": 0,
+    "title": "File:Frol de la mar in roteiro de malaca.jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Frol_de_la_mar_in_roteiro_de_malaca.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Francisco RodriguesJoaquim de Mello (book author)",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Frol_de_la_mar_in_roteiro_de_malaca.jpeg",
+    "id": "wm18170481"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_life_of_Ferdinand_Magellan_and_the_first_circumnavigation_of_the_globe_-_1480-1521_%281891%29_%2814786729003%29.jpg/1920px-The_life_of_Ferdinand_Magellan_and_the_first_circumnavigation_of_the_globe_-_1480-1521_%281891%29_%2814786729003%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2158,
+    "h": 1370,
+    "dur": 0,
+    "title": "File:The life of Ferdinand Magellan and the first circumnavigation of the globe - 1480-1521 (1891) (14786729003).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_life_of_Ferdinand_Magellan_and_the_first_circumnavigation_of_the_globe_-_1480-1521_%281891%29_%2814786729003%29.jpg/1920px-The_life_of_Ferdinand_Magellan_and_the_first_circumnavigation_of_the_globe_-_1480-1521_%281891%29_%2814786729003%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Internet Archive Book Images",
+    "license": "No restrictions",
+    "page": "https://commons.wikimedia.org/wiki/File:The_life_of_Ferdinand_Magellan_and_the_first_circumnavigation_of_the_globe_-_1480-1521_(1891)_(14786729003).jpg",
+    "id": "wm44114229"
+   }
   ],
   "photo:Codex Vaticanus B": [
    4,
@@ -471,14 +478,97 @@
    7
   ],
   "photo:Malinche Lienzo de Tlaxcala": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Chav028-web.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 1024,
+    "h": 768,
+    "dur": 0,
+    "title": "File:Chav028-web.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/86/Chav028-web.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Proyecto de historia pública del Instituto de Investigaciones Históricas, Coordi",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chav028-web.jpg",
+    "id": "wm118218902"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Cortez_%26_La_Malinche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 618,
+    "h": 495,
+    "dur": 0,
+    "title": "File:Cortez & La Malinche.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Cortez_%26_La_Malinche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "unknown Tlaxcalan artists",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Cortez_%26_La_Malinche.jpg",
+    "id": "wm5794374"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lienzo_de_Tlaxcala_-_Detalle_de_Barrios_de_Tlaxcallan.jpg/1920px-Lienzo_de_Tlaxcala_-_Detalle_de_Barrios_de_Tlaxcallan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 5100,
+    "h": 4286,
+    "dur": 0,
+    "title": "File:Lienzo de Tlaxcala - Detalle de Barrios de Tlaxcallan.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lienzo_de_Tlaxcala_-_Detalle_de_Barrios_de_Tlaxcallan.jpg/1920px-Lienzo_de_Tlaxcala_-_Detalle_de_Barrios_de_Tlaxcallan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Juan de la Malinche",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lienzo_de_Tlaxcala_-_Detalle_de_Barrios_de_Tlaxcallan.jpg",
+    "id": "wm71043504"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Lienzo_de_Tlaxcala_Teciquauhtitla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 1043,
+    "h": 949,
+    "dur": 0,
+    "title": "File:Lienzo de Tlaxcala Teciquauhtitla.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Lienzo_de_Tlaxcala_Teciquauhtitla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Lienzo_de_Tlaxcala_Teciquauhtitla.jpg",
+    "id": "wm41898274"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Malinche_Tlaxcala.jpg/1920px-Malinche_Tlaxcala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2741,
+    "h": 2225,
+    "dur": 0,
+    "title": "File:Malinche Tlaxcala.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Malinche_Tlaxcala.jpg/1920px-Malinche_Tlaxcala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Malinche_Tlaxcala.jpg",
+    "id": "wm674793"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Malinche_Tlaxcala.png/1920px-Malinche_Tlaxcala.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2741,
+    "h": 2225,
+    "dur": 0,
+    "title": "File:Malinche Tlaxcala.png",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Malinche_Tlaxcala.png/1920px-Malinche_Tlaxcala.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Malinche_Tlaxcala.png",
+    "id": "wm3641036"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Malinche_Tlaxcala_cropped.jpg/1920px-Malinche_Tlaxcala_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2739,
+    "h": 2223,
+    "dur": 0,
+    "title": "File:Malinche Tlaxcala cropped.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Malinche_Tlaxcala_cropped.jpg/1920px-Malinche_Tlaxcala_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Malinche_Tlaxcala_cropped.jpg",
+    "id": "wm63993573"
+   }
   ],
   "video:Mexico mountains landscape": [
    0,
@@ -488,14 +578,97 @@
    7
   ],
   "photo:Hernán Cortés painting": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Capit%C3%A1n_general%2C_Copia_de_un_retrato_de_Hern%C3%A1n_Cort%C3%A9s%2C_~1485_-_2-12-1547%2C_retrato_an%C3%B3nimo_%281525%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 996,
+    "h": 1442,
+    "dur": 0,
+    "title": "File:Capitán general, Copia de un retrato de Hernán Cortés, ~1485 - 2-12-1547, retrato anónimo (1525).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/36/Capit%C3%A1n_general%2C_Copia_de_un_retrato_de_Hern%C3%A1n_Cort%C3%A9s%2C_~1485_-_2-12-1547%2C_retrato_an%C3%B3nimo_%281525%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Capit%C3%A1n_general,_Copia_de_un_retrato_de_Hern%C3%A1n_Cort%C3%A9s,_~1485_-_2-12-1547,_retrato_an%C3%B3nimo_(1525).jpg",
+    "id": "wm119192391"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Hern%C3%A1n_Cort%C3%A9s%2C_Museo_de_Am%C3%A9rica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 503,
+    "h": 768,
+    "dur": 0,
+    "title": "File:Hernán Cortés, Museo de América.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Hern%C3%A1n_Cort%C3%A9s%2C_Museo_de_Am%C3%A9rica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unidentified painter",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hern%C3%A1n_Cort%C3%A9s,_Museo_de_Am%C3%A9rica.jpg",
+    "id": "wm4663728"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Hern%C3%A1n_Cort%C3%A9s%2C_Toledo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 1277,
+    "h": 1655,
+    "dur": 0,
+    "title": "File:Hernán Cortés, Toledo.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/98/Hern%C3%A1n_Cort%C3%A9s%2C_Toledo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "JoJan",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hern%C3%A1n_Cort%C3%A9s,_Toledo.jpg",
+    "id": "wm81868827"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Hern%C3%A1n_Cort%C3%A9s-recortado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 400,
+    "dur": 0,
+    "title": "File:Hernán Cortés-recortado.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/68/Hern%C3%A1n_Cort%C3%A9s-recortado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unidentified painter",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hern%C3%A1n_Cort%C3%A9s-recortado.jpg",
+    "id": "wm202570462"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Hern%C3%A1n_Cort%C3%A9s_%28Museo_del_Prado%29.jpg/1920px-Hern%C3%A1n_Cort%C3%A9s_%28Museo_del_Prado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2343,
+    "h": 2952,
+    "dur": 0,
+    "title": "File:Hernán Cortés (Museo del Prado).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Hern%C3%A1n_Cort%C3%A9s_%28Museo_del_Prado%29.jpg/1920px-Hern%C3%A1n_Cort%C3%A9s_%28Museo_del_Prado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "José Salomé Pina",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hern%C3%A1n_Cort%C3%A9s_(Museo_del_Prado).jpg",
+    "id": "wm49573230"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Hern%C3%A1n_Cort%C3%A9s_Monroy_y_Pizarro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 1523,
+    "h": 1920,
+    "dur": 0,
+    "title": "File:Hernán Cortés Monroy y Pizarro.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Hern%C3%A1n_Cort%C3%A9s_Monroy_y_Pizarro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "José Salomé Pina",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hern%C3%A1n_Cort%C3%A9s_Monroy_y_Pizarro.jpg",
+    "id": "wm55709562"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Hern%C3%A1n_Cort%C3%A9s_Retrato_Portrait_17th_century.png/1920px-Hern%C3%A1n_Cort%C3%A9s_Retrato_Portrait_17th_century.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2291,
+    "h": 3000,
+    "dur": 0,
+    "title": "File:Hernán Cortés Retrato Portrait 17th century.png",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Hern%C3%A1n_Cort%C3%A9s_Retrato_Portrait_17th_century.png/1920px-Hern%C3%A1n_Cort%C3%A9s_Retrato_Portrait_17th_century.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "G. E.",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hern%C3%A1n_Cort%C3%A9s_Retrato_Portrait_17th_century.png",
+    "id": "wm120687157"
+   }
   ],
   "photo:Aztec codex warriors": [
    0,
@@ -508,13 +681,97 @@
    7
   ],
   "photo:Coatlicue statue": [
-   0,
-   1,
-   2,
-   3,
-   5,
-   6,
-   7
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2013-12-24_Coatlicue_01_anagoria.JPG/1920px-2013-12-24_Coatlicue_01_anagoria.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3010,
+    "h": 4752,
+    "dur": 0,
+    "title": "File:2013-12-24 Coatlicue 01 anagoria.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2013-12-24_Coatlicue_01_anagoria.JPG/1920px-2013-12-24_Coatlicue_01_anagoria.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anagoria",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2013-12-24_Coatlicue_01_anagoria.JPG",
+    "id": "wm30638317"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Aztec_statue_of_Coatlicue%2C_the_earth_goddess.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 1600,
+    "h": 1996,
+    "dur": 0,
+    "title": "File:Aztec statue of Coatlicue, the earth goddess.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Aztec_statue_of_Coatlicue%2C_the_earth_goddess.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "https://www.flickr.com/photos/rosemania/",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aztec_statue_of_Coatlicue,_the_earth_goddess.jpg",
+    "id": "wm4926159"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Coatlicue_%28Museo_Nacional_de_Antropolog%C3%ADa%29_20250426_160346.jpg/1920px-Coatlicue_%28Museo_Nacional_de_Antropolog%C3%ADa%29_20250426_160346.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2258,
+    "h": 3528,
+    "dur": 0,
+    "title": "File:Coatlicue (Museo Nacional de Antropología) 20250426 160346.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Coatlicue_%28Museo_Nacional_de_Antropolog%C3%ADa%29_20250426_160346.jpg/1920px-Coatlicue_%28Museo_Nacional_de_Antropolog%C3%ADa%29_20250426_160346.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Beat Estermann",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coatlicue_(Museo_Nacional_de_Antropolog%C3%ADa)_20250426_160346.jpg",
+    "id": "wm166297938"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Coatlicue_Statue_in_National_Museum_of_Anthropology%2C_Mexico_City_%282748833231%29.jpg/1920px-Coatlicue_Statue_in_National_Museum_of_Anthropology%2C_Mexico_City_%282748833231%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2430,
+    "h": 1942,
+    "dur": 0,
+    "title": "File:Coatlicue Statue in National Museum of Anthropology, Mexico City (2748833231).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Coatlicue_Statue_in_National_Museum_of_Anthropology%2C_Mexico_City_%282748833231%29.jpg/1920px-Coatlicue_Statue_in_National_Museum_of_Anthropology%2C_Mexico_City_%282748833231%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Antony Stanley from Gloucester, UK",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coatlicue_Statue_in_National_Museum_of_Anthropology,_Mexico_City_(2748833231).jpg",
+    "id": "wm28438381"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Escultura_de_Coatlicue_-_Museo_Nacional_de_Antropolog%C3%ADa_-_Sala_6_-_Mexicas.jpg/1920px-Escultura_de_Coatlicue_-_Museo_Nacional_de_Antropolog%C3%ADa_-_Sala_6_-_Mexicas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3000,
+    "h": 3832,
+    "dur": 0,
+    "title": "File:Escultura de Coatlicue - Museo Nacional de Antropología - Sala 6 - Mexicas.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Escultura_de_Coatlicue_-_Museo_Nacional_de_Antropolog%C3%ADa_-_Sala_6_-_Mexicas.jpg/1920px-Escultura_de_Coatlicue_-_Museo_Nacional_de_Antropolog%C3%ADa_-_Sala_6_-_Mexicas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Juan Carlos Fonseca Mata",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Escultura_de_Coatlicue_-_Museo_Nacional_de_Antropolog%C3%ADa_-_Sala_6_-_Mexicas.jpg",
+    "id": "wm81224181"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Monolito_de_Coatlicue_%28perfil_izquierdo%29.JPG/1920px-Monolito_de_Coatlicue_%28perfil_izquierdo%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2736,
+    "h": 3648,
+    "dur": 0,
+    "title": "File:Monolito de Coatlicue (perfil izquierdo).JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Monolito_de_Coatlicue_%28perfil_izquierdo%29.JPG/1920px-Monolito_de_Coatlicue_%28perfil_izquierdo%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "El Comandante",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monolito_de_Coatlicue_(perfil_izquierdo).JPG",
+    "id": "wm7631467"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Statue_of_Coatlicue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 1024,
+    "h": 1592,
+    "dur": 0,
+    "title": "File:Statue of Coatlicue.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Statue_of_Coatlicue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Source and author: \"Luidger\"",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Coatlicue.jpg",
+    "id": "wm37226165"
+   }
   ],
   "photo:Aztec obsidian macuahuitl": [
    2,
@@ -841,8 +1098,58 @@
    7
   ],
   "photo:Hernando Cortés grabado": [
-   0,
-   1
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Hern%C3%A1n_Cort%C3%A9s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 207,
+    "h": 235,
+    "dur": 0,
+    "title": "File:Hernán Cortés.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/15/Hern%C3%A1n_Cort%C3%A9s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Francesco Saverio Clavigero",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hern%C3%A1n_Cort%C3%A9s.jpg",
+    "id": "wm2706671"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Hern%C3%A1n_Cort%C3%A9s_%28La_Ilustraci%C3%B3n_Espa%C3%B1ola_y_Americana%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 386,
+    "h": 585,
+    "dur": 0,
+    "title": "File:Hernán Cortés (La Ilustración Española y Americana).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/12/Hern%C3%A1n_Cort%C3%A9s_%28La_Ilustraci%C3%B3n_Espa%C3%B1ola_y_Americana%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "AnonymousUnknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hern%C3%A1n_Cort%C3%A9s_(La_Ilustraci%C3%B3n_Espa%C3%B1ola_y_Americana).jpg",
+    "id": "wm77589952"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Appletons%27_Cort%C3%A9s_Hern%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 543,
+    "h": 661,
+    "dur": 0,
+    "title": "File:Appletons' Cortés Hernán.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Appletons%27_Cort%C3%A9s_Hern%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Jacques Reich (probably based on an earlier work by another artist)",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Appletons%27_Cort%C3%A9s_Hern%C3%A1n.jpg",
+    "id": "wm19203840"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cortes-Hernan-LOC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 880,
+    "h": 1109,
+    "dur": 0,
+    "title": "File:Cortes-Hernan-LOC.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cortes-Hernan-LOC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Cortes-Hernan-LOC.jpg",
+    "id": "wm63873"
+   }
   ],
   "photo:Pedro de Alvarado": [
    0,
@@ -1036,13 +1343,84 @@
    7
   ],
   "photo:Pánfilo de Narváez": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/A055a161_0204.jpg/1920px-A055a161_0204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3250,
+    "h": 2736,
+    "dur": 0,
+    "title": "File:A055a161 0204.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/A055a161_0204.jpg/1920px-A055a161_0204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Carlos Múgica y Pérez",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:A055a161_0204.jpg",
+    "id": "wm93177225"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Batalla_de_Cempoala%2C_en_el_folio_258r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 977,
+    "h": 1229,
+    "dur": 0,
+    "title": "File:Batalla de Cempoala, en el folio 258r.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/98/Batalla_de_Cempoala%2C_en_el_folio_258r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Manuscript and copy of the Lienzo de Tlaxcala by Diego Muñoz Camargo. Original L",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Batalla_de_Cempoala,_en_el_folio_258r.jpg",
+    "id": "wm113722549"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Historia_de_la_conquista_de_M%C3%A9jico%2C_1851_%22Prisi%C3%B3n_de_P%C3%A1nfilo_de_Narv%C3%A1ez%22._%283965822900%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 1385,
+    "h": 1781,
+    "dur": 0,
+    "title": "File:Historia de la conquista de Méjico, 1851 \"Prisión de Pánfilo de Narváez\". (3965822900).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/da/Historia_de_la_conquista_de_M%C3%A9jico%2C_1851_%22Prisi%C3%B3n_de_P%C3%A1nfilo_de_Narv%C3%A1ez%22._%283965822900%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Fondo Antiguo de la Biblioteca de la Universidad de Sevilla from Sevilla, España",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Historia_de_la_conquista_de_M%C3%A9jico,_1851_%22Prisi%C3%B3n_de_P%C3%A1nfilo_de_Narv%C3%A1ez%22._(3965822900).jpg",
+    "id": "wm51653939"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Historia_de_la_conquista_de_M%C3%A9jico%2C_1851_%22Visita_Hern%C3%A1n_Cort%C3%A9s_a_P%C3%A1nfilo_de_Narv%C3%A1ez%22._%283965822754%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 1821,
+    "h": 1276,
+    "dur": 0,
+    "title": "File:Historia de la conquista de Méjico, 1851 \"Visita Hernán Cortés a Pánfilo de Narváez\". (3965822754).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Historia_de_la_conquista_de_M%C3%A9jico%2C_1851_%22Visita_Hern%C3%A1n_Cort%C3%A9s_a_P%C3%A1nfilo_de_Narv%C3%A1ez%22._%283965822754%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Fondo Antiguo de la Biblioteca de la Universidad de Sevilla from Sevilla, España",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Historia_de_la_conquista_de_M%C3%A9jico,_1851_%22Visita_Hern%C3%A1n_Cort%C3%A9s_a_P%C3%A1nfilo_de_Narv%C3%A1ez%22._(3965822754).jpg",
+    "id": "wm51653937"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Historia_de_la_conquista_de_M%C3%A9xico_%281783%29_%22Cortes_acomete_de_noche_el_Quartel_de_Panfilo_de_Narvaez-_le_vence%2C_quedando_herido_y_prisionero%22_%2822328856162%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 1673,
+    "h": 2234,
+    "dur": 0,
+    "title": "File:Historia de la conquista de México (1783) \"Cortes acomete de noche el Quartel de Panfilo de Narvaez- le vence, quedando herido y prisionero\" (22328856162).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/61/Historia_de_la_conquista_de_M%C3%A9xico_%281783%29_%22Cortes_acomete_de_noche_el_Quartel_de_Panfilo_de_Narvaez-_le_vence%2C_quedando_herido_y_prisionero%22_%2822328856162%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Fondo Antiguo de la Biblioteca de la Universidad de Sevilla from Sevilla, España",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Historia_de_la_conquista_de_M%C3%A9xico_(1783)_%22Cortes_acomete_de_noche_el_Quartel_de_Panfilo_de_Narvaez-_le_vence,_quedando_herido_y_prisionero%22_(22328856162).jpg",
+    "id": "wm51334350"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Historia_de_la_conquista_de_M%C3%A9xico_%281783%29_%22Resuelve_Cort%C3%A9s_ir_a_resistir_a_Panfilo_de_Narvaez%3B_y_antes_encarga_a_Motezuma_cuide_de_los_Espa%C3%B1oles_que_quedaban_en_Mexico%22_%2821720796693%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 1561,
+    "h": 2182,
+    "dur": 0,
+    "title": "File:Historia de la conquista de México (1783) \"Resuelve Cortés ir a resistir a Panfilo de Narvaez; y antes encarga a Motezuma cuide de los Españoles que quedaban en Mexico\" (21720796693).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/60/Historia_de_la_conquista_de_M%C3%A9xico_%281783%29_%22Resuelve_Cort%C3%A9s_ir_a_resistir_a_Panfilo_de_Narvaez%3B_y_antes_encarga_a_Motezuma_cuide_de_los_Espa%C3%B1oles_que_quedaban_en_Mexico%22_%2821720796693%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Fondo Antiguo de la Biblioteca de la Universidad de Sevilla from Sevilla, España",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Historia_de_la_conquista_de_M%C3%A9xico_(1783)_%22Resuelve_Cort%C3%A9s_ir_a_resistir_a_Panfilo_de_Narvaez;_y_antes_encarga_a_Motezuma_cuide_de_los_Espa%C3%B1oles_que_quedaban_en_Mexico%22_(21720796693).jpg",
+    "id": "wm51334349"
+   }
   ],
   "video:bonfire night embers": [
    2,
@@ -1093,71 +1471,6 @@
   "photo:Cuauhtémoc": [
    {
     "kind": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Acacitli_en_el_C%C3%B3dice_Azcatitlan_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "w": 1023,
-    "h": 853,
-    "dur": 0,
-    "title": "File:Acacitli en el Códice Azcatitlan (1).jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Acacitli_en_el_C%C3%B3dice_Azcatitlan_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "Bibliothèque Nationale de France",
-    "license": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Acacitli_en_el_C%C3%B3dice_Azcatitlan_(1).jpg",
-    "id": "wm108020122"
-   },
-   {
-    "kind": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Acacitli_en_el_C%C3%B3dice_Azcatitlan_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "w": 871,
-    "h": 1128,
-    "dur": 0,
-    "title": "File:Acacitli en el Códice Azcatitlan (2).jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Acacitli_en_el_C%C3%B3dice_Azcatitlan_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "Bibliothèque Nationale de France",
-    "license": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Acacitli_en_el_C%C3%B3dice_Azcatitlan_(2).jpg",
-    "id": "wm108020485"
-   },
-   {
-    "kind": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Axayacatl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "w": 1856,
-    "h": 2312,
-    "dur": 0,
-    "title": "File:Axayacatl.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Axayacatl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "Wikimedia Commons",
-    "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Axayacatl.jpg",
-    "id": "wm1627992"
-   },
-   {
-    "kind": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Codex_azcatitlan222.jpg/1920px-Codex_azcatitlan222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 4278,
-    "h": 3074,
-    "dur": 0,
-    "title": "File:Codex azcatitlan222.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Codex_azcatitlan222.jpg/1920px-Codex_azcatitlan222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Unknown authorUnknown author",
-    "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Codex_azcatitlan222.jpg",
-    "id": "wm1663361"
-   },
-   {
-    "kind": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Aztec_Warrior_kills_a_Spanish_Conquistador.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "w": 1062,
-    "h": 1224,
-    "dur": 0,
-    "title": "File:Aztec Warrior kills a Spanish Conquistador.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/37/Aztec_Warrior_kills_a_Spanish_Conquistador.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "Bernardino de Sahagún",
-    "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Aztec_Warrior_kills_a_Spanish_Conquistador.jpg",
-    "id": "wm114399050"
-   },
-   {
-    "kind": "image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Aztec_Warriors_%28Florentine_Codex%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "w": 1850,
     "h": 1907,
@@ -1194,6 +1507,19 @@
     "license": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Codex_Magliabechiano_(folio_30r).jpg",
     "id": "wm9843208"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Florentine_Codex_IX_Aztec_Warriors.jpg/1920px-Florentine_Codex_IX_Aztec_Warriors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2308,
+    "h": 1020,
+    "dur": 0,
+    "title": "File:Florentine Codex IX Aztec Warriors.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Florentine_Codex_IX_Aztec_Warriors.jpg/1920px-Florentine_Codex_IX_Aztec_Warriors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown artist. Manuscript written by Bernardino de Sahagún",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Florentine_Codex_IX_Aztec_Warriors.jpg",
+    "id": "wm2923185"
    }
   ],
   "photo:Map of Mexico-Tenochtitlan 16th century": [
@@ -1216,12 +1542,71 @@
    3
   ],
   "photo:Carlos V retrato": [
-   0,
-   1,
-   2,
-   3,
-   6,
-   7
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Carlos_V_en_M%C3%BChlberg%2C_by_Titian%2C_from_Prado_in_Google_Earth.jpg/1920px-Carlos_V_en_M%C3%BChlberg%2C_by_Titian%2C_from_Prado_in_Google_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 25284,
+    "h": 30000,
+    "dur": 0,
+    "title": "File:Carlos V en Mühlberg, by Titian, from Prado in Google Earth.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Carlos_V_en_M%C3%BChlberg%2C_by_Titian%2C_from_Prado_in_Google_Earth.jpg/1920px-Carlos_V_en_M%C3%BChlberg%2C_by_Titian%2C_from_Prado_in_Google_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Titian",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Carlos_V_en_M%C3%BChlberg,_by_Titian,_from_Prado_in_Google_Earth.jpg",
+    "id": "wm22617836"
+   },
+   {
+    "kind": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Retrato_Rojo_de_Carlos_V.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 148,
+    "h": 178,
+    "dur": 0,
+    "title": "File:Retrato Rojo de Carlos V.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/29/Retrato_Rojo_de_Carlos_V.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Hykso623",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Retrato_Rojo_de_Carlos_V.jpg",
+    "id": "wm68525360"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Retrato_de_Carlos_V%2C_Universidad_Sertoriana_de_Huesca.jpg/1920px-Retrato_de_Carlos_V%2C_Universidad_Sertoriana_de_Huesca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2135,
+    "h": 3412,
+    "dur": 0,
+    "title": "File:Retrato de Carlos V, Universidad Sertoriana de Huesca.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Retrato_de_Carlos_V%2C_Universidad_Sertoriana_de_Huesca.jpg/1920px-Retrato_de_Carlos_V%2C_Universidad_Sertoriana_de_Huesca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jl FilpoC",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Retrato_de_Carlos_V,_Universidad_Sertoriana_de_Huesca.jpg",
+    "id": "wm203504745"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Retrato_de_Carlos_V_armado%2C_Juan_Pantoja_de_la_Cruz.jpg/1920px-Retrato_de_Carlos_V_armado%2C_Juan_Pantoja_de_la_Cruz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3088,
+    "h": 4112,
+    "dur": 0,
+    "title": "File:Retrato de Carlos V armado, Juan Pantoja de la Cruz.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Retrato_de_Carlos_V_armado%2C_Juan_Pantoja_de_la_Cruz.jpg/1920px-Retrato_de_Carlos_V_armado%2C_Juan_Pantoja_de_la_Cruz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jl FilpoC",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Retrato_de_Carlos_V_armado,_Juan_Pantoja_de_la_Cruz.jpg",
+    "id": "wm171424637"
+   },
+   {
+    "kind": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Retrato_del_emperador_Carlos_V%2C_Barthel_Beham.jpg/1920px-Retrato_del_emperador_Carlos_V%2C_Barthel_Beham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2750,
+    "h": 4040,
+    "dur": 0,
+    "title": "File:Retrato del emperador Carlos V, Barthel Beham.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Retrato_del_emperador_Carlos_V%2C_Barthel_Beham.jpg/1920px-Retrato_del_emperador_Carlos_V%2C_Barthel_Beham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jl FilpoC",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Retrato_del_emperador_Carlos_V,_Barthel_Beham.jpg",
+    "id": "wm176312818"
+   }
   ],
   "video:Iztaccihuatl mountain": [
    0,

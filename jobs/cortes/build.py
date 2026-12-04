@@ -37,11 +37,76 @@ def shot(n, j, s):
     if t == 'a': return {'ai': AI[key]} if key in AI else None
     if t == 'v':
         vf = f'jobs/cortes/video_ia/{key}.mp4'
-        if os.path.exists(os.path.join(HERE, 'video_ia', f'{key}.mp4')): return {'file': vf, 'video_ia': key}
+        if os.path.exists(os.path.join(HERE, 'video_ia', f'{key}.mp4')): return {'file': vf, 'kenburns': key}  # zoom sobre fija: NO es metraje
         return {'ai': AI[key]} if key in AI else None
     if t == 'm': return {'card': dict(type='map', **MAPS[key])} if key in MAPS else None
     if t == 'd': return {'card': card_d(s)}
     return None
+import re, math
+# ---- capa de archivo real (Commons/LOC/Europeana): obras de época, códices, retratos, mapas ----
+ARCH = [
+ (r'Cort[ée]s', 'Hernán Cortés portrait', 'Hernán Cortés;conquistador'),
+ (r'Moctezuma', 'Moctezuma II', 'Moctezuma II;huey tlatoani mexica'),
+ (r'Malin|Marina\b', 'Malinche Lienzo de Tlaxcala', None),
+ (r'Tlaxcal', 'Lienzo de Tlaxcala', None),
+ (r'Cholula', 'Cholula Lienzo de Tlaxcala', None),
+ (r'Tenochtit|calzada|lago', 'Tenochtitlan map 1524 Nuremberg', None),
+ (r'templo|sacrifici|Huitzilopochtli|dioses', 'Codex Magliabechiano', None),
+ (r'Alvarado|Tóxcatl|fiesta', 'Pedro de Alvarado', None),
+ (r'Noche|huida|retirada', 'Noche Triste conquista de México pintura', None),
+ (r'Otumba', 'Batalla de Otumba', None),
+ (r'bergant|barcos|naves', 'Conquista de México enconchados Miguel González', None),
+ (r'Cuauht', 'Cuauhtémoc', 'Cuauhtémoc;último huey tlatoani'),
+ (r'viruela|epidemia|enfermedad', 'Florentine Codex smallpox', None),
+ (r'Velázquez|Cuba', 'Diego Velázquez de Cuéllar', None),
+ (r'emperador|Carlos|rey de España', 'Charles V Titian', None),
+ (r'Narváez', 'Pánfilo de Narváez', None),
+ (r'Bernal', 'Bernal Díaz del Castillo', None),
+ (r'Quetzalc', 'Quetzalcoatl Codex Borbonicus', None),
+ (r'Cempoal', 'Cempoala zona arqueológica', None),
+ (r'Texcoco', 'Lago de Texcoco mapa', None),
+ (r'guerrer|batalla|combate|lucha', 'Florentine Codex conquest battle', None),
+ (r'españoles|soldados|hombres', 'Biombo de la conquista de México', None),
+]
+FALLBACK = ['Florentine Codex conquest', 'Conquest of Mexico painting 17th century', 'Codex Durán']
+EVT = [('feb 1519', 'Sale de Cuba'), ('mar 1519', 'Centla'), ('abr 1519', 'San Juan de Ulúa'), ('jun 1519', 'Villa Rica'),
+       ('sep 1519', 'Tlaxcala'), ('oct 1519', 'Cholula'), ('8 nov 1519', 'Tenochtitlan'), ('may 1520', 'Tóxcatl'),
+       ('30 jun 1520', 'Noche Triste'), ('7 jul 1520', 'Otumba'), ('abr 1521', 'Bergantines'), ('13 ago 1521', 'Cae Tenochtitlan')]
+HITO = [(1, 0), (9, 1), (19, 2), (27, 3), (30, 4), (33, 5), (38, 6), (51, 7), (55, 8), (61, 9), (64, 10), (72, 11)]
+FECHA = re.compile(r'mil quinientos|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre', re.I)
+def hito(n): return max(i for u, i in HITO if u <= n) if n >= 1 else 0
+def timeline(n):
+    i = hito(n); a = max(0, i - 3)
+    return {'card': dict(type='timeline', header='La conquista, paso a paso', events=[list(e) for e in EVT[a:i + 1]])}
+MAPS2 = {
+ 'tlax': dict(bbox=[-99.5, 18.6, -97.4, 19.9], title='Tlaxcala y Cholula', points=[pt('Tlaxcala', -98.24, 19.31), pt('Cholula', -98.3, 19.06), pt('Tenochtitlan', -99.13, 19.43)]),
+ 'otum': dict(bbox=[-99.4, 19.3, -98.3, 19.9], title='De la Noche Triste a Otumba', points=[pt('Tenochtitlan', -99.13, 19.43), pt('Otumba', -98.76, 19.7), pt('Tlaxcala', -98.24, 19.31)],
+              arrows=[dict(path=[(-99.1, 19.45), (-98.9, 19.62), (-98.76, 19.69), (-98.3, 19.33)], color=ROJO, label='La retirada')]),
+ 'sitio': dict(bbox=[-99.35, 19.3, -98.8, 19.6], title='El cerco de 1521', points=[pt('Tenochtitlan', -99.13, 19.43), pt('Texcoco', -98.88, 19.51), pt('Coyoacán', -99.16, 19.35), pt('Tlacopan', -99.21, 19.46)],
+               arrows=[dict(path=[(-98.9, 19.5), (-99.1, 19.44)], color=AMB, label='Bergantines')]),
+}
+def mapa_extra(n, t):
+    if re.search(r'Tlaxcal|Cholula', t) and 30 <= n <= 37: return 'tlax'
+    if re.search(r'Otumba|retirada|Noche', t) and 55 <= n <= 62: return 'otum'
+    if re.search(r'bergant|cerco|asedio|calzada', t) and n >= 64: return 'sitio'
+def capa(n, t, base):
+    extra = []; usados = set()
+    for rx, q, lt in ARCH:
+        if re.search(rx, t, re.I) and q not in usados: extra.append(_c(dict(photo=q, src='commons,loc,europeana,smithsonian', lt=lt.split(';') if lt else None))); usados.add(q)
+    k = max(1, min(4, math.ceil(len(base) * 0.6)))
+    while len(extra) < k: extra.append(dict(photo=FALLBACK[(n + len(extra)) % 3], src='commons,loc,europeana,smithsonian'))
+    extra = extra[:k]
+    out = []; ia = iter(extra)
+    for i, s in enumerate(base):
+        out.append(s)
+        if i % 2 == 1: out.append(next(ia, None))
+    out += list(ia); out = [x for x in out if x]
+    g = []
+    if FECHA.search(t): g.append(timeline(n))
+    m = mapa_extra(n, t)
+    if m: g.append({'card': dict(type='map', **MAPS2[m])})
+    for j, c in enumerate(g): out.insert(min(len(out), 1 + j * 3), c)
+    return out
 bed_at = dict([(1, 'tema'), (9, 'clima'), (19, 'tension'), (36, 'azteca'), (51, 'combate'), (62, 'tension'), (70, 'clima'), (74, 'tema')])
 U = []; faltan = []
 for u in VP['units']:
@@ -52,6 +117,7 @@ for u in VP['units']:
         sp = shot(n, j, s)
         if sp: shots.append(sp)
         elif s[0] in 'avmd': faltan.append(f'u{n}_{j}')
+    shots = capa(n, u['t'], shots)
     U.append(_c(dict(k='N', text=u['t'], voice=u['sp'], shots=shots, url=_voz(n), gen=u.get('gen'))))
 job = {
  'id': 'cortes', 'title': 'Hernán Cortés y Tenochtitlan: la caída de un imperio en 2 años', 'channel': 'DocuVox', 'stage': stage, 'perfil': 'mixto',

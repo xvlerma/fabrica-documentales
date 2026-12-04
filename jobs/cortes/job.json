@@ -105,7 +105,7 @@
  "seed": 43,
  "qpicks": {},
  "picks": {},
- "rev": 2,
+ "rev": 1,
  "units": [
   {
    "k": "B",
@@ -118,13 +118,33 @@
    "shots": [
     {
      "file": "jobs/cortes/video_ia/u1_0.mp4",
-     "video_ia": "u1_0"
+     "kenburns": "u1_0"
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "feb 1519",
+        "Sale de Cuba"
+       ]
+      ]
+     }
     },
     {
      "ai": "jobs/cortes/ai_free/u1_1.jpg"
     },
     {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u1_2.jpg"
+    },
+    {
+     "photo": "Noche Triste conquista de México pintura",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v01.mp3",
@@ -137,6 +157,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u2_0.jpg"
+    },
+    {
+     "photo": "Codex Durán",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v02.mp3",
@@ -151,21 +175,49 @@
      "ai": "jobs/cortes/ai_free/u3_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "feb 1519",
+        "Sale de Cuba"
+       ]
+      ]
+     }
+    },
+    {
      "file": "jobs/cortes/video_ia/u3_1.mp4",
-     "video_ia": "u3_1"
+     "kenburns": "u3_1"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "file": "jobs/cortes/video_ia/u3_2.mp4",
-     "video_ia": "u3_2"
+     "kenburns": "u3_2"
     },
     {
      "ai": "jobs/cortes/ai_free/u3_3.jpg"
+    },
+    {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u3_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u3_5.jpg"
+    },
+    {
+     "photo": "Codex Magliabechiano",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "photo": "Hernán Cortés retrato óleo",
@@ -178,6 +230,10 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u3_7.jpg"
+    },
+    {
+     "photo": "Noche Triste conquista de México pintura",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "photo": "Tenochtitlan Códice Florentino",
@@ -200,7 +256,27 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "feb 1519",
+        "Sale de Cuba"
+       ]
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u4_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "photo": "Salamanca universidad siglo XVI",
@@ -210,6 +286,10 @@
      "ai": "jobs/cortes/ai_free/u4_3.jpg"
     },
     {
+     "photo": "Diego Velázquez de Cuéllar",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u4_4.jpg"
     },
     {
@@ -217,10 +297,18 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
+     "photo": "Biombo de la conquista de México",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u4_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u4_7.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u4_8.jpg"
@@ -261,10 +349,30 @@
      "ai": "jobs/cortes/ai_free/u5_1.jpg"
     },
     {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
+    },
+    {
      "ai": "jobs/cortes/ai_free/u5_2.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u5_3.jpg"
+    },
+    {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
+    },
+    {
+     "photo": "Codex Magliabechiano",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v05.mp3",
@@ -277,6 +385,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u6_0.jpg"
+    },
+    {
+     "photo": "Florentine Codex conquest",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v06.mp3",
@@ -289,6 +401,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u7_0.jpg"
+    },
+    {
+     "photo": "Conquista de México enconchados Miguel González",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v07.mp3",
@@ -301,11 +417,31 @@
    "shots": [
     {
      "file": "jobs/cortes/video_ia/u8_0.mp4",
-     "video_ia": "u8_0"
+     "kenburns": "u8_0"
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "feb 1519",
+        "Sale de Cuba"
+       ]
+      ]
+     }
     },
     {
      "photo": "Santiago de Cuba siglo XVI",
      "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u8_2.jpg"
@@ -314,10 +450,18 @@
      "ai": "jobs/cortes/ai_free/u8_3.jpg"
     },
     {
+     "photo": "Noche Triste conquista de México pintura",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u8_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u8_5.jpg"
+    },
+    {
+     "photo": "Conquista de México enconchados Miguel González",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "photo": "Bernal Díaz del Castillo Historia verdadera de la conquista",
@@ -325,6 +469,10 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u8_7.jpg"
+    },
+    {
+     "photo": "Diego Velázquez de Cuéllar",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -357,7 +505,31 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "feb 1519",
+        "Sale de Cuba"
+       ],
+       [
+        "mar 1519",
+        "Centla"
+       ]
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u9_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u9_2.jpg"
@@ -366,10 +538,18 @@
      "ai": "jobs/cortes/ai_free/u9_3.jpg"
     },
     {
+     "photo": "Florentine Codex conquest battle",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u9_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u9_5.jpg"
+    },
+    {
+     "photo": "Biombo de la conquista de México",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -414,6 +594,10 @@
        }
       ]
      }
+    },
+    {
+     "photo": "Florentine Codex conquest",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v09.mp3",
@@ -426,6 +610,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u10_0.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v10.mp3",
@@ -443,13 +631,25 @@
      "ai": "jobs/cortes/ai_free/u11_1.jpg"
     },
     {
+     "photo": "Bernal Díaz del Castillo",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u11_2.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u11_3.jpg"
     },
     {
+     "photo": "Florentine Codex conquest battle",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u11_4.jpg"
+    },
+    {
+     "photo": "Biombo de la conquista de México",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v11.mp3",
@@ -462,6 +662,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u12_0.jpg"
+    },
+    {
+     "photo": "Florentine Codex conquest",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v12.mp3",
@@ -476,7 +680,31 @@
      "ai": "jobs/cortes/ai_free/u13_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "feb 1519",
+        "Sale de Cuba"
+       ],
+       [
+        "mar 1519",
+        "Centla"
+       ]
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u13_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "card": {
@@ -499,7 +727,11 @@
     },
     {
      "file": "jobs/cortes/video_ia/u13_3.mp4",
-     "video_ia": "u13_3"
+     "kenburns": "u13_3"
+    },
+    {
+     "photo": "Malinche Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u13_4.jpg"
@@ -508,10 +740,18 @@
      "ai": "jobs/cortes/ai_free/u13_5.jpg"
     },
     {
+     "photo": "Florentine Codex conquest battle",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u13_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u13_7.jpg"
+    },
+    {
+     "photo": "Biombo de la conquista de México",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u13_8.jpg"
@@ -568,7 +808,19 @@
      "ai": "jobs/cortes/ai_free/u14_1.jpg"
     },
     {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
+    },
+    {
      "ai": "jobs/cortes/ai_free/u14_2.jpg"
+    },
+    {
+     "photo": "Malinche Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v14.mp3",
@@ -581,6 +833,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u15_0.jpg"
+    },
+    {
+     "photo": "Florentine Codex conquest",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v15.mp3",
@@ -593,6 +849,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u16_0.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v16.mp3",
@@ -605,6 +865,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u17_0.jpg"
+    },
+    {
+     "photo": "Codex Durán",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v17.mp3",
@@ -622,6 +886,14 @@
      "ai": "jobs/cortes/ai_free/u18_1.jpg"
     },
     {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
+    },
+    {
      "ai": "jobs/cortes/ai_free/u18_2.jpg"
     },
     {
@@ -634,10 +906,22 @@
      ]
     },
     {
+     "photo": "Malinche Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u18_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u18_5.jpg"
+    },
+    {
+     "photo": "Codex Durán",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Florentine Codex conquest",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v18.mp3",
@@ -654,6 +938,26 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u19_0.jpg"
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "feb 1519",
+        "Sale de Cuba"
+       ],
+       [
+        "mar 1519",
+        "Centla"
+       ],
+       [
+        "abr 1519",
+        "San Juan de Ulúa"
+       ]
+      ]
+     }
     },
     {
      "card": {
@@ -675,23 +979,47 @@
      }
     },
     {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
+    },
+    {
      "ai": "jobs/cortes/ai_free/u19_2.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u19_3.jpg"
     },
     {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
+    },
+    {
      "file": "jobs/cortes/video_ia/u19_4.mp4",
-     "video_ia": "u19_4"
+     "kenburns": "u19_4"
     },
     {
      "ai": "jobs/cortes/ai_free/u19_5.jpg"
+    },
+    {
+     "photo": "Codex Magliabechiano",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u19_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u19_7.jpg"
+    },
+    {
+     "photo": "Conquista de México enconchados Miguel González",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u19_8.jpg"
@@ -727,13 +1055,29 @@
     },
     {
      "file": "jobs/cortes/video_ia/u20_1.mp4",
-     "video_ia": "u20_1"
+     "kenburns": "u20_1"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u20_2.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u20_3.jpg"
+    },
+    {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u20_4.jpg"
@@ -748,10 +1092,18 @@
      ]
     },
     {
+     "photo": "Codex Magliabechiano",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u20_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u20_7.jpg"
+    },
+    {
+     "photo": "Noche Triste conquista de México pintura",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u20_8.jpg"
@@ -786,6 +1138,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u21_0.jpg"
+    },
+    {
+     "photo": "Florentine Codex conquest",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v21.mp3",
@@ -798,6 +1154,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u22_0.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v22.mp3",
@@ -812,11 +1172,47 @@
      "ai": "jobs/cortes/ai_free/u23_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "feb 1519",
+        "Sale de Cuba"
+       ],
+       [
+        "mar 1519",
+        "Centla"
+       ],
+       [
+        "abr 1519",
+        "San Juan de Ulúa"
+       ]
+      ]
+     }
+    },
+    {
      "file": "jobs/cortes/video_ia/u23_1.mp4",
-     "video_ia": "u23_1"
+     "kenburns": "u23_1"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u23_2.jpg"
+    },
+    {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
     }
    ],
    "url": "jobs/cortes/voces/v23.mp3",
@@ -829,6 +1225,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u24_0.jpg"
+    },
+    {
+     "photo": "Florentine Codex conquest",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v24.mp3",
@@ -846,11 +1246,27 @@
      "ai": "jobs/cortes/ai_free/u25_1.jpg"
     },
     {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
+    },
+    {
      "ai": "jobs/cortes/ai_free/u25_2.jpg"
     },
     {
      "file": "jobs/cortes/video_ia/u25_3.mp4",
-     "video_ia": "u25_3"
+     "kenburns": "u25_3"
+    },
+    {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u25_4.jpg"
@@ -859,10 +1275,18 @@
      "ai": "jobs/cortes/ai_free/u25_5.jpg"
     },
     {
+     "photo": "Codex Magliabechiano",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u25_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u25_7.jpg"
+    },
+    {
+     "photo": "Noche Triste conquista de México pintura",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u25_8.jpg"
@@ -884,6 +1308,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u26_0.jpg"
+    },
+    {
+     "photo": "Codex Durán",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v26.mp3",
@@ -898,8 +1326,40 @@
      "ai": "jobs/cortes/ai_free/u27_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "feb 1519",
+        "Sale de Cuba"
+       ],
+       [
+        "mar 1519",
+        "Centla"
+       ],
+       [
+        "abr 1519",
+        "San Juan de Ulúa"
+       ],
+       [
+        "jun 1519",
+        "Villa Rica"
+       ]
+      ]
+     }
+    },
+    {
      "file": "jobs/cortes/video_ia/u27_1.mp4",
-     "video_ia": "u27_1"
+     "kenburns": "u27_1"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "card": {
@@ -929,16 +1389,28 @@
      "ai": "jobs/cortes/ai_free/u27_3.jpg"
     },
     {
+     "photo": "Pedro de Alvarado",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u27_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u27_5.jpg"
     },
     {
+     "photo": "Diego Velázquez de Cuéllar",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u27_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u27_7.jpg"
+    },
+    {
+     "photo": "Bernal Díaz del Castillo",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u27_8.jpg"
@@ -1010,6 +1482,14 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u28_1.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Durán",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v28.mp3",
@@ -1024,8 +1504,40 @@
      "ai": "jobs/cortes/ai_free/u29_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "feb 1519",
+        "Sale de Cuba"
+       ],
+       [
+        "mar 1519",
+        "Centla"
+       ],
+       [
+        "abr 1519",
+        "San Juan de Ulúa"
+       ],
+       [
+        "jun 1519",
+        "Villa Rica"
+       ]
+      ]
+     }
+    },
+    {
      "file": "jobs/cortes/video_ia/u29_1.mp4",
-     "video_ia": "u29_1"
+     "kenburns": "u29_1"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u29_2.jpg"
@@ -1034,16 +1546,28 @@
      "ai": "jobs/cortes/ai_free/u29_3.jpg"
     },
     {
+     "photo": "Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u29_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u29_5.jpg"
     },
     {
+     "photo": "Florentine Codex conquest battle",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u29_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u29_7.jpg"
+    },
+    {
+     "photo": "Biombo de la conquista de México",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u29_8.jpg"
@@ -1068,6 +1592,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u30_0.jpg"
+    },
+    {
+     "photo": "Florentine Codex conquest",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v30.mp3",
@@ -1080,6 +1608,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u31_0.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v31.mp3",
@@ -1094,7 +1626,44 @@
      "ai": "jobs/cortes/ai_free/u32_0.jpg"
     },
     {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -99.5,
+       18.6,
+       -97.4,
+       19.9
+      ],
+      "title": "Tlaxcala y Cholula",
+      "points": [
+       {
+        "name": "Tlaxcala",
+        "lon": -98.24,
+        "lat": 19.31
+       },
+       {
+        "name": "Cholula",
+        "lon": -98.3,
+        "lat": 19.06
+       },
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       }
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u32_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u32_2.jpg"
@@ -1103,16 +1672,28 @@
      "ai": "jobs/cortes/ai_free/u32_3.jpg"
     },
     {
+     "photo": "Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u32_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u32_5.jpg"
     },
     {
+     "photo": "Noche Triste conquista de México pintura",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u32_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u32_7.jpg"
+    },
+    {
+     "photo": "Charles V Titian",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u32_8.jpg"
@@ -1137,6 +1718,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u33_0.jpg"
+    },
+    {
+     "photo": "Florentine Codex conquest battle",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v33.mp3",
@@ -1149,6 +1734,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u34_0.jpg"
+    },
+    {
+     "photo": "Biombo de la conquista de México",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v34.mp3",
@@ -1161,6 +1750,14 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u35_0.jpg"
+    },
+    {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
     }
    ],
    "url": "jobs/cortes/voces/v35.mp3",
@@ -1179,7 +1776,44 @@
      "ai": "jobs/cortes/ai_free/u36_0.jpg"
     },
     {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -99.5,
+       18.6,
+       -97.4,
+       19.9
+      ],
+      "title": "Tlaxcala y Cholula",
+      "points": [
+       {
+        "name": "Tlaxcala",
+        "lon": -98.24,
+        "lat": 19.31
+       },
+       {
+        "name": "Cholula",
+        "lon": -98.3,
+        "lat": 19.06
+       },
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       }
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u36_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u36_2.jpg"
@@ -1188,13 +1822,29 @@
      "ai": "jobs/cortes/ai_free/u36_3.jpg"
     },
     {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
+    },
+    {
      "ai": "jobs/cortes/ai_free/u36_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u36_5.jpg"
     },
     {
+     "photo": "Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u36_6.jpg"
+    },
+    {
+     "photo": "Pedro de Alvarado",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v36.mp3",
@@ -1207,6 +1857,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u37_0.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v37.mp3",
@@ -1221,10 +1875,46 @@
      "ai": "jobs/cortes/ai_free/u38_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "jun 1519",
+        "Villa Rica"
+       ],
+       [
+        "sep 1519",
+        "Tlaxcala"
+       ],
+       [
+        "oct 1519",
+        "Cholula"
+       ],
+       [
+        "8 nov 1519",
+        "Tenochtitlan"
+       ]
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u38_1.jpg"
     },
     {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
+    },
+    {
      "ai": "jobs/cortes/ai_free/u38_2.jpg"
+    },
+    {
+     "photo": "Malinche Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v38.mp3",
@@ -1237,6 +1927,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u39_0.jpg"
+    },
+    {
+     "photo": "Florentine Codex conquest battle",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v39.mp3",
@@ -1249,10 +1943,42 @@
    "shots": [
     {
      "file": "jobs/cortes/video_ia/u40_0.mp4",
-     "video_ia": "u40_0"
+     "kenburns": "u40_0"
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "jun 1519",
+        "Villa Rica"
+       ],
+       [
+        "sep 1519",
+        "Tlaxcala"
+       ],
+       [
+        "oct 1519",
+        "Cholula"
+       ],
+       [
+        "8 nov 1519",
+        "Tenochtitlan"
+       ]
+      ]
+     }
     },
     {
      "ai": "jobs/cortes/ai_free/u40_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u40_2.jpg"
@@ -1261,16 +1987,28 @@
      "ai": "jobs/cortes/ai_free/u40_3.jpg"
     },
     {
+     "photo": "Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u40_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u40_5.jpg"
     },
     {
+     "photo": "Cholula Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u40_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u40_7.jpg"
+    },
+    {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "photo": "Cholula pirámide",
@@ -1289,8 +2027,40 @@
      "ai": "jobs/cortes/ai_free/u41_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "jun 1519",
+        "Villa Rica"
+       ],
+       [
+        "sep 1519",
+        "Tlaxcala"
+       ],
+       [
+        "oct 1519",
+        "Cholula"
+       ],
+       [
+        "8 nov 1519",
+        "Tenochtitlan"
+       ]
+      ]
+     }
+    },
+    {
      "file": "jobs/cortes/video_ia/u41_1.mp4",
-     "video_ia": "u41_1"
+     "kenburns": "u41_1"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u41_2.jpg"
@@ -1299,16 +2069,32 @@
      "ai": "jobs/cortes/ai_free/u41_3.jpg"
     },
     {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
+    },
+    {
      "ai": "jobs/cortes/ai_free/u41_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u41_5.jpg"
     },
     {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u41_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u41_7.jpg"
+    },
+    {
+     "photo": "Codex Magliabechiano",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u41_8.jpg"
@@ -1333,6 +2119,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u42_0.jpg"
+    },
+    {
+     "photo": "Florentine Codex conquest",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v42.mp3",
@@ -1345,6 +2135,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u43_0.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v43.mp3",
@@ -1380,7 +2174,39 @@
      }
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "jun 1519",
+        "Villa Rica"
+       ],
+       [
+        "sep 1519",
+        "Tlaxcala"
+       ],
+       [
+        "oct 1519",
+        "Cholula"
+       ],
+       [
+        "8 nov 1519",
+        "Tenochtitlan"
+       ]
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u44_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u44_2.jpg"
@@ -1389,16 +2215,32 @@
      "ai": "jobs/cortes/ai_free/u44_3.jpg"
     },
     {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
+    },
+    {
      "ai": "jobs/cortes/ai_free/u44_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u44_5.jpg"
     },
     {
+     "photo": "Malinche Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u44_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u44_7.jpg"
+    },
+    {
+     "photo": "Codex Magliabechiano",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u44_8.jpg"
@@ -1420,6 +2262,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u45_0.jpg"
+    },
+    {
+     "photo": "Codex Magliabechiano",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v45.mp3",
@@ -1432,6 +2278,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u46_0.jpg"
+    },
+    {
+     "photo": "Codex Magliabechiano",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v46.mp3",
@@ -1447,7 +2297,15 @@
     },
     {
      "file": "jobs/cortes/video_ia/u47_1.mp4",
-     "video_ia": "u47_1"
+     "kenburns": "u47_1"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u47_2.jpg"
@@ -1456,10 +2314,22 @@
      "ai": "jobs/cortes/ai_free/u47_3.jpg"
     },
     {
+     "photo": "Biombo de la conquista de México",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u47_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u47_5.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Durán",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v47.mp3",
@@ -1472,6 +2342,14 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u48_0.jpg"
+    },
+    {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
     }
    ],
    "url": "jobs/cortes/voces/v48.mp3",
@@ -1486,7 +2364,39 @@
      "ai": "jobs/cortes/ai_free/u49_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "jun 1519",
+        "Villa Rica"
+       ],
+       [
+        "sep 1519",
+        "Tlaxcala"
+       ],
+       [
+        "oct 1519",
+        "Cholula"
+       ],
+       [
+        "8 nov 1519",
+        "Tenochtitlan"
+       ]
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u49_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u49_2.jpg"
@@ -1495,16 +2405,32 @@
      "ai": "jobs/cortes/ai_free/u49_3.jpg"
     },
     {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
+    },
+    {
      "ai": "jobs/cortes/ai_free/u49_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u49_5.jpg"
     },
     {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u49_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u49_7.jpg"
+    },
+    {
+     "photo": "Pedro de Alvarado",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u49_8.jpg"
@@ -1523,6 +2449,14 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u50_0.jpg"
+    },
+    {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
     }
    ],
    "url": "jobs/cortes/voces/v50.mp3",
@@ -1539,10 +2473,42 @@
    "shots": [
     {
      "file": "jobs/cortes/video_ia/u51_0.mp4",
-     "video_ia": "u51_0"
+     "kenburns": "u51_0"
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "sep 1519",
+        "Tlaxcala"
+       ],
+       [
+        "oct 1519",
+        "Cholula"
+       ],
+       [
+        "8 nov 1519",
+        "Tenochtitlan"
+       ],
+       [
+        "may 1520",
+        "Tóxcatl"
+       ]
+      ]
+     }
     },
     {
      "ai": "jobs/cortes/ai_free/u51_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u51_2.jpg"
@@ -1551,10 +2517,18 @@
      "ai": "jobs/cortes/ai_free/u51_3.jpg"
     },
     {
+     "photo": "Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u51_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u51_5.jpg"
+    },
+    {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u51_6.jpg"
@@ -1563,11 +2537,15 @@
      "ai": "jobs/cortes/ai_free/u51_7.jpg"
     },
     {
+     "photo": "Codex Magliabechiano",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u51_8.jpg"
     },
     {
      "file": "jobs/cortes/video_ia/u51_9.mp4",
-     "video_ia": "u51_9"
+     "kenburns": "u51_9"
     },
     {
      "ai": "jobs/cortes/ai_free/u51_10.jpg"
@@ -1591,10 +2569,26 @@
      "ai": "jobs/cortes/ai_free/u52_1.jpg"
     },
     {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
+    },
+    {
      "ai": "jobs/cortes/ai_free/u52_2.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u52_3.jpg"
+    },
+    {
+     "photo": "Moctezuma II",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u52_4.jpg"
@@ -1603,7 +2597,15 @@
      "ai": "jobs/cortes/ai_free/u52_5.jpg"
     },
     {
+     "photo": "Biombo de la conquista de México",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u52_6.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v52.mp3",
@@ -1616,6 +2618,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u53_0.jpg"
+    },
+    {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v53.mp3",
@@ -1630,8 +2636,40 @@
      "ai": "jobs/cortes/ai_free/u54_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "sep 1519",
+        "Tlaxcala"
+       ],
+       [
+        "oct 1519",
+        "Cholula"
+       ],
+       [
+        "8 nov 1519",
+        "Tenochtitlan"
+       ],
+       [
+        "may 1520",
+        "Tóxcatl"
+       ]
+      ]
+     }
+    },
+    {
      "file": "jobs/cortes/video_ia/u54_1.mp4",
-     "video_ia": "u54_1"
+     "kenburns": "u54_1"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u54_2.jpg"
@@ -1640,16 +2678,28 @@
      "ai": "jobs/cortes/ai_free/u54_3.jpg"
     },
     {
+     "photo": "Pedro de Alvarado",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u54_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u54_5.jpg"
     },
     {
+     "photo": "Noche Triste conquista de México pintura",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u54_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u54_7.jpg"
+    },
+    {
+     "photo": "Florentine Codex conquest battle",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u54_8.jpg"
@@ -1665,6 +2715,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u55_0.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v55.mp3",
@@ -1679,7 +2733,96 @@
      "ai": "jobs/cortes/ai_free/u56_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "oct 1519",
+        "Cholula"
+       ],
+       [
+        "8 nov 1519",
+        "Tenochtitlan"
+       ],
+       [
+        "may 1520",
+        "Tóxcatl"
+       ],
+       [
+        "30 jun 1520",
+        "Noche Triste"
+       ]
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u56_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
+    },
+    {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -99.4,
+       19.3,
+       -98.3,
+       19.9
+      ],
+      "title": "De la Noche Triste a Otumba",
+      "points": [
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       },
+       {
+        "name": "Otumba",
+        "lon": -98.76,
+        "lat": 19.7
+       },
+       {
+        "name": "Tlaxcala",
+        "lon": -98.24,
+        "lat": 19.31
+       }
+      ],
+      "arrows": [
+       {
+        "path": [
+         [
+          -99.1,
+          19.45
+         ],
+         [
+          -98.9,
+          19.62
+         ],
+         [
+          -98.76,
+          19.69
+         ],
+         [
+          -98.3,
+          19.33
+         ]
+        ],
+        "color": [
+         170,
+         50,
+         45
+        ],
+        "label": "La retirada"
+       }
+      ]
+     }
     },
     {
      "ai": "jobs/cortes/ai_free/u56_2.jpg"
@@ -1688,16 +2831,28 @@
      "ai": "jobs/cortes/ai_free/u56_3.jpg"
     },
     {
+     "photo": "Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u56_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u56_5.jpg"
     },
     {
+     "photo": "Pedro de Alvarado",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u56_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u56_7.jpg"
+    },
+    {
+     "photo": "Batalla de Otumba",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u56_8.jpg"
@@ -1719,6 +2874,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u57_0.jpg"
+    },
+    {
+     "photo": "Florentine Codex conquest",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v57.mp3",
@@ -1731,10 +2890,99 @@
    "shots": [
     {
      "file": "jobs/cortes/video_ia/u58_0.mp4",
-     "video_ia": "u58_0"
+     "kenburns": "u58_0"
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "oct 1519",
+        "Cholula"
+       ],
+       [
+        "8 nov 1519",
+        "Tenochtitlan"
+       ],
+       [
+        "may 1520",
+        "Tóxcatl"
+       ],
+       [
+        "30 jun 1520",
+        "Noche Triste"
+       ]
+      ]
+     }
     },
     {
      "ai": "jobs/cortes/ai_free/u58_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
+    },
+    {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -99.4,
+       19.3,
+       -98.3,
+       19.9
+      ],
+      "title": "De la Noche Triste a Otumba",
+      "points": [
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       },
+       {
+        "name": "Otumba",
+        "lon": -98.76,
+        "lat": 19.7
+       },
+       {
+        "name": "Tlaxcala",
+        "lon": -98.24,
+        "lat": 19.31
+       }
+      ],
+      "arrows": [
+       {
+        "path": [
+         [
+          -99.1,
+          19.45
+         ],
+         [
+          -98.9,
+          19.62
+         ],
+         [
+          -98.76,
+          19.69
+         ],
+         [
+          -98.3,
+          19.33
+         ]
+        ],
+        "color": [
+         170,
+         50,
+         45
+        ],
+        "label": "La retirada"
+       }
+      ]
+     }
     },
     {
      "ai": "jobs/cortes/ai_free/u58_2.jpg"
@@ -1743,16 +2991,28 @@
      "ai": "jobs/cortes/ai_free/u58_3.jpg"
     },
     {
+     "photo": "Malinche Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u58_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u58_5.jpg"
     },
     {
+     "photo": "Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u58_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u58_7.jpg"
+    },
+    {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u58_8.jpg"
@@ -1791,7 +3051,19 @@
      "ai": "jobs/cortes/ai_free/u59_1.jpg"
     },
     {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
+    },
+    {
      "ai": "jobs/cortes/ai_free/u59_2.jpg"
+    },
+    {
+     "photo": "Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v59.mp3",
@@ -1804,6 +3076,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u60_0.jpg"
+    },
+    {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v60.mp3",
@@ -1816,6 +3092,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u61_0.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v61.mp3",
@@ -1834,8 +3114,40 @@
      "ai": "jobs/cortes/ai_free/u62_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "8 nov 1519",
+        "Tenochtitlan"
+       ],
+       [
+        "may 1520",
+        "Tóxcatl"
+       ],
+       [
+        "30 jun 1520",
+        "Noche Triste"
+       ],
+       [
+        "7 jul 1520",
+        "Otumba"
+       ]
+      ]
+     }
+    },
+    {
      "file": "jobs/cortes/video_ia/u62_1.mp4",
-     "video_ia": "u62_1"
+     "kenburns": "u62_1"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u62_2.jpg"
@@ -1844,16 +3156,28 @@
      "ai": "jobs/cortes/ai_free/u62_3.jpg"
     },
     {
+     "photo": "Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u62_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u62_5.jpg"
     },
     {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u62_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u62_7.jpg"
+    },
+    {
+     "photo": "Pedro de Alvarado",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u62_8.jpg"
@@ -1916,10 +3240,18 @@
     },
     {
      "file": "jobs/cortes/video_ia/u63_1.mp4",
-     "video_ia": "u63_1"
+     "kenburns": "u63_1"
+    },
+    {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u63_2.jpg"
+    },
+    {
+     "photo": "Conquista de México enconchados Miguel González",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v63.mp3",
@@ -1932,6 +3264,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u64_0.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v64.mp3",
@@ -1946,7 +3282,93 @@
      "ai": "jobs/cortes/ai_free/u65_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "may 1520",
+        "Tóxcatl"
+       ],
+       [
+        "30 jun 1520",
+        "Noche Triste"
+       ],
+       [
+        "7 jul 1520",
+        "Otumba"
+       ],
+       [
+        "abr 1521",
+        "Bergantines"
+       ]
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u65_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
+    },
+    {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -99.35,
+       19.3,
+       -98.8,
+       19.6
+      ],
+      "title": "El cerco de 1521",
+      "points": [
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       },
+       {
+        "name": "Texcoco",
+        "lon": -98.88,
+        "lat": 19.51
+       },
+       {
+        "name": "Coyoacán",
+        "lon": -99.16,
+        "lat": 19.35
+       },
+       {
+        "name": "Tlacopan",
+        "lon": -99.21,
+        "lat": 19.46
+       }
+      ],
+      "arrows": [
+       {
+        "path": [
+         [
+          -98.9,
+          19.5
+         ],
+         [
+          -99.1,
+          19.44
+         ]
+        ],
+        "color": [
+         214,
+         150,
+         60
+        ],
+        "label": "Bergantines"
+       }
+      ]
+     }
     },
     {
      "ai": "jobs/cortes/ai_free/u65_2.jpg"
@@ -1955,16 +3377,28 @@
      "ai": "jobs/cortes/ai_free/u65_3.jpg"
     },
     {
+     "photo": "Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u65_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u65_5.jpg"
     },
     {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u65_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u65_7.jpg"
+    },
+    {
+     "photo": "Noche Triste conquista de México pintura",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u65_8.jpg"
@@ -1985,14 +3419,108 @@
      "ai": "jobs/cortes/ai_free/u66_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "may 1520",
+        "Tóxcatl"
+       ],
+       [
+        "30 jun 1520",
+        "Noche Triste"
+       ],
+       [
+        "7 jul 1520",
+        "Otumba"
+       ],
+       [
+        "abr 1521",
+        "Bergantines"
+       ]
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u66_1.jpg"
     },
     {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
+    },
+    {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -99.35,
+       19.3,
+       -98.8,
+       19.6
+      ],
+      "title": "El cerco de 1521",
+      "points": [
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       },
+       {
+        "name": "Texcoco",
+        "lon": -98.88,
+        "lat": 19.51
+       },
+       {
+        "name": "Coyoacán",
+        "lon": -99.16,
+        "lat": 19.35
+       },
+       {
+        "name": "Tlacopan",
+        "lon": -99.21,
+        "lat": 19.46
+       }
+      ],
+      "arrows": [
+       {
+        "path": [
+         [
+          -98.9,
+          19.5
+         ],
+         [
+          -99.1,
+          19.44
+         ]
+        ],
+        "color": [
+         214,
+         150,
+         60
+        ],
+        "label": "Bergantines"
+       }
+      ]
+     }
+    },
+    {
      "file": "jobs/cortes/video_ia/u66_2.mp4",
-     "video_ia": "u66_2"
+     "kenburns": "u66_2"
     },
     {
      "ai": "jobs/cortes/ai_free/u66_3.jpg"
+    },
+    {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Florentine Codex conquest battle",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v66.mp3",
@@ -2005,6 +3533,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u67_0.jpg"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v67.mp3",
@@ -2019,13 +3551,83 @@
      "ai": "jobs/cortes/ai_free/u68_0.jpg"
     },
     {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -99.35,
+       19.3,
+       -98.8,
+       19.6
+      ],
+      "title": "El cerco de 1521",
+      "points": [
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       },
+       {
+        "name": "Texcoco",
+        "lon": -98.88,
+        "lat": 19.51
+       },
+       {
+        "name": "Coyoacán",
+        "lon": -99.16,
+        "lat": 19.35
+       },
+       {
+        "name": "Tlacopan",
+        "lon": -99.21,
+        "lat": 19.46
+       }
+      ],
+      "arrows": [
+       {
+        "path": [
+         [
+          -98.9,
+          19.5
+         ],
+         [
+          -99.1,
+          19.44
+         ]
+        ],
+        "color": [
+         214,
+         150,
+         60
+        ],
+        "label": "Bergantines"
+       }
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u68_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u68_2.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u68_3.jpg"
+    },
+    {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Magliabechiano",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v68.mp3",
@@ -2038,6 +3640,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u69_0.jpg"
+    },
+    {
+     "photo": "Florentine Codex conquest",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v69.mp3",
@@ -2056,7 +3662,93 @@
      "ai": "jobs/cortes/ai_free/u70_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "may 1520",
+        "Tóxcatl"
+       ],
+       [
+        "30 jun 1520",
+        "Noche Triste"
+       ],
+       [
+        "7 jul 1520",
+        "Otumba"
+       ],
+       [
+        "abr 1521",
+        "Bergantines"
+       ]
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u70_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
+    },
+    {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -99.35,
+       19.3,
+       -98.8,
+       19.6
+      ],
+      "title": "El cerco de 1521",
+      "points": [
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       },
+       {
+        "name": "Texcoco",
+        "lon": -98.88,
+        "lat": 19.51
+       },
+       {
+        "name": "Coyoacán",
+        "lon": -99.16,
+        "lat": 19.35
+       },
+       {
+        "name": "Tlacopan",
+        "lon": -99.21,
+        "lat": 19.46
+       }
+      ],
+      "arrows": [
+       {
+        "path": [
+         [
+          -98.9,
+          19.5
+         ],
+         [
+          -99.1,
+          19.44
+         ]
+        ],
+        "color": [
+         214,
+         150,
+         60
+        ],
+        "label": "Bergantines"
+       }
+      ]
+     }
     },
     {
      "ai": "jobs/cortes/ai_free/u70_2.jpg"
@@ -2065,17 +3757,33 @@
      "ai": "jobs/cortes/ai_free/u70_3.jpg"
     },
     {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u70_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u70_5.jpg"
     },
     {
+     "photo": "Conquista de México enconchados Miguel González",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u70_6.jpg"
     },
     {
      "file": "jobs/cortes/video_ia/u70_7.mp4",
-     "video_ia": "u70_7"
+     "kenburns": "u70_7"
+    },
+    {
+     "photo": "Cuauhtémoc",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Cuauhtémoc",
+      "último huey tlatoani"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u70_8.jpg"
@@ -2094,6 +3802,10 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u71_0.jpg"
+    },
+    {
+     "photo": "Codex Durán",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v71.mp3",
@@ -2108,10 +3820,46 @@
      "ai": "jobs/cortes/ai_free/u72_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "30 jun 1520",
+        "Noche Triste"
+       ],
+       [
+        "7 jul 1520",
+        "Otumba"
+       ],
+       [
+        "abr 1521",
+        "Bergantines"
+       ],
+       [
+        "13 ago 1521",
+        "Cae Tenochtitlan"
+       ]
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u72_1.jpg"
     },
     {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
+    },
+    {
      "ai": "jobs/cortes/ai_free/u72_2.jpg"
+    },
+    {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v72.mp3",
@@ -2126,7 +3874,39 @@
      "ai": "jobs/cortes/ai_free/u73_0.jpg"
     },
     {
+     "card": {
+      "type": "timeline",
+      "header": "La conquista, paso a paso",
+      "events": [
+       [
+        "30 jun 1520",
+        "Noche Triste"
+       ],
+       [
+        "7 jul 1520",
+        "Otumba"
+       ],
+       [
+        "abr 1521",
+        "Bergantines"
+       ],
+       [
+        "13 ago 1521",
+        "Cae Tenochtitlan"
+       ]
+      ]
+     }
+    },
+    {
      "ai": "jobs/cortes/ai_free/u73_1.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "photo": "Carlos V retrato",
@@ -2139,6 +3919,10 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u73_3.jpg"
+    },
+    {
+     "photo": "Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u73_4.jpg"
@@ -2163,10 +3947,18 @@
      }
     },
     {
+     "photo": "Codex Magliabechiano",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u73_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u73_7.jpg"
+    },
+    {
+     "photo": "Charles V Titian",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "photo": "Castilleja de la Cuesta Sevilla",
@@ -2201,15 +3993,81 @@
      "ai": "jobs/cortes/ai_free/u74_0.jpg"
     },
     {
+     "card": {
+      "type": "map",
+      "bbox": [
+       -99.35,
+       19.3,
+       -98.8,
+       19.6
+      ],
+      "title": "El cerco de 1521",
+      "points": [
+       {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43
+       },
+       {
+        "name": "Texcoco",
+        "lon": -98.88,
+        "lat": 19.51
+       },
+       {
+        "name": "Coyoacán",
+        "lon": -99.16,
+        "lat": 19.35
+       },
+       {
+        "name": "Tlacopan",
+        "lon": -99.21,
+        "lat": 19.46
+       }
+      ],
+      "arrows": [
+       {
+        "path": [
+         [
+          -98.9,
+          19.5
+         ],
+         [
+          -99.1,
+          19.44
+         ]
+        ],
+        "color": [
+         214,
+         150,
+         60
+        ],
+        "label": "Bergantines"
+       }
+      ]
+     }
+    },
+    {
      "photo": "Universidad de México siglo XVI",
      "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u74_2.jpg"
     },
     {
      "file": "jobs/cortes/video_ia/u74_3.mp4",
-     "video_ia": "u74_3"
+     "kenburns": "u74_3"
+    },
+    {
+     "photo": "Malinche Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u74_4.jpg"
@@ -2218,7 +4076,15 @@
      "ai": "jobs/cortes/ai_free/u74_5.jpg"
     },
     {
+     "photo": "Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u74_6.jpg"
+    },
+    {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v74.mp3",

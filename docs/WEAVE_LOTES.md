@@ -10,3 +10,12 @@ Todo por el Chrome externo. Modelo por defecto para soldados, guerreros, arquite
 6. **Importar**: `python3 -I fabrica/weave_batch/importar.py jobs/<id> <dir> --csv <csv orden,clave,prompt>` (por orden solo si el conteo coincide; genera hojas de verificacion).
 7. **Auditoria visual**: revisar con `fabrica/auditoria_hojas.py` / superposicion; `fabrica/auditor_visual.py registrar ... --puntuacion N` (>=90 aprobada, 80-89 revisable, <80 cuarentena automatica por `fabrica/cuarentena.py`). `puertas.py recursos` bloquea el montaje si hay imagenes sin auditar, rechazadas o revisables sin segunda revision. Cada incidencia queda en `registro_incidencias.jsonl`.
 8. Nunca descargar dos veces ni pagar de nuevo por lo ya aprobado; no fiarse del orden de descarga sin verificar archivo<->escena.
+
+## Lecciones de la tanda 1-3 de Hernan Cortes (4-12-2026) — reglas permanentes
+- **Un Run Model, una vez.** Si el JS devuelve `undefined` o falla, NO relanzar: leer antes el contador "k / N" del carrusel y el saldo. Una ejecucion duplicada costo ~96 creditos.
+- **Esperar a que el total del carrusel sea estable** antes de descargar (llegan resultados tardios). Si una tanda devuelve menos imagenes que prompts (filtro de contenido), localizar el prompt omitido comparando pares/semantica ANTES de importar; `importar.py` solo mapea por orden con conteo exacto.
+- **Refuerzos de ambientacion por ubicacion**, nunca en bloque (el "sin iglesias, Tenochtitlan" provoco pirámides aztecas en escenas de Cuba/Espana/Maya). Mapa por unidad: Espana/Cuba, Yucatan-Tabasco (Maya, sin tocados aguila/jaguar mexicas), Tenochtitlan.
+- Anacronismo mas frecuente de GPT Image 2.6: iglesias/catedrales con cupulas al fondo en escenas posteriores a 1521 o en Tenochtitlan. Pedir "no churches, no domes, no bell towers" cuando proceda.
+- Personajes indigenas montando a caballo en 1519-1520 = error; vigilar ("messenger" ambiguo).
+- Descarga: `descargar_weave.js` exige imagen NUEVA por posicion y aborta por duplicados (el carrusel tarda en refrescar la imagen full-res).
+- Importar con `fabrica/weave_batch/importar_tanda.py jobs/<id> <n> <zip>` (mueve lo reemplazado a `ai_free_reemplazadas/`).

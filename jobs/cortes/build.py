@@ -117,8 +117,13 @@ LUGARES = [
  (r'Cuba', 'Cuba coast', 'Cuba;hoy'),
 ]
 VCUENTA = {}
+CONT = {8: [(11, 'Barcos de la flota'), (500, 'Soldados españoles')], 27: [(400, 'Soldados hacia el interior'), (1300, 'Guerreros totonacas')],
+        28: [(300, 'Kilómetros hasta Tenochtitlan')], 35: [(10000, 'Hombres de Tlaxcala')], 41: [(200000, 'Habitantes de Tenochtitlan')],
+        49: [(900, 'Hombres de Narváez')], 51: [(1300, 'Españoles con Cortés')], 62: [(13, 'Bergantines')], 36: [(20, 'Días en Cholula')]}
 def capa(n, t, base):
     extra = []; usados = set()
+    for b in base:
+        if 'photo' in b: CUENTA[b['photo']] = CUENTA.get(b['photo'], 0) + 1; ULT[b['photo']] = n
     for rx, q, lt in ARCH:
         if re.search(rx, t, re.I) and q not in usados:
             v = toma(q, n); usados.add(q)
@@ -129,7 +134,7 @@ def capa(n, t, base):
         v = toma(FALLBACK[(n + i) % len(FALLBACK)], n); i += 1
         if v: extra.append(dict(photo=v, src='commons,loc,europeana,smithsonian'))
     for rx, q, lt in LUGARES:
-        if re.search(rx, t, re.I) and VCUENTA.get(q, 0) < 3:
+        if re.search(rx, t, re.I) and VCUENTA.get(q, 0) < 4:
             VCUENTA[q] = VCUENTA.get(q, 0) + 1
             extra.insert(0, _c(dict(video=q, src='pixabay', free=True, lt=lt.split(';') if lt else None))); break
     extra = extra[:k + 1]
@@ -140,6 +145,7 @@ def capa(n, t, base):
     out += list(ia); out = [x for x in out if x]
     g = []
     if FECHA.search(t): g.append(timeline(n))
+    for v, lab in CONT.get(n, []): g.append({'card': dict(type='counter', to=v, label=lab)})
     m = mapa_extra(n, t)
     if m: g.append({'card': dict(type='map', **MAPS2[m])})
     for j, c in enumerate(g): out.insert(min(len(out), 1 + j * 3), c)

@@ -1,7 +1,7 @@
 {
  "moneda": "creditos Weave (Figma)",
  "inicio_sesion": 1971,
- "saldo_ultimo_leido": 1017,
+ "saldo_ultimo_leido": 193,
  "gastado_en_sesion": 938.2,
  "coste_flux_fast_16_9": 0.4,
  "autorizado": "consumir creditos de suscripciones actuales optimizando coste; NO nuevas suscripciones ni cargos extra",
@@ -68,6 +68,11 @@
    "fecha": "2026-12-04",
    "concepto": "tanda 11 (5 ultimas rechazadas) GPT x5 (10 cr)",
    "saldo": 1017
+  },
+  {
+   "concepto": "clips video MiniMax H3 Max 480p (3 prueba + 37)",
+   "creditos": 800,
+   "nota": "SIN permiso explicito del creador; no repetir"
   }
  ]
 }

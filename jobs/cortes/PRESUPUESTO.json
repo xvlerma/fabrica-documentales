@@ -1,8 +1,8 @@
 {
  "moneda": "creditos Weave (Figma)",
  "inicio_sesion": 1971,
- "saldo_ultimo_leido": 1027,
- "gastado_en_sesion": 928.2,
+ "saldo_ultimo_leido": 1017,
+ "gastado_en_sesion": 938.2,
  "coste_flux_fast_16_9": 0.4,
  "autorizado": "consumir creditos de suscripciones actuales optimizando coste; NO nuevas suscripciones ni cargos extra",
  "historico": [
@@ -63,6 +63,11 @@
    "fecha": "2026-12-04",
    "concepto": "tanda 10 (regeneraciones) GPT x47 (94 cr)",
    "saldo": 1027
+  },
+  {
+   "fecha": "2026-12-04",
+   "concepto": "tanda 11 (5 ultimas rechazadas) GPT x5 (10 cr)",
+   "saldo": 1017
   }
  ]
 }

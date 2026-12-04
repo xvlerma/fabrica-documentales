@@ -1,5 +1,5 @@
 # CHECKLIST MAESTRA — HERNAN CORTES - LA CONQUISTA DE MEXICO (HISTORIA COMPLETA)
-_Actualizada: 2026-12-04 01:51 · solo 'validada' cuenta como entregable_
+_Actualizada: 2026-12-04 01:58 · solo 'validada' cuenta como entregable_
 
 | Fase | Estado | Descripcion | Evidencia / nota |
 |---|---|---|---|
@@ -10,10 +10,10 @@ _Actualizada: 2026-12-04 01:51 · solo 'validada' cuenta como entregable_
 | F04 | validada | Auditoria retrospectiva de las imagenes existentes (hoja a hoja, cuarentena) | 210 imagenes revisadas en 11 hojas; 71 a cuarentena (registro_incidencias.jsonl)  |
 | F05 | validada | Motor de prompts 6C + selector de modelo + catalogo de modelos/precios | fabrica/motor_prompts.py + kit_epoca.json + modelos_imagen.json + docs/WEAVE_LOTES.md falta motor de prompts por categoria |
 | F06 | validada | Validacion experimental por categoria (muestra -> evaluar -> corregir -> revalidar -> escalar) | GPT Image 2.6: 3/3 dificiles + 10/10 categorias (hoja de 10) faltan categorias: protagonistas Moctezuma/Cuauhtemoc/Alvarado, barcos, caballeria, batalla |
-| F07 | en_ejecucion | Generacion de imagenes pendientes |  tandas 1-7 importadas y auditadas; falta tanda_10 (46 regeneraciones de rechazadas con refuerzo por ubicacion) |
-| F08 | pendiente | Regeneracion de rechazadas |   |
-| F09 | pendiente | Auditoria visual definitiva 0-100 (ninguna rechazada en montaje) |   |
-| F10 | pendiente | Clips IA (23) y animaciones |   |
+| F07 | validada | Generacion de imagenes pendientes | pendientes_ai.txt vacio; auditor_visual verificar OK; tandas 1-11 revisadas hoja a hoja tandas 1-7 importadas y auditadas; falta tanda_10 (46 regeneraciones de rechazadas con refuerzo por ubicacion) |
+| F08 | validada | Regeneracion de rechazadas | pendientes_ai.txt vacio; auditor_visual verificar OK; tandas 1-11 revisadas hoja a hoja  |
+| F09 | validada | Auditoria visual definitiva 0-100 (ninguna rechazada en montaje) | pendientes_ai.txt vacio; auditor_visual verificar OK; tandas 1-11 revisadas hoja a hoja  |
+| F10 | en_ejecucion | Clips IA (23) y animaciones |  23 clips IA pendientes (puertas.py recursos) |
 | F11 | pendiente | Mapas (7) y grafismo de datos |   |
 | F12 | pendiente | Material de archivo y licencias (RECURSOS.md, licencias.py) |   |
 | F13 | completada | Locucion completa (voz, URLs frescas, sin cortes) |  voz_plan.json; URLs caducan 2h: refrescar antes de build |

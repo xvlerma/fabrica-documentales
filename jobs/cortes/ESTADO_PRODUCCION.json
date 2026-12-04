@@ -50,23 +50,27 @@
   {
    "id": "F07",
    "nombre": "Generacion de imagenes pendientes",
-   "estado": "en_ejecucion",
-   "nota": "tandas 1-7 importadas y auditadas; falta tanda_10 (46 regeneraciones de rechazadas con refuerzo por ubicacion)"
+   "estado": "validada",
+   "nota": "tandas 1-7 importadas y auditadas; falta tanda_10 (46 regeneraciones de rechazadas con refuerzo por ubicacion)",
+   "evidencia": "pendientes_ai.txt vacio; auditor_visual verificar OK; tandas 1-11 revisadas hoja a hoja"
   },
   {
    "id": "F08",
    "nombre": "Regeneracion de rechazadas",
-   "estado": "pendiente"
+   "estado": "validada",
+   "evidencia": "pendientes_ai.txt vacio; auditor_visual verificar OK; tandas 1-11 revisadas hoja a hoja"
   },
   {
    "id": "F09",
    "nombre": "Auditoria visual definitiva 0-100 (ninguna rechazada en montaje)",
-   "estado": "pendiente"
+   "estado": "validada",
+   "evidencia": "pendientes_ai.txt vacio; auditor_visual verificar OK; tandas 1-11 revisadas hoja a hoja"
   },
   {
    "id": "F10",
    "nombre": "Clips IA (23) y animaciones",
-   "estado": "pendiente"
+   "estado": "en_ejecucion",
+   "nota": "23 clips IA pendientes (puertas.py recursos)"
   },
   {
    "id": "F11",
@@ -162,5 +166,5 @@
    "estado": "pendiente"
   }
  ],
- "actualizado": "2026-12-04 01:51"
+ "actualizado": "2026-12-04 01:58"
 }

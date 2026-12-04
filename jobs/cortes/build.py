@@ -34,6 +34,7 @@ def shot(n, j, s):
     if t == 'p':
         lt = s[2].split(';') if len(s) > 2 and s[2] else None
         return _c(dict(photo=s[1], src='commons,loc,europeana,smithsonian', lt=lt))
+    if t in 'av' and os.path.exists(os.path.join(HERE, 'clips_ia', f'{key}.mp4')): return {'file': f'jobs/cortes/clips_ia/{key}.mp4', 'video_ia': key}
     if t == 'a': return {'ai': AI[key]} if key in AI else None
     if t == 'v':
         vf = f'jobs/cortes/video_ia/{key}.mp4'
@@ -68,7 +69,6 @@ ARCH = [
  (r'guerrer|batalla|combate|lucha', 'Florentine Codex conquest battle', None),
  (r'españoles|soldados|hombres', 'Biombo de la conquista de México', None),
 ]
-FALLBACK = ['Florentine Codex conquest', 'Conquest of Mexico painting 17th century', 'Codex Durán']
 EVT = [('feb 1519', 'Sale de Cuba'), ('mar 1519', 'Centla'), ('abr 1519', 'San Juan de Ulúa'), ('jun 1519', 'Villa Rica'),
        ('sep 1519', 'Tlaxcala'), ('oct 1519', 'Cholula'), ('8 nov 1519', 'Tenochtitlan'), ('may 1520', 'Tóxcatl'),
        ('30 jun 1520', 'Noche Triste'), ('7 jul 1520', 'Otumba'), ('abr 1521', 'Bergantines'), ('13 ago 1521', 'Cae Tenochtitlan')]
@@ -89,13 +89,50 @@ def mapa_extra(n, t):
     if re.search(r'Tlaxcal|Cholula', t) and 30 <= n <= 37: return 'tlax'
     if re.search(r'Otumba|retirada|Noche', t) and 55 <= n <= 62: return 'otum'
     if re.search(r'bergant|cerco|asedio|calzada', t) and n >= 64: return 'sitio'
+VAR = {
+ 'Hernán Cortés portrait': ['Hernán Cortés portrait', 'Hernán Cortés engraving', 'Hernán Cortés painting', 'Cortés conquistador 16th century', 'Hernando Cortés grabado', 'Hernán Cortés retrato óleo'],
+ 'Moctezuma II': ['Moctezuma II', 'Moctezuma II Codex', 'Montezuma painting', 'Moctezuma Xocoyotzin'],
+ 'Tenochtitlan map 1524 Nuremberg': ['Tenochtitlan map 1524 Nuremberg', 'Tenochtitlan Codex Mendoza', 'Templo Mayor Tenochtitlan reconstruction', 'Map of Mexico-Tenochtitlan 16th century', 'Tenochtitlan painting'],
+ 'Codex Magliabechiano': ['Codex Magliabechiano', 'Codex Borbonicus', 'Aztec human sacrifice codex', 'Florentine Codex gods'],
+ 'Noche Triste conquista de México pintura': ['Noche Triste conquista de México pintura', 'Noche Triste Lienzo de Tlaxcala', 'La Noche Triste painting'],
+ 'Lienzo de Tlaxcala': ['Lienzo de Tlaxcala', 'Lienzo de Tlaxcala Cortés', 'Tlaxcala allies conquest codex'],
+ 'Florentine Codex conquest battle': ['Florentine Codex conquest battle', 'Florentine Codex book 12', 'Aztec warriors codex', 'Codex Durán battle'],
+ 'Biombo de la conquista de México': ['Biombo de la conquista de México', 'Conquest of Mexico painting 17th century', 'Conquista de México enconchados'],
+}
+FALLBACK = ['Florentine Codex conquest', 'Conquest of Mexico painting 17th century', 'Codex Durán', 'Codex Azcatitlan', 'Codex Tlatelolco', 'Lienzo de Tlaxcala', 'Codex Aubin', 'Codex Ramírez', 'Codex Telleriano-Remensis', 'Codex Mendoza', 'Mapa de Upsala', 'Aztec Calendar Stone', 'Tizoc stone', 'Aztec feather headdress', 'Spanish morion helmet 16th century', 'Spanish armour 16th century', 'carrack 16th century engraving', 'Codex Vaticanus B', 'Aztec codex warriors', 'Coatlicue statue', 'Aztec obsidian macuahuitl', 'Tlatelolco Codex']
+CUENTA = {}; ULT = {}
+def toma(q, n):
+    for v in VAR.get(q, [q]):
+        if CUENTA.get(v, 0) < 3 and n - ULT.get(v, -9) >= 2:
+            CUENTA[v] = CUENTA.get(v, 0) + 1; ULT[v] = n; return v
+LUGARES = [
+ (r'volc|Popocat|Iztac|sierra|montañ', 'Popocatepetl volcano', 'Popocatépetl;hoy'),
+ (r'Cholula', 'Cholula pyramid', 'Cholula;hoy'),
+ (r'Tenochtit|lago|canal|canoa|calzada', 'Xochimilco canals boats', 'Canales de Xochimilco;hoy'),
+ (r'Templo Mayor|templo', 'Mexico City cathedral Zocalo', 'Ciudad de México;hoy'),
+ (r'Veracruz|costa|playa|naves|barcos|flota', 'sea waves ocean', None),
+ (r'Cozumel', 'Cozumel beach', 'Cozumel;hoy'),
+ (r'selva|Tabasco|Centla|río', 'tropical river jungle', None),
+ (r'Tlaxcal', 'Mexico mountains landscape', None),
+ (r'Cuba', 'Cuba coast', 'Cuba;hoy'),
+]
+VCUENTA = {}
 def capa(n, t, base):
     extra = []; usados = set()
     for rx, q, lt in ARCH:
-        if re.search(rx, t, re.I) and q not in usados: extra.append(_c(dict(photo=q, src='commons,loc,europeana,smithsonian', lt=lt.split(';') if lt else None))); usados.add(q)
-    k = max(1, min(4, math.ceil(len(base) * 0.6)))
-    while len(extra) < k: extra.append(dict(photo=FALLBACK[(n + len(extra)) % 3], src='commons,loc,europeana,smithsonian'))
-    extra = extra[:k]
+        if re.search(rx, t, re.I) and q not in usados:
+            v = toma(q, n); usados.add(q)
+            if v: extra.append(_c(dict(photo=v, src='commons,loc,europeana,smithsonian', lt=lt.split(';') if lt and CUENTA[v] == 1 else None)))
+    k = max(2, min(5, math.ceil(len(base) * 0.75)))
+    i = 0
+    while len(extra) < k and i < 16:
+        v = toma(FALLBACK[(n + i) % len(FALLBACK)], n); i += 1
+        if v: extra.append(dict(photo=v, src='commons,loc,europeana,smithsonian'))
+    for rx, q, lt in LUGARES:
+        if re.search(rx, t, re.I) and VCUENTA.get(q, 0) < 3:
+            VCUENTA[q] = VCUENTA.get(q, 0) + 1
+            extra.insert(0, _c(dict(video=q, src='pixabay', free=True, lt=lt.split(';') if lt else None))); break
+    extra = extra[:k + 1]
     out = []; ia = iter(extra)
     for i, s in enumerate(base):
         out.append(s)

@@ -117,8 +117,8 @@
    "voice": "NA",
    "shots": [
     {
-     "file": "jobs/cortes/video_ia/u1_0.mp4",
-     "kenburns": "u1_0"
+     "file": "jobs/cortes/clips_ia/u1_0.mp4",
+     "video_ia": "u1_0"
     },
     {
      "card": {
@@ -133,17 +133,31 @@
      }
     },
     {
-     "ai": "jobs/cortes/ai_free/u1_1.jpg"
+     "file": "jobs/cortes/clips_ia/u1_1.mp4",
+     "video_ia": "u1_1"
+    },
+    {
+     "video": "Xochimilco canals boats",
+     "src": "pixabay",
+     "free": true,
+     "lt": [
+      "Canales de Xochimilco",
+      "hoy"
+     ]
+    },
+    {
+     "ai": "jobs/cortes/ai_free/u1_2.jpg"
     },
     {
      "photo": "Tenochtitlan map 1524 Nuremberg",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "ai": "jobs/cortes/ai_free/u1_2.jpg"
+     "photo": "Noche Triste conquista de México pintura",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Noche Triste conquista de México pintura",
+     "photo": "Biombo de la conquista de México",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -156,10 +170,15 @@
    "voice": "COR",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u2_0.jpg"
+     "file": "jobs/cortes/clips_ia/u2_0.mp4",
+     "video_ia": "u2_0"
     },
     {
      "photo": "Codex Durán",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Azcatitlan",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -187,15 +206,16 @@
      }
     },
     {
-     "file": "jobs/cortes/video_ia/u3_1.mp4",
-     "kenburns": "u3_1"
+     "file": "jobs/cortes/clips_ia/u3_1.mp4",
+     "video_ia": "u3_1"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
+     "video": "Xochimilco canals boats",
+     "src": "pixabay",
+     "free": true,
      "lt": [
-      "Hernán Cortés",
-      "conquistador"
+      "Canales de Xochimilco",
+      "hoy"
      ]
     },
     {
@@ -206,8 +226,12 @@
      "ai": "jobs/cortes/ai_free/u3_3.jpg"
     },
     {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
-     "src": "commons,loc,europeana,smithsonian"
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u3_4.jpg"
@@ -216,7 +240,7 @@
      "ai": "jobs/cortes/ai_free/u3_5.jpg"
     },
     {
-     "photo": "Codex Magliabechiano",
+     "photo": "Tenochtitlan map 1524 Nuremberg",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -232,7 +256,7 @@
      "ai": "jobs/cortes/ai_free/u3_7.jpg"
     },
     {
-     "photo": "Noche Triste conquista de México pintura",
+     "photo": "Codex Magliabechiano",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -241,6 +265,14 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u3_9.jpg"
+    },
+    {
+     "photo": "Noche Triste conquista de México pintura",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Conquista de México enconchados Miguel González",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v03.mp3",
@@ -271,12 +303,9 @@
      "ai": "jobs/cortes/ai_free/u4_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "video": "sea waves ocean",
+     "src": "pixabay",
+     "free": true
     },
     {
      "photo": "Salamanca universidad siglo XVI",
@@ -286,18 +315,23 @@
      "ai": "jobs/cortes/ai_free/u4_3.jpg"
     },
     {
-     "photo": "Diego Velázquez de Cuéllar",
-     "src": "commons,loc,europeana,smithsonian"
+     "photo": "Hernán Cortés engraving",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Hernán Cortés",
+      "conquistador"
+     ]
     },
     {
-     "ai": "jobs/cortes/ai_free/u4_4.jpg"
+     "file": "jobs/cortes/clips_ia/u4_4.mp4",
+     "video_ia": "u4_4"
     },
     {
      "photo": "Cristóbal Colón mapa de América 1500",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Biombo de la conquista de México",
+     "photo": "Diego Velázquez de Cuéllar",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -317,10 +351,18 @@
      "ai": "jobs/cortes/ai_free/u4_9.jpg"
     },
     {
+     "photo": "Codex Tlatelolco",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u4_10.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u4_11.jpg"
+    },
+    {
+     "photo": "Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u4_12.jpg"
@@ -349,11 +391,12 @@
      "ai": "jobs/cortes/ai_free/u5_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
+     "video": "Popocatepetl volcano",
+     "src": "pixabay",
+     "free": true,
      "lt": [
-      "Hernán Cortés",
-      "conquistador"
+      "Popocatépetl",
+      "hoy"
      ]
     },
     {
@@ -361,6 +404,10 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u5_3.jpg"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "photo": "Moctezuma II",
@@ -387,7 +434,11 @@
      "ai": "jobs/cortes/ai_free/u6_0.jpg"
     },
     {
-     "photo": "Florentine Codex conquest",
+     "photo": "Codex Aubin",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Ramírez",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -400,10 +451,20 @@
    "voice": "COR",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u7_0.jpg"
+     "file": "jobs/cortes/clips_ia/u7_0.mp4",
+     "video_ia": "u7_0"
+    },
+    {
+     "video": "sea waves ocean",
+     "src": "pixabay",
+     "free": true
     },
     {
      "photo": "Conquista de México enconchados Miguel González",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Conquest of Mexico painting 17th century",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -416,8 +477,8 @@
    "voice": "NA",
    "shots": [
     {
-     "file": "jobs/cortes/video_ia/u8_0.mp4",
-     "kenburns": "u8_0"
+     "file": "jobs/cortes/clips_ia/u8_0.mp4",
+     "video_ia": "u8_0"
     },
     {
      "card": {
@@ -436,12 +497,9 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "video": "sea waves ocean",
+     "src": "pixabay",
+     "free": true
     },
     {
      "ai": "jobs/cortes/ai_free/u8_2.jpg"
@@ -450,7 +508,7 @@
      "ai": "jobs/cortes/ai_free/u8_3.jpg"
     },
     {
-     "photo": "Noche Triste conquista de México pintura",
+     "photo": "Hernán Cortés portrait",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -460,7 +518,7 @@
      "ai": "jobs/cortes/ai_free/u8_5.jpg"
     },
     {
-     "photo": "Conquista de México enconchados Miguel González",
+     "photo": "Noche Triste conquista de México pintura",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -485,7 +543,15 @@
      "ai": "jobs/cortes/ai_free/u8_9.jpg"
     },
     {
+     "photo": "Bernal Díaz del Castillo",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u8_10.jpg"
+    },
+    {
+     "photo": "Conquista de México enconchados",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v08.mp3",
@@ -524,11 +590,12 @@
      "ai": "jobs/cortes/ai_free/u9_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
+     "video": "Cozumel beach",
+     "src": "pixabay",
+     "free": true,
      "lt": [
-      "Hernán Cortés",
-      "conquistador"
+      "Cozumel",
+      "hoy"
      ]
     },
     {
@@ -538,7 +605,7 @@
      "ai": "jobs/cortes/ai_free/u9_3.jpg"
     },
     {
-     "photo": "Florentine Codex conquest battle",
+     "photo": "Hernán Cortés engraving",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -548,7 +615,7 @@
      "ai": "jobs/cortes/ai_free/u9_5.jpg"
     },
     {
-     "photo": "Biombo de la conquista de México",
+     "photo": "Florentine Codex conquest battle",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -596,7 +663,15 @@
      }
     },
     {
-     "photo": "Florentine Codex conquest",
+     "photo": "Conquest of Mexico painting 17th century",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Mendoza",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Mapa de Upsala",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -609,10 +684,15 @@
    "voice": "AGU",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u10_0.jpg"
+     "file": "jobs/cortes/clips_ia/u10_0.mp4",
+     "video_ia": "u10_0"
     },
     {
-     "photo": "Conquest of Mexico painting 17th century",
+     "photo": "Aztec Calendar Stone",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Tizoc stone",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -648,7 +728,11 @@
      "ai": "jobs/cortes/ai_free/u11_4.jpg"
     },
     {
-     "photo": "Biombo de la conquista de México",
+     "photo": "Conquista de México enconchados",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Aztec feather headdress",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -661,10 +745,15 @@
    "voice": "GUE",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u12_0.jpg"
+     "file": "jobs/cortes/clips_ia/u12_0.mp4",
+     "video_ia": "u12_0"
     },
     {
-     "photo": "Florentine Codex conquest",
+     "photo": "Tizoc stone",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Spanish morion helmet 16th century",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -699,12 +788,9 @@
      "ai": "jobs/cortes/ai_free/u13_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "video": "tropical river jungle",
+     "src": "pixabay",
+     "free": true
     },
     {
      "card": {
@@ -730,7 +816,7 @@
      "kenburns": "u13_3"
     },
     {
-     "photo": "Malinche Lienzo de Tlaxcala",
+     "photo": "Hernán Cortés engraving",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -740,7 +826,7 @@
      "ai": "jobs/cortes/ai_free/u13_5.jpg"
     },
     {
-     "photo": "Florentine Codex conquest battle",
+     "photo": "Malinche Lienzo de Tlaxcala",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -750,7 +836,7 @@
      "ai": "jobs/cortes/ai_free/u13_7.jpg"
     },
     {
-     "photo": "Biombo de la conquista de México",
+     "photo": "Florentine Codex conquest battle",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -760,10 +846,18 @@
      "ai": "jobs/cortes/ai_free/u13_9.jpg"
     },
     {
+     "photo": "Conquista de México enconchados",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u13_10.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u13_11.jpg"
+    },
+    {
+     "photo": "Aztec feather headdress",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u13_12.jpg"
@@ -808,7 +902,7 @@
      "ai": "jobs/cortes/ai_free/u14_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
+     "photo": "Hernán Cortés painting",
      "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Hernán Cortés",
@@ -816,10 +910,15 @@
      ]
     },
     {
-     "ai": "jobs/cortes/ai_free/u14_2.jpg"
+     "file": "jobs/cortes/clips_ia/u14_2.mp4",
+     "video_ia": "u14_2"
     },
     {
-     "photo": "Malinche Lienzo de Tlaxcala",
+     "photo": "Spanish morion helmet 16th century",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Spanish armour 16th century",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -835,7 +934,11 @@
      "ai": "jobs/cortes/ai_free/u15_0.jpg"
     },
     {
-     "photo": "Florentine Codex conquest",
+     "photo": "carrack 16th century engraving",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Vaticanus B",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -851,7 +954,11 @@
      "ai": "jobs/cortes/ai_free/u16_0.jpg"
     },
     {
-     "photo": "Conquest of Mexico painting 17th century",
+     "photo": "Aztec codex warriors",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Coatlicue statue",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -867,7 +974,11 @@
      "ai": "jobs/cortes/ai_free/u17_0.jpg"
     },
     {
-     "photo": "Codex Durán",
+     "photo": "Codex Vaticanus B",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Aztec obsidian macuahuitl",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -880,18 +991,15 @@
    "voice": "NB",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u18_0.jpg"
+     "file": "jobs/cortes/clips_ia/u18_0.mp4",
+     "video_ia": "u18_0"
     },
     {
      "ai": "jobs/cortes/ai_free/u18_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "photo": "Hernán Cortés painting",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u18_2.jpg"
@@ -916,11 +1024,15 @@
      "ai": "jobs/cortes/ai_free/u18_5.jpg"
     },
     {
-     "photo": "Codex Durán",
+     "photo": "Aztec codex warriors",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Florentine Codex conquest",
+     "photo": "Coatlicue statue",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Tlatelolco Codex",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -979,11 +1091,12 @@
      }
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
+     "video": "Popocatepetl volcano",
+     "src": "pixabay",
+     "free": true,
      "lt": [
-      "Hernán Cortés",
-      "conquistador"
+      "Popocatépetl",
+      "hoy"
      ]
     },
     {
@@ -993,22 +1106,22 @@
      "ai": "jobs/cortes/ai_free/u19_3.jpg"
     },
     {
-     "photo": "Moctezuma II",
+     "photo": "Cortés conquistador 16th century",
      "src": "commons,loc,europeana,smithsonian",
      "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
+      "Hernán Cortés",
+      "conquistador"
      ]
     },
     {
-     "file": "jobs/cortes/video_ia/u19_4.mp4",
-     "kenburns": "u19_4"
+     "file": "jobs/cortes/clips_ia/u19_4.mp4",
+     "video_ia": "u19_4"
     },
     {
      "ai": "jobs/cortes/ai_free/u19_5.jpg"
     },
     {
-     "photo": "Codex Magliabechiano",
+     "photo": "Moctezuma II",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1018,7 +1131,7 @@
      "ai": "jobs/cortes/ai_free/u19_7.jpg"
     },
     {
-     "photo": "Conquista de México enconchados Miguel González",
+     "photo": "Codex Magliabechiano",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1028,10 +1141,18 @@
      "ai": "jobs/cortes/ai_free/u19_9.jpg"
     },
     {
+     "photo": "Conquista de México enconchados Miguel González",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u19_10.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u19_11.jpg"
+    },
+    {
+     "photo": "Florentine Codex smallpox",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u19_12.jpg"
@@ -1054,15 +1175,16 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "file": "jobs/cortes/video_ia/u20_1.mp4",
-     "kenburns": "u20_1"
+     "file": "jobs/cortes/clips_ia/u20_1.mp4",
+     "video_ia": "u20_1"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
+     "video": "Mexico City cathedral Zocalo",
+     "src": "pixabay",
+     "free": true,
      "lt": [
-      "Hernán Cortés",
-      "conquistador"
+      "Ciudad de México",
+      "hoy"
      ]
     },
     {
@@ -1072,12 +1194,8 @@
      "ai": "jobs/cortes/ai_free/u20_3.jpg"
     },
     {
-     "photo": "Moctezuma II",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
-     ]
+     "photo": "Hernán Cortés painting",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u20_4.jpg"
@@ -1092,8 +1210,12 @@
      ]
     },
     {
-     "photo": "Codex Magliabechiano",
-     "src": "commons,loc,europeana,smithsonian"
+     "photo": "Moctezuma II Codex",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u20_6.jpg"
@@ -1102,7 +1224,7 @@
      "ai": "jobs/cortes/ai_free/u20_7.jpg"
     },
     {
-     "photo": "Noche Triste conquista de México pintura",
+     "photo": "Codex Borbonicus",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1112,10 +1234,18 @@
      "ai": "jobs/cortes/ai_free/u20_9.jpg"
     },
     {
+     "photo": "Noche Triste Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u20_10.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u20_11.jpg"
+    },
+    {
+     "photo": "Cempoala zona arqueológica",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u20_12.jpg"
@@ -1140,6 +1270,10 @@
      "ai": "jobs/cortes/ai_free/u21_0.jpg"
     },
     {
+     "photo": "Tlatelolco Codex",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "photo": "Florentine Codex conquest",
      "src": "commons,loc,europeana,smithsonian"
     }
@@ -1156,7 +1290,11 @@
      "ai": "jobs/cortes/ai_free/u22_0.jpg"
     },
     {
-     "photo": "Conquest of Mexico painting 17th century",
+     "photo": "Codex Durán",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Azcatitlan",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1169,7 +1307,8 @@
    "voice": "NA",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u23_0.jpg"
+     "file": "jobs/cortes/clips_ia/u23_0.mp4",
+     "video_ia": "u23_0"
     },
     {
      "card": {
@@ -1192,27 +1331,23 @@
      }
     },
     {
-     "file": "jobs/cortes/video_ia/u23_1.mp4",
-     "kenburns": "u23_1"
+     "file": "jobs/cortes/clips_ia/u23_1.mp4",
+     "video_ia": "u23_1"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "photo": "Cortés conquistador 16th century",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u23_2.jpg"
     },
     {
      "photo": "Moctezuma II",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
-     ]
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Tlatelolco",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v23.mp3",
@@ -1227,7 +1362,11 @@
      "ai": "jobs/cortes/ai_free/u24_0.jpg"
     },
     {
-     "photo": "Florentine Codex conquest",
+     "photo": "Codex Durán",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Azcatitlan",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1246,11 +1385,12 @@
      "ai": "jobs/cortes/ai_free/u25_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
+     "video": "Mexico City cathedral Zocalo",
+     "src": "pixabay",
+     "free": true,
      "lt": [
-      "Hernán Cortés",
-      "conquistador"
+      "Ciudad de México",
+      "hoy"
      ]
     },
     {
@@ -1261,12 +1401,8 @@
      "kenburns": "u25_3"
     },
     {
-     "photo": "Moctezuma II",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
-     ]
+     "photo": "Cortés conquistador 16th century",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u25_4.jpg"
@@ -1275,7 +1411,7 @@
      "ai": "jobs/cortes/ai_free/u25_5.jpg"
     },
     {
-     "photo": "Codex Magliabechiano",
+     "photo": "Moctezuma II Codex",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1285,7 +1421,7 @@
      "ai": "jobs/cortes/ai_free/u25_7.jpg"
     },
     {
-     "photo": "Noche Triste conquista de México pintura",
+     "photo": "Codex Borbonicus",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1295,7 +1431,15 @@
      "ai": "jobs/cortes/ai_free/u25_9.jpg"
     },
     {
+     "photo": "Noche Triste Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u25_10.jpg"
+    },
+    {
+     "photo": "Bernal Díaz del Castillo",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v25.mp3",
@@ -1307,10 +1451,15 @@
    "voice": "COR",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u26_0.jpg"
+     "file": "jobs/cortes/clips_ia/u26_0.mp4",
+     "video_ia": "u26_0"
     },
     {
-     "photo": "Codex Durán",
+     "photo": "Codex Tlatelolco",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Lienzo de Tlaxcala",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1350,11 +1499,11 @@
      }
     },
     {
-     "file": "jobs/cortes/video_ia/u27_1.mp4",
-     "kenburns": "u27_1"
+     "file": "jobs/cortes/clips_ia/u27_1.mp4",
+     "video_ia": "u27_1"
     },
     {
-     "photo": "Hernán Cortés portrait",
+     "photo": "Hernando Cortés grabado",
      "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Hernán Cortés",
@@ -1399,7 +1548,7 @@
      "ai": "jobs/cortes/ai_free/u27_5.jpg"
     },
     {
-     "photo": "Diego Velázquez de Cuéllar",
+     "photo": "Florentine Codex book 12",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1409,7 +1558,7 @@
      "ai": "jobs/cortes/ai_free/u27_7.jpg"
     },
     {
-     "photo": "Bernal Díaz del Castillo",
+     "photo": "Lienzo de Tlaxcala Cortés",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1417,6 +1566,10 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u27_9.jpg"
+    },
+    {
+     "photo": "Codex Aubin",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v27.mp3",
@@ -1484,11 +1637,11 @@
      "ai": "jobs/cortes/ai_free/u28_1.jpg"
     },
     {
-     "photo": "Conquest of Mexico painting 17th century",
+     "photo": "Codex Ramírez",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Codex Durán",
+     "photo": "Codex Telleriano-Remensis",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1501,7 +1654,8 @@
    "voice": "NA",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u29_0.jpg"
+     "file": "jobs/cortes/clips_ia/u29_0.mp4",
+     "video_ia": "u29_0"
     },
     {
      "card": {
@@ -1532,11 +1686,12 @@
      "kenburns": "u29_1"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
+     "video": "Popocatepetl volcano",
+     "src": "pixabay",
+     "free": true,
      "lt": [
-      "Hernán Cortés",
-      "conquistador"
+      "Popocatépetl",
+      "hoy"
      ]
     },
     {
@@ -1546,7 +1701,7 @@
      "ai": "jobs/cortes/ai_free/u29_3.jpg"
     },
     {
-     "photo": "Lienzo de Tlaxcala",
+     "photo": "Hernando Cortés grabado",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1556,7 +1711,7 @@
      "ai": "jobs/cortes/ai_free/u29_5.jpg"
     },
     {
-     "photo": "Florentine Codex conquest battle",
+     "photo": "Lienzo de Tlaxcala",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1566,7 +1721,7 @@
      "ai": "jobs/cortes/ai_free/u29_7.jpg"
     },
     {
-     "photo": "Biombo de la conquista de México",
+     "photo": "Florentine Codex book 12",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1576,10 +1731,18 @@
      "ai": "jobs/cortes/ai_free/u29_9.jpg"
     },
     {
+     "photo": "Codex Mendoza",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u29_10.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u29_11.jpg"
+    },
+    {
+     "photo": "Mapa de Upsala",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v29.mp3",
@@ -1594,7 +1757,11 @@
      "ai": "jobs/cortes/ai_free/u30_0.jpg"
     },
     {
-     "photo": "Florentine Codex conquest",
+     "photo": "Codex Telleriano-Remensis",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Aztec Calendar Stone",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1607,10 +1774,15 @@
    "voice": "COR",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u31_0.jpg"
+     "file": "jobs/cortes/clips_ia/u31_0.mp4",
+     "video_ia": "u31_0"
     },
     {
-     "photo": "Conquest of Mexico painting 17th century",
+     "photo": "Codex Mendoza",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Mapa de Upsala",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1658,12 +1830,9 @@
      "ai": "jobs/cortes/ai_free/u32_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "video": "Mexico mountains landscape",
+     "src": "pixabay",
+     "free": true
     },
     {
      "ai": "jobs/cortes/ai_free/u32_2.jpg"
@@ -1672,7 +1841,7 @@
      "ai": "jobs/cortes/ai_free/u32_3.jpg"
     },
     {
-     "photo": "Lienzo de Tlaxcala",
+     "photo": "Hernando Cortés grabado",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1682,7 +1851,7 @@
      "ai": "jobs/cortes/ai_free/u32_5.jpg"
     },
     {
-     "photo": "Noche Triste conquista de México pintura",
+     "photo": "Lienzo de Tlaxcala Cortés",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1692,7 +1861,7 @@
      "ai": "jobs/cortes/ai_free/u32_7.jpg"
     },
     {
-     "photo": "Charles V Titian",
+     "photo": "Noche Triste Lienzo de Tlaxcala",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1702,10 +1871,18 @@
      "ai": "jobs/cortes/ai_free/u32_9.jpg"
     },
     {
+     "photo": "Charles V Titian",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u32_10.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u32_11.jpg"
+    },
+    {
+     "photo": "Florentine Codex book 12",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v32.mp3",
@@ -1717,10 +1894,15 @@
    "voice": "NA",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u33_0.jpg"
+     "file": "jobs/cortes/clips_ia/u33_0.mp4",
+     "video_ia": "u33_0"
     },
     {
-     "photo": "Florentine Codex conquest battle",
+     "photo": "Aztec warriors codex",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Aztec Calendar Stone",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1736,7 +1918,11 @@
      "ai": "jobs/cortes/ai_free/u34_0.jpg"
     },
     {
-     "photo": "Biombo de la conquista de México",
+     "photo": "Tizoc stone",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Aztec feather headdress",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1752,12 +1938,12 @@
      "ai": "jobs/cortes/ai_free/u35_0.jpg"
     },
     {
-     "photo": "Moctezuma II",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
-     ]
+     "photo": "Moctezuma II Codex",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Borbonicus",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v35.mp3",
@@ -1773,7 +1959,8 @@
    "voice": "NB",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u36_0.jpg"
+     "file": "jobs/cortes/clips_ia/u36_0.mp4",
+     "video_ia": "u36_0"
     },
     {
      "card": {
@@ -1808,12 +1995,9 @@
      "ai": "jobs/cortes/ai_free/u36_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "video": "Mexico mountains landscape",
+     "src": "pixabay",
+     "free": true
     },
     {
      "ai": "jobs/cortes/ai_free/u36_2.jpg"
@@ -1822,11 +2006,11 @@
      "ai": "jobs/cortes/ai_free/u36_3.jpg"
     },
     {
-     "photo": "Moctezuma II",
+     "photo": "Hernán Cortés retrato óleo",
      "src": "commons,loc,europeana,smithsonian",
      "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
+      "Hernán Cortés",
+      "conquistador"
      ]
     },
     {
@@ -1836,14 +2020,26 @@
      "ai": "jobs/cortes/ai_free/u36_5.jpg"
     },
     {
-     "photo": "Lienzo de Tlaxcala",
-     "src": "commons,loc,europeana,smithsonian"
+     "photo": "Montezuma painting",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u36_6.jpg"
     },
     {
+     "photo": "Lienzo de Tlaxcala Cortés",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "photo": "Pedro de Alvarado",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Aztec warriors codex",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1859,7 +2055,11 @@
      "ai": "jobs/cortes/ai_free/u37_0.jpg"
     },
     {
-     "photo": "Conquest of Mexico painting 17th century",
+     "photo": "Spanish armour 16th century",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "carrack 16th century engraving",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1902,18 +2102,27 @@
      "ai": "jobs/cortes/ai_free/u38_1.jpg"
     },
     {
-     "photo": "Moctezuma II",
-     "src": "commons,loc,europeana,smithsonian",
+     "video": "Cholula pyramid",
+     "src": "pixabay",
+     "free": true,
      "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
+      "Cholula",
+      "hoy"
      ]
     },
     {
      "ai": "jobs/cortes/ai_free/u38_2.jpg"
     },
     {
+     "photo": "Montezuma painting",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "photo": "Malinche Lienzo de Tlaxcala",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Cholula Lienzo de Tlaxcala",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1929,7 +2138,11 @@
      "ai": "jobs/cortes/ai_free/u39_0.jpg"
     },
     {
-     "photo": "Florentine Codex conquest battle",
+     "photo": "Aztec warriors codex",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Vaticanus B",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1942,8 +2155,8 @@
    "voice": "NB",
    "shots": [
     {
-     "file": "jobs/cortes/video_ia/u40_0.mp4",
-     "kenburns": "u40_0"
+     "file": "jobs/cortes/clips_ia/u40_0.mp4",
+     "video_ia": "u40_0"
     },
     {
      "card": {
@@ -1973,11 +2186,12 @@
      "ai": "jobs/cortes/ai_free/u40_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
+     "video": "Cholula pyramid",
+     "src": "pixabay",
+     "free": true,
      "lt": [
-      "Hernán Cortés",
-      "conquistador"
+      "Cholula",
+      "hoy"
      ]
     },
     {
@@ -1987,7 +2201,7 @@
      "ai": "jobs/cortes/ai_free/u40_3.jpg"
     },
     {
-     "photo": "Lienzo de Tlaxcala",
+     "photo": "Hernán Cortés retrato óleo",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1997,7 +2211,7 @@
      "ai": "jobs/cortes/ai_free/u40_5.jpg"
     },
     {
-     "photo": "Cholula Lienzo de Tlaxcala",
+     "photo": "Tlaxcala allies conquest codex",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2007,11 +2221,19 @@
      "ai": "jobs/cortes/ai_free/u40_7.jpg"
     },
     {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "photo": "Cholula Lienzo de Tlaxcala",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
      "photo": "Cholula pirámide",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Aztec codex warriors",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -2051,15 +2273,16 @@
      }
     },
     {
-     "file": "jobs/cortes/video_ia/u41_1.mp4",
-     "kenburns": "u41_1"
+     "file": "jobs/cortes/clips_ia/u41_1.mp4",
+     "video_ia": "u41_1"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
+     "video": "Xochimilco canals boats",
+     "src": "pixabay",
+     "free": true,
      "lt": [
-      "Hernán Cortés",
-      "conquistador"
+      "Canales de Xochimilco",
+      "hoy"
      ]
     },
     {
@@ -2069,12 +2292,8 @@
      "ai": "jobs/cortes/ai_free/u41_3.jpg"
     },
     {
-     "photo": "Moctezuma II",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
-     ]
+     "photo": "Montezuma painting",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u41_4.jpg"
@@ -2083,7 +2302,7 @@
      "ai": "jobs/cortes/ai_free/u41_5.jpg"
     },
     {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "photo": "Tenochtitlan Codex Mendoza",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2093,7 +2312,7 @@
      "ai": "jobs/cortes/ai_free/u41_7.jpg"
     },
     {
-     "photo": "Codex Magliabechiano",
+     "photo": "Aztec human sacrifice codex",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2103,10 +2322,18 @@
      "ai": "jobs/cortes/ai_free/u41_9.jpg"
     },
     {
+     "photo": "Coatlicue statue",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u41_10.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u41_11.jpg"
+    },
+    {
+     "photo": "Aztec obsidian macuahuitl",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v41.mp3",
@@ -2118,7 +2345,12 @@
    "voice": "MOC",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u42_0.jpg"
+     "file": "jobs/cortes/clips_ia/u42_0.mp4",
+     "video_ia": "u42_0"
+    },
+    {
+     "photo": "Tlatelolco Codex",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "photo": "Florentine Codex conquest",
@@ -2137,7 +2369,11 @@
      "ai": "jobs/cortes/ai_free/u43_0.jpg"
     },
     {
-     "photo": "Conquest of Mexico painting 17th century",
+     "photo": "Tlaxcala allies conquest codex",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Aubin",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -2201,11 +2437,12 @@
      "ai": "jobs/cortes/ai_free/u44_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
+     "video": "Mexico City cathedral Zocalo",
+     "src": "pixabay",
+     "free": true,
      "lt": [
-      "Hernán Cortés",
-      "conquistador"
+      "Ciudad de México",
+      "hoy"
      ]
     },
     {
@@ -2215,12 +2452,8 @@
      "ai": "jobs/cortes/ai_free/u44_3.jpg"
     },
     {
-     "photo": "Moctezuma II",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
-     ]
+     "photo": "Hernán Cortés retrato óleo",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u44_4.jpg"
@@ -2229,8 +2462,12 @@
      "ai": "jobs/cortes/ai_free/u44_5.jpg"
     },
     {
-     "photo": "Malinche Lienzo de Tlaxcala",
-     "src": "commons,loc,europeana,smithsonian"
+     "photo": "Moctezuma Xocoyotzin",
+     "src": "commons,loc,europeana,smithsonian",
+     "lt": [
+      "Moctezuma II",
+      "huey tlatoani mexica"
+     ]
     },
     {
      "ai": "jobs/cortes/ai_free/u44_6.jpg"
@@ -2239,7 +2476,7 @@
      "ai": "jobs/cortes/ai_free/u44_7.jpg"
     },
     {
-     "photo": "Codex Magliabechiano",
+     "photo": "Aztec human sacrifice codex",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2249,7 +2486,15 @@
      "ai": "jobs/cortes/ai_free/u44_9.jpg"
     },
     {
+     "photo": "Florentine Codex conquest",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u44_10.jpg"
+    },
+    {
+     "photo": "Codex Ramírez",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v44.mp3",
@@ -2264,7 +2509,11 @@
      "ai": "jobs/cortes/ai_free/u45_0.jpg"
     },
     {
-     "photo": "Codex Magliabechiano",
+     "photo": "Florentine Codex gods",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Tlaxcala allies conquest codex",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -2277,10 +2526,15 @@
    "voice": "MOC",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u46_0.jpg"
+     "file": "jobs/cortes/clips_ia/u46_0.mp4",
+     "video_ia": "u46_0"
     },
     {
-     "photo": "Codex Magliabechiano",
+     "photo": "Aztec human sacrifice codex",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Telleriano-Remensis",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -2296,16 +2550,12 @@
      "ai": "jobs/cortes/ai_free/u47_0.jpg"
     },
     {
-     "file": "jobs/cortes/video_ia/u47_1.mp4",
-     "kenburns": "u47_1"
+     "file": "jobs/cortes/clips_ia/u47_1.mp4",
+     "video_ia": "u47_1"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "photo": "Spanish morion helmet 16th century",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u47_2.jpg"
@@ -2314,7 +2564,7 @@
      "ai": "jobs/cortes/ai_free/u47_3.jpg"
     },
     {
-     "photo": "Biombo de la conquista de México",
+     "photo": "Spanish armour 16th century",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2324,11 +2574,7 @@
      "ai": "jobs/cortes/ai_free/u47_5.jpg"
     },
     {
-     "photo": "Conquest of Mexico painting 17th century",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Codex Durán",
+     "photo": "carrack 16th century engraving",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -2344,12 +2590,8 @@
      "ai": "jobs/cortes/ai_free/u48_0.jpg"
     },
     {
-     "photo": "Moctezuma II",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
-     ]
+     "photo": "Moctezuma Xocoyotzin",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v48.mp3",
@@ -2391,12 +2633,8 @@
      "ai": "jobs/cortes/ai_free/u49_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "photo": "Tenochtitlan Codex Mendoza",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u49_2.jpg"
@@ -2405,12 +2643,8 @@
      "ai": "jobs/cortes/ai_free/u49_3.jpg"
     },
     {
-     "photo": "Moctezuma II",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
-     ]
+     "photo": "Pedro de Alvarado",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u49_4.jpg"
@@ -2419,7 +2653,7 @@
      "ai": "jobs/cortes/ai_free/u49_5.jpg"
     },
     {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "photo": "Charles V Titian",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2429,7 +2663,7 @@
      "ai": "jobs/cortes/ai_free/u49_7.jpg"
     },
     {
-     "photo": "Pedro de Alvarado",
+     "photo": "Pánfilo de Narváez",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2437,6 +2671,10 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u49_9.jpg"
+    },
+    {
+     "photo": "Aztec obsidian macuahuitl",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v49.mp3",
@@ -2451,12 +2689,8 @@
      "ai": "jobs/cortes/ai_free/u50_0.jpg"
     },
     {
-     "photo": "Moctezuma II",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
-     ]
+     "photo": "Moctezuma Xocoyotzin",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v50.mp3",
@@ -2472,8 +2706,8 @@
    "voice": "NA",
    "shots": [
     {
-     "file": "jobs/cortes/video_ia/u51_0.mp4",
-     "kenburns": "u51_0"
+     "file": "jobs/cortes/clips_ia/u51_0.mp4",
+     "video_ia": "u51_0"
     },
     {
      "card": {
@@ -2503,21 +2737,19 @@
      "ai": "jobs/cortes/ai_free/u51_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "video": "Mexico mountains landscape",
+     "src": "pixabay",
+     "free": true
     },
     {
      "ai": "jobs/cortes/ai_free/u51_2.jpg"
     },
     {
-     "ai": "jobs/cortes/ai_free/u51_3.jpg"
+     "file": "jobs/cortes/clips_ia/u51_3.mp4",
+     "video_ia": "u51_3"
     },
     {
-     "photo": "Lienzo de Tlaxcala",
+     "photo": "Tenochtitlan Codex Mendoza",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2527,7 +2759,7 @@
      "ai": "jobs/cortes/ai_free/u51_5.jpg"
     },
     {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "photo": "Florentine Codex gods",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2537,7 +2769,7 @@
      "ai": "jobs/cortes/ai_free/u51_7.jpg"
     },
     {
-     "photo": "Codex Magliabechiano",
+     "photo": "La Noche Triste painting",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2548,10 +2780,18 @@
      "kenburns": "u51_9"
     },
     {
+     "photo": "Pánfilo de Narváez",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
      "ai": "jobs/cortes/ai_free/u51_10.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u51_11.jpg"
+    },
+    {
+     "photo": "Cempoala zona arqueológica",
+     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v51.mp3",
@@ -2569,43 +2809,20 @@
      "ai": "jobs/cortes/ai_free/u52_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
-    },
-    {
      "ai": "jobs/cortes/ai_free/u52_2.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u52_3.jpg"
     },
     {
-     "photo": "Moctezuma II",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
-     ]
-    },
-    {
-     "ai": "jobs/cortes/ai_free/u52_4.jpg"
+     "file": "jobs/cortes/clips_ia/u52_4.mp4",
+     "video_ia": "u52_4"
     },
     {
      "ai": "jobs/cortes/ai_free/u52_5.jpg"
     },
     {
-     "photo": "Biombo de la conquista de México",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "ai": "jobs/cortes/ai_free/u52_6.jpg"
-    },
-    {
-     "photo": "Conquest of Mexico painting 17th century",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v52.mp3",
@@ -2620,7 +2837,20 @@
      "ai": "jobs/cortes/ai_free/u53_0.jpg"
     },
     {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "video": "Cuba coast",
+     "src": "pixabay",
+     "free": true,
+     "lt": [
+      "Cuba",
+      "hoy"
+     ]
+    },
+    {
+     "photo": "Templo Mayor Tenochtitlan reconstruction",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "La Noche Triste painting",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -2664,22 +2894,15 @@
      "kenburns": "u54_1"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "photo": "Codex Durán battle",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "ai": "jobs/cortes/ai_free/u54_2.jpg"
+     "file": "jobs/cortes/clips_ia/u54_2.mp4",
+     "video_ia": "u54_2"
     },
     {
      "ai": "jobs/cortes/ai_free/u54_3.jpg"
-    },
-    {
-     "photo": "Pedro de Alvarado",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u54_4.jpg"
@@ -2688,18 +2911,10 @@
      "ai": "jobs/cortes/ai_free/u54_5.jpg"
     },
     {
-     "photo": "Noche Triste conquista de México pintura",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "ai": "jobs/cortes/ai_free/u54_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u54_7.jpg"
-    },
-    {
-     "photo": "Florentine Codex conquest battle",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u54_8.jpg"
@@ -2715,10 +2930,6 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u55_0.jpg"
-    },
-    {
-     "photo": "Conquest of Mexico painting 17th century",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v55.mp3",
@@ -2730,7 +2941,8 @@
    "voice": "NB",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u56_0.jpg"
+     "file": "jobs/cortes/clips_ia/u56_0.mp4",
+     "video_ia": "u56_0"
     },
     {
      "card": {
@@ -2760,12 +2972,8 @@
      "ai": "jobs/cortes/ai_free/u56_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "photo": "Batalla de Otumba",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -2831,7 +3039,7 @@
      "ai": "jobs/cortes/ai_free/u56_3.jpg"
     },
     {
-     "photo": "Lienzo de Tlaxcala",
+     "photo": "Codex Durán battle",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2841,18 +3049,10 @@
      "ai": "jobs/cortes/ai_free/u56_5.jpg"
     },
     {
-     "photo": "Pedro de Alvarado",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "ai": "jobs/cortes/ai_free/u56_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u56_7.jpg"
-    },
-    {
-     "photo": "Batalla de Otumba",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u56_8.jpg"
@@ -2874,10 +3074,6 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u57_0.jpg"
-    },
-    {
-     "photo": "Florentine Codex conquest",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v57.mp3",
@@ -2920,12 +3116,8 @@
      "ai": "jobs/cortes/ai_free/u58_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "photo": "Templo Mayor Tenochtitlan reconstruction",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -2985,13 +3177,14 @@
      }
     },
     {
-     "ai": "jobs/cortes/ai_free/u58_2.jpg"
+     "file": "jobs/cortes/clips_ia/u58_2.mp4",
+     "video_ia": "u58_2"
     },
     {
      "ai": "jobs/cortes/ai_free/u58_3.jpg"
     },
     {
-     "photo": "Malinche Lienzo de Tlaxcala",
+     "photo": "Batalla de Otumba",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -3001,7 +3194,7 @@
      "ai": "jobs/cortes/ai_free/u58_5.jpg"
     },
     {
-     "photo": "Lienzo de Tlaxcala",
+     "photo": "Florentine Codex smallpox",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -3011,7 +3204,7 @@
      "ai": "jobs/cortes/ai_free/u58_7.jpg"
     },
     {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "photo": "Pánfilo de Narváez",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -3019,6 +3212,10 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u58_9.jpg"
+    },
+    {
+     "photo": "Codex Durán battle",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u58_10.jpg"
@@ -3048,22 +3245,19 @@
      "ai": "jobs/cortes/ai_free/u59_0.jpg"
     },
     {
-     "ai": "jobs/cortes/ai_free/u59_1.jpg"
+     "file": "jobs/cortes/clips_ia/u59_1.mp4",
+     "video_ia": "u59_1"
     },
     {
-     "photo": "Hernán Cortés portrait",
+     "photo": "Cuauhtémoc",
      "src": "commons,loc,europeana,smithsonian",
      "lt": [
-      "Hernán Cortés",
-      "conquistador"
+      "Cuauhtémoc",
+      "último huey tlatoani"
      ]
     },
     {
      "ai": "jobs/cortes/ai_free/u59_2.jpg"
-    },
-    {
-     "photo": "Lienzo de Tlaxcala",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v59.mp3",
@@ -3078,7 +3272,7 @@
      "ai": "jobs/cortes/ai_free/u60_0.jpg"
     },
     {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "photo": "Templo Mayor Tenochtitlan reconstruction",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -3092,10 +3286,6 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u61_0.jpg"
-    },
-    {
-     "photo": "Conquest of Mexico painting 17th century",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v61.mp3",
@@ -3138,15 +3328,16 @@
      }
     },
     {
-     "file": "jobs/cortes/video_ia/u62_1.mp4",
-     "kenburns": "u62_1"
+     "file": "jobs/cortes/clips_ia/u62_1.mp4",
+     "video_ia": "u62_1"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
+     "video": "Cuba coast",
+     "src": "pixabay",
+     "free": true,
      "lt": [
-      "Hernán Cortés",
-      "conquistador"
+      "Cuba",
+      "hoy"
      ]
     },
     {
@@ -3156,7 +3347,7 @@
      "ai": "jobs/cortes/ai_free/u62_3.jpg"
     },
     {
-     "photo": "Lienzo de Tlaxcala",
+     "photo": "Map of Mexico-Tenochtitlan 16th century",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -3166,7 +3357,7 @@
      "ai": "jobs/cortes/ai_free/u62_5.jpg"
     },
     {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "photo": "Lago de Texcoco mapa",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -3174,10 +3365,6 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u62_7.jpg"
-    },
-    {
-     "photo": "Pedro de Alvarado",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u62_8.jpg"
@@ -3239,19 +3426,15 @@
      "ai": "jobs/cortes/ai_free/u63_0.jpg"
     },
     {
-     "file": "jobs/cortes/video_ia/u63_1.mp4",
-     "kenburns": "u63_1"
+     "file": "jobs/cortes/clips_ia/u63_1.mp4",
+     "video_ia": "u63_1"
     },
     {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "photo": "Tenochtitlan painting",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u63_2.jpg"
-    },
-    {
-     "photo": "Conquista de México enconchados Miguel González",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v63.mp3",
@@ -3264,10 +3447,6 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u64_0.jpg"
-    },
-    {
-     "photo": "Conquest of Mexico painting 17th century",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v64.mp3",
@@ -3279,7 +3458,8 @@
    "voice": "NB",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u65_0.jpg"
+     "file": "jobs/cortes/clips_ia/u65_0.mp4",
+     "video_ia": "u65_0"
     },
     {
      "card": {
@@ -3309,12 +3489,8 @@
      "ai": "jobs/cortes/ai_free/u65_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "photo": "Map of Mexico-Tenochtitlan 16th century",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -3377,7 +3553,7 @@
      "ai": "jobs/cortes/ai_free/u65_3.jpg"
     },
     {
-     "photo": "Lienzo de Tlaxcala",
+     "photo": "La Noche Triste painting",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -3387,7 +3563,7 @@
      "ai": "jobs/cortes/ai_free/u65_5.jpg"
     },
     {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "photo": "Lago de Texcoco mapa",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -3395,10 +3571,6 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u65_7.jpg"
-    },
-    {
-     "photo": "Noche Triste conquista de México pintura",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u65_8.jpg"
@@ -3416,7 +3588,8 @@
    "voice": "NA",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u66_0.jpg"
+     "file": "jobs/cortes/clips_ia/u66_0.mp4",
+     "video_ia": "u66_0"
     },
     {
      "card": {
@@ -3446,12 +3619,8 @@
      "ai": "jobs/cortes/ai_free/u66_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "photo": "Tenochtitlan painting",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -3513,14 +3682,6 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u66_3.jpg"
-    },
-    {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Florentine Codex conquest battle",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v66.mp3",
@@ -3533,10 +3694,6 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u67_0.jpg"
-    },
-    {
-     "photo": "Conquest of Mexico painting 17th century",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v67.mp3",
@@ -3548,7 +3705,8 @@
    "voice": "NB",
    "shots": [
     {
-     "ai": "jobs/cortes/ai_free/u68_0.jpg"
+     "file": "jobs/cortes/clips_ia/u68_0.mp4",
+     "video_ia": "u68_0"
     },
     {
      "card": {
@@ -3608,12 +3766,8 @@
      "ai": "jobs/cortes/ai_free/u68_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "photo": "Map of Mexico-Tenochtitlan 16th century",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u68_2.jpg"
@@ -3622,11 +3776,7 @@
      "ai": "jobs/cortes/ai_free/u68_3.jpg"
     },
     {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Codex Magliabechiano",
+     "photo": "Florentine Codex gods",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -3640,10 +3790,6 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u69_0.jpg"
-    },
-    {
-     "photo": "Florentine Codex conquest",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v69.mp3",
@@ -3689,12 +3835,8 @@
      "ai": "jobs/cortes/ai_free/u70_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "photo": "Tenochtitlan painting",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "card": {
@@ -3757,7 +3899,7 @@
      "ai": "jobs/cortes/ai_free/u70_3.jpg"
     },
     {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
+     "photo": "Cuauhtémoc",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -3767,23 +3909,15 @@
      "ai": "jobs/cortes/ai_free/u70_5.jpg"
     },
     {
-     "photo": "Conquista de México enconchados Miguel González",
+     "photo": "Florentine Codex smallpox",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u70_6.jpg"
     },
     {
-     "file": "jobs/cortes/video_ia/u70_7.mp4",
-     "kenburns": "u70_7"
-    },
-    {
-     "photo": "Cuauhtémoc",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Cuauhtémoc",
-      "último huey tlatoani"
-     ]
+     "file": "jobs/cortes/clips_ia/u70_7.mp4",
+     "video_ia": "u70_7"
     },
     {
      "ai": "jobs/cortes/ai_free/u70_8.jpg"
@@ -3802,10 +3936,6 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u71_0.jpg"
-    },
-    {
-     "photo": "Codex Durán",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v71.mp3",
@@ -3847,19 +3977,7 @@
      "ai": "jobs/cortes/ai_free/u72_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
-    },
-    {
      "ai": "jobs/cortes/ai_free/u72_2.jpg"
-    },
-    {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v72.mp3",
@@ -3901,12 +4019,9 @@
      "ai": "jobs/cortes/ai_free/u73_1.jpg"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
+     "video": "tropical river jungle",
+     "src": "pixabay",
+     "free": true
     },
     {
      "photo": "Carlos V retrato",
@@ -3918,10 +4033,11 @@
      ]
     },
     {
-     "ai": "jobs/cortes/ai_free/u73_3.jpg"
+     "file": "jobs/cortes/clips_ia/u73_3.mp4",
+     "video_ia": "u73_3"
     },
     {
-     "photo": "Lienzo de Tlaxcala",
+     "photo": "Charles V Titian",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -3947,18 +4063,10 @@
      }
     },
     {
-     "photo": "Codex Magliabechiano",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "ai": "jobs/cortes/ai_free/u73_6.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u73_7.jpg"
-    },
-    {
-     "photo": "Charles V Titian",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "photo": "Castilleja de la Cuesta Sevilla",
@@ -4051,23 +4159,11 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Hernán Cortés portrait",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Hernán Cortés",
-      "conquistador"
-     ]
-    },
-    {
      "ai": "jobs/cortes/ai_free/u74_2.jpg"
     },
     {
      "file": "jobs/cortes/video_ia/u74_3.mp4",
      "kenburns": "u74_3"
-    },
-    {
-     "photo": "Malinche Lienzo de Tlaxcala",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u74_4.jpg"
@@ -4076,15 +4172,7 @@
      "ai": "jobs/cortes/ai_free/u74_5.jpg"
     },
     {
-     "photo": "Lienzo de Tlaxcala",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "ai": "jobs/cortes/ai_free/u74_6.jpg"
-    },
-    {
-     "photo": "Tenochtitlan map 1524 Nuremberg",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v74.mp3",

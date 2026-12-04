@@ -36,3 +36,4 @@ CLAUDE.md exige declaración veraz. La orden «YouTube: IA NO» choca con eso: e
 ## Aviso 2026-12-04 (voz)
 - La generacion ElevenLabs kvET5oapmiaMZT1xdHEq (unidad n=67 de voz_plan.json) esta en estado FAILED: hay que regenerarla (flow LVXck9aTARq3y0E5VnRz, voz segun voz_plan) y actualizar 'gen'.
 - Las otras 73 locuciones estan OK. Las URLs firmadas caducan en ~2 h; no copiar a mano (74 firmas): mejor una via automatica (p. ej. pedir los mp3 desde Chrome con la sesion de ElevenLabs y guardarlos como ficheros en el repo, no como URLs).
+- Unidad 71 (Cuauhtemoc): la frase con «puñal… mátame/acaba» falla SIEMPRE en ElevenLabs (filtro). Se regenero acortada: «Ya he hecho lo que debía por defender mi ciudad y mi pueblo. Ahora haz de mí lo que quieras.» (gen HpUQsP531qKvPHF1FLfG, voz CUA). voz_plan.json actualizado; guion.md aun tiene la frase larga (alinear subtitulos con voz_plan).

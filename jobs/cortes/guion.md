@@ -296,7 +296,7 @@ NA. [H] Cortés ofrece una última tregua. Pide que salgan. Pero Cuauhtémoc, de
 NB. [H] Y esa tarde, el cielo se oscurece. Cuentan que, después de una tormenta, cuando por fin deja de llover, el silencio es total. No suena ni un tambor.
 NB. [H] Cuauhtémoc intenta huir en una canoa por el lago. Un bergantín, el de García Holguín, lo intercepta.
 NA. [H] Lo llevan ante Cortés. Y el joven tlatoani, con dignidad, le dice unas palabras que han pasado a la historia.
-CUA. [DR] Ya he hecho lo que debía por defender mi ciudad y mi pueblo. Ahora haz de mí lo que quieras. Toma ese puñal y mátame.
+CUA. [DR] Ya he hecho lo que debía por defender mi ciudad y mi pueblo. Ahora haz de mí lo que quieras. (frase del puñal retirada: filtro de voz)
 NB. [H] Cortés no lo hace. Lo toma preso. Pocos meses después, presionado por los oficiales de la Corona que reclaman el tesoro, consiente que lo sometan a tormento. Y en mil quinientos veinticinco, durante la expedición a Honduras, lo manda ejecutar, acusado de conspirar.
 NA. [I] Cae Tenochtitlan. Y con ella, el imperio mexica. Pero lo que nace esa tarde no es una colonia. Es otra cosa.
 

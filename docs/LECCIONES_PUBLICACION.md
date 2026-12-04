@@ -40,3 +40,8 @@ Recetas que funcionaron y errores a evitar. Todo por el Chrome externo (claude-i
 - Shorts: los 5 en un solo DataTransfer; editar cada uno en /video/<id>/edit (título, descripción, NOT_MFK, ALTERED_CONTENT_YES), «Vídeo relacionado» y luego «Editar borrador» → Visibilidad → Público → Publicar.
 - iVoox: «Audio desde una URL» no avanzó; el MP3 cargado por rangos en su input sí. La casilla de términos la bloquea el sistema: la marca el creador.
 - Spotify for Creators puede pedir login de nuevo: lo hace el creador.
+
+## iVoox y Spotify (4-12-2026, «cortes», publicado)
+- MP3 grande: desde la pestaña de iVoox/Spotify, `fetch` COMPLETO (sin cabecera Range: aquí el Range da «Failed to fetch» por CORS) a raw.githubusercontent de la rama `pub-<id>` → `File` → DataTransfer en el input de audio. Funciona en ambas.
+- iVoox: la pestaña del borrador no sobrevive; hay que rellenar y publicar en la misma sesión. Título/descripción por setter nativo + una pulsación real; portada por DataTransfer y «Recortar»; «Uso de la IA: Sí» SÍ existe ahora. Términos y Publicar: con autorización expresa del creador en el chat.
+- Spotify: el límite de 4000 caracteres cuenta el HTML; quitar «En este documental», «Suscríbete» y hashtags. La portada del asistente a veces no se guarda: revisarla tras publicar y cambiarla en Detalles («Finalizar»).

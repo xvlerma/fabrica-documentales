@@ -73,4 +73,11 @@ Joaquin autoriza de forma vigente, salvo revocación expresa: crear/modificar/ej
 4. Si una parte queda bloqueada, seguir con todas las tareas independientes.
 5. Informar de una incidencia no es pedir permiso: implementar, probar y verificar antes de afirmar que funciona.
 6. Interrumpir a Joaquin solo si su intervención es imprescindible, hay una decisión irreversible no autorizada o se han agotado las alternativas razonables.
-- Voces ElevenLabs (lección 4-12-2026): el CDN `elevenlabsusercontent.com` responde 403 a los runners de Actions. Las voces se descargan en el Chrome externo desde una pestaña del propio CDN y se versionan como MP3 en `jobs/<id>/voces/`; el `job.json` apunta a esas rutas (sin URLs firmadas).
+- **Voces ElevenLabs: procedimiento validado (4-12-2026, probado de principio a fin con «cortes»).**
+  1. Generar con el conector (`creative_generate_speech`, eleven_v4) y guardar cada `generation_id` en `jobs/<id>/voz_plan.json`. Lo ya generado no se regenera nunca (créditos).
+  2. Sacar URLs frescas con `creative_get_generations` (4 ids por llamada; caducan ~2 h) a `jobs/<id>/voz_urls.json` (excluido de git).
+  3. `build.py` escribe en `job.json` la ruta `jobs/<id>/voces/vNN.mp3` si la voz ya está en el repo y, si no, el marcador `voz:NN`. **Nunca URLs firmadas en el repo.**
+  4. Lanzar el workflow `voces` (`gh api -X POST repos/xvlerma/fabrica-documentales/actions/workflows/voces.yml/dispatches -f ref=main -f inputs[job]=<id> -f "inputs[voces]=<líneas 'n url'>"`). `fabrica/voces.py` descarga en Actions, reintenta, valida (cabecera MP3, tamaño, ffprobe), es idempotente, versiona los MP3 en `jobs/<id>/voces/`, cambia los marcadores por rutas y lanza solo el workflow `fabrica`. Si falta una voz, sale con error y no toca `job.json`.
+  5. `fabrica.yml` se niega a arrancar si quedan marcadores `voz:`.
+  - Causa real del «403» del 4-12-2026: se subió un `job.json` con URLs ya caducadas (no se regeneró tras renovarlas). El CDN de ElevenLabs SÍ responde 200 a los runners de Actions (comprobado con `diag_el.yml`). Las cabeceras de navegador no hacen falta.
+  - API oficial (`api.elevenlabs.io`): accesible desde Actions; no hace falta para este flujo porque el CDN funciona. Solo se usaría (secreto `ELEVENLABS_API_KEY`) si un día se quiere generar la voz dentro de Actions.

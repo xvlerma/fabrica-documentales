@@ -225,4 +225,4 @@ se revisa a mano: en el episodio «¿Y si la República hubiera ganado?» fueron
 por código, sin modelos de vídeo, con 99 estilos en 15 estaciones de las que la 15 es
 «Data & Maps». Salida 1920×1080 a 24 fps. Encaja exactamente en las clases `datos` y `mapa`,
 no en la cascada de vídeo. Sin cuota, sin cuenta y sin reloj de recarga.
-Pendiente: leer su fichero de licencia antes de usarlo en un episodio que se publica.
+Licencia verificada el 4-12-2026: «Films you make with the library are yours, commercial films included, and need no credit»; código MIT; docs CC BY-NC (solo se leen, no se redistribuyen). Lo de terceros que se meta en un film conserva su licencia.

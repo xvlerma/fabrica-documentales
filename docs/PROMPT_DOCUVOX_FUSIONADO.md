@@ -51,7 +51,7 @@ LICENCIAS (modo seguro por defecto)
 - VETADOS siempre: Pexels, Coverr, Jamendo, BBC SFX, Pixabay Music, Openverse/ccMixter, música de Internet Archive, licencia estándar de YouTube, cualquier NC o ND, SA en música o en la miniatura. CC BY-SA vale en imagen y vídeo con crédito.
 - Marca "revisado": true solo tras comprobar de verdad la ficha. Da a cada recurso manual su "fuente".
 - Música primero: Mixkit Music por defecto; Scott Buckley si hace falta tono cinematográfico.
-- No usar hasta nueva orden: plugin lemo-opuscar y fabrica/anim/ Manim.
+- No usar hasta nueva orden: fabrica/anim/ Manim. (lemo-opuscar ya permitido: licencia verificada 4-12-2026)
 
 VERACIDAD
 - Hechos sobre personas reales: verificados con fuente. Si un dato no está verificado, no entra o se marca «según [fuente]».

@@ -47,7 +47,7 @@ INVENTARIO
 · Música: Mixkit Music (por defecto), Scott Buckley CC BY, Incompetech CC BY, YouTube Audio Library solo CC. Sonido: Sonniss GDC, Freesound CC0/CC BY, Mixkit SFX, 99Sounds, ZapSplat Basic.
 · VETADOS siempre: Pexels, Coverr, Jamendo, BBC SFX, Pixabay Music, Openverse/ccMixter, música de Internet Archive, licencia estándar de YouTube, cualquier NC o ND, SA en música o miniatura.
 · Motores propios (coste cero): router.py, resolutor.py, revision.py, estilo.py, grado.py, parallax.py, cards.py, coherencia.py, licencias.py, thumb.py, publish.py.
-· No usar hasta nueva orden: plugin lemo-opuscar (sin licencia verificada) y fabrica/anim/ Manim (no existe).
+· No usar hasta nueva orden: fabrica/anim/ Manim (no existe). El plugin lemo-opuscar SÍ se puede usar: licencia verificada el 4-12-2026 (los vídeos hechos con él son nuestros, también comerciales, sin crédito obligatorio; su código es MIT).
 
 ENTREGABLE: tabla escena por escena con: frase del guion → fuente elegida → alternativa → coste (gratis/pago) → motivo de la elección → licencia/crédito. Aparte: lista de momentos wow con el motor asignado, orden de render y comprobaciones previas (revision.py, coherencia.py, licencias.py).
 

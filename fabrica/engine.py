@@ -764,7 +764,12 @@ def run(job_dir):
         try: s['res'] = resolve(s['spec'], s['d'], credits, picks.get(str(n)), t=s['t'])
         except Exception as e:
             log(f'  ! plano {n} ({s["spec"]}) -> {e}; uso alternativa')
-            alt = job.get('fallback') or [{'card': {'type': 'title', 'title': job.get('channel', ''), 'sub': job.get('title', '')}}]
+            # Nunca una tarjeta de marca como relleno (regla del creador): otra imagen de la MISMA unidad que no sea vecina,
+            # y si no hay, la frase que se oye en tarjeta de cita.
+            vec = {json.dumps(shots[k]['spec'], sort_keys=True) for k in (n - 2, n - 1, n + 1, n + 2) if 0 <= k < len(shots)}
+            alts = [x['spec'] for x in shots if x.get('unit') == s.get('unit') and x is not s and ('ai' in x['spec'] or 'file' in x['spec'])
+                    and json.dumps(x['spec'], sort_keys=True) not in vec]
+            alt = job.get('fallback') or alts or [{'card': {'type': 'quote', 'text': ' '.join(str(s.get('heard') or '').split())[:117] or '…'}}]
             s['res'] = resolve(alt[n % len(alt)], s['d'], credits)
         mv = random.choice([m for m in range(len(MOVES)) if m != last]); s['move'] = last = mv; s['n'] = n
     for name, q in job.get('overlays', {}).items():

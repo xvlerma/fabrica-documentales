@@ -2,7 +2,7 @@
  "id": "cortes",
  "title": "Hernán Cortés y Tenochtitlan: la caída de un imperio en 2 años",
  "channel": "DocuVox",
- "stage": "render",
+ "stage": "cast",
  "perfil": "mixto",
  "align": true,
  "align_model": "small",
@@ -102,6 +102,7 @@
  "intro": [
   "assets/intro/docuvox.mp4"
  ],
+ "permitir_rerender": "Render 1 (4-12-2026): ~20 tarjetas DOCUVOX de relleno por búsquedas sin candidatos e imágenes equivocadas (Meninas por Diego Velázquez, golondrina por Moctezuma, mapa moderno, gráfico por mapa de Upsala). Motor corregido (sin relleno de marca) y búsquedas malas retiradas.",
  "seed": 43,
  "qpicks": {},
  "picks": {},
@@ -277,10 +278,6 @@
    "voice": "NA",
    "shots": [
     {
-     "photo": "Medellín Extremadura castillo",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "card": {
       "type": "timeline",
       "header": "La conquista, paso a paso",
@@ -339,7 +336,7 @@
      "ai": "jobs/cortes/ai_free/u4_7.jpg"
     },
     {
-     "photo": "Diego Velázquez de Cuéllar",
+     "photo": "Conquest of Mexico painting 17th century",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -349,7 +346,7 @@
      "ai": "jobs/cortes/ai_free/u4_9.jpg"
     },
     {
-     "photo": "Conquest of Mexico painting 17th century",
+     "photo": "Codex Tlatelolco",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -359,19 +356,11 @@
      "ai": "jobs/cortes/ai_free/u4_11.jpg"
     },
     {
-     "photo": "Codex Tlatelolco",
+     "photo": "Lienzo de Tlaxcala",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u4_12.jpg"
-    },
-    {
-     "photo": "Francisco Hernández de Córdoba expedición 1517 Yucatán",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Juan de Grijalva expedición 1518 mapa",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v04.mp3",
@@ -408,7 +397,7 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Moctezuma II",
+     "photo": "Moctezuma II Codex",
      "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Moctezuma II",
@@ -491,10 +480,6 @@
      }
     },
     {
-     "photo": "Santiago de Cuba siglo XVI",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "video": "Cuba coast",
      "src": "pixabay",
      "free": true
@@ -556,14 +541,14 @@
      "ai": "jobs/cortes/ai_free/u8_9.jpg"
     },
     {
-     "photo": "Diego Velázquez de Cuéllar",
+     "photo": "Bernal Díaz del Castillo",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u8_10.jpg"
     },
     {
-     "photo": "Bernal Díaz del Castillo",
+     "photo": "Conquista de México enconchados",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -702,11 +687,11 @@
      "video_ia": "u10_0"
     },
     {
-     "photo": "Aztec Calendar Stone",
+     "photo": "Tizoc stone",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Tizoc stone",
+     "photo": "Spanish armour 16th century",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -746,7 +731,7 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Aztec feather headdress",
+     "photo": "carrack 16th century engraving",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -763,11 +748,11 @@
      "video_ia": "u12_0"
     },
     {
-     "photo": "Tizoc stone",
+     "photo": "Spanish armour 16th century",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Spanish morion helmet 16th century",
+     "photo": "Codex Vaticanus B",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -934,11 +919,11 @@
      ]
     },
     {
-     "photo": "Spanish morion helmet 16th century",
+     "photo": "Codex Vaticanus B",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Spanish armour 16th century",
+     "photo": "Aztec codex warriors",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -954,11 +939,11 @@
      "ai": "jobs/cortes/ai_free/u15_0.jpg"
     },
     {
-     "photo": "carrack 16th century engraving",
+     "photo": "Coatlicue statue",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Codex Vaticanus B",
+     "photo": "Aztec obsidian macuahuitl",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -974,11 +959,11 @@
      "ai": "jobs/cortes/ai_free/u16_0.jpg"
     },
     {
-     "photo": "Aztec codex warriors",
+     "photo": "Tlatelolco Codex",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Coatlicue statue",
+     "photo": "Florentine Codex conquest",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -994,11 +979,11 @@
      "ai": "jobs/cortes/ai_free/u17_0.jpg"
     },
     {
-     "photo": "Codex Vaticanus B",
+     "photo": "Aztec obsidian macuahuitl",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Aztec obsidian macuahuitl",
+     "photo": "Codex Durán",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1049,15 +1034,15 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Aztec codex warriors",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Coatlicue statue",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "photo": "Tlatelolco Codex",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Florentine Codex conquest",
+     "src": "commons,loc,europeana,smithsonian"
+    },
+    {
+     "photo": "Codex Azcatitlan",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1153,7 +1138,7 @@
      "ai": "jobs/cortes/ai_free/u19_7.jpg"
     },
     {
-     "photo": "Moctezuma II",
+     "photo": "Moctezuma II Codex",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1239,7 +1224,7 @@
      "ai": "jobs/cortes/ai_free/u20_7.jpg"
     },
     {
-     "photo": "Moctezuma II Codex",
+     "photo": "Moctezuma Xocoyotzin",
      "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Moctezuma II",
@@ -1289,11 +1274,11 @@
      "ai": "jobs/cortes/ai_free/u21_0.jpg"
     },
     {
-     "photo": "Tlatelolco Codex",
+     "photo": "Codex Durán",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Florentine Codex conquest",
+     "photo": "Codex Azcatitlan",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1309,11 +1294,11 @@
      "ai": "jobs/cortes/ai_free/u22_0.jpg"
     },
     {
-     "photo": "Codex Durán",
+     "photo": "Codex Tlatelolco",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Codex Azcatitlan",
+     "photo": "Lienzo de Tlaxcala",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1361,11 +1346,11 @@
      "ai": "jobs/cortes/ai_free/u23_2.jpg"
     },
     {
-     "photo": "Moctezuma II",
+     "photo": "Moctezuma II Codex",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Codex Tlatelolco",
+     "photo": "Lienzo de Tlaxcala Cortés",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1381,11 +1366,11 @@
      "ai": "jobs/cortes/ai_free/u24_0.jpg"
     },
     {
-     "photo": "Codex Durán",
+     "photo": "Lienzo de Tlaxcala",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Codex Azcatitlan",
+     "photo": "Codex Aubin",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1437,7 +1422,7 @@
      "ai": "jobs/cortes/ai_free/u25_7.jpg"
     },
     {
-     "photo": "Moctezuma II Codex",
+     "photo": "Moctezuma Xocoyotzin",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1476,11 +1461,11 @@
      "free": true
     },
     {
-     "photo": "Codex Tlatelolco",
+     "photo": "Codex Ramírez",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Lienzo de Tlaxcala",
+     "photo": "Codex Telleriano-Remensis",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1604,11 +1589,11 @@
      "ai": "jobs/cortes/ai_free/u27_9.jpg"
     },
     {
-     "photo": "Lienzo de Tlaxcala Cortés",
+     "photo": "Codex Mendoza",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Codex Aubin",
+     "photo": "Aztec Calendar Stone",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1684,11 +1669,11 @@
      "ai": "jobs/cortes/ai_free/u28_1.jpg"
     },
     {
-     "photo": "Codex Ramírez",
+     "photo": "Tizoc stone",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Codex Telleriano-Remensis",
+     "photo": "Spanish armour 16th century",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1765,7 +1750,7 @@
      "ai": "jobs/cortes/ai_free/u29_7.jpg"
     },
     {
-     "photo": "Lienzo de Tlaxcala",
+     "photo": "Lienzo de Tlaxcala Cortés",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -1785,7 +1770,7 @@
      "ai": "jobs/cortes/ai_free/u29_11.jpg"
     },
     {
-     "photo": "Codex Mendoza",
+     "photo": "Aztec Calendar Stone",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1801,11 +1786,11 @@
      "ai": "jobs/cortes/ai_free/u30_0.jpg"
     },
     {
-     "photo": "Codex Telleriano-Remensis",
+     "photo": "Tizoc stone",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Aztec Calendar Stone",
+     "photo": "Codex Vaticanus B",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1822,11 +1807,11 @@
      "video_ia": "u31_0"
     },
     {
-     "photo": "Codex Mendoza",
+     "photo": "Aztec codex warriors",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Mapa de Upsala",
+     "photo": "Coatlicue statue",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1947,7 +1932,7 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Aztec Calendar Stone",
+     "photo": "Aztec codex warriors",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1963,11 +1948,11 @@
      "ai": "jobs/cortes/ai_free/u34_0.jpg"
     },
     {
-     "photo": "Tizoc stone",
+     "photo": "Coatlicue statue",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Aztec feather headdress",
+     "photo": "Aztec obsidian macuahuitl",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -1990,7 +1975,7 @@
      }
     },
     {
-     "photo": "Moctezuma II Codex",
+     "photo": "Moctezuma Xocoyotzin",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2075,7 +2060,7 @@
      "ai": "jobs/cortes/ai_free/u36_5.jpg"
     },
     {
-     "photo": "Montezuma painting",
+     "photo": "Moctezuma II",
      "src": "commons,loc,europeana,smithsonian",
      "lt": [
       "Moctezuma II",
@@ -2086,7 +2071,7 @@
      "ai": "jobs/cortes/ai_free/u36_6.jpg"
     },
     {
-     "photo": "Lienzo de Tlaxcala Cortés",
+     "photo": "Tlaxcala allies conquest codex",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2110,11 +2095,11 @@
      "ai": "jobs/cortes/ai_free/u37_0.jpg"
     },
     {
-     "photo": "Spanish armour 16th century",
+     "photo": "Tlatelolco Codex",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "carrack 16th century engraving",
+     "photo": "Florentine Codex conquest",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -2169,7 +2154,7 @@
      "ai": "jobs/cortes/ai_free/u38_2.jpg"
     },
     {
-     "photo": "Montezuma painting",
+     "photo": "Moctezuma II",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2197,7 +2182,7 @@
      "src": "commons,loc,europeana,smithsonian"
     },
     {
-     "photo": "Codex Vaticanus B",
+     "photo": "Codex Tlatelolco",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -2351,7 +2336,7 @@
      "ai": "jobs/cortes/ai_free/u41_3.jpg"
     },
     {
-     "photo": "Montezuma painting",
+     "photo": "Moctezuma II",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2381,7 +2366,7 @@
      "ai": "jobs/cortes/ai_free/u41_9.jpg"
     },
     {
-     "photo": "Coatlicue statue",
+     "photo": "Codex Telleriano-Remensis",
      "src": "commons,loc,europeana,smithsonian"
     },
     {
@@ -2391,7 +2376,7 @@
      "ai": "jobs/cortes/ai_free/u41_11.jpg"
     },
     {
-     "photo": "Aztec obsidian macuahuitl",
+     "photo": "Codex Mendoza",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -2408,11 +2393,7 @@
      "video_ia": "u42_0"
     },
     {
-     "photo": "Tlatelolco Codex",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Florentine Codex conquest",
+     "photo": "Tlaxcala allies conquest codex",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -2426,14 +2407,6 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u43_0.jpg"
-    },
-    {
-     "photo": "Tlaxcala allies conquest codex",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Codex Aubin",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v43.mp3",
@@ -2496,12 +2469,8 @@
      "ai": "jobs/cortes/ai_free/u44_1.jpg"
     },
     {
-     "photo": "Moctezuma Xocoyotzin",
-     "src": "commons,loc,europeana,smithsonian",
-     "lt": [
-      "Moctezuma II",
-      "huey tlatoani mexica"
-     ]
+     "photo": "Aztec human sacrifice codex",
+     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u44_2.jpg"
@@ -2510,18 +2479,10 @@
      "ai": "jobs/cortes/ai_free/u44_3.jpg"
     },
     {
-     "photo": "Aztec human sacrifice codex",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "ai": "jobs/cortes/ai_free/u44_4.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u44_5.jpg"
-    },
-    {
-     "photo": "Florentine Codex conquest",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u44_6.jpg"
@@ -2530,18 +2491,10 @@
      "ai": "jobs/cortes/ai_free/u44_7.jpg"
     },
     {
-     "photo": "Codex Ramírez",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "ai": "jobs/cortes/ai_free/u44_8.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u44_9.jpg"
-    },
-    {
-     "photo": "Codex Telleriano-Remensis",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u44_10.jpg"
@@ -2561,10 +2514,6 @@
     {
      "photo": "Florentine Codex gods",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Tlaxcala allies conquest codex",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v45.mp3",
@@ -2581,10 +2530,6 @@
     },
     {
      "photo": "Aztec human sacrifice codex",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Spanish morion helmet 16th century",
      "src": "commons,loc,europeana,smithsonian"
     }
    ],
@@ -2604,18 +2549,10 @@
      "video_ia": "u47_1"
     },
     {
-     "photo": "Spanish armour 16th century",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
      "ai": "jobs/cortes/ai_free/u47_2.jpg"
     },
     {
      "ai": "jobs/cortes/ai_free/u47_3.jpg"
-    },
-    {
-     "photo": "carrack 16th century engraving",
-     "src": "commons,loc,europeana,smithsonian"
     },
     {
      "ai": "jobs/cortes/ai_free/u47_4.jpg"
@@ -2634,10 +2571,6 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u48_0.jpg"
-    },
-    {
-     "photo": "Moctezuma Xocoyotzin",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v48.mp3",
@@ -2729,10 +2662,6 @@
     {
      "photo": "Pánfilo de Narváez",
      "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Aztec obsidian macuahuitl",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v49.mp3",
@@ -2745,10 +2674,6 @@
    "shots": [
     {
      "ai": "jobs/cortes/ai_free/u50_0.jpg"
-    },
-    {
-     "photo": "Moctezuma Xocoyotzin",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v50.mp3",

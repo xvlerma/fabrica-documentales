@@ -59,7 +59,6 @@ ARCH = [
  (r'bergant|barcos|naves', 'Conquista de México enconchados Miguel González', None),
  (r'Cuauht', 'Cuauhtémoc', 'Cuauhtémoc;último huey tlatoani'),
  (r'viruela|epidemia|enfermedad', 'Florentine Codex smallpox', None),
- (r'Velázquez|Cuba', 'Diego Velázquez de Cuéllar', None),
  (r'emperador|Carlos|rey de España', 'Charles V Titian', None),
  (r'Narváez', 'Pánfilo de Narváez', None),
  (r'Bernal', 'Bernal Díaz del Castillo', None),
@@ -91,7 +90,7 @@ def mapa_extra(n, t):
     if re.search(r'bergant|cerco|asedio|calzada', t) and n >= 64: return 'sitio'
 VAR = {
  'Hernán Cortés portrait': ['Hernán Cortés portrait', 'Hernán Cortés engraving', 'Hernán Cortés painting', 'Cortés conquistador 16th century', 'Hernando Cortés grabado', 'Hernán Cortés retrato óleo'],
- 'Moctezuma II': ['Moctezuma II', 'Moctezuma II Codex', 'Montezuma painting', 'Moctezuma Xocoyotzin'],
+ 'Moctezuma II': ['Moctezuma II Codex', 'Moctezuma Xocoyotzin', 'Moctezuma II'],
  'Tenochtitlan map 1524 Nuremberg': ['Tenochtitlan map 1524 Nuremberg', 'Tenochtitlan Codex Mendoza', 'Templo Mayor Tenochtitlan reconstruction', 'Map of Mexico-Tenochtitlan 16th century', 'Tenochtitlan painting'],
  'Codex Magliabechiano': ['Codex Magliabechiano', 'Codex Borbonicus', 'Aztec human sacrifice codex', 'Florentine Codex gods'],
  'Noche Triste conquista de México pintura': ['Noche Triste conquista de México pintura', 'Noche Triste Lienzo de Tlaxcala', 'La Noche Triste painting'],
@@ -99,7 +98,7 @@ VAR = {
  'Florentine Codex conquest battle': ['Florentine Codex conquest battle', 'Florentine Codex book 12', 'Aztec warriors codex', 'Codex Durán battle'],
  'Biombo de la conquista de México': ['Biombo de la conquista de México', 'Conquest of Mexico painting 17th century', 'Conquista de México enconchados'],
 }
-FALLBACK = ['Florentine Codex conquest', 'Conquest of Mexico painting 17th century', 'Codex Durán', 'Codex Azcatitlan', 'Codex Tlatelolco', 'Lienzo de Tlaxcala', 'Codex Aubin', 'Codex Ramírez', 'Codex Telleriano-Remensis', 'Codex Mendoza', 'Mapa de Upsala', 'Aztec Calendar Stone', 'Tizoc stone', 'Aztec feather headdress', 'Spanish morion helmet 16th century', 'Spanish armour 16th century', 'carrack 16th century engraving', 'Codex Vaticanus B', 'Aztec codex warriors', 'Coatlicue statue', 'Aztec obsidian macuahuitl', 'Tlatelolco Codex']
+FALLBACK = ['Florentine Codex conquest', 'Conquest of Mexico painting 17th century', 'Codex Durán', 'Codex Azcatitlan', 'Codex Tlatelolco', 'Lienzo de Tlaxcala', 'Codex Aubin', 'Codex Ramírez', 'Codex Telleriano-Remensis', 'Codex Mendoza', 'Aztec Calendar Stone', 'Tizoc stone', 'Spanish armour 16th century', 'carrack 16th century engraving', 'Codex Vaticanus B', 'Aztec codex warriors', 'Coatlicue statue', 'Aztec obsidian macuahuitl', 'Tlatelolco Codex']
 CUENTA = {}; ULT = {}
 def toma(q, n):
     for v in VAR.get(q, [q]):
@@ -153,6 +152,7 @@ def capa(n, t, base):
     if m: g.append({'card': dict(type='map', **MAPS2[m])})
     for j, c in enumerate(g): out.insert(min(len(out), 1 + j * 3), c)
     return out
+MALAS = ['Velázquez de Cuéllar', 'Medellín', 'Hernández de Córdoba', 'Grijalva', 'Montezuma painting', 'Upsala', 'morion', 'feather headdress', 'Santiago de Cuba']
 bed_at = dict([(1, 'tema'), (9, 'clima'), (19, 'tension'), (36, 'azteca'), (51, 'combate'), (62, 'tension'), (70, 'clima'), (74, 'tema')])
 U = []; faltan = []
 for u in VP['units']:
@@ -164,6 +164,7 @@ for u in VP['units']:
         if sp: shots.append(sp)
         elif s[0] in 'avmd': faltan.append(f'u{n}_{j}')
     shots = capa(n, u['t'], shots)
+    shots = [x for x in shots if not any(b in str(x.get('photo', '')) for b in MALAS)]
     U.append(_c(dict(k='N', text=u['t'], voice=u['sp'], shots=shots, url=_voz(n), gen=u.get('gen'))))
 job = {
  'id': 'cortes', 'title': 'Hernán Cortés y Tenochtitlan: la caída de un imperio en 2 años', 'channel': 'DocuVox', 'stage': stage, 'perfil': 'mixto',
@@ -174,7 +175,7 @@ job = {
  'music': MUS['music'],
  'audio': {'voice_db': -20, 'bed_db': {k: -37 for k in MUS['music']}, 'inter_db': -22, 'pause_stretch': 0.45, 'pause_cap': 0.6, 'gap_n': 1.5, 'gap_q': 1.0},
  'tempo': 0.9, 'parts': 4, 'codec': 'hevc', 'max_kbps': 750, 'audio_kbps': '112k',
- 'intro': ['assets/intro/docuvox.mp4'], 'seed': 43, 'qpicks': {}, 'picks': R.get('picks', {}), 'rev': R.get('rev', 1), 'units': U,
+ 'intro': ['assets/intro/docuvox.mp4'], 'permitir_rerender': 'Render 1 (4-12-2026): ~20 tarjetas DOCUVOX de relleno por búsquedas sin candidatos e imágenes equivocadas (Meninas por Diego Velázquez, golondrina por Moctezuma, mapa moderno, gráfico por mapa de Upsala). Motor corregido (sin relleno de marca) y búsquedas malas retiradas.', 'seed': 43, 'qpicks': {}, 'picks': R.get('picks', {}), 'rev': R.get('rev', 1), 'units': U,
 }
 json.dump(job, open(os.path.join(HERE, 'job.json'), 'w'), ensure_ascii=False, indent=1)
 print(f'unidades {len(U)} · planos {sum(len(u.get("shots", [])) for u in U)} · sin material: {faltan or "ninguno"}')

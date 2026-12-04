@@ -1,0 +1,18 @@
+name: archivo
+on:
+  workflow_dispatch:
+    inputs:
+      dest: {description: 'ruta destino .jpg en el repo', required: true}
+      q: {description: 'búsqueda', required: true}
+permissions: {contents: write}
+jobs:
+  traer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: python3 fabrica/traer_archivo.py "${{ inputs.dest }}" "${{ inputs.q }}"
+      - run: |
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add "$(dirname '${{ inputs.dest }}')"; git commit -qm "archivo: ${{ inputs.q }}" || true
+          git pull -q --rebase origin main && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:main

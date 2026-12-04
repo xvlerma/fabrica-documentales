@@ -175,7 +175,7 @@ job = {
  'music': MUS['music'],
  'audio': {'voice_db': -20, 'bed_db': {k: -37 for k in MUS['music']}, 'inter_db': -22, 'pause_stretch': 0.45, 'pause_cap': 0.6, 'gap_n': 1.5, 'gap_q': 1.0},
  'tempo': 0.9, 'parts': 4, 'codec': 'hevc', 'max_kbps': 750, 'audio_kbps': '112k',
- 'intro': ['assets/intro/docuvox.mp4'], 'permitir_rerender': 'Render 1 (4-12-2026): ~20 tarjetas DOCUVOX de relleno por búsquedas sin candidatos e imágenes equivocadas (Meninas por Diego Velázquez, golondrina por Moctezuma, mapa moderno, gráfico por mapa de Upsala). Motor corregido (sin relleno de marca) y búsquedas malas retiradas.', 'seed': 43, 'qpicks': {}, 'picks': R.get('picks', {}), 'rev': R.get('rev', 1), 'units': U,
+ 'intro': ['assets/intro/docuvox.mp4'], 'permitir_rerender': 'Render 1 (4-12-2026): ~20 tarjetas DOCUVOX de relleno por búsquedas sin candidatos e imágenes equivocadas (Meninas por Diego Velázquez, golondrina por Moctezuma, mapa moderno, gráfico por mapa de Upsala). Motor corregido (sin relleno de marca) y búsquedas malas retiradas; casting 2 revisado a mano: qpicks.json descarta candidatos equivocados.', 'seed': 43, 'qpicks': json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'qpicks.json'))) if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)),'qpicks.json')) else {}, 'picks': R.get('picks', {}), 'rev': R.get('rev', 1), 'units': U,
 }
 json.dump(job, open(os.path.join(HERE, 'job.json'), 'w'), ensure_ascii=False, indent=1)
 print(f'unidades {len(U)} · planos {sum(len(u.get("shots", [])) for u in U)} · sin material: {faltan or "ninguno"}')

@@ -1,0 +1,666 @@
+{
+ "resumen": {
+  "tanda1": "20 rechazadas/revisables de 50 (romanos, fusiles, gafas, pagodas)",
+  "tanda2": "30 de 50 a cuarentena",
+  "auditoria_retrospectiva": "72 imagenes a cuarentena el 2026-12-04"
+ },
+ "causas_frecuentes": [
+  "cascos/capas romanos con cresta",
+  "tricornio siglo XVIII",
+  "arquitectura asiatica/india/cupulas",
+  "soldados modernos con fusil",
+  "Moctezuma con barba larga blanca",
+  "texto o firma en imagen",
+  "golas (ruff) tardias"
+ ],
+ "incidencias": [
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u1_2",
+   "modelo": "Flux Fast",
+   "error": "pagoda asiatica",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u5_3",
+   "modelo": "Flux Fast",
+   "error": "golas (ruff) anacronicas",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u6_0",
+   "modelo": "Flux Fast",
+   "error": "golas (ruff) anacronicas",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u7_0",
+   "modelo": "Flux Fast",
+   "error": "coraza romana",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u8_3",
+   "modelo": "Flux Fast",
+   "error": "bandera con texto ilegible",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u8_4",
+   "modelo": "Flux Fast",
+   "error": "figura con cuernos tipo vikingo",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u8_9",
+   "modelo": "Flux Fast",
+   "error": "sombreros tricornio siglo XVIII",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u9_2",
+   "modelo": "Flux Fast",
+   "error": "barco vikingo con proa de dragon",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u9_3",
+   "modelo": "Flux Fast",
+   "error": "objeto tipo movil",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u11_0",
+   "modelo": "Flux Fast",
+   "error": "cascos y capas romanas",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u11_2",
+   "modelo": "Flux Fast",
+   "error": "rastas/tatuajes no correspondientes (identidad Aguilar)",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u12_0",
+   "modelo": "Flux Fast",
+   "error": "rastas/tatuajes no correspondientes (identidad Aguilar)",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u11_3",
+   "modelo": "Flux Fast",
+   "error": "tocado de plumas estilo plains",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u13_0",
+   "modelo": "Flux Fast",
+   "error": "velas rojas tipo vikingo",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u13_5",
+   "modelo": "Flux Fast",
+   "error": "indigenas a caballo anacronico",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u13_6",
+   "modelo": "Flux Fast",
+   "error": "sombrero tricornio",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u13_7",
+   "modelo": "Flux Fast",
+   "error": "tops modernos",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u13_8",
+   "modelo": "Flux Fast",
+   "error": "vestidos modernos",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u13_10",
+   "modelo": "Flux Fast",
+   "error": "mapa con continentes modernos",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u14_2",
+   "modelo": "Flux Fast",
+   "error": "mono samurai y penacho plains",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:10",
+   "clave": "u15_0",
+   "modelo": "Flux Fast",
+   "error": "centurion romano y palacio con cupulas",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u16_0",
+   "modelo": "Flux Fast",
+   "error": "vestuario dudoso/siglo XVII",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u18_1",
+   "modelo": "Flux Fast",
+   "error": "vestuario dudoso/siglo XVII",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u19_11",
+   "modelo": "Flux Fast",
+   "error": "arquitectura asiatica",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u20_1",
+   "modelo": "Flux Fast",
+   "error": "arquitectura asiatica",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u20_11",
+   "modelo": "Flux Fast",
+   "error": "arquitectura asiatica",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u21_0",
+   "modelo": "Flux Fast",
+   "error": "anatomia/identidad incorrecta",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u25_5",
+   "modelo": "Flux Fast",
+   "error": "soldados modernos con casco y fusil",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u25_9",
+   "modelo": "Flux Fast",
+   "error": "soldados modernos con casco y fusil",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u27_5",
+   "modelo": "Flux Fast",
+   "error": "soldados modernos con casco y fusil",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u27_7",
+   "modelo": "Flux Fast",
+   "error": "soldados modernos con casco y fusil",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u27_4",
+   "modelo": "Flux Fast",
+   "error": "tricornios siglo XVIII",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u27_6",
+   "modelo": "Flux Fast",
+   "error": "senderistas modernos",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u27_9",
+   "modelo": "Flux Fast",
+   "error": "senderistas modernos",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u27_8",
+   "modelo": "Flux Fast",
+   "error": "jinete tipo vaquero en bosque de coniferas",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u28_1",
+   "modelo": "Flux Fast",
+   "error": "Fuji y edificio con cupula",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u29_2",
+   "modelo": "Flux Fast",
+   "error": "bandera de Espana moderna",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u29_7",
+   "modelo": "Flux Fast",
+   "error": "espadas modernas",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u29_9",
+   "modelo": "Flux Fast",
+   "error": "cascos romanos con cresta",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u32_1",
+   "modelo": "Flux Fast",
+   "error": "objeto dudoso y escudos romanos",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u32_2",
+   "modelo": "Flux Fast",
+   "error": "objeto dudoso y escudos romanos",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u32_4",
+   "modelo": "Flux Fast",
+   "error": "cascos dorados romanos",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u32_6",
+   "modelo": "Flux Fast",
+   "error": "sombrero tricornio",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u32_9",
+   "modelo": "Flux Fast",
+   "error": "sombrero tricornio",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u36_2",
+   "modelo": "Flux Fast",
+   "error": "sombrero tricornio",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u37_0",
+   "modelo": "Flux Fast",
+   "error": "sombrero tricornio",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u40_4",
+   "modelo": "Flux Fast",
+   "error": "sombrero tricornio",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u44_10",
+   "modelo": "Flux Fast",
+   "error": "sombrero tricornio",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u45_0",
+   "modelo": "Flux Fast",
+   "error": "sombrero tricornio",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u32_9",
+   "modelo": "Flux Fast",
+   "error": "firma/marca de agua",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u36_3",
+   "modelo": "Flux Fast",
+   "error": "arquitectura y vestuario indio",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u36_4",
+   "modelo": "Flux Fast",
+   "error": "arquitectura y vestuario indio",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u36_5",
+   "modelo": "Flux Fast",
+   "error": "arquitectura y vestuario indio",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u36_6",
+   "modelo": "Flux Fast",
+   "error": "arquitectura y vestuario indio",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u40_0",
+   "modelo": "Flux Fast",
+   "error": "cupulas tipo mezquita",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u40_7",
+   "modelo": "Flux Fast",
+   "error": "cupulas tipo mezquita",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u40_1",
+   "modelo": "Flux Fast",
+   "error": "barroco/vestuario dudoso",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u40_3",
+   "modelo": "Flux Fast",
+   "error": "barroco/vestuario dudoso",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u50_0",
+   "modelo": "Flux Fast",
+   "error": "barroco/vestuario dudoso",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u49_0",
+   "modelo": "Flux Fast",
+   "error": "barroco/vestuario dudoso",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u49_6",
+   "modelo": "Flux Fast",
+   "error": "barroco/vestuario dudoso",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u40_5",
+   "modelo": "Flux Fast",
+   "error": "Moctezuma con barba larga blanca (identidad)",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u42_0",
+   "modelo": "Flux Fast",
+   "error": "Moctezuma con barba larga blanca (identidad)",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u49_1",
+   "modelo": "Flux Fast",
+   "error": "Moctezuma con barba larga blanca (identidad)",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u49_5",
+   "modelo": "Flux Fast",
+   "error": "Moctezuma con barba larga blanca (identidad)",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u41_0",
+   "modelo": "Flux Fast",
+   "error": "dunas no mexicanas",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u41_4",
+   "modelo": "Flux Fast",
+   "error": "paisaje karstico asiatico",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u43_0",
+   "modelo": "Flux Fast",
+   "error": "coraza estilo gladiador",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u52_3",
+   "modelo": "Flux Fast",
+   "error": "identidad rubia incorrecta",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u55_0",
+   "modelo": "Flux Fast",
+   "error": "cascos con cresta romana",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u58_1",
+   "modelo": "Flux Fast",
+   "error": "cascos con cresta romana",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  },
+  {
+   "fecha": "2026-12-04 01:11",
+   "clave": "u56_4",
+   "modelo": "Flux Fast",
+   "error": "texto en lingotes",
+   "puntuacion": 60,
+   "accion": "cuarentena",
+   "coste_creditos": 0.4
+  }
+ ]
+}

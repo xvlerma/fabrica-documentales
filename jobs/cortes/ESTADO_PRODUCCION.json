@@ -1,0 +1,162 @@
+{
+ "titulo": "HERNAN CORTES - LA CONQUISTA DE MEXICO (HISTORIA COMPLETA)",
+ "fases": [
+  {
+   "id": "F00",
+   "nombre": "Requisitos consolidados (CLAUDE.md, PRODUCCION, MAESTRO v20, FUSIONADO, 3_EXPERTOS, RESCATE, SHORTS, LECCIONES, ordenes del creador)",
+   "estado": "validada",
+   "nota": "consolidado en REANUDAR.md; falta auditoria F28",
+   "evidencia": "REANUDAR.md + ESTADO + PRESUPUESTO + INCIDENCIAS"
+  },
+  {
+   "id": "F01",
+   "nombre": "Estrategia y titulo (A y B, miniatura a color, caja amarilla, portada cuadrada iVoox)",
+   "estado": "validada",
+   "evidencia": "titulos A/B fijados en PROMPT_FUSIONADO"
+  },
+  {
+   "id": "F02",
+   "nombre": "Guion completo y verificado (hechos, cifras, fechas, fuentes; linea editorial conservadora no fanatica)",
+   "estado": "completada",
+   "evidencia": "jobs/cortes/guion.md",
+   "nota": "verificacion de hechos final en F28"
+  },
+  {
+   "id": "F03",
+   "nombre": "Preproduccion visual: biblia historica y visual, fichas de personajes/lugares, catalogo vestuario-armas-arquitectura-transporte, paleta, mapa de continuidad, catalogo de anacronismos",
+   "estado": "en_ejecucion",
+   "evidencia": "docs/BIBLIA_VISUAL_cortes.md (parcial)"
+  },
+  {
+   "id": "F04",
+   "nombre": "Auditoria retrospectiva de las imagenes existentes (hoja a hoja, cuarentena)",
+   "estado": "validada",
+   "evidencia": "210 imagenes revisadas en 11 hojas; 71 a cuarentena (registro_incidencias.jsonl)"
+  },
+  {
+   "id": "F05",
+   "nombre": "Motor de prompts 6C + selector de modelo + catalogo de modelos/precios",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F06",
+   "nombre": "Validacion experimental por categoria (muestra -> evaluar -> corregir -> revalidar -> escalar)",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F07",
+   "nombre": "Generacion de imagenes pendientes",
+   "estado": "en_ejecucion",
+   "nota": "137+ pendientes; no lanzar tanda sin F06"
+  },
+  {
+   "id": "F08",
+   "nombre": "Regeneracion de rechazadas",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F09",
+   "nombre": "Auditoria visual definitiva 0-100 (ninguna rechazada en montaje)",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F10",
+   "nombre": "Clips IA (23) y animaciones",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F11",
+   "nombre": "Mapas (7) y grafismo de datos",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F12",
+   "nombre": "Material de archivo y licencias (RECURSOS.md, licencias.py)",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F13",
+   "nombre": "Locucion completa (voz, URLs frescas, sin cortes)",
+   "estado": "completada",
+   "nota": "voz_plan.json; URLs caducan 2h: refrescar antes de build"
+  },
+  {
+   "id": "F14",
+   "nombre": "Musica (estilo piratas, licencias OK) y efectos sonoros",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F15",
+   "nombre": "puertas.py recursos OK -> casting (.casting_ok)",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F16",
+   "nombre": "revision.py, coherencia.py, licencias.py (PUBLICAR: SI) y revision manual de TODAS las hojas cast_NN.jpg",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F17",
+   "nombre": "Montaje, sincronizacion locucion-imagen, mezcla y masterizacion, color",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F18",
+   "nombre": "UN render final (.render_hecho) y verificacion tecnica (reproduce, sin negros/silencios/desincronias)",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F19",
+   "nombre": "Revision cruzada (3 roles) y revision de sincronia sincronia_NN.jpg",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F20",
+   "nombre": "Miniatura a color (A/B), titulo/descripcion/etiquetas/capitulos SEO (vidIQ en Chrome externo), comentario fijado",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F21",
+   "nombre": "Subtitulos .srt, mp3 y portada 1400x1400, creditos_publicos.txt",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F22",
+   "nombre": "5 Shorts (shorts.py) versiones _yt y _tt",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F23",
+   "nombre": "Publicacion YouTube (+pantalla final, listas, YouTube Podcast, declaracion IA veraz)",
+   "estado": "pendiente",
+   "nota": "Orden del creador 'IA NO' en YouTube: NO aplicable si es falso; ver REANUDAR.md"
+  },
+  {
+   "id": "F24",
+   "nombre": "Publicacion Shorts (video relacionado + comentario fijado), TikTok (IA ON)",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F25",
+   "nombre": "Publicacion iVoox (uso de IA: Si) y Spotify for Creators",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F26",
+   "nombre": "Historial, medicion 48 h y 7 d, resumen final, cierre de pestañas",
+   "estado": "pendiente"
+  },
+  {
+   "id": "F27",
+   "nombre": "Mejoras estructurales integradas y verificadas en la fabrica (cuarentena, auditor, registro de incidencias, dedup, descarga zip, estado persistente)",
+   "estado": "en_ejecucion",
+   "evidencia": "cuarentena.py, estado.py, auditoria_hojas.py"
+  },
+  {
+   "id": "F28",
+   "nombre": "Auditoria cruzada final: checklist contra TODOS los requisitos originales y posteriores",
+   "estado": "pendiente"
+  }
+ ],
+ "actualizado": "2026-12-04 01:12"
+}

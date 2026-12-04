@@ -33,3 +33,10 @@ Recetas que funcionaron y errores a evitar. Todo por el Chrome externo (claude-i
 - Algunos planos flojos: coherencia imagen-locución más estricta en el casting.
 - Pico de audio -0,5 dBFS: limitar a -1 dBFS.
 - Shorts de más de 60 s: mantener ≤60 s.
+
+## Subida a Studio sin file_upload (validado 4-12-2026, «cortes»)
+- Vídeo grande: desde la pestaña de Studio, `fetch` a raw.githubusercontent por rangos de 10 MB (`Range: bytes=a-b`; el GET completo falla con «Failed to fetch»), `new File(chunks)` y `DataTransfer` sobre el input de la subida. Comprobar que el tamaño coincide.
+- Subtítulos .srt: antes de pulsar «Continuar» parchear `HTMLInputElement.prototype.click` para capturar el input sin abrir el diálogo nativo; luego DataTransfer + change, y «Hecho».
+- Shorts: los 5 en un solo DataTransfer; editar cada uno en /video/<id>/edit (título, descripción, NOT_MFK, ALTERED_CONTENT_YES), «Vídeo relacionado» y luego «Editar borrador» → Visibilidad → Público → Publicar.
+- iVoox: «Audio desde una URL» no avanzó; el MP3 cargado por rangos en su input sí. La casilla de términos la bloquea el sistema: la marca el creador.
+- Spotify for Creators puede pedir login de nuevo: lo hace el creador.

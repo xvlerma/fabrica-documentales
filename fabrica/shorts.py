@@ -121,7 +121,7 @@ def main():
         for v in ('yt', 'tt'):
             d = construye(spec, s, od, v, cues)
         print(f'{s["id"]}: {d:.1f}s')
-        desc = f'{s["gancho"].capitalize()}\n\nDocumental completo: {spec["url"]}\n\n#LeyendaNegra #HistoriaDeEspaña #Documental #shorts'
+        desc = f'{s["gancho"].capitalize()}\n\nDocumental completo: {spec["url"]}\n\n' + spec.get('hashtags', '#Historia #Documental #shorts')
         meta.append({'id': s['id'], 'titulo': s['yt_titulo'], 'descripcion_yt': desc, 'texto_tiktok': s['tt_texto'], 'duracion': round(d, 1)})
         md.append(f'## {s["id"]} ({d:.0f} s)\n- Gancho: {s["gancho"]}\n- Cierre: {s["cierre_q"]}\n- Título YT: {s["yt_titulo"]}\n- TikTok: {s["tt_texto"]}\n- Riesgos: {s["riesgos"]}\n')
     json.dump(meta, open(f'{od}/shorts_meta.json', 'w'), ensure_ascii=False, indent=1)

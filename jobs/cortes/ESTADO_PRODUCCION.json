@@ -36,22 +36,22 @@
   {
    "id": "F05",
    "nombre": "Motor de prompts 6C + selector de modelo + catalogo de modelos/precios",
-   "estado": "en_ejecucion",
-   "evidencia": "fabrica/modelos_imagen.json",
+   "estado": "validada",
+   "evidencia": "fabrica/motor_prompts.py + kit_epoca.json + modelos_imagen.json + docs/WEAVE_LOTES.md",
    "nota": "falta motor de prompts por categoria"
   },
   {
    "id": "F06",
    "nombre": "Validacion experimental por categoria (muestra -> evaluar -> corregir -> revalidar -> escalar)",
-   "estado": "en_ejecucion",
-   "evidencia": "Flux Fast 2/5; GPT Image 2.6 3/3 en categorias dificiles",
+   "estado": "validada",
+   "evidencia": "GPT Image 2.6: 3/3 dificiles + 10/10 categorias (hoja de 10)",
    "nota": "faltan categorias: protagonistas Moctezuma/Cuauhtemoc/Alvarado, barcos, caballeria, batalla"
   },
   {
    "id": "F07",
    "nombre": "Generacion de imagenes pendientes",
    "estado": "en_ejecucion",
-   "nota": "137+ pendientes; no lanzar tanda sin F06"
+   "nota": "tanda 1/7 lanzada (48 img, 96 cr). Plan: 197 pendientes + 139 regeneradas con GPT para homogeneidad"
   },
   {
    "id": "F08",
@@ -162,5 +162,5 @@
    "estado": "pendiente"
   }
  ],
- "actualizado": "2026-12-04 01:19"
+ "actualizado": "2026-12-04 01:25"
 }

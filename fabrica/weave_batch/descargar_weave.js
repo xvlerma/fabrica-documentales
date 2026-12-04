@@ -13,20 +13,22 @@ window.__dl={n:0,done:false,err:null};
 const cfg=window.__cfg||{start:1,name:'weave_lote.zip',prefix:'w_'};
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const ev=t=>{for(const ty of ['pointerdown','mousedown','pointerup','mouseup','click'])t.dispatchEvent(new MouseEvent(ty,{bubbles:true,cancelable:true,view:window}));};
-const counter=()=>[...document.querySelectorAll('*')].find(e=>e.children.length==0&&/^\d+\s*\/\s*\d+$/.test(e.textContent.trim())&&e.getBoundingClientRect().left>650);
+const counter=()=>[...document.querySelectorAll('*')].find(e=>e.children.length==0&&/^\d+ \/ \d+$/.test(e.textContent.trim()));
 const btn=a=>document.querySelector(`button[aria-label="${a}"]`);
 const idx=()=>+counter().textContent.split('/')[0], total=+counter().textContent.split('/')[1];
 let g=0; while(idx()>cfg.start&&g++<400){ev(btn('Previous item'));await sleep(120);}
 g=0; while(idx()<cfg.start&&g++<400){ev(btn('Next item'));await sleep(120);}
-const full=async()=>{for(let t=0;t<40;t++){const im=[...document.querySelectorAll('img')].find(i=>i.naturalWidth>=1000);if(im)return im;await sleep(250);}throw new Error('sin imagen full-res en '+idx());};
+let last='';
+const full=async()=>{for(let t=0;t<80;t++){const im=[...document.querySelectorAll('img')].find(i=>i.naturalWidth>=1000&&i.complete&&i.src!==last);if(im){last=im.src;return im;}await sleep(250);}throw new Error('sin imagen NUEVA full-res en '+idx());};
 const T=new Uint32Array(256).map((_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^(n>>>1):n>>>1;return n>>>0;});
 const crc=u=>{let c=~0;for(const b of u)c=T[(c^b)&255]^(c>>>8);return ~c>>>0;};
-const files=[]; const N=total-cfg.start+1;
+const files=[]; const vistos=new Set(); const N=total-cfg.start+1;
 for(let k=0;k<N;k++){
   await sleep(600); const im=await full();
   const u=new Uint8Array(await (await fetch(im.src)).arrayBuffer());
+  const hh=u.length+'_'+u[1000]+'_'+u[5000]+'_'+u[20000]; if(vistos.has(hh))throw new Error('duplicado en '+idx()); vistos.add(hh);
   files.push({name:cfg.prefix+String(k+1).padStart(2,'0')+'.jpg',u,c:crc(u)});
-  window.__dl.n=k+1; if(k<N-1){ev(btn('Next item'));await sleep(300);}
+  window.__dl.n=k+1; if(k<N-1){ev(btn('Next item'));await sleep(400);}
 }
 const enc=new TextEncoder(), parts=[], cd=[]; let off=0;
 const w16=(v,x)=>v.push(x&255,x>>8&255), w32=(v,x)=>v.push(x&255,x>>8&255,x>>16&255,x>>>24&255);

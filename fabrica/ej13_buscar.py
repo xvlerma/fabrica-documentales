@@ -11,7 +11,8 @@ def limpia(s):
 out = sys.argv[1]; os.makedirs(out + '/thumbs', exist_ok=True)
 res = {}
 for qi, q in enumerate([l.strip() for l in sys.stdin if l.strip()]):
-    p = {'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': q + ' filetype:bitmap', 'gsrnamespace': 6,
+    vid = q.startswith('video:'); qq = q[6:] if vid else q
+    p = {'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': qq + (' filetype:video' if vid else ' filetype:bitmap'), 'gsrnamespace': 6,
          'gsrlimit': 14, 'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', 'iiurlwidth': 480,
          'iiextmetadatafilter': 'LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit|Categories|UsageTerms|Copyrighted'}
     time.sleep(2.5)
@@ -29,7 +30,7 @@ for qi, q in enumerate([l.strip() for l in sys.stdin if l.strip()]):
         except Exception as e:
             fn = None
         items.append({'idx': n, 'titulo': pg['title'], 'pagina': ii.get('descriptionurl'), 'original': ii.get('url'),
-                      'w': ii.get('width'), 'h': ii.get('height'), 'licencia': g('LicenseShortName'), 'autor': g('Artist')[:120],
+                      'duracion': ii.get('duration'), 'w': ii.get('width'), 'h': ii.get('height'), 'licencia': g('LicenseShortName'), 'autor': g('Artist')[:120],
                       'fecha': g('DateTimeOriginal')[:40], 'descripcion': g('ImageDescription')[:300], 'credito': g('Credit')[:120],
                       'categorias': g('Categories')[:240], 'miniatura': fn})
     res[q] = items

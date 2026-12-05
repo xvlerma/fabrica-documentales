@@ -19,11 +19,22 @@
    "unidad": 1,
    "pos_original": 1,
    "pos_nueva": 1,
+   "recurso": "Seseña Residencial dusk",
+   "estado": "anclado",
+   "evidencia": "ancla manual del job",
+   "frase_ancla": "Las promotoras",
+   "t_palabra": 6.46,
+   "manual": true
+  },
+  {
+   "unidad": 1,
+   "pos_original": 2,
+   "pos_nueva": 2,
    "recurso": "Lehman Brothers Times Square facade",
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "Vendría de Nueva York",
-   "t_palabra": 16.14,
+   "t_palabra": 16.65,
    "manual": true
   },
   {
@@ -34,7 +45,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "una y cuarenta y cinco de la madrugada",
-   "t_palabra": 29.61,
+   "t_palabra": 29.66,
    "manual": true
   },
   {
@@ -45,7 +56,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "Lehman Brothers",
-   "t_palabra": 32.71,
+   "t_palabra": 32.21,
    "manual": true
   },
   {
@@ -56,7 +67,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "mayor quiebra",
-   "t_palabra": 40.09,
+   "t_palabra": 40.06,
    "manual": true
   },
   {
@@ -67,7 +78,7 @@
    "estado": "anclado",
    "evidencia": "cifra: «seiscientos mil»",
    "frase_ancla": "seiscientos mil",
-   "t_palabra": 44.66,
+   "t_palabra": 44.77,
    "manual": false
   },
   {
@@ -78,7 +89,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "empleados saliendo del edificio",
-   "t_palabra": 58.77,
+   "t_palabra": 58.62,
    "manual": true
   },
   {
@@ -99,19 +110,8 @@
    "recurso": "",
    "estado": "anclado",
    "evidencia": "ancla manual del job",
-   "frase_ancla": "empaquetando y revendiendo",
-   "t_palabra": 73.55,
-   "manual": true
-  },
-  {
-   "unidad": 7,
-   "pos_original": 2,
-   "pos_nueva": 2,
-   "recurso": "",
-   "estado": "anclado",
-   "evidencia": "ancla manual del job",
-   "frase_ancla": "dejaron de valer nada",
-   "t_palabra": 82.57,
+   "frase_ancla": "Porque llevaba años",
+   "t_palabra": 71.02,
    "manual": true
   },
   {
@@ -122,7 +122,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "el Congreso de los Estados Unidos",
-   "t_palabra": 92.84,
+   "t_palabra": 92.69,
    "manual": true
   },
   {
@@ -155,18 +155,18 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "Las bolsas se desploman",
-   "t_palabra": 105.48,
+   "t_palabra": 105.22,
    "manual": true
   },
   {
    "unidad": 12,
    "pos_original": 2,
    "pos_nueva": 2,
-   "recurso": "",
+   "recurso": "AIG New York building at dusk",
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "rescata a la mayor aseguradora",
-   "t_palabra": 111.9,
+   "t_palabra": 112.28,
    "manual": true
   },
   {
@@ -177,18 +177,29 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "En Europa caen bancos",
-   "t_palabra": 114.92,
+   "t_palabra": 115.31,
    "manual": true
   },
   {
    "unidad": 13,
    "pos_original": 0,
    "pos_nueva": 0,
+   "recurso": "Madrid Stock Exchange Building",
+   "estado": "anclado",
+   "evidencia": "ancla manual del job",
+   "frase_ancla": "La Bolsa española no se libró",
+   "t_palabra": 121.83,
+   "manual": true
+  },
+  {
+   "unidad": 13,
+   "pos_original": 1,
+   "pos_nueva": 1,
    "recurso": "caída del Ibex 35 en 2008 · el peor año de su historia",
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "El Ibex treinta y cinco",
-   "t_palabra": 124.47,
+   "t_palabra": 124.13,
    "manual": true
   },
   {
@@ -199,7 +210,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "El Congreso de Estados Unidos aprueba",
-   "t_palabra": 139.66,
+   "t_palabra": 139.38,
    "manual": true
   },
   {
@@ -210,8 +221,19 @@
    "estado": "anclado",
    "evidencia": "cifra: «setecientos mil»",
    "frase_ancla": "setecientos mil",
-   "t_palabra": 144.94,
+   "t_palabra": 144.84,
    "manual": false
+  },
+  {
+   "unidad": 14,
+   "pos_original": 2,
+   "pos_nueva": 2,
+   "recurso": "NYSE floor traders wide",
+   "estado": "anclado",
+   "evidencia": "ancla manual del job",
+   "frase_ancla": "Wall Street había vivido",
+   "t_palabra": 152.99,
+   "manual": true
   },
   {
    "unidad": 15,
@@ -221,7 +243,7 @@
    "estado": "anclado",
    "evidencia": "cifra: «cincuenta mil»",
    "frase_ancla": "cincuenta mil",
-   "t_palabra": 161.98,
+   "t_palabra": 162.08,
    "manual": false
   },
   {
@@ -232,7 +254,7 @@
    "estado": "anclado",
    "evidencia": "cifra: «cien mil»",
    "frase_ancla": "cien mil",
-   "t_palabra": 167.68,
+   "t_palabra": 167.86,
    "manual": false
   },
   {
@@ -254,7 +276,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "Era suyo",
-   "t_palabra": 178.63,
+   "t_palabra": 178.41,
    "manual": true
   },
   {
@@ -265,7 +287,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "Un país entero endeudado",
-   "t_palabra": 185.75,
+   "t_palabra": 184.27,
    "manual": true
   },
   {
@@ -276,7 +298,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "el presidente del Gobierno llegó a presumir",
-   "t_palabra": 195.37,
+   "t_palabra": 195.53,
    "manual": true
   },
   {
@@ -287,7 +309,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "la banca española",
-   "t_palabra": 198.87,
+   "t_palabra": 199.79,
    "manual": true
   },
   {
@@ -298,18 +320,18 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "balances de las cajas",
-   "t_palabra": 212.93,
+   "t_palabra": 213.3,
    "manual": true
   },
   {
    "unidad": 19,
    "pos_original": 3,
    "pos_nueva": 3,
-   "recurso": "Seseña Residencial dusk",
+   "recurso": "Seseña Residencial park",
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "sin vender",
-   "t_palabra": 215.69,
+   "t_palabra": 215.79,
    "manual": true
   },
   {
@@ -320,7 +342,7 @@
    "estado": "anclado",
    "evidencia": "cifra: «ochenta»",
    "frase_ancla": "ochenta",
-   "t_palabra": 220.6,
+   "t_palabra": 220.9,
    "manual": false
   },
   {
@@ -331,7 +353,7 @@
    "estado": "anclado",
    "evidencia": "cifra: «cuarenta»",
    "frase_ancla": "cuarenta",
-   "t_palabra": 228.52,
+   "t_palabra": 228.78,
    "manual": false
   },
   {
@@ -342,7 +364,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "dos meses antes que Lehman",
-   "t_palabra": 233.89,
+   "t_palabra": 234.56,
    "manual": true
   },
   {
@@ -353,7 +375,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "Martinsa",
-   "t_palabra": 239.07,
+   "t_palabra": 239.05,
    "manual": true
   },
   {
@@ -364,7 +386,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "concurso de acreedores",
-   "t_palabra": 242.93,
+   "t_palabra": 243.08,
    "manual": true
   },
   {
@@ -375,7 +397,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "evitando una palabra",
-   "t_palabra": 252.33,
+   "t_palabra": 252.64,
    "manual": true
   },
   {
@@ -386,7 +408,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "el presidente habló",
-   "t_palabra": 257.35,
+   "t_palabra": 257.69,
    "manual": true
   },
   {
@@ -397,7 +419,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "la palabra crisis",
-   "t_palabra": 266.01,
+   "t_palabra": 266.38,
    "manual": true
   },
   {
@@ -408,7 +430,7 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "las hormigoneras se paraban",
-   "t_palabra": 275.46,
+   "t_palabra": 275.52,
    "manual": true
   },
   {
@@ -419,14 +441,14 @@
    "estado": "anclado",
    "evidencia": "ancla manual del job",
    "frase_ancla": "era el paro",
-   "t_palabra": 279.2,
+   "t_palabra": 279.75,
    "manual": true
   }
  ],
  "incidencias": [],
  "resumen": {
-  "planos": 38,
-  "anclados": 38,
+  "planos": 40,
+  "anclados": 40,
   "sin_ancla": 0,
   "reordenadas": 0
  },

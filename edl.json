@@ -1,0 +1,154 @@
+[
+{
+"n": 0,
+"t": 0.0,
+"d": 4.76,
+"unit": 0,
+"heard": "Hablaban de ciudades de piedra. De templos altísimos.",
+"spec": {
+"ai": "jobs/mini09/media/u5_0.jpg",
+"lt": [
+"Ciudades de piedra",
+"Relato indígena"
+]
+}
+},
+{
+"n": 1,
+"t": 4.76,
+"d": 4.76,
+"unit": 0,
+"heard": "De hombres vestidos con algodón y plumas. De oro. Y",
+"spec": {
+"ai": "jobs/mini09/media/u5_1.jpg"
+}
+},
+{
+"n": 2,
+"t": 9.52,
+"d": 4.76,
+"unit": 0,
+"heard": "de un gran señor en las montañas, al que llamaban Moctezuma.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 400,
+"label": "Soldados hacia el interior"
+}
+}
+},
+{
+"n": 3,
+"t": 14.29,
+"d": 4.76,
+"unit": 0,
+"heard": "Velázquez decide enviar una tercera expedición. Y para mandarla",
+"spec": {
+"ai": "jobs/mini09/media/u5_2.jpg"
+}
+},
+{
+"n": 4,
+"t": 19.05,
+"d": 4.76,
+"unit": 0,
+"heard": "mandarla elige a Cortés. Pero pronto se arrepiente.",
+"spec": {
+"photo": "mapa Tenochtitlan 1524 detalle",
+"src": "commons"
+}
+},
+{
+"n": 5,
+"t": 23.81,
+"d": 4.76,
+"unit": 0,
+"heard": "Le tiene miedo. Ve en Cortés demasiada ambición, demasiado carisma,",
+"spec": {
+"ai": "jobs/mini09/media/u5_3.jpg"
+}
+},
+{
+"n": 6,
+"t": 28.57,
+"d": 4.76,
+"unit": 0,
+"heard": "carisma, demasiados hombres que lo siguen.",
+"spec": {
+"card": {
+"type": "map",
+"bbox": [
+-100,
+15,
+-85,
+24
+],
+"title": "La ruta de Cortés",
+"points": [
+{
+"name": "Veracruz",
+"lon": -96.1,
+"lat": 19.2
+},
+{
+"name": "Tenochtitlan",
+"lon": -99.13,
+"lat": 19.43
+}
+],
+"arrows": [
+{
+"path": [
+[
+-96.1,
+19.2
+],
+[
+-99.13,
+19.43
+]
+],
+"color": [
+214,
+150,
+60
+]
+}
+]
+}
+}
+},
+{
+"n": 7,
+"t": 33.34,
+"d": 9.14,
+"unit": 1,
+"heard": "Hernán, tengo dudas. Esta empresa necesita un hombre de confianza, no un hombre que sueñe demasiado alto.",
+"spec": {
+"photo": "mapa Tenochtitlan 1524",
+"src": "commons"
+}
+},
+{
+"n": 8,
+"t": 42.47,
+"d": 8.26,
+"unit": 2,
+"heard": "Gobernador, ya está todo preparado. Mis hombres esperan. Mis barcos están cargados.",
+"spec": {
+"file": "jobs/mini09/media/u7_0.mp4",
+"video_ia": "u7_0"
+}
+},
+{
+"n": 9,
+"t": 50.74,
+"d": 10.51,
+"unit": 3,
+"heard": "Ni una palabra. Ni una espada que suene. Si nos oyen, estamos muertos.",
+"spec": {
+"file": "jobs/mini09/media/u2_0.mp4",
+"video_ia": "u2_0"
+}
+}
+]

@@ -1,0 +1,15 @@
+{
+ "run": "47495187544.1",
+ "id": "mini09",
+ "estado": "FALLIDA",
+ "mp4": null,
+ "motivo": "nner/work/fabrica-documentales/fabrica-documentales/fabrica/engine.py\", line 1030, in run\n    ch = ['0:00 Introducción'] + [f\"{int(T(next(x for x in A['tl'] if x['i'] == c['unit'])['t']) // 60)}:{int(T(next(x for x in A['tl'] if x['i'] == c['unit'])['t']) % 60):02d} {c['title']}\" for c in chs]\n                                           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nStopIteration\n",
+ "diagnostico": [
+  "revision_global.json",
+  "sincronia.txt",
+  "edl.json",
+  "cache_planos.json"
+ ],
+ "descartado": "jobs/mini09/descartado/mini09_47495187544.1.mp4",
+ "fecha": "2026-12-05T07:47:41"
+}

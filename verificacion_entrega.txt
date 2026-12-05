@@ -1,0 +1,5 @@
+ENTREGA RECHAZADA: no se entrega el MP4 (solo diagnóstico); el último máster válido se conserva.
+  ✗ entrega.json estado='FALLIDA', no 'OK' (nner/work/fabrica-documentales/fabrica-documentales/fabrica/engine.py", line 1030, in run
+    ch = ['0:00 Introducción'])
+  ✗ el manifiesto declara el archivo None, se esperaba 'mini09.mp4'
+  ✗ no existe mini09.mp4 en la carpeta de entrega

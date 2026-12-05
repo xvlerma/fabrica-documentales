@@ -8,6 +8,10 @@ on:
       destino:
         description: "carpeta de salida en la rama"
         required: true
+      modo:
+        description: "buscar o bajar"
+        required: false
+        default: buscar
 permissions:
   contents: write
 jobs:
@@ -19,9 +23,10 @@ jobs:
         env:
           Q: ${{ inputs.consultas }}
           D: ${{ inputs.destino }}
+          M: ${{ inputs.modo }}
         run: |
           pip install pillow -q || true
-          printf '%s\n' "$Q" | python3 fabrica/ej13_buscar.py "$D"
+          if [ "$M" = bajar ]; then printf '%s\n' "$Q" | python3 fabrica/ej13_bajar.py "$D"; else printf '%s\n' "$Q" | python3 fabrica/ej13_buscar.py "$D"; fi
       - name: guardar en la rama de prueba
         env:
           D: ${{ inputs.destino }}

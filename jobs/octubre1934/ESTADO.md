@@ -7,29 +7,23 @@ Registro persistente. Se actualiza en cada avance. Si la sesión se interrumpe, 
 - No se crea ningún agente, módulo ni workflow nuevo para esto.
 
 ## Completado
-- Preproducción EJ18-A (plan, informe, muestra de diseño).
-- Muestra de voz: Pepe García aprobada (`voz_plan.json`).
-- Guion v2 corregido (`guion.md`, ≈11,6k caracteres); verificación (`verificacion.md`).
-- Inventario Commons: 164 entradas (`archivo/inventario.json`).
-- Archivo revisado (5): NAC detenidos, NAC Brañosera, Mundo Gráfico 02/05/06 (PD-anon-80).
-- Descartada: «Tropas norteafricanas en Gijón» (procedencia insuficiente).
+- Guion v3 verificado (verificacion.md); 106 párrafos, 24 unidades de locución.
+- Archivo con licencia revisada: 5 imágenes (NAC ×2, Mundo Gráfico ×3). Descartada «Tropas norteafricanas en Gijón».
+- IA: validación 5/5 (tras corregir tricornio y vehículos) + tanda de 38 → 36 utilizables (2 recortadas, 2 en cuarentena). Weave: 90 créditos.
+- Biblia visual (docs/BIBLIA_VISUAL_octubre1934.md), build.py y job.json (118 planos, 0 repeticiones consecutivas).
+- Locución completa con Pepe García, una sola toma: 24 voces, 14.742 créditos de ElevenLabs, 15,3 min. MP3 versionados en voces/.
 
 ## Pendiente (en orden)
-1. ✔ Guion v3 (≈14,4k caracteres, ≈17 min con pausas y música); solo queda cotejar el rótulo de Batet.
-2. Archivo: AFCEC Barcelona (comprobar el acontecimiento), Daily Worker, Leviatán y otras fuentes con licencia.
-3. Plan audiovisual por escena y prompts 6C.
-4. 5 escenas IA de validación (Weave Flux Fast), QC y tanda de 40-60 imágenes.
-5. Mapas corregidos y tarjetas (Design System).
-6. Música (Mixkit o Scott Buckley) y diseño sonoro.
-7. Locución completa con Pepe García, de una sola pasada.
-8. Montaje, revisión, coherencia, licencias, pre-vuelo y hojas cast.
-9. UN render, sincronía, control del máster e informe con métricas. Sin publicar.
+1. Casting (fabrica, etapa cast) → revisión: revision.py, coherencia.py, licencias.py, todas las hojas cast_NN.jpg.
+2. Correcciones del casting.
+3. Pre-vuelo y UN render (stage render).
+4. Sincronía (todas las sincronia_NN.jpg), control del máster e informe con métricas. Sin publicar.
 
 ## En ejecución
-- (ninguna operación de fondo)
+- Workflow fabrica (casting) lanzado automáticamente por el workflow voces.
 
 ## Bloqueos reales
-- Ninguno. Límite conocido: presupuesto de voz ≈21,6k caracteres.
+- Ninguno. Margen de voz para correcciones: ≈6.800 créditos.
 
 ## Siguiente acción
-- Plan audiovisual por escena (plan_av.md) y prompts de las 5 escenas IA de validación.
+- Esperar el casting y revisar las hojas cast_NN.jpg.

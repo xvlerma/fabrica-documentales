@@ -1,0 +1,31 @@
+# Estrategia de canal (Dirección 2) · consulta bajo demanda
+
+**Dirección 2 = Estrategia de canal, programación editorial y desarrollo de audiencias.** Decide qué producir, cuándo, para quién y con qué posicionamiento. Joaquín tiene la autoridad final sobre prioridades, presupuesto, elección de proyecto y publicación. Es una capacidad, no un agente: se abre en el paso 1 del flujo y al medir (paso 8).
+
+## Acceso a servicios autenticados (decidido 5-12-2026; consultar ANTES de elegir herramienta)
+| Servicio | Vía correcta | Excluido |
+|---|---|---|
+| VidIQ (suscripción de pago de Joaquín) | **Chrome externo**, `app.vidiq.com`, sesión ya iniciada (cuenta Boost; créditos visibles en el menú lateral) | conector `mcp__vidIQ__*` (ligado a otra cuenta y a otro canal, 0 créditos) y navegador interno |
+| YouTube Studio (canal DocuVox, `UCKTktSCfWs-X8rpq-tjFV6A`) | **Chrome externo**, `studio.youtube.com` | navegador interno |
+Receta comprobada (Claude in Chrome): `tabs_context_mcp(createIfEmpty)` → **una sola pestaña** de trabajo, navegando entre servicios (una pestaña de Studio en segundo plano se congela y las capturas dan timeout; si el grupo de pestañas desaparece, recrear con `createIfEmpty`). Leer con `get_page_text` o `javascript_tool` (`innerText`), no con capturas.
+- **Studio Analytics:** la URL directa a `/analytics/...` o `/video/<id>/analytics` da «Vaya, se ha producido un error». Entrar por el botón «Ir a estadísticas del canal» del panel; después se pueden pulsar las pestañas Contenido / Audiencia con `javascript_tool` (clic en `[role=tab]`) y filtrar «Vídeos»/«Shorts». La lista de vídeos (`/videos/upload`) sí abre por URL y trae visualizaciones y comentarios.
+- **VidIQ web:** `research/search?term=<palabra>` abre directamente volumen, competencia y relacionadas; `research/explore` da la vista general; el feed trae sugerencias de miniatura/título y el historial del AI Coach. Sin créditos que gastar para esto.
+- Si falla el acceso: diagnosticar (¿Chrome conectado? `list_connected_browsers`; ¿sesión? ¿cuenta correcta?) y pedir a Joaquín solo lo imprescindible (iniciar sesión). Nunca guardar contraseñas, cookies ni tokens en el repo.
+- **Incidente registrado (EJ18-A):** se eligió primero el conector interno de VidIQ y el navegador por defecto en lugar del método fijado. Prevención: esta tabla y la línea de `CLAUDE.md`.
+
+## Criterios de selección de un documental (modalidad A: iniciativa estratégica; modalidad B: manda Joaquín)
+Demanda verificable (VidIQ: volumen/competencia; interés del canal) · precedente propio · diferenciación · retención (¿hay giros cada 45-60 s?) · conversión (¿hay siguiente capítulo?) · viabilidad factual y de recursos (archivo de dominio público o licencia segura) · coste · riesgos. Se distinguen siempre **datos observados / estimaciones de herramientas / hipótesis / no obtenido**.
+
+## Línea base del canal (observada en Studio, 7 nov–4 dic 2026; el canal tiene 18 días de vida)
+Suscriptores 577 (+577), visualizaciones 111,5 mil (largos 67,8 mil, Shorts 43,7 mil). Largos: 414,4 mil impresiones, CTR 3,6 %, duración media 21:45. Fuentes de los largos: exploración (inicio) 61,1 %, sugeridos 30,6 %, búsqueda 2,3 %. Audiencia: 99,1 % nueva, 0 % habitual (sin recurrencia aún). Shorts: 54,1 % se quedan viendo; 96,3 % desde el feed de Shorts.
+Rendimiento por largo (vistas): pucherazo del 36 **45.352**; crisis 2008 **15.330**; persas 1.816; Termópilas 778; oro de Moscú 763; Lugares extremos 663; Pedro Sánchez 633; Roma 528; estafas 375; República ganadora 373; funciona España 344; Bankia 233; corralito 221; (Leyenda Negra 54 y Cortés 56 con ≤3 días).
+**Lectura prudente (hipótesis, n pequeña y vídeos de distinta edad):** los dos éxitos son historia/economía **de España con gancho de controversia o de actualidad**; la antigüedad clásica y la economía genérica rinden poco. El 80-86 % de retención a los 30 s en los vídeos más vistos indica que el arranque funciona. Sin ingresos (monetización limitada en el pucherazo) ni suscriptores por vídeo: no obtenidos.
+
+## Demanda medida en VidIQ (volumen mensual estimado por la herramienta, no resultado garantizado)
+crisis 2008: 399.045, competencia baja (28,6), puntuación 79 · guerra civil española: 109.827, alta · transición española: 9.787, media (43,3) · imperio español: 131.670 · crisis económica: 68.393, alta · ETA (documental): <750 específico · «documental historia de España»: <750 (se busca por tema, no por género). Keyword en alza en el feed: «canal de historia» 248 mil, +450 %.
+
+## Colección en marcha
+**«El camino a 1936»** (República 1931-1936 → pucherazo → guerra): capítulo 1 ya publicado (el éxito del canal). Una colección con lista de reproducción y pantalla final al siguiente capítulo es la palanca de recurrencia (hoy 0 % de audiencia habitual). Línea editorial de temas controvertidos: sobria, rigurosa, atribuyendo opiniones (ver `CLAUDE.md`).
+
+## Referentes profesionales (a consultar solo si aportan a la decisión; **verificar su método antes de atribuirle ningún principio**)
+1 Estrategia: Drucker, Osterwalder, Ries, Collins, Hastings, Goldratt, Rosenblum, Chaudry · 2 Canal: Galloway, Eves, Donaldson, Beaupré, Berger, Godin, Rosenblum, Chaudry, Pulizzi, Kaushik, Hastings · 3 Guion: Burns, Rabiger, Gibney, Curtis, Attenborough, Fothergill, McKee, Yorke, Murch, Mayer, Galloway, Donaldson · 4 Rigor: Woodward, Silverman, Higgins, Sagan, Kovach, Rosenstiel, Lessig (+ especialistas del tema y asesoría jurídica si procede) · 5 Audiovisual: Murch, Rabiger, Burns, Fothergill, Deakins, Lubezki, Schoonmaker, Thom · 6 Arte: Cooper, Bass, Vignelli, Bierut, Scher, Frost, Cairo, Tufte, Marriott, Kramer, Deakins, Galloway · 7 Tecnología/IA: Ward, Valenzuela, Wolfe, Sarikas, Willison, Ng, Huyen, Kramer, Marriott, Sanderson · 8 Voz/música/sonido: Attenborough, Freeman, Berry, Zimmer, Guðnadóttir, Richter, Thom, Burtt, Murch · 9 Ingeniería: Ohno, Deming, Goldratt, Fowler, Humble, Treynor Sloss, Huyen, Ng, Willison, Ries · 10 Calidad/analítica: Deming, Juran, Ishikawa, Kaushik, Ries, Murch, Mayer, Galloway, Silverman · Expansión futura: Vaynerchuk (multiplataforma), Hormozi (propuestas de valor), Pulizzi (contenidos), Godin (comunidades). Estado: **incorporados como índice; ningún método se ha verificado ni validado todavía.**

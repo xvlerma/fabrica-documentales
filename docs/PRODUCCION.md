@@ -153,7 +153,7 @@ Son **capacidades**, no agentes ni documentos obligatorios. Cada una se resuelve
 | Dirección | Responde de | Criterio / dónde está | Se consulta cuando |
 |---|---|---|---|
 | 1 Ejecutiva y estrategia | prioridades, coste, qué se produce | `CLAUDE.md` (autonomía, gasto), `docs/INFORME_EJ*.md`, métricas | elegir tema, gastar, decidir ante conflicto |
-| 2 Mercado y crecimiento | tema, título, miniatura, medición | vidIQ (Chrome), `MINIATURAS.md`, `metricas.py`; **fase siguiente** (§ roadmap) | paso 1 y paso 8 |
+| 2 Estrategia de canal, programación editorial y audiencias | tema, título, miniatura, SEO, colecciones, medición | `docs/ESTRATEGIA_CANAL.md` (acceso a VidIQ/Studio, línea base, criterios, referentes), `MINIATURAS.md`, `metricas.py` | paso 1 y paso 8 |
 | 3 Guion, narrativa y retención | promesa, gancho, giros, intención de cada escena | Puertas 0–1; pregunta de giros; «plan narrativo» (abajo) | paso 2 |
 | 4 Investigación, rigor y derechos | datos con fuente, licencias, créditos | `licencias.py`, `RECURSOS.md`, revisión cruzada | pasos 2, 3 y 5 |
 | 5 Audiovisual | casting, coherencia imagen-locución, ritmo | `coherencia.py`, `identidad.py`, hojas `cast_NN`/`sincronia_NN` | pasos 4–7 |

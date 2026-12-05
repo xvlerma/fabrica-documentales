@@ -1,0 +1,945 @@
+[
+{
+"n": 0,
+"t": 0.0,
+"d": 5.0,
+"unit": 1,
+"heard": "Las familias que se habían hipotecado al límite empezaron a hacer cuentas a final de mes.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "FIN DE MES",
+"sub": "familias, promotoras y bancos, con miedo"
+},
+"at": "Las familias"
+}
+},
+{
+"n": 1,
+"t": 5.0,
+"d": 2.5,
+"unit": 1,
+"heard": "Las promotoras, a no vender.",
+"spec": {
+"photo": "ses_i",
+"src": "commons",
+"at": "Las promotoras",
+"lt": [
+"Las promotoras",
+"El Quiñón, Seseña · foto de 2009"
+]
+}
+},
+{
+"n": 2,
+"t": 7.5,
+"d": 4.8,
+"unit": 1,
+"heard": "Y los bancos, a mirar con miedo lo que tenían en sus balances.",
+"spec": {
+"photo": "ses_ix",
+"src": "commons",
+"at": "Y los bancos"
+}
+},
+{
+"n": 3,
+"t": 12.3,
+"d": 3.74,
+"unit": 1,
+"heard": "Pero el verdadero golpe todavía no había llegado.",
+"spec": {
+"photo": "ses_vi",
+"src": "commons",
+"at": "Pero el verdadero golpe"
+}
+},
+{
+"n": 4,
+"t": 16.04,
+"d": 5.55,
+"unit": 1,
+"heard": "Vendría de Nueva York. Y tenía nombre de banco.",
+"spec": {
+"photo": "lehman_ts2007",
+"src": "commons",
+"at": "Vendría de Nueva York"
+}
+},
+{
+"n": 5,
+"t": 21.59,
+"d": 4.5,
+"unit": 2,
+"heard": "",
+"spec": {
+"card": {
+"type": "title",
+"title": "El día que cayó Lehman",
+"sub": "2008",
+"num": "III"
+},
+"tr": null
+}
+},
+{
+"n": 6,
+"t": 26.09,
+"d": 3.41,
+"unit": 4,
+"heard": "Nueva York, lunes quince de septiembre de dos mil ocho,",
+"spec": {
+"card": {
+"type": "kw",
+"word": "15 DE SEPTIEMBRE DE 2008",
+"sub": "Nueva York · 1:45 de la madrugada"
+},
+"at": "Nueva York"
+}
+},
+{
+"n": 7,
+"t": 29.51,
+"d": 3.11,
+"unit": 4,
+"heard": "ocho, una y cuarenta y cinco de la madrugada.",
+"spec": {
+"photo": "lehman_noche_multitud",
+"src": "commons",
+"at": "una y cuarenta y cinco"
+}
+},
+{
+"n": 8,
+"t": 32.61,
+"d": 4.26,
+"unit": 4,
+"heard": "Lehman Brothers, el cuarto banco de inversión de Estados Unidos, con",
+"spec": {
+"photo": "lehman_sep15",
+"src": "commons",
+"at": "Lehman Brothers",
+"lt": [
+"Lehman Brothers",
+"Nueva York · 15 de septiembre de 2008"
+]
+}
+},
+{
+"n": 9,
+"t": 36.87,
+"d": 2.56,
+"unit": 4,
+"heard": "con ciento cincuenta y ocho años de historia,",
+"spec": {
+"photo": "lehman_2006",
+"src": "commons",
+"at": "ciento cincuenta y ocho años"
+}
+},
+{
+"n": 10,
+"t": 39.43,
+"d": 4.01,
+"unit": 4,
+"heard": "presenta la mayor quiebra de la historia del país.",
+"spec": {
+"photo": "lehman_2008mar",
+"src": "commons",
+"at": "presenta la mayor quiebra"
+}
+},
+{
+"n": 11,
+"t": 43.44,
+"d": 9.54,
+"unit": 5,
+"heard": "Deudas por más de seiscientos mil millones de dólares. Más que el producto interior bruto de muchos países enteros.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 600000,
+"label": "millones de dólares en deudas · más de",
+"prefix": "$"
+},
+"at": "Deudas por más de"
+}
+},
+{
+"n": 12,
+"t": 52.99,
+"d": 5.68,
+"unit": 6,
+"heard": "Por la mañana, las cámaras de televisión de todo el mundo graban la misma escena:",
+"spec": {
+"card": {
+"type": "kw",
+"word": "POR LA MAÑANA",
+"sub": "las cámaras de todo el mundo"
+},
+"at": "Por la mañana"
+}
+},
+{
+"n": 13,
+"t": 58.67,
+"d": 4.74,
+"unit": 6,
+"heard": "empleados saliendo del edificio con sus cosas en cajas de cartón.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "EMPLEADOS · CAJAS DE CARTÓN",
+"sub": "saliendo del edificio con sus cosas"
+},
+"at": "empleados saliendo"
+}
+},
+{
+"n": 14,
+"t": 63.41,
+"d": 5.3,
+"unit": 6,
+"heard": "Veinticinco mil personas se quedaban sin trabajo de golpe.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 25000,
+"label": "personas sin trabajo de golpe"
+},
+"at": "Veinticinco mil"
+}
+},
+{
+"n": 15,
+"t": 68.71,
+"d": 2.78,
+"unit": 7,
+"heard": "¿Cómo podía caer un gigante así?",
+"spec": {
+"photo": "lehman_ts2007",
+"src": "commons",
+"at": "Cómo podía caer"
+}
+},
+{
+"n": 16,
+"t": 71.49,
+"d": 9.78,
+"unit": 7,
+"heard": "Porque llevaba años comprando, empaquetando y revendiendo lo mismo que había hundido las casas americanas: hipotecas que nunca se iban a pagar.",
+"spec": {
+"card": {
+"type": "list",
+"header": "Cómo cayó Lehman",
+"items": [
+[
+"Compraba hipotecas",
+"que nunca se iban a pagar"
+],
+[
+"Las empaquetaba y revendía",
+"el mismo veneno de las casas americanas"
+],
+[
+"Los paquetes dejaron de valer",
+"y nadie quiso rescatarlo"
+]
+]
+},
+"at": "Porque llevaba años"
+}
+},
+{
+"n": 17,
+"t": 81.27,
+"d": 6.22,
+"unit": 7,
+"heard": "Y cuando esos paquetes dejaron de valer nada, nadie quiso rescatarlo.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "SIN VALOR · SIN RESCATE",
+"sub": "nadie quiso comprarlo"
+},
+"at": "Y cuando esos paquetes"
+}
+},
+{
+"n": 18,
+"t": 87.48,
+"d": 3.96,
+"unit": 9,
+"heard": "Tres semanas después, su presidente, Richard Fuld,",
+"spec": {
+"photo": "capitolio_dic2008",
+"src": "commons",
+"at": "Tres semanas después",
+"lt": [
+"El Congreso",
+"Capitolio · foto de 2008"
+]
+}
+},
+{
+"n": 19,
+"t": 91.44,
+"d": 4.55,
+"unit": 9,
+"heard": "tuvo que explicarse ante el Congreso de los Estados Unidos.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "RICHARD FULD",
+"sub": "presidente de Lehman, ante el Congreso"
+},
+"at": "tuvo que explicarse"
+}
+},
+{
+"n": 20,
+"t": 95.99,
+"d": 6.8,
+"unit": 10,
+"heard": "Me despierto cada noche preguntándome qué podría haber hecho de otra manera. Lo que vino después",
+"spec": {
+"card": {
+"type": "quote",
+"text": "Me despierto cada noche preguntándome qué podría haber hecho de otra manera.",
+"attrib": "Richard Fuld ante el Congreso de EE. UU. · 6 de octubre de 2008 (traducción)"
+},
+"at": "Me despierto"
+}
+},
+{
+"n": 21,
+"t": 102.8,
+"d": 1.98,
+"unit": 12,
+"heard": "se llamó pánico.",
+"spec": {
+"photo": "nyse_suelo_a",
+"src": "commons",
+"at": "se llamó pánico",
+"lt": [
+"El pánico",
+"Bolsa de Nueva York · foto de archivo 1980-2006, no de 2008"
+]
+}
+},
+{
+"n": 22,
+"t": 104.78,
+"d": 4.78,
+"unit": 12,
+"heard": "Las bolsas se desploman. Los bancos dejan de fiarse unos de otros.",
+"spec": {
+"card": {
+"type": "flow",
+"a": "Banco A",
+"b": "Banco B",
+"c": "Empresas y familias",
+"ab": "presta dinero",
+"bc": "presta",
+"corte": {
+"ab": "deja de prestar",
+"b": "no puede pagar sus deudas",
+"c": "se queda sin crédito"
+},
+"anim": "rapida"
+},
+"at": "Las bolsas se desploman"
+}
+},
+{
+"n": 23,
+"t": 109.56,
+"d": 1.64,
+"unit": 12,
+"heard": "En Estados Unidos, el Gobierno",
+"spec": {
+"photo": "nyse_b",
+"src": "commons",
+"at": "En Estados Unidos"
+}
+},
+{
+"n": 24,
+"t": 111.2,
+"d": 3.02,
+"unit": 12,
+"heard": "Gobierno rescata a la mayor aseguradora del mundo.",
+"spec": {
+"photo": "aig_2007",
+"src": "commons",
+"at": "rescata a la mayor",
+"lt": [
+"AIG",
+"Sede en Nueva York · foto de diciembre de 2007"
+]
+}
+},
+{
+"n": 25,
+"t": 114.22,
+"d": 7.01,
+"unit": 12,
+"heard": "En Europa caen bancos en Islandia, en Irlanda, en Bélgica, en el Reino Unido.",
+"spec": {
+"card": {
+"type": "map",
+"title": "El contagio · otoño de 2008",
+"bbox": [
+-75,
+25,
+30,
+66
+],
+"points": [
+{
+"name": "Nueva York",
+"lon": -74.0,
+"lat": 40.7,
+"big": 1
+},
+{
+"name": "Reikiavik",
+"lon": -21.9,
+"lat": 64.1
+},
+{
+"name": "Dublín",
+"lon": -6.26,
+"lat": 53.35
+},
+{
+"name": "Londres",
+"lon": -0.13,
+"lat": 51.51
+},
+{
+"name": "Bruselas",
+"lon": 4.35,
+"lat": 50.85
+},
+{
+"name": "Madrid",
+"lon": -3.7,
+"lat": 40.42
+}
+],
+"arrows": [
+{
+"path": [
+[
+-74.0,
+40.7
+],
+[
+-30,
+50
+],
+[
+-6.26,
+53.35
+]
+]
+},
+{
+"path": [
+[
+-74.0,
+40.7
+],
+[
+-35,
+42
+],
+[
+-3.7,
+40.42
+]
+]
+}
+]
+},
+"at": "En Europa caen bancos"
+}
+},
+{
+"n": 26,
+"t": 121.23,
+"d": 2.54,
+"unit": 13,
+"heard": "La Bolsa española no se libró.",
+"spec": {
+"photo": "bolsa_madrid_2008",
+"src": "commons",
+"at": "La Bolsa española",
+"lt": [
+"La Bolsa española",
+"Bolsa de Madrid · foto de 2008"
+]
+}
+},
+{
+"n": 27,
+"t": 123.77,
+"d": 12.79,
+"unit": 13,
+"heard": "El Ibex treinta y cinco, el índice de las grandes empresas cotizadas, cerró dos mil ocho con una caída de casi el cuarenta por ciento. El peor año de su historia.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 39.4,
+"dec": 1,
+"prefix": "−",
+"suffix": " %",
+"label": "caída del Ibex 35 en 2008 · el peor año de su historia"
+},
+"at": "El Ibex treinta y cinco"
+}
+},
+{
+"n": 28,
+"t": 136.56,
+"d": 2.4,
+"unit": 14,
+"heard": "Tres de octubre de dos mil ocho.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "3 DE OCTUBRE DE 2008",
+"sub": "el Congreso de EE. UU. aprueba el rescate"
+},
+"at": "Tres de octubre"
+}
+},
+{
+"n": 29,
+"t": 138.96,
+"d": 5.28,
+"unit": 14,
+"heard": "El Congreso de Estados Unidos aprueba, al segundo intento, un plan de rescate de",
+"spec": {
+"photo": "capitolio_oct2008",
+"src": "commons",
+"at": "El Congreso de Estados Unidos"
+}
+},
+{
+"n": 30,
+"t": 144.24,
+"d": 5.7,
+"unit": 14,
+"heard": "de setecientos mil millones de dólares para comprar los activos tóxicos de los bancos.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 700000,
+"label": "millones de dólares · plan de rescate de EE. UU. (TARP)",
+"prefix": "$"
+},
+"at": "setecientos mil millones"
+}
+},
+{
+"n": 31,
+"t": 149.94,
+"d": 4.12,
+"unit": 14,
+"heard": "Unos días antes lo había rechazado y Wall Street había vivido",
+"spec": {
+"photo": "nyse_c",
+"src": "commons",
+"at": "Unos días antes",
+"lt": [
+"Wall Street",
+"Bolsa de Nueva York · foto de archivo 1980-1990"
+]
+}
+},
+{
+"n": 32,
+"t": 154.06,
+"d": 6.34,
+"unit": 14,
+"heard": "su mayor caída en puntos de la historia. En España, el Gobierno aprueba en octubre",
+"spec": {
+"card": {
+"type": "kw",
+"word": "MAYOR CAÍDA EN PUNTOS",
+"sub": "Wall Street, tras rechazar el plan"
+},
+"at": "su mayor caída"
+}
+},
+{
+"n": 33,
+"t": 160.4,
+"d": 5.34,
+"unit": 15,
+"heard": "un fondo de hasta cincuenta mil millones de euros para comprar activos a los bancos y",
+"spec": {
+"card": {
+"type": "counter",
+"to": 50000,
+"label": "millones de euros · fondo para comprar activos a los bancos",
+"suffix": " M€"
+},
+"at": "un fondo de hasta"
+}
+},
+{
+"n": 34,
+"t": 165.74,
+"d": 6.13,
+"unit": 15,
+"heard": "y avales públicos de hasta cien mil millones para que pudieran seguir financiándose.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 100000,
+"label": "millones de euros · avales públicos a la banca",
+"suffix": " M€"
+},
+"at": "avales públicos"
+}
+},
+{
+"n": 35,
+"t": 171.88,
+"d": 2.78,
+"unit": 17,
+"heard": "Y España, que juraba estar a salvo,",
+"spec": {
+"card": {
+"type": "kw",
+"word": "«A SALVO»",
+"sub": "lo que decía España"
+},
+"at": "Y España"
+}
+},
+{
+"n": 36,
+"t": 174.66,
+"d": 3.28,
+"unit": 17,
+"heard": "descubrió que el problema no era americano.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "NO ERA AMERICANO",
+"sub": "el problema"
+},
+"at": "descubrió que el problema"
+}
+},
+{
+"n": 37,
+"t": 177.94,
+"d": 1.7,
+"unit": 17,
+"heard": "Era suyo.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "ERA SUYO",
+"sub": ""
+},
+"at": "Era suyo"
+}
+},
+{
+"n": 38,
+"t": 179.64,
+"d": 5.42,
+"unit": 17,
+"heard": "Porque aquí no había hipotecas basura empaquetadas: había algo peor.",
+"spec": {
+"photo": "ses_ix",
+"src": "commons",
+"at": "Porque aquí no había",
+"gloss": [
+"Hipotecas subprime",
+"préstamos a familias con poca capacidad de pago, empaquetados y vendidos por todo el mundo"
+],
+"gloss_at": 1.2,
+"gloss_dur": 3.9200000000000044
+}
+},
+{
+"n": 39,
+"t": 185.06,
+"d": 2.44,
+"unit": 17,
+"heard": "Un país entero endeudado para comprar",
+"spec": {
+"photo": "ses_vi",
+"src": "commons",
+"at": "Un país entero endeudado"
+}
+},
+{
+"n": 40,
+"t": 187.5,
+"d": 5.4,
+"unit": 17,
+"heard": "casas que valían mucho menos de lo que se había pagado por ellas.",
+"spec": {
+"photo": "ses_i",
+"src": "commons",
+"at": "casas que valían"
+}
+},
+{
+"n": 41,
+"t": 192.89,
+"d": 5.28,
+"unit": 19,
+"heard": "En septiembre de dos mil ocho, el presidente del Gobierno llegó a presumir en Nueva York de que",
+"spec": {
+"card": {
+"type": "kw",
+"word": "SEPTIEMBRE DE 2008",
+"sub": "el presidente del Gobierno, en Nueva York"
+},
+"at": "En septiembre"
+}
+},
+{
+"n": 42,
+"t": 198.17,
+"d": 4.3,
+"unit": 19,
+"heard": "que la banca española era probablemente la más sólida del mundo.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "LA BANCA «MÁS SÓLIDA»",
+"sub": "«probablemente la más sólida del mundo»"
+},
+"at": "la banca española"
+}
+},
+{
+"n": 43,
+"t": 202.47,
+"d": 9.6,
+"unit": 19,
+"heard": "Y en parte lo parecía: los grandes bancos no habían comprado apenas aquellos paquetes tóxicos americanos. El veneno estaba en otro sitio. En",
+"spec": {
+"card": {
+"type": "split",
+"left": {
+"title": "Los grandes bancos",
+"lines": [
+"apenas compraron los paquetes tóxicos americanos"
+]
+},
+"right": {
+"title": "Cajas y promotoras",
+"lines": [
+"el ladrillo, en sus balances"
+]
+}
+},
+"at": "Y en parte lo parecía"
+}
+},
+{
+"n": 44,
+"t": 212.07,
+"d": 4.81,
+"unit": 19,
+"heard": "En los balances de las cajas. Y en los pisos sin vender.",
+"spec": {
+"photo": "ses_vi",
+"src": "commons",
+"at": "los balances de las cajas"
+}
+},
+{
+"n": 45,
+"t": 216.88,
+"d": 13.73,
+"unit": 20,
+"heard": "La deuda de las familias españolas superaba ya el ochenta por ciento de todo lo que producía el país en un año. Y el crédito a promotores y constructoras pasaba del cuarenta por ciento.",
+"spec": {
+"card": {
+"type": "split",
+"left": {
+"title": "Deuda de las familias",
+"lines": [
+"Más del 80 % del PIB"
+]
+},
+"right": {
+"title": "Crédito al ladrillo",
+"lines": [
+"Cerca del 42 % del PIB",
+"a promotoras y constructoras"
+]
+},
+"strike": false
+},
+"at": "La deuda de las familias españolas"
+}
+},
+{
+"n": 46,
+"t": 230.61,
+"d": 6.94,
+"unit": 21,
+"heard": "De hecho, el primer gran golpe había llegado aquí dos meses antes que Lehman. Julio de dos mil ocho.",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "2008",
+"events": [
+[
+"Julio",
+"Martinsa-Fadesa: concurso de acreedores"
+],
+[
+"15 de septiembre",
+"Quiebra de Lehman Brothers"
+]
+]
+},
+"at": "De hecho"
+}
+},
+{
+"n": 47,
+"t": 237.55,
+"d": 4.68,
+"unit": 21,
+"heard": "La inmobiliaria Martinsa-Fadesa, una de las mayores del país, se declara",
+"spec": {
+"photo": "fadesa_espui_2012",
+"src": "commons",
+"at": "La inmobiliaria",
+"lt": [
+"La inmobiliaria",
+"Oficina de Fadesa en Espui · foto de 2012"
+]
+}
+},
+{
+"n": 48,
+"t": 242.23,
+"d": 7.04,
+"unit": 21,
+"heard": "en concurso de acreedores. La mayor suspensión de pagos de la historia de España.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "CONCURSO DE ACREEDORES",
+"sub": "la mayor suspensión de pagos de España"
+},
+"at": "concurso de acreedores"
+}
+},
+{
+"n": 49,
+"t": 249.27,
+"d": 7.38,
+"unit": 22,
+"heard": "Mientras tanto, el Gobierno seguía evitando una palabra. Durante la primera mitad de dos mil ocho,",
+"spec": {
+"card": {
+"type": "kw",
+"word": "EVITANDO UNA PALABRA",
+"sub": "primera mitad de 2008"
+},
+"at": "Mientras tanto"
+}
+},
+{
+"n": 50,
+"t": 256.65,
+"d": 8.66,
+"unit": 22,
+"heard": "el presidente habló de desaceleración, de dificultades, de un ajuste. Hasta el verano no pronunció en público",
+"spec": {
+"card": {
+"type": "list",
+"header": "Lo que se dijo",
+"items": [
+[
+"Desaceleración",
+""
+],
+[
+"Dificultades",
+""
+],
+[
+"Un ajuste",
+""
+]
+]
+},
+"at": "el presidente habló"
+}
+},
+{
+"n": 51,
+"t": 265.31,
+"d": 3.47,
+"unit": 22,
+"heard": "la palabra crisis.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "«CRISIS»",
+"sub": "no la pronunció en público hasta el verano"
+},
+"at": "la palabra crisis"
+}
+},
+{
+"n": 52,
+"t": 268.78,
+"d": 3.02,
+"unit": 23,
+"heard": "Pero ya daba igual cómo se llamara. Porque en",
+"spec": {
+"photo": "ses_ix",
+"src": "commons",
+"at": "Pero ya daba igual"
+}
+},
+{
+"n": 53,
+"t": 271.8,
+"d": 5.18,
+"unit": 23,
+"heard": "en las obras de toda España, una tras otra, las hormigoneras se paraban.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "LAS OBRAS SE PARAN",
+"sub": "una tras otra, en toda España"
+},
+"at": "las obras de toda España"
+}
+},
+{
+"n": 54,
+"t": 276.98,
+"d": 7.58,
+"unit": 23,
+"heard": "Y lo que venía detrás de ellas era el paro.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "EL PARO",
+"sub": "lo que venía detrás de las obras"
+},
+"at": "Y lo que venía"
+}
+}
+]

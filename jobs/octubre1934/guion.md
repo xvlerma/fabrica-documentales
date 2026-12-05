@@ -102,7 +102,7 @@ El Estado Catalán ha durado menos de un día. Según la fuente, hubo entre cuar
 
 Companys es detenido. Meses después, el Tribunal de Garantías lo condenará a treinta años de cárcel. Y el Estatuto de Autonomía queda suspendido. [V: cotejar]
 
-Batet ha salvado la legalidad republicana en Barcelona con pocas bajas. Dos años y medio después, otro régimen lo fusilará por negarse a sumarse a la sublevación de julio. [V: rótulo Batet, 1937]
+Batet ha salvado la legalidad republicana en Barcelona con pocas bajas. Poco más de dos años después, el bando sublevado lo fusilará por negarse a sumarse a la sublevación de julio. [V: rótulo Batet, 1937]
 
 En Cataluña, la revolución ha terminado.
 
@@ -144,7 +144,7 @@ Decidir qué significó es otra tarea.
 
 ## 5 · Las tropas de África
 
-Mientras tanto, en Madrid, el ministro de la Guerra, Diego Hidalgo, necesita un plan. Llama a un general que estaba de permiso: Francisco Franco.
+Mientras tanto, en Madrid, el ministro de la Guerra, Diego Hidalgo, necesita un plan. Llama a un general de su confianza: Francisco Franco.
 
 Franco no manda las tropas. Es asesor del ministro. Y, según varios historiadores, recomienda algo decisivo: llevar a Asturias al Ejército de África. A la Legión. A los Regulares marroquíes.
 
@@ -210,7 +210,7 @@ En noviembre de mil novecientos treinta y cinco, el escándalo del estraperlo hu
 
 Companys sale de la cárcel. Y vuelve a aparecer en el mismo balcón.
 
-Lo que ocurrió en las urnas en aquellas elecciones es otra historia, y la tienes contada en este canal: «El pucherazo del 36».
+Lo que ocurrió en las urnas en aquellas elecciones es otra historia, y la tienes contada en este canal: «El pucherazo del treinta y seis».
 
 ## 7 · Lo que dicen los documentos
 

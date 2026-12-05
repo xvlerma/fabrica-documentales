@@ -3,6 +3,9 @@ name: regresion
 # Sin créditos, sin publicar, sin render de imagen. Salida en la rama out-regresion-<rama>.
 on:
   workflow_dispatch:
+  push:
+    branches: [candidata-ej16]
+    paths: ['tests/regresion/DISPARO']
 permissions:
   contents: write
 jobs:

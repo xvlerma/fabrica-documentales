@@ -1,4 +1,4 @@
-# Octubre de 1934 · guion v2 (narración; voz Pepe García; objetivo 18-20 min)
+# Octubre de 1934 · guion v3 (narración; voz Pepe García; objetivo 18-20 min)
 > Solo las líneas sin «#» ni «>» se locutan. Cada línea = una frase o bloque con respiración. Cifras y citas: ver verificacion.md.
 > [V] = dato que se rotula con su fuente en pantalla o que debe cotejarse antes de locutar.
 
@@ -26,7 +26,7 @@ Es una decisión legal. Y deja una situación extraña: la mayor fuerza de la C�
 
 Durante once meses, la CEDA apoya a los radicales y espera. Y cada vez que sube el tono, la izquierda escucha lo mismo: que la derecha católica no ama la República, que la utiliza.
 
-Gil-Robles había dicho en campaña que la democracia no era un fin, sino un medio para conquistar un nuevo Estado. [V: cita atribuida, fuente secundaria]
+El quince de octubre de mil novecientos treinta y tres, en el cine Monumental de Madrid, Gil-Robles abre su campaña con una frase que la izquierda no olvidará: «La democracia no es para nosotros un fin, sino un medio para ir a la conquista de un Estado nuevo.» [V: rótulo «Discurso del Monumental, 15-10-1933»]
 
 Sus partidarios le llamaban «Jefe».
 
@@ -36,17 +36,21 @@ Y el PSOE se pregunta si en España va a ocurrir lo mismo.
 
 Aquí empieza la primera discusión de los historiadores.
 
-Para unos, como Paul Preston, aquel miedo era fundado: la CEDA hablaba de reformar la Constitución y de un Estado nuevo, y no tenía ningún empeño en defender la República tal como era. [V: cotejar]
+Para unos historiadores, aquel miedo era fundado: la CEDA hablaba de reformar la Constitución y de un Estado nuevo, y no tenía ningún empeño en defender la República tal como era.
 
-Para otros, como Stanley Payne, la izquierda dio el paso decisivo: fue el partido socialista, y no la derecha, el primero que rompió la legalidad, con una insurrección armada contra un Gobierno salido de unas elecciones libres. [V: cotejar]
+Para otros, como el hispanista Stanley Payne, la izquierda dio el paso decisivo: fue el partido socialista, y no la derecha, el primero que rompió la legalidad, con una insurrección armada contra un Gobierno salido de unas elecciones libres.
 
-Y Salvador de Madariaga, republicano y crítico de Franco, escribió que el argumento de que la CEDA iba a destruir la Constitución era falso. [V: cita a cotejar]
+Porque la CEDA, en once meses, no había cerrado las Cortes ni suspendido la Constitución. Había esperado su turno.
 
 Las tres cosas pueden convivir: el temor de la izquierda era real. La amenaza era discutible. Y la respuesta, una insurrección, era un salto muy grande.
 
 ## 2 · La línea roja
 
+Tras la derrota de noviembre, el socialismo cambia de tono. Francisco Largo Caballero, al que sus seguidores empiezan a llamar el Lenin español, habla abiertamente de conquistar el poder.
+
 Desde el verano, los socialistas lo han dicho con claridad: si la CEDA entra en el Gobierno, habrá revolución.
+
+En Asturias, el treinta y uno de marzo, socialistas y anarquistas han firmado ya su alianza. [V: rótulo 31-3-1934]
 
 No es una amenaza improvisada. En las cuencas mineras hay armas escondidas, hay comités, hay planes.
 
@@ -86,11 +90,19 @@ Y es una insurrección contra un Gobierno legal.
 
 La guarnición está a las órdenes del general Domingo Batet. Es catalán. Es republicano. Y obedece al Gobierno de Madrid.
 
-Declara el estado de guerra y ataca con artillería el Palacio de la Generalitat y otros edificios oficiales. En la mañana del siete, Companys se rinde.
+Batet no tiene prisa. Pide que la orden le llegue por escrito y gana horas. Luego declara el estado de guerra y ataca con artillería el Palacio de la Generalitat y otros edificios oficiales.
+
+Los grupos armados que debían defender el Estado Catalán apenas aparecen. La mayoría de los barceloneses se queda en casa.
+
+Y Dencàs, el hombre que los había organizado, escapa por las alcantarillas de su propia consejería. [V: rótulo]
+
+En la mañana del siete, Companys se rinde por radio.
 
 El Estado Catalán ha durado menos de un día. Según la fuente, hubo entre cuarenta y seis y setenta y cuatro muertos en Cataluña. [V: dos cifras, rango con fuentes]
 
 Companys es detenido. Meses después, el Tribunal de Garantías lo condenará a treinta años de cárcel. Y el Estatuto de Autonomía queda suspendido. [V: cotejar]
+
+Batet ha salvado la legalidad republicana en Barcelona con pocas bajas. Dos años y medio después, otro régimen lo fusilará por negarse a sumarse a la sublevación de julio. [V: rótulo Batet, 1937]
 
 En Cataluña, la revolución ha terminado.
 
@@ -106,7 +118,11 @@ En la noche del cuatro al cinco de octubre, los mineros atacan los cuartelillos 
 
 No es un motín. Hay mandos, hay comités y hay un plan.
 
-El seis, los revolucionarios dominan buena parte de la capital. Los defensores resisten en algunos edificios.
+El seis, los revolucionarios dominan buena parte de la capital. Los defensores se encierran en el cuartel de Pelayo y en el de Santa Clara. La ciudad queda partida en dos.
+
+Los mineros toman la fábrica de armas de La Vega. De allí salen miles de fusiles y ametralladoras. Y el comité revolucionario llama a filas a los obreros de dieciocho a cuarenta años: lo llaman el Ejército Rojo.
+
+En Oviedo se combate calle a calle. La dinamita sustituye a la artillería que los mineros no tienen.
 
 En los pueblos mineros nace algo que ningún Gobierno había visto en la Europa occidental: un orden obrero. Comités que reparten comida, controlan el combustible, organizan el abastecimiento. Durante unos días, las cuencas no obedecen al Estado.
 
@@ -138,17 +154,31 @@ Al frente de las operaciones, Alcalá-Zamora designa a otro general: Eduardo Ló
 
 Desde Gijón avanzan las columnas hacia Oviedo, con legionarios, con artillería y con el teniente coronel Juan Yagüe al frente de una de ellas.
 
-Oviedo es bombardeada desde el ocho de octubre. Edificios históricos, como la Universidad, quedan destruidos por los cañones y por la dinamita.
+Oviedo es bombardeada desde el ocho de octubre, por tierra y por aire.
+
+En aquellos días, la ciudad pierde parte de su memoria. La Cámara Santa de la catedral, un relicario de once siglos, vuela con dinamita. La Universidad arde con su biblioteca. El Instituto y la Audiencia quedan en ruinas, entre cañonazos y explosivos.
+
+La responsabilidad de cada destrozo se discute todavía. Lo que nadie discute es el resultado: el centro de Oviedo destruido.
 
 El doce, las tropas entran en la capital.
 
-Los últimos focos resisten hasta el diecinueve. Según varios autores, los dirigentes de la cuenca negocian la rendición con una condición: que los Regulares no entren en las cuencas mineras. [V: cotejar]
+La revolución está perdida, y sus dirigentes lo saben. Algunos, como Indalecio Prieto, ya han huido a Francia.
+
+En Sama, Belarmino Tomás, dirigente del sindicato minero, reúne a los comités locales. Les plantea dos caminos: seguir luchando hasta la muerte o negociar una rendición honrosa.
+
+Eligen negociar. Tomás se entrevista con López Ochoa. Según varios autores, pide una condición: que no sean los Regulares quienes entren primero en las cuencas mineras. [V: rótulo 18-10-1934]
+
+El diecinueve, la revolución de Asturias se da por terminada. Grupos de mineros no aceptan el pacto y se echan al monte.
 
 Y ahí empieza lo peor.
 
+El periodista Manuel Chaves Nogales viaja a la región para el diario Ahora. Sus crónicas enseñan a los lectores de Madrid una Oviedo en ruinas y una provincia que tardará años en recuperarse. [V: rótulo Ahora, octubre de 1934]
+
 El comandante Lisardo Doval llega a Asturias para dirigir los interrogatorios. Hay detenidos torturados. Hay ejecuciones sin juicio. Hay denuncias que llegan a la prensa, a las Cortes y hasta al propio Gobierno.
 
-López Ochoa, según varias fuentes, fusila a legionarios y a Regulares por abusos con prisioneros. La izquierda no se lo perdonará.
+Un periodista, Luis de Sirval, investiga esas denuncias. Es detenido en Oviedo. Y mientras está bajo custodia, tres oficiales de la Legión lo matan. [V: rótulo Sirval, octubre de 1934]
+
+López Ochoa, según varias fuentes, fusila a legionarios y a Regulares por abusos con prisioneros. Aun así, para la izquierda será siempre el general de la represión.
 
 En agosto de mil novecientos treinta y seis, menos de dos años después, una multitud lo asesinará en Madrid.
 
@@ -160,7 +190,9 @@ Y hay otra cifra: cerca de treinta mil detenidos en toda España. [V: cotejar]
 
 Pasada la insurrección, llega el debate sobre qué hacer con los vencidos.
 
-Hay condenas a muerte. La CEDA presiona para que se ejecuten. Lerroux y Alcalá-Zamora conmutan la mayoría. Solo dos se cumplen. [V: cotejar]
+Hay condenas a muerte, en Barcelona y en Asturias. La CEDA presiona para que se ejecuten. Alcalá-Zamora y Lerroux indultan a la mayoría: a los militares de la Generalitat, a varios dirigentes asturianos. [V: rótulo Gaceta de Madrid, 6-11-1934]
+
+Solo dos sentencias se cumplen. Una, la de un sargento del Ejército que se pasó a los revolucionarios: Diego Vázquez, el único militar fusilado por aquellos hechos. [V: rótulo]
 
 Gil-Robles, a su vez, cobra su factura. En mayo de mil novecientos treinta y cinco, entra como ministro de la Guerra. Y Franco, jefe del Estado Mayor.
 
@@ -183,6 +215,8 @@ Lo que ocurrió en las urnas en aquellas elecciones es otra historia, y la tiene
 ## 7 · Lo que dicen los documentos
 
 Quedan cinco meses para julio.
+
+Años después, el liberal Salvador de Madariaga, republicano y exiliado bajo Franco, escribió una frase que todavía incomoda: «Con la rebelión de mil novecientos treinta y cuatro, la izquierda española perdió hasta la sombra de autoridad moral para condenar la rebelión de mil novecientos treinta y seis.» [V: rótulo Madariaga, España]
 
 Y conviene decirlo con cuidado: octubre de mil novecientos treinta y cuatro no hizo inevitable la guerra. Nada la hizo inevitable.
 

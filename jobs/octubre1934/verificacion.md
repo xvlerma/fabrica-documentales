@@ -25,3 +25,17 @@ Cámara Santa (daño exacto), cifras de Batet, texto íntegro de Companys en pre
 - ◐ Muertos en Cataluña: 46 (divulgación) vs 74 muertos y 252 heridos (Wikipedia). Usar rango.
 - ◐ Cifras oficiales discrepantes: 1.137 (282 agentes + 855 civiles) vs 100 guardias civiles + 98 militares + 86 orden público + 34 religiosos + 1.051 civiles = 1.369 (Diari de Tarragona). Wikipedia: 1.500-2.000 muertos, 15.000-30.000 detenidos.
 - Commons: URL de categoría supuesta no existe; localizar categoría real antes de descargar.
+
+## Verificación v3 (6-12-2026)
+- ✔ Gil-Robles, Monumental Cinema 15-10-1933: «La democracia no es para nosotros un fin, sino un medio para ir a la conquista de un Estado nuevo» (UNED, material docente; El Debate 17-10-1933 recoge el acto).
+- ✔ Madariaga: «Con la rebelión de 1934 la izquierda española perdió hasta la sombra de autoridad moral para condenar la rebelión de 1936» (frase célebre recogida por varias fuentes; se rotula «Madariaga, España. Ensayo de historia contemporánea»).
+- ✔ Preston retirado como nombre (no cotejado); se mantiene «para unos historiadores». Payne se mantiene.
+- ✔ Sargento Diego Vázquez, único militar ejecutado (Monasterio Escudero, Univ. de Oviedo). Indultos de Ricart y otros: Gaceta de Madrid 6-11-1934. La segunda ejecución no se nombra.
+- ✔ Cataluña: 46 muertos (8 soldados y 38 civiles; Vilches, UCM) frente a 74 muertos y 252 heridos (otras fuentes, ARA): se mantiene el rango.
+- ✔ Companys se entrega a las 6 de la mañana del 7 y anuncia la rendición por radio; Dencàs huye por las alcantarillas (Vilches; The Objective; Wikipedia).
+- ✔ Alianza Obrera de Asturias, 31-3-1934; cuarteles de Pelayo y Santa Clara (Fundación Juan Muñiz Zapico).
+- ✔ Voladura de la Cámara Santa (día 11 según la F. Muñiz Zapico; otras fuentes dan el 13): en el guion va sin fecha. Instituto y Audiencia destruidos; bombardeo desde el 8 (Gredos, USAL).
+- ✔ Rendición pactada entre López Ochoa y Belarmino Tomás; grupos que no la aceptan (Villanueva; cla.ca). Fecha 18-10 aún por confirmar en el rótulo.
+- ✔ Luis de Sirval, muerto bajo custodia a manos de tres oficiales de la Legión (El Salto; Wikipedia). Retirada la frase sobre el apartamiento de Doval (sin verificar).
+- ✔ Chaves Nogales, crónicas en Ahora, 24-10-1934 (Desperta Ferro, Octubre 1934).
+- ◐ Batet fusilado en 1937 por negarse a sumarse a la sublevación: conocimiento general, se cotejará antes de rotular.

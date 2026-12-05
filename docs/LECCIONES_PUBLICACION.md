@@ -45,3 +45,6 @@ Recetas que funcionaron y errores a evitar. Todo por el Chrome externo (claude-i
 - MP3 grande: desde la pestaña de iVoox/Spotify, `fetch` COMPLETO (sin cabecera Range: aquí el Range da «Failed to fetch» por CORS) a raw.githubusercontent de la rama `pub-<id>` → `File` → DataTransfer en el input de audio. Funciona en ambas.
 - iVoox: la pestaña del borrador no sobrevive; hay que rellenar y publicar en la misma sesión. Título/descripción por setter nativo + una pulsación real; portada por DataTransfer y «Recortar»; «Uso de la IA: Sí» SÍ existe ahora. Términos y Publicar: con autorización expresa del creador en el chat.
 - Spotify: el límite de 4000 caracteres cuenta el HTML; quitar «En este documental», «Suscríbete» y hashtags. La portada del asistente a veces no se guarda: revisarla tras publicar y cambiarla en Detalles («Finalizar»).
+
+## Pronunciación de siglas en la locución (EJ18-B, 6-12-2026)
+- ElevenLabs lee «PSOE» letra a letra; en España se dice «Pesoe». En el texto que se envía a la voz, escribir «Pesoe» (el rótulo y los subtítulos mantienen «PSOE»). Revisar todas las siglas antes de generar: PSOE→Pesoe; CEDA, UGT y CNT se dejan tal cual salvo indicación.

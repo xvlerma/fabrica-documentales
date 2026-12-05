@@ -1,6 +1,16 @@
 # Imagenes IA por lotes con Weave (Fabrica V3) — metodo vigente 4-12-2026
 Todo por el Chrome externo. Modelo por defecto para soldados, guerreros, arquitectura, protagonistas y batallas: **GPT Image 2.6** (~2 creditos, 1536x864, calidad medium). Flux Fast (0,4) solo para paisajes/objetos y SOLO si su muestra pasa (ver `fabrica/modelos_imagen.json`). Antes de escalar: validar por categoria (muestra -> evaluar -> corregir prompt o cambiar de modelo -> revalidar -> escalar). Parar la categoria si falla sistematicamente.
 
+## Reglas permanentes de calidad de imagen IA (tolerancia cero a errores históricos · 4-12-2026)
+Incidente «Hernán Cortés»: tandas de 50 con Flux Fast salieron con romanos, fusiles, gafas, pagodas y uniformes modernos (40 % rechazado o revisable en la tanda 1; ~60 % en la 2).
+1. **Calidad ANTES de generar:** validar con 5 escenas difíciles (soldados de la época, guerreros del otro bando, personaje femenino clave, protagonista, arquitectura clave). Solo se escala el tamaño de tanda si pasan.
+2. Cada prompt es autosuficiente: año aproximado, territorio, civilización, vestuario, armamento, arquitectura. Prohibido «ancient soldiers/warriors/empire/royal palace» sin civilización y periodo.
+3. Biblioteca de referencias históricas verificadas por documental (`docs/BIBLIA_VISUAL_<id>.md`; modelo en `docs/archivo/BIBLIA_VISUAL_cortes.md`) con bloques de personaje INVARIABLES.
+4. QC imagen a imagen (rigor histórico, fidelidad a la escena, identidad, continuidad, anatomía, composición). Las hojas de contacto son la primera pasada. Descargada no es aprobada.
+5. Lo RECHAZADO o REVISABLE va a `ai_free_cuarentena/` y vuelve a `pendientes_ai.txt`; no entra en recursos ni en el montaje hasta aprobarse.
+6. Modelo según dificultad: Flux Fast para paisajes/ambientes; Flux Fast con validación reforzada para soldados, batallas y arquitectura; modelo superior con referencias SOLO donde el barato falle sistemáticamente, con el coste comunicado antes.
+7. Sin duplicados: registrar claves y hashes. 8. Los gastos de pago se comunican antes y no se encadenan tandas sin revisar la anterior.
+
 ## Flujo
 1. **Preproduccion**: `docs/BIBLIA_VISUAL_<id>.md` + `jobs/<id>/kit_epoca.json` (personajes invariables, categorias con descripciones POSITIVAS de la epoca, estilo, negativos breves).
 2. **Prompts**: `python3 fabrica/motor_prompts.py jobs/<id> --claves k1,k2 --salida prompts_v2_todas.json` y reparto en tandas `jobs/<id>/tandas/tanda_NN.json` (<=48 items; el Text Iterator admite 50). Se versionan en el repo (publico: nada de URLs firmadas ni credenciales).

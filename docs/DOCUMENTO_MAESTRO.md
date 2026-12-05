@@ -1,5 +1,9 @@
 # Fábrica de documentales DocuVox · Documento maestro v20 (unificado)
 
+> **EJ16 · estado: MANUAL DE REFERENCIA, no instrucciones activas.** Lo que manda es `CLAUDE.md` y `docs/PRODUCCION.md`. Donde este manual los contradiga
+> (reparto de pantalla bloqueante, tarjeta de marca, línea editorial única, «rama main»), gana lo vigente. Se conserva por el detalle de oficio (guion, voces,
+> animación, publicación §16, referencia técnica §17).
+
 Dic 2, 2026 · DocuVox · **Documento único y final**: sustituye a todas las versiones anteriores (v6 a v19; la v20 es la numeración del creador sobre el texto que antes se llamaba v14), que quedan guardadas solo como histórico. No hay capas ni adendas: cada tema tiene una sola norma, la vigente. Solo normas de fabricación (cómo se hace un documental), no de temática. Se adjunta siempre junto a `Historial_DocuVox.md`.
 
 **Cómo se resuelven los choques.** No debería haber ninguno, pero si el Historial contradice este documento, manda este documento. Lo que el creador decida de palabra en una conversación manda sobre ambos y se anota aquí en la siguiente revisión.

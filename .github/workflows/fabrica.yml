@@ -1,5 +1,5 @@
 name: fabrica
-# RAMA DE PRUEBA prueba-ej11-mini09: solo activación manual (sin disparo por push)
+# EJ16: solo activación manual (un push a jobs/*/job.json ya no lanza renders; el orden lineal exige decisión humana o del agente)
 on:
   workflow_dispatch:
     inputs:

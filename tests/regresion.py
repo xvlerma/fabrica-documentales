@@ -1,0 +1,214 @@
+#!/usr/bin/env python3
+"""Batería de regresión única de la fábrica (EJ16). Sin red, sin créditos, sin render de imagen. Desde la raíz del repo:
+
+    python3 tests/regresion.py [--informe tests/regresion/INFORME.txt]
+
+Cada comprobación imprime PASA / FALLA con su gravedad. Sale con 1 si falla alguna BLOQUEANTE (impide usar la fábrica en un documental
+real) y con 0 si solo fallan las de aviso. Las protecciones se prueban en las DOS direcciones: lo correcto pasa y lo defectuoso se detecta."""
+import hashlib, json, os, shutil, subprocess, sys, tempfile, py_compile, glob, time
+
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(R); sys.path.insert(0, f'{R}/fabrica')
+PY = sys.executable
+FX = 'tests/regresion/fixtures'
+RES = []   # (id, gravedad, titulo, ok, detalle)
+
+
+def run(*a, **k): return subprocess.run([PY, *a], capture_output=True, text=True, **k)
+
+
+def check(cid, grav, titulo):
+    def deco(fn):
+        t0 = time.time()
+        try: ok, det = fn()
+        except SystemExit as e: ok, det = False, f'SystemExit {e}'
+        except Exception as e: ok, det = False, f'{type(e).__name__}: {e}'
+        RES.append((cid, grav, titulo, bool(ok), f'{det} ({time.time()-t0:.1f}s)')); return fn
+    return deco
+
+
+class Guarda:
+    """Guarda y restaura archivos que una comprobación puede reescribir (marcas .revision_ok y revision_global.json de un job)."""
+    def __init__(s, *rutas): s.r = rutas; s.d = {}
+    def __enter__(s):
+        for p in s.r: s.d[p] = open(p, 'rb').read() if os.path.exists(p) else None
+        return s
+    def __exit__(s, *a):
+        for p, b in s.d.items():
+            if b is None:
+                if os.path.exists(p): os.remove(p)
+            else: open(p, 'wb').write(b)
+
+
+JOB = 'jobs/ej15c'; EDL = f'{FX}/ej15c_edl.json'
+MARCAS = [f'{JOB}/out/{n}' for n in ('.revision_ok', 'revision_global.json', '.recursos_ok', '.casting_ok', '.render_hecho')]
+
+
+@check('R01', 'BLOQUEANTE', 'Todos los módulos compilan')
+def _():
+    mal = []
+    for f in glob.glob('fabrica/*.py') + glob.glob('tests/*.py'):
+        try: py_compile.compile(f, doraise=True, cfile=tempfile.mktemp(suffix='.pyc'))
+        except Exception as e: mal.append(f'{f}: {str(e)[:80]}')
+    return not mal, 'ok' if not mal else '; '.join(mal)
+
+
+@check('R02', 'BLOQUEANTE', 'Pre-vuelo de tarjetas: los jobs de referencia solo piden tarjetas que existen')
+def _():
+    o = [run('fabrica/prevuelo.py', 'tarjetas', f'jobs/{j}') for j in ('ej15b', 'ej15c')]
+    return all(p.returncode == 0 for p in o), ' | '.join(p.stdout.strip().splitlines()[-1] for p in o)
+
+
+@check('R03', 'BLOQUEANTE', 'Pre-vuelo de tarjetas: con un motor sin `kw` falla pronto indicando tarjeta y plano')
+def _():
+    T = tempfile.mkdtemp(); shutil.copytree('fabrica', f'{T}/motor_viejo', ignore=shutil.ignore_patterns('__pycache__', 'weave_batch', 'weave_hook'))
+    shutil.copy('tests/ej15/cards_sin_kw.py', f'{T}/motor_viejo/cards.py')
+    p = run(f'{T}/motor_viejo/prevuelo.py', 'tarjetas', 'jobs/ej15b'); shutil.rmtree(T, True)
+    return p.returncode == 1 and 'kw' in p.stdout and ('unidad' in p.stdout or 'toma' in p.stdout), p.stdout.strip().splitlines()[1][:150] if p.stdout.strip() else p.stderr[-150:]
+
+
+@check('R04', 'BLOQUEANTE', 'Pre-vuelo de audio: la locución de ej15c cae en los mismos puntos que la referencia')
+def _():
+    p = run('fabrica/prevuelo.py', 'audio', JOB); return p.returncode == 0, p.stdout.strip().splitlines()[-1]
+
+
+@check('R05', 'BLOQUEANTE', 'Pre-vuelo de audio: reproduce el silencio mal colocado de Fuld y da el primer punto de desfase')
+def _():
+    T = tempfile.mkdtemp(); os.makedirs(f'{T}/v1')
+    j = json.load(open('tests/ej15/job_ej15b_v1_silencio_mal_colocado.json')); j['locucion_fija'] = {'ref': 'jobs/ej15b/ref_crisis2008_job.json', 'tol': 0.15}
+    json.dump(j, open(f'{T}/v1/job.json', 'w')); p = run('fabrica/prevuelo.py', 'audio', f'{T}/v1'); shutil.rmtree(T, True)
+    return p.returncode == 1 and ('primer' in p.stdout.lower() or 'unidad' in p.stdout.lower()), p.stdout.strip().splitlines()[-2][:160] if p.stdout.strip() else p.stderr[-150:]
+
+
+@check('R06', 'BLOQUEANTE', 'Tarjetas: kw/timeline (incluido layout plano) siguen dibujando lo mismo (miniaturas de referencia)')
+def _():
+    import cards, numpy as np
+    from PIL import Image
+    G = json.load(open(f'{FX}/cards_golden.json')); peor = (0, '')
+    for k, (s, t, D) in G['casos'].items():
+        a = np.asarray(cards.KIND[s['type']](s, t, D).convert('L').resize((96, 54), Image.BILINEAR), dtype=float)
+        d = abs(a - np.array(G['miniaturas'][k], dtype=float)).mean(); peor = max(peor, (d, k))
+    return peor[0] < 3.0, f'diferencia media máxima {peor[0]:.2f}/255 en {peor[1]} (umbral 3)'
+
+
+@check('R07', 'BLOQUEANTE', 'kw sin opciones nuevas es idéntico a kw con las opciones explícitas por defecto (retrocompatibilidad)')
+def _():
+    import cards, numpy as np
+    base = {'type': 'kw', 'word': 'A SALVO', 'sub': 'lo que decía España'}; exp = dict(base, w_in=0.0, h_in=0.0)
+    return all((np.array(cards.KIND['kw'](base, t, 7).convert('RGB')) == np.array(cards.KIND['kw'](exp, t, 7).convert('RGB'))).all() for t in (0.3, 1.2, 3.0, 6.0)), '4 instantes idénticos'
+
+
+@check('R08', 'BLOQUEANTE', 'Revisión global (perfil editorial por defecto): el montaje de referencia ej15c se aprueba')
+def _():
+    with Guarda(*MARCAS):
+        p = run('fabrica/revision.py', JOB, EDL)
+    return p.returncode == 0 and 'perfil: editorial' in p.stdout, p.stdout.strip().splitlines()[-1][:150]
+
+
+@check('R09', 'BLOQUEANTE', 'Revisión global: un montaje casi todo texto y sin movimiento (el «tostón» del 1-12) NO se renderiza')
+def _():
+    E = json.load(open(EDL))
+    for s in E:
+        s['spec'] = {'card': {'type': 'quote', 'text': 'x'}}
+    T = tempfile.mkdtemp(); p_ = f'{T}/edl.json'; json.dump(E, open(p_, 'w')); shutil.copy(f'{FX}/sincronia.txt', T)
+    with Guarda(*MARCAS):
+        p = run('fabrica/revision.py', JOB, p_)
+    shutil.rmtree(T, True); return p.returncode == 1 and 'anti-tostón' in p.stdout, [l for l in p.stdout.splitlines() if 'tostón' in l][:1] or p.stdout[-120:]
+
+
+@check('R10', 'BLOQUEANTE', 'Revisión global: el perfil estricto sigue bloqueando por cuotas (el editorial solo las mide)')
+def _():
+    with Guarda(*MARCAS):
+        p = run('fabrica/revision.py', JOB, EDL, 'estricto')
+    return p.returncode == 1 and 'texto sobre fondo' in p.stdout and 'NO EVALUABLE' not in p.stdout, 'estricto bloquea por cuotas' if p.returncode == 1 else 'estricto NO bloqueó'
+
+
+@check('R11', 'BLOQUEANTE', 'Revisión global: una repetición consecutiva de material bloquea')
+def _():
+    E = json.load(open(EDL)); k = next(i for i in range(1, len(E)) if (E[i]['spec'].get('card') is None and E[i - 1]['spec'].get('card') is None))
+    E[k]['spec'] = json.loads(json.dumps(E[k - 1]['spec']))
+    T = tempfile.mkdtemp(); p_ = f'{T}/edl.json'; json.dump(E, open(p_, 'w')); shutil.copy(f'{FX}/sincronia.txt', T)
+    with Guarda(*MARCAS): p = run('fabrica/revision.py', JOB, p_)
+    shutil.rmtree(T, True); return p.returncode == 1 and 'repiten material' in p.stdout, 'repetición detectada' if 'repiten material' in p.stdout else 'no bloqueó por repetición: ' + p.stdout[-150:]
+
+
+@check('R12', 'BLOQUEANTE', 'Puertas de orden: sin recursos no hay casting; sin revisión no hay render; un segundo render exige motivo')
+def _():
+    import puertas as PU
+    T = tempfile.mkdtemp(); d = f'{T}/j'; os.makedirs(f'{d}/out'); r = []
+    def falla(fase, job=None):
+        try: PU.exige(d, job or {}, fase); return False
+        except SystemExit: return True
+    r.append(falla('casting'));
+    PU.marca(d, 'recursos_ok'); r.append(not falla('casting'))
+    r.append(falla('render'))
+    PU.marca(d, 'casting_ok'); PU.marca(d, 'revision_ok'); r.append(not falla('render'))
+    PU.marca(d, 'render_hecho'); r.append(falla('render')); r.append(not falla('render', {'permitir_rerender': 'motivo'}))
+    shutil.rmtree(T, True); return all(r), f'{sum(r)}/6 casos'
+
+
+@check('R13', 'BLOQUEANTE', 'Aprobaciones ligadas al contenido: tocar el montaje invalida la aprobación de revisión')
+def _():
+    import puertas as PU, revision as REV
+    T = tempfile.mkdtemp(); h = REV.huella_montaje(JOB, EDL)['huella']
+    E = json.load(open(EDL)); E[3]['d'] = E[3]['d'] + 0.5; p_ = f'{T}/edl2.json'; json.dump(E, open(p_, 'w'))
+    with Guarda(*MARCAS):
+        PU.marca(JOB, 'revision_ok', True, {'alcance': 'global', 'huella': h})
+        ok1 = PU.revision_vigente(JOB, EDL)[0]; ok2 = PU.revision_vigente(JOB, p_)[0]
+        PU.marca(JOB, 'revision_ok', True, {'alcance': 'parcial', 'huella': h}); ok3 = PU.revision_vigente(JOB, EDL)[0]
+    shutil.rmtree(T, True); return ok1 and not ok2 and not ok3, f'mismo montaje={ok1}, montaje cambiado={ok2}, aprobación parcial={ok3}'
+
+
+@check('R14', 'BLOQUEANTE', 'Entrega: manifiesto + SHA-256 válidos entregan; falta de manifiesto, ejecución ajena o archivo alterado se rechazan')
+def _():
+    import verifica_entrega as VE
+    T = tempfile.mkdtemp(); mp4 = f'{T}/x.mp4'
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'lavfi', '-i', 'testsrc=size=160x90:rate=10:duration=1', '-pix_fmt', 'yuv420p', mp4], check=True)
+    sin = VE.verifica(T, 'x', 'r1')
+    json.dump(dict(id='x', estado='OK', mp4='x.mp4', run='r1', bytes=os.path.getsize(mp4), sha256=VE.sha(mp4)), open(f'{T}/entrega.json', 'w'))
+    ok = VE.verifica(T, 'x', 'r1'); ajena = VE.verifica(T, 'x', 'r2')
+    open(mp4, 'ab').write(b'0'); alt = VE.verifica(T, 'x', 'r1'); shutil.rmtree(T, True)
+    return bool(sin) and not ok and bool(ajena) and bool(alt), f'sin manifiesto={bool(sin)}, válida={not ok}, ejecución ajena={bool(ajena)}, alterada={bool(alt)}'
+
+
+@check('R15', 'BLOQUEANTE', 'Licencias: el modo seguro bloquea fuentes vetadas y licencias NC; una fuente permitida con crédito pasa')
+def _():
+    import licencias as L
+    mal = [('foto', {'id': 'a', 'url': 'https://www.pexels.com/photo/1/', 'title': 't', 'credit': 'x', 'license': 'Pexels License'}),
+           ('foto', {'id': 'b', 'url': 'https://commons.wikimedia.org/wiki/File:X.jpg', 'title': 't', 'credit': 'x', 'license': 'CC BY-NC 4.0'})]
+    _, bloq, _ = L.revisa(mal, {'seguro': True})
+    bien = [('foto', {'id': 'c', 'url': 'https://commons.wikimedia.org/wiki/File:Y.jpg', 'page': 'https://commons.wikimedia.org/wiki/File:Y.jpg', 'title': 'Y', 'credit': 'Autor', 'license': 'Public domain'})]
+    _, b2, _ = L.revisa(bien, {'seguro': True})
+    return len(bloq) >= 2 and not b2, f'bloqueos en lo malo={len(bloq)}, bloqueos en lo bueno={len(b2)} {b2[:1]}'
+
+
+@check('R16', 'BLOQUEANTE', 'Recursos permanentes: la puerta de recursos rechaza URLs temporales en job.json y los jobs de referencia no tienen ninguna')
+def _():
+    import puertas as PU
+    sucio = {'units': [{'url': 'https://elevenlabsusercontent.com/x/y.mp3?X-Amz-Signature=abc'}, {'ai': 'https://s3-alpha-sig.figma.com/img/a.png?Expires=1'}]}
+    limpios = all(not PU.urls_temporales(json.load(open(f'jobs/{j}/job.json'))) for j in ('ej15b', 'ej15c'))
+    return len(PU.urls_temporales(sucio)) == 2 and limpios, 'detecta 2/2 y ej15b/ej15c limpios'
+
+
+@check('R17', 'AVISO', 'Inventario de jobs antiguos con URLs temporales (no reproducibles desde job.json)')
+def _():
+    import puertas as PU
+    sucios = [os.path.basename(os.path.dirname(f)) for f in sorted(glob.glob('jobs/*/job.json')) if PU.urls_temporales(json.load(open(f)))]
+    return not sucios, f'{len(sucios)} jobs: {", ".join(sucios)}' if sucios else 'ninguno'
+
+
+@check('R18', 'AVISO', 'Antigüedad de referencias: la caché de planos y el último máster tienen su lógica en engine.py')
+def _():
+    t = open('fabrica/engine.py').read()
+    return all(x in t for x in ('master_valido', 'cache_planos', 'escribe_entrega', 'puertas')), 'símbolos presentes (se prueban en integración con el cast de Actions)'
+
+
+if __name__ == '__main__':
+    inf = sys.argv[sys.argv.index('--informe') + 1] if '--informe' in sys.argv else None
+    L = ['REGRESIÓN DE LA FÁBRICA · ' + time.strftime('%Y-%m-%d %H:%M'), '']
+    for cid, g, t, ok, d in RES: L.append(f'{"PASA " if ok else "FALLA"} {cid} [{g}] {t}\n        {d}')
+    fb = [r for r in RES if not r[3] and r[1] == 'BLOQUEANTE']; fa = [r for r in RES if not r[3] and r[1] != 'BLOQUEANTE']
+    L += ['', f'RESUMEN: {sum(r[3] for r in RES)}/{len(RES)} pasan · fallos bloqueantes: {len(fb)} · avisos: {len(fa)}']
+    print('\n'.join(L))
+    if inf: os.makedirs(os.path.dirname(inf) or '.', exist_ok=True); open(inf, 'w').write('\n'.join(L) + '\n')
+    sys.exit(1 if fb else 0)

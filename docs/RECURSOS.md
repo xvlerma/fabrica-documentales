@@ -226,3 +226,11 @@ por código, sin modelos de vídeo, con 99 estilos en 15 estaciones de las que l
 «Data & Maps». Salida 1920×1080 a 24 fps. Encaja exactamente en las clases `datos` y `mapa`,
 no en la cascada de vídeo. Sin cuota, sin cuenta y sin reloj de recarga.
 Licencia verificada el 4-12-2026: «Films you make with the library are yours, commercial films included, and need no credit»; código MIT; docs CC BY-NC (solo se leen, no se redistribuyen). Lo de terceros que se meta en un film conserva su licencia.
+
+## Permanencia de recursos, fuentes y licencias (EJ16)
+Un episodio debe poder rehacerse dentro de un año **sin depender de ninguna URL temporal**.
+- **Dentro del repositorio** (versionado): voces `jobs/<id>/voces/vNN.mp3`, imágenes IA aprobadas `jobs/<id>/ai_free/`, clips y animaciones, fotos/archivo elegidos con su **ficha** (fuente, página, autor, licencia, fecha de descarga: `licencias.json`/`recursos.json`), música elegida y `job.json`, `align.json`, `rotulos_evidencia.json`.
+- **Fuera del repositorio, con huella**: másteres y vídeos grandes (>50 MB) se conservan en la rama `out-<id>` (partidos) con SHA-256 en `entrega.json`; las referencias de regresión, con su huella en `docs/`.
+- **Prohibido en `job.json`**: URLs firmadas o caducables (ElevenLabs/Weave/Figma/S3/CDN con `Expires`, `Signature`, `token`). `puertas.py recursos` las bloquea y dice qué descargar. Los generadores devuelven URL temporal: se descarga y se versiona **el mismo día**.
+- **Fuentes estables** (Commons, Library of Congress, NARA, Internet Archive imagen/vídeo, Mixkit, Scott Buckley…): se guarda la ficha además del archivo; el enlace es la prueba, no el recurso.
+- Estado de los jobs antiguos: 10 jobs (`espana_que_pudo_ser`, `leyenda_negra`, `prueba01/03/04`, `prueba_sync`, `pucherazo36/36v2`, `republica_ganadora_v2`, `termopilas`) conservan URLs caducadas en su `job.json`: **no son reproducibles desde cero**; sus másteres publicados y su ficha de licencias sí se conservan. No se reutilizan como plantilla sin antes pasar sus recursos al repositorio.

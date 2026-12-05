@@ -69,19 +69,24 @@ equivocada, o si no enseña lo que dice la frase. Nunca relleno genérico, y nun
 lugar sobre algo que no es ese lugar.
 
 ### Puerta 4 · Reparto de pantalla
-`python3 fabrica/revision.py jobs/<id> out/edl.json`. Si sale con código 1, **no se renderiza**.
+`python3 fabrica/revision.py jobs/<id> out/edl.json`. Si sale con código 1, **no se renderiza**. Perfil por defecto: `editorial` (EJ16).
 
-| | Límite | Por qué |
+| Cuota (referencia) | Valor | Tratamiento en `editorial` |
 |---|---|---|
-| Texto sobre fondo | ≤ 30 % | Más que eso parece barato |
-| Tarjetas de cita | ≤ 10 % | Condimento, no plato |
-| Archivo real | ≥ 12 % | Sin metraje real no hay autoridad documental |
-| Material en movimiento | ≥ 25 % | Todo quieto cansa |
-| Grafismo de datos | ≥ 5 % | Las cifras habladas se pierden |
-| Rótulos de marca | ≤ 1 cada 7 min | Uno por minuto es publicidad de uno mismo |
+| Texto sobre fondo | ≤ 30 % | indicador; **suelo duro 60 %** |
+| Tarjetas de cita | ≤ 10 % | indicador |
+| Archivo real | ≥ 55 % (perfil archivo) | indicador |
+| Material en movimiento | ≥ 50 % | indicador; **suelo duro 10 %** |
+| Metraje real | ≥ 15 % | indicador |
+| Grafismo de datos | ≥ 5 % | indicador |
+| Rótulos de marca | ≤ 1 cada 7 min | indicador |
+
+Siempre bloquean, en cualquier perfil: repeticiones consecutivas, huecos o solapes, planos <0,6 s o >14 s, archivos inexistentes, recursos usados >3 veces, más de una
+tarjeta de título/marca, rótulos sin evidencia y tarjetas ilegibles. Con `"perfil": "estricto"` (o los antiguos `archivo`/`contrafactual`/`mixto`) las cuotas también bloquean.
+Las cuotas de referencia vienen de pilotos con un solo episodio de cada tipo: son orientativas hasta tener más datos (medir y registrar en el historial).
 
 ### Puerta 5 · Marca y legibilidad
-- Cartel de marca al principio y al final. Nada más.
+- Solo la intro estándar del canal; **cero tarjetas de título/marca dentro del episodio** (decisión 2-12-2026; `revision.py` bloquea más de una).
 - Ningún texto se sale del encuadre: se mide el ancho antes de dibujarlo, y si no cabe se parte
   o se reduce. El título cortado por el borde es el defecto más visible y más barato de evitar.
 - Los rótulos de nombre solo aparecen si ese nombre suena en ±2 s. Si no, se retiran solos.
@@ -127,26 +132,41 @@ precisamente la mitad que justifica el episodio.
 Se avanza todo lo que las puertas permitan y se dice con números qué falta y por qué. Lo que no
 se hace es pasar una puerta a ojo. Un episodio publicado a medias se queda publicado.
 
-## Credenciales y SEO (norma fija del usuario, 2-12-2026)
-- Todas las credenciales/sesiones están en el Chrome externo. Nunca pidas secretos: entra por Chrome.
-- Todo lo publicable va optimizado para máxima viralidad, retención y conversión en seguidores (ver CLAUDE.md).
+## Flujo principal y qué lo hace cumplir
+| Paso | Qué se hace | Quién lo hace cumplir |
+|---|---|---|
+| 1 Estrategia y título | Puerta 0 (premisa), validación con vidIQ | revisión de roles |
+| 2 Guion | Puerta 1; hechos con fuente; criterio editorial | revisión cruzada (guion y retención) |
+| 3 Recursos | todo en disco y en el repo, con ficha; sin URLs temporales | `puertas.py recursos` → `.recursos_ok` |
+| 4 Casting | `stage: cast`; abrir TODAS las `cast_NN.jpg`; `coherencia.py`, `identidad.py` | `engine.py` → `.casting_ok`; pre-vuelo de tarjetas |
+| 5 Revisión | `revision.py` global; aprobación ligada a la huella; `licencias.py`; pre-vuelo de audio si hay locución fija | `.revision_ok` (invalida si cambia el montaje) |
+| 6 Render | UNO; `permitir_rerender` + motivo para otro | `engine.py`; entrega con manifiesto y SHA-256; último máster válido apartado |
+| 7 Revisión | todas las `sincronia_NN.jpg`; revisión cruzada (máx. 2 rondas) | `revision_cruzada.py` |
+| 8 Publicar | checklist de `CLAUDE.md`; Shorts recortados; historial y medición | `docs/LECCIONES_PUBLICACION.md`, `shorts.py` |
 
-### Regla añadida 2-12-2026: cero repeticiones consecutivas
-Puerta de revisión previa al render: `fabrica/revision.py` debe fallar (código 1) si dos planos contiguos usan el mismo archivo/clip/imagen, incluidas las continuaciones de un plano dividido. Excepción solo si el creador la pide. Lista de otras observaciones del creador: pendiente (las dará el 3-12-2026); anótalas aquí.
+Estado en cualquier momento: `python3 fabrica/puertas.py estado jobs/<id>`. Regresión de la fábrica: `python3 tests/regresion.py` (o el workflow `regresion`, que además
+hace un casting real de `ej15c` y lo compara con la referencia).
 
-**Puerta automática anti-repetición (implementada 2-12-2026).** `fabrica/revision.py` (`repeticiones()`) falla si el mismo clip, imagen IA, foto, tarjeta o animación reaparece en los 3 planos siguientes. `fabrica/engine.py` la ejecuta tras construir el guion visual: escribe `out/repeticiones.txt` y, fuera del casting, ABORTA el render. Solo se salta con `"permitir_repeticion": true` en el job, y solo si lo pide el creador. `partir_largos: "misma"` ya no es válida salvo que el otro movimiento de cámara cuente como plano distinto: usa otro material.
+## Voces (ElevenLabs): procedimiento validado
+1. Generar con el conector y guardar cada `generation_id` en `jobs/<id>/voz_plan.json` (lo generado no se regenera: créditos). 2. URLs frescas con `creative_get_generations` a `jobs/<id>/voz_urls.json` (fuera de git; caducan ~2 h).
+3. `build.py` escribe en `job.json` la ruta `jobs/<id>/voces/vNN.mp3` si la voz ya está en el repo o el marcador `voz:NN`. 4. Workflow `voces` (`fabrica/voces.py`): descarga, valida (cabecera MP3, tamaño, ffprobe), versiona los MP3 y cambia marcadores por rutas.
+`fabrica.yml` se niega a arrancar con marcadores `voz:`. Nunca URLs firmadas en el repo.
 
-### Línea editorial (2-12-2026)
-Puerta de guion y de revisión cruzada (rol «guion y retención»): comprobar que el tono sigue la línea del creador (conservador/centro-derecha, perceptible, sin fanatismo) y que NO hay datos sin fuente ni atribuciones inventadas. Un dato dudoso bloquea, tenga el sesgo que tenga. Ver `CLAUDE.md`.
+## Capacidades y madurez (EJ16)
+- **Probadas (regresión R01–R16 + cast real de ej15c):** anclas, revisión global con huella, protección del último máster, verificación de entrega, pre-vuelo de tarjetas y de audio, perfil editorial con suelo, puertas de orden, bloqueo de URLs temporales, licencias en modo seguro, `kw` con encabezado y `timeline` con `layout: plano`.
+- **Con un solo uso real (tratar como experimentales):** cuotas de pantalla del perfil editorial, suelos 60 % / 10 %, tarjeta `flow`, `locucion_fija` (solo Lehman), caché de planos entre renders distintos, pregunta de giros (criterio, no código).
+- **Sin probar de extremo a extremo con la versión candidata:** publicación (no se ejecutó en EJ16), Shorts, revisión cruzada, generación de voces e imágenes (no se gastó crédito).
 
-### Puertas de orden (código, 2-12-2026)
-`fabrica/puertas.py` + hooks en `engine.py` y `revision.py`: recursos completos -> casting -> `revision.py` OK -> UN render. Ver `CLAUDE.md`. Estado en cualquier momento: `python3 fabrica/puertas.py estado jobs/<id>`.
+## Qué decide la fábrica sola
+Estructura narrativa y ritmo; elección de recursos entre fuentes permitidas (router/resolutor, archivo antes que IA); tipo de tarjeta y grafismo; música (Mixkit por defecto); casting y sustitución de planos que no cuadran;
+reintentos y correcciones técnicas; perfil de pantalla; orden de tandas. **Se detiene y pregunta solo** ante: gasto de pago nuevo (clips de vídeo IA), una decisión irreversible no autorizada, un dato histórico dudoso sin fuente
+(un dato dudoso bloquea), una licencia no clara, o una orden expresa de no publicar.
 
-### Checklist de publicación y revisión total (2-12-2026)
-Ver `CLAUDE.md`: checklist de publicación (YouTube, YouTube Podcast, Shorts con «Vídeo relacionado» y comentario fijado, TikTok, iVoox, Spotify desde Spotify for Creators) y revisión total previa al render en `revision.py`.
+## Credenciales y SEO
+Todas las credenciales y sesiones están en el Chrome externo: no se piden secretos. Lo publicable se optimiza para retención y suscripciones (ver `CLAUDE.md`).
 
-### Puerta 9 · Shorts (3-12-2026)
-Tras el render y la revisión de sincronía: `python3 fabrica/shorts.py jobs/<id> --dir out` desde `jobs/<id>/shorts.json` (5 Shorts recortados del documental ya renderizado; 0 renders, 0 voces nuevas). Reglas en `docs/SHORTS.md`. Cada Short sale en `_yt` (YouTube) y `_tt` (TikTok, sin «YouTube»), AMBOS con logo DocuVox arriba. Para TikTok se genera además `_tt_720.mp4` (≤3,8 MB) que se sube con `file_upload`. Criterio: mini-historia autónoma, gancho en el primer fotograma, subtítulos en zona segura, cierre con pregunta y CTA. Revisa `out/shorts/fichas.md` y mira cada Short antes de publicar.
+### Línea editorial
+Rige el criterio de `CLAUDE.md`. Puerta de guion y de revisión cruzada: el tono sigue la línea vigente para el tipo de tema y NO hay datos sin fuente ni atribuciones inventadas. Un dato dudoso bloquea.
 
-### Lecciones de publicación de leyenda_negra (3-12-2026): `docs/LECCIONES_PUBLICACION.md`
-Léelo antes de publicar: recetas probadas (TikTok, iVoox, Spotify, YouTube) y errores a no repetir.
+### Shorts (puerta 9) · `python3 fabrica/shorts.py jobs/<id> --dir out` desde `jobs/<id>/shorts.json`; reglas en `docs/SHORTS.md`. «Vídeo relacionado» en Studio es obligatorio.
+### Lecciones de publicación: `docs/LECCIONES_PUBLICACION.md`. Aprendizajes de los pilotos: `docs/APRENDIZAJES_PILOTOS.md`.

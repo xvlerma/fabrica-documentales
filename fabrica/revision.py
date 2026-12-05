@@ -32,7 +32,12 @@ PERFILES = {
 # sobreusados, tarjetas de marca de más y toda la comprobación de rótulos y legibilidad. Se activa con "perfil": "editorial" o con
 # un "formato" explícito en job.json; sin ninguno de los dos todo funciona como antes (perfil archivo).
 PERFILES['editorial'] = dict(PERFILES['archivo'], indicadores=True)
-LIMITES = PERFILES['archivo']
+# EJ16: «editorial» es el perfil POR DEFECTO. «estricto» (alias de archivo/contrafactual/mixto) queda para quien quiera cuotas bloqueantes.
+# Suelo anti-tostón del perfil editorial: aunque las cuotas sean indicadores, un montaje casi todo texto o casi inmóvil bloquea
+# (el fracaso del 1-12-2026 fue 51,6 % de texto y 0 % de movimiento). Son suelos de catástrofe, no objetivos de calidad.
+PERFILES['estricto'] = PERFILES['archivo']
+SUELO_TEXTO_MAX = 0.60; SUELO_MOVIMIENTO_MIN = 0.10
+LIMITES = PERFILES['editorial']
 
 # Un plano fijo con parallax 2.5D SÍ es movimiento, pero no equivale a metraje real:
 # cuenta a mitad de precio. Así un episodio todo-parallax no pasa la puerta por
@@ -337,14 +342,14 @@ def perfil_de(job_dir):
     if os.path.exists(p):
         try:
             j = json.load(open(p))
-            return j.get('perfil') or ('editorial' if j.get('formato') else 'archivo')
+            return j.get('perfil') or 'editorial'
         except Exception: pass
-    return 'archivo'
+    return 'editorial'
 
 
 def revisa(job_dir, edl, perfil=None, desde=None, hasta=None, theme=None):
     global LIMITES
-    LIMITES = PERFILES.get(perfil or perfil_de(job_dir), PERFILES['archivo'])
+    LIMITES = PERFILES.get(perfil or perfil_de(job_dir), PERFILES['editorial'])
     acc, tot = analiza(edl)
     mins = tot / 60
     r = {
@@ -369,6 +374,10 @@ def revisa(job_dir, edl, perfil=None, desde=None, hasta=None, theme=None):
     parcial = desde is not None or hasta is not None
     REVISION_DETALLE.clear(); REVISION_DETALLE['indicadores'] = indic
     if not parcial:
+        if ind_mode and r['tarjetas'] > SUELO_TEXTO_MAX:
+            fallos.append(f"suelo anti-tostón: texto sobre fondo {r['tarjetas']*100:.0f} % (por encima de {SUELO_TEXTO_MAX*100:.0f} % no se renderiza en ningún perfil)")
+        if ind_mode and r['movimiento'] < SUELO_MOVIMIENTO_MIN:
+            fallos.append(f"suelo anti-tostón: material en movimiento {r['movimiento']*100:.0f} % (por debajo de {SUELO_MOVIMIENTO_MIN*100:.0f} % no se renderiza en ningún perfil)")
         if r['tarjetas'] > LIMITES['tarjetas_max']:
             cuota.append(f"texto sobre fondo {r['tarjetas']*100:.0f} % (máximo {LIMITES['tarjetas_max']*100:.0f} %): el montaje parece barato")
         if r['citas'] > LIMITES['citas_max']:

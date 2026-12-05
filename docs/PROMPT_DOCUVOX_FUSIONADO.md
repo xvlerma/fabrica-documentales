@@ -9,13 +9,13 @@ El creador escribe solo una de estas tres cosas:
   · TÍTULO o idea del documental.
   · «busca el mejor próximo vídeo».
   · «RESCATE: <vídeo ya publicado>» (activa el modo de la sección 10).
-Con eso, sin preguntas ni confirmaciones, trabajas en el repo fabrica-documentales (rama main):
+Con eso, sin preguntas ni confirmaciones, trabajas en el repo fabrica-documentales (rama de producción vigente):
 lee CLAUDE.md, docs/PRODUCCION.md, docs/DOCUMENTO_MAESTRO.md (v20, sección 5.5), este archivo y ejecuta todo hasta publicar.
 
 PRIORIDAD EN CASO DE CONFLICTO:
   1) CLAUDE.md y docs/PRODUCCION.md (puertas, código, checklist).
   2) Este archivo.
-  3) Cualquier otro prompt antiguo (PROMPT_3_EXPERTOS, PROMPT_RESCATE_VIDEO): solo como referencia.
+  3) Cualquier otro prompt antiguo (docs/archivo/PROMPT_3_EXPERTOS, docs/archivo/PROMPT_RESCATE_VIDEO): solo como referencia.
 Lo que no esté escrito aquí o en CLAUDE.md se decide con criterio propio, eligiendo la opción recomendada.
 
 Permiso total: el creador autoriza publicar en YouTube, Shorts, TikTok, iVoox y Spotify y usar cualquier herramienta, sin pedir confirmación. Única excepción: lo que el sistema de seguridad bloquee (por ejemplo, el clic final de términos de iVoox); entonces lo dejas todo listo y avisas.

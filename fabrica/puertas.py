@@ -18,8 +18,30 @@ def _j(p):
     return json.load(open(p)) if os.path.exists(p) else {}
 
 
+_TEMPORAL = None
+
+
+def urls_temporales(job):
+    """Lista [(ruta_en_el_job, url_recortada)] de URLs firmadas o caducables dentro de job.json. EJ16 (recursos permanentes): un job solo
+    puede apuntar a archivos del repositorio o a fuentes estables con ficha; una URL firmada (ElevenLabs, Figma/Weave, S3, CDN con
+    Expires/Signature/token) caduca y deja el episodio irreproducible. Las voces van como jobs/<id>/voces/vNN.mp3 (fabrica/voces.py)."""
+    import re
+    global _TEMPORAL
+    if _TEMPORAL is None:
+        _TEMPORAL = re.compile(r'(X-Amz-|[?&](Signature|Expires|token|sig|se|sv|sp)=|elevenlabsusercontent|s3-alpha-sig\.figma|Key-Pair-Id)', re.I)
+    res = []
+    def rec(o, p):
+        if isinstance(o, dict): [rec(v, f'{p}/{k}') for k, v in o.items()]
+        elif isinstance(o, list): [rec(v, f'{p}/{i}') for i, v in enumerate(o)]
+        elif isinstance(o, str) and re.match(r'https?://', o) and _TEMPORAL.search(o): res.append((p, o[:100]))
+    rec(job, '')
+    return res
+
+
 def faltan_recursos(job_dir):
     f = []
+    for ruta, u in urls_temporales(_j(f'{job_dir}/job.json'))[:20]:
+        f.append(f'URL temporal en job.json ({ruta}): {u}… → descarga el recurso al repositorio y guarda su ficha (fuente, licencia)')
     for i in _j(f'{job_dir}/aprompts.json'):
         rutas = [f'{job_dir}/ai_free/{i}.jpg', f'{job_dir}/ai_free/{i}.png', _j(f'{job_dir}/recursos.json').get('ai', {}).get(i, '')]
         if not any(r and os.path.exists(r) for r in rutas): f.append(f'imagen IA {i}')

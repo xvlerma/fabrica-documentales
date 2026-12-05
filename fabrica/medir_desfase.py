@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Mide el desfase de locución entre dos vídeos (A referencia, B candidato) por correlación de la envolvente (10 ms) en ventanas.
     python3 fabrica/medir_desfase.py A.mp4 B.mp4 [t1 t2 ...]   → «t  correlación  A−B (s)»   (+ = la locución de A llega más tarde)
-Mide la locución, no la imagen. Receta del ajuste final de B de Ej15: docs/RECETA_AJUSTE_B_EJ15.md"""
+Mide la locución, no la imagen. Receta del ajuste final de B de Ej15: docs/archivo/pilotos_ej15/RECETA_AJUSTE_B_EJ15.md"""
 import subprocess, sys, wave, tempfile, os, numpy as np
 def env(p):
     w = tempfile.mktemp(suffix='.wav'); subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', p, '-ac', '1', '-ar', '8000', w], check=True)

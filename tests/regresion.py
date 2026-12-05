@@ -105,7 +105,7 @@ def _():
     return p.returncode == 0 and 'perfil: editorial' in p.stdout, p.stdout.strip().splitlines()[-1][:150]
 
 
-@check('R09', 'BLOQUEANTE', 'Revisión global: un montaje casi todo texto y sin movimiento (el «tostón» del 1-12) NO se renderiza')
+@check('R09', 'BLOQUEANTE', 'Revisión global: un montaje casi todo texto y sin movimiento (el «tostón» del 1-12) NO se renderiza (bloquea el suelo de movimiento)')
 def _():
     E = json.load(open(EDL))
     for s in E:

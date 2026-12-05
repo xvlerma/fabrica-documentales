@@ -33,10 +33,12 @@ PERFILES = {
 # un "formato" explícito en job.json; sin ninguno de los dos todo funciona como antes (perfil archivo).
 PERFILES['editorial'] = dict(PERFILES['archivo'], indicadores=True)
 # EJ16: «editorial» es el perfil POR DEFECTO. «estricto» (alias de archivo/contrafactual/mixto) queda para quien quiera cuotas bloqueantes.
-# Suelo anti-tostón del perfil editorial: aunque las cuotas sean indicadores, un montaje casi todo texto o casi inmóvil bloquea
-# (el fracaso del 1-12-2026 fue 51,6 % de texto y 0 % de movimiento). Son suelos de catástrofe, no objetivos de calidad.
+# Suelo anti-tostón del perfil editorial (EJ17 revisó la evidencia): el único fracaso conocido (1-12-2026) fue 51,6 % de texto y 0 % de movimiento.
+# El texto NO tiene suelo bloqueante (ese episodio no lo habría rebasado, y un montaje de texto casi siempre tiene movimiento ~0, que sí bloquea):
+# el 60 % queda como indicador de severidad alta. BLOQUEA solo el movimiento <10 %, con excepción motivada por género en job.json:
+#   "suelo_movimiento": {"min": 0.03, "motivo": "documental de fotografía fija deliberada"}   (sin motivo no vale; queda registrado)
 PERFILES['estricto'] = PERFILES['archivo']
-SUELO_TEXTO_MAX = 0.60; SUELO_MOVIMIENTO_MIN = 0.10
+SUELO_TEXTO_ALTO = 0.60; SUELO_MOVIMIENTO_MIN = 0.10
 LIMITES = PERFILES['editorial']
 
 # Un plano fijo con parallax 2.5D SÍ es movimiento, pero no equivale a metraje real:
@@ -374,10 +376,17 @@ def revisa(job_dir, edl, perfil=None, desde=None, hasta=None, theme=None):
     parcial = desde is not None or hasta is not None
     REVISION_DETALLE.clear(); REVISION_DETALLE['indicadores'] = indic
     if not parcial:
-        if ind_mode and r['tarjetas'] > SUELO_TEXTO_MAX:
-            fallos.append(f"suelo anti-tostón: texto sobre fondo {r['tarjetas']*100:.0f} % (por encima de {SUELO_TEXTO_MAX*100:.0f} % no se renderiza en ningún perfil)")
-        if ind_mode and r['movimiento'] < SUELO_MOVIMIENTO_MIN:
-            fallos.append(f"suelo anti-tostón: material en movimiento {r['movimiento']*100:.0f} % (por debajo de {SUELO_MOVIMIENTO_MIN*100:.0f} % no se renderiza en ningún perfil)")
+        if ind_mode and r['tarjetas'] > SUELO_TEXTO_ALTO:
+            indic.append(f"SEVERIDAD ALTA: texto sobre fondo {r['tarjetas']*100:.0f} % (por encima de {SUELO_TEXTO_ALTO*100:.0f} %); no bloquea, pero justifica el género en el historial")
+        if ind_mode:
+            minimo, motivo = SUELO_MOVIMIENTO_MIN, None
+            try:
+                sm = json.load(open(os.path.join(job_dir, 'job.json'))).get('suelo_movimiento') if os.path.exists(os.path.join(job_dir, 'job.json')) else None
+                if isinstance(sm, dict) and str(sm.get('motivo', '')).strip() and isinstance(sm.get('min'), (int, float)): minimo, motivo = float(sm['min']), sm['motivo']
+            except Exception: pass
+            if motivo: indic.append(f"suelo de movimiento ajustado a {minimo*100:.0f} % por motivo declarado: {motivo}")
+            if r['movimiento'] < minimo:
+                fallos.append(f"suelo anti-tostón: material en movimiento {r['movimiento']*100:.0f} % (por debajo de {minimo*100:.0f} % no se renderiza; si el género lo justifica, declara \"suelo_movimiento\" con motivo en job.json)")
         if r['tarjetas'] > LIMITES['tarjetas_max']:
             cuota.append(f"texto sobre fondo {r['tarjetas']*100:.0f} % (máximo {LIMITES['tarjetas_max']*100:.0f} %): el montaje parece barato")
         if r['citas'] > LIMITES['citas_max']:

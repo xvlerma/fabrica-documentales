@@ -47,7 +47,9 @@ jobs:
       - name: caché de material
         uses: actions/cache@v4
         with:
-          path: /tmp/fabrica_cache
+          path: |
+            /tmp/fabrica_cache
+            /tmp/fabrica_work/shots
           key: fabrica-cache-${{ github.run_id }}-p${{ matrix.part }}
           restore-keys: fabrica-cache-
       - name: dependencias
@@ -85,7 +87,9 @@ jobs:
       - name: caché de material
         uses: actions/cache@v4
         with:
-          path: /tmp/fabrica_cache
+          path: |
+            /tmp/fabrica_cache
+            /tmp/fabrica_work/shots
           key: fabrica-cache-${{ github.run_id }}
           restore-keys: fabrica-cache-
       - name: planos de las partes

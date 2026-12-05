@@ -141,6 +141,62 @@
    "evidencia": "CLAUDE.md",
    "actualizado": "2026-12-05",
    "nota": "Vía Chrome externo (app.vidiq.com, suscripción Boost de Joaquín); el conector MCP está excluido (otra cuenta, 0 créditos). Ver docs/ESTRATEGIA_CANAL.md"
+  },
+  {
+   "id": "voz_pepe_garcia",
+   "categoria": "voz",
+   "nombre": "ElevenLabs · Pepe García (es-peninsular, grave y cálida)",
+   "estado": "candidata",
+   "coste": "créditos ElevenLabs ya contratados",
+   "calidad": null,
+   "licencia": "voz de biblioteca ElevenLabs; revisar términos comerciales",
+   "disponibilidad": null,
+   "fiabilidad": null,
+   "automatizable": null,
+   "evidencia": "EJ18-A.10: candidata de narrador; falta escucha de Joaquín",
+   "actualizado": "2026-12-05"
+  },
+  {
+   "id": "voz_guerrero_deep_warm",
+   "categoria": "voz",
+   "nombre": "ElevenLabs · Guerrero Deep Warm (es-peninsular)",
+   "estado": "candidata",
+   "coste": "créditos ElevenLabs ya contratados",
+   "calidad": null,
+   "licencia": "voz de biblioteca; revisar términos",
+   "disponibilidad": null,
+   "fiabilidad": null,
+   "automatizable": null,
+   "evidencia": "EJ18-A.10: alternativa; falta escucha",
+   "actualizado": "2026-12-05"
+  },
+  {
+   "id": "archivo_brm_keystone_1934",
+   "categoria": "archivo",
+   "nombre": "Biblioteca Regional de Madrid · fotos Keystone Asturias 1934",
+   "estado": "candidata",
+   "coste": "gratis",
+   "calidad": null,
+   "licencia": "SIN VERIFICAR (Keystone, 1934)",
+   "disponibilidad": null,
+   "fiabilidad": null,
+   "automatizable": null,
+   "evidencia": "EJ18-A.8: validar licencia por foto antes de usar",
+   "actualizado": "2026-12-05"
+  },
+  {
+   "id": "archivo_commons_asturias_1934",
+   "categoria": "archivo",
+   "nombre": "Wikimedia Commons · Category:1934 in Asturias",
+   "estado": "candidata",
+   "coste": "gratis",
+   "calidad": null,
+   "licencia": "PD/CC por ficha; CC BY-SA vale en imagen con crédito",
+   "disponibilidad": null,
+   "fiabilidad": null,
+   "automatizable": null,
+   "evidencia": "EJ18-A.8: fuente principal de fotografía; revisar ficha de cada imagen",
+   "actualizado": "2026-12-05"
   }
  ]
 }

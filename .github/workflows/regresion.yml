@@ -54,6 +54,7 @@ jobs:
           git config --global user.name fabrica; git config --global user.email fabrica@users.noreply.github.com
           R=out-regresion-$(echo "${GITHUB_REF_NAME}" | tr '/' '-'); mkdir /tmp/r && cd /tmp/r && git init -q && git checkout -q -b $R
           cp /tmp/INFORME_*.txt /tmp/run_integracion.log . 2>/dev/null || true
+          cp $GITHUB_WORKSPACE/jobs/ej15c/out/edl.json $GITHUB_WORKSPACE/jobs/ej15c/out/plan_montaje.json $GITHUB_WORKSPACE/jobs/ej15c/align.json . 2>/dev/null || true
           cat INFORME_bateria.txt INFORME_integracion.txt > INFORME_REGRESION.txt 2>/dev/null || true
           git add -A; git commit -qm "regresión $GITHUB_SHA"
           git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} $R

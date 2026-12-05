@@ -4,13 +4,18 @@ Uso: ej13_bajar.py <dir_salida> < titulos (File:..., uno por línea; opcional '|
 import sys, os, json, hashlib, html, re, time, subprocess, urllib.parse, urllib.request
 API = 'https://commons.wikimedia.org/w/api.php'
 UA = {'User-Agent': 'DocuVoxFabrica/1.0 (descarga de recursos elegidos; repo xvlerma/fabrica-documentales)'}
-def get(url): return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read()
+def get(url):
+    for i in range(8):
+        try: return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or i == 7: raise
+            time.sleep(15 * (i + 1))
 def limpia(s): return html.unescape(re.sub(r'<[^>]+>', '', s or '')).strip()
 out = sys.argv[1]; os.makedirs(out + '/media', exist_ok=True)
 fichas = []
 for n, line in enumerate([l.strip() for l in sys.stdin if l.strip()]):
     titulo, _, ancho = line.partition('|'); ancho = int(ancho or 1920)
-    time.sleep(2)
+    time.sleep(6)
     p = {'action': 'query', 'format': 'json', 'titles': titulo, 'prop': 'imageinfo', 'iiprop': 'url|size|mime|sha1|extmetadata', 'iiurlwidth': ancho}
     pg = list(json.loads(get(API + '?' + urllib.parse.urlencode(p)))['query']['pages'].values())[0]
     if 'imageinfo' not in pg: print('NO EXISTE', titulo); fichas.append({'n': n, 'titulo': titulo, 'error': 'no existe en Commons'}); continue

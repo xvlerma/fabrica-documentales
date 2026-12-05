@@ -19,3 +19,9 @@ Leyenda: ✔ localizado en fuente consultada · ◐ solo secundaria, atribuir ·
 
 ## Pendiente de comprobar
 Cámara Santa (daño exacto), cifras de Batet, texto íntegro de Companys en prensa de época, fotografías con licencia.
+
+## Actualización 5-12 (noche)
+- ✔ Batet declara estado de guerra, ataca la Generalitat; Companys se rinde la mañana del 7-X (Wikipedia 'Events of 6 October'; cotejar con prensa).
+- ◐ Muertos en Cataluña: 46 (divulgación) vs 74 muertos y 252 heridos (Wikipedia). Usar rango.
+- ◐ Cifras oficiales discrepantes: 1.137 (282 agentes + 855 civiles) vs 100 guardias civiles + 98 militares + 86 orden público + 34 religiosos + 1.051 civiles = 1.369 (Diari de Tarragona). Wikipedia: 1.500-2.000 muertos, 15.000-30.000 detenidos.
+- Commons: URL de categoría supuesta no existe; localizar categoría real antes de descargar.

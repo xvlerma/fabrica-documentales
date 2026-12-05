@@ -86,9 +86,9 @@ Y es una insurrección contra un Gobierno legal.
 
 La guarnición está a las órdenes del general Domingo Batet. Es catalán. Es republicano. Y obedece al Gobierno de Madrid.
 
-Saca la artillería a la plaza de Sant Jaume. Se oyen unos cañonazos. Y esa misma noche, el Gobierno de la Generalitat se rinde.
+Declara el estado de guerra y ataca con artillería el Palacio de la Generalitat y otros edificios oficiales. En la mañana del siete, Companys se rinde.
 
-El Estado Catalán ha durado unas diez horas. Algunas fuentes cuentan unos cuarenta y seis muertos en Cataluña. [V: cifra de divulgación; cotejar]
+El Estado Catalán ha durado menos de un día. Según la fuente, hubo entre cuarenta y seis y setenta y cuatro muertos en Cataluña. [V: dos cifras, rango con fuentes]
 
 Companys es detenido. Meses después, el Tribunal de Garantías lo condenará a treinta años de cárcel. Y el Estatuto de Autonomía queda suspendido. [V: cotejar]
 
@@ -152,7 +152,7 @@ López Ochoa, según varias fuentes, fusila a legionarios y a Regulares por abus
 
 En agosto de mil novecientos treinta y seis, menos de dos años después, una multitud lo asesinará en Madrid.
 
-El balance de muertos se discute desde entonces. Las cifras oficiales de Gobernación hablan de mil ciento treinta y siete. Hay historiadores que cuentan más de mil quinientos. Otros, menos. En los extremos, algunas obras llegan a hablar de miles. [V: rango con fuentes]
+El balance de muertos se discute desde entonces. Hasta las cifras oficiales se citan de forma distinta: unas suman mil ciento treinta y siete muertos; otras, más de mil trescientos. Hay historiadores que hablan de entre mil quinientos y dos mil. Y algunas obras llegan a cuatro mil. [V: rango con fuentes]
 
 Y hay otra cifra: cerca de treinta mil detenidos en toda España. [V: cotejar]
 
@@ -190,7 +190,7 @@ Pero sí demostró algo.
 
 Demostró que, en España, había quien estaba dispuesto a usar la fuerza contra un Gobierno salido de las urnas. Y quien estaba dispuesto a usar un ejército colonial contra los suyos.
 
-Quince días de octubre. Dos regiones. Mil quinientos muertos, según quién cuente.
+Quince días de octubre. Dos regiones. Más de mil muertos, según quién cuente.
 
 Y una pregunta sin respuesta única: ¿quién rompió primero la baraja?
 

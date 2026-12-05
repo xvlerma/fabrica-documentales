@@ -78,7 +78,7 @@ def clave_material(sp):
     c = sp.get('card') or {}
     if c:
         return ('card', json.dumps(c, sort_keys=True, ensure_ascii=False))
-    for k in ('video', 'video_ia', 'anim', 'file', 'ai', 'photo'):
+    for k in ('video', 'video_ia', 'anim', 'file', 'ai', 'photo', 'commons'):
         if sp.get(k):
             v = sp[k]
             return (k, v if isinstance(v, str) else json.dumps(v, sort_keys=True))

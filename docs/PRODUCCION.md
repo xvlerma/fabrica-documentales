@@ -147,6 +147,53 @@ se hace es pasar una puerta a ojo. Un episodio publicado a medias se queda publi
 Estado en cualquier momento: `python3 fabrica/puertas.py estado jobs/<id>`. Regresión de la fábrica: `python3 tests/regresion.py` (o el workflow `regresion`, que además
 hace un casting real de `ej15c` y lo compara con la referencia).
 
+## Equipo funcional: diez direcciones, un solo flujo (EJ17)
+Son **capacidades**, no agentes ni documentos obligatorios. Cada una se resuelve con criterios compartidos, un módulo o doc que ya existe y se consulta **bajo demanda**. El flujo principal es el de arriba; ninguna dirección añade una aprobación nueva.
+
+| Dirección | Responde de | Criterio / dónde está | Se consulta cuando |
+|---|---|---|---|
+| 1 Ejecutiva y estrategia | prioridades, coste, qué se produce | `CLAUDE.md` (autonomía, gasto), `docs/INFORME_EJ*.md`, métricas | elegir tema, gastar, decidir ante conflicto |
+| 2 Mercado y crecimiento | tema, título, miniatura, medición | vidIQ (Chrome), `MINIATURAS.md`, `metricas.py`; **fase siguiente** (§ roadmap) | paso 1 y paso 8 |
+| 3 Guion, narrativa y retención | promesa, gancho, giros, intención de cada escena | Puertas 0–1; pregunta de giros; «plan narrativo» (abajo) | paso 2 |
+| 4 Investigación, rigor y derechos | datos con fuente, licencias, créditos | `licencias.py`, `RECURSOS.md`, revisión cruzada | pasos 2, 3 y 5 |
+| 5 Audiovisual | casting, coherencia imagen-locución, ritmo | `coherencia.py`, `identidad.py`, hojas `cast_NN`/`sincronia_NN` | pasos 4–7 |
+| 6 Arte y Design System | piel, tarjetas, legibilidad | `docs/DESIGN_SYSTEM.md`, `themes.json`, `cards.py` | al abrir el job y al crear un grafismo |
+| 7 Tecnología creativa e IA | generadores, prompts, nuevas herramientas | `fabrica/catalogo.py` (protocolo de prueba aislada), `WEAVE_LOTES.md` | cuando una tarea no tiene buen recurso |
+| 8 Vocal, musical y sonora | voz, música, efectos, mezcla | sección «Audio» (abajo), `metricas.py audio` | paso 3 (música primero) y paso 7 |
+| 9 Ingeniería y rendimiento | tiempos, tokens, cachés, módulos | sección «Rendimiento» (abajo), `metricas.py`, `regresion` | cada episodio y cada cambio de código |
+| 10 Calidad, analítica, aprendizaje | controles, regresión, historial | sección «Clasificación de controles», `tests/regresion.py`, `docs/historial/` | pasos 5, 7 y cierre |
+
+**Plan narrativo (para los especialistas visuales y sonoros).** Por cada bloque del guion, una línea: *qué debe entender* el espectador, *qué debe sentir*, y *qué aporta la imagen que la voz no da* (o «sostener / silencio»). Va en el `plan.md` del job y es lo único que los demás roles necesitan para elegir imagen, prompt, animación, voz y música.
+
+## Clasificación de controles (EJ17)
+| Clase | Qué es | Controles | Cómo actúan |
+|---|---|---|---|
+| Bloqueo técnico | el montaje o el archivo estaría roto | repeticiones, huecos/solapes, plano <0,6 s o >14 s, archivos inexistentes, recurso >3 usos, tarjeta ilegible, tarjeta inexistente (pre-vuelo), desfase de locución fija, orden de puertas, aprobación vencida (huella), entrega sin manifiesto/SHA, URLs temporales | impiden renderizar o entregar |
+| Bloqueo factual | dato o identidad falsos | rótulos sin evidencia, identidad (`identidad.py`), dato dudoso sin fuente (revisión cruzada) | impiden renderizar/publicar |
+| Bloqueo de publicación | derechos | `licencias.py` (`PUBLICAR: SÍ`), créditos, declaración de IA veraz | impiden publicar |
+| Suelo anti-tostón | defecto catastrófico | movimiento <10 % (el único con precedente: 1-12-2026, 0 %) | bloquea; **excepción motivada** `"suelo_movimiento": {"min", "motivo"}` en el job, que queda registrada |
+| Indicador editorial | calidad de pantalla | texto/cita/archivo/movimiento/metraje/grafismo/marca vs referencia; texto >60 % (severidad alta) | se miden y se registran en el historial; no bloquean |
+| Preferencia de arte | gusto | piel, tipografías, ritmo de tarjetas | criterio de la dirección de arte |
+
+**Evidencia de los suelos (EJ17).** Un fracaso conocido (1-12-2026: 51,6 % de texto, 0 % de movimiento); episodios válidos medidos: `leyenda_negra` 3 % de texto / 65 % de movimiento, `ej13b` 27 % / 44 %, `ej15c` 52 % / 34 % (tramo hecho de tarjetas). El **60 % de texto no tiene precedente que lo respalde** (el episodio malo no lo rebasaba) y un montaje de texto tiene movimiento ≈0, que sí bloquea: por eso pasó de bloqueo a indicador de severidad alta. El **10 % de movimiento** se mantiene como bloqueo porque no hay ningún caso válido por debajo de 34 %, pero podría frenar un documental de fotografía fija deliberada (fotos `flat` cuentan 0): para eso existe la excepción motivada. Las cuotas siguen siendo experimentales hasta tener más episodios (se registran con `metricas.py`).
+
+## Audio: lo técnico y lo artístico
+- **Técnico (código, `metricas.py audio`):** sonoridad integrada −18…−14 LUFS (pauta del canal −16), pico real ≤ −1 dBTP, silencios >2 s, desfase de locución fija (`prevuelo.py audio`), integridad del MP3 de cada voz (`voces.py`).
+- **Artístico (requiere escucha; el agente no puede escuchar):** naturalidad e interpretación de la voz, ritmo de respiración, adecuación de la banda sonora a cada escena, mezcla de efectos y ambientes. El informe lo marca «escucha pendiente» y se pide una escucha al creador, nunca se da por válido.
+- **Criterios de dirección:** voz según género (grave y sobria para historia/política, más ligera para ciencia); eleven_v4 con puntuación que dirija el ritmo; pausas y silencios decididos por el guion (N/R/P), no por relleno; música elegida **antes** del montaje, una capa por emoción, baja bajo la voz; efectos solo si aportan información o tensión.
+
+## Rendimiento y tokens
+- **Carga bajo demanda:** el contexto fijo es `CLAUDE.md` (≤60 líneas, lo comprueba R22). Todo lo demás se abre solo en su paso: catálogo (`catalogo.py lista`), manual (`DOCUMENTO_MAESTRO.md` por sección), Design System, RECURSOS (por sección). No se pegan documentos enteros en el contexto.
+- **Determinista antes que modelo:** alineación, anclas, revisión, licencias, métricas y regresión son código; el modelo decide guion, casting y juicio editorial. Tareas independientes en paralelo (casting por lotes, voces).
+- **Evitar trabajo repetido:** la caché de planos por contenido se conserva entre ejecuciones (`/tmp/fabrica_work/shots` en la caché de Actions); lo ya generado (voces, imágenes aprobadas) no se regenera; el pre-vuelo falla antes de gastar render.
+- **Medir:** `python3 fabrica/metricas.py registra jobs/<id> --mp4 ... --creditos N --tokens N --minutos "casting=..,render=.."` añade una línea a `docs/metricas/historial.jsonl`. Créditos, tokens (estimados por el agente) y minutos por fase los anota quien los ve; todo lo demás sale del código. Cuellos de botella conocidos: whisper en CPU y el render de planos en Actions.
+
+## Investigación permanente de tecnologías
+`python3 fabrica/catalogo.py lista|ficha|registra|prueba` (50 entradas: recursos, modelos de imagen, voces, vídeo IA, música generativa, motion, herramientas). Protocolo (en la cabecera del módulo): consultar el catálogo → si no hay ajuste, buscar y registrar candidata → probarla **aislada** en rama `prueba-<id>` sin gastar sin permiso → adoptar solo con ventaja medida (calidad, coste, velocidad, fiabilidad) y licencia comercial verificada → descartar con evidencia. Prioridad: gratis y código abierto; de pago de bajo coste cuando el beneficio lo justifique y con permiso explícito para ese gasto (clips de vídeo IA).
+
+## Roadmap de crecimiento (fases siguientes; solo ganchos, nada de esto se activa en EJ17)
+Inteligencia de mercado y selección de temas (vidIQ outliers/keywords) · títulos y miniaturas con test de Studio (`MINIATURAS.md`) · analítica de YouTube (medición a 48 h y 7 días → `metricas.py`) · Shorts y redes (`shorts.py`, `publish.py`) · audio para iVoox/Spotify (MP3 propio, `LECCIONES_PUBLICACION.md`) · monetización y expansión (a definir por el creador).
+
 ## Voces (ElevenLabs): procedimiento validado
 1. Generar con el conector y guardar cada `generation_id` en `jobs/<id>/voz_plan.json` (lo generado no se regenera: créditos). 2. URLs frescas con `creative_get_generations` a `jobs/<id>/voz_urls.json` (fuera de git; caducan ~2 h).
 3. `build.py` escribe en `job.json` la ruta `jobs/<id>/voces/vNN.mp3` si la voz ya está en el repo o el marcador `voz:NN`. 4. Workflow `voces` (`fabrica/voces.py`): descarga, valida (cabecera MP3, tamaño, ffprobe), versiona los MP3 y cambia marcadores por rutas.

@@ -1,0 +1,34 @@
+# Design System de DocuVox (EJ17) · identidad fija, piel por género
+
+Un sistema, no una colección: **identidad de marca fija** + **piel por género** (`fabrica/themes.json`) + **tarjetas** (`fabrica/cards.py`, 18 tipos). Consulta bajo demanda (dirección de arte).
+
+## Identidad fija (no cambia entre episodios)
+- Canal @DocuVoxES; documentales sonoros en español; intro estándar del canal; punto de marca amarillo `(242,255,0)` solo como detalle mínimo en rótulos. **Cero tarjetas de título/marca dentro del episodio.**
+- Formato 16:9, 1920×1080, 25 fps. Miniaturas: `docs/MINIATURAS.md` (1280×720, formato del canal, siempre a color, etiqueta de una palabra). Shorts, TikTok, iVoox (portada 1400×1400) y Spotify heredan paleta y tipografía de la piel del episodio.
+
+## Piel por género (`themes.json`; en el job: `"theme": "<nombre>"` o `{"base": "<nombre>", ...cambios}`)
+| Piel | Uso | Tipografía display / cuerpo |
+|---|---|---|
+| `antiguo` (por defecto) | Egipto, Mesopotamia, Grecia, Roma, Persia | Cinzel / Cormorant |
+| `medieval` | Edad Media | IM Fell English SC |
+| `guerra_moderna` | guerras y política del siglo XX–XXI | Oswald |
+| `crimen` | crimen y sucesos | Playfair Display / Courier Prime |
+| `ciencia` | ciencia y tecnología | IBM Plex Sans Condensed |
+| `biografia` | biografías | DM Serif Display |
+| `oriente` | Asia oriental | Shippori Mincho B1 |
+Una piel nueva (economía, naturaleza, etc.) se añade como entrada de `themes.json` (colores RGB + fuentes + `grade`: cálido/frío/neutro/bn/sepia) y entra en regresión (R21) sin tocar código. Libertad creativa: `{"base": ..., "accent": [...]}` por episodio.
+
+## Componentes (`cards.py`)
+`title`, `quote`, `ficha`, `list`, `recap`, `kw` (palabra clave, con encabezado y entradas escalonadas), `doc`, `scan`, `board`, `split`, `versus`, `cast` · datos: `counter`, `seats`, `map`, `mapfly`, `timeline` (`layout: plano` para dos hechos de un vistazo), `flow`.
+Reglas de uso: un dato = un componente de datos (cifra dicha = cifra en pantalla); un plano de texto solo si la frase no tiene imagen coherente; el texto nunca se sale del encuadre (se mide antes de dibujar); rótulos solo si el nombre suena en ±2 s.
+
+## Legibilidad (criterios comprobables)
+- Contraste (WCAG) sobre el fondo de la piel: texto ≥ 4,5:1; acento ≥ 3:1 (se usa en tamaño display); secundario ≥ 4:1. Lo comprueba R21 en cada piel.
+- Revisión de legibilidad por tarjeta: `revision.py` exige un tiempo mínimo de lectura por tipo (p. ej. cronología 1,8 s, lista 2,4 s). Se valida a tamaño de móvil (≈390 px de ancho) con un fotograma reducido.
+- **Hallazgos abiertos (bajos):** `oriente` queda con acento/fondo 3,3:1 (válido para display grande, no para texto pequeño) y `guerra_moderna` con secundario 4,0:1. No se han tocado: se corrigen al usar esa piel por primera vez en un episodio.
+
+## Dirección artística de imágenes y vídeo IA
+Estilo único por episodio (ilustrado, realista o mixto, `estilo.py`); prompts autosuficientes con época, territorio y vestuario; personajes con bloque invariable (`docs/WEAVE_LOTES.md`, reglas permanentes); el estilo del clip lo hereda del fotograma aprobado. Etalonaje según `grade`.
+
+## Cómo evoluciona
+Cambios de identidad solo por decisión del creador. Mejoras de componentes: retrocompatibles (sin opciones, mismo dibujo; R06/R07), con regresión de fotogramas antes de integrarse.

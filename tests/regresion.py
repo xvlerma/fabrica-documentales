@@ -203,6 +203,85 @@ def _():
     return all(x in t for x in ('master_valido', 'cache_planos', 'escribe_entrega', 'puertas')), 'símbolos presentes (se prueban en integración con el cast de Actions)'
 
 
+@check('R19', 'BLOQUEANTE', 'Suelo de movimiento: bloquea sin motivo; con «suelo_movimiento» motivado queda registrado y no bloquea por ese concepto')
+def _():
+    E = json.load(open(EDL))
+    for s_ in E: s_['spec'] = {'card': {'type': 'quote', 'text': 'x'}}
+    T = tempfile.mkdtemp(); p_ = f'{T}/edl.json'; json.dump(E, open(p_, 'w')); shutil.copy(f'{FX}/sincronia.txt', T)
+    jp = f'{JOB}/job.json'; orig = open(jp, 'rb').read(); res = []
+    try:
+        with Guarda(*MARCAS):
+            res.append(run('fabrica/revision.py', JOB, p_).stdout)
+            j = json.loads(orig); j['suelo_movimiento'] = {'min': 0.0, 'motivo': 'documental de fotografía fija deliberada'}; json.dump(j, open(jp, 'w'))
+            res.append(run('fabrica/revision.py', JOB, p_).stdout)
+            j['suelo_movimiento'] = {'min': 0.0, 'motivo': ''}; json.dump(j, open(jp, 'w')); res.append(run('fabrica/revision.py', JOB, p_).stdout)
+    finally: open(jp, 'wb').write(orig); shutil.rmtree(T, True)
+    sin, con, vacio = res
+    ok = 'material en movimiento' in sin and 'material en movimiento' not in con.split('Lo que falla')[-1] and 'suelo de movimiento ajustado' in con and 'material en movimiento' in vacio.split('Lo que falla')[-1]
+    return ok, f'sin excepción bloquea={"material en movimiento" in sin}, con motivo registrado={"ajustado" in con}, motivo vacío no vale={"material en movimiento" in vacio.split("Lo que falla")[-1]}'
+
+
+@check('R20', 'BLOQUEANTE', 'Catálogo de tecnologías: coherente, sin duplicados, las fuentes vetadas figuran como vetadas y la prueba exige evidencia')
+def _():
+    import catalogo as C, licencias as L
+    E = C.entradas(); ids = [e['id'] for e in E]; mal = []
+    if len(ids) != len(set(ids)): mal.append('ids duplicados')
+    for e in E:
+        if any(k not in e for k in C.CAMPOS): mal.append(f"{e['id']}: faltan campos")
+        if e['estado'] not in C.ESTADOS: mal.append(f"{e['id']}: estado {e['estado']}")
+    for k in L.VETADAS_SEGURO:
+        if next(e for e in E if e['id'] == f'fuente:{k}')['estado'] != 'vetada_modo_seguro': mal.append(f'{k} no figura vetada')
+    p = run('fabrica/catalogo.py', 'prueba', 'elevenlabs_v4', '--resultado', 'adopta')
+    return not mal and p.returncode != 0 and len(E) >= 40, f'{len(E)} entradas; ' + ('; '.join(mal[:3]) or 'ok; «prueba» sin evidencia rechazada')
+
+
+@check('R21', 'BLOQUEANTE', 'Design System: cada piel tiene sus campos, sus fuentes y contraste legible (texto ≥4,5, acento ≥3, secundario ≥4)')
+def _():
+    T = json.load(open('fabrica/themes.json')); mal = []
+    def lum(c):
+        f = lambda v: v / 255 / 12.92 if v / 255 <= .03928 else ((v / 255 + .055) / 1.055) ** 2.4
+        return .2126 * f(c[0]) + .7152 * f(c[1]) + .0722 * f(c[2])
+    def cr(a, b): x, y = sorted((lum(a), lum(b)), reverse=True); return (x + .05) / (y + .05)
+    for k, v in T.items():
+        if k == '_doc': continue
+        for c in ('accent', 'text', 'dim', 'alert', 'bg0', 'bg1', 'fonts'):
+            if c not in v: mal.append(f'{k}: falta {c}')
+        if mal and mal[-1].startswith(k): continue
+        for role, f in v['fonts'].items():
+            if not f.startswith('gf:') and not os.path.exists(f'fabrica/fonts/{f}.ttf'): mal.append(f'{k}: falta la fuente {f}')
+        if cr(v['text'], v['bg1']) < 4.5: mal.append(f'{k}: texto/fondo {cr(v["text"], v["bg1"]):.1f}')
+        if cr(v['accent'], v['bg1']) < 3.0: mal.append(f'{k}: acento/fondo {cr(v["accent"], v["bg1"]):.1f}')
+        if cr(v['dim'], v['bg1']) < 4.0: mal.append(f'{k}: secundario/fondo {cr(v["dim"], v["bg1"]):.1f}')
+    return not mal, f'{len(T) - 1} pieles' + (': ' + '; '.join(mal[:4]) if mal else ' ok')
+
+
+@check('R22', 'BLOQUEANTE', 'Anti-saturación: CLAUDE.md corto, todas las rutas que cita existen, pocos workflows activos')
+def _():
+    import re
+    c = open('CLAUDE.md', encoding='utf-8').read(); mal = []
+    n = c.count('\n') + 1
+    if n > 60: mal.append(f'CLAUDE.md tiene {n} líneas (máx. 60)')
+    if len(c.encode()) > 14000: mal.append(f'CLAUDE.md pesa {len(c.encode())} bytes (máx. 14000)')
+    for f in ('CLAUDE.md', 'docs/PRODUCCION.md'):
+        for ruta in set(re.findall(r'`((?:docs|fabrica|tests|\.github)/[A-Za-z0-9_./\-]+\.(?:md|py|json|yml|jsonl))`', open(f, encoding='utf-8').read())):
+            if '<' in ruta or '*' in ruta: continue
+            if not os.path.exists(ruta): mal.append(f'{f} cita {ruta} y no existe')
+    wf = glob.glob('.github/workflows/*.yml')
+    if len(wf) > 12: mal.append(f'{len(wf)} workflows activos (máx. 12)')
+    return not mal, f'CLAUDE.md {n} líneas, {len(wf)} workflows' + (': ' + '; '.join(mal[:4]) if mal else ', rutas válidas')
+
+
+@check('R23', 'BLOQUEANTE', 'Métricas: se registra un episodio con sus datos reales y el control técnico de audio distingue lo correcto de lo incorrecto')
+def _():
+    import metricas as M
+    T = tempfile.mkdtemp(); shutil.copy(EDL, f'{T}/edl.json'); old = M.SALIDA; M.SALIDA = f'{T}/h.jsonl'
+    try: r = M.registra(JOB, T, None, 0, 1000, 'casting=3', 'prueba')
+    finally: M.SALIDA = old
+    sub = lambda vol: (subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'lavfi', '-i', 'sine=f=440:d=4', '-af', f'volume={vol}', f'{T}/t.wav'], check=True), M.audio(f'{T}/t.wav'))[1]
+    bien, mal = sub('5.5dB'), sub('-12dB'); shutil.rmtree(T, True)
+    return r['planos'] == 54 and r['costes']['tokens_estimado'] and bien['tecnico'] == 'OK' and mal['tecnico'] == 'REVISAR', f'planos={r["planos"]}, audio correcto={bien["lufs"]} LUFS {bien["tecnico"]}, bajo={mal["lufs"]} LUFS {mal["tecnico"]}'
+
+
 if __name__ == '__main__':
     inf = sys.argv[sys.argv.index('--informe') + 1] if '--informe' in sys.argv else None
     L = ['REGRESIÓN DE LA FÁBRICA · ' + time.strftime('%Y-%m-%d %H:%M'), '']

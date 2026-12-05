@@ -2,7 +2,7 @@
 5-12-2026 · Sin gasto de créditos, sin generar medios, sin publicar.
 
 ## 1. Modelo operativo actualizado
-Dirección 2 renombrada (Estrategia de canal, programación editorial y desarrollo de audiencias) en `docs/PRODUCCION.md`; nuevo `docs/ESTRATEGIA_CANAL.md` (único doc nuevo: acceso a servicios, línea base, criterios, referentes); una línea en `CLAUDE.md` (43→44 líneas); nota de VidIQ en el catálogo. Sin workflows ni agentes nuevos.
+Dirección 2 renombrada (Estrategia de canal, programación editorial y desarrollo de audiencias) en `docs/PRODUCCION.md`; nuevo `docs/ESTRATEGIA_CANAL.md` (único doc nuevo: acceso a servicios, línea base, criterios, referentes); una línea en `CLAUDE.md` (sigue en 43 líneas); nota de VidIQ en el catálogo. Sin workflows ni agentes nuevos.
 ## 2. Organigrama y referentes
 Las diez direcciones confirmadas; referentes incorporados como **índice consultable**. Ningún método ni afirmación se ha verificado todavía: no se atribuye nada a nadie hasta investigarlo (A.6+).
 ## 3. VidIQ y Studio (A.2)

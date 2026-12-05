@@ -47,4 +47,4 @@ Recetas que funcionaron y errores a evitar. Todo por el Chrome externo (claude-i
 - Spotify: el límite de 4000 caracteres cuenta el HTML; quitar «En este documental», «Suscríbete» y hashtags. La portada del asistente a veces no se guarda: revisarla tras publicar y cambiarla en Detalles («Finalizar»).
 
 ## Pronunciación de siglas en la locución (EJ18-B, 6-12-2026)
-- ElevenLabs lee «PSOE» letra a letra; en España se dice «Pesoe». En el texto que se envía a la voz, escribir «Pesoe» (el rótulo y los subtítulos mantienen «PSOE»). Revisar todas las siglas antes de generar: PSOE→Pesoe; CEDA, UGT y CNT se dejan tal cual salvo indicación.
+- ElevenLabs lee «PSOE» letra a letra; en España se dice «Pesóe». En el texto que se envía a la voz, escribir «Pesóe» (el rótulo y los subtítulos mantienen «PSOE»). Revisar todas las siglas antes de generar: PSOE→«Pesóe» (llana, tónica en la ó); CEDA, UGT y CNT se dejan tal cual salvo indicación.

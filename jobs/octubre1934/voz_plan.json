@@ -26,7 +26,7 @@
    "01": "2csa8XHftDbdNfzrN5oM",
    "02": "vdNs0EXZxJ2DpDCMbT8Z",
    "03": "vQ8iKbiFT4xNdARQoOva",
-   "04": "8Y2jb034AHGQqeSsZUoS",
+   "04": "GMxF08uTC6hOj9zHxxhj",
    "05": "MOxLrgG6psYuMT3GgZFT",
    "06": "hW5TH3pnP7Ch8HHW6jP1",
    "07": "P34DYHsuktnJgjIzCpzg",
@@ -73,17 +73,22 @@
    "22": 743,
    "23": 542,
    "24": 913,
-   "04_retoma": 622
+   "04_retoma": 622,
+   "04_retoma2": 622
   },
-  "creditos_total": 15364,
+  "creditos_total": 15986,
   "descartadas": {
    "04": {
     "generation_id": "XmyVXpk1y0Y24r8MAEhC",
     "motivo": "PSOE leído letra a letra; Joaquín pide «Pesoe»"
+   },
+   "04b": {
+    "generation_id": "8Y2jb034AHGQqeSsZUoS",
+    "motivo": "«Pesoe» sin acento; Joaquín pide «Pesóe», llana con tónica en la ó"
    }
   },
   "pronunciacion": {
-   "PSOE": "Pesoe (texto locutado distinto del rótulo)"
+   "PSOE": "Pesóe (llana, tónica en la ó) en el texto locutado; el rótulo mantiene PSOE"
   }
  }
 }

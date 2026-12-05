@@ -8,3 +8,7 @@
 | o34_v5_universidad_ruinas | 70 | RECHAZADA → rehecha | Guardias civiles con sombrero de tres picos y capa del siglo XVIII: error. Claustro correcto. Rehecha describiendo el tricornio de charol. |
 
 Lecciones: GPT Image 2.6 acierta en mineros, Legión, Regulares e interiores. Hay que describir siempre el tricornio de la Guardia Civil (charol con ala trasera levantada) o evitar a los guardias. Mejor no incluir vehículos o describirlos con precisión (carro de artillería con ruedas de radios).
+| o34_v3b_artilleria_generalitat | 90 | APROBADA | Sin camión; cañón con ruedas de radios, cascos redondos, fachada renacentista y farolas. |
+| o34_v5b_universidad_ruinas | 91 | APROBADA | Tricornio de charol correcto, correajes, carabinas; claustro y libros quemados. |
+
+**Dictamen:** validación superada tras una corrección de prompt (5/5 escenas aprobadas). Se pasa a la tanda con los refuerzos «tricornio de charol» y «sin vehículos salvo los descritos».

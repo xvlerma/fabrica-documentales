@@ -12,3 +12,9 @@ Lecciones: GPT Image 2.6 acierta en mineros, Legión, Regulares e interiores. Ha
 | o34_v5b_universidad_ruinas | 91 | APROBADA | Tricornio de charol correcto, correajes, carabinas; claustro y libros quemados. |
 
 **Dictamen:** validación superada tras una corrección de prompt (5/5 escenas aprobadas). Se pasa a la tanda con los refuerzos «tricornio de charol» y «sin vehículos salvo los descritos».
+
+# QC tanda 1 (38 imágenes, 76 créditos) · hoja de contacto + revisión ampliada
+- APROBADAS (34): a1, a2, b1, b2, b4 (casco austriaco M17, correcto para el ejército austriaco de 1934), c1, c2, c3, c4, c5, d1, d2, d3, e2, e3, e5, e6, e7, f1, f3, f4, f6, f7, f8, f9 (tricornio correcto), f10, f11, f12, g1, g2, g3, g4, h1, h2.
+- RECORTADAS (2): b3_cortes_1934 y g5_tribunal_garantias llevaban el escudo con corona real (anacronismo en 1934-35, la República usaba la corona mural). Se recortan para dejar fuera el escudo; el original queda en `ai_free_cuarentena/`.
+- RECHAZADAS (2, cuarentena): d4_amanecer_generalitat (cascos de tipo británico Brodie) y d5_microfono_radio (bandera con escudo monárquico al fondo, en un despacho de la Generalitat). Se sustituyen por v3b, a1 y tarjetas; no se regeneran para no gastar más créditos.
+Tasa de acierto directo: 34/38 (89 %); utilizables: 36/38 (95 %).

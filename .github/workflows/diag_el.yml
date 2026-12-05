@@ -2,21 +2,29 @@ name: diag-elevenlabs
 on:
   workflow_dispatch:
     inputs:
-      urls:
-        description: "URLs una por línea"
+      consultas:
+        description: "Consultas Commons, una por línea"
         required: true
+      destino:
+        description: "carpeta de salida en la rama"
+        required: true
+permissions:
+  contents: write
 jobs:
   d:
     runs-on: ubuntu-latest
     steps:
-      - name: sonda HEAD/GET de URLs
+      - uses: actions/checkout@v4
+      - name: buscar en Commons
         env:
-          URLS: ${{ inputs.urls }}
+          Q: ${{ inputs.consultas }}
+          D: ${{ inputs.destino }}
         run: |
-          i=0
-          while IFS= read -r u; do
-            [ -z "$u" ] && continue
-            i=$((i+1))
-            code=$(curl -s -o /tmp/f$i -w '%{http_code} %{content_type} %{size_download}' -L --max-time 30 "$u")
-            echo "url $i host=$(echo "$u" | cut -d/ -f3): $code"
-          done <<< "$URLS"
+          pip install pillow -q || true
+          printf '%s\n' "$Q" | python3 fabrica/ej13_buscar.py "$D"
+      - name: guardar en la rama de prueba
+        env:
+          D: ${{ inputs.destino }}
+        run: |
+          git config user.name ej13; git config user.email ej13@example.com
+          git add "$D"; git commit -qm "ej13: resultados de búsqueda $D" ; git push -q origin HEAD:${GITHUB_REF_NAME}

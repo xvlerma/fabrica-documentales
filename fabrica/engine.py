@@ -847,6 +847,7 @@ def run(job_dir):
     job = json.load(open(f'{job_dir}/job.json')); U = job['units']
     job.setdefault('dir', job_dir)  # para el informe de generadores IA en licencias_estado.txt
     out_dir = f'{job_dir}/out'; wd = '/tmp/fabrica_work'; os.makedirs(out_dir, exist_ok=True); os.makedirs(f'{wd}/shots', exist_ok=True)
+    import prevuelo; prevuelo.exige(job_dir, job, audio_tambien=job.get('stage') != 'cast')  # pre-vuelo: tarjetas y locución fija, antes de gastar render
     if not os.environ.get('FABRICA_PART') and job.get('stage') != 'cast':
         protege_entrega_previa(job_dir, job['id'], out_dir); escribe_entrega(out_dir, id=job['id'], estado='EN CURSO', mp4=None, inicio=time.strftime('%Y-%m-%dT%H:%M:%S'))
     random.seed(job.get('seed', 7)); credits = []; MUST[:] = job.get('must', [])

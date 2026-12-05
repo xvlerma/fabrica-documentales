@@ -1,0 +1,13 @@
+### PRUEBA 1a · motor SIN la tarjeta kw (el de la ejecución fallida) · tarjetas
+✗ tarjeta «kw» no existe en este motor: unidad 1, toma 0, frase «Las familias»
+✗ tarjeta «kw» no existe en este motor: unidad 4, toma 0, frase «Nueva York»
+✗ tarjeta «kw» no existe en este motor: unidad 6, toma 0, frase «Por la mañana»
+rc=1
+
+### PRUEBA 1b · mismo motor viejo, arrancando engine.py (lo que hace Actions)
+PRE-VUELO tarjetas: este motor no tiene 18 tarjeta(s) que pide el job: «kw» en unidad 1, toma 0, frase «Las familias»; «kw» en unidad 4, toma 0, frase «Nueva York»; «kw» en unidad 6, toma 0, frase «Por la mañana»; «kw» en unidad 6, toma 1, frase «empleados saliendo»; «kw» en unidad 7, toma 2, frase «Y cuando esos paquetes»; «kw» en unidad 9, toma 1, frase «tuvo que explicarse»; «kw» en unidad 14, toma 0, frase «Tres de octubre»; «kw» en unidad 14, toma 4, frase «su mayor caída»; «kw» en unidad 17, toma 0, frase «Y España»; «kw» en unidad 17, toma 1, frase «descubrió que el problema»; «kw» en unidad 17, toma 2, frase «Era suyo»; «kw» en unidad 19, toma 0, frase «En septiembre»; «kw» en unidad 19, toma 1, frase «la banca española»; «kw» en unidad 21, toma 2, frase «concurso de acreedores»; «kw» en unidad 22, toma 0, frase «Mientras tanto»; «kw» en unidad 22, toma 2, frase «la palabra crisis»; «kw» en unidad 23, toma 1, frase «las obras de toda España»; «kw» en unidad 23, toma 2, frase «Y lo que venía»
+
+### PRUEBA 1c · motor actual (con kw)
+tipos disponibles: board, cast, counter, doc, ficha, flow, kw, list, map, mapfly, quote, recap, scan, seats, split, timeline, title, versus
+TARJETAS: todas las que pide el job existen
+rc=0

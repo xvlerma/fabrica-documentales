@@ -35,17 +35,40 @@ def faltan_recursos(job_dir):
     return f
 
 
-def marca(job_dir, nombre, on=True):
+def marca(job_dir, nombre, on=True, datos=None):
+    """Crea/quita la marca. `datos` (dict) se guarda dentro: la aprobación de revisión lleva alcance y huella del montaje."""
     d = f'{job_dir}/out'; os.makedirs(d, exist_ok=True); p = f'{d}/.{nombre}'
-    if on: open(p, 'w').write('ok\n')
+    if on: open(p, 'w').write(json.dumps(datos, ensure_ascii=False, indent=1) + '\n' if datos else 'ok\n')
     elif os.path.exists(p): os.remove(p)
+
+
+def lee_marca(job_dir, nombre):
+    p = f'{job_dir}/out/.{nombre}'
+    if not os.path.exists(p): return None
+    t = open(p).read().strip()
+    try: return json.loads(t)
+    except Exception: return {'alcance': 'sin_huella', 'texto': t}
 
 
 def hay(job_dir, nombre): return os.path.exists(f'{job_dir}/out/.{nombre}')
 
 
-def exige(job_dir, job, fase):
-    """Llamada desde engine.run. Lanza SystemExit si se salta el orden."""
+def revision_vigente(job_dir, edl):
+    """(ok, motivo). La aprobación solo vale si es GLOBAL y su huella coincide con el montaje y los recursos que se van a renderizar.
+    Una marca antigua sin huella, una parcial, o un montaje/recurso/subtítulo/evidencia cambiados después, la invalidan."""
+    m = lee_marca(job_dir, 'revision_ok')
+    if m is None: return False, 'no hay aprobación de revisión'
+    if m.get('alcance') != 'global': return False, f"la aprobación no es global (alcance: {m.get('alcance')}); repite revision.py sin --desde/--hasta"
+    import revision as REV
+    h = REV.huella_montaje(job_dir, edl)['huella']
+    if m.get('huella') != h:
+        return False, ('la aprobación corresponde a otro montaje o a otros recursos/subtítulos/evidencias '
+                       f"(aprobado {str(m.get('huella'))[:12]}…, actual {h[:12]}…); repite revision.py")
+    return True, ''
+
+
+def exige(job_dir, job, fase, edl=None):
+    """Llamada desde engine.run. Lanza SystemExit si se salta el orden. Con `edl`, comprueba que la revisión corresponde a ese montaje."""
     if fase == 'casting' and not hay(job_dir, 'recursos_ok'):
         raise SystemExit('ORDEN: no se hace casting antes de generar y obtener TODOS los recursos. '
                          f'Ejecuta: python3 fabrica/puertas.py recursos {job_dir}')
@@ -53,6 +76,9 @@ def exige(job_dir, job, fase):
         for m, txt in (('recursos_ok', 'recursos'), ('casting_ok', 'casting'), ('revision_ok', 'revision.py')):
             if not hay(job_dir, m):
                 raise SystemExit(f'ORDEN: no se renderiza sin pasar antes por {txt}. Orden: recursos -> casting -> revisión -> UN render.')
+        if edl is not None:
+            ok, motivo = revision_vigente(job_dir, edl)
+            if not ok: raise SystemExit(f'ORDEN: revisión no vigente: {motivo}.')
         if hay(job_dir, 'render_hecho') and not job.get('permitir_rerender'):
             raise SystemExit('ORDEN: ya hay un render hecho. Solo se renderiza UNA vez. Para repetir, pon en job.json '
                              '"permitir_rerender": "<motivo>" y anótalo en el historial.')

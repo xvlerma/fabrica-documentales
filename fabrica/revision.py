@@ -37,6 +37,9 @@ TEXTO = ('quote', 'title', 'recap', 'list')
 GRAFISMO = ('map', 'counter', 'timeline', 'versus', 'chart', 'bars')
 
 
+REVISION_DETALLE = {}
+
+
 def analiza(edl):
     E = json.load(open(edl)) if isinstance(edl, str) else edl
     tot = sum(s['d'] for s in E) or 1
@@ -132,6 +135,198 @@ def auditoria(edl, root='.'):
     return f
 
 
+# --- Comprobaciones de tarjetas y rótulos (Ejecución 07) ------------------------------------------------------
+import re
+
+import hashlib
+
+RECURSOS_ARCHIVO = ('video', 'video_ia', 'anim', 'file', 'ai', 'photo')
+
+
+def _sha_archivo(ruta, cache={}):
+    try: st = os.stat(ruta)
+    except OSError: return None
+    k = (ruta, st.st_size, int(st.st_mtime))
+    if k not in cache:
+        h = hashlib.sha256()
+        with open(ruta, 'rb') as f:
+            for b in iter(lambda: f.read(1 << 20), b''): h.update(b)
+        cache[k] = h.hexdigest()
+    return cache[k]
+
+
+def _norm_plano(s):
+    """Lo que identifica un plano del montaje: cuándo, cuánto, de qué unidad y qué enseña (incluidos rótulo y subtítulo)."""
+    return [round(float(s.get('t', 0)), 2), round(float(s.get('d', 0)), 2), s.get('unit'), s.get('spec')]
+
+
+def huella_sync(shots):
+    """Huella del reparto de tiempos y rótulos (no de los recursos): liga el registro de sincronía a su montaje."""
+    base = [[round(float(s.get('t', 0)), 2), round(float(s.get('d', 0)), 2), s.get('unit'), (s.get('spec') or {}).get('lt')] for s in shots]
+    return hashlib.sha256(json.dumps(base, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
+
+
+def huella_montaje(job_dir, edl, root=None, desde=None, hasta=None):
+    """Huella del montaje y de los recursos que se revisan: EDL normalizado + contenido de los archivos de recurso que existen
+    (nombres de recurso externos cuentan por nombre) + evidencias de rótulos + registro de sincronía. Con desde/hasta, solo ese tramo."""
+    E = json.load(open(edl)) if isinstance(edl, str) else edl
+    E = _ventana(E, desde, hasta)
+    root = root or os.getcwd(); h = hashlib.sha256(); con = sin = 0
+    for s in E:
+        h.update(json.dumps(_norm_plano(s), ensure_ascii=False, sort_keys=True).encode())
+        sp = s.get('spec') or {}
+        for k in RECURSOS_ARCHIVO:
+            v = sp.get(k)
+            if isinstance(v, str) and ('/' in v or '.' in os.path.basename(v)):
+                sh_ = _sha_archivo(v if os.path.isabs(v) else os.path.join(root, v))
+                if sh_: h.update(sh_.encode()); con += 1
+                else: sin += 1
+    extra = {}
+    for nombre in ('rotulos_evidencia.json',):
+        p = os.path.join(job_dir, nombre)
+        extra[nombre] = _sha_archivo(p) or ''
+    sp_ = os.path.join(os.path.dirname(os.path.abspath(edl)) if isinstance(edl, str) else os.path.join(job_dir, 'out'), 'sincronia.txt')
+    extra['sincronia.txt'] = _sha_archivo(sp_) or '' if isinstance(edl, str) else ''
+    if not isinstance(edl, str):  # el motor entrega los planos en memoria: el registro está en job/out
+        extra['sincronia.txt'] = _sha_archivo(os.path.join(job_dir, 'out', 'sincronia.txt')) or ''
+    h.update(json.dumps(extra, sort_keys=True).encode())
+    return dict(huella=h.hexdigest(), planos=len(E), recursos_con_archivo=con, recursos_sin_archivo_local=sin, evidencias=extra)
+
+
+def _ventana(E, desde, hasta):
+    return [s for s in E if (desde is None or s.get('t', 0) >= desde) and (hasta is None or s.get('t', 0) < hasta)]
+
+
+MINIMOS_PROBADOS = ('counter',)   # tiempo de lectura probado en vídeo (Ejecuciones 06-07); el resto de mínimos es provisional
+
+
+def tarjetas(edl, theme='antiguo', desde=None, hasta=None, cache={}):
+    """Para cada tarjeta: duración disponible frente a (momento en que el dato está completo) + (tiempo de lectura previsto).
+    Los fotogramas se renderizan de verdad con cards.py (no son fórmulas), así que sirve para cualquier tipo de tarjeta
+    y respeta spec['anim'] ('estatica' | 'rapida'), que es la forma de corregir la animación sin tocar el guion.
+    Solo los mínimos PROBADOS bloquean (hoy: contador, 1,0 s de lectura, medido en vídeo exportado); los demás son provisionales:
+    se listan como AVISO y quedan en el registro, pero no bloquean hasta contrastarlos con más ejemplos.
+    Devuelve (filas, fallos, avisos)."""
+    import cards as CARDS
+    CARDS.set_theme(theme)
+    E = json.load(open(edl)) if isinstance(edl, str) else edl
+    filas, fallos, avisos = [], [], []
+    for s in _ventana(E, desde, hasta):
+        c = (s['spec'] or {}).get('card')
+        if not c or c.get('type') not in CARDS.KIND or c.get('type') in ('title', 'brand'): continue
+        k = (json.dumps(c, sort_keys=True, ensure_ascii=False), round(s['d'], 2))
+        if k not in cache: cache[k] = CARDS.completo_a(c, s['d'])
+        comp = cache[k]; leg = s['d'] - comp; need = CARDS.lectura_min(c)
+        f = dict(n=s.get('n'), t=round(s['t'], 2), tipo=c['type'], etiqueta=str(c.get('label') or c.get('title') or c.get('header') or '')[:30],
+                 d=round(s['d'], 2), completa_a=comp, legible=round(leg, 2), minimo=round(need, 2), ok=leg >= need,
+                 probado=c['type'] in MINIMOS_PROBADOS)
+        filas.append(f)
+        if not f['ok'] and not f['probado']:
+            avisos.append(f"AVISO (mínimo provisional, no bloquea): tarjeta {c['type']} «{f['etiqueta']}» (plano {f['n']}, t={f['t']:.1f}s): queda {f['legible']:.2f} s legible "
+                          f"y el mínimo provisional es {f['minimo']:.1f} s. Se registra para contrastarlo con más ejemplos")
+        elif not f['ok']:
+            fallos.append(f"tarjeta {c['type']} «{f['etiqueta']}» (plano {f['n']}, t={f['t']:.1f}s): dura {f['d']:.2f} s, el dato está completo a los "
+                          f"{comp:.2f} s y queda {f['legible']:.2f} s legible (mínimo {f['minimo']:.1f} s). Corrige la animación de esa tarjeta "
+                          f"(\"anim\": \"rapida\" o \"estatica\") o alarga/mueve el plano, y vuelve a revisar")
+    return filas, fallos, avisos
+
+
+def _evidencias(job_dir):
+    p = os.path.join(job_dir, 'rotulos_evidencia.json')
+    if os.path.exists(p):
+        try: return json.load(open(p))
+        except Exception as e: print('aviso rotulos_evidencia.json ilegible:', e)
+    return []
+
+
+def _norm_r(x): return re.sub(r'\s+', ' ', str(x or '').strip().lower())
+
+
+def _toks(x): return re.findall(r'\w+', _norm_r(x))
+
+
+def _contiene(heard, frase):
+    a, b = _toks(heard), _toks(frase)
+    return bool(b) and any(a[i:i + len(b)] == b for i in range(len(a) - len(b) + 1))
+
+
+def _sync_registro(edl, E):
+    """Lee out/sincronia.txt (junto al EDL). Devuelve (retirados, motivo_no_evaluable). Sin registro, o con registro de otro
+    montaje, NO se sabe qué rótulos retiró el motor: no es 'cero retiradas', es no evaluable."""
+    sp = os.path.join(os.path.dirname(os.path.abspath(edl)) if isinstance(edl, str) else '.', 'sincronia.txt')
+    if not os.path.exists(sp): return None, 'falta out/sincronia.txt (el motor no dejó registro de qué rótulos retiró)'
+    lns = [l.strip() for l in open(sp, encoding='utf-8') if l.strip()]
+    cab = next((l for l in lns if l.startswith('# SINCRONIA EVALUADA')), None)
+    if not cab: return None, 'out/sincronia.txt no trae la cabecera «# SINCRONIA EVALUADA» (registro antiguo o incompleto)'
+    m = re.search(r'huella_sync=(\w+)', cab)
+    if not m or m.group(1) != huella_sync(E): return None, 'el registro de sincronía pertenece a otro montaje (tiempos o rótulos distintos del EDL)'
+    ret = []
+    for ln in lns:
+        m = re.match(r'plano (\d+) t=([\d.]+)s: rótulo "(.+?)" sin mención: retirado(?: \[sub="(.*)"\])?$', ln)
+        if m: ret.append(dict(n=int(m.group(1)), t=float(m.group(2)), rotulo=m.group(3), sub=m.group(4) or ''))
+    return ret, None
+
+
+def rotulos(job_dir, edl, desde=None, hasta=None):
+    """Anticipa qué rótulos (lower thirds) mostrará y cuáles retirará el motor, y exige evidencia LIGADA a cada uso.
+    Una evidencia solo vale para un rótulo si coinciden, de forma EXACTA (tras normalizar mayúsculas y espacios):
+      · el recurso (no vale vacío, ni que un nombre contenga al otro),
+      · el texto principal y el subtítulo del rótulo,
+      · el contexto: la frase del registro debe oírse en ese plano (campo «heard» del EDL).
+    Estados: 'verificada' (identidad contrastada con la ficha), 'descripcion_ficha' (texto que la ficha sostiene; NO es identidad)
+    y 'retirado_editorial' (con motivo; ligada a recurso, rótulo y subtítulo). Si falta el registro de sincronía el resultado
+    es NO EVALUABLE (clave 'no_evaluable'), nunca «sin retiradas».
+    Devuelve (resumen, fallos)."""
+    E = json.load(open(edl)) if isinstance(edl, str) else edl
+    ev = _evidencias(job_dir); fallos = []
+    def reg(rot, sub, rec, heard, retirado=False):
+        """(entrada, por_qué_no). Entrada solo si todo coincide exacto."""
+        cerca = []
+        for e in ev:
+            if _norm_r(e.get('rotulo')) != _norm_r(rot): continue
+            if not _norm_r(e.get('recurso')) or not _norm_r(rec) or _norm_r(e['recurso']) != _norm_r(rec):
+                cerca.append(f"recurso del registro «{e.get('recurso') or ''}» ≠ «{rec or ''}»"); continue
+            if _norm_r(e.get('subtitulo')) != _norm_r(sub):
+                cerca.append(f"subtítulo del registro «{e.get('subtitulo') or ''}» ≠ «{sub or ''}»"); continue
+            if not retirado:
+                if not _norm_r(e.get('contexto')): cerca.append('el registro no declara contexto (frase oída)'); continue
+                if not _contiene(heard, e['contexto']): cerca.append(f"el contexto «{e['contexto']}» no se oye en el plano"); continue
+            return e, None
+        return None, ('; '.join(cerca) if cerca else 'sin registro')
+    por_n = {s.get('n'): s for s in E}
+    win = {s.get('n') for s in _ventana(E, desde, hasta)}
+    mostrados, retirados = [], []
+    for s in _ventana(E, desde, hasta):
+        lt = s['spec'].get('lt')
+        if lt:
+            k = clave_material(s['spec']); rec = k[1] if k else ''
+            e_, why = reg(lt[0], lt[1] if len(lt) > 1 else '', rec, s.get('heard', ''))
+            mostrados.append(dict(n=s.get('n'), t=round(s['t'], 2), rotulo=lt[0], sub=(lt[1] if len(lt) > 1 else ''), recurso=str(rec)[:50], reg=e_, motivo_sin_vinculo=why))
+    ret, no_eval = _sync_registro(edl, E)
+    if ret is not None:
+        for r in ret:
+            if r['n'] not in win: continue
+            k = clave_material(por_n[r['n']]['spec']) if r['n'] in por_n else None; rec = k[1] if k else ''
+            e_, why = reg(r['rotulo'], r['sub'], rec, '', retirado=True)
+            retirados.append(dict(n=r['n'], t=r['t'], rotulo=r['rotulo'], sub=r['sub'], recurso=str(rec)[:50], reg=e_, motivo_sin_vinculo=why))
+    for r in retirados:
+        if not (r['reg'] and r['reg'].get('estado') == 'retirado_editorial' and r['reg'].get('motivo')):
+            fallos.append(f"rótulo «{r['rotulo']}» RETIRADO por el motor en el plano {r['n']} (t={r['t']:.1f}s, {r['recurso'] or 'recurso sin identificar'}): no hay mención en ±2 s. "
+                          f"Retirada inesperada ({r['motivo_sin_vinculo']}): mueve el plano junto a la mención, o quítalo del guion y regístralo como retirado_editorial, con recurso y subtítulo exactos y motivo")
+    ver = desc = 0
+    for r in mostrados:
+        e = r['reg']; est = (e or {}).get('estado')
+        if est == 'verificada' and e.get('ficha') and e.get('fecha'): ver += 1
+        elif est == 'descripcion_ficha' and e.get('ficha') and e.get('fecha'): desc += 1
+        else:
+            fallos.append(f"rótulo «{r['rotulo']}»{' · «'+r['sub']+'»' if r['sub'] else ''} sobre «{r['recurso']}» (plano {r['n']}, t={r['t']:.1f}s): evidencia PENDIENTE ({r['motivo_sin_vinculo']}). "
+                          f"Que el nombre coincida con el del archivo no basta: contrasta la ficha con lo que muestra el recurso y regístralo en rotulos_evidencia.json "
+                          f"(recurso, rotulo, subtitulo, contexto exactos)")
+    resumen = dict(mostrados=len(mostrados), verificados=ver, descripciones_de_ficha=desc, retirados_por_motor=len(retirados),
+                   detalle_mostrados=mostrados, detalle_retirados=retirados, no_evaluable=no_eval)
+    return resumen, fallos
+
+
 def perfil_de(job_dir):
     p = os.path.join(job_dir, 'job.json')
     if os.path.exists(p):
@@ -140,7 +335,7 @@ def perfil_de(job_dir):
     return 'archivo'
 
 
-def revisa(job_dir, edl, perfil=None):
+def revisa(job_dir, edl, perfil=None, desde=None, hasta=None, theme=None):
     global LIMITES
     LIMITES = PERFILES.get(perfil or perfil_de(job_dir), PERFILES['archivo'])
     acc, tot = analiza(edl)
@@ -155,51 +350,185 @@ def revisa(job_dir, edl, perfil=None):
         'marca_min':  acc['marca'] / mins,
     }
     fallos = []
-    if r['tarjetas'] > LIMITES['tarjetas_max']:
-        fallos.append(f"texto sobre fondo {r['tarjetas']*100:.0f} % (máximo {LIMITES['tarjetas_max']*100:.0f} %): el montaje parece barato")
-    if r['citas'] > LIMITES['citas_max']:
-        fallos.append(f"tarjetas de cita {r['citas']*100:.0f} % (máximo {LIMITES['citas_max']*100:.0f} %): se están usando como relleno")
-    if r['archivo'] < LIMITES['archivo_min']:
-        fallos.append(f"archivo real {r['archivo']*100:.0f} % (mínimo {LIMITES['archivo_min']*100:.0f} %): sin metraje real no hay autoridad documental")
-    if r['movimiento'] < LIMITES['movimiento_min']:
-        fallos.append(f"material en movimiento {r['movimiento']*100:.0f} % (mínimo {LIMITES['movimiento_min']*100:.0f} %): todo quieto cansa")
-    if r['metraje'] < LIMITES['metraje_min']:
-        fallos.append(f"metraje de verdad {r['metraje']*100:.0f} % (mínimo {LIMITES['metraje_min']*100:.0f} %): "
-                      f"parallax sobre foto fija no es movimiento real; hace falta vídeo de archivo o clip")
-    if r['grafismo'] < LIMITES['grafismo_min']:
-        fallos.append(f"grafismo de datos {r['grafismo']*100:.0f} % (mínimo {LIMITES['grafismo_min']*100:.0f} %): las cifras habladas se pierden")
-    if r['marca_min'] > LIMITES['marca_max_por_min']:
-        fallos.append(f"{acc['marca']} rótulos de marca en {mins:.0f} min: uno cada {mins/max(acc['marca'],1):.1f} min, cansa")
-    rep = repeticiones(edl)
-    if rep:
-        ej = '; '.join(f"plano {i} repite el {j} (t={t:.0f}s, {m})" for j, i, t, m in rep[:5])
-        fallos.append(f"{len(rep)} planos repiten material de hace menos de {VENTANA_REPETICION} planos: {ej}. "
-                      f"Nunca el mismo clip o imagen dos veces seguidas: cambia de plano o de encuadre")
-    fallos += auditoria(edl)
+    parcial = desde is not None or hasta is not None
+    REVISION_DETALLE.clear()
+    if not parcial:
+        if r['tarjetas'] > LIMITES['tarjetas_max']:
+            fallos.append(f"texto sobre fondo {r['tarjetas']*100:.0f} % (máximo {LIMITES['tarjetas_max']*100:.0f} %): el montaje parece barato")
+        if r['citas'] > LIMITES['citas_max']:
+            fallos.append(f"tarjetas de cita {r['citas']*100:.0f} % (máximo {LIMITES['citas_max']*100:.0f} %): se están usando como relleno")
+        if r['archivo'] < LIMITES['archivo_min']:
+            fallos.append(f"archivo real {r['archivo']*100:.0f} % (mínimo {LIMITES['archivo_min']*100:.0f} %): sin metraje real no hay autoridad documental")
+        if r['movimiento'] < LIMITES['movimiento_min']:
+            fallos.append(f"material en movimiento {r['movimiento']*100:.0f} % (mínimo {LIMITES['movimiento_min']*100:.0f} %): todo quieto cansa")
+        if r['metraje'] < LIMITES['metraje_min']:
+            fallos.append(f"metraje de verdad {r['metraje']*100:.0f} % (mínimo {LIMITES['metraje_min']*100:.0f} %): "
+                          f"parallax sobre foto fija no es movimiento real; hace falta vídeo de archivo o clip")
+        if r['grafismo'] < LIMITES['grafismo_min']:
+            fallos.append(f"grafismo de datos {r['grafismo']*100:.0f} % (mínimo {LIMITES['grafismo_min']*100:.0f} %): las cifras habladas se pierden")
+        if r['marca_min'] > LIMITES['marca_max_por_min']:
+            fallos.append(f"{acc['marca']} rótulos de marca en {mins:.0f} min: uno cada {mins/max(acc['marca'],1):.1f} min, cansa")
+        rep = repeticiones(edl)
+        if rep:
+            ej = '; '.join(f"plano {i} repite el {j} (t={t:.0f}s, {m})" for j, i, t, m in rep[:5])
+            fallos.append(f"{len(rep)} planos repiten material de hace menos de {VENTANA_REPETICION} planos: {ej}. "
+                          f"Nunca el mismo clip o imagen dos veces seguidas: cambia de plano o de encuadre")
+        fallos += auditoria(edl)
+    else:
+        # REVISIÓN PARCIAL: solo lo que cae dentro del tramo. El reparto de pantalla y la auditoría de recursos son del episodio
+        # entero y NO se evalúan aquí (quedan declarados como no evaluados): un tramo limpio no dice nada del resto.
+        Ev = json.load(open(edl)) if isinstance(edl, str) else edl
+        win = [s_ for s_ in _ventana(Ev, desde, hasta)]
+        ts = {round(s_['t'], 2) for s_ in win}
+        rep = [x for x in repeticiones(edl) if round(x[2], 2) in ts]
+        if rep:
+            ej = '; '.join(f"plano {i} repite el {j} (t={t:.0f}s, {m})" for j, i, t, m in rep[:5])
+            fallos.append(f"{len(rep)} planos del tramo repiten material reciente: {ej}")
+    # Ejecución 07: tarjetas legibles y rótulos con evidencia (se pueden acotar a un tramo con desde/hasta)
+    try:
+        th = theme or (json.load(open(os.path.join(job_dir, 'job.json'))).get('theme', 'antiguo') if os.path.exists(os.path.join(job_dir, 'job.json')) else 'antiguo')
+        filas, f_t, av_t = tarjetas(edl, th, desde, hasta); fallos += f_t
+        resumen, f_r = rotulos(job_dir, edl, desde, hasta); fallos += f_r
+        REVISION_DETALLE.update(tarjetas=filas, rotulos=resumen, avisos=av_t)
+    except Exception as ex:
+        fallos.append(f"no se pudo ejecutar la comprobación de tarjetas/rótulos: {ex}")
+    REVISION_DETALLE['alcance'] = dict(tipo='parcial' if parcial else 'global', desde=desde, hasta=hasta,
+        no_evaluado=(['reparto de pantalla', 'auditoría de recursos', 'planos fuera del tramo'] if parcial else []))
     return r, fallos, acc
 
 
-def _marca(job, on):
+def _marca(job, on, datos=None):
     try:
-        import puertas; puertas.marca(job, 'revision_ok', on)
+        import puertas; puertas.marca(job, 'revision_ok', on, datos)
     except Exception as e: print('aviso puertas:', e)
 
 
-def main():
-    job, edl = sys.argv[1].rstrip('/'), sys.argv[2]
-    perfil = sys.argv[3] if len(sys.argv) > 3 else None
-    r, fallos, acc = revisa(job, edl, perfil)
-    print(f'REPARTO DE PANTALLA · perfil: {perfil or perfil_de(job)}')
-    for k in ('archivo', 'ilustracion', 'movimiento', 'metraje', 'grafismo', 'tarjetas', 'citas'):
-        v = r.get(k, acc.get(k, 0) / 1)
-        if k in r: print(f'  {k:12} {r[k]*100:5.1f} %')
-    print(f"  rótulos de marca: {acc['marca']}")
+def requisitos(job_dir, job, edl, root='.'):
+    """Evidencia necesaria para poder revisar de forma global. Devuelve la lista de lo que FALTA, cada punto con el archivo exacto y para qué sirve."""
+    E = json.load(open(edl)) if isinstance(edl, str) else edl; faltan = []
+    out = os.path.join(job_dir, 'out')
+    if not job.get('align'):
+        faltan.append("job.json sin \"align\": true: no hay alineación por palabra, así que el motor no puede decidir qué rótulos se muestran ni retirar los que no se mencionan (la sincronía no es evaluable)")
+    if not os.path.exists(os.path.join(out, 'sincronia.txt')):
+        faltan.append(f"{out}/sincronia.txt: lo escribe engine.escribe_sincronia tras montar; sin él no se sabe qué rótulos retiró el motor")
+    con_lt = [s for s in E if (s.get('spec') or {}).get('lt')]
+    if con_lt and not os.path.exists(os.path.join(job_dir, 'rotulos_evidencia.json')):
+        faltan.append(f"{job_dir}/rotulos_evidencia.json: {len(con_lt)} rótulos se van a mostrar y cada uno necesita su evidencia (recurso, rotulo, subtitulo, contexto, ficha, fecha)")
+    vistos = set()
+    for s in E:
+        sp = s.get('spec') or {}
+        for k in ('file', 'ai', 'anim'):
+            v = sp.get(k)
+            if isinstance(v, str) and '/' in v and v not in vistos:
+                vistos.add(v)
+                if not os.path.exists(os.path.join(root, v)): faltan.append(f"{v}: recurso local ({k}) que usa el plano {s.get('n')} y no existe")
+    return faltan
+
+
+def evalua_global(job, edl, perfil=None, theme=None, quiet=False):
+    """Revisión GLOBAL completa sobre el montaje `edl` (ruta). Escribe out/revision_global.json y concede o retira .revision_ok.
+    Devuelve (código, líneas_de_fallo): 0 aprobada, 1 falla, 2 no evaluable."""
+    from datetime import datetime
+    job = job.rstrip('/')
+    r, fallos, acc = revisa(job, edl, perfil, None, None, theme)
+    D = REVISION_DETALLE; no_eval = (D.get('rotulos') or {}).get('no_evaluable')
+    h = huella_montaje(job, edl)
+    base = dict(alcance='global', desde=None, hasta=None, huella=h['huella'], planos_revisados=h['planos'], recursos_con_archivo=h['recursos_con_archivo'],
+                recursos_sin_archivo_local=h['recursos_sin_archivo_local'], evidencias=h['evidencias'], fecha=datetime.now().isoformat(timespec='seconds'),
+                resultado='FALLA' if fallos else ('NO EVALUABLE' if no_eval else 'OK'), fallos=len(fallos), avisos_provisionales=len(D.get('avisos', [])),
+                no_evaluable=no_eval, no_evaluado=[])
+    os.makedirs(os.path.join(job, 'out'), exist_ok=True)
+    json.dump(base, open(os.path.join(job, 'out', 'revision_global.json'), 'w'), ensure_ascii=False, indent=1)
+    if not quiet:
+        print(f"REVISIÓN GLOBAL · perfil: {perfil or perfil_de(job)}")
+        print('REPARTO DE PANTALLA')
+        for k in ('archivo', 'ilustracion', 'movimiento', 'metraje', 'grafismo', 'tarjetas', 'citas'):
+            if k in r: print(f'  {k:12} {r[k]*100:5.1f} %')
+        print(f"  rótulos de marca: {acc['marca']}")
+        if D.get('tarjetas') is not None:
+            ts = D['tarjetas']; rs = D['rotulos']
+            print(f"\nTARJETAS revisadas: {len(ts)} · insuficientes (mínimo probado): {sum(1 for x in ts if not x['ok'] and x.get('probado'))} · avisos provisionales: {sum(1 for x in ts if not x['ok'] and not x.get('probado'))}")
+            for x in ts: print(f"  plano {x['n']} {x['tipo']:8} {x['etiqueta']:28} dura {x['d']:.2f} completa a {x['completa_a']:.2f} legible {x['legible']:.2f} (mín {x['minimo']:.1f}) {'OK' if x['ok'] else ('INSUFICIENTE' if x.get('probado') else 'AVISO provisional')}")
+            for a_ in D.get('avisos', []): print('  ·', a_)
+            print(f"RÓTULOS: mostrados {rs['mostrados']} (identidad verificada {rs['verificados']}, descripción sostenida por ficha {rs['descripciones_de_ficha']}) · retirados por el motor {rs['retirados_por_motor']}")
+            if no_eval: print(f"RÓTULOS RETIRADOS: NO EVALUABLE — {no_eval}")
     if fallos:
-        print('\nNO RENDERIZAR. Lo que falla:')
-        for f in fallos: print('  ✗', f)
-        print('\nCorrige el guion visual y vuelve a lanzar el casting.')
-        _marca(job, False); sys.exit(1)
-    _marca(job, True); print('\nREVISIÓN: OK, se puede renderizar.')
+        if not quiet:
+            print('\nNO RENDERIZAR. Lo que falla:')
+            for f in fallos: print('  ✗', f)
+        _marca(job, False); return 1, fallos
+    if no_eval:
+        if not quiet: print('\nREVISIÓN GLOBAL: NO EVALUABLE. No se concede la aprobación (no se sabe qué rótulos retiró el motor). Regenera el montaje con el motor y repite.')
+        _marca(job, False); return 2, [f'no evaluable: {no_eval}']
+    _marca(job, True, base)
+    if not quiet: print(f"\nREVISIÓN GLOBAL: OK, se puede renderizar. Aprobación ligada a {h['planos']} planos, huella {h['huella'][:12]}…")
+    return 0, []
+
+
+def puerta_global(job_dir, job, shots, out_dir):
+    """Punto de conexión con engine.run (python3 fabrica/engine.py jobs/<id>, el que lanza fabrica.yml): se ejecuta cuando ya existen
+    el montaje (shots), el registro de sincronía (out/sincronia.txt) y los recursos locales, y ANTES de buscar material, renderizar o exportar.
+    Escribe out/edl.json, comprueba la evidencia necesaria y hace la revisión global. Si algo falta o falla, para el motor explicando qué."""
+    os.makedirs(out_dir, exist_ok=True); edl = os.path.join(out_dir, 'edl.json')
+    json.dump([dict(n=i, t=round(s['t'], 2), d=round(s['d'], 2), unit=s['unit'], heard=s.get('heard', ''), spec=s['spec']) for i, s in enumerate(shots)],
+              open(edl, 'w'), ensure_ascii=False, indent=0)
+    faltan = requisitos(job_dir, job, edl)
+    if faltan:
+        json.dump(dict(alcance='global', resultado='FALTA EVIDENCIA', faltan=faltan), open(os.path.join(out_dir, 'revision_global.json'), 'w'), ensure_ascii=False, indent=1)
+        _marca(job_dir, False)
+        raise SystemExit('REVISIÓN GLOBAL NO REALIZADA: falta evidencia necesaria:\n  - ' + '\n  - '.join(faltan) + '\nNo se renderiza ni se exporta.')
+    th = job.get('theme', 'antiguo')
+    code, fallos = evalua_global(job_dir, edl, job.get('perfil'), th)
+    if code:
+        raise SystemExit(f"REVISIÓN GLOBAL {'NO EVALUABLE' if code == 2 else 'FALLA'} ({len(fallos)} puntos; detalle en out/revision_global.json y en el registro). No se renderiza ni se exporta:\n  ✗ " + '\n  ✗ '.join(fallos[:25]) + (f'\n  … y {len(fallos) - 25} más' if len(fallos) > 25 else ''))
+
+
+def main():
+    from datetime import datetime
+    args = [a for a in sys.argv[1:]]
+    def flag(nombre, conv=float):
+        if nombre in args:
+            i = args.index(nombre); v = conv(args[i + 1]); del args[i:i + 2]; return v
+        return None
+    desde, hasta = flag('--desde'), flag('--hasta')   # acota la revisión a un tramo: el resultado es PARCIAL
+    job, edl = args[0].rstrip('/'), args[1]
+    perfil = args[2] if len(args) > 2 else None
+    parcial = desde is not None or hasta is not None
+    if not parcial: sys.exit(evalua_global(job, edl, perfil)[0])
+    r, fallos, acc = revisa(job, edl, perfil, desde, hasta)
+    etiqueta = f'PARCIAL (t={desde if desde is not None else 0:.1f}–{"fin" if hasta is None else f"{hasta:.1f}"} s)' if parcial else 'GLOBAL'
+    print(f'REVISIÓN {etiqueta} · perfil: {perfil or perfil_de(job)}')
+    if not parcial:
+        print('REPARTO DE PANTALLA')
+        for k in ('archivo', 'ilustracion', 'movimiento', 'metraje', 'grafismo', 'tarjetas', 'citas'):
+            if k in r: print(f'  {k:12} {r[k]*100:5.1f} %')
+        print(f"  rótulos de marca: {acc['marca']}")
+    D = REVISION_DETALLE
+    no_eval = None
+    if D.get('tarjetas') is not None:
+        ts = D['tarjetas']; rs = D['rotulos']; no_eval = rs.get('no_evaluable')
+        print(f"\nTARJETAS revisadas: {len(ts)} · insuficientes (mínimo probado): {sum(1 for x in ts if not x['ok'] and x.get('probado'))} · avisos provisionales: {sum(1 for x in ts if not x['ok'] and not x.get('probado'))}")
+        for x in ts: print(f"  plano {x['n']} {x['tipo']:8} {x['etiqueta']:28} dura {x['d']:.2f} completa a {x['completa_a']:.2f} legible {x['legible']:.2f} (mín {x['minimo']:.1f}) {'OK' if x['ok'] else ('INSUFICIENTE' if x.get('probado') else 'AVISO provisional')}")
+        for a_ in D.get('avisos', []): print('  ·', a_)
+        print(f"RÓTULOS: mostrados {rs['mostrados']} (identidad verificada {rs['verificados']}, descripción sostenida por ficha {rs['descripciones_de_ficha']}) · retirados por el motor {rs['retirados_por_motor']}")
+        if no_eval: print(f"RÓTULOS RETIRADOS: NO EVALUABLE — {no_eval}")
+    h = huella_montaje(job, edl, desde=desde, hasta=hasta)
+    base = dict(alcance='parcial' if parcial else 'global', desde=desde, hasta=hasta, huella=h['huella'], planos_revisados=h['planos'],
+                recursos_con_archivo=h['recursos_con_archivo'], recursos_sin_archivo_local=h['recursos_sin_archivo_local'], evidencias=h['evidencias'],
+                fecha=datetime.now().isoformat(timespec='seconds'), resultado='FALLA' if fallos else ('NO EVALUABLE' if no_eval else 'OK'),
+                fallos=len(fallos), avisos_provisionales=len(D.get('avisos', [])), no_evaluable=no_eval, no_evaluado=D.get('alcance', {}).get('no_evaluado', []))
+    os.makedirs(os.path.join(job, 'out'), exist_ok=True)
+    if parcial:
+        # un resultado parcial se guarda aparte y JAMÁS toca la marca de aprobación global (ni la crea, ni la renueva, ni la quita)
+        nom = f"revision_parcial_{'' if desde is None else int(desde)}_{'' if hasta is None else int(hasta)}.json"
+        json.dump(base, open(os.path.join(job, 'out', nom), 'w'), ensure_ascii=False, indent=1)
+        if fallos:
+            print('\nRESULTADO PARCIAL: FALLA. Lo que falla en el tramo:')
+            for f in fallos: print('  ✗', f)
+            print('(La aprobación global no se ha tocado.)'); sys.exit(1)
+        print(f"\nRESULTADO PARCIAL: OK para el tramo revisado ({h['planos']} planos). NO habilita el render ni sustituye a la revisión global."
+              f"\nNo evaluado: {', '.join(base['no_evaluado'])}. Registro: out/{nom}. La aprobación global no se ha tocado.")
+        return
 
 
 if __name__ == '__main__':

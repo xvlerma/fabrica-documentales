@@ -1,6 +1,7 @@
 """Fábrica de documentales: del manifiesto (job.json) al MP4 final.
 Uso: python fabrica/engine.py jobs/<id>"""
-import os, sys, json, glob, math, random, re, subprocess, shutil, traceback
+import copy
+import os, sys, json, glob, math, random, re, subprocess, shutil, traceback, hashlib, threading, time
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np, librosa, soundfile as sf
 from PIL import Image, ImageFilter, ImageEnhance
@@ -441,12 +442,23 @@ def sync_report(job, shots, allw):
         if s.get('lt'):
             toks = [AL.norm(x) for x in re.split(r'[\s\-]+', s['lt'][0]) if len(AL.norm(x)) > 3]
             if toks and not any(tk in near for tk in toks):
-                SYNC.append(f'plano {n} t={s["t"]:.1f}s: rótulo "{s["lt"][0]}" sin mención: retirado')
+                SYNC.append(f'plano {n} t={s["t"]:.1f}s: rótulo "{s["lt"][0]}" sin mención: retirado' + (f' [sub="{s["lt"][1]}"]' if len(s["lt"]) > 1 else ''))
                 s['lt'] = None; s['spec'] = dict(s['spec'], lt=None)
         if 'card' in sp and sp['card'].get('type') == 'title' and s['k'] not in ('T', 'M') and not sp.get('at'):
             SYNC.append(f'plano {n} t={s["t"]:.1f}s: título dentro de una unidad de voz (usa una unidad T)')
         if s['d'] > maxd and 'card' not in sp: SYNC.append(f'plano {n} t={s["t"]:.1f}s: dura {s["d"]:.1f} s; añade un plano o una tarjeta')
     for x in SYNC: log('  sincronía:', x)
+
+def escribe_sincronia(out_dir, shots, evaluada=True):
+    """Registro de sincronía SIEMPRE (también sin avisos): sin él la revisión no puede saber qué rótulos retiró el motor y
+    declara 'no evaluable'. La primera línea liga el registro al reparto de tiempos y rótulos del montaje al que pertenece."""
+    import revision as REV
+    # sin alineación por palabra (align:false) el motor no decide qué rótulos se muestran: el registro NO puede declararse evaluado
+    cab = (f"# SINCRONIA EVALUADA planos={len(shots)} huella_sync={REV.huella_sync(shots)}" if evaluada
+           else f"# SINCRONIA NO EVALUADA planos={len(shots)} (job sin align: no hay tiempos por palabra)")
+    os.makedirs(out_dir, exist_ok=True)
+    open(f'{out_dir}/sincronia.txt', 'w', encoding='utf-8').write('\n'.join([cab] + SYNC) + '\n')
+
 
 MOVES = [(1.00, 1.12, .5, .5, .5, .5), (1.12, 1.00, .5, .5, .5, .5), (1.10, 1.10, 0., 1., .5, .5), (1.10, 1.10, 1., 0., .5, .5),
          (1.04, 1.14, .2, .7, .7, .3), (1.14, 1.04, .8, .3, .3, .6), (1.0, 1.03, .5, .5, .5, .5), (1.06, 1.06, .5, .5, .9, .1)]
@@ -485,8 +497,60 @@ def prep_still(path, out, BW=2880, BH=1620):
     c.save(out, quality=94)
 
 OVERLAYS = {}
+
+# ===== CACHÉ POR CONTENIDO (Ejecución 10) =====
+# Un plano renderizado o una imagen preparada solo se reutiliza si su CLAVE coincide: contenido de los archivos que usa (no su nombre),
+# parámetros del plano (rótulos, tarjetas, movimiento, transiciones…), ajustes de render y el código que lo dibuja.
+# La clave viaja DENTRO del propio MP4 del plano (etiqueta comment), así que también se comprueba en planos descargados de otras partes.
+_SHA = {}; _CL_LOCK = threading.Lock(); CACHE_LOG = {}; THEME_KEY = ''
+def sha_archivo(p):
+    try: st = os.stat(p)
+    except OSError: return 'sin_archivo'
+    k = (p, st.st_mtime_ns, st.st_size)
+    if k not in _SHA:
+        h = hashlib.sha256()
+        with open(p, 'rb') as f:
+            for b in iter(lambda: f.read(1 << 20), b''): h.update(b)
+        _SHA[k] = h.hexdigest()
+    return _SHA[k]
+def _codigo_render():
+    h = hashlib.sha256(); d = os.path.dirname(os.path.abspath(__file__))
+    for n in ('engine.py', 'cards.py', 'parallax.py', 'themes.json'):
+        try: h.update(open(os.path.join(d, n), 'rb').read())
+        except OSError: pass
+    return h.hexdigest()
+CODIGO_RENDER = _codigo_render()
+def _norm(o):
+    if isinstance(o, dict): return {k: ('sha:' + sha_archivo(v) if k in ('path', '_path') and isinstance(v, str) else _norm(v)) for k, v in o.items()}
+    if isinstance(o, (list, tuple)): return [_norm(v) for v in o]
+    return o
+def clave_plano(sh_):
+    R = sh_['res']; sp = sh_['spec']; ov = sp.get('ov', 'dust' if R.get('ai') else None)
+    try: gr = grade_de(sh_) if R['kind'] != 'card' else ''
+    except Exception: gr = 'grade?'
+    d = dict(plano={k: v for k, v in sh_.items() if k not in ('res', 'heard')}, res=_norm(R), W=W, H=H, FPS=FPS, ENC=ENC, grade=gr, tema=THEME_KEY,
+             mosca=sha_archivo(BRAND['mosca']) if BRAND.get('mosca') and R['kind'] != 'card' else None, bando=BANDO,
+             ov=sha_archivo(OVERLAYS[ov]) if ov and OVERLAYS.get(ov) else None, p25=os.environ.get('FABRICA_25D', '1'), codigo=CODIGO_RENDER)
+    return hashlib.sha256(json.dumps(d, sort_keys=True, default=str).encode()).hexdigest()
+def clave_de_mp4(p):
+    try: o = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format_tags=comment', '-of', 'csv=p=0', p], capture_output=True, text=True).stdout.strip()
+    except Exception: return None
+    return o.split('fabrica_key:', 1)[1] if 'fabrica_key:' in o else None
+def _anota(n, estado, motivo, key): 
+    with _CL_LOCK: CACHE_LOG[n] = dict(plano=n, estado=estado, motivo=motivo, clave=key[:16])
+def escribe_cache_log(path):
+    with _CL_LOCK: L = [CACHE_LOG[k] for k in sorted(CACHE_LOG)]
+    json.dump(dict(reutilizados=[x['plano'] for x in L if x['estado'] == 'reutilizado'], regenerados=[x['plano'] for x in L if x['estado'] == 'regenerado'],
+                   detalle=L), open(path, 'w'), ensure_ascii=False, indent=1)
+
 def render_shot(sh_, out, workdir):
-    if os.path.exists(out): return out
+    key = clave_plano(sh_)
+    if os.path.exists(out):
+        kv = clave_de_mp4(out)
+        if kv == key: _anota(sh_['n'], 'reutilizado', 'clave idéntica', key); return out
+        _anota(sh_['n'], 'regenerado', 'el plano existente no trae clave (versión antigua o ajena)' if kv is None else 'la clave del plano existente es de otro contenido o parámetros', key)
+        os.remove(out)
+    else: _anota(sh_['n'], 'regenerado', 'no existía', key)
     f0 = round(sh_['t'] * FPS); f1 = round((sh_['t'] + sh_['d']) * FPS); N = max(1, f1 - f0); dur = N / FPS
     R = sh_['res']; sp = sh_['spec']; fx = []
     # transiciones: destello (salto en el tiempo) o negro (cliffhanger); fundidos de entrada/salida
@@ -498,7 +562,7 @@ def render_shot(sh_, out, workdir):
     elif sh_.get('fadeout'): fx.append(f'fade=t=out:st={dur - sh_["fadeout"]:.3f}:d={sh_["fadeout"]}')
     gen = None
     if R['kind'] == 'card':
-        tmp = out + '.card.mp4'
+        tmp = f'{workdir}/card_{key[:24]}.mp4'
         if not os.path.exists(tmp): CARDS.render_card(R['card'], dur, tmp, fade_in=0, fade_out=0)
         base = ['-i', tmp]; vf = 'null'
     elif R['kind'] == 'video':
@@ -510,7 +574,7 @@ def render_shot(sh_, out, workdir):
         cf = f'crop=iw*{crop[2]}:ih*{crop[3]}:iw*{crop[0]}:ih*{crop[1]},' if crop else 'cropdetect=limit=24:round=2:reset=0,' if False else ''
         vf = f'setpts={slow:.3f}*PTS,{cf}scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},fps={FPS},' + (grade_de(sh_) if not R.get('old') else 'eq=contrast=1.05')
     else:
-        p = f'{workdir}/prep_{os.path.basename(R["path"])}.jpg'
+        p = f'{workdir}/prep_{sha_archivo(R["path"])[:20]}_{CODIGO_RENDER[:8]}.jpg'
         if not os.path.exists(p): prep_still(R['path'], p)
         rgb = np.asarray(Image.open(p).convert('RGB'))
         if R.get('ai'):
@@ -536,21 +600,21 @@ def render_shot(sh_, out, workdir):
         chain += f';[{k}:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},hue=s=0,curves=all=0/0 0.35/0 1/0.9,format=gbrp[o{k}];[{last}]format=gbrp[g{k}];[g{k}][o{k}]blend=all_mode=screen:all_opacity={sp.get("ov_op", .4)}:shortest=1,format=yuv420p[b{k}]'
         last = f'b{k}'; k += 1
     if sh_.get('lt'):
-        lt = f'{workdir}/lt_{abs(hash(tuple(sh_["lt"])))}.png'
+        lt = f'{workdir}/lt_{hashlib.sha1(repr((sh_["lt"], BANDO, THEME_KEY, CODIGO_RENDER)).encode()).hexdigest()[:20]}.png'
         col = BANDO.get(sh_['lt'][2]) if len(sh_['lt']) > 2 else None
         if not os.path.exists(lt): CARDS.lower_third(sh_['lt'][0], sh_['lt'][1] if len(sh_['lt']) > 1 else None, lt, color=col)
         ins += ['-loop', '1', '-framerate', str(FPS), '-i', lt]; la = sp.get('lt_at', 0.35)
         chain += f';[{k}:v]format=rgba,fade=t=in:st={la}:d=0.45:alpha=1,fade=t=out:st={max(la + 1, min(la + 4.8, dur - .6)):.2f}:d=0.5:alpha=1[o{k}];[{last}][o{k}]overlay=0:0:shortest=1[b{k}]'
         last = f'b{k}'; k += 1
     if sp.get('gloss'):  # glosario: chip arriba a la izquierda con la sigla y su traducción a lenguaje de hoy
-        g = sp['gloss']; gp = f'{workdir}/gl_{abs(hash(tuple(g)))}.png'
+        g = sp['gloss']; gp = f'{workdir}/gl_{hashlib.sha1(repr((g, BANDO, THEME_KEY, CODIGO_RENDER)).encode()).hexdigest()[:20]}.png'
         if not os.path.exists(gp): CARDS.gloss(g[0], g[1] if len(g) > 1 else '', gp, color=BANDO.get(g[2]) if len(g) > 2 else None)
         g0 = sp.get('gloss_at', 0.3); g1 = min(dur - .3, g0 + sp.get('gloss_dur', 4.5))
         ins += ['-loop', '1', '-framerate', str(FPS), '-i', gp]
         chain += f';[{k}:v]format=rgba,fade=t=in:st={g0}:d=0.35:alpha=1,fade=t=out:st={max(g0 + .5, g1 - .4):.2f}:d=0.4:alpha=1[o{k}];[{last}][o{k}]overlay=0:0:shortest=1[b{k}]'
         last = f'b{k}'; k += 1
     if sp.get('kw'):
-        kp = f'{workdir}/kw_{abs(hash(sp["kw"]))}.png'
+        kp = f'{workdir}/kw_{hashlib.sha1(repr((sp["kw"], THEME_KEY, CODIGO_RENDER)).encode()).hexdigest()[:20]}.png'
         if not os.path.exists(kp): CARDS.keyword(sp['kw'], kp)
         a0 = sp.get('kw_at', .3); a1 = min(dur - .2, a0 + sp.get('kw_dur', 1.8))
         ins += ['-loop', '1', '-framerate', str(FPS), '-i', kp]
@@ -560,7 +624,7 @@ def render_shot(sh_, out, workdir):
         ins += ['-loop', '1', '-framerate', str(FPS), '-i', BRAND['mosca']]
         chain += f';[{last}][{k}:v]overlay=0:0:shortest=1[b{k}]'; last = f'b{k}'; k += 1
     chain += f';[{last}]' + (','.join(fx) if fx else 'null') + '[v]'
-    cmd = ['ffmpeg', '-loglevel', 'error', '-y', *base, *ins, '-filter_complex', chain, '-map', '[v]', '-frames:v', str(N), '-r', str(FPS), *ENC, out + '.tmp.mp4']
+    cmd = ['ffmpeg', '-loglevel', 'error', '-y', *base, *ins, '-filter_complex', chain, '-map', '[v]', '-frames:v', str(N), '-r', str(FPS), *ENC, '-metadata', 'comment=fabrica_key:' + key, out + '.tmp.mp4']
     if gen is None: sh(cmd)
     else:
         pr = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
@@ -711,15 +775,85 @@ def make_thumbs(job, out_dir):
             log(f'   miniatura {t["name"]}: {c.get("credit", "")} · {c.get("license", "")}')
         except Exception as e: log('  aviso miniatura', t.get('name'), e)
 
+# ================= ENTREGA (Ejecución 10) =================
+# out/entrega.json dice si ESTA ejecución entregó algo. Solo un MP4 con estado OK y SHA-256 coincidente es una entrega válida.
+# Al empezar una ejecución completa, el máster anterior (y sus archivos de entrega) se APARTA a jobs/<id>/master_valido/ (no se borra nada más de out/):
+# así una ejecución que falla no deja a la vista un MP4 anterior como si fuera nuevo, y el último máster válido se conserva.
+def sha256_archivo(p):
+    h = hashlib.sha256()
+    with open(p, 'rb') as f:
+        for b in iter(lambda: f.read(1 << 20), b''): h.update(b)
+    return h.hexdigest()
+def archivos_entrega(jid, out_dir=None):
+    # la entrega de una ejecución = el MP4 y todo lo que describe esa entrega (incluye hojas de control/sincronía y el registro de caché de ESA ejecución)
+    fijos = [f'{jid}.mp4', f'{jid}.srt', 'capitulos.txt', 'creditos.txt', 'creditos_publicos.txt', 'licencias.json', 'licencias_estado.txt', 'locucion_cierre.txt', 'control.jpg', 'cache_planos.json', 'entrega.json']
+    return fijos + (sorted(os.path.basename(x) for x in glob.glob(f'{out_dir}/sincronia_*.jpg')) if out_dir else [])
+def sha256_mdat(p):
+    """SHA-256 de la carga de audio/vídeo (caja mdat). No cambia si algo re-escribe el contenedor (p. ej. añade credenciales de contenido)."""
+    with open(p, 'rb') as f:
+        pos = 0; tam = os.path.getsize(p)
+        while pos < tam:
+            f.seek(pos); h = f.read(16)
+            if len(h) < 8: break
+            sz = int.from_bytes(h[:4], 'big'); t = h[4:8]; hd = 8
+            if sz == 1: sz = int.from_bytes(h[8:16], 'big'); hd = 16
+            if sz == 0: sz = tam - pos
+            if t == b'mdat':
+                f.seek(pos + hd); d = hashlib.sha256(); rest = sz - hd
+                while rest > 0:
+                    b = f.read(min(1 << 20, rest)); d.update(b); rest -= len(b)
+                return d.hexdigest()
+            pos += sz
+    return None
+# identificador de la ejecución: en Actions «<run_id>.<intento>» (un reintento es otra ejecución); en local, marca de tiempo
+RUN_ID = (os.environ['GITHUB_RUN_ID'] + '.' + os.environ.get('GITHUB_RUN_ATTEMPT', '1')) if os.environ.get('GITHUB_RUN_ID') else time.strftime('local-%Y%m%d-%H%M%S')
+def protege_entrega_previa(job_dir, jid, out_dir):
+    man_p = f'{out_dir}/entrega.json'; mp4 = f'{out_dir}/{jid}.mp4'
+    if not os.path.exists(mp4): return   # nada que apartar: no hay MP4 previo (un manifiesto de fallo anterior se sobrescribe)
+    man = json.load(open(man_p)) if os.path.exists(man_p) else {}
+    valido = bool(man.get('estado') == 'OK' and os.path.exists(mp4) and man.get('sha256') == sha256_archivo(mp4))
+    dst = f'{job_dir}/master_valido' if valido else f'{job_dir}/master_sin_verificar'
+    os.makedirs(dst, exist_ok=True)
+    for n in archivos_entrega(jid, out_dir):
+        src = f'{out_dir}/{n}'
+        if os.path.exists(src): shutil.move(src, f'{dst}/{n}')
+    log(f'  entrega previa apartada a {dst} ({"máster válido, SHA-256 coincide" if valido else "sin manifiesto válido"})')
+def escribe_entrega(out_dir, **kw):
+    d = dict(run=RUN_ID, **kw); json.dump(d, open(f'{out_dir}/entrega.json', 'w'), ensure_ascii=False, indent=1)
+def cierra_entrega_ok(job_dir, jid, out_dir):
+    final = f'{out_dir}/{jid}.mp4'; m = PU.lee_marca(job_dir, 'revision_ok') or {}
+    lic = ''
+    try: lic = open(f'{out_dir}/licencias_estado.txt', encoding='utf-8').readline().strip()
+    except OSError: pass
+    escribe_entrega(out_dir, id=jid, estado='OK', mp4=f'{jid}.mp4', sha256=sha256_archivo(final), bytes=os.path.getsize(final), sha256_carga_mdat=sha256_mdat(final), huella_revision=m.get('huella'),
+                    alcance_revision=m.get('alcance'), cache_planos='cache_planos.json', licencias=lic, fecha=time.strftime('%Y-%m-%dT%H:%M:%S'))
+def entrega_fallida(job_dir, motivo):
+    """Una ejecución completa que no llega al final: no ofrece MP4. Si ya había creado uno, se aparta fuera de out/ (descartado)."""
+    if os.environ.get('FABRICA_PART'): return
+    try:
+        job = json.load(open(f'{job_dir}/job.json')); jid = job['id']
+        if job.get('stage') == 'cast': return
+        out_dir = f'{job_dir}/out'; man_p = f'{out_dir}/entrega.json'
+        if not os.path.exists(man_p) or json.load(open(man_p)).get('estado') != 'EN CURSO': return
+        mp4 = f'{out_dir}/{jid}.mp4'; desc = None
+        if os.path.exists(mp4):
+            os.makedirs(f'{job_dir}/descartado', exist_ok=True); desc = f'{job_dir}/descartado/{jid}_{RUN_ID}.mp4'; shutil.move(mp4, desc)
+        diag = [n for n in ('revision_global.json', 'sincronia.txt', 'edl.json', 'informe.txt', 'repeticiones.txt', 'cache_planos.json') if os.path.exists(f'{out_dir}/{n}')]
+        escribe_entrega(out_dir, id=jid, estado='FALLIDA', mp4=None, motivo=str(motivo)[:600], diagnostico=diag, descartado=desc, fecha=time.strftime('%Y-%m-%dT%H:%M:%S'))
+    except Exception as e: print('aviso: no se pudo escribir entrega.json:', e)
+
 # ================= PRINCIPAL =================
 def run(job_dir):
     job = json.load(open(f'{job_dir}/job.json')); U = job['units']
     job.setdefault('dir', job_dir)  # para el informe de generadores IA en licencias_estado.txt
     out_dir = f'{job_dir}/out'; wd = '/tmp/fabrica_work'; os.makedirs(out_dir, exist_ok=True); os.makedirs(f'{wd}/shots', exist_ok=True)
+    if not os.environ.get('FABRICA_PART') and job.get('stage') != 'cast':
+        protege_entrega_previa(job_dir, job['id'], out_dir); escribe_entrega(out_dir, id=job['id'], estado='EN CURSO', mp4=None, inicio=time.strftime('%Y-%m-%dT%H:%M:%S'))
     random.seed(job.get('seed', 7)); credits = []; MUST[:] = job.get('must', [])
     SRC.SEGURO = job.get('seguro', True)  # modo seguro por defecto (docs/RECURSOS.md)
     global GRADE, GRADE_PLANO
     th = CARDS.set_theme(job.get('theme', 'antiguo')); g = th.get('grade', 'calido'); GRADE = GRADES.get(g, g)
+    global THEME_KEY; THEME_KEY = json.dumps(job.get('theme', 'antiguo'), sort_keys=True, default=str)
     gp = f'{job_dir}/grado_planos.json'
     if os.path.exists(gp):
         GRADE_PLANO = json.load(open(gp))
@@ -734,8 +868,11 @@ def run(job_dir):
     if bq and job.get('licencias') == 'estricto' and job.get('stage') != 'cast': raise RuntimeError('licencias: ' + '; '.join(bq))
     align_audio(job, U, A, job_dir, out_dir)
     BANDO.clear(); BANDO.update({k: tuple(v) for k, v in job.get('bando', {}).items()}); REUSE.update(job.get('reuse', {}))
+    if job.get('anclas') and job.get('align'):
+        import anclas as ANC; U = copy.deepcopy(U); ANC.planifica(job, U, A, out_dir, AL, log)
     log('== 2/5 guion visual'); shots = build_edl_sync(job, U, A) if job.get('align') else build_edl(job, U, A)
-    if SYNC: open(f'{out_dir}/sincronia.txt', 'w').write('\n'.join(SYNC) + '\n')
+    if job.get('anclas') and job.get('align'): ANC.ajusta_contadores(job, shots, CARDS, out_dir, log)
+    escribe_sincronia(out_dir, shots, evaluada=bool(job.get('align')))
     log(f'   {len(shots)} planos')
     # PUERTA ANTI-REPETICIÓN (regla del creador, 2-12-2026): nunca el mismo clip o imagen dos veces seguidas.
     import revision as REV
@@ -751,7 +888,11 @@ def run(job_dir):
     if os.path.exists(f'{job_dir}/castq.json'): qsrc = json.load(open(f'{job_dir}/castq.json'))
     for k_, v_ in qp.items():
         QPICKS[k_] = [qsrc[k_][x] if isinstance(x, int) else x for x in v_ if not isinstance(x, int) or (k_ in qsrc and x < len(qsrc[k_]))]
-    PU.exige(job_dir, job, 'casting' if job.get('stage') == 'cast' else 'render')
+    if job.get('stage') != 'cast':
+        # REVISIÓN GLOBAL en la ruta real (engine.py jobs/<id>, la que lanza fabrica.yml): ya hay montaje, sincronía y recursos locales; todavía no se ha
+        # buscado material, ni renderizado, ni exportado nada. Si falta evidencia o falla, el motor se detiene aquí explicando por qué.
+        REV.puerta_global(job_dir, job, shots, out_dir)
+    PU.exige(job_dir, job, 'casting' if job.get('stage') == 'cast' else 'render', edl=None if job.get('stage') == 'cast' else shots)
     if job.get('stage') == 'cast':
         r_ = cast(job, U, shots, out_dir, wd); PU.marca(job_dir, 'casting_ok'); PU.marca(job_dir, 'revision_ok', False); return r_
     picks = job.get('picks', {})
@@ -812,6 +953,7 @@ def run(job_dir):
             for i_, f in enumerate([ex.submit(render_shot, s, f'{wd}/shots/{s["n"]:04d}.mp4', wd) for s in mine]):
                 f.result()
                 if i_ % 20 == 0: log(f'   plano {i_}/{len(mine)}')
+        escribe_cache_log(f'{out_dir}/cache_planos_parte{k_}.json')
         log('FIN PARTE'); open(f'{out_dir}/informe_parte{k_}.txt', 'w').write('\n'.join(LOG) + '\n'); return
     log('== 4/5 mezcla final de audio'); mix_audio(A, extra, f'{wd}/doc.wav')
     log('== 4/5 renderizando planos')
@@ -820,6 +962,7 @@ def run(job_dir):
         for k, f in enumerate(futs):
             f.result()
             if k % 20 == 0: log(f'   plano {k}/{len(shots)}')
+    escribe_cache_log(f'{out_dir}/cache_planos.json')
     log('== 5/5 montaje final')
     # trozos: [intro] + doc partido por inserciones
     inserts = sorted(job.get('inserts', []), key=lambda x: x['after_unit'])
@@ -907,11 +1050,15 @@ def run(job_dir):
     except Exception as e: log('  aviso hoja de sincronía:', e)
     make_thumbs(job, out_dir)
     log(f'FIN: {final} · {D/60:.1f} min · {os.path.getsize(final)/1e6:.0f} MB')
+    cierra_entrega_ok(job_dir, job['id'], out_dir)
     PU.marca(job_dir, 'render_hecho')
     open(f'{out_dir}/informe.txt', 'w').write('\n'.join(LOG) + '\n')
 
 if __name__ == '__main__':
     try: run(sys.argv[1])
+    except SystemExit as e:
+        if e.code not in (0, None): entrega_fallida(sys.argv[1], e.code)
+        raise
     except Exception:
-        traceback.print_exc(); os.makedirs(f'{sys.argv[1]}/out', exist_ok=True)
+        entrega_fallida(sys.argv[1], traceback.format_exc()[-400:]); traceback.print_exc(); os.makedirs(f'{sys.argv[1]}/out', exist_ok=True)
         open(f'{sys.argv[1]}/out/informe.txt', 'w').write('\n'.join(LOG) + '\n\nERROR:\n' + traceback.format_exc()); sys.exit(1)

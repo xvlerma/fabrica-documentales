@@ -1,0 +1,744 @@
+[
+{
+"n": 0,
+"t": 0.0,
+"d": 16.04,
+"unit": 1,
+"heard": "Las familias que se habían hipotecado al límite empezaron a hacer cuentas a final de mes. Las promotoras, a no vender. Y los bancos, a mirar con miedo lo que tenían en sus balances. Pero el verdadero golpe todavía no había llegado.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "FIN DE MES",
+"sub": "familias, promotoras y bancos, con miedo"
+},
+"at": "hacer cuentas a final de mes"
+}
+},
+{
+"n": 1,
+"t": 16.04,
+"d": 5.55,
+"unit": 1,
+"heard": "Vendría de Nueva York. Y tenía nombre de banco.",
+"spec": {
+"photo": "Lehman Brothers 745 Seventh Avenue",
+"src": "commons,loc,europeana",
+"at": "Vendría de Nueva York"
+}
+},
+{
+"n": 2,
+"t": 21.59,
+"d": 7.86,
+"unit": 2,
+"heard": "Nueva York, lunes quince de septiembre de dos mil ocho,",
+"spec": {
+"card": {
+"type": "title",
+"title": "El día que cayó Lehman",
+"sub": "2008",
+"num": "III"
+},
+"tr": null
+}
+},
+{
+"n": 3,
+"t": 29.46,
+"d": 3.16,
+"unit": 4,
+"heard": "ocho, una y cuarenta y cinco de la madrugada.",
+"spec": {
+"photo": "Lehman Brothers headquarters night",
+"src": "commons,loc,europeana",
+"at": "una y cuarenta y cinco de la madrugada"
+}
+},
+{
+"n": 4,
+"t": 32.61,
+"d": 8.1,
+"unit": 4,
+"heard": "Lehman Brothers, el cuarto banco de inversión de Estados Unidos, con ciento cincuenta y ocho años de historia, presenta la mayor quiebra de la historia del país. Deudas por más de",
+"spec": {
+"photo": "Lehman Brothers headquarters September 2008",
+"src": "commons,loc,europeana",
+"at": "Lehman Brothers",
+"lt": [
+"Lehman Brothers",
+"Nueva York · 15 de septiembre de 2008",
+"banca"
+]
+}
+},
+{
+"n": 5,
+"t": 40.71,
+"d": 3.85,
+"unit": 4,
+"heard": "Lehman Brothers, el cuarto banco de inversión de Estados Unidos, con ciento cincuenta y ocho años de historia, presenta la mayor quiebra de la historia del país. Deudas por más de",
+"spec": {
+"card": {
+"type": "quote",
+"text": "Lehman Brothers, el cuarto banco de inversión de Estados Unidos, con ciento cincuenta y ocho años de historia,..."
+}
+}
+},
+{
+"n": 6,
+"t": 44.56,
+"d": 14.1,
+"unit": 5,
+"heard": "de seiscientos mil millones de dólares. Más que el producto interior bruto de muchos países enteros. Por la mañana, las cámaras de televisión de todo el mundo graban la misma escena:",
+"spec": {
+"card": {
+"type": "counter",
+"to": 600000,
+"label": "millones de dólares en deudas · más de",
+"prefix": "$"
+},
+"at": "seiscientos mil millones"
+}
+},
+{
+"n": 7,
+"t": 58.67,
+"d": 2.86,
+"unit": 6,
+"heard": "empleados saliendo del edificio con sus cosas en",
+"spec": {
+"card": {
+"type": "kw",
+"word": "25.000 EMPLEOS",
+"sub": "en cajas de cartón"
+},
+"at": "empleados saliendo del edificio"
+}
+},
+{
+"n": 8,
+"t": 61.53,
+"d": 8.07,
+"unit": 6,
+"heard": "en cajas de cartón. Veinticinco mil personas se quedaban sin trabajo de golpe. ¿Cómo podía caer un gigante así? Porque llevaba años comprando,",
+"spec": {
+"photo": "Lehman Brothers employees leaving boxes 2008",
+"src": "commons,loc,europeana",
+"at": "cajas de cartón"
+}
+},
+{
+"n": 9,
+"t": 69.6,
+"d": 3.85,
+"unit": 6,
+"heard": "en cajas de cartón. Veinticinco mil personas se quedaban sin trabajo de golpe. ¿Cómo podía caer un gigante así? Porque llevaba años comprando,",
+"spec": {
+"card": {
+"type": "quote",
+"text": "en cajas de cartón. Veinticinco mil personas se quedaban sin trabajo de golpe. ¿Cómo podía caer un gigante así?..."
+}
+}
+},
+{
+"n": 10,
+"t": 73.45,
+"d": 19.3,
+"unit": 7,
+"heard": "empaquetando y revendiendo lo mismo que había hundido las casas americanas: hipotecas que nunca se iban a pagar. Y cuando esos paquetes dejaron de valer nada, nadie quiso rescatarlo. Tres semanas después, su presidente, Richard Fuld, tuvo que explicarse ante",
+"spec": {
+"card": {
+"type": "kw",
+"word": "SUBPRIME",
+"sub": "hipotecas empaquetadas y revendidas"
+},
+"at": "empaquetando y revendiendo"
+}
+},
+{
+"n": 11,
+"t": 92.74,
+"d": 3.25,
+"unit": 8,
+"heard": "ante el Congreso de los Estados Unidos.",
+"spec": {
+"photo": "United States Capitol 2008",
+"src": "commons,loc,europeana",
+"at": "el Congreso de los Estados Unidos"
+}
+},
+{
+"n": 12,
+"t": 95.99,
+"d": 5.96,
+"unit": 9,
+"heard": "Me despierto cada noche preguntándome qué podría haber hecho de otra manera.",
+"spec": {
+"card": {
+"type": "quote",
+"text": "Me despierto cada noche preguntándome qué podría haber hecho de otra manera.",
+"attrib": "Richard Fuld ante el Congreso de EE. UU. · 6 de octubre de 2008 (traducción)"
+},
+"at": "Me despierto"
+}
+},
+{
+"n": 13,
+"t": 101.96,
+"d": 2.82,
+"unit": 11,
+"heard": "Lo que vino después se llamó pánico.",
+"spec": {
+"photo": "New York Stock Exchange trading floor",
+"src": "commons,loc,europeana",
+"at": "Lo que vino después se llamó pánico"
+}
+},
+{
+"n": 14,
+"t": 104.78,
+"d": 5.59,
+"unit": 11,
+"heard": "Las bolsas se desploman. Los bancos dejan de fiarse unos de otros. En Estados Unidos, el Gobierno rescata a la mayor aseguradora del mundo.",
+"spec": {
+"photo": "Wall Street October 2008",
+"src": "commons,loc,europeana",
+"at": "Las bolsas se desploman"
+}
+},
+{
+"n": 15,
+"t": 110.37,
+"d": 3.85,
+"unit": 11,
+"heard": "Las bolsas se desploman. Los bancos dejan de fiarse unos de otros. En Estados Unidos, el Gobierno rescata a la mayor aseguradora del mundo.",
+"spec": {
+"card": {
+"type": "quote",
+"text": "Las bolsas se desploman. Los bancos dejan de fiarse unos de otros. En Estados Unidos, el Gobierno rescata a la mayor..."
+}
+}
+},
+{
+"n": 16,
+"t": 114.22,
+"d": 9.55,
+"unit": 11,
+"heard": "En Europa caen bancos en Islandia, en Irlanda, en Bélgica, en el Reino Unido. La Bolsa española no se libró.",
+"spec": {
+"card": {
+"type": "map",
+"title": "El contagio · otoño de 2008",
+"bbox": [
+-75,
+25,
+30,
+66
+],
+"points": [
+{
+"name": "Nueva York",
+"lon": -74.0,
+"lat": 40.7,
+"big": 1
+},
+{
+"name": "Reikiavik",
+"lon": -21.9,
+"lat": 64.1
+},
+{
+"name": "Dublín",
+"lon": -6.26,
+"lat": 53.35
+},
+{
+"name": "Londres",
+"lon": -0.13,
+"lat": 51.51
+},
+{
+"name": "Bruselas",
+"lon": 4.35,
+"lat": 50.85
+},
+{
+"name": "Madrid",
+"lon": -3.7,
+"lat": 40.42
+}
+],
+"arrows": [
+{
+"path": [
+[
+-74.0,
+40.7
+],
+[
+-30,
+50
+],
+[
+-6.26,
+53.35
+]
+]
+},
+{
+"path": [
+[
+-74.0,
+40.7
+],
+[
+-35,
+42
+],
+[
+-3.7,
+40.42
+]
+]
+}
+]
+},
+"at": "En Europa caen bancos"
+}
+},
+{
+"n": 17,
+"t": 123.77,
+"d": 15.19,
+"unit": 12,
+"heard": "El Ibex treinta y cinco, el índice de las grandes empresas cotizadas, cerró dos mil ocho con una caída de casi el cuarenta por ciento. El peor año de su historia. Tres de octubre de dos mil ocho.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 39.4,
+"dec": 1,
+"prefix": "−",
+"suffix": " %",
+"label": "caída del Ibex 35 en 2008 · el peor año de su historia"
+},
+"at": "El Ibex treinta y cinco"
+}
+},
+{
+"n": 18,
+"t": 138.96,
+"d": 5.28,
+"unit": 13,
+"heard": "El Congreso de Estados Unidos aprueba, al segundo intento, un plan de rescate de",
+"spec": {
+"photo": "United States Capitol 2008",
+"src": "commons,loc,europeana",
+"at": "El Congreso de Estados Unidos"
+}
+},
+{
+"n": 19,
+"t": 144.24,
+"d": 13.5,
+"unit": 13,
+"heard": "de setecientos mil millones de dólares para comprar los activos tóxicos de los bancos. Unos días antes lo había rechazado y Wall Street había vivido su mayor caída en puntos de la historia.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 700000,
+"label": "millones de dólares · plan de rescate de EE. UU. (TARP)",
+"prefix": "$"
+},
+"at": "setecientos mil millones"
+}
+},
+{
+"n": 20,
+"t": 157.74,
+"d": 20.17,
+"unit": 14,
+"heard": "En España, el Gobierno aprueba en octubre un fondo de hasta cincuenta mil millones de euros para comprar activos a los bancos y avales públicos de hasta cien mil millones para que pudieran seguir financiándose. Y España, que juraba estar a salvo, descubrió que el problema no era americano.",
+"spec": {
+"card": {
+"type": "list",
+"header": "España · octubre de 2008",
+"items": [
+[
+"Fondo de Adquisición de Activos Financieros",
+"hasta 50.000 millones"
+],
+[
+"Avales del Estado a la banca",
+"hasta 100.000 millones"
+]
+]
+},
+"at": "En España, el Gobierno aprueba"
+}
+},
+{
+"n": 21,
+"t": 177.91,
+"d": 31.62,
+"unit": 15,
+"heard": "Era suyo. Porque aquí no había hipotecas basura empaquetadas: había algo peor. Un país entero endeudado para comprar casas que valían mucho menos de lo que se había pagado por ellas. En septiembre de dos mil ocho, el presidente del Gobierno llegó a presumir en Nueva York de que la banca española era probablemente la más sólida del mundo. Y en parte lo parecía: los grandes bancos no habían comprado apenas aquellos paquetes tóxicos americanos.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "DEUDA",
+"sub": "familias endeudadas por casas que valían menos"
+},
+"at": "era suyo"
+}
+},
+{
+"n": 22,
+"t": 209.53,
+"d": 3.85,
+"unit": 16,
+"heard": "El veneno estaba en otro sitio. En los balances de las cajas. Y en los pisos sin vender.",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/49be11ba-9707-4418-892f-6440055b996c.png",
+"at": "El veneno estaba en otro sitio"
+}
+},
+{
+"n": 23,
+"t": 213.38,
+"d": 3.5,
+"unit": 16,
+"heard": "El veneno estaba en otro sitio. En los balances de las cajas. Y en los pisos sin vender.",
+"spec": {
+"card": {
+"type": "quote",
+"text": "El veneno estaba en otro sitio. En los balances de las cajas. Y en los pisos sin vender."
+}
+}
+},
+{
+"n": 24,
+"t": 216.88,
+"d": 21.49,
+"unit": 17,
+"heard": "La deuda de las familias españolas superaba ya el ochenta por ciento de todo lo que producía el país en un año. Y el crédito a promotores y constructoras pasaba del cuarenta por ciento. De hecho, el primer gran golpe había llegado aquí dos meses antes que Lehman. Julio de dos mil ocho. La inmobiliaria",
+"spec": {
+"card": {
+"type": "split",
+"left": {
+"title": "Deuda de las familias",
+"lines": [
+"Más del 80 % del PIB"
+]
+},
+"right": {
+"title": "Crédito al ladrillo",
+"lines": [
+"Cerca del 42 % del PIB",
+"a promotoras y constructoras"
+]
+},
+"strike": false
+},
+"at": "La deuda de las familias españolas"
+}
+},
+{
+"n": 25,
+"t": 238.37,
+"d": 3.86,
+"unit": 18,
+"heard": "Martinsa-Fadesa, una de las mayores del país, se declara",
+"spec": {
+"photo": "Martinsa Fadesa",
+"src": "commons,loc,europeana",
+"at": "Martinsa-Fadesa",
+"lt": null
+}
+},
+{
+"n": 26,
+"t": 242.23,
+"d": 9.4,
+"unit": 18,
+"heard": "en concurso de acreedores. La mayor suspensión de pagos de la historia de España. Mientras tanto, el Gobierno seguía",
+"spec": {
+"card": {
+"type": "kw",
+"word": "CONCURSO DE ACREEDORES",
+"sub": "la mayor suspensión de pagos de España"
+},
+"at": "concurso de acreedores"
+}
+},
+{
+"n": 27,
+"t": 251.63,
+"d": 5.02,
+"unit": 19,
+"heard": "evitando una palabra. Durante la primera mitad de dos mil ocho,",
+"spec": {
+"card": {
+"type": "kw",
+"word": "«DESACELERACIÓN»",
+"sub": "la palabra que se usó durante meses"
+},
+"at": "evitando una palabra"
+}
+},
+{
+"n": 28,
+"t": 256.65,
+"d": 14.26,
+"unit": 19,
+"heard": "el presidente habló de desaceleración, de dificultades, de un ajuste. Hasta el verano no pronunció en público la palabra crisis. Pero ya daba igual cómo se llamara. Porque en las obras de toda España, una tras otra,",
+"spec": {
+"photo": "Zapatero 2008",
+"src": "commons,loc,europeana",
+"at": "el presidente habló de desaceleración"
+}
+},
+{
+"n": 29,
+"t": 270.91,
+"d": 3.85,
+"unit": 19,
+"heard": "el presidente habló de desaceleración, de dificultades, de un ajuste. Hasta el verano no pronunció en público la palabra crisis. Pero ya daba igual cómo se llamara. Porque en las obras de toda España, una tras otra,",
+"spec": {
+"card": {
+"type": "quote",
+"text": "el presidente habló de desaceleración, de dificultades, de un ajuste. Hasta el verano no pronunció en público la..."
+}
+}
+},
+{
+"n": 30,
+"t": 274.76,
+"d": 6.8,
+"unit": 20,
+"heard": "las hormigoneras se paraban. Y lo que venía detrás de ellas era el paro.",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/066824dc-d230-4cf3-825a-1724a5bd1a5b.png",
+"at": "las hormigoneras se paraban"
+}
+},
+{
+"n": 31,
+"t": 281.56,
+"d": 1.6,
+"unit": 21,
+"heard": "Sonda de recursos IA existentes.",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/9549e278-6093-40ce-8e4c-cbb054b6cc74.png"
+}
+},
+{
+"n": 32,
+"t": 283.16,
+"d": 1.6,
+"unit": 21,
+"heard": "existentes. Sonda de recursos",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/e0ba05df-1da6-49a5-a27c-c4f06c734c38.png"
+}
+},
+{
+"n": 33,
+"t": 284.76,
+"d": 1.6,
+"unit": 21,
+"heard": "IA existentes. Sonda",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/80f6f6ae-7b8c-401a-87aa-1e863af39959.png"
+}
+},
+{
+"n": 34,
+"t": 286.36,
+"d": 1.6,
+"unit": 21,
+"heard": "de recursos IA existentes.",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/d56a248d-5b3e-426e-a6f2-a8c619700eea.png"
+}
+},
+{
+"n": 35,
+"t": 287.96,
+"d": 1.6,
+"unit": 21,
+"heard": "Sonda de recursos",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/ce60f8e8-08d0-4672-8296-e86f4d7bd230.png"
+}
+},
+{
+"n": 36,
+"t": 289.56,
+"d": 1.6,
+"unit": 21,
+"heard": "IA existentes.",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/f412b25f-6bbc-4d54-96c0-f7bc8bca3471.png"
+}
+},
+{
+"n": 37,
+"t": 291.16,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/29dcef3a-af29-41fe-9fe8-fe36a9f310ec.png"
+}
+},
+{
+"n": 38,
+"t": 292.76,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/17ed8462-e5f5-4057-ab8e-a74191f2097c.png"
+}
+},
+{
+"n": 39,
+"t": 294.36,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/e169598d-ad5e-44eb-b360-3a0b2d377908.png"
+}
+},
+{
+"n": 40,
+"t": 295.96,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/ecef8cc3-f616-4c7a-9e18-aac7145d5ea4.png"
+}
+},
+{
+"n": 41,
+"t": 297.56,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/deb1189f-d92b-4b16-aade-db5ef1a8d7b1.png"
+}
+},
+{
+"n": 42,
+"t": 299.16,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/eedbb653-08d4-423c-82fb-2319d53d3417.png"
+}
+},
+{
+"n": 43,
+"t": 300.76,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/3ec457f6-0edc-43f5-9787-6efbf631953f.png"
+}
+},
+{
+"n": 44,
+"t": 302.36,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/606e64dd-e185-461f-ba9d-cf6495b1469f.png"
+}
+},
+{
+"n": 45,
+"t": 303.96,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/49be11ba-9707-4418-892f-6440055b996c.png"
+}
+},
+{
+"n": 46,
+"t": 305.56,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/066824dc-d230-4cf3-825a-1724a5bd1a5b.png"
+}
+},
+{
+"n": 47,
+"t": 307.16,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/369e5679-71fe-432f-8860-15c4314a572a.png"
+}
+},
+{
+"n": 48,
+"t": 308.76,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/043dd749-5d9c-4d20-b260-f3ff7cd4584e.png"
+}
+},
+{
+"n": 49,
+"t": 310.36,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/af546ce3-8b4f-4dfb-b4e0-4e105c0be956.png"
+}
+},
+{
+"n": 50,
+"t": 311.96,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/f68fc3e0-292c-4f90-91af-200c7907bd94.png"
+}
+},
+{
+"n": 51,
+"t": 313.56,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/36f0162a-6e63-48f4-b028-95d2d7b2fbf3.png"
+}
+},
+{
+"n": 52,
+"t": 315.16,
+"d": 1.6,
+"unit": 21,
+"heard": "",
+"spec": {
+"ai": "https://www.figma.com/api/mcp/asset/af164b05-fbb5-4f33-b4e2-4354cdd4f14e.png"
+}
+}
+]

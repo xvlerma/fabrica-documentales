@@ -1,0 +1,698 @@
+[
+{
+"n": 0,
+"t": 0.0,
+"d": 6.0,
+"unit": 0,
+"heard": "",
+"spec": {
+"card": {
+"type": "title",
+"title": "El helicóptero",
+"sub": "Jueves 20 de diciembre de 2001",
+"num": "V"
+},
+"tr": null
+}
+},
+{
+"n": 1,
+"t": 6.0,
+"d": 2.86,
+"unit": 2,
+"heard": "Día veinte. Por la mañana, las",
+"spec": {
+"card": {
+"type": "counter",
+"from": 19,
+"to": 20,
+"label": "del corralito · jueves 20 de diciembre",
+"prefix": "DÍA "
+},
+"at": "Día veinte"
+}
+},
+{
+"n": 2,
+"t": 8.86,
+"d": 3.52,
+"unit": 2,
+"heard": "las Madres de Plaza de Mayo hacen su ronda de los jueves,",
+"spec": {
+"photo": "casarosada2009",
+"src": "commons",
+"at": "Madres de Plaza de Mayo",
+"lt": [
+"Plaza de Mayo",
+"Casa Rosada · foto de 2009"
+]
+}
+},
+{
+"n": 3,
+"t": 12.38,
+"d": 4.28,
+"unit": 2,
+"heard": "como cada semana desde mil novecientos setenta y siete. Y",
+"spec": {
+"card": {
+"type": "kw",
+"word": "CADA JUEVES · DESDE 1977",
+"sub": "la ronda de las Madres"
+},
+"at": "como cada semana"
+}
+},
+{
+"n": 4,
+"t": 16.66,
+"d": 3.8,
+"unit": 2,
+"heard": "Y la policía montada carga contra ellas.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "CARGA LA POLICÍA MONTADA",
+"sub": "contra las Madres · jueves 20 de diciembre"
+},
+"at": "la policía montada"
+}
+},
+{
+"n": 5,
+"t": 20.46,
+"d": 7.18,
+"unit": 3,
+"heard": "Las imágenes de los caballos contra mujeres de setenta años con pañuelos blancos dan la vuelta al país en minutos.",
+"spec": {
+"photo": "crisis20dic2001",
+"src": "commons",
+"at": "Las imágenes de los caballos"
+}
+},
+{
+"n": 6,
+"t": 27.64,
+"d": 5.97,
+"unit": 3,
+"heard": "Y desde el mediodía, la Plaza de Mayo se convierte en un campo de batalla.",
+"spec": {
+"photo": "obelisco20dic2001",
+"src": "commons",
+"at": "Y desde el mediodía"
+}
+},
+{
+"n": 7,
+"t": 33.61,
+"d": 5.0,
+"unit": 4,
+"heard": "Jóvenes, motoqueros, empleados, estudiantes. Se enfrentan a la policía",
+"spec": {
+"photo": "saqueos20dic2001",
+"src": "commons",
+"at": "Jóvenes"
+}
+},
+{
+"n": 8,
+"t": 38.61,
+"d": 6.08,
+"unit": 4,
+"heard": "en la avenida de Mayo, en la diagonal, en las calles que rodean la plaza. Piedras contra balas de goma.",
+"spec": {
+"photo": "avenidademayo2010",
+"src": "commons",
+"at": "en la avenida de Mayo",
+"lt": [
+"Avenida de Mayo",
+"foto de 2010"
+]
+}
+},
+{
+"n": 9,
+"t": 44.69,
+"d": 2.9,
+"unit": 4,
+"heard": "Y no solo de goma.",
+"spec": {
+"photo": "placabenedetto",
+"src": "commons",
+"at": "Y no solo de goma"
+}
+},
+{
+"n": 10,
+"t": 47.59,
+"d": 5.1,
+"unit": 5,
+"heard": "Ese jueves, en el centro de Buenos Aires, mueren cinco personas.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 5,
+"label": "muertos en el centro de Buenos Aires · jueves 20"
+},
+"at": "Ese jueves"
+}
+},
+{
+"n": 11,
+"t": 52.69,
+"d": 3.16,
+"unit": 5,
+"heard": "Varias por disparos de armas de fuego.",
+"spec": {
+"photo": "placagastonriva",
+"src": "commons",
+"at": "Varias por disparos"
+}
+},
+{
+"n": 12,
+"t": 55.85,
+"d": 8.11,
+"unit": 5,
+"heard": "En todo el país, entre el diecinueve y el veinte, la cifra más citada es de treinta y nueve muertos.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 39,
+"label": "muertos en todo el país · cifra más citada, 19-20 de diciembre"
+},
+"at": "En todo el país"
+}
+},
+{
+"n": 13,
+"t": 63.97,
+"d": 5.96,
+"unit": 6,
+"heard": "Mientras tanto, dentro de la Casa Rosada, De la Rúa sigue buscando un acuerdo.",
+"spec": {
+"photo": "casarosada2009",
+"src": "commons",
+"at": "Mientras tanto",
+"lt": [
+"Casa Rosada",
+"foto de 2009"
+]
+}
+},
+{
+"n": 14,
+"t": 69.93,
+"d": 5.76,
+"unit": 6,
+"heard": "A media tarde habla al país y vuelve a ofrecer al peronismo compartir el Gobierno.",
+"spec": {
+"photo": "casarosada2019",
+"src": "commons",
+"at": "A media tarde habla"
+}
+},
+{
+"n": 15,
+"t": 75.69,
+"d": 4.62,
+"unit": 6,
+"heard": "La respuesta llega enseguida. Es un no.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "LA RESPUESTA: NO",
+"sub": "el peronismo rechaza compartir el Gobierno"
+},
+"at": "La respuesta llega"
+}
+},
+{
+"n": 16,
+"t": 80.31,
+"d": 4.38,
+"unit": 7,
+"heard": "Yo no me aferro a un cargo. Poco después, el presidente",
+"spec": {
+"card": {
+"type": "quote",
+"text": "Yo no me aferro a un cargo.",
+"attrib": "Fernando de la Rúa · 20 de diciembre de 2001"
+},
+"at": "Yo no me aferro"
+}
+},
+{
+"n": 17,
+"t": 84.69,
+"d": 3.1,
+"unit": 8,
+"heard": "escribe su renuncia a mano. Una carta breve",
+"spec": {
+"card": {
+"type": "kw",
+"word": "RENUNCIA A MANO",
+"sub": "carta breve dirigida al Congreso"
+},
+"at": "escribe su renuncia"
+}
+},
+{
+"n": 18,
+"t": 87.79,
+"d": 2.44,
+"unit": 8,
+"heard": "dirigida al Congreso. La firma.",
+"spec": {
+"photo": "congreso2012",
+"src": "commons",
+"at": "dirigida al Congreso",
+"lt": [
+"Congreso",
+"foto de 2012"
+]
+}
+},
+{
+"n": 19,
+"t": 90.23,
+"d": 4.18,
+"unit": 8,
+"heard": "Y pregunta cómo puede salir del edificio.",
+"spec": {
+"photo": "casarosada2019",
+"src": "commons",
+"at": "Y pregunta cómo puede salir"
+}
+},
+{
+"n": 20,
+"t": 94.41,
+"d": 4.3,
+"unit": 9,
+"heard": "La plaza está tomada. Las calles de alrededor, también.",
+"spec": {
+"photo": "saqueos20dic2001",
+"src": "commons",
+"at": "La plaza está tomada"
+}
+},
+{
+"n": 21,
+"t": 98.71,
+"d": 4.44,
+"unit": 9,
+"heard": "Salir en coche es imposible. Solo queda un camino.",
+"spec": {
+"photo": "obelisco20dic2001",
+"src": "commons",
+"at": "Salir en coche"
+}
+},
+{
+"n": 22,
+"t": 103.15,
+"d": 1.93,
+"unit": 9,
+"heard": "Hacia arriba.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "HACIA ARRIBA",
+"sub": "la única salida"
+},
+"at": "Hacia arriba"
+}
+},
+{
+"n": 23,
+"t": 105.08,
+"d": 3.38,
+"unit": 11,
+"heard": "Pasadas las siete y media de la tarde, Fernando de la Rúa",
+"spec": {
+"card": {
+"type": "kw",
+"word": "JUEVES 20 · PASADAS LAS 19:30",
+"sub": "diciembre de 2001"
+},
+"at": "Pasadas las siete"
+}
+},
+{
+"n": 24,
+"t": 108.46,
+"d": 1.86,
+"unit": 11,
+"heard": "Rúa sube a la azotea.",
+"spec": {
+"photo": "casarosada2009",
+"src": "commons",
+"at": "sube a la azotea"
+}
+},
+{
+"n": 25,
+"t": 110.32,
+"d": 4.74,
+"unit": 11,
+"heard": "El helicóptero presidencial, un Sikorsky blanco, despega de la Casa Rosada",
+"spec": {
+"photo": "sikorsky2013",
+"src": "commons",
+"at": "El helicóptero presidencial",
+"lt": [
+"Helicóptero presidencial",
+"mismo modelo · foto de 2013"
+]
+}
+},
+{
+"n": 26,
+"t": 115.06,
+"d": 2.48,
+"unit": 11,
+"heard": "rumbo a la residencia de Olivos.",
+"spec": {
+"photo": "olivos2006",
+"src": "commons",
+"at": "rumbo a la residencia",
+"lt": [
+"Olivos",
+"Quinta de Olivos · foto de 2006"
+]
+}
+},
+{
+"n": 27,
+"t": 117.54,
+"d": 4.04,
+"unit": 11,
+"heard": "Abajo, en la plaza, la gente lo ve alejarse.",
+"spec": {
+"photo": "saqueos20dic2001",
+"src": "commons",
+"at": "Abajo, en la plaza"
+}
+},
+{
+"n": 28,
+"t": 121.58,
+"d": 3.82,
+"unit": 11,
+"heard": "Y aplaude. Con rabia.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "APLAUDE · CON RABIA",
+"sub": "la plaza lo ve alejarse"
+},
+"at": "Y aplaude"
+}
+},
+{
+"n": 29,
+"t": 125.4,
+"d": 3.92,
+"unit": 12,
+"heard": "En la plaza, alguien levanta una cacerola hacia el cielo.",
+"spec": {
+"photo": "cacerolazo2002",
+"src": "commons",
+"at": "En la plaza, alguien levanta",
+"lt": [
+"Cacerola",
+"cacerolazo de 2002"
+]
+}
+},
+{
+"n": 30,
+"t": 129.32,
+"d": 5.86,
+"unit": 12,
+"heard": "Otros silban. Otros lloran. Hay quien jura que nunca olvidará el sonido de aquellas",
+"spec": {
+"photo": "corralito20020208",
+"src": "commons",
+"at": "Otros silban"
+}
+},
+{
+"n": 31,
+"t": 135.18,
+"d": 3.22,
+"unit": 12,
+"heard": "aspas mezclado con el de miles de cacerolas.",
+"spec": {
+"photo": "sikorsky2013",
+"src": "commons",
+"at": "aspas"
+}
+},
+{
+"n": 32,
+"t": 138.4,
+"d": 4.67,
+"unit": 12,
+"heard": "El poder, literalmente, se iba volando.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "EL PODER SE IBA VOLANDO",
+"sub": ""
+},
+"at": "El poder"
+}
+},
+{
+"n": 33,
+"t": 143.08,
+"d": 4.52,
+"unit": 13,
+"heard": "Es la imagen que resume la crisis de dos mil uno. Un presidente que",
+"spec": {
+"photo": "cacerolazo2002",
+"src": "commons",
+"at": "Es la imagen que resume"
+}
+},
+{
+"n": 34,
+"t": 147.6,
+"d": 2.66,
+"unit": 13,
+"heard": "llega a la Casa Rosada en coche oficial y",
+"spec": {
+"photo": "casarosada2009",
+"src": "commons",
+"at": "llega a la Casa Rosada",
+"lt": [
+"Casa Rosada",
+"foto de 2009"
+]
+}
+},
+{
+"n": 35,
+"t": 150.26,
+"d": 1.6,
+"unit": 13,
+"heard": "se va por los aires,",
+"spec": {
+"photo": "sikorsky2013",
+"src": "commons",
+"at": "se va por los aires"
+}
+},
+{
+"n": 36,
+"t": 151.86,
+"d": 4.17,
+"unit": 13,
+"heard": "porque por tierra ya no hay país que lo deje pasar.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "POR TIERRA · YA NO HAY PAÍS",
+"sub": ""
+},
+"at": "porque por tierra"
+}
+},
+{
+"n": 37,
+"t": 156.03,
+"d": 5.28,
+"unit": 14,
+"heard": "Y hay un epílogo que casi nadie recuerda. A la mañana siguiente,",
+"spec": {
+"card": {
+"type": "kw",
+"word": "UN EPÍLOGO",
+"sub": "que casi nadie recuerda"
+},
+"at": "Y hay un epílogo"
+}
+},
+{
+"n": 38,
+"t": 161.31,
+"d": 3.96,
+"unit": 14,
+"heard": "viernes veintiuno, De la Rúa, ya sin cargo,",
+"spec": {
+"card": {
+"type": "counter",
+"from": 20,
+"to": 21,
+"label": "de diciembre · viernes, poco antes de las nueve",
+"prefix": "DÍA "
+},
+"at": "viernes veintiuno"
+}
+},
+{
+"n": 39,
+"t": 165.27,
+"d": 6.5,
+"unit": 14,
+"heard": "vuelve a la Casa Rosada poco antes de las nueve. Tiene una última firma pendiente:",
+"spec": {
+"photo": "casarosada2009",
+"src": "commons",
+"at": "vuelve a la Casa Rosada",
+"lt": [
+"Casa Rosada",
+"foto de 2009"
+]
+}
+},
+{
+"n": 40,
+"t": 171.77,
+"d": 4.4,
+"unit": 14,
+"heard": "deroga el estado de sitio que él mismo había decretado.",
+"spec": {
+"video": "discurso19dic2001",
+"src": "commons",
+"at": "deroga el estado de sitio",
+"lt": [
+"Estado de sitio · 19 de diciembre de 2001",
+"Cadena nacional, Televisión Pública · el decreto que luego deroga"
+]
+}
+},
+{
+"n": 41,
+"t": 176.17,
+"d": 4.71,
+"unit": 14,
+"heard": "Luego se marcha. Esta vez, por la puerta.",
+"spec": {
+"photo": "casarosada2019",
+"src": "commons",
+"at": "Luego se marcha"
+}
+},
+{
+"n": 42,
+"t": 180.89,
+"d": 4.7,
+"unit": 15,
+"heard": "Pero cuando el ruido del helicóptero se apaga, queda la pregunta de verdad.",
+"spec": {
+"photo": "congreso2012",
+"src": "commons",
+"at": "Pero cuando el ruido"
+}
+},
+{
+"n": 43,
+"t": 185.59,
+"d": 6.8,
+"unit": 15,
+"heard": "Argentina no tiene presidente. No tiene ministro de Economía. No puede pagar su deuda.",
+"spec": {
+"card": {
+"type": "list",
+"header": "Argentina, esa noche",
+"items": [
+[
+"Sin presidente",
+""
+],
+[
+"Sin ministro de Economía",
+""
+],
+[
+"Sin poder pagar su deuda",
+""
+],
+[
+"Ahorros dentro de los bancos",
+"de millones de personas"
+]
+]
+},
+"at": "Argentina no tiene"
+}
+},
+{
+"n": 44,
+"t": 192.39,
+"d": 4.88,
+"unit": 15,
+"heard": "Y los ahorros de millones de personas siguen dentro de los bancos.",
+"spec": {
+"photo": "corralito20020206",
+"src": "commons",
+"at": "Y los ahorros"
+}
+},
+{
+"n": 45,
+"t": 197.27,
+"d": 3.3,
+"unit": 16,
+"heard": "¿Quién los iba a sacar de ahí? La respuesta llegaría en",
+"spec": {
+"photo": "corralito20020213",
+"src": "commons",
+"at": "¿Quién los iba"
+}
+},
+{
+"n": 46,
+"t": 200.57,
+"d": 2.12,
+"unit": 16,
+"heard": "en once días. Y de la mano de",
+"spec": {
+"card": {
+"type": "counter",
+"to": 11,
+"label": "días · hasta que el país tuvo otro presidente",
+"anim": "rapida"
+},
+"at": "once días"
+}
+},
+{
+"n": 47,
+"t": 202.69,
+"d": 6.21,
+"unit": 16,
+"heard": "de cinco presidentes distintos.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 5,
+"label": "presidentes distintos"
+},
+"at": "cinco presidentes"
+}
+}
+]

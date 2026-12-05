@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ej13: busca en Wikimedia Commons con ficha verificable (licencia, autor, fecha, descripción) y guarda miniaturas.
 Uso: ej13_buscar.py <dir_salida> < consultas (una por línea). Solo lectura de Commons; no baja originales."""
-import sys, os, json, urllib.parse, urllib.request, re, html
+import time, sys, os, json, urllib.parse, urllib.request, re, html
 API = 'https://commons.wikimedia.org/w/api.php'
 UA = {'User-Agent': 'DocuVoxFabrica/1.0 (investigacion de recursos; contacto: repo xvlerma/fabrica-documentales)'}
 def get(url):
@@ -14,6 +14,7 @@ for qi, q in enumerate([l.strip() for l in sys.stdin if l.strip()]):
     p = {'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': q + ' filetype:bitmap', 'gsrnamespace': 6,
          'gsrlimit': 14, 'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', 'iiurlwidth': 480,
          'iiextmetadatafilter': 'LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit|Categories|UsageTerms|Copyrighted'}
+    time.sleep(2.5)
     try:
         j = json.loads(get(API + '?' + urllib.parse.urlencode(p)))
     except Exception as e:

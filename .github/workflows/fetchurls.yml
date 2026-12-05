@@ -2,6 +2,10 @@ name: fetchurls
 on:
   push:
     paths: ['jobs/*/.fetch']
+  workflow_dispatch:
+    inputs:
+      job: {description: 'jobs/<id>', required: true}
+      urls: {description: 'JSON {clave: url} (no se guarda en el repo)', required: true}
 permissions:
   contents: write
 concurrency:
@@ -16,9 +20,12 @@ jobs:
           fetch-depth: 2
       - run: pip install -q pillow
       - name: descargar
+        env:
+          URLS: ${{ inputs.urls }}
         run: |
-          F=$(git diff --name-only HEAD~1 HEAD | grep '/.fetch$' | head -1); J=$(dirname $F)
-          python3 fabrica/fetchurls.py $J
+          if [ -n "${{ inputs.job }}" ]; then J="${{ inputs.job }}"; printf '%s' "$URLS" > "$J/weave_urls.json"
+          else F=$(git diff --name-only HEAD~1 HEAD | grep '/.fetch$' | head -1); J=$(dirname $F); fi
+          python3 fabrica/fetchurls.py $J; rm -f "$J/weave_urls.json"
       - name: guardar
         run: |
           git config user.name "fabrica"; git config user.email "fabrica@users.noreply.github.com"

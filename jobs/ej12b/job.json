@@ -121,11 +121,40 @@
  "title": "Ej12 · tramo Lehman · montaje B",
  "stage": "cast",
  "align": true,
- "parts": 2,
+ "parts": 1,
  "perfil": "mixto",
  "intro": [],
  "picks": {},
- "qpicks": {},
+ "qpicks": {
+  "photo:Lehman Brothers 745 Seventh Avenue": [
+   6,
+   5,
+   7
+  ],
+  "photo:Lehman Brothers headquarters September 2008": [
+   1,
+   0
+  ],
+  "photo:United States Capitol 2008": [
+   3,
+   4
+  ],
+  "photo:New York Stock Exchange trading floor": [
+   6,
+   4
+  ],
+  "photo:Residencial Francisco Hernando Seseña": [
+   3,
+   1
+  ],
+  "photo:Zapatero 2008": [
+   0,
+   1
+  ],
+  "photo:Martinsa Fadesa": [
+   1
+  ]
+ },
  "brand": {
   "mosca": true,
   "outro": false
@@ -182,7 +211,7 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "Lehman Brothers headquarters night",
+     "photo": "Lehman Brothers headquarters September 2008",
      "src": "commons,loc,europeana",
      "at": "una y cuarenta y cinco de la madrugada"
     },
@@ -321,7 +350,7 @@
      "at": "Lo que vino después se llamó pánico"
     },
     {
-     "photo": "Wall Street October 2008",
+     "photo": "New York Stock Exchange trading floor",
      "src": "commons,loc,europeana",
      "at": "Las bolsas se desploman"
     },
@@ -530,13 +559,21 @@
     {
      "card": {
       "type": "kw",
+      "word": "LA BANCA «MÁS SÓLIDA»",
+      "sub": "según el presidente, en Nueva York · septiembre de 2008"
+     },
+     "at": "la banca española"
+    },
+    {
+     "card": {
+      "type": "kw",
       "word": "LAS CAJAS",
       "sub": "ladrillo en sus balances"
      },
      "at": "balances de las cajas"
     },
     {
-     "photo": "Palacio de la Moncloa",
+     "photo": "Residencial Francisco Hernando Seseña",
      "src": "commons",
      "at": "sin vender"
     }
@@ -640,8 +677,11 @@
    "voice": "NAR",
    "shots": [
     {
-     "photo": "obra paralizada España crisis 2009",
-     "src": "commons",
+     "card": {
+      "type": "kw",
+      "word": "LAS OBRAS SE PARAN",
+      "sub": "una tras otra, en toda España"
+     },
      "at": "las hormigoneras se paraban"
     },
     {
@@ -654,45 +694,6 @@
     }
    ],
    "url": "jobs/ej12b/voz/SDDAiY1f7qgXIeveBRj3.mp3"
-  },
-  {
-   "k": "N",
-   "text": "Sonda de candidatos. Sonda de candidatos. Sonda de candidatos. Sonda de candidatos. Sonda de candidatos. Sonda de candidatos. ",
-   "voice": "NAR",
-   "shots": [
-    {
-     "photo": "grúa torre edificio sin terminar crisis España",
-     "src": "commons"
-    },
-    {
-     "photo": "Seseña El Quiñón obras paradas",
-     "src": "commons"
-    },
-    {
-     "photo": "obra paralizada España crisis 2009",
-     "src": "commons"
-    },
-    {
-     "photo": "urbanización abandonada Toledo crisis inmobiliaria",
-     "src": "commons"
-    },
-    {
-     "photo": "AIG headquarters 2008",
-     "src": "commons"
-    },
-    {
-     "photo": "Lehman Brothers employees boxes",
-     "src": "commons"
-    },
-    {
-     "photo": "Richard Fuld 2008",
-     "src": "commons"
-    },
-    {
-     "photo": "Bolsa de Madrid 2008",
-     "src": "commons"
-    }
-   ]
   }
  ]
 }

@@ -167,10 +167,12 @@ def f_list(spec, t, D):
     return fr
 
 def f_timeline(spec, t, D):
-    fr = bg(spec.get('seed', 51)); ev = spec['events']; n = len(ev)
-    y = H / 2 + 20; x0, x1 = 220, W - 220
+    """Cronología. Opciones (todas opcionales, sin ellas la salida es idéntica a la anterior): scale (tamaño de fechas y textos),
+    draw (segundos que tarda en trazarse la línea), x0/x1 (extremos de la línea), between (rótulo sobre la línea entre el primer y el último hecho)."""
+    fr = bg(spec.get('seed', 51)); ev = spec['events']; n = len(ev); sc = spec.get('scale', 1.0)
+    y = H / 2 + 20; x0, x1 = spec.get('x0', 220), spec.get('x1', W - 220)
     if spec.get('header'): put(fr, text_layer(CASE(spec['header']), font('cinzel600', 50), GOLD, TR(0.12)), W / 2, 150, ease(t / .8))
-    p = ease((t - .3) / (D * 0.6)); d = ImageDraw.Draw(fr)
+    p = ease((t - .3) / spec.get('draw', D * 0.6)); d = ImageDraw.Draw(fr)
     d.line([(x0, y), (x0 + (x1 - x0) * p, y)], fill=GOLD, width=3)
     for i, (yr, txt) in enumerate(ev):
         fx = (i / (n - 1)) if n > 1 else .5; x = x0 + (x1 - x0) * fx
@@ -178,10 +180,11 @@ def f_timeline(spec, t, D):
         if k <= 0: continue
         r = 11 * k; d.ellipse([x - r, y - r, x + r, y + r], fill=GOLD)
         up = i % 2 == 0
-        put(fr, text_layer(yr, font('cinzel600', 44), GOLD), x, y - 70 if up else y + 70, k)
-        ls_ = wrap(txt, font('corm500', 38), 380)
+        put(fr, text_layer(yr, font('cinzel600', int(44 * sc)), GOLD), x, y - 70 * sc if up else y + 70 * sc, k)
+        ls_ = wrap(txt, font('corm500', int(38 * sc)), int(380 * sc))
         for j, l in enumerate(ls_[::-1] if up else ls_):
-            put(fr, text_layer(l, font('corm500', 38), CREAM), x, (y - 135 - j * 46) if up else (y + 130 + j * 46), k)
+            put(fr, text_layer(l, font('corm500', int(38 * sc)), CREAM), x, (y - 135 * sc - j * 46 * sc) if up else (y + 130 * sc + j * 46 * sc), k)
+    if spec.get('between'): put(fr, text_layer(spec['between'], font('corm500i', int(44 * sc)), GOLD), (x0 + x1) / 2, y - 40 * sc, ease((t - .3 - spec.get('draw', D * 0.6)) / .7))
     return fr
 
 _land = {}
@@ -515,11 +518,15 @@ def f_flow(spec, t, D):
 KIND.update(flow=f_flow)
 
 def f_kw(spec, t, D):
-    """Palabra clave a pantalla completa (portada de crisis/src, Ej15): palabra grande dorada, filete y subtítulo."""
-    fr = bg(spec.get('seed', 97)); w = CASE(spec['word'].replace('«', '').replace('»', '')); k = ease(t / .6)
+    """Palabra clave a pantalla completa: palabra grande dorada, filete y subtítulo.
+    Opciones nuevas (Ej15, opcionales; sin ellas la salida es idéntica): head (encabezado pequeño arriba), h_in (instante de entrada del
+    encabezado; <0 = ya visible), w_in (retraso de la palabra), s_in (instante del subtítulo)."""
+    fr = bg(spec.get('seed', 97)); w = CASE(spec['word'].replace('«', '').replace('»', '')); wi = spec.get('w_in', 0.0); k = ease((t - wi) / .6)
+    if spec.get('head'):
+        hd = CASE(spec['head']); put(fr, text_layer(hd, fit('cinzel600', 64, hd, W - 300, TR(0.1)), GOLD, TR(0.1)), W / 2, 230, ease((t - spec.get('h_in', 0.0)) / .6))
     put(fr, text_layer(w, fit('cinzel600', 170, w, W - 200, TR(0.04)), GOLD, TR(0.04)), W / 2, H / 2 - 20, k, dy=int(30 * (1 - k)))
-    put(fr, rule_layer(360), W / 2, H / 2 + 110, ease((t - .4) / .8))
-    if spec.get('sub'): put(fr, text_layer(spec['sub'], font('corm500i', 54), CREAM), W / 2, H / 2 + 180, ease((t - .6) / .8))
+    put(fr, rule_layer(360), W / 2, H / 2 + 110, ease((t - wi - .4) / .8))
+    if spec.get('sub'): put(fr, text_layer(spec['sub'], font('corm500i', 54), CREAM), W / 2, H / 2 + 180, ease((t - spec.get('s_in', wi + .6)) / .8))
     return fr
 
 KIND.update(kw=f_kw)

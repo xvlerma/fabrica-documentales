@@ -1,0 +1,18 @@
+name: traer_titulos
+on:
+  workflow_dispatch:
+    inputs:
+      carpeta: {description: 'carpeta destino', required: true}
+      titulos: {description: 'ruta titulos.json', required: true}
+permissions: {contents: write}
+jobs:
+  traer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: python3 fabrica/traer_titulos.py "${{ inputs.carpeta }}" "${{ inputs.titulos }}"
+      - run: |
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add "${{ inputs.carpeta }}"; git commit -qm "archivo Commons: ${{ inputs.carpeta }}" || true
+          git pull -q --rebase origin main && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:main

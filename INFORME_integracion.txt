@@ -1,0 +1,14 @@
+INTEGRACIÓN (casting real de ej15c en Actions)
+
+PASA  I01 El casting termina y concede .casting_ok
+        marca presente
+PASA  I02 Mismo número de planos que la referencia
+        54 frente a 54
+PASA  I03 Anclas y sincronía: tiempos del montaje iguales a la referencia (tolerancia 0,15 s; salto observado entre ejecuciones ≤0,12 s)
+        desvío máximo de inicio 0.080 s, de duración 0.100 s; peores planos (i, t_run, t_ref, d_run, d_ref): 3: 12.30 12.38 3.74 3.66; 27: 123.69 123.77 12.87 12.79; 53: 276.98 277.04 7.58 7.52
+PASA  I04 Plan de anclas: todos los planos con ancla colocados
+        0 sin ancla
+PASA  I05 Revisión global del montaje generado: OK
+        REVISIÓN GLOBAL: OK, se puede renderizar. Aprobación ligada a 54 planos, huella 30e888bce8a5…
+
+RESUMEN: 5/5

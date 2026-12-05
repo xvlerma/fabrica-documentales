@@ -166,9 +166,29 @@ def f_list(spec, t, D):
         if b: put(fr, text_layer(b, font('corm500i', 40), DIM), W / 2, 374 + i * gap, k)
     return fr
 
+def _timeline_plano(spec, t, D):
+    """layout 'plano' de timeline: los hechos en horizontal, fechas a la misma altura, cada hecho bajo su fecha
+    (nombre y, tras « · », detalle) y el rótulo 'between' centrado sobre la línea con holgura. Pensada para 2 hechos a leer de un vistazo."""
+    fr = bg(spec.get('seed', 61)); d = ImageDraw.Draw(fr); ev = spec['events']; n = len(ev)
+    x0, x1 = spec.get('x0', 520), spec.get('x1', 1400); y = H / 2 - 40
+    k_line = ease((t - .9) / .8); xe = x0 + (x1 - x0) * k_line
+    if k_line > .01: d.line([(x0, y), (xe, y)], fill=DIM + (255,), width=5)
+    for i, (fecha, txt) in enumerate(ev):
+        x = x0 + (x1 - x0) * (i / (n - 1) if n > 1 else .5); a = ease((t - .15 - i * 1.6) / .6)
+        col = GOLD if i == 0 else RED; r = int(10 + 8 * a)
+        if a > .02: d.ellipse([x - r, y - r, x + r, y + r], fill=tuple(int(c * a + 22 * (1 - a)) for c in col))
+        nom, _, det = txt.partition(' · '); f_ = CASE(fecha); nm = CASE(nom)
+        put(fr, text_layer(f_, fit('cinzel600', 84, f_, 760, TR(0.05)), GOLD, TR(0.05)), x, y - 150, a)
+        put(fr, text_layer(nm, fit('cinzel600', 58, nm, 760, TR(0.05)), CREAM, TR(0.05)), x, y + 100, a)
+        if det: put(fr, text_layer(det, font('corm500i', 52), CREAM), x, y + 175, a)
+    if spec.get('between'): put(fr, text_layer(spec['between'], font('corm500i', 64), GOLD), (x0 + x1) / 2, y - 50, ease((t - 2.4) / .7))
+    return fr
+
 def f_timeline(spec, t, D):
     """Cronología. Opciones (todas opcionales, sin ellas la salida es idéntica a la anterior): scale (tamaño de fechas y textos),
-    draw (segundos que tarda en trazarse la línea), x0/x1 (extremos de la línea), between (rótulo sobre la línea entre el primer y el último hecho)."""
+    draw (segundos que tarda en trazarse la línea), x0/x1 (extremos de la línea), between (rótulo sobre la línea entre el primer y el último hecho),
+    layout 'plano' (ver _timeline_plano)."""
+    if spec.get('layout') == 'plano': return _timeline_plano(spec, t, D)
     fr = bg(spec.get('seed', 51)); ev = spec['events']; n = len(ev); sc = spec.get('scale', 1.0)
     y = H / 2 + 20; x0, x1 = spec.get('x0', 220), spec.get('x1', W - 220)
     if spec.get('header'): put(fr, text_layer(CASE(spec['header']), font('cinzel600', 50), GOLD, TR(0.12)), W / 2, 150, ease(t / .8))

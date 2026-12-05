@@ -2,32 +2,21 @@ name: diag-elevenlabs
 on:
   workflow_dispatch:
     inputs:
-      url:
-        description: 'URL firmada de prueba (no se guarda en el repo)'
-        required: false
+      urls:
+        description: "URLs una por línea"
+        required: true
 jobs:
-  diag:
+  d:
     runs-on: ubuntu-latest
     steps:
-      - name: CDN firmado
+      - name: sonda HEAD/GET de URLs
         env:
-          U: ${{ inputs.url }}
+          URLS: ${{ inputs.urls }}
         run: |
-          [ -n "$U" ] || exit 0
-          echo "::add-mask::$U"
-          curl -s -o /tmp/a.mp3 -w 'cdn plain: %{http_code} %{size_download}\n' "$U" || true
-          curl -s -o /tmp/b.mp3 -w 'cdn browser: %{http_code} %{size_download}\n' -A 'Mozilla/5.0 Chrome/126' -H 'Referer: https://elevenlabs.io/' -H 'Origin: https://elevenlabs.io' "$U" || true
-          curl -s -D - -o /dev/null -A 'Mozilla/5.0' "$U" | grep -iE '^(HTTP|server|via|x-goog|cf-|content-type)' || true
-          head -c 400 /tmp/a.mp3 | tr -cd '[:print:]\n'; echo
-          curl -s https://ipinfo.io/json | grep -E '"(org|country)"' || true
-      - name: API oficial
-        env:
-          K: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: |
-          curl -s -o /dev/null -w 'api sin clave /v1/models: %{http_code}\n' https://api.elevenlabs.io/v1/models
-          if [ -n "$K" ]; then
-            curl -s -o /dev/null -w 'api con clave /v1/user: %{http_code}\n' -H "xi-api-key: $K" https://api.elevenlabs.io/v1/user
-            curl -s -o /tmp/t.mp3 -w 'tts: %{http_code} %{size_download}\n' -H "xi-api-key: $K" -H 'Content-Type: application/json' \
-              -d '{"text":"Prueba.","model_id":"eleven_flash_v2_5"}' https://api.elevenlabs.io/v1/text-to-speech/EtnizbrIk2nKCZCt0zqW?output_format=mp3_44100_128
-            curl -s -w '\nhistory: %{http_code}\n' -H "xi-api-key: $K" 'https://api.elevenlabs.io/v1/history?page_size=3' | head -c 600
-          fi
+          i=0
+          while IFS= read -r u; do
+            [ -z "$u" ] && continue
+            i=$((i+1))
+            code=$(curl -s -o /tmp/f$i -w '%{http_code} %{content_type} %{size_download}' -L --max-time 30 "$u")
+            echo "url $i host=$(echo "$u" | cut -d/ -f3): $code"
+          done <<< "$URLS"

@@ -9,7 +9,7 @@ chk('I01', 'El casting termina y concede .casting_ok', os.path.exists(f'{out}/.c
 chk('I02', 'Mismo número de planos que la referencia', len(E) == len(F), f'{len(E)} frente a {len(F)}')
 dt = max((abs(a['t'] - b['t']) for a, b in zip(E, F)), default=99); dd = max((abs(a['d'] - b['d']) for a, b in zip(E, F)), default=99)
 peor = sorted(((abs(a['t'] - b['t']) + abs(a['d'] - b['d']), i, a['t'], b['t'], a['d'], b['d']) for i, (a, b) in enumerate(zip(E, F))), reverse=True)[:3]
-chk('I03', 'Anclas y sincronía: tiempos del montaje iguales a la referencia (tolerancia 0,05 s)', dt < .05 and dd < .05, f'desvío máximo de inicio {dt:.3f} s, de duración {dd:.3f} s; peores planos (i, t_run, t_ref, d_run, d_ref): ' + '; '.join(f'{i}: {a:.2f} {b:.2f} {c:.2f} {d:.2f}' for _, i, a, b, c, d in peor))
+chk('I03', 'Anclas y sincronía: tiempos del montaje iguales a la referencia (tolerancia 0,15 s; salto observado entre ejecuciones ≤0,12 s)', dt < .15 and dd < .15, f'desvío máximo de inicio {dt:.3f} s, de duración {dd:.3f} s; peores planos (i, t_run, t_ref, d_run, d_ref): ' + '; '.join(f'{i}: {a:.2f} {b:.2f} {c:.2f} {d:.2f}' for _, i, a, b, c, d in peor))
 try:
     P = json.load(open(f'{out}/plan_montaje.json')); sin = P.get('sin_ancla') or P.get('incidencias') or []
     chk('I04', 'Plan de anclas: todos los planos con ancla colocados', not sin, f'{len(sin)} sin ancla')

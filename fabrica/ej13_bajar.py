@@ -13,6 +13,7 @@ for n, line in enumerate([l.strip() for l in sys.stdin if l.strip()]):
     time.sleep(2)
     p = {'action': 'query', 'format': 'json', 'titles': titulo, 'prop': 'imageinfo', 'iiprop': 'url|size|mime|sha1|extmetadata', 'iiurlwidth': ancho}
     pg = list(json.loads(get(API + '?' + urllib.parse.urlencode(p)))['query']['pages'].values())[0]
+    if 'imageinfo' not in pg: print('NO EXISTE', titulo); fichas.append({'n': n, 'titulo': titulo, 'error': 'no existe en Commons'}); continue
     ii = pg['imageinfo'][0]; em = ii.get('extmetadata', {}); g = lambda k: limpia((em.get(k) or {}).get('value'))
     es_video = ii['mime'].startswith(('video', 'application/ogg'))
     base = re.sub(r'[^A-Za-z0-9]+', '_', titulo[5:])[:40]

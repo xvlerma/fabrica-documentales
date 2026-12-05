@@ -514,6 +514,16 @@ def f_flow(spec, t, D):
 
 KIND.update(flow=f_flow)
 
+def f_kw(spec, t, D):
+    """Palabra clave a pantalla completa (portada de crisis/src, Ej15): palabra grande dorada, filete y subtítulo."""
+    fr = bg(spec.get('seed', 97)); w = CASE(spec['word'].replace('«', '').replace('»', '')); k = ease(t / .6)
+    put(fr, text_layer(w, fit('cinzel600', 170, w, W - 200, TR(0.04)), GOLD, TR(0.04)), W / 2, H / 2 - 20, k, dy=int(30 * (1 - k)))
+    put(fr, rule_layer(360), W / 2, H / 2 + 110, ease((t - .4) / .8))
+    if spec.get('sub'): put(fr, text_layer(spec['sub'], font('corm500i', 54), CREAM), W / 2, H / 2 + 180, ease((t - .6) / .8))
+    return fr
+
+KIND.update(kw=f_kw)
+
 
 # ---------- v3: accesibilidad y grafismo explicativo ----------
 def _photo(spec, w, h, bw=True):

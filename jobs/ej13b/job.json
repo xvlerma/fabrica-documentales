@@ -1,0 +1,499 @@
+{
+ "channel": "DocuVox",
+ "align_model": "small",
+ "no_pad": true,
+ "reuse": {
+  "max": 1,
+  "gap": 99999
+ },
+ "auto_sfx": {},
+ "sfx_max": 5,
+ "max_shot": 5.5,
+ "min_shot": 1.6,
+ "anchor_lead": 0.1,
+ "bando": {
+  "gobierno": [
+   116,
+   172,
+   223
+  ],
+  "calle": [
+   214,
+   48,
+   49
+  ],
+  "finanzas": [
+   236,
+   196,
+   90
+  ],
+  "europa": [
+   170,
+   180,
+   200
+  ]
+ },
+ "glossary": [
+  {
+   "term": "Convertibilidad",
+   "on": "La Ley de Convertibilidad",
+   "def": "un peso igual a un dólar, fijado por ley (1991-2002)"
+  },
+  {
+   "term": "FMI",
+   "on": "el FMI y otros acreedores",
+   "def": "Fondo Monetario Internacional: presta a países en apuros a cambio de condiciones"
+  },
+  {
+   "term": "Estado de sitio",
+   "on": "El estado de sitio suspende",
+   "def": "régimen de excepción que suspende garantías constitucionales"
+  },
+  {
+   "term": "Default",
+   "on": "el mayor impago de deuda soberana",
+   "def": "suspensión de pagos de la deuda de un Estado"
+  },
+  {
+   "term": "Pesificación",
+   "on": "La pesificación. Todos",
+   "def": "conversión forzosa a pesos de depósitos y deudas en dólares"
+  },
+  {
+   "term": "FGD",
+   "on": "el Fondo de Garantía de Depósitos. Si",
+   "def": "cubre hasta 100.000 € por titular y entidad si un banco quiebra"
+  },
+  {
+   "term": "BCE",
+   "on": "detrás del euro está el Banco Central Europeo",
+   "def": "Banco Central Europeo: presta liquidez a los bancos del euro"
+  }
+ ],
+ "theme": {
+  "base": "corralito",
+  "grade": "calido"
+ },
+ "music": {
+  "tema": {
+   "mixkit": "https://assets.mixkit.co/music/846/846.mp3",
+   "title": "I Won't surrender"
+  },
+  "tension": {
+   "mixkit": "https://assets.mixkit.co/music/735/735.mp3",
+   "title": "Percussions 03"
+  },
+  "accion": {
+   "mixkit": "https://assets.mixkit.co/music/677/677.mp3",
+   "title": "Epical Drums 02"
+  },
+  "calle": {
+   "mixkit": "https://assets.mixkit.co/music/733/733.mp3",
+   "title": "Percussions 01"
+  },
+  "fiesta": {
+   "mixkit": "https://assets.mixkit.co/music/642/642.mp3",
+   "title": "Latin Jazz"
+  },
+  "drama": {
+   "mixkit": "https://assets.mixkit.co/music/122/122.mp3",
+   "title": "Slow Rain"
+  },
+  "europa": {
+   "mixkit": "https://assets.mixkit.co/music/568/568.mp3",
+   "title": "Focus on Yourself"
+  },
+  "fondo": {
+   "mixkit": "https://assets.mixkit.co/music/564/564.mp3",
+   "title": "Goats"
+  }
+ },
+ "audio": {
+  "voice_db": -20,
+  "bed_db": {
+   "tema": -35,
+   "tension": -35,
+   "accion": -34,
+   "calle": -35,
+   "fiesta": -36,
+   "drama": -37,
+   "europa": -36,
+   "fondo": -37
+  },
+  "inter_db": -22,
+  "pause_stretch": 0.45,
+  "pause_cap": 0.6,
+  "gap_n": 1.2,
+  "gap_q": 0.9
+ },
+ "tempo": 0.94,
+ "codec": "hevc",
+ "max_kbps": 750,
+ "audio_kbps": "112k",
+ "seed": 2001,
+ "id": "ej13b",
+ "title": "Ej13 · El helicóptero · montaje B",
+ "stage": "cast",
+ "align": true,
+ "parts": 1,
+ "intro": [],
+ "picks": {},
+ "qpicks": {},
+ "brand": {
+  "mosca": true,
+  "outro": false
+ },
+ "seguro": true,
+ "anclas": {
+  "reordenar": false
+ },
+ "units": [
+  {
+   "k": "T",
+   "secs": 6.0,
+   "sting": "accion",
+   "chapter": true,
+   "card": {
+    "type": "title",
+    "title": "El helicóptero",
+    "sub": "Jueves 20 de diciembre de 2001",
+    "num": "V"
+   }
+  },
+  {
+   "k": "B",
+   "track": "accion"
+  },
+  {
+   "k": "R",
+   "text": "Día veinte. Por la mañana, las Madres de Plaza de Mayo hacen su ronda de los jueves, como cada semana desde mil novecientos setenta y siete. Y la policía montada carga contra ellas.",
+   "voice": "CRO",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "from": 19,
+      "to": 20,
+      "label": "del corralito · jueves 20 de diciembre",
+      "prefix": "DÍA "
+     },
+     "at": "Día veinte"
+    },
+    {
+     "commons": "File:Crisis 20 diciembre 2001.jpg",
+     "at": "la policía montada"
+    }
+   ],
+   "url": "jobs/ej13b/voz/mHiYtfkpgjxsqjJD6l7G.mp3"
+  },
+  {
+   "k": "N",
+   "text": "Las imágenes de los caballos contra mujeres de setenta años con pañuelos blancos dan la vuelta al país en minutos. Y desde el mediodía, la Plaza de Mayo se convierte en un campo de batalla.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "commons": "File:Saqueos 2001 en microcentro y Plaza de Mayo el 20 de diciembre de 2001.jpg",
+     "at": "Plaza de Mayo se convierte"
+    },
+    {
+     "commons": "File:Obelisco 20Dic01.jpg",
+     "at": "campo de batalla"
+    }
+   ],
+   "url": "jobs/ej13b/voz/dUsov7w4Sgbo28c70Czw.mp3"
+  },
+  {
+   "k": "N",
+   "text": "Jóvenes, motoqueros, empleados, estudiantes. Se enfrentan a la policía en la avenida de Mayo, en la diagonal, en las calles que rodean la plaza. Piedras contra balas de goma. Y no solo de goma.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "commons": "File:Buenos Aires-Avenida de Mayo y Perú.jpg",
+     "at": "avenida de Mayo",
+     "lt": "Avenida de Mayo · foto de 2010"
+    },
+    {
+     "commons": "File:Placa Gustavo Benedetto.JPG",
+     "at": "Y no solo de goma",
+     "lt": "Placa en memoria de un muerto del 20/12/2001 · foto de 2012"
+    }
+   ],
+   "url": "jobs/ej13b/voz/DenoENQaG4XRlW0Aw4R3.mp3"
+  },
+  {
+   "k": "R",
+   "text": "Ese jueves, en el centro de Buenos Aires, mueren cinco personas. Varias por disparos de armas de fuego. En todo el país, entre el diecinueve y el veinte, la cifra más citada es de treinta y nueve muertos.",
+   "voice": "CRO",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 5,
+      "label": "muertos en el centro de Buenos Aires · jueves 20"
+     },
+     "at": "mueren cinco personas"
+    },
+    {
+     "commons": "File:Gaston Riva - Placa Av Mayo.jpg",
+     "at": "disparos de armas de fuego",
+     "lt": "Placa de Gastón Riva · foto de 2015"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 39,
+      "label": "muertos en todo el país · cifra más citada, 19-20 de diciembre"
+     },
+     "at": "treinta y nueve"
+    }
+   ],
+   "url": "jobs/ej13b/voz/JZ6HJHkbbBZpgUHOpHYi.mp3"
+  },
+  {
+   "k": "N",
+   "text": "Mientras tanto, dentro de la Casa Rosada, De la Rúa sigue buscando un acuerdo. A media tarde habla al país y vuelve a ofrecer al peronismo compartir el Gobierno. La respuesta llega enseguida. Es un no.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "commons": "File:Casa Rosada, Buenos Aires, Argentina.jpg",
+     "at": "dentro de la Casa Rosada",
+     "lt": "Casa Rosada · foto de 2009"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "LA RESPUESTA: NO",
+      "sub": "el peronismo rechaza compartir el Gobierno"
+     },
+     "at": "Es un no"
+    }
+   ],
+   "url": "jobs/ej13b/voz/3pDBvy6qY6kARCWrdIGg.mp3"
+  },
+  {
+   "k": "R",
+   "text": "Yo no me aferro a un cargo.",
+   "voice": "DLR",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Yo no me aferro a un cargo.",
+      "attrib": "Fernando de la Rúa · 20 de diciembre de 2001"
+     },
+     "at": "Yo no me aferro"
+    }
+   ],
+   "url": "jobs/ej13b/voz/GWw0Op0UnZyvHHnZfWvM.mp3"
+  },
+  {
+   "k": "N",
+   "text": "Poco después, el presidente escribe su renuncia a mano. Una carta breve dirigida al Congreso. La firma. Y pregunta cómo puede salir del edificio.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "RENUNCIA A MANO",
+      "sub": "carta breve dirigida al Congreso"
+     },
+     "at": "escribe su renuncia"
+    },
+    {
+     "commons": "File:Atardecer en el Congreso de la Nación Argentina.jpg",
+     "at": "dirigida al Congreso",
+     "lt": "Congreso de la Nación · foto de 2012"
+    }
+   ],
+   "url": "jobs/ej13b/voz/vv8oT4s8zEF4JiOv1tq3.mp3"
+  },
+  {
+   "k": "R",
+   "text": "La plaza está tomada. Las calles de alrededor, también. Salir en coche es imposible. Solo queda un camino. Hacia arriba.",
+   "voice": "CRO",
+   "shots": [
+    {
+     "commons": "File:Casa Rosada façade.jpg",
+     "at": "La plaza está tomada",
+     "lt": "Casa Rosada · foto de 2019"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "HACIA ARRIBA",
+      "sub": "la única salida"
+     },
+     "at": "Hacia arriba"
+    }
+   ],
+   "url": "jobs/ej13b/voz/PBDB6BY2lltKi1N0l9eM.mp3"
+  },
+  {
+   "k": "B",
+   "track": "tema"
+  },
+  {
+   "k": "N",
+   "text": "[serious] Pasadas las siete y media de la tarde, Fernando de la Rúa sube a la azotea. El helicóptero presidencial, un Sikorsky blanco, despega de la Casa Rosada rumbo a la residencia de Olivos. Abajo, en la plaza, la gente lo ve alejarse. Y aplaude. Con rabia.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "commons": "File:Sikorsky S-70 H-01 Helicoptero Presidencial de la República Argentina.JPG",
+     "at": "El helicóptero presidencial",
+     "lt": "Helicóptero presidencial · foto de 2013"
+    },
+    {
+     "commons": "File:Provincia de Buenos Aires - Olivos - Quinta de Olivos.jpg",
+     "at": "residencia de Olivos",
+     "lt": "Quinta de Olivos · foto de 2006"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "APLAUDE · CON RABIA",
+      "sub": "la gente de la plaza lo ve alejarse"
+     },
+     "at": "Y aplaude"
+    }
+   ],
+   "url": "jobs/ej13b/voz/P5sC8gPhSk267FiK14oq.mp3"
+  },
+  {
+   "k": "N",
+   "text": "En la plaza, alguien levanta una cacerola hacia el cielo. Otros silban. Otros lloran. Hay quien jura que nunca olvidará el sonido de aquellas aspas mezclado con el de miles de cacerolas. El poder, literalmente, se iba volando.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "commons": "File:Cacerolazo Argentina 2001-2002.jpg",
+     "at": "cacerola hacia el cielo",
+     "lt": "Cacerolazo · primer trimestre de 2002"
+    },
+    {
+     "commons": "File:Buenos Aires - Manifestación contra el Corralito - 20020213-15.JPG",
+     "at": "Otros silban",
+     "lt": "Protesta con cacerolas · 13 de febrero de 2002"
+    }
+   ],
+   "url": "jobs/ej13b/voz/WxmPFUPiWfTSO1JD8i81.mp3"
+  },
+  {
+   "k": "N",
+   "text": "Es la imagen que resume la crisis de dos mil uno. Un presidente que llega a la Casa Rosada en coche oficial y se va por los aires, porque por tierra ya no hay país que lo deje pasar.",
+   "voice": "NEW",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "SE VA POR LOS AIRES",
+      "sub": "por tierra ya no hay país que lo deje pasar"
+     },
+     "at": "se va por los aires"
+    },
+    {
+     "commons": "File:Sikorsky S-70 H-01 Helicoptero Presidencial de la República Argentina.JPG",
+     "at": "coche oficial",
+     "lt": "Helicóptero presidencial · foto de 2013"
+    }
+   ],
+   "url": "jobs/ej13b/voz/4Fo6eCcn1Bua8s2O0k1c.mp3"
+  },
+  {
+   "k": "R",
+   "text": "Y hay un epílogo que casi nadie recuerda. A la mañana siguiente, viernes veintiuno, De la Rúa, ya sin cargo, vuelve a la Casa Rosada poco antes de las nueve. Tiene una última firma pendiente: deroga el estado de sitio que él mismo había decretado. Luego se marcha. Esta vez, por la puerta.",
+   "voice": "CRO",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "from": 20,
+      "to": 21,
+      "label": "de diciembre · viernes, poco antes de las nueve",
+      "prefix": "DÍA "
+     },
+     "at": "viernes veintiuno"
+    },
+    {
+     "commons": "File:Casa Rosada, Buenos Aires, Argentina.jpg",
+     "at": "vuelve a la Casa Rosada",
+     "lt": "Casa Rosada · foto de 2009"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "DEROGA EL ESTADO DE SITIO",
+      "sub": "su última firma, ya sin cargo"
+     },
+     "at": "deroga el estado de sitio"
+    }
+   ],
+   "url": "jobs/ej13b/voz/nWg5BdkSVKw1JtOzlc3a.mp3"
+  },
+  {
+   "k": "N",
+   "text": "[pause] Pero cuando el ruido del helicóptero se apaga, queda la pregunta de verdad. Argentina no tiene presidente. No tiene ministro de Economía. No puede pagar su deuda. Y los ahorros de millones de personas siguen dentro de los bancos.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Argentina, esa noche",
+      "items": [
+       [
+        "Sin presidente",
+        ""
+       ],
+       [
+        "Sin ministro de Economía",
+        ""
+       ],
+       [
+        "Sin poder pagar su deuda",
+        ""
+       ],
+       [
+        "Ahorros dentro de los bancos",
+        "de millones de personas"
+       ]
+      ]
+     },
+     "at": "Argentina no tiene presidente"
+    },
+    {
+     "commons": "File:Buenos Aires - Manifestación contra el Corralito - 20020208-02.JPG",
+     "at": "los ahorros",
+     "lt": "Protesta ante un banco · 8 de febrero de 2002"
+    },
+    {
+     "commons": "File:Buenos Aires - Manifestación contra el Corralito - 20020213-08.JPG",
+     "at": "dentro de los bancos",
+     "lt": "Protesta ante un banco · 13 de febrero de 2002"
+    }
+   ],
+   "url": "jobs/ej13b/voz/PGDn7S46nnDjTKfdM6sE.mp3"
+  },
+  {
+   "k": "N",
+   "text": "¿Quién los iba a sacar de ahí? La respuesta llegaría en once días. Y de la mano de cinco presidentes distintos.",
+   "voice": "NAR",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 11,
+      "label": "días · hasta que el país tuvo otro presidente"
+     },
+     "at": "once días"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 5,
+      "label": "presidentes distintos"
+     },
+     "at": "cinco presidentes"
+    }
+   ],
+   "url": "jobs/ej13b/voz/mfQJFVRWmyGFsLXhpZJm.mp3"
+  }
+ ]
+}

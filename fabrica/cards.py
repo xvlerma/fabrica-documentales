@@ -478,6 +478,43 @@ def f_split(spec, t, D):
 KIND.update(mapfly=f_mapfly, scan=f_scan, doc=f_doc, board=f_board, counter=f_counter, split=f_split)
 
 
+def f_flow(spec, t, D):
+    """Esquema de flujo de crédito (Ej15): A presta a B, B presta a C; en la segunda mitad A deja de prestar y se ve qué se rompe.
+    spec: {a,b,c, ab, bc, corte: {ab, b, c}}. Sin cifras: es un mecanismo, no un dato."""
+    fr = bg(spec.get('seed', 47)); d = ImageDraw.Draw(fr)
+    ys = H / 2 + 20; xs = (W * .17, W * .5, W * .83); bw, bh = 400, 150
+    cut = ease((t - D * .52) / .5); on = ease((t - .3) / .7)
+    names = (spec['a'], spec['b'], spec['c'])
+    for i, (x, nm) in enumerate(zip(xs, names)):
+        col = RED if (cut > .5 and i >= 1) else GOLD
+        if i == 1 and cut > .5: col = RED
+        a = ease((t - .15 - i * .25) / .6)
+        d.rounded_rectangle([x - bw / 2, ys - bh / 2, x + bw / 2, ys + bh / 2], radius=18, outline=tuple(col) + (int(255 * a),), width=4)
+        put(fr, text_layer(CASE(nm), fit('cinzel600', 40, CASE(nm), bw - 30, TR(0.06)), CREAM if a > .3 else DIM, TR(0.06)), x, ys, a)
+    def arrow(x0, x1, k, col, lab, dash=False):
+        if k <= 0: return
+        x1k = x0 + (x1 - x0) * k; yy = ys
+        if dash:
+            xx = x0
+            while xx < x1k: d.line([(xx, yy), (min(xx + 26, x1k), yy)], fill=tuple(col), width=6); xx += 46
+        else: d.line([(x0, yy), (x1k, yy)], fill=tuple(col), width=7)
+        if k > .95 and not dash: d.polygon([(x1, yy), (x1 - 30, yy - 18), (x1 - 30, yy + 18)], fill=tuple(col))
+        if lab: put(fr, text_layer(lab, font('corm500i', 40), CREAM), (x0 + x1) / 2, yy - 62, min(1, k))
+    g1, g2 = xs[0] + bw / 2 + 10, xs[1] - bw / 2 - 10; h1, h2 = xs[1] + bw / 2 + 10, xs[2] - bw / 2 - 10
+    corte = spec.get('corte', {})
+    arrow(g1, g2, on, RED if cut > .5 else GOLD, corte.get('ab') if cut > .5 else spec.get('ab'), dash=cut > .5)
+    arrow(h1, h2, ease((t - .8) / .7), DIM if cut > .5 else GOLD, corte.get('bc') if cut > .5 else spec.get('bc'), dash=cut > .5)
+    if cut > .5:
+        xm = (g1 + g2) / 2
+        d.line([(xm - 34, ys - 34), (xm + 34, ys + 34)], fill=RED + (255,), width=9); d.line([(xm - 34, ys + 34), (xm + 34, ys - 34)], fill=RED + (255,), width=9)
+        put(fr, text_layer(corte.get('b', ''), font('corm500i', 40), CREAM), xs[1], ys + bh / 2 + 70, cut)
+        put(fr, text_layer(corte.get('c', ''), font('corm500i', 40), CREAM), xs[2], ys + bh / 2 + 70, cut)
+    if spec.get('title'): put(fr, text_layer(CASE(spec['title']), font('cinzel600', 44), GOLD, TR(0.12)), W / 2, 150, ease(t / .8))
+    return fr
+
+KIND.update(flow=f_flow)
+
+
 # ---------- v3: accesibilidad y grafismo explicativo ----------
 def _photo(spec, w, h, bw=True):
     """Foto real recortada a w×h (en B/N por defecto), con marco fino; None si no hay."""
@@ -666,6 +703,7 @@ def lectura_min(spec):
     if t == 'map': return 1.5 + 0.25 * n('points')
     if t == 'quote': return max(2.0, 0.35 * len(str(spec.get('text', '')).split()))
     if t == 'list': return 0.8 * n('items')
+    if t == 'flow': return 2.5   # esquema: el estado final (corte) debe poder leerse
     return 1.0
 
 def render_card(spec, dur, out, fade_in=.25, fade_out=.0):

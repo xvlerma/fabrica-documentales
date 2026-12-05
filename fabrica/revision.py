@@ -27,6 +27,11 @@ PERFILES = {
     'mixto': dict(tarjetas_max=0.30, citas_max=0.10, archivo_min=0.30,
                   movimiento_min=0.50, metraje_min=0.10, grafismo_min=0.08, marca_max_por_min=0.15),
 }
+# Perfil «editorial» (Ejecución 15, política EJ14): los mismos números del perfil archivo, pero como INDICADORES que se miden y se
+# registran, no como bloqueo. Siguen bloqueando repeticiones, huecos, planos fuera de rango, archivos inexistentes, recursos
+# sobreusados, tarjetas de marca de más y toda la comprobación de rótulos y legibilidad. Se activa con "perfil": "editorial" o con
+# un "formato" explícito en job.json; sin ninguno de los dos todo funciona como antes (perfil archivo).
+PERFILES['editorial'] = dict(PERFILES['archivo'], indicadores=True)
 LIMITES = PERFILES['archivo']
 
 # Un plano fijo con parallax 2.5D SÍ es movimiento, pero no equivale a metraje real:
@@ -34,7 +39,7 @@ LIMITES = PERFILES['archivo']
 # acumulación, y a la vez un contrafactual con el vídeo IA congelado no queda sin salida.
 PESO_PARALLAX = 0.5
 TEXTO = ('quote', 'title', 'recap', 'list')
-GRAFISMO = ('map', 'counter', 'timeline', 'versus', 'chart', 'bars')
+GRAFISMO = ('map', 'counter', 'timeline', 'versus', 'chart', 'bars', 'flow')
 
 
 REVISION_DETALLE = {}
@@ -330,7 +335,9 @@ def rotulos(job_dir, edl, desde=None, hasta=None):
 def perfil_de(job_dir):
     p = os.path.join(job_dir, 'job.json')
     if os.path.exists(p):
-        try: return json.load(open(p)).get('perfil', 'archivo')
+        try:
+            j = json.load(open(p))
+            return j.get('perfil') or ('editorial' if j.get('formato') else 'archivo')
         except Exception: pass
     return 'archivo'
 
@@ -349,25 +356,36 @@ def revisa(job_dir, edl, perfil=None, desde=None, hasta=None, theme=None):
         'grafismo':   acc['grafismo'] / tot,
         'marca_min':  acc['marca'] / mins,
     }
-    fallos = []
+    fallos = []; indic = []
+    ind_mode = bool(LIMITES.get('indicadores'))
+    cuota = indic if ind_mode else fallos   # en el perfil editorial las cuotas se miden, no bloquean
+    marca_min = r['marca_min']; marca_ctx = None
+    try:
+        ctx = json.load(open(os.path.join(job_dir, 'job.json'))).get('contexto_episodio') if os.path.exists(os.path.join(job_dir, 'job.json')) else None
+    except Exception: ctx = None
+    if ind_mode and ctx and ctx.get('minutos'):
+        marca_min = ctx['marcas'] / ctx['minutos']; marca_ctx = ctx
+    r['marca_min'] = marca_min
     parcial = desde is not None or hasta is not None
-    REVISION_DETALLE.clear()
+    REVISION_DETALLE.clear(); REVISION_DETALLE['indicadores'] = indic
     if not parcial:
         if r['tarjetas'] > LIMITES['tarjetas_max']:
-            fallos.append(f"texto sobre fondo {r['tarjetas']*100:.0f} % (máximo {LIMITES['tarjetas_max']*100:.0f} %): el montaje parece barato")
+            cuota.append(f"texto sobre fondo {r['tarjetas']*100:.0f} % (máximo {LIMITES['tarjetas_max']*100:.0f} %): el montaje parece barato")
         if r['citas'] > LIMITES['citas_max']:
-            fallos.append(f"tarjetas de cita {r['citas']*100:.0f} % (máximo {LIMITES['citas_max']*100:.0f} %): se están usando como relleno")
+            cuota.append(f"tarjetas de cita {r['citas']*100:.0f} % (máximo {LIMITES['citas_max']*100:.0f} %): se están usando como relleno")
         if r['archivo'] < LIMITES['archivo_min']:
-            fallos.append(f"archivo real {r['archivo']*100:.0f} % (mínimo {LIMITES['archivo_min']*100:.0f} %): sin metraje real no hay autoridad documental")
+            cuota.append(f"archivo real {r['archivo']*100:.0f} % (mínimo {LIMITES['archivo_min']*100:.0f} %): sin metraje real no hay autoridad documental")
         if r['movimiento'] < LIMITES['movimiento_min']:
-            fallos.append(f"material en movimiento {r['movimiento']*100:.0f} % (mínimo {LIMITES['movimiento_min']*100:.0f} %): todo quieto cansa")
+            cuota.append(f"material en movimiento {r['movimiento']*100:.0f} % (mínimo {LIMITES['movimiento_min']*100:.0f} %): todo quieto cansa")
         if r['metraje'] < LIMITES['metraje_min']:
-            fallos.append(f"metraje de verdad {r['metraje']*100:.0f} % (mínimo {LIMITES['metraje_min']*100:.0f} %): "
+            cuota.append(f"metraje de verdad {r['metraje']*100:.0f} % (mínimo {LIMITES['metraje_min']*100:.0f} %): "
                           f"parallax sobre foto fija no es movimiento real; hace falta vídeo de archivo o clip")
         if r['grafismo'] < LIMITES['grafismo_min']:
-            fallos.append(f"grafismo de datos {r['grafismo']*100:.0f} % (mínimo {LIMITES['grafismo_min']*100:.0f} %): las cifras habladas se pierden")
+            cuota.append(f"grafismo de datos {r['grafismo']*100:.0f} % (mínimo {LIMITES['grafismo_min']*100:.0f} %): las cifras habladas se pierden")
         if r['marca_min'] > LIMITES['marca_max_por_min']:
-            fallos.append(f"{acc['marca']} rótulos de marca en {mins:.0f} min: uno cada {mins/max(acc['marca'],1):.1f} min, cansa")
+            if marca_ctx: cuota.append(f"marca medida sobre el episodio completo: {marca_ctx['marcas']} en {marca_ctx['minutos']:.1f} min = {r['marca_min']:.2f}/min (máx. {LIMITES['marca_max_por_min']}/min)")
+            else: cuota.append(f"{acc['marca']} rótulos de marca en {mins:.0f} min: uno cada {mins/max(acc['marca'],1):.1f} min, cansa")
+        elif marca_ctx: indic.append(f"marca medida sobre el episodio completo: {marca_ctx['marcas']} en {marca_ctx['minutos']:.1f} min = {r['marca_min']:.2f}/min (dentro de {LIMITES['marca_max_por_min']}/min)")
         rep = repeticiones(edl)
         if rep:
             ej = '; '.join(f"plano {i} repite el {j} (t={t:.0f}s, {m})" for j, i, t, m in rep[:5])
@@ -436,7 +454,7 @@ def evalua_global(job, edl, perfil=None, theme=None, quiet=False):
     base = dict(alcance='global', desde=None, hasta=None, huella=h['huella'], planos_revisados=h['planos'], recursos_con_archivo=h['recursos_con_archivo'],
                 recursos_sin_archivo_local=h['recursos_sin_archivo_local'], evidencias=h['evidencias'], fecha=datetime.now().isoformat(timespec='seconds'),
                 resultado='FALLA' if fallos else ('NO EVALUABLE' if no_eval else 'OK'), fallos=len(fallos), avisos_provisionales=len(D.get('avisos', [])),
-                no_evaluable=no_eval, no_evaluado=[])
+                no_evaluable=no_eval, no_evaluado=[], indicadores=list(D.get('indicadores') or []))
     os.makedirs(os.path.join(job, 'out'), exist_ok=True)
     json.dump(base, open(os.path.join(job, 'out', 'revision_global.json'), 'w'), ensure_ascii=False, indent=1)
     if not quiet:
@@ -445,6 +463,9 @@ def evalua_global(job, edl, perfil=None, theme=None, quiet=False):
         for k in ('archivo', 'ilustracion', 'movimiento', 'metraje', 'grafismo', 'tarjetas', 'citas'):
             if k in r: print(f'  {k:12} {r[k]*100:5.1f} %')
         print(f"  rótulos de marca: {acc['marca']}")
+        if D.get('indicadores'):
+            print('INDICADORES EDITORIALES (se miden y se registran; no bloquean en este perfil):')
+            for x in D['indicadores']: print('  ~', x)
         if D.get('tarjetas') is not None:
             ts = D['tarjetas']; rs = D['rotulos']
             print(f"\nTARJETAS revisadas: {len(ts)} · insuficientes (mínimo probado): {sum(1 for x in ts if not x['ok'] and x.get('probado'))} · avisos provisionales: {sum(1 for x in ts if not x['ok'] and not x.get('probado'))}")

@@ -1,0 +1,17 @@
+name: inventario_archivo
+on:
+  workflow_dispatch:
+    inputs:
+      consultas: {description: 'ruta del consultas.json', required: true}
+      salida: {description: 'ruta del inventario.json', required: true}
+permissions: {contents: write}
+jobs:
+  inventariar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 fabrica/inventario_commons.py "${{ inputs.salida }}" "${{ inputs.consultas }}"
+      - run: |
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add "${{ inputs.salida }}"; git commit -qm "inventario de archivo: ${{ inputs.salida }}" || true
+          git pull -q --rebase origin main && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:main

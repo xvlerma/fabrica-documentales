@@ -626,6 +626,48 @@ def keyword(word, out):
     L = text_layer(CASE(word), fit('cinzel600', 150, CASE(word), 1700, TR(0.18)), GOLD, TR(0.18)); im.alpha_composite(L, ((W - L.width) // 2, (H - L.height) // 2))
     im.save(out)
 
+# --- Animación de tarjeta corregible (Ejecución 07) -------------------------------------------------------
+# spec['anim']: 'estatica' = la tarjeta sale ya completa desde el primer fotograma (sin conteo ni fundidos);
+#               'rapida'   = la misma animación al doble de velocidad. Sin 'anim' no cambia nada.
+def _t_anim(spec, t, D):
+    a = spec.get('anim')
+    if a == 'estatica': return D * 10.0
+    if a == 'rapida': return t * 2.0
+    return t
+
+def completo_a(spec, D, paso=0.2, w=240, h=135, tol_px=12):
+    """Instante (s desde el inicio del plano) a partir del cual la tarjeta ya no cambia: busca hacia atrás el último
+    fotograma que difiere del final. Genérico (sirve para cualquier tipo): renderiza fotogramas reales, no fórmulas."""
+    fn = KIND[spec['type']]
+    def g(t):
+        im = fn(spec, _t_anim(spec, t, D), D).convert('L').resize((w, h), Image.BILINEAR)
+        return np.asarray(im).astype(np.int16)
+    fin = g(max(0.0, D - 1.0 / FPS)); t = D - 1.0 / FPS
+    while t > 0:
+        tt = max(0.0, t - paso)
+        if (np.abs(g(tt) - fin) > 25).sum() > tol_px:
+            # afina entre tt y t a 1 fotograma
+            lo, hi = tt, t
+            while hi - lo > 1.0 / FPS:
+                m = (lo + hi) / 2
+                if (np.abs(g(m) - fin) > 25).sum() > tol_px: lo = m
+                else: hi = m
+            return round(hi, 2)
+        t = tt
+    return 0.0
+
+def lectura_min(spec):
+    """Tiempo mínimo de lectura de la tarjeta YA COMPLETA (s). Mínimos de la casa (heurística declarada):
+    contador / cifra 1,0 s (regla del creador, 5-12-2026); cronología 1,0 s + 0,4 s por hito; mapa 1,5 s + 0,25 s por punto;
+    cita 0,35 s por palabra (mín. 2 s); lista 0,8 s por elemento; resto 1,0 s."""
+    t = spec.get('type'); n = lambda k: len(spec.get(k, []) or [])
+    if t == 'counter': return 1.0
+    if t == 'timeline': return 1.0 + 0.4 * n('events')
+    if t == 'map': return 1.5 + 0.25 * n('points')
+    if t == 'quote': return max(2.0, 0.35 * len(str(spec.get('text', '')).split()))
+    if t == 'list': return 0.8 * n('items')
+    return 1.0
+
 def render_card(spec, dur, out, fade_in=.25, fade_out=.0):
     N = max(1, round(dur * FPS)); fn = KIND[spec['type']]
     vf = []
@@ -639,7 +681,7 @@ def render_card(spec, dur, out, fade_in=.25, fade_out=.0):
     for i in range(N):
         t = i / FPS
         # fotogramas estáticos al final: reutiliza para ir más rápido
-        frame = fn(spec, t, dur).convert('RGB').tobytes() if (t < dur * 0.8 + 2 or last is None) else last
+        frame = fn(spec, _t_anim(spec, t, dur), dur).convert('RGB').tobytes() if (t < dur * 0.8 + 2 or last is None) else last
         last = frame; p.stdin.write(frame)
     p.stdin.close(); p.wait()
     if p.returncode: raise RuntimeError('card render failed')

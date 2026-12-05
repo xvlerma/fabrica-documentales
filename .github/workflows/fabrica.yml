@@ -1,7 +1,6 @@
 name: fabrica
+# RAMA DE PRUEBA prueba-ej11-mini09: solo activación manual (sin disparo por push)
 on:
-  push:
-    paths: ['jobs/*/job.json']
   workflow_dispatch:
     inputs:
       job:
@@ -116,7 +115,10 @@ jobs:
           J=${{ needs.setup.outputs.id }}; O=jobs/$J/out; mkdir -p $O
           git config --global user.name fabrica; git config --global user.email fabrica@users.noreply.github.com
           mkdir /tmp/r && cd /tmp/r && git init -q && git checkout -q -b out-$J
-          cp -a $GITHUB_WORKSPACE/$O/. . 2>/dev/null || true; cp /tmp/run.log . 2>/dev/null || true
-          if [ -f $J.mp4 ]; then split -b 90M -d $J.mp4 $J.mp4.part; rm $J.mp4; fi
+          cp /tmp/run.log /tmp/r/ 2>/dev/null || true
+          # Ejecución 10: comprobación del manifiesto de ESTA ejecución y del MP4 exacto (nombre, tamaño, SHA-256) ANTES de partirlo.
+          # Si falla: sin MP4 en la entrega, solo diagnóstico, y rama out-<id>-fallo (el último máster válido en out-<id> no se toca).
+          R=$(bash $GITHUB_WORKSPACE/fabrica/entregar.sh $J $GITHUB_WORKSPACE/$O /tmp/r "${{ github.run_id }}.${{ github.run_attempt }}")
+          git symbolic-ref HEAD refs/heads/$R
           git add -A; git commit -qm "salida $J"
-          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} out-$J
+          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} $R

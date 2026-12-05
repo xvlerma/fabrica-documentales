@@ -116,8 +116,10 @@
  "max_kbps": 750,
  "audio_kbps": "112k",
  "seed": 2008,
+ "permitir_rerender": "Ej15: el 1.er render de B dio un desvío de +0,60 s tras la cita de Fuld (B(None) entre 65 y 66 rompía la pausa de 0,9 s de unidades R); se recoloca el silencio",
  "id": "ej15b",
  "title": "Ej15 · Lehman · montaje B",
+ "stage": "cast",
  "align": true,
  "parts": 1,
  "perfil": "editorial",
@@ -573,6 +575,10 @@
    "url": "jobs/ej15b/voz/nowogtbVlaQXBz0H7whI.mp3"
   },
   {
+   "k": "B",
+   "track": null
+  },
+  {
    "k": "N",
    "text": "Tres semanas después, su presidente, Richard Fuld, tuvo que explicarse ante el Congreso de los Estados Unidos.",
    "voice": "NEW",
@@ -596,10 +602,6 @@
     }
    ],
    "url": "jobs/ej15b/voz/7dC1smZ77oWc7i00U0IJ.mp3"
-  },
-  {
-   "k": "B",
-   "track": null
   },
   {
    "k": "R",

@@ -1,7 +1,7 @@
 """Grafismo animado del canal: título, cita, ficha, lista, cronología y mapa con flechas.
 Cada tarjeta se dibuja fotograma a fotograma (PIL) y se codifica con ffmpeg."""
 import os, json, math, subprocess, numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
 W, H, FPS = 1920, 1080, 25
 HERE = os.path.dirname(os.path.abspath(__file__))
 GOLD = (214, 178, 112); CREAM = (236, 224, 200); DIM = (170, 150, 120); RED = (178, 60, 40)
@@ -897,3 +897,57 @@ def f_ficha_ctx(spec, t, D):
         put(fr, bx, W - 60 - bx.width / 2, H - 60, ease((t - .5) / .8)); put(fr, lab, W - 78 - lab.width, H - 60, ease((t - .5) / .8), anchor='lm')
     return fr
 KIND.update(ficha_ctx=f_ficha_ctx)
+
+
+# ================= EJ20: plano histórico de ciudad =================
+def f_plano(spec, t, D):
+    """EJ20 · recorrido sobre un plano histórico real (imagen del repositorio o de Commons, recortada a 16:9).
+    spec: image|commons (→ _path), title, source, points [{name, x, y, pulse?, color?}] en coordenadas 0-1 del encuadre,
+    route [[x, y], ...] que se traza poco a poco; 'dashed_from': índice del tramo desde el que el trazado es incierto
+    (línea discontinua = «según testimonios»), 'route_at': segundos a los que empieza. Cada punto aparece en 'at' (s) o en orden."""
+    if not spec.get('_path'): return f_ficha(spec, t, D)
+    base = ImageOps.fit(_img(spec), (W, H), Image.LANCZOS)
+    z = 1 + 0.04 * min(1, t / max(D, 1))  # acercamiento lento
+    if z > 1.001:
+        w2, h2 = int(W / z), int(H / z); fx, fy = spec.get('focus', (0.5, 0.5))
+        x0 = int(min(max(fx * W - w2 / 2, 0), W - w2)); y0 = int(min(max(fy * H - h2 / 2, 0), H - h2))
+        base = base.crop((x0, y0, x0 + w2, y0 + h2)).resize((W, H), Image.LANCZOS)
+    arr = np.asarray(base).astype(np.float32)
+    g = arr.mean(axis=2, keepdims=True); arr = g * 0.55 + arr * 0.45; arr = arr * np.array([1.0, 0.93, 0.80]) * 0.78
+    fr = Image.fromarray(np.clip(arr, 0, 255).astype('uint8')).convert('RGBA'); d = ImageDraw.Draw(fr)
+    if spec.get('title'):
+        band = Image.new('RGBA', (W, 170), (0, 0, 0, 0)); bd = ImageDraw.Draw(band)
+        for yy in range(170): bd.line([(0, yy), (W, yy)], fill=(8, 8, 10, int(210 * (1 - yy / 170) ** 1.2)))
+        fr.alpha_composite(band, (0, 0))
+        put(fr, text_layer(CASE(spec['title']), font('cinzel600', 46), GOLD, TR(0.12)), W / 2, 72, ease(t / .8))
+    P = lambda x, y: (x * W, y * H)
+    route = [P(*q) for q in spec.get('route', [])]
+    if len(route) > 1:
+        k = ease((t - spec.get('route_at', 1.2)) / spec.get('route_dur', 3.0)); dash0 = spec.get('dashed_from', 10 ** 6)
+        L = [math.dist(route[j], route[j + 1]) for j in range(len(route) - 1)]; goal = sum(L) * k; acc = 0
+        for j, l in enumerate(L):
+            if goal <= acc: break
+            r = min(1, (goal - acc) / l); a_, b_ = route[j], route[j + 1]; e = (a_[0] + (b_[0] - a_[0]) * r, a_[1] + (b_[1] - a_[1]) * r)
+            if j >= dash0:
+                n = max(2, int(l * r / 18))
+                for q in range(n):
+                    if q % 2: continue
+                    p0 = (a_[0] + (e[0] - a_[0]) * q / n, a_[1] + (e[1] - a_[1]) * q / n); p1 = (a_[0] + (e[0] - a_[0]) * (q + 1) / n, a_[1] + (e[1] - a_[1]) * (q + 1) / n)
+                    d.line([p0, p1], fill=RED + (235,), width=7)
+            else: d.line([a_, e], fill=RED + (235,), width=7)
+            acc += l
+    for i, p in enumerate(spec.get('points', [])):
+        t0 = p.get('at', .5 + i * .45); k = ease((t - t0) / .6)
+        if k <= 0: continue
+        x, y = P(p['x'], p['y']); r = 11 * k; col = tuple(p.get('color', GOLD))
+        d.ellipse([x - r, y - r, x + r, y + r], fill=col, outline=(20, 15, 10), width=3)
+        if p.get('pulse', spec.get('pulse')):
+            ph = ((t - t0) * .8) % 1; R_ = 14 + 60 * ph
+            d.ellipse([x - R_, y - R_, x + R_, y + R_], outline=RED[:3] + (int(230 * (1 - ph)),), width=4)
+        lab = text_layer(p['name'], font('corm600', 40), CREAM); sh = Image.new('RGBA', (lab.width + 24, lab.height + 12), (10, 8, 6, 170))
+        dx = p.get('dx', 18); anc = 'rm' if dx < 0 else 'lm'
+        put(fr, sh, x + dx + (-(sh.width / 2) if dx < 0 else sh.width / 2), y, k * .9); put(fr, lab, x + dx + (-12 if dx < 0 else 12), y, k, anchor=anc)
+    if spec.get('source'): put(fr, text_layer(spec['source'], font('corm500i', 28), DIM), W - 40, H - 34, ease(t / 1.2), anchor='rm')
+    return fr
+
+KIND.update(plano=f_plano)

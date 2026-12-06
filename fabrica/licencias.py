@@ -16,6 +16,10 @@ FUENTES = {
     'wikimedia':    dict(nombre='Wikimedia Commons', dominios=('wikimedia.org', 'wikipedia.org'), licencia='', credito='por_licencia'),
     'bne':          dict(nombre='Biblioteca Nacional de España', dominios=('bne.es',), licencia='CC BY 4.0',
                          credito='Imágenes procedentes de los fondos de la Biblioteca Nacional de España', fijo=True),
+    'ucm':          dict(nombre='Patrimonio Digital Complutense (UCM)', dominios=('patrimoniodigital.ucm.es',), licencia='CC BY 4.0',
+                         credito='Imágenes propiedad de la Universidad Complutense de Madrid (CC BY 4.0)', fijo=True),
+    'prensahistorica': dict(nombre='Biblioteca Virtual de Prensa Histórica (MCU)', dominios=('prensahistorica.mcu.es', 'mcu.es/ccbae'), licencia='Dominio público',
+                         credito=None),
     'cnig':         dict(nombre='CNIG', dominios=('cnig.es', 'ign.es'), licencia='CC BY 4.0 (ign.es)', credito='{title} © Instituto Geográfico Nacional / CNIG'),
     # 3 · cine y archivo histórico
     'archive':      dict(nombre='Internet Archive / Prelinger', dominios=('archive.org',), licencia='', credito='por_licencia',

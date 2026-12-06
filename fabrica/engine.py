@@ -19,6 +19,15 @@ def sh(cmd):
     if r.returncode: raise RuntimeError(' '.join(cmd[:6]) + ' :: ' + r.stderr[-600:])
     return r.stdout
 
+def _ficha_local(rel, credits):
+    """EJ20: un archivo de imagen del repositorio con su ficha al lado (<archivo>.json: title, credit, license, page, fuente,
+    revisado) entra en licencias y créditos igual que uno de Commons. Sin ficha no se registra (lo vigila licencias/ensayo)."""
+    if str(rel).startswith('http'): return
+    p = rel if os.path.isabs(rel) else os.path.join(ROOT, rel)
+    f = os.path.splitext(p)[0] + '.json'
+    if os.path.exists(f):
+        c = json.load(open(f)); c.setdefault('id', rel); c.setdefault('url', rel); credits.append(('archivo', c))
+
 def fetch(path_or_url, ext=None):
     if path_or_url.startswith('http'): return SRC.download(path_or_url, ext)
     p = path_or_url if os.path.isabs(path_or_url) else os.path.join(ROOT, path_or_url)
@@ -300,7 +309,7 @@ def resolve(spec, need, credits, pick=None, t=0.0):
             if isinstance(o, dict):
                 if o.get('commons'):
                     m = SRC.commons_file(o['commons']); credits.append(('archivo', m)); o['_path'] = SRC.download(m['url'], '.jpg')
-                elif o.get('image'): o['_path'] = fetch(o['image'], '.jpg')
+                elif o.get('image'): o['_path'] = fetch(o['image'], '.jpg'); _ficha_local(o['image'], credits)  # EJ20: archivo local con ficha al lado
                 elif o.get('ai') and isinstance(o['ai'], str): o['_path'] = fetch(o['ai'], '.jpg')  # EJ18-D: tarjeta sobre imagen IA aprobada
                 for v in o.values(): walk(v)
             elif isinstance(o, list):
@@ -308,7 +317,7 @@ def resolve(spec, need, credits, pick=None, t=0.0):
         walk(c)
         return dict(kind='card', card=c)
     if 'ai' in spec: return dict(kind='image', path=fetch(spec['ai'], '.jpg'), ai=True, move=spec.get('move'))
-    if 'image' in spec: return dict(kind='image', path=fetch(spec['image'], '.jpg'), move=spec.get('move'))
+    if 'image' in spec: _ficha_local(spec['image'], credits); return dict(kind='image', path=fetch(spec['image'], '.jpg'), move=spec.get('move'))
     if 'file' in spec: p = fetch(spec['file']); return dict(kind='video' if p.endswith(('.mp4', '.webm', '.mov')) else 'image', path=p)
     if 'bne' in spec or ('url' in spec and spec.get('fuente')):
         v = dict(spec, url=spec['bne'], fuente='bne') if 'bne' in spec else spec

@@ -2,7 +2,7 @@
  "id": "octubre1934",
  "title": "Octubre de 1934",
  "channel": "DocuVox",
- "stage": "render",
+ "stage": "cast",
  "perfil": "editorial",
  "align": true,
  "align_model": "small",
@@ -12,7 +12,7 @@
  },
  "auto_sfx": {},
  "sfx_max": 5,
- "max_shot": 9.0,
+ "max_shot": 9.5,
  "partir_largos": false,
  "min_shot": 1.6,
  "anchor_lead": 0.1,
@@ -27,16 +27,31 @@
  },
  "music": {
   "tema": {
-   "mixkit": "https://assets.mixkit.co/music/565/565.mp3",
-   "title": "Fallen (Asper)",
-   "artist": "Eugenio Mininni",
-   "min_secs": 120
+   "url": "assets/musica/albeniz_leyenda_musopen.ogg",
+   "fuente": "wikimedia",
+   "title": "Asturias (Leyenda), Suite española op. 47 — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación de Musopen",
+   "license": "Dominio público",
+   "page": "https://commons.wikimedia.org/wiki/File:Isaac_Albeniz_-_suite_espanola_op._47_-_leyenda.ogg",
+   "revisado": true
+  },
+  "capitulo": {
+   "url": "assets/musica/granados_goyescas_intermezzo_usmb.ogg",
+   "fuente": "wikimedia",
+   "title": "Intermezzo de Goyescas — Enrique Granados",
+   "credit": "Enrique Granados (composición) · U.S. Marine Band",
+   "license": "Dominio público (obra del Gobierno de EE. UU.)",
+   "page": "https://commons.wikimedia.org/wiki/File:Intermezzo_from_Goyescas_-_U.S._Marine_Band.ogg",
+   "revisado": true
   },
   "tension": {
-   "mixkit": "https://assets.mixkit.co/music/605/605.mp3",
-   "title": "Delirium",
-   "artist": "Eugenio Mininni",
-   "min_secs": 120
+   "url": "assets/musica/albeniz_rondena_iberia.ogg",
+   "fuente": "wikimedia",
+   "title": "Rondeña (Iberia) — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación CC0",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Albéniz_-_Rondeña_from_Iberia.ogg",
+   "revisado": true
   },
   "clima": {
    "mixkit": "https://assets.mixkit.co/music/188/188.mp3",
@@ -53,17 +68,25 @@
  },
  "audio": {
   "voice_db": -20,
-  "bed_db": {
-   "tema": -37,
-   "tension": -37,
-   "clima": -38,
-   "guerra": -36
-  },
+  "bed_db": {},
   "inter_db": -22,
-  "pause_stretch": 0.45,
-  "pause_cap": 0.6,
-  "gap_n": 1.5,
-  "gap_q": 1.0
+  "pause_stretch": 1.0,
+  "pause_cap": 1.0,
+  "gap_n": 1.4,
+  "gap_q": 1.0,
+  "duck": {
+   "up": -21,
+   "down": -29.5,
+   "attack": 0.3,
+   "release": 1.1,
+   "hold": 0.5,
+   "nivelar_k": 1.0,
+   "max_boost": 15,
+   "trim": {
+    "capitulo": 1.5,
+    "tension": 0.5
+   }
+  }
  },
  "tempo": 0.9,
  "parts": 4,
@@ -75,29 +98,85 @@
  ],
  "seed": 1934,
  "seguro": true,
+ "chapters": [
+  {
+   "unit": 7,
+   "title": "El partido que ganó y no gobernó"
+  },
+  {
+   "unit": 18,
+   "title": "La línea roja"
+  },
+  {
+   "unit": 31,
+   "title": "Madrid y Barcelona"
+  },
+  {
+   "unit": 46,
+   "title": "La Alianza Obrera"
+  },
+  {
+   "unit": 62,
+   "title": "Las tropas de África"
+  },
+  {
+   "unit": 84,
+   "title": "Castigo y política"
+  },
+  {
+   "unit": 96,
+   "title": "Lo que dicen los documentos"
+  }
+ ],
  "units": [
   {
    "k": "B",
-   "track": "tension"
+   "track": "tema",
+   "offset": 0.0
   },
   {
    "k": "N",
    "n": 1,
-   "text": "[serious] El seis de octubre de mil novecientos treinta y cuatro, hacia las ocho de la tarde, el presidente de la Generalitat sale al balcón de Barcelona.\n\n«El Gobierno que presido asume todas las facultades del poder en Cataluña.»",
+   "text": "[serious] El seis de octubre de mil novecientos treinta y cuatro, hacia las ocho de la tarde, el presidente de la Generalitat sale al balcón de Barcelona.",
    "url": "jobs/octubre1934/voces/v01.mp3",
    "shots": [
     {
-     "ai": "jobs/octubre1934/ai_free/o34_a1_balcon_noche.jpg",
-     "at": "El seis de octubre"
+     "card": {
+      "type": "capitulo",
+      "ai": "jobs/octubre1934/ai_free/o34_d2_escamots.jpg",
+      "kicker": "Barcelona",
+      "title": "6 de octubre de 1934",
+      "dim": 0.5
+     }
     },
     {
-     "card": {
-      "type": "ficha",
-      "name": "Lluís Companys",
-      "role": "Presidente de la Generalitat"
-     },
-     "at": "el presidente de la Generalitat"
-    },
+     "ai": "jobs/octubre1934/ai_free/o34_a1_balcon_noche.jpg",
+     "at": "el presidente de la Generalitat",
+     "lt": [
+      "Palau de la Generalitat",
+      "Plaça de Sant Jaume · recreación"
+     ],
+     "lt_at": 0.8
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    8.377
+   ],
+   "lead": 3.0,
+   "amb": {
+    "file": "assets/sfx/ej18d/multitud_exterior_vilaplana.mp3",
+    "db": -33,
+    "pre": 0
+   }
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] «El Gobierno que presido asume todas las facultades del poder en Cataluña.»",
+   "url": "jobs/octubre1934/voces/v01.mp3",
+   "shots": [
     {
      "card": {
       "type": "quote",
@@ -106,12 +185,21 @@
      },
      "at": "El Gobierno que presido"
     }
-   ]
+   ],
+   "gap": 2.2,
+   "clip": [
+    8.377,
+    4.983
+   ],
+   "amb": {
+    "file": "assets/sfx/ej18d/multitud_exterior_vilaplana.mp3",
+    "db": -33
+   }
   },
   {
    "k": "N",
    "n": 2,
-   "text": "[serious] Esa misma noche, a setecientos kilómetros, los mineros asturianos llevan ya un día disparando.\n\nDos insurrecciones. Un mismo Gobierno enfrente.\n\nY una pregunta que sigue abierta noventa años después: ¿quién rompió primero la baraja?\n\nEsta es la historia de quince días de octubre. Con documentos, con cifras y con sus responsables. Y con una norma: cuando los historiadores discrepen, lo diremos.",
+   "text": "[serious] Esa misma noche, a setecientos kilómetros, los mineros asturianos llevan ya un día disparando.\n\nDos insurrecciones. Un mismo Gobierno enfrente.\n\nY una pregunta que sigue abierta noventa años después: ¿quién rompió primero la baraja?",
    "url": "jobs/octubre1934/voces/v02.mp3",
    "shots": [
     {
@@ -124,6 +212,7 @@
        4.5,
        44.2
       ],
+      "pulse": true,
       "points": [
        {
         "name": "Barcelona",
@@ -134,32 +223,72 @@
         "name": "Oviedo",
         "lon": -5.85,
         "lat": 43.36
-       },
-       {
-        "name": "Madrid",
-        "lon": -3.7,
-        "lat": 40.42
        }
       ],
-      "arrows": []
+      "links": [
+       [
+        0,
+        1,
+        "700 km"
+       ]
+      ]
      },
      "at": "Esa misma noche"
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_a2_mineros_carretera.jpg",
-     "at": "llevan ya un día"
+     "at": "llevan ya un día",
+     "sfx": [
+      "assets/sfx/ej18d/disparo_lejano_resaural.mp3",
+      -31
+     ],
+     "sfx_pre": 0.2
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_v1_asalto_cuartel.jpg",
-     "at": "Dos insurrecciones"
+     "at": "Dos insurrecciones",
+     "sfx": [
+      "assets/sfx/ej18d/explosion_lejana_qvantor.mp3",
+      -32
+     ],
+     "sfx_pre": 0.0
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_h1_oviedo_ocaso.jpg",
      "at": "Y una pregunta",
      "kw": "¿QUIÉN ROMPIÓ PRIMERO LA BARAJA?",
-     "kw_at": 0.6,
-     "kw_dur": 2.6
-    },
+     "kw_at": 4.3,
+     "kw_dur": 1.9
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    14.719
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.2,
+   "amb": {
+    "file": "assets/sfx/ej18d/rio_montana_gremaud.mp3",
+    "db": -34,
+    "pre": 0.3,
+    "post": 0.5
+   },
+   "shots": [
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_h2_castillete.jpg",
+     "at": null
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Esta es la historia de quince días de octubre. Con documentos, con cifras y con sus responsables. Y con una norma: cuando los historiadores discrepen, lo diremos.",
+   "url": "jobs/octubre1934/voces/v02.mp3",
+   "shots": [
     {
      "card": {
       "type": "timeline",
@@ -184,32 +313,86 @@
       ]
      },
      "at": "Esta es la historia"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "commons": "Ahora, diario gráfico,17 de octubre 1934.jpg",
+      "title": "Ahora · 17 de octubre de 1934",
+      "lines": [],
+      "source": "Ahora, diario gráfico · dominio público",
+      "focus": [
+       0.05,
+       0.02,
+       0.9,
+       0.42
+      ]
+     },
+     "at": "Con documentos",
+     "sfx": [
+      "assets/sfx/ej18d/imprenta_antigua_craigsmith.mp3",
+      -31
+     ],
+     "sfx_pre": 0.1
     }
+   ],
+   "gap": 1.4,
+   "clip": [
+    14.719,
+    10.481
    ]
   },
   {
    "k": "B",
-   "track": "clima"
+   "track": "capitulo",
+   "offset": 30.0
   },
   {
    "k": "N",
    "n": 3,
-   "text": "[serious] Para entender octubre hay que volver a noviembre de mil novecientos treinta y tres.\n\nEse mes, las derechas ganan las elecciones. La CEDA, el partido católico de José María Gil-Robles, es el grupo más numeroso del Congreso. Pero el presidente de la República, Niceto Alcalá-Zamora, no le encarga formar Gobierno. Se lo encarga a Alejandro Lerroux, el líder de los radicales.\n\nEs una decisión legal. Y deja una situación extraña: la mayor fuerza de la Cámara sostiene desde fuera a un Gobierno que no es el suyo.\n\nDurante once meses, la CEDA apoya a los radicales y espera. Y cada vez que sube el tono, la izquierda escucha lo mismo: que la derecha católica no ama la República, que la utiliza.",
+   "text": "[serious] Para entender octubre hay que volver a noviembre de mil novecientos treinta y tres.",
    "url": "jobs/octubre1934/voces/v03.mp3",
    "shots": [
     {
-     "ai": "jobs/octubre1934/ai_free/o34_b1_votacion_1933.jpg",
-     "at": "Para entender octubre"
-    },
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 1",
+      "title": "El partido que ganó y no gobernó",
+      "sub": "Noviembre de 1933 · primeras generales con voto femenino",
+      "ai": "jobs/octubre1934/ai_free/o34_b1_votacion_1933.jpg"
+     }
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    4.833
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Ese mes, las derechas ganan las elecciones. La CEDA, el partido católico de José María Gil-Robles, es el grupo más numeroso del Congreso. Pero el presidente de la República, Niceto Alcalá-Zamora, no le encarga formar Gobierno. Se lo encarga a Alejandro Lerroux, el líder de los radicales.",
+   "url": "jobs/octubre1934/voces/v03.mp3",
+   "shots": [
     {
-     "ai": "jobs/octubre1934/ai_free/o34_b3_cortes_1934.jpg",
+     "ai": "jobs/octubre1934/ai_free/o34_b2_mitin_cine.jpg",
      "at": "Ese mes"
     },
     {
      "card": {
-      "type": "ficha",
+      "type": "ficha_ctx",
+      "ai": "jobs/octubre1934/ai_free/o34_b3_cortes_1934.jpg",
       "name": "José María Gil-Robles",
-      "role": "Líder de la CEDA · grupo más numeroso del Congreso"
+      "role": "Líder de la CEDA, el grupo más numeroso del Congreso",
+      "ctx": "Recreación · Congreso de los Diputados",
+      "color": [
+       88,
+       128,
+       176
+      ]
      },
      "at": "La CEDA, el partido"
     },
@@ -223,31 +406,88 @@
     },
     {
      "card": {
-      "type": "ficha",
+      "type": "ficha_ctx",
+      "ai": "jobs/octubre1934/ai_free/o34_c5_ministros_1934.jpg",
       "name": "Alejandro Lerroux",
-      "role": "Líder del Partido Radical"
+      "role": "Líder del Partido Radical, presidente del Gobierno",
+      "ctx": "Recreación · Consejo de Ministros",
+      "color": [
+       214,
+       150,
+       60
+      ]
      },
      "at": "Se lo encarga"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    4.833,
+    18.062
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Es una decisión legal. Y deja una situación extraña: la mayor fuerza de la Cámara sostiene desde fuera a un Gobierno que no es el suyo.",
+   "url": "jobs/octubre1934/voces/v03.mp3",
+   "shots": [
     {
-     "ai": "jobs/octubre1934/ai_free/o34_c5_ministros_1934.jpg",
-     "at": "Es una decisión legal"
-    },
-    {
-     "ai": "jobs/octubre1934/ai_free/o34_b3_cortes_1934.jpg",
-     "at": "la mayor fuerza de la Cámara"
-    },
+     "card": {
+      "type": "versus",
+      "title": "Una situación extraña",
+      "left": {
+       "name": "CEDA",
+       "lines": [
+        "Primera fuerza del Congreso",
+        "Fuera del Gobierno"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      },
+      "right": {
+       "name": "Radicales",
+       "lines": [
+        "Segunda fuerza",
+        "Gobiernan con su apoyo"
+       ],
+       "color": [
+        214,
+        150,
+        60
+       ]
+      }
+     },
+     "at": "Y deja una situación"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    22.895,
+    8.69
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Durante once meses, la CEDA apoya a los radicales y espera. Y cada vez que sube el tono, la izquierda escucha lo mismo: que la derecha católica no ama la República, que la utiliza.",
+   "url": "jobs/octubre1934/voces/v03.mp3",
+   "shots": [
     {
      "card": {
       "type": "timeline",
-      "header": "1933",
+      "anim": "rapida",
+      "header": "1933-1934",
       "events": [
        [
-        "19 nov",
+        "19 nov 1933",
         "Elecciones generales"
        ],
        [
-        "Dic",
+        "Dic 1933",
         "Gobierno radical de Lerroux"
        ],
        [
@@ -257,13 +497,22 @@
       ]
      },
      "at": "Durante once meses"
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_b1_votacion_1933.jpg",
+     "at": "Y cada vez que sube el tono"
     }
+   ],
+   "gap": 1.4,
+   "clip": [
+    31.585,
+    11.535
    ]
   },
   {
    "k": "N",
    "n": 4,
-   "text": "[serious] El quince de octubre de mil novecientos treinta y tres, en el cine Monumental de Madrid, Gil-Robles abre su campaña con una frase que la izquierda no olvidará: «La democracia no es para nosotros un fin, sino un medio para ir a la conquista de un Estado nuevo.»\n\nSus partidarios le llamaban «Jefe».\n\nLos socialistas, además, miraban a Europa. En Alemania, Hitler gobierna desde enero de mil novecientos treinta y tres. En febrero de mil novecientos treinta y cuatro, en Austria, el canciller Dollfuss ha aplastado a cañonazos a los socialistas de Viena.\n\nY el PSOE se pregunta si en España va a ocurrir lo mismo.",
+   "text": "[serious] El quince de octubre de mil novecientos treinta y tres, en el cine Monumental de Madrid, Gil-Robles abre su campaña con una frase que la izquierda no olvidará: «La democracia no es para nosotros un fin, sino un medio para ir a la conquista de un Estado nuevo.»\n\nSus partidarios le llamaban «Jefe».",
    "url": "jobs/octubre1934/voces/v04.mp3",
    "shots": [
     {
@@ -272,20 +521,25 @@
     },
     {
      "card": {
-      "type": "ficha",
-      "name": "José María Gil-Robles",
-      "role": "Líder de la CEDA"
-     },
-     "at": "Gil-Robles abre su campaña"
-    },
-    {
-     "card": {
       "type": "quote",
       "text": "La democracia no es para nosotros un fin, sino un medio para ir a la conquista de un Estado nuevo.",
       "attrib": "Gil-Robles · Cine Monumental, 15-10-1933"
      },
      "at": "La democracia no es"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    18.573
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Los socialistas, además, miraban a Europa. En Alemania, Hitler gobierna desde enero de mil novecientos treinta y tres. En febrero de mil novecientos treinta y cuatro, en Austria, el canciller Dollfuss ha aplastado a cañonazos a los socialistas de Viena.",
+   "url": "jobs/octubre1934/voces/v04.mp3",
+   "shots": [
     {
      "card": {
       "type": "map",
@@ -296,6 +550,7 @@
        25,
        56
       ],
+      "pulse": true,
       "points": [
        {
         "name": "Berlín",
@@ -315,17 +570,35 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_b4_viena_1934.jpg",
      "at": "En febrero"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    18.573,
+    15.096
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Y el PSOE se pregunta si en España va a ocurrir lo mismo.",
+   "url": "jobs/octubre1934/voces/v04.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_c4_periodicos.jpg",
      "at": "Y el PSOE"
     }
+   ],
+   "gap": 2.0,
+   "clip": [
+    33.669,
+    4.011
    ]
   },
   {
    "k": "N",
    "n": 5,
-   "text": "[serious] Aquí empieza la primera discusión de los historiadores.\n\nPara unos historiadores, aquel miedo era fundado: la CEDA hablaba de reformar la Constitución y de un Estado nuevo, y no tenía ningún empeño en defender la República tal como era.\n\nPara otros, como el hispanista Stanley Payne, la izquierda dio el paso decisivo: fue el partido socialista, y no la derecha, el primero que rompió la legalidad, con una insurrección armada contra un Gobierno salido de unas elecciones libres.\n\nPorque la CEDA, en once meses, no había cerrado las Cortes ni suspendido la Constitución. Había esperado su turno.\n\nLas tres cosas pueden convivir: el temor de la izquierda era real. La amenaza era discutible. Y la respuesta, una insurrección, era un salto muy grande.",
+   "text": "[serious] Aquí empieza la primera discusión de los historiadores.",
    "url": "jobs/octubre1934/voces/v05.mp3",
    "shots": [
     {
@@ -334,7 +607,9 @@
       "title": "Dos lecturas",
       "left": {
        "name": "El miedo era fundado",
-       "lines": [],
+       "lines": [
+        "La CEDA hablaba de un Estado nuevo"
+       ],
        "color": [
         170,
         60,
@@ -343,7 +618,9 @@
       },
       "right": {
        "name": "La izquierda rompió primero",
-       "lines": [],
+       "lines": [
+        "El primero en romper la legalidad fue el PSOE"
+       ],
        "color": [
         88,
         128,
@@ -352,7 +629,20 @@
       }
      },
      "at": "Aquí empieza"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    3.291
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Para unos historiadores, aquel miedo era fundado: la CEDA hablaba de reformar la Constitución y de un Estado nuevo, y no tenía ningún empeño en defender la República tal como era.\n\nPara otros, como el hispanista Stanley Payne, la izquierda dio el paso decisivo: fue el partido socialista, y no la derecha, el primero que rompió la legalidad, con una insurrección armada contra un Gobierno salido de unas elecciones libres.\n\nPorque la CEDA, en once meses, no había cerrado las Cortes ni suspendido la Constitución. Había esperado su turno.",
+   "url": "jobs/octubre1934/voces/v05.mp3",
+   "shots": [
     {
      "card": {
       "type": "ficha",
@@ -368,7 +658,20 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_b3_cortes_1934.jpg",
      "at": "Porque la CEDA"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    3.291,
+    31.658
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Las tres cosas pueden convivir: el temor de la izquierda era real. La amenaza era discutible. Y la respuesta, una insurrección, era un salto muy grande.",
+   "url": "jobs/octubre1934/voces/v05.mp3",
+   "shots": [
     {
      "card": {
       "type": "list",
@@ -390,30 +693,79 @@
      },
      "at": "Las tres cosas"
     }
+   ],
+   "gap": 1.8,
+   "clip": [
+    34.949,
+    10.251
    ]
   },
   {
    "k": "B",
-   "track": "tension"
+   "track": "tension",
+   "offset": 173.0
   },
   {
    "k": "N",
    "n": 6,
-   "text": "[serious] Tras la derrota de noviembre, el socialismo cambia de tono. Francisco Largo Caballero, al que sus seguidores empiezan a llamar el Lenin español, habla abiertamente de conquistar el poder.\n\nDesde el verano, los socialistas lo han dicho con claridad: si la CEDA entra en el Gobierno, habrá revolución.\n\nEn Asturias, el treinta y uno de marzo, socialistas y anarquistas han firmado ya su alianza.\n\nNo es una amenaza improvisada. En las cuencas mineras hay armas escondidas, hay comités, hay planes.\n\nEn septiembre aparece además un cargamento de armas, el del barco Turquesa, que la policía descubre en la costa asturiana. Prieto y el empresario Echevarrieta sostuvieron después que iban destinadas a una revolución en Portugal. La derecha siempre ha dicho que eran para Asturias.",
+   "text": "[serious] Tras la derrota de noviembre, el socialismo cambia de tono. Francisco Largo Caballero, al que sus seguidores empiezan a llamar el Lenin español, habla abiertamente de conquistar el poder.",
    "url": "jobs/octubre1934/voces/v06.mp3",
    "shots": [
     {
      "card": {
-      "type": "ficha",
-      "name": "Francisco Largo Caballero",
-      "role": "Líder de la UGT y del ala radical del PSOE"
-     },
-     "at": "Tras la derrota"
+      "type": "capitulo",
+      "kicker": "Capítulo 2",
+      "title": "La línea roja",
+      "sub": "1934",
+      "ai": "jobs/octubre1934/ai_free/o34_c1_armas_mina.jpg"
+     }
     },
+    {
+     "card": {
+      "type": "ficha_ctx",
+      "ai": "jobs/octubre1934/ai_free/o34_d1_madrid_huelga.jpg",
+      "name": "Francisco Largo Caballero",
+      "role": "Líder de la UGT y del ala radical del PSOE",
+      "ctx": "Recreación · Madrid, 1934",
+      "color": [
+       170,
+       60,
+       50
+      ]
+     },
+     "at": "Francisco Largo Caballero"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    11.459
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Desde el verano, los socialistas lo han dicho con claridad: si la CEDA entra en el Gobierno, habrá revolución.",
+   "url": "jobs/octubre1934/voces/v06.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_e7_comite_mesa.jpg",
      "at": "Desde el verano"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    11.459,
+    6.783
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] En Asturias, el treinta y uno de marzo, socialistas y anarquistas han firmado ya su alianza.",
+   "url": "jobs/octubre1934/voces/v06.mp3",
+   "shots": [
     {
      "card": {
       "type": "map",
@@ -424,6 +776,7 @@
        -5.2,
        43.7
       ],
+      "pulse": true,
       "points": [
        {
         "name": "Oviedo",
@@ -454,11 +807,37 @@
       "arrows": []
      },
      "at": "En Asturias"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    18.242,
+    5.407
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] No es una amenaza improvisada. En las cuencas mineras hay armas escondidas, hay comités, hay planes.",
+   "url": "jobs/octubre1934/voces/v06.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_c1_armas_mina.jpg",
      "at": "No es una amenaza"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    23.65,
+    6.655
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] En septiembre aparece además un cargamento de armas, el del barco Turquesa, que la policía descubre en la costa asturiana. Prieto y el empresario Echevarrieta sostuvieron después que iban destinadas a una revolución en Portugal. La derecha siempre ha dicho que eran para Asturias.",
+   "url": "jobs/octubre1934/voces/v06.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_c2_turquesa.jpg",
      "at": "En septiembre"
@@ -471,12 +850,17 @@
      },
      "at": "Prieto y el empresario"
     }
+   ],
+   "gap": 1.4,
+   "clip": [
+    30.305,
+    15.695
    ]
   },
   {
    "k": "N",
    "n": 7,
-   "text": "[serious] Y se abre otro frente. El Parlamento de Cataluña aprueba una ley de contratos de cultivo. Los propietarios agrarios catalanes la recurren y el Tribunal de Garantías Constitucionales la anula. Barcelona la aprueba de nuevo.\n\nEs un pulso entre la Generalitat y Madrid. Y es una fractura dentro de la propia legalidad republicana.",
+   "text": "[serious] Y se abre otro frente. El Parlamento de Cataluña aprueba una ley de contratos de cultivo. Los propietarios agrarios catalanes la recurren y el Tribunal de Garantías Constitucionales la anula. Barcelona la aprueba de nuevo.",
    "url": "jobs/octubre1934/voces/v07.mp3",
    "shots": [
     {
@@ -507,32 +891,78 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_g5_tribunal_garantias.jpg",
      "at": "Barcelona la aprueba"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    13.758
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Es un pulso entre la Generalitat y Madrid. Y es una fractura dentro de la propia legalidad republicana.",
+   "url": "jobs/octubre1934/voces/v07.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_v3b_artilleria_generalitat.jpg",
      "at": "Es un pulso",
      "tr": "black"
     }
+   ],
+   "gap": 2.0,
+   "clip": [
+    13.758,
+    6.482
    ]
   },
   {
    "k": "N",
    "n": 8,
-   "text": "[serious] El uno de octubre, la CEDA retira su apoyo al Gobierno. El Gobierno cae.\n\nAlcalá-Zamora podría disolver las Cortes y convocar elecciones. No lo hace. Vuelve a llamar a Lerroux.\n\nY el cuatro de octubre, Lerroux forma Gobierno con tres ministros de la CEDA: Aizpún en Justicia, Giménez Fernández en Agricultura y Anguera de Sojo en Trabajo.\n\nPara la derecha, es la normalidad parlamentaria. El partido más votado, por fin, en el Consejo de Ministros.\n\nPara la izquierda, es la línea roja.\n\nEsa noche empieza la huelga general revolucionaria.",
+   "text": "[serious] El uno de octubre, la CEDA retira su apoyo al Gobierno. El Gobierno cae.",
    "url": "jobs/octubre1934/voces/v08.mp3",
    "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_c5_ministros_1934.jpg",
      "at": "El uno de octubre"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    4.998
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Alcalá-Zamora podría disolver las Cortes y convocar elecciones. No lo hace. Vuelve a llamar a Lerroux.",
+   "url": "jobs/octubre1934/voces/v08.mp3",
+   "shots": [
     {
      "card": {
-      "type": "ficha",
+      "type": "ficha_ctx",
+      "ai": "jobs/octubre1934/ai_free/o34_b3_cortes_1934.jpg",
       "name": "Niceto Alcalá-Zamora",
-      "role": "Presidente de la República"
+      "role": "Presidente de la República",
+      "ctx": "Recreación · Cortes de la República"
      },
      "at": "Alcalá-Zamora podría"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    4.998,
+    6.67
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Y el cuatro de octubre, Lerroux forma Gobierno con tres ministros de la CEDA: Aizpún en Justicia, Giménez Fernández en Agricultura y Anguera de Sojo en Trabajo.",
+   "url": "jobs/octubre1934/voces/v08.mp3",
+   "shots": [
     {
      "card": {
       "type": "list",
@@ -553,32 +983,62 @@
       ]
      },
      "at": "Y el cuatro de octubre"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    11.668,
+    9.691
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Para la derecha, es la normalidad parlamentaria. El partido más votado, por fin, en el Consejo de Ministros.\n\nPara la izquierda, es la línea roja.",
+   "url": "jobs/octubre1934/voces/v08.mp3",
+   "shots": [
     {
      "card": {
       "type": "versus",
       "title": "Cuatro de octubre",
       "left": {
        "name": "Normalidad parlamentaria",
-       "lines": [],
-       "color": [
-        170,
-        60,
-        50
-       ]
-      },
-      "right": {
-       "name": "La línea roja",
-       "lines": [],
+       "lines": [
+        "El partido más votado entra en el Gobierno"
+       ],
        "color": [
         88,
         128,
         176
        ]
+      },
+      "right": {
+       "name": "La línea roja",
+       "lines": [
+        "La CEDA en el poder es inaceptable"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
       }
      },
      "at": "Para la derecha"
-    },
+    }
+   ],
+   "gap": 2.0,
+   "clip": [
+    21.359,
+    9.692
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Esa noche empieza la huelga general revolucionaria.",
+   "url": "jobs/octubre1934/voces/v08.mp3",
+   "shots": [
     {
      "card": {
       "type": "timeline",
@@ -600,6 +1060,11 @@
      },
      "at": "Esa noche empieza"
     }
+   ],
+   "gap": 1.4,
+   "clip": [
+    31.051,
+    3.269
    ]
   },
   {
@@ -609,51 +1074,98 @@
   {
    "k": "N",
    "n": 9,
-   "text": "[serious] En Madrid, la huelga se desinfla en pocos días. El Gobierno declara el estado de guerra, el Ejército sale a la calle y la policía detiene a buena parte de la dirección socialista. Hay tiroteos, pero no hay revolución.\n\nEn Barcelona es distinto. Allí gobierna Lluís Companys, de Esquerra Republicana. Companys ve en la entrada de la CEDA una amenaza para la República y para el autogobierno de Cataluña.\n\nA su lado hay consejeros decididos a ir más lejos, como Josep Dencàs, el de Gobernación, que ha organizado grupos armados.\n\nCompanys duda. Habla, según los testimonios, con unos y con otros.",
+   "text": "[serious] En Madrid, la huelga se desinfla en pocos días. El Gobierno declara el estado de guerra, el Ejército sale a la calle y la policía detiene a buena parte de la dirección socialista. Hay tiroteos, pero no hay revolución.",
    "url": "jobs/octubre1934/voces/v09.mp3",
    "shots": [
     {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 3",
+      "title": "Madrid y Barcelona",
+      "sub": "4 a 7 de octubre de 1934",
+      "commons": "Auto blindat davant d'una façana d'un edifici amb gent al voltant.jpeg"
+     }
+    },
+    {
      "ai": "jobs/octubre1934/ai_free/o34_d1_madrid_huelga.jpg",
-     "at": "En Madrid"
+     "at": "se desinfla"
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_c4_periodicos.jpg",
      "at": "la policía detiene"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    13.74
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] En Barcelona es distinto. Allí gobierna Lluís Companys, de Esquerra Republicana. Companys ve en la entrada de la CEDA una amenaza para la República y para el autogobierno de Cataluña.",
+   "url": "jobs/octubre1934/voces/v09.mp3",
+   "shots": [
     {
      "commons": "Barricades in Barcelona, Daily Worker, November 23, 1934.png",
      "at": "En Barcelona es distinto"
     },
     {
      "card": {
-      "type": "ficha",
+      "type": "ficha_ctx",
+      "ai": "jobs/octubre1934/ai_free/o34_a1_balcon_noche.jpg",
       "name": "Lluís Companys",
-      "role": "Presidente de la Generalitat · Esquerra Republicana"
+      "role": "Presidente de la Generalitat · Esquerra Republicana",
+      "ctx": "Recreación · Palau de la Generalitat",
+      "color": [
+       214,
+       150,
+       60
+      ]
      },
      "at": "Allí gobierna"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    13.74,
+    11.549
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] A su lado hay consejeros decididos a ir más lejos, como Josep Dencàs, el de Gobernación, que ha organizado grupos armados.\n\nCompanys duda. Habla, según los testimonios, con unos y con otros.",
+   "url": "jobs/octubre1934/voces/v09.mp3",
+   "shots": [
     {
      "card": {
-      "type": "ficha",
+      "type": "ficha_ctx",
+      "ai": "jobs/octubre1934/ai_free/o34_d2_escamots.jpg",
       "name": "Josep Dencàs",
-      "role": "Consejero de Gobernación de la Generalitat"
+      "role": "Consejero de Gobernación de la Generalitat; organiza los escamots",
+      "ctx": "Recreación · escamots en Barcelona",
+      "color": [
+       170,
+       60,
+       50
+      ]
      },
      "at": "como Josep Dencàs"
-    },
-    {
-     "ai": "jobs/octubre1934/ai_free/o34_d2_escamots.jpg",
-     "at": "que ha organizado"
-    },
-    {
-     "ai": "jobs/octubre1934/ai_free/o34_a1_balcon_noche.jpg",
-     "at": "Companys duda"
     }
+   ],
+   "gap": 1.4,
+   "clip": [
+    25.289,
+    12.551
    ]
   },
   {
    "k": "N",
    "n": 10,
-   "text": "[serious] El seis de octubre sale al balcón y proclama el Estado Catalán, dentro de una República Federal Española que todavía no existe.\n\nFíjate en la fórmula. No dice independencia. Invita a los republicanos de izquierda a formar en Barcelona un Gobierno provisional de la República. Es una insurrección que se presenta como defensa de la legalidad.\n\nY es una insurrección contra un Gobierno legal.",
+   "text": "[serious] El seis de octubre sale al balcón y proclama el Estado Catalán, dentro de una República Federal Española que todavía no existe.",
    "url": "jobs/octubre1934/voces/v10.mp3",
    "shots": [
     {
@@ -663,7 +1175,24 @@
       "attrib": "Lluís Companys · balcón de la Generalitat, 6-10-1934"
      },
      "at": "El seis de octubre sale"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    7.851
+   ],
+   "amb": {
+    "file": "assets/sfx/ej18d/murmullo_hombres_craigsmith.mp3",
+    "db": -32
+   }
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[serious] Fíjate en la fórmula. No dice independencia. Invita a los republicanos de izquierda a formar en Barcelona un Gobierno provisional de la República. Es una insurrección que se presenta como defensa de la legalidad.\n\nY es una insurrección contra un Gobierno legal.",
+   "url": "jobs/octubre1934/voces/v10.mp3",
+   "shots": [
     {
      "card": {
       "type": "list",
@@ -689,37 +1218,122 @@
      "ai": "jobs/octubre1934/ai_free/o34_d2_escamots.jpg",
      "at": "Y es una insurrección"
     }
+   ],
+   "gap": 1.8,
+   "clip": [
+    7.851,
+    15.589
    ]
   },
   {
    "k": "N",
    "n": 11,
-   "text": "[serious] La guarnición está a las órdenes del general Domingo Batet. Es catalán. Es republicano. Y obedece al Gobierno de Madrid.\n\nBatet no tiene prisa. Pide que la orden le llegue por escrito y gana horas. Luego declara el estado de guerra y ataca con artillería el Palacio de la Generalitat y otros edificios oficiales.\n\nLos grupos armados que debían defender el Estado Catalán apenas aparecen. La mayoría de los barceloneses se queda en casa.\n\nY Dencàs, el hombre que los había organizado, escapa por las alcantarillas de su propia consejería.\n\nEn la mañana del siete, Companys se rinde por radio.",
+   "text": "[serious] La guarnición está a las órdenes del general Domingo Batet. Es catalán. Es republicano. Y obedece al Gobierno de Madrid.",
    "url": "jobs/octubre1934/voces/v11.mp3",
    "shots": [
     {
      "card": {
-      "type": "ficha",
+      "type": "ficha_ctx",
+      "ai": "jobs/octubre1934/ai_free/o34_v3b_artilleria_generalitat.jpg",
       "name": "Domingo Batet",
-      "role": "General · jefe de la IV División, Cataluña"
+      "role": "General · jefe de la IV División, Cataluña",
+      "ctx": "Recreación · artillería ante la Generalitat",
+      "color": [
+       88,
+       128,
+       176
+      ]
      },
      "at": "La guarnición"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    8.057
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] Batet no tiene prisa. Pide que la orden le llegue por escrito y gana horas. Luego declara el estado de guerra y ataca con artillería el Palacio de la Generalitat y otros edificios oficiales.",
+   "url": "jobs/octubre1934/voces/v11.mp3",
+   "shots": [
     {
-     "ai": "jobs/octubre1934/ai_free/o34_v3b_artilleria_generalitat.jpg",
-     "at": "Luego declara"
-    },
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "commons": "Auto blindat davant d'una façana d'un edifici amb gent al voltant.jpeg",
+      "title": "Barcelona · 14 de octubre de 1934",
+      "lines": [
+       "Un auto blindado del Ejército en la ciudad"
+      ],
+      "source": "Centre Excursionista de Catalunya · dominio público",
+      "focus": [
+       0.0,
+       0.05,
+       0.5,
+       0.9
+      ]
+     },
+     "at": "Luego declara",
+     "sfx": [
+      "assets/sfx/ej18d/explosion_lejana_qvantor.mp3",
+      -32
+     ],
+     "sfx_pre": 0.3
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    8.057,
+    11.906
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] Los grupos armados que debían defender el Estado Catalán apenas aparecen. La mayoría de los barceloneses se queda en casa.",
+   "url": "jobs/octubre1934/voces/v11.mp3",
+   "shots": [
     {
      "commons": "Barricades in Barcelona, Daily Worker, November 23, 1934.png",
      "at": "Los grupos armados"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    19.963,
+    7.23
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] Y Dencàs, el hombre que los había organizado, escapa por las alcantarillas de su propia consejería.",
+   "url": "jobs/octubre1934/voces/v11.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_d3_alcantarilla.jpg",
      "at": "Y Dencàs"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    27.193,
+    5.939
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] En la mañana del siete, Companys se rinde por radio.",
+   "url": "jobs/octubre1934/voces/v11.mp3",
+   "shots": [
     {
      "card": {
       "type": "timeline",
+      "anim": "rapida",
       "header": "7 de octubre de 1934",
       "events": [
        [
@@ -738,12 +1352,17 @@
      },
      "at": "En la mañana del siete"
     }
+   ],
+   "gap": 1.6,
+   "clip": [
+    33.132,
+    3.668
    ]
   },
   {
    "k": "N",
    "n": 12,
-   "text": "[serious] El Estado Catalán ha durado menos de un día. Según la fuente, hubo entre cuarenta y seis y setenta y cuatro muertos en Cataluña.\n\nCompanys es detenido. Meses después, el Tribunal de Garantías lo condenará a treinta años de cárcel. Y el Estatuto de Autonomía queda suspendido.\n\nBatet ha salvado la legalidad republicana en Barcelona con pocas bajas. Poco más de dos años después, el bando sublevado lo fusilará por negarse a sumarse a la sublevación de julio.\n\nEn Cataluña, la revolución ha terminado.\n\nEn Asturias acaba de empezar.",
+   "text": "[serious] El Estado Catalán ha durado menos de un día. Según la fuente, hubo entre cuarenta y seis y setenta y cuatro muertos en Cataluña.",
    "url": "jobs/octubre1934/voces/v12.mp3",
    "shots": [
     {
@@ -757,6 +1376,7 @@
     {
      "card": {
       "type": "doc",
+      "layout": "pleno",
       "commons": "1934-10-17 MUNDO GRÁFICO 06.jpg",
       "title": "Mundo Gráfico · 17 de octubre de 1934",
       "lines": [
@@ -771,7 +1391,20 @@
       ]
      },
      "at": "Según la fuente"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    7.822
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Companys es detenido. Meses después, el Tribunal de Garantías lo condenará a treinta años de cárcel. Y el Estatuto de Autonomía queda suspendido.",
+   "url": "jobs/octubre1934/voces/v12.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_g5_tribunal_garantias.jpg",
      "at": "Companys es detenido"
@@ -792,7 +1425,20 @@
       ]
      },
      "at": "Meses después"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    7.822,
+    9.381
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Batet ha salvado la legalidad republicana en Barcelona con pocas bajas. Poco más de dos años después, el bando sublevado lo fusilará por negarse a sumarse a la sublevación de julio.",
+   "url": "jobs/octubre1934/voces/v12.mp3",
+   "shots": [
     {
      "card": {
       "type": "timeline",
@@ -813,7 +1459,20 @@
       ]
      },
      "at": "Batet ha salvado"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    17.203,
+    10.629
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] En Cataluña, la revolución ha terminado.\n\nEn Asturias acaba de empezar.",
+   "url": "jobs/octubre1934/voces/v12.mp3",
+   "shots": [
     {
      "card": {
       "type": "map",
@@ -824,6 +1483,7 @@
        4.5,
        44.2
       ],
+      "pulse": true,
       "points": [
        {
         "name": "Barcelona",
@@ -863,18 +1523,47 @@
      },
      "at": "En Cataluña, la revolución"
     }
+   ],
+   "gap": 1.4,
+   "clip": [
+    27.832,
+    5.368
    ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 114.0
   },
   {
    "k": "N",
    "n": 13,
-   "text": "[serious] En la cuenca minera asturiana, la huelga es otra cosa.\n\nAllí, a diferencia del resto de España, los socialistas de la UGT y los anarquistas de la CNT han firmado una Alianza Obrera. Hay miles de hombres que saben manejar la dinamita. Y hay armas: unas, de antes; otras, tomadas en las fábricas de la región.\n\nEn la noche del cuatro al cinco de octubre, los mineros atacan los cuartelillos de la Guardia Civil, pueblo a pueblo. En pocas horas controlan Mieres y Sama. Y marchan hacia Oviedo.\n\nNo es un motín. Hay mandos, hay comités y hay un plan.",
+   "text": "[serious] En la cuenca minera asturiana, la huelga es otra cosa.",
    "url": "jobs/octubre1934/voces/v13.mp3",
    "shots": [
     {
-     "ai": "jobs/octubre1934/ai_free/o34_h2_castillete.jpg",
-     "at": "En la cuenca"
-    },
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 4",
+      "title": "La Alianza Obrera",
+      "sub": "Asturias, 5 de octubre de 1934",
+      "ai": "jobs/octubre1934/ai_free/o34_h2_castillete.jpg"
+     }
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    3.753
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] Allí, a diferencia del resto de España, los socialistas de la UGT y los anarquistas de la CNT han firmado una Alianza Obrera. Hay miles de hombres que saben manejar la dinamita. Y hay armas: unas, de antes; otras, tomadas en las fábricas de la región.",
+   "url": "jobs/octubre1934/voces/v13.mp3",
+   "shots": [
     {
      "card": {
       "type": "list",
@@ -897,8 +1586,30 @@
      "at": "Allí, a diferencia"
     },
     {
+     "ai": "jobs/octubre1934/ai_free/o34_c1_armas_mina.jpg",
+     "at": "Hay miles de hombres"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    3.753,
+    17.676
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] En la noche del cuatro al cinco de octubre, los mineros atacan los cuartelillos de la Guardia Civil, pueblo a pueblo. En pocas horas controlan Mieres y Sama. Y marchan hacia Oviedo.",
+   "url": "jobs/octubre1934/voces/v13.mp3",
+   "shots": [
+    {
      "ai": "jobs/octubre1934/ai_free/o34_v1_asalto_cuartel.jpg",
-     "at": "En la noche del cuatro"
+     "at": "En la noche del cuatro",
+     "sfx": [
+      "assets/sfx/ej18d/disparo_lejano_resaural.mp3",
+      -31
+     ],
+     "sfx_pre": 0.1
     },
     {
      "card": {
@@ -910,6 +1621,7 @@
        -5.2,
        43.7
       ],
+      "pulse": true,
       "points": [
        {
         "name": "Mieres",
@@ -949,17 +1661,35 @@
       ]
      },
      "at": "En pocas horas"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    21.429,
+    11.146
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] No es un motín. Hay mandos, hay comités y hay un plan.",
+   "url": "jobs/octubre1934/voces/v13.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_e7_comite_mesa.jpg",
      "at": "No es un motín"
     }
+   ],
+   "gap": 1.4,
+   "clip": [
+    32.575,
+    4.705
    ]
   },
   {
    "k": "N",
    "n": 14,
-   "text": "[serious] El seis, los revolucionarios dominan buena parte de la capital. Los defensores se encierran en el cuartel de Pelayo y en el de Santa Clara. La ciudad queda partida en dos.\n\nLos mineros toman la fábrica de armas de La Vega. De allí salen miles de fusiles y ametralladoras. Y el comité revolucionario llama a filas a los obreros de dieciocho a cuarenta años: lo llaman el Ejército Rojo.\n\nEn Oviedo se combate calle a calle. La dinamita sustituye a la artillería que los mineros no tienen.",
+   "text": "[serious] El seis, los revolucionarios dominan buena parte de la capital. Los defensores se encierran en el cuartel de Pelayo y en el de Santa Clara. La ciudad queda partida en dos.",
    "url": "jobs/octubre1934/voces/v14.mp3",
    "shots": [
     {
@@ -972,6 +1702,7 @@
        -5.65,
        43.45
       ],
+      "pulse": true,
       "points": [
        {
         "name": "Oviedo",
@@ -983,6 +1714,23 @@
      },
      "at": "El seis, los revolucionarios"
     },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_v1_asalto_cuartel.jpg",
+     "at": "Los defensores se encierran"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    10.757
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Los mineros toman la fábrica de armas de La Vega. De allí salen miles de fusiles y ametralladoras. Y el comité revolucionario llama a filas a los obreros de dieciocho a cuarenta años: lo llaman el Ejército Rojo.",
+   "url": "jobs/octubre1934/voces/v14.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_e2_fabrica_armas.jpg",
      "at": "Los mineros toman"
@@ -1003,17 +1751,40 @@
       ]
      },
      "at": "llama a filas"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    10.757,
+    13.372
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] En Oviedo se combate calle a calle. La dinamita sustituye a la artillería que los mineros no tienen.",
+   "url": "jobs/octubre1934/voces/v14.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_e3_combate_calle.jpg",
-     "at": "En Oviedo se combate"
+     "at": "En Oviedo se combate",
+     "sfx": [
+      "assets/sfx/ej18d/explosion_lejana_qvantor.mp3",
+      -32
+     ],
+     "sfx_pre": 0.2
     }
+   ],
+   "gap": 1.4,
+   "clip": [
+    24.128,
+    6.192
    ]
   },
   {
    "k": "N",
    "n": 15,
-   "text": "[serious] En los pueblos mineros nace algo que ningún Gobierno había visto en la Europa occidental: un orden obrero. Comités que reparten comida, controlan el combustible, organizan el abastecimiento. Durante unos días, las cuencas no obedecen al Estado.\n\nMuchos historiadores la han llamado la última gran revolución proletaria de Europa occidental. David Ruiz, uno de los grandes especialistas, la describió como una insurrección defensiva. Para sus críticos fue, simplemente, una insurrección. Ambas lecturas se apoyan en los mismos hechos.",
+   "text": "[serious] En los pueblos mineros nace algo que ningún Gobierno había visto en la Europa occidental: un orden obrero. Comités que reparten comida, controlan el combustible, organizan el abastecimiento. Durante unos días, las cuencas no obedecen al Estado.",
    "url": "jobs/octubre1934/voces/v15.mp3",
    "shots": [
     {
@@ -1023,14 +1794,24 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_e7_comite_mesa.jpg",
      "at": "Comités que reparten"
-    },
-    {
-     "ai": "jobs/octubre1934/ai_free/o34_h2_castillete.jpg",
-     "at": "Durante unos días"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    15.891
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Muchos historiadores la han llamado la última gran revolución proletaria de Europa occidental. David Ruiz, uno de los grandes especialistas, la describió como una insurrección defensiva. Para sus críticos fue, simplemente, una insurrección. Ambas lecturas se apoyan en los mismos hechos.",
+   "url": "jobs/octubre1934/voces/v15.mp3",
+   "shots": [
     {
      "card": {
       "type": "doc",
+      "layout": "pleno",
       "commons": "Asutrias Commune is the Forerunner to Victory in Spain, Daily Worker November 26, 1934.png",
       "title": "Daily Worker · Nueva York, 26-11-1934",
       "lines": [
@@ -1052,7 +1833,9 @@
       "title": "Dos lecturas",
       "left": {
        "name": "Insurrección defensiva",
-       "lines": [],
+       "lines": [
+        "La lectura de David Ruiz"
+       ],
        "color": [
         170,
         60,
@@ -1061,7 +1844,9 @@
       },
       "right": {
        "name": "Una insurrección",
-       "lines": [],
+       "lines": [
+        "La de sus críticos"
+       ],
        "color": [
         88,
         128,
@@ -1071,18 +1856,36 @@
      },
      "at": "David Ruiz"
     }
+   ],
+   "gap": 1.6,
+   "clip": [
+    15.891,
+    18.109
    ]
   },
   {
    "k": "N",
    "n": 16,
-   "text": "[serious] Y fue una revolución violenta.\n\nEn Turón, el nueve de octubre, un comité revolucionario ordena fusilar a ocho Hermanos de La Salle, que dirigían una escuela, y a un religioso pasionista. Serán canonizados en mil novecientos noventa y nueve.\n\nEn conjunto, las fuentes eclesiásticas cuentan treinta y cuatro sacerdotes y religiosos muertos en Asturias y cincuenta y ocho iglesias destruidas.\n\nTambién mueren guardias civiles, policías, empresarios e ingenieros. Los estudios hablan de entre sesenta y nueve y ochenta y seis víctimas a manos de los revolucionarios en toda la provincia.\n\nPara unos, esto prueba que aquello fue un asalto contra la República y contra la fe. Para otros, una reacción desesperada contra un Gobierno que amenazaba las reformas de mil novecientos treinta y uno.\n\nLos documentos permiten describir lo que se hizo.\n\nDecidir qué significó es otra tarea.",
+   "text": "[serious] Y fue una revolución violenta.",
    "url": "jobs/octubre1934/voces/v16.mp3",
    "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_e6_iglesia_quemada.jpg",
      "at": "Y fue una revolución"
-    },
+    }
+   ],
+   "gap": 1.6,
+   "clip": [
+    0.0,
+    2.383
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] En Turón, el nueve de octubre, un comité revolucionario ordena fusilar a ocho Hermanos de La Salle, que dirigían una escuela, y a un religioso pasionista. Serán canonizados en mil novecientos noventa y nueve.",
+   "url": "jobs/octubre1934/voces/v16.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_e5_escuela_turon.jpg",
      "at": "En Turón"
@@ -1103,7 +1906,20 @@
       ]
      },
      "at": "y a un religioso"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    2.383,
+    12.556
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] En conjunto, las fuentes eclesiásticas cuentan treinta y cuatro sacerdotes y religiosos muertos en Asturias y cincuenta y ocho iglesias destruidas.",
+   "url": "jobs/octubre1934/voces/v16.mp3",
+   "shots": [
     {
      "card": {
       "type": "counter",
@@ -1111,7 +1927,20 @@
       "label": "sacerdotes y religiosos muertos · 58 iglesias destruidas · fuentes eclesiásticas"
      },
      "at": "En conjunto"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    14.939,
+    8.899
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] También mueren guardias civiles, policías, empresarios e ingenieros. Los estudios hablan de entre sesenta y nueve y ochenta y seis víctimas a manos de los revolucionarios en toda la provincia.",
+   "url": "jobs/octubre1934/voces/v16.mp3",
+   "shots": [
     {
      "card": {
       "type": "list",
@@ -1128,7 +1957,20 @@
       ]
      },
      "at": "También mueren"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    23.838,
+    11.581
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Para unos, esto prueba que aquello fue un asalto contra la República y contra la fe. Para otros, una reacción desesperada contra un Gobierno que amenazaba las reformas de mil novecientos treinta y uno.",
+   "url": "jobs/octubre1934/voces/v16.mp3",
+   "shots": [
     {
      "commons": "1934-10-17 MUNDO GRÁFICO 05.jpg",
      "at": "Para unos"
@@ -1136,10 +1978,24 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_c5_ministros_1934.jpg",
      "at": "Para otros"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    35.419,
+    11.831
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Los documentos permiten describir lo que se hizo.\n\nDecidir qué significó es otra tarea.",
+   "url": "jobs/octubre1934/voces/v16.mp3",
+   "shots": [
     {
      "card": {
       "type": "doc",
+      "layout": "pleno",
       "commons": "1934-10-17 MUNDO GRÁFICO 02.jpg",
       "title": "Mundo Gráfico · 17 de octubre de 1934",
       "lines": [
@@ -1147,50 +2003,96 @@
       ],
       "source": "Mundo Gráfico, 17-10-1934 · dominio público",
       "focus": [
-       0.1,
-       0.1,
-       0.8,
-       0.6
+       0.0,
+       0.3,
+       1.0,
+       0.7
       ]
      },
      "at": "Los documentos permiten"
     }
+   ],
+   "gap": 1.4,
+   "clip": [
+    47.25,
+    6.19
    ]
   },
   {
    "k": "B",
-   "track": "tension"
+   "track": "guerra"
   },
   {
    "k": "N",
    "n": 17,
-   "text": "[serious] Mientras tanto, en Madrid, el ministro de la Guerra, Diego Hidalgo, necesita un plan. Llama a un general de su confianza: Francisco Franco.\n\nFranco no manda las tropas. Es asesor del ministro. Y, según varios historiadores, recomienda algo decisivo: llevar a Asturias al Ejército de África. A la Legión. A los Regulares marroquíes.\n\nEs la primera vez que la República emplea de forma masiva tropas coloniales dentro de la Península.\n\nAl frente de las operaciones, Alcalá-Zamora designa a otro general: Eduardo López Ochoa. Republicano, masón, hombre moderado. El presidente confía en que limitará la violencia.",
+   "text": "[serious] Mientras tanto, en Madrid, el ministro de la Guerra, Diego Hidalgo, necesita un plan. Llama a un general de su confianza: Francisco Franco.",
    "url": "jobs/octubre1934/voces/v17.mp3",
    "shots": [
     {
      "card": {
-      "type": "ficha",
-      "name": "Diego Hidalgo",
-      "role": "Ministro de la Guerra"
-     },
-     "at": "Mientras tanto"
+      "type": "capitulo",
+      "kicker": "Capítulo 5",
+      "title": "Las tropas de África",
+      "sub": "Octubre de 1934",
+      "ai": "jobs/octubre1934/ai_free/o34_f3_puerto_gijon.jpg"
+     }
     },
     {
      "card": {
-      "type": "ficha",
-      "name": "Francisco Franco",
-      "role": "General de división · asesor del ministro"
+      "type": "list",
+      "header": "Madrid, octubre de 1934",
+      "items": [
+       [
+        "Diego Hidalgo",
+        "ministro de la Guerra"
+       ],
+       [
+        "Francisco Franco",
+        "general, asesor del ministro"
+       ]
+      ]
      },
-     "at": "Francisco Franco"
+     "at": "el ministro de la Guerra"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    9.477
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Franco no manda las tropas. Es asesor del ministro. Y, según varios historiadores, recomienda algo decisivo: llevar a Asturias al Ejército de África. A la Legión. A los Regulares marroquíes.",
+   "url": "jobs/octubre1934/voces/v17.mp3",
+   "shots": [
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_d1_madrid_huelga.jpg",
+     "at": "Franco no manda las tropas"
     },
     {
-     "ai": "jobs/octubre1934/ai_free/o34_f3_puerto_gijon.jpg",
+     "ai": "jobs/octubre1934/ai_free/o34_f11_legion_monte.jpg",
      "at": "A la Legión"
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_v2_tropas_oviedo.jpg",
      "at": "A los Regulares"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    9.477,
+    13.441
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Es la primera vez que la República emplea de forma masiva tropas coloniales dentro de la Península.",
+   "url": "jobs/octubre1934/voces/v17.mp3",
+   "shots": [
     {
      "card": {
       "type": "map",
@@ -1243,7 +2145,20 @@
       ]
      },
      "at": "Es la primera vez"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    22.918,
+    5.851
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Al frente de las operaciones, Alcalá-Zamora designa a otro general: Eduardo López Ochoa. Republicano, masón, hombre moderado. El presidente confía en que limitará la violencia.",
+   "url": "jobs/octubre1934/voces/v17.mp3",
+   "shots": [
     {
      "card": {
       "type": "ficha",
@@ -1252,16 +2167,67 @@
      },
      "at": "Al frente de las operaciones"
     }
+   ],
+   "gap": 1.4,
+   "clip": [
+    28.77,
+    12.19
    ]
   },
   {
    "k": "N",
    "n": 18,
-   "text": "[serious] Desde Gijón avanzan las columnas hacia Oviedo, con legionarios, con artillería y con el teniente coronel Juan Yagüe al frente de una de ellas.\n\nOviedo es bombardeada desde el ocho de octubre, por tierra y por aire.\n\nEn aquellos días, la ciudad pierde parte de su memoria. La Cámara Santa de la catedral, un relicario de once siglos, vuela con dinamita. La Universidad arde con su biblioteca. El Instituto y la Audiencia quedan en ruinas, entre cañonazos y explosivos.\n\nLa responsabilidad de cada destrozo se discute todavía. Lo que nadie discute es el resultado: el centro de Oviedo destruido.\n\nEl doce, las tropas entran en la capital.",
+   "text": "[serious] Desde Gijón avanzan las columnas hacia Oviedo, con legionarios, con artillería y con el teniente coronel Juan Yagüe al frente de una de ellas.",
    "url": "jobs/octubre1934/voces/v18.mp3",
    "shots": [
     {
-     "ai": "jobs/octubre1934/ai_free/o34_f11_legion_monte.jpg",
+     "card": {
+      "type": "map",
+      "title": "De Gijón a Oviedo",
+      "bbox": [
+       -6.6,
+       43.0,
+       -5.2,
+       43.7
+      ],
+      "pulse": false,
+      "points": [
+       {
+        "name": "Gijón",
+        "lon": -5.66,
+        "lat": 43.54
+       },
+       {
+        "name": "Oviedo",
+        "lon": -5.85,
+        "lat": 43.36
+       }
+      ],
+      "arrows": [
+       {
+        "path": [
+         [
+          -5.66,
+          43.52
+         ],
+         [
+          -5.75,
+          43.45
+         ],
+         [
+          -5.84,
+          43.38
+         ]
+        ],
+        "color": [
+         214,
+         150,
+         60
+        ],
+        "label": "Columnas"
+       }
+      ]
+     },
      "at": "Desde Gijón"
     },
     {
@@ -1271,19 +2237,68 @@
       "role": "Teniente coronel · Ejército de África"
      },
      "at": "teniente coronel"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    8.554
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] Oviedo es bombardeada desde el ocho de octubre, por tierra y por aire.",
+   "url": "jobs/octubre1934/voces/v18.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_f1_aviones.jpg",
-     "at": "Oviedo es bombardeada"
-    },
+     "at": "Oviedo es bombardeada",
+     "sfx": [
+      "assets/sfx/ej18d/explosion_lejana_qvantor.mp3",
+      -32
+     ],
+     "sfx_pre": 0.4
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    8.554,
+    4.693
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] En aquellos días, la ciudad pierde parte de su memoria. La Cámara Santa de la catedral, un relicario de once siglos, vuela con dinamita. La Universidad arde con su biblioteca. El Instituto y la Audiencia quedan en ruinas, entre cañonazos y explosivos.",
+   "url": "jobs/octubre1934/voces/v18.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_f4_camara_santa.jpg",
-     "at": "La Cámara Santa"
+     "at": "La Cámara Santa",
+     "sfx": [
+      "assets/sfx/ej18d/explosion_lejana_qvantor.mp3",
+      -32
+     ],
+     "sfx_pre": 0.0
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_v5b_universidad_ruinas.jpg",
      "at": "La Universidad arde"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    13.247,
+    16.463
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] La responsabilidad de cada destrozo se discute todavía. Lo que nadie discute es el resultado: el centro de Oviedo destruido.",
+   "url": "jobs/octubre1934/voces/v18.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_h1_oviedo_ocaso.jpg",
      "at": "La responsabilidad de cada"
@@ -1291,17 +2306,35 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_f10_periodista.jpg",
      "at": "Lo que nadie discute"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    29.71,
+    8.882
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] El doce, las tropas entran en la capital.",
+   "url": "jobs/octubre1934/voces/v18.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_v2_tropas_oviedo.jpg",
      "at": "El doce"
     }
+   ],
+   "gap": 1.6,
+   "clip": [
+    38.592,
+    3.008
    ]
   },
   {
    "k": "N",
    "n": 19,
-   "text": "[serious] La revolución está perdida, y sus dirigentes lo saben. Algunos, como Indalecio Prieto, ya han huido a Francia.\n\nEn Sama, Belarmino Tomás, dirigente del sindicato minero, reúne a los comités locales. Les plantea dos caminos: seguir luchando hasta la muerte o negociar una rendición honrosa.\n\nEligen negociar. Tomás se entrevista con López Ochoa. Según varios autores, pide una condición: que no sean los Regulares quienes entren primero en las cuencas mineras.\n\nEl diecinueve, la revolución de Asturias se da por terminada. Grupos de mineros no aceptan el pacto y se echan al monte.",
+   "text": "[serious] La revolución está perdida, y sus dirigentes lo saben. Algunos, como Indalecio Prieto, ya han huido a Francia.",
    "url": "jobs/octubre1934/voces/v19.mp3",
    "shots": [
     {
@@ -1311,7 +2344,20 @@
       "role": "Dirigente socialista · huye a Francia"
      },
      "at": "Algunos, como"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    7.692
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] En Sama, Belarmino Tomás, dirigente del sindicato minero, reúne a los comités locales. Les plantea dos caminos: seguir luchando hasta la muerte o negociar una rendición honrosa.",
+   "url": "jobs/octubre1934/voces/v19.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_f6_balcon_sama.jpg",
      "at": "En Sama"
@@ -1332,7 +2378,20 @@
       ]
      },
      "at": "Les plantea dos caminos"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    7.692,
+    11.738
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] Eligen negociar. Tomás se entrevista con López Ochoa. Según varios autores, pide una condición: que no sean los Regulares quienes entren primero en las cuencas mineras.",
+   "url": "jobs/octubre1934/voces/v19.mp3",
+   "shots": [
     {
      "card": {
       "type": "ficha",
@@ -1340,7 +2399,20 @@
       "role": "Dirigente del sindicato minero asturiano"
      },
      "at": "Tomás se entrevista"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    19.429,
+    10.864
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] El diecinueve, la revolución de Asturias se da por terminada. Grupos de mineros no aceptan el pacto y se echan al monte.",
+   "url": "jobs/octubre1934/voces/v19.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_f7_entrega_armas.jpg",
      "at": "El diecinueve"
@@ -1349,6 +2421,11 @@
      "ai": "jobs/octubre1934/ai_free/o34_f8_monte.jpg",
      "at": "Grupos de mineros"
     }
+   ],
+   "gap": 1.4,
+   "clip": [
+    30.293,
+    7.627
    ]
   },
   {
@@ -1358,13 +2435,26 @@
   {
    "k": "N",
    "n": 20,
-   "text": "[serious] Y ahí empieza lo peor.\n\nEl periodista Manuel Chaves Nogales viaja a la región para el diario Ahora. Sus crónicas enseñan a los lectores de Madrid una Oviedo en ruinas y una provincia que tardará años en recuperarse.\n\nEl comandante Lisardo Doval llega a Asturias para dirigir los interrogatorios. Hay detenidos torturados. Hay ejecuciones sin juicio. Hay denuncias que llegan a la prensa, a las Cortes y hasta al propio Gobierno.\n\nUn periodista, Luis de Sirval, investiga esas denuncias. Es detenido en Oviedo. Y mientras está bajo custodia, tres oficiales de la Legión lo matan.\n\nLópez Ochoa, según varias fuentes, fusila a legionarios y a Regulares por abusos con prisioneros. Aun así, para la izquierda será siempre el general de la represión.\n\nEn agosto de mil novecientos treinta y seis, menos de dos años después, una multitud lo asesinará en Madrid.\n\nEl balance de muertos se discute desde entonces. Hasta las cifras oficiales se citan de forma distinta: unas suman mil ciento treinta y siete muertos; otras, más de mil trescientos. Hay historiadores que hablan de entre mil quinientos y dos mil. Y algunas obras llegan a cuatro mil.\n\nY hay otra cifra: cerca de treinta mil detenidos en toda España.",
+   "text": "[serious] Y ahí empieza lo peor.",
    "url": "jobs/octubre1934/voces/v20.mp3",
    "shots": [
     {
      "commons": "Arrested workers during the Asturian Revolution, 1934.jpg",
      "at": "Y ahí empieza"
-    },
+    }
+   ],
+   "gap": 2.0,
+   "clip": [
+    0.0,
+    2.055
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] El periodista Manuel Chaves Nogales viaja a la región para el diario Ahora. Sus crónicas enseñan a los lectores de Madrid una Oviedo en ruinas y una provincia que tardará años en recuperarse.",
+   "url": "jobs/octubre1934/voces/v20.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_f10_periodista.jpg",
      "at": "El periodista Manuel"
@@ -1372,6 +2462,7 @@
     {
      "card": {
       "type": "doc",
+      "layout": "pleno",
       "commons": "Ahora, diario gráfico,17 de octubre 1934.jpg",
       "title": "Ahora · 17 de octubre de 1934",
       "lines": [
@@ -1385,48 +2476,114 @@
        0.7
       ]
      },
-     "at": "para el diario Ahora"
-    },
+     "at": "para el diario Ahora",
+     "sfx": [
+      "assets/sfx/ej18d/imprenta_antigua_craigsmith.mp3",
+      -31
+     ],
+     "sfx_pre": 0.1
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    2.055,
+    12.472
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] El comandante Lisardo Doval llega a Asturias para dirigir los interrogatorios. Hay detenidos torturados. Hay ejecuciones sin juicio. Hay denuncias que llegan a la prensa, a las Cortes y hasta al propio Gobierno.",
+   "url": "jobs/octubre1934/voces/v20.mp3",
+   "shots": [
     {
      "card": {
-      "type": "ficha",
+      "type": "ficha_ctx",
+      "ai": "jobs/octubre1934/ai_free/o34_f9_carcel_pasillo.jpg",
       "name": "Lisardo Doval",
-      "role": "Comandante de la Guardia Civil"
+      "role": "Comandante de la Guardia Civil; dirige los interrogatorios",
+      "ctx": "Recreación · cárcel de Oviedo, 1934",
+      "color": [
+       88,
+       128,
+       176
+      ]
      },
      "at": "El comandante"
     },
     {
-     "ai": "jobs/octubre1934/ai_free/o34_f9_carcel_pasillo.jpg",
-     "at": "Hay detenidos torturados"
-    },
-    {
      "commons": "Civil Guards Raiding Workers' Homes in Spain, Daily Worker November 29, 1934.png",
      "at": "Hay denuncias"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    14.527,
+    13.691
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Un periodista, Luis de Sirval, investiga esas denuncias. Es detenido en Oviedo. Y mientras está bajo custodia, tres oficiales de la Legión lo matan.",
+   "url": "jobs/octubre1934/voces/v20.mp3",
+   "shots": [
     {
      "card": {
-      "type": "ficha",
+      "type": "ficha_ctx",
+      "commons": "Column of Guardias Civiles during the 1934 Asturian Revolution, Brañosera.jpg",
       "name": "Luis de Sirval",
-      "role": "Periodista · muerto bajo custodia, octubre de 1934"
+      "role": "Periodista · muerto bajo custodia, octubre de 1934",
+      "ctx": "Archivo · guardias civiles en Brañosera, 1934",
+      "color": [
+       170,
+       60,
+       50
+      ]
      },
      "at": "Un periodista"
-    },
-    {
-     "commons": "Column of Guardias Civiles during the 1934 Asturian Revolution, Brañosera.jpg",
-     "at": "Es detenido"
-    },
-    {
-     "ai": "jobs/octubre1934/ai_free/o34_v2_tropas_oviedo.jpg",
-     "at": "López Ochoa, según"
-    },
+    }
+   ],
+   "gap": 2.2,
+   "clip": [
+    28.218,
+    10.101
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] López Ochoa, según varias fuentes, fusila a legionarios y a Regulares por abusos con prisioneros. Aun así, para la izquierda será siempre el general de la represión.",
+   "url": "jobs/octubre1934/voces/v20.mp3",
+   "shots": [
     {
      "card": {
-      "type": "ficha",
+      "type": "ficha_ctx",
+      "ai": "jobs/octubre1934/ai_free/o34_v2_tropas_oviedo.jpg",
       "name": "Eduardo López Ochoa",
-      "role": "General · jefe de las operaciones en Asturias"
+      "role": "General · jefe de las operaciones en Asturias",
+      "ctx": "Recreación · tropas en Oviedo",
+      "color": [
+       88,
+       128,
+       176
+      ]
      },
-     "at": "Aun así"
-    },
+     "at": "López Ochoa, según"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    38.319,
+    10.89
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] En agosto de mil novecientos treinta y seis, menos de dos años después, una multitud lo asesinará en Madrid.",
+   "url": "jobs/octubre1934/voces/v20.mp3",
+   "shots": [
     {
      "card": {
       "type": "timeline",
@@ -1443,7 +2600,20 @@
       ]
      },
      "at": "En agosto"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    49.209,
+    6.922
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] El balance de muertos se discute desde entonces. Hasta las cifras oficiales se citan de forma distinta: unas suman mil ciento treinta y siete muertos; otras, más de mil trescientos. Hay historiadores que hablan de entre mil quinientos y dos mil. Y algunas obras llegan a cuatro mil.",
+   "url": "jobs/octubre1934/voces/v20.mp3",
+   "shots": [
     {
      "commons": "Taken Prisoner in Armed Struggles Against Fascist Reigme, Daily Worker, December 15, 1934.png",
      "at": "El balance de muertos"
@@ -1468,7 +2638,20 @@
       ]
      },
      "at": "Hasta las cifras oficiales"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    56.131,
+    17.943
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Y hay otra cifra: cerca de treinta mil detenidos en toda España.",
+   "url": "jobs/octubre1934/voces/v20.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_g2_patio_carcel.jpg",
      "at": "Y hay otra cifra"
@@ -1481,18 +2664,42 @@
      },
      "at": "cerca de treinta mil"
     }
+   ],
+   "gap": 1.8,
+   "clip": [
+    74.075,
+    4.645
    ]
   },
   {
    "k": "N",
    "n": 21,
-   "text": "[serious] Pasada la insurrección, llega el debate sobre qué hacer con los vencidos.\n\nHay condenas a muerte, en Barcelona y en Asturias. La CEDA presiona para que se ejecuten. Alcalá-Zamora y Lerroux indultan a la mayoría: a los militares de la Generalitat, a varios dirigentes asturianos.\n\nSolo dos sentencias se cumplen. Una, la de un sargento del Ejército que se pasó a los revolucionarios: Diego Vázquez, el único militar fusilado por aquellos hechos.",
+   "text": "[serious] Pasada la insurrección, llega el debate sobre qué hacer con los vencidos.",
    "url": "jobs/octubre1934/voces/v21.mp3",
    "shots": [
     {
-     "ai": "jobs/octubre1934/ai_free/o34_g1_consejo_guerra.jpg",
-     "at": "Pasada la insurrección"
-    },
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 6",
+      "title": "Castigo y política",
+      "sub": "1934-1935",
+      "ai": "jobs/octubre1934/ai_free/o34_g1_consejo_guerra.jpg"
+     }
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    4.534
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Hay condenas a muerte, en Barcelona y en Asturias. La CEDA presiona para que se ejecuten. Alcalá-Zamora y Lerroux indultan a la mayoría: a los militares de la Generalitat, a varios dirigentes asturianos.",
+   "url": "jobs/octubre1934/voces/v21.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_f12_detenidos_camion.jpg",
      "at": "Hay condenas a muerte"
@@ -1504,7 +2711,20 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_g5_tribunal_garantias.jpg",
      "at": "Alcalá-Zamora y Lerroux"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    4.534,
+    12.826
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Solo dos sentencias se cumplen. Una, la de un sargento del Ejército que se pasó a los revolucionarios: Diego Vázquez, el único militar fusilado por aquellos hechos.",
+   "url": "jobs/octubre1934/voces/v21.mp3",
+   "shots": [
     {
      "card": {
       "type": "ficha",
@@ -1513,30 +2733,49 @@
      },
      "at": "Solo dos sentencias"
     }
+   ],
+   "gap": 1.6,
+   "clip": [
+    17.36,
+    10.64
    ]
   },
   {
    "k": "N",
    "n": 22,
-   "text": "[serious] Gil-Robles, a su vez, cobra su factura. En mayo de mil novecientos treinta y cinco, entra como ministro de la Guerra. Y Franco, jefe del Estado Mayor.\n\nPara la derecha, octubre demuestra que el orden se puede imponer. Que los socialistas son capaces de insurreccionarse. Y que un Ejército obediente basta para derrotarlos.\n\nPara la izquierda, los presos de octubre se convierten en una bandera. Y la represión de Asturias, en el argumento de toda su campaña.\n\nNinguno de los dos bandos concluye que lo mejor sea volver a pactar.\n\nLa CEDA sigue aspirando al poder. Los socialistas se dividen entre los moderados de Prieto y los radicales de Largo Caballero.\n\nY el pacto de convivencia que hizo posible la República empieza a romperse.",
+   "text": "[serious] Gil-Robles, a su vez, cobra su factura. En mayo de mil novecientos treinta y cinco, entra como ministro de la Guerra. Y Franco, jefe del Estado Mayor.",
    "url": "jobs/octubre1934/voces/v22.mp3",
    "shots": [
     {
      "card": {
-      "type": "ficha",
-      "name": "José María Gil-Robles",
-      "role": "Ministro de la Guerra desde mayo de 1935"
+      "type": "list",
+      "header": "Mayo de 1935",
+      "items": [
+       [
+        "Gil-Robles",
+        "ministro de la Guerra"
+       ],
+       [
+        "Franco",
+        "jefe del Estado Mayor Central"
+       ]
+      ]
      },
      "at": "Gil-Robles, a su vez"
-    },
-    {
-     "card": {
-      "type": "ficha",
-      "name": "Francisco Franco",
-      "role": "Jefe del Estado Mayor Central, 1935"
-     },
-     "at": "Y Franco"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    10.371
+   ]
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] Para la derecha, octubre demuestra que el orden se puede imponer. Que los socialistas son capaces de insurreccionarse. Y que un Ejército obediente basta para derrotarlos.",
+   "url": "jobs/octubre1934/voces/v22.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_f11_legion_monte.jpg",
      "at": "Para la derecha"
@@ -1544,7 +2783,20 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_e3_combate_calle.jpg",
      "at": "Que los socialistas son capaces"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    10.371,
+    10.339
+   ]
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] Para la izquierda, los presos de octubre se convierten en una bandera. Y la represión de Asturias, en el argumento de toda su campaña.",
+   "url": "jobs/octubre1934/voces/v22.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_g2_patio_carcel.jpg",
      "at": "Para la izquierda"
@@ -1552,6 +2804,7 @@
     {
      "card": {
       "type": "doc",
+      "layout": "pleno",
       "commons": "On the Run! Daily Worker October 10, 1934.png",
       "title": "Daily Worker · Nueva York, 10-10-1934",
       "lines": [
@@ -1566,7 +2819,20 @@
       ]
      },
      "at": "se convierten en una bandera"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    20.709,
+    8.107
+   ]
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] Ninguno de los dos bandos concluye que lo mejor sea volver a pactar.",
+   "url": "jobs/octubre1934/voces/v22.mp3",
+   "shots": [
     {
      "card": {
       "type": "list",
@@ -1583,22 +2849,41 @@
       ]
      },
      "at": "Ninguno de los dos"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    28.816,
+    4.182
+   ]
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] La CEDA sigue aspirando al poder. Los socialistas se dividen entre los moderados de Prieto y los radicales de Largo Caballero.\n\nY el pacto de convivencia que hizo posible la República empieza a romperse.",
+   "url": "jobs/octubre1934/voces/v22.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_c4_periodicos.jpg",
      "at": "Y el pacto"
     }
+   ],
+   "gap": 2.2,
+   "clip": [
+    32.998,
+    11.962
    ]
   },
   {
    "k": "N",
    "n": 23,
-   "text": "[serious] En noviembre de mil novecientos treinta y cinco, el escándalo del estraperlo hunde al partido radical de Lerroux, el que daba cobertura al Gobierno. El presidente disuelve las Cortes. Y en febrero de mil novecientos treinta y seis, el Frente Popular gana las elecciones con una promesa: amnistía para los presos de octubre.\n\nCompanys sale de la cárcel. Y vuelve a aparecer en el mismo balcón.\n\nLo que ocurrió en las urnas en aquellas elecciones es otra historia, y la tienes contada en este canal: «El pucherazo del treinta y seis».",
+   "text": "[serious] En noviembre de mil novecientos treinta y cinco, el escándalo del estraperlo hunde al partido radical de Lerroux, el que daba cobertura al Gobierno. El presidente disuelve las Cortes. Y en febrero de mil novecientos treinta y seis, el Frente Popular gana las elecciones con una promesa: amnistía para los presos de octubre.",
    "url": "jobs/octubre1934/voces/v23.mp3",
    "shots": [
     {
      "card": {
       "type": "timeline",
+      "anim": "rapida",
       "header": "De octubre a febrero",
       "events": [
        [
@@ -1620,7 +2905,20 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_g3_carteles_1936.jpg",
      "at": "el Frente Popular gana"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    18.724
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Companys sale de la cárcel. Y vuelve a aparecer en el mismo balcón.",
+   "url": "jobs/octubre1934/voces/v23.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_g4_salida_presos.jpg",
      "at": "Companys sale"
@@ -1628,31 +2926,65 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_a1_balcon_noche.jpg",
      "at": "Y vuelve a aparecer"
-    },
-    {
-     "ai": "jobs/octubre1934/ai_free/o34_b1_votacion_1933.jpg",
-     "at": "Lo que ocurrió"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    18.724,
+    4.484
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Lo que ocurrió en las urnas en aquellas elecciones es otra historia, y la tienes contada en este canal: «El pucherazo del treinta y seis».",
+   "url": "jobs/octubre1934/voces/v23.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_b2_mitin_cine.jpg",
-     "at": "es otra historia"
+     "at": "Lo que ocurrió"
     }
+   ],
+   "gap": 1.4,
+   "clip": [
+    23.208,
+    7.672
    ]
   },
   {
    "k": "B",
-   "track": "tema"
+   "track": "capitulo",
+   "offset": 176.0
   },
   {
    "k": "N",
    "n": 24,
-   "text": "[serious] Quedan cinco meses para julio.\n\nAños después, el liberal Salvador de Madariaga, republicano y exiliado bajo Franco, escribió una frase que todavía incomoda: «Con la rebelión de mil novecientos treinta y cuatro, la izquierda española perdió hasta la sombra de autoridad moral para condenar la rebelión de mil novecientos treinta y seis.»\n\nY conviene decirlo con cuidado: octubre de mil novecientos treinta y cuatro no hizo inevitable la guerra. Nada la hizo inevitable.\n\nPero sí demostró algo.\n\nDemostró que, en España, había quien estaba dispuesto a usar la fuerza contra un Gobierno salido de las urnas. Y quien estaba dispuesto a usar un ejército colonial contra los suyos.\n\nQuince días de octubre. Dos regiones. Más de mil muertos, según quién cuente.\n\nY una pregunta sin respuesta única: ¿quién rompió primero la baraja?\n\nTienes los hechos. Tienes las fuentes. Dinos tu respuesta en los comentarios.",
+   "text": "[serious] Quedan cinco meses para julio.",
    "url": "jobs/octubre1934/voces/v24.mp3",
    "shots": [
     {
-     "ai": "jobs/octubre1934/ai_free/o34_h2_castillete.jpg",
-     "at": "Quedan cinco meses"
-    },
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 7",
+      "title": "Lo que dicen los documentos",
+      "sub": "Quedan cinco meses para julio de 1936",
+      "ai": "jobs/octubre1934/ai_free/o34_h1_oviedo_ocaso.jpg"
+     }
+    }
+   ],
+   "gap": 1.6,
+   "clip": [
+    0.0,
+    2.519
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Años después, el liberal Salvador de Madariaga, republicano y exiliado bajo Franco, escribió una frase que todavía incomoda: «Con la rebelión de mil novecientos treinta y cuatro, la izquierda española perdió hasta la sombra de autoridad moral para condenar la rebelión de mil novecientos treinta y seis.»",
+   "url": "jobs/octubre1934/voces/v24.mp3",
+   "shots": [
     {
      "card": {
       "type": "quote",
@@ -1660,15 +2992,54 @@
       "attrib": "Salvador de Madariaga · España"
      },
      "at": "escribió una frase"
-    },
+    }
+   ],
+   "gap": 2.5,
+   "clip": [
+    2.519,
+    18.759
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Y conviene decirlo con cuidado: octubre de mil novecientos treinta y cuatro no hizo inevitable la guerra. Nada la hizo inevitable.",
+   "url": "jobs/octubre1934/voces/v24.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_e3_combate_calle.jpg",
      "at": "Y conviene decirlo"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    21.278,
+    8.98
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Pero sí demostró algo.",
+   "url": "jobs/octubre1934/voces/v24.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_f8_monte.jpg",
      "at": "Pero sí demostró"
-    },
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    30.259,
+    1.811
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Demostró que, en España, había quien estaba dispuesto a usar la fuerza contra un Gobierno salido de las urnas. Y quien estaba dispuesto a usar un ejército colonial contra los suyos.",
+   "url": "jobs/octubre1934/voces/v24.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_e2_fabrica_armas.jpg",
      "at": "Demostró que"
@@ -1676,7 +3047,20 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_f3_puerto_gijon.jpg",
      "at": "Y quien estaba dispuesto"
-    },
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    32.07,
+    11.09
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Quince días de octubre. Dos regiones. Más de mil muertos, según quién cuente.",
+   "url": "jobs/octubre1934/voces/v24.mp3",
+   "shots": [
     {
      "card": {
       "type": "map",
@@ -1687,6 +3071,7 @@
        4.5,
        44.2
       ],
+      "pulse": true,
       "points": [
        {
         "name": "Barcelona",
@@ -1707,19 +3092,56 @@
       "arrows": []
      },
      "at": "Quince días"
-    },
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    43.16,
+    6.252
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Y una pregunta sin respuesta única: ¿quién rompió primero la baraja?",
+   "url": "jobs/octubre1934/voces/v24.mp3",
+   "shots": [
     {
      "ai": "jobs/octubre1934/ai_free/o34_a2_mineros_carretera.jpg",
      "at": "Y una pregunta",
      "kw": "¿QUIÉN ROMPIÓ PRIMERO LA BARAJA?",
      "kw_at": 0.5,
-     "kw_dur": 3.0
-    },
+     "kw_dur": 3.4
+    }
+   ],
+   "gap": 2.6,
+   "clip": [
+    49.412,
+    5.129
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Tienes los hechos. Tienes las fuentes. Dinos tu respuesta en los comentarios.",
+   "url": "jobs/octubre1934/voces/v24.mp3",
+   "shots": [
     {
-     "ai": "jobs/octubre1934/ai_free/o34_h1_oviedo_ocaso.jpg",
+     "ai": "jobs/octubre1934/ai_free/o34_h2_castillete.jpg",
      "at": "Tienes los hechos"
     }
+   ],
+   "gap": 1.4,
+   "clip": [
+    54.541,
+    5.379
    ]
   }
- ]
+ ],
+ "permitir_rerender": "Aplicación de las mejoras creativas y de realización incorporadas durante EJ18-D al documental completo"
 }

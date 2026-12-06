@@ -446,7 +446,8 @@ def f_doc(spec, t, D):
     w0, h0 = src.size; vw = _lerp(1, fw, k) * w0; vh = _lerp(1, fh, k) * h0
     cx = _lerp(w0 / 2, (fx + fw / 2) * w0, k); cy = _lerp(h0 / 2, (fy + fh / 2) * h0, k)
     box = [cx - vw / 2, cy - vh / 2, cx + vw / 2, cy + vh / 2]
-    pleno = spec.get('layout') == 'pleno' or not spec.get('lines')  # EJ18-D: el documento es el protagonista
+    pleno = spec.get('layout') == 'pleno' or not spec.get('lines')
+    if pleno and spec.get('lines') and not spec.get('_pie'): spec = dict(spec, _pie=spec['lines'][0])  # EJ18-D: el documento es el protagonista
     view = src.crop(tuple(int(v) for v in box)); view = _fit(view, 1760, 960) if pleno else _fit(view, 1240, 960)
     ox = (W - view.width) // 2 if pleno else max(70, 1220 - view.width); oy = (H - view.height) // 2 - (40 if pleno else 0)
     sh_ = Image.new('RGBA', (view.width + 60, view.height + 60), (0, 0, 0, 0)); ImageDraw.Draw(sh_).rectangle([30, 30, view.width + 30, view.height + 30], fill=(0, 0, 0, 170))
@@ -457,7 +458,8 @@ def f_doc(spec, t, D):
         for yy in range(200): gd.line([(0, yy), (W, yy)], fill=(6, 6, 8, int(225 * (yy / 200) ** 1.2)))
         fr.alpha_composite(g, (0, H - 200))
         put(fr, text_layer(CASE(spec.get('title', '')), fit('cinzel600', 44, CASE(spec.get('title', '')), W - 300, TR(0.08)), GOLD, TR(0.08)), 150, H - 112, ease((t - .3) / .8), anchor='lm')
-        if spec.get('source'): put(fr, text_layer(spec['source'], font('corm500', 30), CREAM), 152, H - 62, ease((t - .8) / .8), anchor='lm')
+        pie = ' · '.join(x for x in (spec.get('_pie'), spec.get('source')) if x)
+        if pie: put(fr, text_layer(pie, fit('corm500i', 32, pie, W - 320), CREAM), 152, H - 62, ease((t - .8) / .8), anchor='lm')
         return fr
     d.rectangle([ox - 2, oy - 2, ox + view.width + 2, oy + view.height + 2], outline=GOLD + (120,), width=2)
     if spec.get('hl'):

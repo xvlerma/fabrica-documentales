@@ -25,10 +25,13 @@ def main(job_dir):
     shots = E.build_edl_sync(job, U, A)
     rep = REV.repeticiones([dict(t=x['t'], spec=x['spec']) for x in shots])
     bloq += [f'plano {i} repite el {j} (t={t:.0f}s): {m}' for j, i, t, m in rep]
-    avis += list(E.SYNC)
+    bloq += [f'unidad de voz {i} sin planos: el motor pondría una tarjeta de título del canal' for i, u in enumerate(U) if u['k'] == 'N' and not u.get('shots')]
+    bloq += [x for x in E.SYNC if 'título dentro' in x]; avis += [x for x in E.SYNC if 'título dentro' not in x]
     for n, s in enumerate(shots):
         if s['d'] < 0.6: bloq.append(f'plano {n} dura {s["d"]:.2f} s (<0,6)')
         if s['d'] > 14 and 'card' not in s['spec']: bloq.append(f'plano {n} dura {s["d"]:.1f} s (>14)')
+    E_ = [dict(n=k, t=x['t'], d=x['d'], unit=x['unit'], heard=x.get('heard', ''), spec=x['spec']) for k, x in enumerate(shots)]
+    bloq += [f'auditoría: {x}' for x in REV.auditoria(E_)]
     con_lt = [s for s in shots if s['spec'].get('lt')]
     if con_lt and not os.path.exists(f'{job_dir}/rotulos_evidencia.json'): bloq.append(f'{len(con_lt)} rótulos sin rotulos_evidencia.json')
     E.mix_audio(A, [], '/tmp/ensayo_out/mezcla.wav')

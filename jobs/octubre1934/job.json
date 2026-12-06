@@ -12,8 +12,8 @@
  },
  "auto_sfx": {},
  "sfx_max": 5,
- "max_shot": 7.0,
- "partir_largos": "misma",
+ "max_shot": 9.0,
+ "partir_largos": false,
  "min_shot": 1.6,
  "anchor_lead": 0.1,
  "theme": {
@@ -224,6 +224,27 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_c5_ministros_1934.jpg",
      "at": "Es una decisión legal"
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "header": "1933",
+      "events": [
+       [
+        "19 nov",
+        "Elecciones generales"
+       ],
+       [
+        "Dic",
+        "Gobierno radical de Lerroux"
+       ],
+       [
+        "1934",
+        "La CEDA lo sostiene desde fuera"
+       ]
+      ]
+     },
+     "at": "Durante once meses"
     }
    ]
   },
@@ -319,6 +340,10 @@
       "role": "Hispanista estadounidense"
      },
      "at": "Para otros"
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_b1_votacion_1933.jpg",
+     "at": "unas elecciones libres"
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_b3_cortes_1934.jpg",
@@ -551,6 +576,10 @@
      "at": "En Madrid"
     },
     {
+     "commons": "Barricades in Barcelona, Daily Worker, November 23, 1934.png",
+     "at": "En Barcelona es distinto"
+    },
+    {
      "card": {
       "type": "ficha",
       "name": "Lluís Companys",
@@ -569,6 +598,10 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_d2_escamots.jpg",
      "at": "que ha organizado"
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_a1_balcon_noche.jpg",
+     "at": "Companys duda"
     }
    ]
   },
@@ -630,6 +663,10 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_v3b_artilleria_generalitat.jpg",
      "at": "Luego declara"
+    },
+    {
+     "commons": "Barricades in Barcelona, Daily Worker, November 23, 1934.png",
+     "at": "Los grupos armados"
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_d3_alcantarilla.jpg",
@@ -871,8 +908,29 @@
      "at": "El seis, los revolucionarios"
     },
     {
+     "ai": "jobs/octubre1934/ai_free/o34_v1_asalto_cuartel.jpg",
+     "at": "Los defensores se encierran"
+    },
+    {
      "ai": "jobs/octubre1934/ai_free/o34_e2_fabrica_armas.jpg",
      "at": "Los mineros toman"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "El Ejército Rojo",
+      "items": [
+       [
+        "Llamada a filas",
+        "obreros de 18 a 40 años"
+       ],
+       [
+        "Armas",
+        "fusiles y ametralladoras de La Vega"
+       ]
+      ]
+     },
+     "at": "llama a filas"
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_e3_combate_calle.jpg",
@@ -889,6 +947,28 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_v4_comite_comida.jpg",
      "at": "En los pueblos mineros"
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_h2_castillete.jpg",
+     "at": "Durante unos días"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "commons": "Asutrias Commune is the Forerunner to Victory in Spain, Daily Worker November 26, 1934.png",
+      "title": "Daily Worker · Nueva York, 26-11-1934",
+      "lines": [
+       "La prensa comunista convierte Asturias en símbolo"
+      ],
+      "source": "Daily Worker, 1934 · dominio público (EE. UU.)",
+      "focus": [
+       0.0,
+       0.0,
+       1.0,
+       0.5
+      ]
+     },
+     "at": "Muchos historiadores"
     },
     {
      "card": {
@@ -913,7 +993,7 @@
        ]
       }
      },
-     "at": "Muchos historiadores"
+     "at": "David Ruiz"
     }
    ]
   },
@@ -959,6 +1039,10 @@
     {
      "commons": "1934-10-17 MUNDO GRÁFICO 05.jpg",
      "at": "Para unos"
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_c5_ministros_1934.jpg",
+     "at": "Para otros"
     },
     {
      "card": {
@@ -1009,6 +1093,10 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_f3_puerto_gijon.jpg",
      "at": "A la Legión"
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_v2_tropas_oviedo.jpg",
+     "at": "A los Regulares"
     },
     {
      "card": {
@@ -1169,6 +1257,24 @@
     },
     {
      "card": {
+      "type": "doc",
+      "commons": "Ahora, diario gráfico,17 de octubre 1934.jpg",
+      "title": "Ahora · 17 de octubre de 1934",
+      "lines": [
+       "Número extraordinario sobre la revolución"
+      ],
+      "source": "Ahora, 17-10-1934 · dominio público",
+      "focus": [
+       0.0,
+       0.0,
+       1.0,
+       0.7
+      ]
+     },
+     "at": "para el diario Ahora"
+    },
+    {
+     "card": {
       "type": "ficha",
       "name": "Lisardo Doval",
       "role": "Comandante de la Guardia Civil"
@@ -1178,6 +1284,10 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_f9_carcel_pasillo.jpg",
      "at": "Hay detenidos torturados"
+    },
+    {
+     "commons": "Civil Guards Raiding Workers' Homes in Spain, Daily Worker November 29, 1934.png",
+     "at": "Hay denuncias"
     },
     {
      "card": {
@@ -1213,6 +1323,10 @@
      "at": "En agosto"
     },
     {
+     "commons": "Taken Prisoner in Armed Struggles Against Fascist Reigme, Daily Worker, December 15, 1934.png",
+     "at": "El balance de muertos"
+    },
+    {
      "card": {
       "type": "list",
       "header": "Muertos en Asturias, según quién cuente",
@@ -1231,7 +1345,7 @@
        ]
       ]
      },
-     "at": "El balance de muertos"
+     "at": "Hasta las cifras oficiales"
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_g2_patio_carcel.jpg",
@@ -1260,6 +1374,10 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_f12_detenidos_camion.jpg",
      "at": "Hay condenas a muerte"
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_f9_carcel_pasillo.jpg",
+     "at": "La CEDA presiona"
     },
     {
      "card": {
@@ -1300,6 +1418,10 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_g2_patio_carcel.jpg",
      "at": "Para la izquierda"
+    },
+    {
+     "commons": "On the Run! Daily Worker October 10, 1934.png",
+     "at": "se convierten en una bandera"
     },
     {
      "card": {
@@ -1447,6 +1569,5 @@
     }
    ]
   }
- ],
- "rev": 1
+ ]
 }

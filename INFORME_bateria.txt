@@ -1,0 +1,50 @@
+REGRESIÓN DE LA FÁBRICA · 2026-12-06 14:04
+
+PASA  R01 [BLOQUEANTE] Todos los módulos compilan
+        ok (0.1s)
+PASA  R02 [BLOQUEANTE] Pre-vuelo de tarjetas: los jobs de referencia solo piden tarjetas que existen
+        TARJETAS: todas las que pide el job existen | TARJETAS: todas las que pide el job existen (0.2s)
+PASA  R03 [BLOQUEANTE] Pre-vuelo de tarjetas: con un motor sin `kw` falla pronto indicando tarjeta y plano
+        ✗ tarjeta «kw» no existe en este motor: unidad 4, toma 0, frase «Nueva York» (0.1s)
+PASA  R04 [BLOQUEANTE] Pre-vuelo de audio: la locución de ej15c cae en los mismos puntos que la referencia
+        AUDIO: la locución cae en los mismos puntos que la referencia (máx. 0.00 s, tolerancia 0.15 s) (0.0s)
+PASA  R05 [BLOQUEANTE] Pre-vuelo de audio: reproduce el silencio mal colocado de Fuld y da el primer punto de desfase
+          Causa probable: la unidad anterior de voz (u8, tipo N) deja una pausa de 1.5 s porque la siguiente unidad es «B». (0.0s)
+PASA  R06 [BLOQUEANTE] Tarjetas: kw/timeline (incluido layout plano) siguen dibujando lo mismo (miniaturas de referencia)
+        diferencia media máxima 0.00/255 en tl_plano_5.0 (umbral 3) (0.4s)
+PASA  R07 [BLOQUEANTE] kw sin opciones nuevas es idéntico a kw con las opciones explícitas por defecto (retrocompatibilidad)
+        4 instantes idénticos (0.0s)
+PASA  R08 [BLOQUEANTE] Revisión global (perfil editorial por defecto): el montaje de referencia ej15c se aprueba
+        REVISIÓN GLOBAL: OK, se puede renderizar. Aprobación ligada a 54 planos, huella 5aafa41eae43… (6.5s)
+PASA  R09 [BLOQUEANTE] Revisión global: un montaje casi todo texto y sin movimiento (el «tostón» del 1-12) NO se renderiza (bloquea el suelo de movimiento)
+        ['  ✗ suelo anti-tostón: material en movimiento 0 % (por debajo de 10 % no se renderiza; si el género lo justifica, declara "suelo_movimiento" con motivo en job.json)'] (4.3s)
+PASA  R10 [BLOQUEANTE] Revisión global: el perfil estricto sigue bloqueando por cuotas (el editorial solo las mide)
+        estricto bloquea por cuotas (6.3s)
+PASA  R11 [BLOQUEANTE] Revisión global: una repetición consecutiva de material bloquea
+        repetición detectada (6.5s)
+PASA  R12 [BLOQUEANTE] Puertas de orden: sin recursos no hay casting; sin revisión no hay render; un segundo render exige motivo
+        6/6 casos (0.0s)
+PASA  R13 [BLOQUEANTE] Aprobaciones ligadas al contenido: tocar el montaje invalida la aprobación de revisión
+        mismo montaje=True, montaje cambiado=False, aprobación parcial=False (0.0s)
+PASA  R14 [BLOQUEANTE] Entrega: manifiesto + SHA-256 válidos entregan; falta de manifiesto, ejecución ajena o archivo alterado se rechazan
+        sin manifiesto=True, válida=True, ejecución ajena=True, alterada=True (0.2s)
+PASA  R15 [BLOQUEANTE] Licencias: el modo seguro bloquea fuentes vetadas y licencias NC; una fuente permitida con crédito pasa
+        bloqueos en lo malo=2, bloqueos en lo bueno=0 [] (0.0s)
+PASA  R16 [BLOQUEANTE] Recursos permanentes: la puerta de recursos rechaza URLs temporales en job.json y los jobs de referencia no tienen ninguna
+        detecta 2/2 y ej15b/ej15c limpios (0.0s)
+FALLA R17 [AVISO] Inventario de jobs antiguos con URLs temporales (no reproducibles desde job.json)
+        10 jobs: espana_que_pudo_ser, leyenda_negra, prueba01, prueba03, prueba04, prueba_sync, pucherazo36, pucherazo36v2, republica_ganadora_v2, termopilas (0.0s)
+PASA  R18 [AVISO] Antigüedad de referencias: la caché de planos y el último máster tienen su lógica en engine.py
+        símbolos presentes (se prueban en integración con el cast de Actions) (0.0s)
+PASA  R19 [BLOQUEANTE] Suelo de movimiento: bloquea sin motivo; con «suelo_movimiento» motivado queda registrado y no bloquea por ese concepto
+        sin excepción bloquea=True, con motivo registrado=True, motivo vacío no vale=True (12.7s)
+PASA  R20 [BLOQUEANTE] Catálogo de tecnologías: coherente, sin duplicados, las fuentes vetadas figuran como vetadas y la prueba exige evidencia
+        57 entradas; ok; «prueba» sin evidencia rechazada (0.0s)
+PASA  R21 [BLOQUEANTE] Design System: cada piel tiene sus campos, sus fuentes y contraste legible (texto ≥4,5, acento ≥3, secundario ≥4)
+        7 pieles ok (0.0s)
+PASA  R22 [BLOQUEANTE] Anti-saturación: CLAUDE.md corto, todas las rutas que cita existen, pocos workflows activos
+        CLAUDE.md 45 líneas, 12 workflows, rutas válidas (0.0s)
+PASA  R23 [BLOQUEANTE] Métricas: se registra un episodio con sus datos reales y el control técnico de audio distingue lo correcto de lo incorrecto
+        planos=54, audio correcto=-16.3 LUFS OK, bajo=-33.8 LUFS REVISAR (0.2s)
+
+RESUMEN: 22/23 pasan · fallos bloqueantes: 0 · avisos: 1

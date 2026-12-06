@@ -20,10 +20,10 @@ Registro persistente. Se actualiza en cada avance. Si la sesión se interrumpe, 
 4. Sincronía (todas las sincronia_NN.jpg), control del máster e informe con métricas. Sin publicar.
 
 ## En ejecución
-- Workflow fabrica (casting) lanzado automáticamente por el workflow voces.
+- Nada.
 
 ## Bloqueos reales
-- Ninguno. Margen de voz para correcciones: ≈6.800 créditos.
+- Ninguno.
 
 ## Siguiente acción
-- Esperar el casting y revisar las hojas cast_NN.jpg.
+- EJ18-B terminado: máster entregado (rama out-octubre1934, 18:39, PUBLICAR: SÍ). Falta la escucha artística de Joaquín. La publicación no está autorizada.

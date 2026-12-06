@@ -1,0 +1,52 @@
+== piel: Siglos XIX y XX, guerras mundiales, revoluciones, Guerra Fría · etalonaje neutro
+== 1/5 audio: colocando voces, música y efectos
+voz: 1.6 min, 220 palabras narrador, total 1.9 min · respiros sin voz: 3 (13.2 s) · ambientes: 4
+   alineación: 5 unidades (5 con whisper, resto en caché o proporcional)
+== 2/5 guion visual
+  sincronía: plano 1 t=4.2s: dura 10.2 s; añade un plano o una tarjeta
+  sincronía: plano 18 t=105.9s: dura 13.3 s; añade un plano o una tarjeta
+   19 planos
+REVISIÓN GLOBAL · perfil: editorial
+REPARTO DE PANTALLA
+  archivo        0.0 %
+  movimiento    39.0 %
+  metraje        0.0 %
+  grafismo      18.1 %
+  tarjetas      40.0 %
+  citas          6.3 %
+  rótulos de marca: 0
+INDICADORES EDITORIALES (se miden y se registran; no bloquean en este perfil):
+  ~ texto sobre fondo 40 % (máximo 30 %): el montaje parece barato
+  ~ archivo real 0 % (mínimo 55 %): sin metraje real no hay autoridad documental
+  ~ material en movimiento 39 % (mínimo 50 %): todo quieto cansa
+  ~ metraje de verdad 0 % (mínimo 15 %): parallax sobre foto fija no es movimiento real; hace falta vídeo de archivo o clip
+
+TARJETAS revisadas: 11 · insuficientes (mínimo probado): 0 · avisos provisionales: 3
+  plano 0 capitulo 6 de octubre de 1934         dura 4.20 completa a 2.43 legible 1.77 (mín 1.0) OK
+  plano 2 quote                                 dura 7.51 completa a 3.52 legible 3.99 (mín 4.2) AVISO provisional
+  plano 3 map      Dos insurrecciones           dura 4.48 completa a 2.56 legible 1.92 (mín 2.0) AVISO provisional
+  plano 8 timeline Quince días de octubre       dura 3.22 completa a 1.13 legible 2.09 (mín 2.6) AVISO provisional
+  plano 9 doc      Ahora · 17 de octubre de 1934 dura 10.36 completa a 3.72 legible 6.64 (mín 1.0) OK
+  plano 10 capitulo Noviembre de 1933            dura 5.40 completa a 2.41 legible 2.99 (mín 1.0) OK
+  plano 13 ficha_ctx                              dura 6.88 completa a 1.34 legible 5.54 (mín 1.0) OK
+  plano 14 ficha                                 dura 6.60 completa a 1.33 legible 5.27 (mín 1.0) OK
+  plano 15 ficha_ctx                              dura 6.78 completa a 1.34 legible 5.44 (mín 1.0) OK
+  plano 16 versus   Una situación extraña        dura 8.80 completa a 2.13 legible 6.67 (mín 1.0) OK
+  plano 17 timeline 1933-1934                    dura 5.04 completa a 1.67 legible 3.37 (mín 2.2) OK
+  · AVISO (mínimo provisional, no bloquea): tarjeta quote «» (plano 2, t=14.4s): queda 3.99 s legible y el mínimo provisional es 4.2 s. Se registra para contrastarlo con más ejemplos
+  · AVISO (mínimo provisional, no bloquea): tarjeta map «Dos insurrecciones» (plano 3, t=21.9s): queda 1.92 s legible y el mínimo provisional es 2.0 s. Se registra para contrastarlo con más ejemplos
+  · AVISO (mínimo provisional, no bloquea): tarjeta timeline «Quince días de octubre» (plano 8, t=43.0s): queda 2.09 s legible y el mínimo provisional es 2.6 s. Se registra para contrastarlo con más ejemplos
+RÓTULOS: mostrados 1 (identidad verificada 0, descripción sostenida por ficha 1) · retirados por el motor 0
+
+REVISIÓN GLOBAL: OK, se puede renderizar. Aprobación ligada a 19 planos, huella b0b7efe73638…
+== 3/5 buscando y descargando material
+== 4/5 mezcla final de audio
+   mezcla: {'segundos': 119, 'musica_presente_pct': 98.3, 'musica_bajo_voz_db': -8.9, 'musica_en_pausas_db': -26.1, 'respiros': 3, 'respiros_s': 13.2, 'ducking': True}
+== 4/5 renderizando planos
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/287 [00:00<?, ?it/s]Loading weights: 100%|██████████| 287/287 [00:00<00:00, 13135.66it/s]
+   plano 0/19
+== 5/5 montaje final
+== licencias: PUBLICAR SÍ · 0 bloqueos · 0 avisos (licencias_estado.txt)
+   hojas de sincronía: 2
+FIN: jobs/octubre1934_d10/out/octubre1934_d10.mp4 · 2.0 min · 13 MB

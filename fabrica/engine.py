@@ -60,7 +60,11 @@ def tempo(path, factor):
     return out
 
 def sfx_file(q, credits):
-    if q.startswith('http') or q.startswith('assets/'): return fetch(q)
+    if q.startswith('http') or q.startswith('assets/') or q.startswith('jobs/'):
+        p = fetch(q)
+        if os.path.exists(p + '.json'):  # EJ18-D: efecto permanente en el repo con su ficha al lado (<archivo>.json)
+            c = json.load(open(p + '.json')); c.setdefault('id', q); c.setdefault('url', q); credits.append(('sonido', c))
+        return p
     c = SRC.freesound(q)
     if not c: raise RuntimeError(f'sin efecto para "{q}"')
     c = c[0]; credits.append(('sonido', c)); return SRC.download(c['url'], '.mp3')
@@ -124,7 +128,7 @@ def build_audio(job, U):
     if _bad:
         for _b in _bad: log('  VOZ CON ERROR:', _b)
         raise SystemExit(f'{len(_bad)} voces no se descargan: revisar firmas')
-    t = 0.0; bed = None; bedstart = 0; used = {}; words = 0; vsec = 0; vspans = []; respiros = []; ambs = []
+    t = 0.0; bed = None; bedstart = 0; bedoff = None; used = {}; words = 0; vsec = 0; vspans = []; respiros = []; ambs = []
     for i, u in enumerate(U):
         k = u['k']; t0_ = t
         if k in ('N', 'P', 'R'):
@@ -137,8 +141,8 @@ def build_audio(job, U):
             if nxt in ('R', 'P'): gap = 0.9
             t += d + gap
         elif k == 'B':
-            if bed is not None: bedspans.append((bed, bedstart, t + 0.8))
-            bed = u.get('track'); bedstart = max(0, t - 0.6)
+            if bed is not None: bedspans.append((bed, bedstart, t + 0.8, bedoff))
+            bed = u.get('track'); bedstart = max(0, t - 0.6); bedoff = u.get('offset')  # EJ18-D: entrada en un punto elegido de la pista
         elif k == 'M' and not u.get('track'):  # EJ18-D: respiro sin locución; la cama musical sube sola (ducking) y suena el ambiente
             secs = u['secs']; tl.append(dict(i=i, k='M', t=round(t, 3), d=secs)); respiros.append((t, secs)); t += secs
         elif k == 'M':
@@ -163,7 +167,7 @@ def build_audio(job, U):
         if u.get('amb'):  # EJ18-D: ambiente de la escena (archivo local o URL con ficha), en bucle bajo toda la unidad
             am = u['amb'] if isinstance(u['amb'], dict) else dict(file=u['amb'])
             ambs.append((t0_ - am.get('pre', 0.4), t + am.get('post', 0.6), am))
-    if bed is not None: bedspans.append((bed, bedstart, t))
+    if bed is not None: bedspans.append((bed, bedstart, t, bedoff))
     for a0, a1, am in ambs:
         try:
             y = load(sfx_file(am['file'], credits)) if not isinstance(am['file'], dict) else load(music_file(am['file'], credits, 'amb'))
@@ -212,10 +216,10 @@ def mix_audio(A, extra, out):
         gdb = dk.get('up', -22) * (1 - env) + dk.get('down', -30) * env
         gcurve = np.interp(np.arange(N) / SR, np.arange(len(gdb)) / R, gdb).astype(np.float32)
     bedmix = np.zeros((2, N), np.float32)
-    for b, s, e in A['bedspans']:
+    for b, s, e, *o_ in A['bedspans']:
         if not b: continue
         src = A['beds'][b]; n = int((e - s) * SR)
-        off = np.random.RandomState(int(s)).randint(0, max(1, src.shape[1] - SR * 5))
+        off = int(o_[0] * SR) if o_ and o_[0] is not None else np.random.RandomState(int(s)).randint(0, max(1, src.shape[1] - SR * 5))
         src = np.concatenate([src[:, off:], src[:, :off]], 1); a = int(s * SR); m = min(n, N - a)
         if gcurve is not None:  # nivel por pista relativo a 0 dB de referencia + curva de ducking
             y = fade(gain_to(loop_to(src, n), dk.get('trim', {}).get(b, 0)), 2.0, 2.5)  # 0 dB RMS de referencia; la curva fija el nivel real

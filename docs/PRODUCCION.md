@@ -91,11 +91,21 @@ Las cuotas de referencia vienen de pilotos con un solo episodio de cada tipo: so
   o se reduce. El título cortado por el borde es el defecto más visible y más barato de evitar.
 - Los rótulos de nombre solo aparecen si ese nombre suena en ±2 s. Si no, se retiran solos.
 
-### Puerta 6 · Música
-- Cada capa musical corresponde a la emoción de su tramo. Una capa que no cambia en diez minutos
-  aplana el episodio.
-- La música baja bajo la voz y respira en los silencios marcados.
-- Se elige antes que nada visual, porque marca el ritmo del montaje.
+### Puerta 6 · Música y sonido (EJ18-D: ahora lo hace el motor, no solo lo dice el manual)
+- **Plan musical** en `plan.md`: tema del episodio (o de la colección), motivos, apertura, tensión, transiciones,
+  reflexión, tramos **sin música** y cierre. Cada pista con procedencia, licencia de la **composición** y de la
+  **grabación** por separado y ficha en `assets/musica/<pista>.json` (`docs/RECURSOS.md`).
+- **Ducking obligatorio** en `job.json`: `"audio": {"duck": {"up": -21, "down": -29.5, ...}}`. La música baja bajo la voz y
+  **sube sola** en pausas y respiros. Sin `duck` el motor usa el nivel fijo antiguo (en EJ18-B, −37 dB: inaudible).
+- Entrada elegida de cada pista: `{"k": "B", "track": "tema", "offset": 0}`; se escoge con `fabrica/escucha.py`
+  (tramos de calma para ir bajo voz, subidas para revelaciones) y se manda una **muestra breve al creador**:
+  el agente mide, no oye.
+- **Diseño sonoro:** ambiente por unidad (`"amb": {"file": "assets/sfx/...", "db": -33}`) y efectos puntuales por plano
+  (`"sfx": [archivo, dB]`). Todo efecto vive en el repo con su ficha al lado (`<archivo>.json`). Solo si aporta
+  información o tensión; nada genérico ni anacrónico; un sonido recreado que pueda pasar por registro auténtico se
+  declara como recreación.
+- El motor escribe `out/mezcla.json` (música presente %, nivel bajo la voz, nivel en pausas, respiros) y la revisión
+  cruzada lo enseña. La aceptación final de la mezcla exige escucha humana.
 
 ### Puerta 7 · Render y comprobación
 - Se abren **todas** las hojas `sincronia_NN.jpg`.
@@ -165,6 +175,26 @@ Son **capacidades**, no agentes ni documentos obligatorios. Cada una se resuelve
 
 **Plan narrativo (para los especialistas visuales y sonoros).** Por cada bloque del guion, una línea: *qué debe entender* el espectador, *qué debe sentir*, y *qué aporta la imagen que la voz no da* (o «sostener / silencio»). Va en el `plan.md` del job y es lo único que los demás roles necesitan para elegir imagen, prompt, animación, voz y música.
 
+**Plan de tiempo audiovisual (EJ18-D, contra el efecto «metralleta»).** El guion marca, con intención, dónde respira el
+documental, y `build.py` lo traduce a unidades del motor:
+
+| Momento | Qué se hace | En el job |
+|---|---|---|
+| Pregunta, revelación, cita fuerte | pausa perceptible; la música sube | `"gap": 2.0` en la unidad, o unidad `M` sin pista |
+| Cambio de época, lugar o capítulo | apertura gráfica sobre imagen + cambio de pista | `B` con `offset` + `M` con tarjeta `capitulo` |
+| Tras una explicación compleja | 2–4 s de imagen y música sin voz | `{"k": "M", "secs": 3, "shots": [...]}` |
+| Arranque en frío / secuencia visual | ambiente y música antes de la primera palabra | `M` con `amb` |
+| Presentación de un documento | el documento se ve antes de leerlo | plano `doc` con ancla un poco antes |
+| Entre párrafos | respiración natural de la voz | `"pause_stretch": 1.0` (no comprimir pausas) |
+
+Una frase larga se parte en dos unidades con `"clip": [inicio, duración]` sobre la misma voz: no cuesta voz nueva.
+La duración de cada pausa sale del contenido y la emoción; no hay intervalos fijos. La «Arquitectura vocal» (narrador,
+lectores de documentos, citas) y sus reglas están en la sección «Audio».
+
+**Colaboración en un solo flujo:** guionista (pregunta, giros, pausas en el guion) → dirección audiovisual (plan narrativo y
+de tiempo) → tecnología creativa (qué recurso o herramienta) → prompts (imágenes IA) → arte (componentes del Design System)
+→ voz y sonido (voces, música, efectos, mezcla) → montaje (`build.py`, casting) → calidad (revisión, hojas, mezcla, escucha).
+
 ## Clasificación de controles (EJ17)
 | Clase | Qué es | Controles | Cómo actúan |
 |---|---|---|---|
@@ -180,6 +210,12 @@ Son **capacidades**, no agentes ni documentos obligatorios. Cada una se resuelve
 ## Audio: lo técnico y lo artístico
 - **Técnico (código, `metricas.py audio`):** sonoridad integrada −18…−14 LUFS (pauta del canal −16), pico real ≤ −1 dBTP, silencios >2 s, desfase de locución fija (`prevuelo.py audio`), integridad del MP3 de cada voz (`voces.py`).
 - **Artístico (requiere escucha; el agente no puede escuchar):** naturalidad e interpretación de la voz, ritmo de respiración, adecuación de la banda sonora a cada escena, mezcla de efectos y ambientes. El informe lo marca «escucha pendiente» y se pide una escucha al creador, nunca se da por válido.
+- **Arquitectura vocal (EJ18-D):** un narrador con autoridad (Pepe García en historia y política) y, cuando aporte contexto,
+  contraste o emoción, **voces de lectura** para documentos, discursos y cartas. Reglas: la lectura sintética se rotula
+  «Lectura dramatizada» y nunca se procesa para parecer una grabación de época; no se inventan testimonios ni
+  declaraciones de expertos; una grabación auténtica solo si tiene ficha y licencia. Opciones de coste cero verificadas:
+  Piper (código abierto, en Actions; voces `davefx` CC0, `sharvard` CC BY 3.0, `carlfm` dominio público) y otras voces de
+  la cuenta ElevenLabs ya contratada (consumen caracteres del plan). Pronunciaciones: `docs/LECCIONES_PUBLICACION.md`.
 - **Criterios de dirección:** voz según género (grave y sobria para historia/política, más ligera para ciencia); eleven_v4 con puntuación que dirija el ritmo; pausas y silencios decididos por el guion (N/R/P), no por relleno; música elegida **antes** del montaje, una capa por emoción, baja bajo la voz; efectos solo si aportan información o tensión.
 
 ## Rendimiento y tokens
@@ -213,7 +249,8 @@ reintentos y correcciones técnicas; perfil de pantalla; orden de tandas. **Se d
 Todas las credenciales y sesiones están en el Chrome externo: no se piden secretos. Lo publicable se optimiza para retención y suscripciones (ver `CLAUDE.md`).
 
 ### Línea editorial
-Rige el criterio de `CLAUDE.md`. Puerta de guion y de revisión cruzada: el tono sigue la línea vigente para el tipo de tema y NO hay datos sin fuente ni atribuciones inventadas. Un dato dudoso bloquea.
+Rige `docs/CARTA_EDITORIAL.md` (desde EJ18-D): las cinco decisiones del plan narrativo (pregunta, ángulo, tesis provisional,
+mejor argumento contrario, conclusión) y la tabla de categorías de afirmación en `verificacion.md`. Puerta de guion y de revisión cruzada: el tono sigue la línea vigente para el tipo de tema y NO hay datos sin fuente ni atribuciones inventadas. Un dato dudoso bloquea.
 
 ### Shorts (puerta 9) · `python3 fabrica/shorts.py jobs/<id> --dir out` desde `jobs/<id>/shorts.json`; reglas en `docs/SHORTS.md`. «Vídeo relacionado» en Studio es obligatorio.
 ### Lecciones de publicación: `docs/LECCIONES_PUBLICACION.md`. Aprendizajes de los pilotos: `docs/APRENDIZAJES_PILOTOS.md`.

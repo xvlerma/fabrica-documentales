@@ -106,7 +106,7 @@ U = {
  10: [A('v2b_cortes_1936', 'Fuertes aplausos')],
  11: [lectura('Yo tengo, señor Casares Quiroga, anchas espaldas. […] Me doy por notificado de la amenaza de Su Señoría.', 'Calvo Sotelo', 'Cortes, 16-6-1936'),
       L('urumea_tribuna', 'Su Señoría es hombre'),
-      lectura('«Señor, la vida podéis quitarme, pero más no podéis.» Y es preferible morir con gloria a vivir con vilipendio.', 'Calvo Sotelo', 'Cortes, 16-6-1936', 'Yo digo lo que')],
+      lectura('“Señor, la vida podéis quitarme, pero más no podéis.” Y es preferible morir con gloria a vivir con vilipendio.', 'Calvo Sotelo', 'Cortes, 16-6-1936', 'Yo digo lo que')],
  12: [A('velazquez_vacia', 'Veintisiete días después', kw='27 DÍAS DESPUÉS', kw_at=0.3, kw_dur=2.4),
       L('pasionaria_1936', 'Y aquí hay que desmontar', lt=['Dolores Ibárruri, «Pasionaria»', 'Diputada del PCE'], lt_at=2.0),
       A('lista_papeles', 'No está en el Diario'),
@@ -167,7 +167,7 @@ U = {
       L('franco_mola_burgos', 'El golpe no nació'), A('mola_mesa', 'Y el propio Calvo Sotelo')],
  26: [A('lista_papeles', 'Entonces, ¿qué cambió'), L('mola', 'Mola tenía la trama'), L('franco_mola_burgos', 'Y uno de los más importantes'),
       A('carta_franco', 'El veintitrés de junio'), ficha('Carta de Franco a Casares Quiroga', '23 de junio de 1936 · nunca tuvo respuesta', 'se ofrecía, entre líneas'), L('casares_quiroga', 'Casares no contestó'),
-      quote('«Miss Canarias 1936»', 'Apodo de Franco entre los conspiradores', 'Los conspiradores, cansados'),
+      quote('Miss Canarias 1936', 'Apodo de Franco entre los conspiradores', 'Los conspiradores, cansados'),
       versus('¿Qué decidió a Franco?', 'Stanley Payne', 'Ángel Viñas', 'Para historiadores como', cl=AZUL, cr=ROJO, ll=['El crimen le decidió'], lr=['Ya estaba comprometido']),
       A('rapide_gando', 'Y en Canarias ocurre'), A('funeral_laspalmas', 'El dieciséis de julio'),
       lista('La muerte del general Balmes', [['Versión oficial', 'accidente al limpiar su pistola'], ['Ángel Viñas', 'un asesinato']], 'La versión oficial'),
@@ -250,6 +250,7 @@ job = dict(id=JID, title='4 días antes de la Guerra Civil: el asesinato de Calv
                       duck=dict(up=-21, down=-29.5, attack=0.3, release=1.1, hold=0.5, nivelar_k=1.0, max_boost=15, trim={'capitulo': 1.5, 'tension': 0.5})),
            tempo=0.9, parts=4, codec='hevc', max_kbps=750, audio_kbps='112k', intro=['assets/intro/docuvox.mp4'], seed=1936, seguro=True,
            chapters=chapters, units=units)
+if os.environ.get('RERENDER'): job['permitir_rerender'] = os.environ['RERENDER']
 json.dump(job, open(os.path.join(HERE, 'job.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 Ns = [u for u in units if u['k'] == 'N']
 print(f'unidades {len(units)} (voz {len(Ns)}, respiros {sum(u["k"] == "M" for u in units)}, música {sum(u["k"] == "B" for u in units)}) · planos {sum(len(u.get("shots", [])) for u in units)} · capítulos {len(chapters)}')

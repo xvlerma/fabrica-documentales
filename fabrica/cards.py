@@ -140,7 +140,8 @@ def f_ficha(spec, t, D):
     fr = bg(spec.get('seed', 13))
     put(fr, text_layer(CASE(spec['name']), fit('cinzel600', 110, CASE(spec['name']), 1680, TR(0.1)), GOLD, TR(0.1)), W / 2, H / 2 - 30, ease(t / .8), dy=int(30 * (1 - ease(t / .8))))
     put(fr, rule_layer(360), W / 2, H / 2 + 50, ease((t - .5) / .8))
-    put(fr, text_layer(spec.get('role', ''), font('corm500i', 54), CREAM), W / 2, H / 2 + 115, ease((t - .8) / .8))
+    f_ = font('corm500i', 54); rl = wrap(spec.get('role', ''), f_, 1500)[:3]   # EJ20: el cargo largo se parte en líneas, no se sale del cuadro
+    for k_, ln in enumerate(rl): put(fr, text_layer(ln, f_, CREAM), W / 2, H / 2 + 115 + k_ * 68, ease((t - .8) / .8))
     return fr
 
 def f_quote(spec, t, D):
@@ -595,8 +596,7 @@ def _col(c, default=None): return tuple(int(x) for x in c) if c else (default or
 
 def f_ficha_v3(spec, t, D):
     """Ficha con foto real: retrato a la izquierda, nombre, cargo y grupo a la derecha."""
-    if not spec.get('_path') and spec.get('image') and os.path.exists(str(spec['image'])): spec = dict(spec, _path=spec['image'])   # EJ20: revisión sin motor
-    if not spec.get('_path'): return f_ficha(dict(spec, name=spec.get('title', '')), t, D)
+    if not spec.get('_path'): return f_ficha(spec, t, D)
     fr = bg(spec.get('seed', 13)); ph = _photo(spec, 560, 700); k = ease(t / .9)
     put(fr, ph, 540, H / 2 + int(20 * (1 - k)), k)
     col = _col(spec.get('color')); d = ImageDraw.Draw(fr)

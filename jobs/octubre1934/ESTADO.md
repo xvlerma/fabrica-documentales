@@ -1,5 +1,4 @@
-# ESTADO · EJ19 (reedición de Octubre de 1934)
-- Máster original protegido: rama out-octubre1934-original-ej18b. Realización anterior: build_ej18b.py.
-- Hecho: nueva realización, ensayo limpio, casting en Actions (run 47666099272) y 12 hojas revisadas; 1 plano corregido.
-- En curso: render único (workflow fabrica en main, motivo en permitir_rerender).
-- Siguiente: hojas de sincronía, mezcla, licencias, comparación con el original e informe.
+# ESTADO · EJ19 (reedición de Octubre de 1934) · TERMINADO
+- Máster EJ19 entregado: rama out-octubre1934 (ejecución 47667086487, SHA 9b17110a…, 20:16). Original: out-octubre1934-original-ej18b.
+- Informe: docs/historial/INFORME_EJ19_OCTUBRE1934.md. Nada en ejecución. Publicación no autorizada.
+- Siguiente: escucha del creador; después, Fase 1 del Roadmap.

@@ -71,7 +71,7 @@ def analiza(edl):
         elif 'video' in sp or 'video_ia' in sp:
             acc['movimiento'] += d; acc['metraje'] += d
             acc['archivo' if 'video' in sp else 'ilustracion'] += d
-        elif 'commons' in sp or 'photo' in sp:
+        elif 'commons' in sp or 'photo' in sp or '/archivo/' in str(sp.get('image', '')):   # EJ20: archivo local con ficha
             acc['archivo'] += d
             if sp.get('move') != 'flat':   # el motor da parallax/cámara a toda foto no «flat»
                 acc['parallax'] += d; acc['movimiento'] += d * PESO_PARALLAX
@@ -90,7 +90,7 @@ def clave_material(sp):
     c = sp.get('card') or {}
     if c:
         return ('card', json.dumps(c, sort_keys=True, ensure_ascii=False))
-    for k in ('video', 'video_ia', 'anim', 'file', 'ai', 'photo', 'commons'):
+    for k in ('video', 'video_ia', 'anim', 'file', 'ai', 'photo', 'commons', 'image'):
         if sp.get(k):
             v = sp[k]
             return (k, v if isinstance(v, str) else json.dumps(v, sort_keys=True))

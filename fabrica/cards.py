@@ -595,7 +595,8 @@ def _col(c, default=None): return tuple(int(x) for x in c) if c else (default or
 
 def f_ficha_v3(spec, t, D):
     """Ficha con foto real: retrato a la izquierda, nombre, cargo y grupo a la derecha."""
-    if not spec.get('_path'): return f_ficha(spec, t, D)
+    if not spec.get('_path') and spec.get('image') and os.path.exists(str(spec['image'])): spec = dict(spec, _path=spec['image'])   # EJ20: revisión sin motor
+    if not spec.get('_path'): return f_ficha(dict(spec, name=spec.get('title', '')), t, D)
     fr = bg(spec.get('seed', 13)); ph = _photo(spec, 560, 700); k = ease(t / .9)
     put(fr, ph, 540, H / 2 + int(20 * (1 - k)), k)
     col = _col(spec.get('color')); d = ImageDraw.Draw(fr)
@@ -874,7 +875,8 @@ def f_ficha_ctx(spec, t, D):
     """Ficha de personaje integrada en una imagen de contexto (lugar, acto, documento) en lugar del fondo oscuro.
     La imagen NO se presenta como retrato: lleva su propia etiqueta de procedencia (`ctx`, p. ej. «Recreación · Cortes, 1934»).
     Con retrato documentado (`_path` de `retrato`) se usa ese retrato en el panel."""
-    if not spec.get('_path'): return f_ficha(spec, t, D)
+    if not spec.get('_path') and spec.get('image') and os.path.exists(str(spec['image'])): spec = dict(spec, _path=spec['image'])   # EJ20: revisión sin motor
+    if not spec.get('_path'): return f_ficha(dict(spec, name=spec.get('title', '')), t, D)
     src = _img(spec); k = t / max(D, .1); z = 1.04 + 0.05 * k
     im = src.resize((int(W * z), int(H * z)), Image.LANCZOS)
     ox, oy = int((im.width - W) * (0.3 + 0.4 * k)), (im.height - H) // 2
@@ -905,7 +907,8 @@ def f_plano(spec, t, D):
     spec: image|commons (→ _path), title, source, points [{name, x, y, pulse?, color?}] en coordenadas 0-1 del encuadre,
     route [[x, y], ...] que se traza poco a poco; 'dashed_from': índice del tramo desde el que el trazado es incierto
     (línea discontinua = «según testimonios»), 'route_at': segundos a los que empieza. Cada punto aparece en 'at' (s) o en orden."""
-    if not spec.get('_path'): return f_ficha(spec, t, D)
+    if not spec.get('_path') and spec.get('image') and os.path.exists(str(spec['image'])): spec = dict(spec, _path=spec['image'])   # EJ20: revisión sin motor
+    if not spec.get('_path'): return f_ficha(dict(spec, name=spec.get('title', '')), t, D)
     base = ImageOps.fit(_img(spec), (W, H), Image.LANCZOS)
     z = 1 + 0.04 * min(1, t / max(D, 1))  # acercamiento lento
     if z > 1.001:

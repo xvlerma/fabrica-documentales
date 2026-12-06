@@ -188,7 +188,10 @@ documental, y `build.py` lo traduce a unidades del motor:
 | Presentación de un documento | el documento se ve antes de leerlo | plano `doc` con ancla un poco antes |
 | Entre párrafos | respiración natural de la voz | `"pause_stretch": 1.0` (no comprimir pausas) |
 
-Una frase larga se parte en dos unidades con `"clip": [inicio, duración]` sobre la misma voz: no cuesta voz nueva.
+Una frase larga se parte en dos unidades con `"clip": [inicio, duración]` sobre la misma voz: no cuesta voz nueva. Para partir
+una locución entera por párrafos (reediciones, EJ19) `fabrica/cortes.py` busca el silencio real de cada frontera; si no lo
+hay, no corta. Un tramo sin plano propio se une al vecino: una unidad de voz sin planos **bloquea** el ensayo (el motor
+pondría una tarjeta de título del canal).
 La duración de cada pausa sale del contenido y la emoción; no hay intervalos fijos. La «Arquitectura vocal» (narrador,
 lectores de documentos, citas) y sus reglas están en la sección «Audio».
 

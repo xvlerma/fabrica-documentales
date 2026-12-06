@@ -234,3 +234,12 @@ Un episodio debe poder rehacerse dentro de un año **sin depender de ninguna URL
 - **Prohibido en `job.json`**: URLs firmadas o caducables (ElevenLabs/Weave/Figma/S3/CDN con `Expires`, `Signature`, `token`). `puertas.py recursos` las bloquea y dice qué descargar. Los generadores devuelven URL temporal: se descarga y se versiona **el mismo día**.
 - **Fuentes estables** (Commons, Library of Congress, NARA, Internet Archive imagen/vídeo, Mixkit, Scott Buckley…): se guarda la ficha además del archivo; el enlace es la prueba, no el recurso.
 - Estado de los jobs antiguos: 10 jobs (`espana_que_pudo_ser`, `leyenda_negra`, `prueba01/03/04`, `prueba_sync`, `pucherazo36/36v2`, `republica_ganadora_v2`, `termopilas`) conservan URLs caducadas en su `job.json`: **no son reproducibles desde cero**; sus másteres publicados y su ficha de licencias sí se conservan. No se reutilizan como plantilla sin antes pasar sus recursos al repositorio.
+
+
+## Música de la colección histórica española (EJ18-D)
+En el repositorio, con ficha (composición y grabación comprobadas por separado), para usar cuando la narrativa lo justifique:
+`assets/musica/albeniz_leyenda_musopen.ogg` (tema de la colección «España 1931-1936»; DP/DP), `granados_goyescas_intermezzo_usmb.ogg`
+(capítulos y emoción; DP / obra federal EE. UU.), `albeniz_rondena_iberia.ogg` (DP / CC0). Uso en el job: `{"url": "assets/musica/<pista>",
+"fuente": "wikimedia", "title", "credit", "license", "page", "revisado": true}`; elegir la entrada con `fabrica/escucha.py`.
+Falla (†1946) no es dominio público en España hasta el 1-1-2027; Turina (†1949), hasta 2030.
+Efectos y ambientes aprobados: `assets/sfx/ej18d/` (Freesound CC0, ficha al lado). Para buscar más: Freesound por API desde Actions.

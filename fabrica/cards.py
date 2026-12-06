@@ -446,15 +446,26 @@ def f_doc(spec, t, D):
     w0, h0 = src.size; vw = _lerp(1, fw, k) * w0; vh = _lerp(1, fh, k) * h0
     cx = _lerp(w0 / 2, (fx + fw / 2) * w0, k); cy = _lerp(h0 / 2, (fy + fh / 2) * h0, k)
     box = [cx - vw / 2, cy - vh / 2, cx + vw / 2, cy + vh / 2]
-    view = src.crop(tuple(int(v) for v in box)); view = _fit(view, 1100, 820)
-    ox, oy = 110, (H - view.height) // 2 - 20; fr.alpha_composite(view.convert('RGBA'), (ox, oy)); d = ImageDraw.Draw(fr)
+    pleno = spec.get('layout') == 'pleno' or not spec.get('lines')  # EJ18-D: el documento es el protagonista
+    view = src.crop(tuple(int(v) for v in box)); view = _fit(view, 1760, 960) if pleno else _fit(view, 1240, 960)
+    ox = (W - view.width) // 2 if pleno else max(70, 1220 - view.width); oy = (H - view.height) // 2 - (40 if pleno else 0)
+    sh_ = Image.new('RGBA', (view.width + 60, view.height + 60), (0, 0, 0, 0)); ImageDraw.Draw(sh_).rectangle([30, 30, view.width + 30, view.height + 30], fill=(0, 0, 0, 170))
+    fr.alpha_composite(sh_.filter(ImageFilter.GaussianBlur(18)), (ox - 22, oy - 18)); fr.alpha_composite(view.convert('RGBA'), (ox, oy)); d = ImageDraw.Draw(fr)
+    if pleno:
+        d.rectangle([ox - 2, oy - 2, ox + view.width + 2, oy + view.height + 2], outline=GOLD + (120,), width=2)
+        g = Image.new('RGBA', (W, 200), (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
+        for yy in range(200): gd.line([(0, yy), (W, yy)], fill=(6, 6, 8, int(225 * (yy / 200) ** 1.2)))
+        fr.alpha_composite(g, (0, H - 200))
+        put(fr, text_layer(CASE(spec.get('title', '')), fit('cinzel600', 44, CASE(spec.get('title', '')), W - 300, TR(0.08)), GOLD, TR(0.08)), 150, H - 112, ease((t - .3) / .8), anchor='lm')
+        if spec.get('source'): put(fr, text_layer(spec['source'], font('corm500', 30), CREAM), 152, H - 62, ease((t - .8) / .8), anchor='lm')
+        return fr
     d.rectangle([ox - 2, oy - 2, ox + view.width + 2, oy + view.height + 2], outline=GOLD + (120,), width=2)
     if spec.get('hl'):
         hx, hy, hw, hh = spec['hl']; kk = ease((t - D * .5) / .6)
         if kk > 0:
             X0, Y0 = ox + hx * view.width, oy + hy * view.height; d.rectangle([X0, Y0, X0 + hw * view.width * kk, Y0 + hh * view.height], outline=GOLD + (255,), width=4)
     ty = 170
-    for tl_ in wrap(CASE(spec.get('title', '')), font('cinzel600', 38), 520):
+    for tl_ in wrap(CASE(spec.get('title', '')), font('cinzel600', 38), 560):
         put(fr, text_layer(tl_, font('cinzel600', 38), GOLD, TR(0.06)), 1290, ty, ease(t / .8), anchor='lm'); ty += 52
     put(fr, rule_layer(260), 1290 + 140, ty + 5, ease((t - .3) / .8))
     lines = spec.get('lines', []); step = (D * .7) / max(1, len(lines)); y = ty + 70
@@ -664,20 +675,31 @@ def f_seats(spec, t, D):
     return fr
 
 def f_versus(spec, t, D):
-    """Dos bandos frente a frente: foto del líder, nombre del bloque y quiénes lo forman."""
-    fr = bg(spec.get('seed', 23)); d = ImageDraw.Draw(fr); k0 = ease((t - .1) / .7)
-    d.line([(W / 2, H / 2 - 400 * k0), (W / 2, H / 2 + 400 * k0)], fill=GOLD, width=2)
-    if spec.get('title'): put(fr, text_layer(CASE(spec['title']), font('cinzel600', 44), GOLD, TR(0.12)), W / 2, 70, ease(t / .8))
-    for side, cx in (('left', W / 4), ('right', 3 * W / 4)):
-        s_ = spec[side]; col = _col(s_.get('color')); at = .3 if side == 'left' else .9; k = ease((t - at) / .7)
-        ph = _photo(s_, 340, 400)
-        if ph is not None: put(fr, ph, cx, 340 + int(20 * (1 - k)), k)
-        put(fr, text_layer(CASE(s_['name']), fit('cinzel600', 56, CASE(s_['name']), 760, TR(0.08)), col, TR(0.08)), cx, 590, k)
-        if k > 0: d.rectangle([cx - 160 * k, 632, cx + 160 * k, 637], fill=col)
-        y = 690
+    """Dos bandos o posiciones frente a frente (EJ18-D: paneles a pantalla completa con el color de cada lado,
+    nombre grande, rasgos con marcador y, opcional, foto con licencia del líder o del bloque)."""
+    fr = bg(spec.get('seed', 23)); k0 = ease((t - .1) / .7)
+    for side, x0 in (('left', 0), ('right', W // 2)):
+        col = _col(spec[side].get('color')); at = .2 if side == 'left' else .6; k = ease((t - at) / .7)
+        pan = Image.new('RGBA', (W // 2, H), (0, 0, 0, 0)); pd = ImageDraw.Draw(pan)
+        for yy in range(0, H, 4): pd.rectangle([0, yy, W // 2, yy + 4], fill=col + (int((30 + 40 * (yy / H)) * k),))
+        fr.alpha_composite(pan, (x0, 0)); s_ = spec[side]; cx = x0 + W // 4
+        ph = _photo(s_, 300, 360); y = 440
+        if ph is not None: put(fr, ph, cx, 360, k); y = 620
+        nm = CASE(s_['name']); put(fr, text_layer(nm, fit('cinzel600', 96, nm, W // 2 - 160, TR(0.06)), col, TR(0.06)), cx, y, k)
+        d = ImageDraw.Draw(fr)
+        if k > 0: d.rectangle([cx - 220 * k, y + 72, cx + 220 * k, y + 78], fill=col)
+        yy = y + 150
         for i, l in enumerate(s_.get('lines', [])):
-            kk = ease((t - at - .5 - i * .35) / .6)
-            for ww in wrap(l, font('corm500', 40), 760): put(fr, text_layer(ww, font('corm500', 40), CREAM), cx, y, kk); y += 52
+            kk = ease((t - at - .5 - i * .4) / .6)
+            for j, ww in enumerate(wrap(l, font('corm500', 50), W // 2 - 240)):
+                lay = text_layer(ww, font('corm500', 50), CREAM); put(fr, lay, cx, yy, kk)
+                if j == 0 and kk > 0: d.ellipse([cx - lay.width / 2 - 34, yy - 7, cx - lay.width / 2 - 20, yy + 7], fill=col + (int(255 * kk),))
+                yy += 64
+            yy += 22
+    d = ImageDraw.Draw(fr); d.line([(W / 2, H / 2 - 430 * k0), (W / 2, H / 2 + 430 * k0)], fill=GOLD, width=3)
+    if spec.get('title'):
+        tt = CASE(spec['title']); lay = text_layer(tt, fit('cinzel600', 60, tt, W - 200, TR(0.12)), GOLD, TR(0.12))
+        bx = Image.new('RGBA', (lay.width + 80, lay.height + 36), BG0 + (235,)); put(fr, bx, W / 2, 110, ease(t / .8)); put(fr, lay, W / 2, 110, ease(t / .8))
     return fr
 
 def f_recap(spec, t, D):
@@ -867,6 +889,7 @@ def f_ficha_ctx(spec, t, D):
     for ln in wrap(spec.get('role', ''), f_, MAXW)[:3]:
         put(fr, text_layer(ln, f_, CREAM), 198, y, ease((t - .7) / .8), anchor='lt'); y += 60
     if spec.get('group'): put(fr, text_layer(CASE(spec['group']), font('cinzel400', 32), col, TR(0.14)), 198, y + 14, ease((t - 1.0) / .8), anchor='lt')
+    spec.setdefault('ctx', 'Imagen de contexto')  # EJ18-D: nunca sin etiqueta; no se confunde con un retrato
     if spec.get('ctx'):
         lab = text_layer(spec['ctx'], font('corm500', 30), CREAM); bx = Image.new('RGBA', (lab.width + 36, lab.height + 20), (0, 0, 0, 150))
         put(fr, bx, W - 60 - bx.width / 2, H - 60, ease((t - .5) / .8)); put(fr, lab, W - 78 - lab.width, H - 60, ease((t - .5) / .8), anchor='lm')

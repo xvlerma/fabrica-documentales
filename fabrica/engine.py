@@ -132,9 +132,10 @@ def build_audio(job, U):
     for i, u in enumerate(U):
         k = u['k']; t0_ = t
         if k in ('N', 'P', 'R'):
-            y, real = voice(u); VY[i] = (y, real)
-            events.append((int(t * SR), y)); d = y.shape[1] / SR; vsec += d; vspans.append((t, d))
-            tl.append(dict(i=i, k=k, t=round(t, 3), d=round(d, 3)))
+            y, real = voice(u); VY[i] = (y, real); ld_ = float(u.get('lead', 0))  # EJ18-D: lead = segundos de imagen y música antes de la voz, dentro de la unidad
+            events.append((int((t + ld_) * SR), y)); d = y.shape[1] / SR; vsec += d; vspans.append((t + ld_, d))
+            tl.append(dict(i=i, k=k, t=round(t, 3), d=round(d + ld_, 3), **({'va': ld_} if ld_ else {}))); d += ld_
+            if ld_: respiros.append((t, ld_))
             if k == 'N': words += len(re.sub(r'\[[^\]]*\]', '', u.get('text', '')).split())
             nxt = U[i + 1]['k'] if i + 1 < len(U) else None
             gap = u.get('gap', GAP_N if k == 'N' else GAP_Q)
@@ -187,7 +188,7 @@ def align_audio(job, U, A, job_dir, out_dir):
     for e in A['tl']:
         i = e['i']; u = U[i]
         if i not in A['VY'] or not u.get('text'): continue
-        y, real = A['VY'][i]; off = e['t'] + (e.get('va', 0) if e['k'] == 'T' else 0)
+        y, real = A['VY'][i]; off = e['t'] + e.get('va', 0)
         key = f"{i}:{u.get('url', '')[-40:]}"
         if str(i) in pre and pre[str(i)].get('key') == key: ws = pre[str(i)]['words']
         elif real and job.get('align', False): ws = AL.align_unit(u['text'], y, SR, model, SRC.CACHE); n_wh += 1
@@ -499,6 +500,13 @@ def sync_report(job, shots, allw):
         if 'card' in sp and sp['card'].get('type') == 'title' and s['k'] not in ('T', 'M') and not sp.get('at'):
             SYNC.append(f'plano {n} t={s["t"]:.1f}s: título dentro de una unidad de voz (usa una unidad T)')
         if s['d'] > maxd and 'card' not in sp: SYNC.append(f'plano {n} t={s["t"]:.1f}s: dura {s["d"]:.1f} s; añade un plano o una tarjeta')
+        c_ = sp.get('card') or {}
+        if c_.get('type') == 'capitulo' and c_.get('title'):  # EJ18-D: el título desaparece y la voz lo repite enseguida
+            e_ = s['t'] + s['d']; tk = [AL.norm(x) for x in re.split(r'[\s\-]+', c_['title']) if len(AL.norm(x)) > 3]
+            dich = {nn for (tw, _, nn) in allw if e_ - 0.2 <= tw <= e_ + 4}
+            if tk and sum(x in dich for x in tk) >= max(1, len(tk) // 2):
+                SYNC.append(f'plano {n} t={s["t"]:.1f}s: el título «{c_["title"]}» se va y la voz lo repite al momento: '
+                            'pon la tarjeta como primer plano de la unidad de voz con "lead" para que siga en pantalla mientras se dice')
     for x in SYNC: log('  sincronía:', x)
 
 def escribe_sincronia(out_dir, shots, evaluada=True):
@@ -1066,7 +1074,7 @@ def run(job_dir):
                 cur.append(w)
                 if re.search(r'[.!?…:;]$', w['w']) or len(' '.join(x['w'] for x in cur)) > 78: chunks.append(cur); cur = []
             if cur: chunks.append(cur)
-            vend = wu['off'] + e['d'] - (e.get('va', 0) if e['k'] == 'T' else 0)
+            vend = wu['off'] + e['d'] - e.get('va', 0)
             for c_, ch_ in enumerate(chunks):
                 a = wu['off'] + ch_[0]['t']; b = (wu['off'] + chunks[c_ + 1][0]['t'] - 0.05) if c_ + 1 < len(chunks) else min(vend, a + 6)
                 srt.append(f"{n}\n{srt_time(T(a))} --> {srt_time(T(max(b, a + 0.8)))}\n{' '.join(x['w'] for x in ch_)}\n"); n += 1

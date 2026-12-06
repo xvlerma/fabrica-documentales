@@ -35,6 +35,16 @@ Reglas de uso: un dato = un componente de datos (cifra dicha = cifra en pantalla
 - `map` con `pulse` (anillos: acontecimientos simultáneos) y `links` (distancia o relación entre dos puntos que se traza).
 - Orden de preferencia para personajes: retrato o documento con licencia → `ficha_ctx` sobre contexto → `lt` sobre
   reconstrucción identificada → `ficha` tipográfica (solo si es la mejor solución, y nunca tres seguidas).
+- **Cierre EJ18-D (escucha y visionado del creador):** el documento es protagonista (`doc` con `"layout": "pleno"` o sin
+  `lines`: ocupa la pantalla, con sombra, ampliación al detalle y pie con título y fuente); `versus` rediseñado (paneles a
+  pantalla completa con el color de cada lado, nombres grandes, rasgos con marcador, título en caja); `ficha_ctx` siempre
+  lleva etiqueta de procedencia (por defecto «Imagen de contexto») y nunca se usa sobre una imagen con una figura
+  protagonista que pueda tomarse por el retrato del nombrado. Las fichas oscuras siguen resultando repetitivas: son el
+  último recurso.
+- **Revisión de dirección de arte de cada composición** (en las hojas de casting y sincronía): jerarquía (qué se lee
+  primero), legibilidad (tamaño y tiempo), aprovechamiento del espacio (nada de media pantalla vacía), estética coherente
+  con la piel y función narrativa (qué aporta que la voz no da). Ejemplo de lo que no debe pasar: la primera versión de
+  «Una situación extraña» (texto pequeño en la mitad superior de un fondo vacío).
 - Límite de entorno: el agente no descarga fotografías de personas públicas encontradas en la web; los retratos entran por
   archivo con ficha (Commons/BNE/Biblioteca Virtual de Prensa Histórica) cuando el creador o el flujo de archivo los aportan.
 

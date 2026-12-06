@@ -84,14 +84,20 @@
    "offset": 0.0
   },
   {
-   "k": "M",
-   "secs": 4.2,
+   "k": "N",
+   "url": "jobs/octubre1934/voces/v01.mp3",
+   "clip": [
+    0.0,
+    8.36
+   ],
+   "gap": 0.8,
+   "lead": 3.0,
    "amb": {
-    "file": "assets/sfx/ej18d/murmullo_hombres_craigsmith.mp3",
-    "db": -30,
-    "pre": 0,
-    "post": 0.4
+    "file": "assets/sfx/ej18d/multitud_exterior_vilaplana.mp3",
+    "db": -32,
+    "pre": 0
    },
+   "text": "[serious] El seis de octubre de mil novecientos treinta y cuatro, hacia las ocho de la tarde, el presidente de la Generalitat sale al balcón de Barcelona.",
    "shots": [
     {
      "card": {
@@ -101,31 +107,15 @@
       "title": "6 de octubre de 1934",
       "dim": 0.5
      }
-    }
-   ]
-  },
-  {
-   "k": "N",
-   "url": "jobs/octubre1934/voces/v01.mp3",
-   "clip": [
-    0.0,
-    8.36
-   ],
-   "gap": 0.8,
-   "amb": {
-    "file": "assets/sfx/ej18d/multitud_exterior_vilaplana.mp3",
-    "db": -34
-   },
-   "text": "[serious] El seis de octubre de mil novecientos treinta y cuatro, hacia las ocho de la tarde, el presidente de la Generalitat sale al balcón de Barcelona.",
-   "shots": [
+    },
     {
      "ai": "jobs/octubre1934/ai_free/o34_a1_balcon_noche.jpg",
-     "at": "El seis de octubre",
+     "at": "el presidente de la Generalitat",
      "lt": [
       "Palau de la Generalitat",
       "Plaça de Sant Jaume · recreación"
      ],
-     "lt_at": 4.4
+     "lt_at": 0.8
     }
    ]
   },
@@ -219,13 +209,13 @@
      "at": "Y una pregunta",
      "kw": "¿QUIÉN ROMPIÓ PRIMERO LA BARAJA?",
      "kw_at": 4.3,
-     "kw_dur": 2.2
+     "kw_dur": 1.9
     }
    ]
   },
   {
    "k": "M",
-   "secs": 3.6,
+   "secs": 3.2,
    "amb": {
     "file": "assets/sfx/ej18d/rio_montana_gremaud.mp3",
     "db": -34,
@@ -234,10 +224,7 @@
    },
    "shots": [
     {
-     "ai": "jobs/octubre1934/ai_free/o34_h2_castillete.jpg",
-     "kw": "¿QUIÉN ROMPIÓ PRIMERO LA BARAJA?",
-     "kw_at": 0.05,
-     "kw_dur": 3.3
+     "ai": "jobs/octubre1934/ai_free/o34_h2_castillete.jpg"
     }
    ]
   },
@@ -282,10 +269,7 @@
       "type": "doc",
       "commons": "Ahora, diario gráfico,17 de octubre 1934.jpg",
       "title": "Ahora · 17 de octubre de 1934",
-      "lines": [
-       "La prensa de aquellos días",
-       "es una de las fuentes"
-      ],
+      "layout": "pleno",
       "source": "Ahora, diario gráfico · dominio público",
       "focus": [
        0.05,
@@ -309,8 +293,11 @@
    "offset": 30.0
   },
   {
-   "k": "M",
-   "secs": 5.4,
+   "k": "N",
+   "url": "jobs/octubre1934/voces/v03.mp3",
+   "gap": 1.6,
+   "lead": 3.2,
+   "text": "[serious] Para entender octubre hay que volver a noviembre de mil novecientos treinta y tres.\n\nEse mes, las derechas ganan las elecciones. La CEDA, el partido católico de José María Gil-Robles, es el grupo más numeroso del Congreso. Pero el presidente de la República, Niceto Alcalá-Zamora, no le encarga formar Gobierno. Se lo encarga a Alejandro Lerroux, el líder de los radicales.\n\nEs una decisión legal. Y deja una situación extraña: la mayor fuerza de la Cámara sostiene desde fuera a un Gobierno que no es el suyo.\n\nDurante once meses, la CEDA apoya a los radicales y espera. Y cada vez que sube el tono, la izquierda escucha lo mismo: que la derecha católica no ama la República, que la utiliza.",
    "shots": [
     {
      "card": {
@@ -320,18 +307,6 @@
       "title": "Noviembre de 1933",
       "sub": "Las primeras elecciones generales con voto femenino"
      }
-    }
-   ]
-  },
-  {
-   "k": "N",
-   "url": "jobs/octubre1934/voces/v03.mp3",
-   "gap": 1.6,
-   "text": "[serious] Para entender octubre hay que volver a noviembre de mil novecientos treinta y tres.\n\nEse mes, las derechas ganan las elecciones. La CEDA, el partido católico de José María Gil-Robles, es el grupo más numeroso del Congreso. Pero el presidente de la República, Niceto Alcalá-Zamora, no le encarga formar Gobierno. Se lo encarga a Alejandro Lerroux, el líder de los radicales.\n\nEs una decisión legal. Y deja una situación extraña: la mayor fuerza de la Cámara sostiene desde fuera a un Gobierno que no es el suyo.\n\nDurante once meses, la CEDA apoya a los radicales y espera. Y cada vez que sube el tono, la izquierda escucha lo mismo: que la derecha católica no ama la República, que la utiliza.",
-   "shots": [
-    {
-     "ai": "jobs/octubre1934/ai_free/o34_c4_periodicos.jpg",
-     "at": "Para entender octubre"
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_b2_mitin_cine.jpg",

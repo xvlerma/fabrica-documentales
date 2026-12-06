@@ -181,7 +181,8 @@ documental, y `build.py` lo traduce a unidades del motor:
 | Momento | Qué se hace | En el job |
 |---|---|---|
 | Pregunta, revelación, cita fuerte | pausa perceptible; la música sube | `"gap": 2.0` en la unidad, o unidad `M` sin pista |
-| Cambio de época, lugar o capítulo | apertura gráfica sobre imagen + cambio de pista | `B` con `offset` + `M` con tarjeta `capitulo` |
+| Cambio de época, lugar o capítulo | apertura gráfica sobre imagen + cambio de pista; el título **sigue en pantalla mientras la voz lo dice** | `B` con `offset` + tarjeta `capitulo` como primer plano de la unidad de voz con `"lead": 3` (segundos sin voz antes de hablar). El motor avisa si el título se va y la voz lo repite |
+| Pregunta destacada | se prepara con una pausa, aparece **una sola vez**, se deja leer y después queda un espacio | `kw` en un plano; el siguiente respiro sin texto. Repetir el mismo `kw` o `lt` en planos seguidos **bloquea** |
 | Tras una explicación compleja | 2–4 s de imagen y música sin voz | `{"k": "M", "secs": 3, "shots": [...]}` |
 | Arranque en frío / secuencia visual | ambiente y música antes de la primera palabra | `M` con `amb` |
 | Presentación de un documento | el documento se ve antes de leerlo | plano `doc` con ancla un poco antes |
@@ -213,9 +214,11 @@ de tiempo) → tecnología creativa (qué recurso o herramienta) → prompts (im
 - **Arquitectura vocal (EJ18-D):** un narrador con autoridad (Pepe García en historia y política) y, cuando aporte contexto,
   contraste o emoción, **voces de lectura** para documentos, discursos y cartas. Reglas: la lectura sintética se rotula
   «Lectura dramatizada» y nunca se procesa para parecer una grabación de época; no se inventan testimonios ni
-  declaraciones de expertos; una grabación auténtica solo si tiene ficha y licencia. Opciones de coste cero verificadas:
-  Piper (código abierto, en Actions; voces `davefx` CC0, `sharvard` CC BY 3.0, `carlfm` dominio público) y otras voces de
-  la cuenta ElevenLabs ya contratada (consumen caracteres del plan). Pronunciaciones: `docs/LECCIONES_PUBLICACION.md`.
+  declaraciones de expertos; una grabación auténtica solo si tiene ficha y licencia. Proveedor principal: **ElevenLabs**
+  (narrador Pepe García; otras voces de la cuenta para lecturas dramatizadas, documentos y registros distintos, elegidas por
+  calidad, interpretación, naturalidad, pronunciación y género). Piper (gratis) quedó **descartado** por falta de
+  naturalidad (escucha del creador, EJ18-D); MiniMax es candidato a evaluación y posible migración futura
+  (`catalogo.py ficha minimax_tts`). No se cambia de proveedor sin esa evaluación. Pronunciaciones: `docs/LECCIONES_PUBLICACION.md`.
 - **Criterios de dirección:** voz según género (grave y sobria para historia/política, más ligera para ciencia); eleven_v4 con puntuación que dirija el ritmo; pausas y silencios decididos por el guion (N/R/P), no por relleno; música elegida **antes** del montaje, una capa por emoción, baja bajo la voz; efectos solo si aportan información o tensión.
 
 ## Rendimiento y tokens
@@ -235,6 +238,12 @@ de tiempo) → tecnología creativa (qué recurso o herramienta) → prompts (im
 
 ## Investigación permanente de tecnologías
 `python3 fabrica/catalogo.py lista|ficha|registra|prueba` (50 entradas: recursos, modelos de imagen, voces, vídeo IA, música generativa, motion, herramientas). Protocolo (en la cabecera del módulo): consultar el catálogo → si no hay ajuste, buscar y registrar candidata → probarla **aislada** en rama `prueba-<id>` sin gastar sin permiso → adoptar solo con ventaja medida (calidad, coste, velocidad, fiabilidad) y licencia comercial verificada → descartar con evidencia. Prioridad: gratis y código abierto; de pago de bajo coste cuando el beneficio lo justifique y con permiso explícito para ese gasto (clips de vídeo IA).
+
+**Líneas abiertas de investigación (EJ18-D, bajo demanda):** mapas históricos y geográficos (punto de partida aceptado: `map` con
+`pulse`/`links`), motion graphics y animación, documentos animados, retratos y archivo histórico (Biblioteca Virtual de Prensa
+Histórica, Hemeroteca de la BNE, Memòria Digital de Catalunya), composición cinematográfica (`parallax.py` 2,5D sin usar aún),
+recursos gratuitos, música y efectos. Se evalúa por utilidad real, calidad, coste e integración; la investigación de red se
+ejecuta en Actions con `pruebas/` y el workflow `pruebas-fuentes` (salida en la rama `out-pruebas`).
 
 ## Roadmap de crecimiento (fases siguientes; solo ganchos, nada de esto se activa en EJ17)
 Inteligencia de mercado y selección de temas (vidIQ outliers/keywords) · títulos y miniaturas con test de Studio (`MINIATURAS.md`) · analítica de YouTube (medición a 48 h y 7 días → `metricas.py`) · Shorts y redes (`shorts.py`, `publish.py`) · audio para iVoox/Spotify (MP3 propio, `LECCIONES_PUBLICACION.md`) · monetización y expansión (a definir por el creador).

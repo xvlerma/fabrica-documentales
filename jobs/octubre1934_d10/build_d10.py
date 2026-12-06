@@ -24,8 +24,8 @@ V = f'{O}/voces'
 U = [
     dict(k='B', track='tema', offset=0.0),
     # 1 · Arranque en frío: tres segundos de ciudad de noche antes de la primera palabra
-    dict(k='M', secs=3.4, amb=amb('noche_ciudad', -30, pre=0, post=0.4),
-         shots=[C(dict(type='capitulo', ai=f'{AI}d2_escamots.jpg', kicker='Barcelona', title='6 de octubre de 1934', sub='Ocho de la tarde', dim=0.4))]),
+    dict(k='M', secs=4.2, amb=amb('noche_ciudad', -30, pre=0, post=0.4),
+         shots=[C(dict(type='capitulo', ai=f'{AI}d2_escamots.jpg', kicker='Barcelona', title='6 de octubre de 1934', dim=0.5))]),
     dict(k='N', url=f'{V}/v01.mp3', clip=[0.0, 8.36], gap=0.8, amb=amb('multitud', -34),
          text='[serious] El seis de octubre de mil novecientos treinta y cuatro, hacia las ocho de la tarde, el presidente de la Generalitat sale al balcón de Barcelona.',
          shots=[ai('a1_balcon_noche', 'El seis de octubre', lt=['Palau de la Generalitat', 'Plaça de Sant Jaume · recreación'], lt_at=4.4)]),
@@ -44,7 +44,7 @@ U = [
     dict(k='M', secs=3.6, amb=amb('rio', -34, pre=0.3, post=0.5), shots=[ai('h2_castillete', kw='¿QUIÉN ROMPIÓ PRIMERO LA BARAJA?', kw_at=0.05, kw_dur=3.3)]),
     dict(k='N', url=f'{V}/v02.mp3', clip=[14.72, 10.6], gap=1.4,
          text='[serious] Esta es la historia de quince días de octubre. Con documentos, con cifras y con sus responsables. Y con una norma: cuando los historiadores discrepen, lo diremos.',
-         shots=[C(dict(type='timeline', header='Quince días de octubre', events=[['4 oct', 'Huelga general'], ['6 oct', 'Estado Catalán'], ['12 oct', 'Tropas en Oviedo'], ['19 oct', 'Fin en Asturias']]), 'Esta es la historia'),
+         shots=[C(dict(type='timeline', anim='rapida', header='Quince días de octubre', events=[['4 oct', 'Huelga general'], ['6 oct', 'Estado Catalán'], ['12 oct', 'Tropas en Oviedo'], ['19 oct', 'Fin en Asturias']]), 'Esta es la historia'),
                 C(dict(type='doc', commons='Ahora, diario gráfico,17 de octubre 1934.jpg', title='Ahora · 17 de octubre de 1934', lines=['La prensa de aquellos días', 'es una de las fuentes'],
                        source='Ahora, diario gráfico · dominio público', focus=[0.05, 0.02, 0.9, 0.42]), 'Con documentos', sfx=sfx('papel', -30), sfx_pre=0.1)]),
     # 4 · Apertura gráfica de capítulo con cambio de música
@@ -62,7 +62,7 @@ U = [
                        ctx='Recreación · Consejo de Ministros'), 'Se lo encarga'),
                 C(dict(type='versus', title='Una situación extraña', left=dict(name='CEDA', lines=['Primera fuerza del Congreso', 'Fuera del Gobierno'], color=AZUL),
                        right=dict(name='Radicales', lines=['Segunda fuerza', 'Gobiernan con su apoyo'], color=AMB)), 'Y deja una situación'),
-                C(dict(type='timeline', header='1933-1934', events=[['19 nov 1933', 'Elecciones generales'], ['Dic 1933', 'Gobierno radical de Lerroux'], ['1934', 'La CEDA lo sostiene desde fuera']]), 'Durante once meses'),
+                C(dict(type='timeline', anim='rapida', header='1933-1934', events=[['19 nov 1933', 'Elecciones generales'], ['Dic 1933', 'Gobierno radical de Lerroux'], ['1934', 'La CEDA lo sostiene desde fuera']]), 'Durante once meses'),
                 ai('b2_mitin_cine', 'Y cada vez que sube el tono')]),
 ]
 for u in U:  # limpia claves vacías (efectos aún no elegidos)
@@ -82,7 +82,8 @@ job = dict(id='octubre1934_d10', title='Octubre de 1934 · prólogo (muestra EJ1
            audio=dict(voice_db=-20, bed_db={}, inter_db=-22, pause_stretch=1.0, pause_cap=1.0, gap_n=1.5, gap_q=1.0,
                       duck=dict(up=-21, down=-29.5, attack=0.3, release=1.1, hold=0.5, trim={'capitulo': 1.5})),
            tempo=0.9, parts=1, codec='hevc', max_kbps=1200, audio_kbps='160k', intro=[], brand=dict(outro=False),
-           music=dict(tema=LEY, capitulo=GOY), seed=1934, seguro=True, units=U)
+           music=dict(tema=LEY, capitulo=GOY), seed=1934, seguro=True, units=U,
+           permitir_rerender='EJ18-D: segunda pasada de la MUESTRA (no del documental) tras revisar sincronía: arranque sin «ocho de la tarde» sobre imagen de día, cronologías con animación rápida por legibilidad, capitulo sin fundido interno')
 json.dump(job, open(f'{J}/job.json', 'w'), ensure_ascii=False, indent=1)
 EV = [dict(recurso=f'{AI}a1_balcon_noche.jpg', rotulo='Palau de la Generalitat', subtitulo='Plaça de Sant Jaume · recreación', contexto='el presidente de la Generalitat',
            estado='descripcion_ficha', ficha=f'{O}/ia/tanda_01.json', fecha='1934-10-06',

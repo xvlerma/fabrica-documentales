@@ -841,8 +841,7 @@ def f_capitulo(spec, t, D):
     if kr > 0:
         d = ImageDraw.Draw(fr); L = 520 * kr; d.line([(W / 2 - L, y + 92), (W / 2 + L, y + 92)], fill=GOLD + (220,), width=3)
     if spec.get('sub'): put(fr, text_layer(spec['sub'], fit('corm500i', 48, spec['sub'], W - 400), CREAM), W / 2, y + 160, ease((t - 1.4) / .9))
-    if t > D - .6: fr.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, int(255 * ease((t - (D - .6)) / .6)))))
-    return fr
+    return fr  # el fundido de salida lo hace el plano (unidad M), no la tarjeta: así la legibilidad se mide bien
 KIND.update(capitulo=f_capitulo)
 
 

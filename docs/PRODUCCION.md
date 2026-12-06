@@ -219,6 +219,15 @@ de tiempo) → tecnología creativa (qué recurso o herramienta) → prompts (im
 - **Criterios de dirección:** voz según género (grave y sobria para historia/política, más ligera para ciencia); eleven_v4 con puntuación que dirija el ritmo; pausas y silencios decididos por el guion (N/R/P), no por relleno; música elegida **antes** del montaje, una capa por emoción, baja bajo la voz; efectos solo si aportan información o tensión.
 
 ## Rendimiento y tokens
+- **Continuidad (EJ18-D, causa de las interrupciones de EJ18-B):** el trabajo solo avanza mientras dura un turno del agente; un
+  workflow de Actions sigue solo, pero nadie recoge su resultado si el turno ya terminó, y en la interfaz no se ve «Ejecutando».
+  Receta: (1) mantener el turno vivo durante las esperas con consultas en primer plano (`until`/`sleep` ≤ 10 min por llamada) en
+  lugar de cerrar el turno; (2) mientras corre Actions, avanzar trabajo independiente en local (documentación, fichas, ensayo);
+  (3) `jobs/<id>/ESTADO.md` con hecho / en curso (id de la ejecución) / pendiente / siguiente acción, actualizado en cada hito;
+  (4) solo si la espera supera la sesión, aviso programado (`send_later`) que reanuda desde `ESTADO.md`. Al usuario se le dice
+  siempre cuál de estos estados hay: trabajo en ejecución, operación externa pendiente (id), tarea programada, bloqueo real o
+  turno terminado.
+- **Ensayo local antes de Actions (EJ18-D):** `python3 fabrica/ensayo.py jobs/<id>` reproduce en segundos las comprobaciones deterministas (recursos, tarjetas, repeticiones, planos largos/cortos, rótulos, respiros y mezcla) con alineación proporcional. En EJ18-B cada defecto se descubría en un casting de Actions distinto (seis castings); el ensayo los adelanta a una sola pasada local.
 - **Carga bajo demanda:** el contexto fijo es `CLAUDE.md` (≤60 líneas, lo comprueba R22). Todo lo demás se abre solo en su paso: catálogo (`catalogo.py lista`), manual (`DOCUMENTO_MAESTRO.md` por sección), Design System, RECURSOS (por sección). No se pegan documentos enteros en el contexto.
 - **Determinista antes que modelo:** alineación, anclas, revisión, licencias, métricas y regresión son código; el modelo decide guion, casting y juicio editorial. Tareas independientes en paralelo (casting por lotes, voces).
 - **Evitar trabajo repetido:** la caché de planos por contenido se conserva entre ejecuciones (`/tmp/fabrica_work/shots` en la caché de Actions); lo ya generado (voces, imágenes aprobadas) no se regenera; el pre-vuelo falla antes de gastar render.

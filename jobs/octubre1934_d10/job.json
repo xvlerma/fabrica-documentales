@@ -83,7 +83,7 @@
   },
   {
    "k": "M",
-   "secs": 3.4,
+   "secs": 4.2,
    "amb": {
     "file": "assets/sfx/ej18d/murmullo_hombres_craigsmith.mp3",
     "db": -30,
@@ -97,8 +97,7 @@
       "ai": "jobs/octubre1934/ai_free/o34_d2_escamots.jpg",
       "kicker": "Barcelona",
       "title": "6 de octubre de 1934",
-      "sub": "Ocho de la tarde",
-      "dim": 0.4
+      "dim": 0.5
      }
     }
    ]
@@ -253,6 +252,7 @@
     {
      "card": {
       "type": "timeline",
+      "anim": "rapida",
       "header": "Quince días de octubre",
       "events": [
        [
@@ -407,6 +407,7 @@
     {
      "card": {
       "type": "timeline",
+      "anim": "rapida",
       "header": "1933-1934",
       "events": [
        [
@@ -431,5 +432,6 @@
     }
    ]
   }
- ]
+ ],
+ "permitir_rerender": "EJ18-D: segunda pasada de la MUESTRA (no del documental) tras revisar sincronía: arranque sin «ocho de la tarde» sobre imagen de día, cronologías con animación rápida por legibilidad, capitulo sin fundido interno"
 }

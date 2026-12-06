@@ -276,6 +276,22 @@ def f_map(spec, t, D):
         x, y = P(p['lon'], p['lat']); r = 9 * k
         d.ellipse([x - r, y - r, x + r, y + r], fill=GOLD, outline=(20, 15, 10))
         put(fr, text_layer(p['name'], font('corm600', 40), CREAM), x + 16, y, k, anchor='lm')
+    for i, p in enumerate(pts):  # EJ18-D: anillos de pulso = acontecimientos simultáneos
+        if not (spec.get('pulse') or p.get('pulse')): continue
+        x, y = P(p['lon'], p['lat'])
+        for q in (0, .5):
+            ph = ((t - .5 - i * .35) * .8 + q) % 1
+            if t < .9 + i * .35: break
+            R_ = 12 + 70 * ph; d.ellipse([x - R_, y - R_, x + R_, y + R_], outline=tuple(p.get('color', RED))[:3] + (int(230 * (1 - ph)),), width=4)
+    for a_, b_, lab in spec.get('links', []):  # EJ18-D: distancia o relación entre dos puntos (línea discontinua que se traza)
+        k = ease((t - .9 - len(pts) * .35) / 1.2)
+        if k <= 0: continue
+        (x0, y0), (x1, y1) = P(pts[a_]['lon'], pts[a_]['lat']), P(pts[b_]['lon'], pts[b_]['lat'])
+        n = 40
+        for j in range(n):
+            if j % 2 or j / n > k: continue
+            d.line([(x0 + (x1 - x0) * j / n, y0 + (y1 - y0) * j / n), (x0 + (x1 - x0) * (j + 1) / n, y0 + (y1 - y0) * (j + 1) / n)], fill=CREAM + (220,), width=4)
+        if lab and k > .7: put(fr, text_layer(lab, font('cinzel600', 44), CREAM, TR(0.08)), (x0 + x1) / 2, (y0 + y1) / 2 - 46, ease((k - .7) / .3))
     t0 = .6 + len(pts) * .35
     for i, a in enumerate(arrows):
         path = [P(lon, lat) for lon, lat in a['path']]
@@ -828,3 +844,32 @@ def f_capitulo(spec, t, D):
     if t > D - .6: fr.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, int(255 * ease((t - (D - .6)) / .6)))))
     return fr
 KIND.update(capitulo=f_capitulo)
+
+
+# ================= EJ18-D: presentación de personaje sobre contexto =================
+def f_ficha_ctx(spec, t, D):
+    """Ficha de personaje integrada en una imagen de contexto (lugar, acto, documento) en lugar del fondo oscuro.
+    La imagen NO se presenta como retrato: lleva su propia etiqueta de procedencia (`ctx`, p. ej. «Recreación · Cortes, 1934»).
+    Con retrato documentado (`_path` de `retrato`) se usa ese retrato en el panel."""
+    if not spec.get('_path'): return f_ficha(spec, t, D)
+    src = _img(spec); k = t / max(D, .1); z = 1.04 + 0.05 * k
+    im = src.resize((int(W * z), int(H * z)), Image.LANCZOS)
+    ox, oy = int((im.width - W) * (0.3 + 0.4 * k)), (im.height - H) // 2
+    fr = im.crop((ox, oy, ox + W, oy + H)).convert('RGBA')
+    g = Image.new('RGBA', (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
+    for x in range(0, 1300, 6): gd.rectangle([x, 0, x + 6, H], fill=(6, 6, 8, int(235 * min(1, 1.35 * (1 - x / 1300)) ** 1.1)))
+    fr.alpha_composite(g)
+    col = _col(spec.get('color')); a = ease((t - .2) / .7); d = ImageDraw.Draw(fr)
+    if a > 0: d.rectangle([140, H / 2 - 120, 148, H / 2 - 120 + 250 * a], fill=col)
+    if THEME.get('brand_dot', True) and a > .5: d.ellipse([166, H / 2 - 122, 178, H / 2 - 110], fill=BRAND_DOT)
+    nm = CASE(spec['name']); MAXW = 900
+    put(fr, text_layer(nm, fit('cinzel600', 86, nm, MAXW, TR(0.06)), GOLD, TR(0.06)), 196, H / 2 - 92, ease((t - .3) / .8), anchor='lt')
+    f_ = font('corm500i', 48); y = H / 2 + 10
+    for ln in wrap(spec.get('role', ''), f_, MAXW)[:3]:
+        put(fr, text_layer(ln, f_, CREAM), 198, y, ease((t - .7) / .8), anchor='lt'); y += 60
+    if spec.get('group'): put(fr, text_layer(CASE(spec['group']), font('cinzel400', 32), col, TR(0.14)), 198, y + 14, ease((t - 1.0) / .8), anchor='lt')
+    if spec.get('ctx'):
+        lab = text_layer(spec['ctx'], font('corm500', 30), CREAM); bx = Image.new('RGBA', (lab.width + 36, lab.height + 20), (0, 0, 0, 150))
+        put(fr, bx, W - 60 - bx.width / 2, H - 60, ease((t - .5) / .8)); put(fr, lab, W - 78 - lab.width, H - 60, ease((t - .5) / .8), anchor='lm')
+    return fr
+KIND.update(ficha_ctx=f_ficha_ctx)

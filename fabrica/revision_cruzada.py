@@ -16,7 +16,7 @@ licencias_estado.txt no se negocia nunca.
 """
 import json, os, re, subprocess, sys
 
-DUROS = {'licencia', 'veracidad', 'coherencia', 'creditos', 'declaracion', 'repeticion', 'audio'}
+DUROS = {'licencia', 'veracidad', 'coherencia', 'creditos', 'declaracion', 'repeticion', 'audio', 'editorial'}  # editorial: docs/CARTA_EDITORIAL.md §5
 BLANDOS = {'ritmo', 'relleno', 'estetica', 'humor', 'artefacto', 'otro'}
 ROLES = ('rol1', 'rol2', 'rol3')
 LUFS_OBJ, LUFS_TOL, PICO_MAX, SILENCIO_MAX = -16.0, 1.5, -1.0, 2.0
@@ -109,6 +109,11 @@ def prepara(mp4, edl_path, paso=3.0, salida='out/revision_cruzada'):
         f.write(f'Audio: {lufs} LUFS integrado · pico {pico} dBFS\n')
         f.write('\n'.join('AVISO ' + a for a in avisos_a) + ('\n' if avisos_a else 'Audio: sin avisos\n'))
         f.write('\n'.join('REPETIDO ' + r for r in rep) + ('\n' if rep else 'Repeticiones: ninguna\n'))
+        mz = os.path.join(os.path.dirname(edl_path), 'mezcla.json')  # EJ18-D: ¿se oye la música?, ¿hay respiros?
+        if os.path.exists(mz):
+            m = json.load(open(mz)); f.write(f"Mezcla: música presente {m.get('musica_presente_pct')} % · bajo la voz {m.get('musica_bajo_voz_db')} dB · "
+                                            f"en pausas {m.get('musica_en_pausas_db')} dB RMS · respiros {m.get('respiros')} ({m.get('respiros_s')} s)\n")
+        f.write('Editorial (CARTA_EDITORIAL.md §4-5): pregunta del episodio, mejor argumento contrario, valoraciones reconocibles, contrafactuales anunciados.\n')
     if not os.path.exists(os.path.join(salida, 'firmas.json')):
         json.dump({'ronda': 1, **{r: {'estado': None, 'cambios': []} for r in ROLES}},
                   open(os.path.join(salida, 'firmas.json'), 'w'), ensure_ascii=False, indent=1)

@@ -88,7 +88,34 @@ def ronda2(lista):
     json.dump(res, open(f'{OUT}/descargas_ej18d.json', 'w'), indent=1); print(res)
 
 
+def ronda3():
+    """Freesound (CC0 / CC BY) para ambientes y efectos: lista con licencia y descarga de la vista previa HQ de los 3 mejores."""
+    key = os.environ.get('FREESOUND_API_KEY'); res = {}
+    if not key: print('sin FREESOUND_API_KEY'); return
+    Q = ['night city ambience crowd distant', 'crowd murmur outdoor square', 'distant gunshots rifle', 'distant explosion rumble',
+         'mountain wind', 'old radio static tuning', 'church bell distant single', 'typewriter old', 'printing press old',
+         'footsteps cobblestone night', 'room tone old building', 'coal mine ambience', 'cinematic low drone tension', 'whoosh transition soft']
+    f = urllib.parse.quote('duration:[3 TO 120] license:("Creative Commons 0" OR "Attribution")')
+    for q in Q:
+        time.sleep(1.2)
+        u = (f'https://freesound.org/apiv2/search/text/?query={urllib.parse.quote(q)}&filter={f}&sort=rating_desc&page_size=8'
+             f'&fields=id,name,username,license,duration,avg_rating,num_ratings,previews,url,tags&token={key}')
+        try: r = json.loads(get(u))['results']
+        except Exception as e: res[q] = str(e)[:200]; continue
+        res[q] = [dict(id=x['id'], name=x['name'], user=x['username'], lic=x['license'], dur=round(x['duration'], 1), rating=x.get('avg_rating'),
+                       n=x.get('num_ratings'), page=x['url'], preview=x['previews']['preview-hq-mp3'], tags=x.get('tags', [])[:8]) for x in r]
+        for x in res[q][:3]:
+            try: open(f"{OUT}/fs_{x['id']}.mp3", 'wb').write(get(x['preview'], 120))
+            except Exception as e: x['error'] = str(e)[:100]
+    json.dump(res, open(f'{OUT}/freesound_ej18d.json', 'w'), ensure_ascii=False, indent=1)
+    print('freesound', {k: len(v) if isinstance(v, list) else v for k, v in res.items()})
+
+
 if __name__ == '__main__':
+    if os.environ.get('EJ18D_RONDA') == '3' or os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'RONDA3')):
+        ronda3(); p3 = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ej18d_bajar3.json')
+        if os.path.exists(p3): time.sleep(30); ronda2(json.load(open(p3)))
+        sys.exit(0)
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ej18d_bajar.json')
     if os.path.exists(p): ronda2(json.load(open(p)))
     ronda1(solo_faltan=os.path.exists(p))

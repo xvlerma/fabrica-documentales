@@ -23,8 +23,11 @@ BLOQ = r"te minti|no era así|lo que nadie cuenta|nunca volvieron|¿se repite|¿
 if re.search(BLOQ, (ga + ' ' + ca).lower()): F.append('copy bloqueado')
 def L(c): c = [v / 255 for v in c]; c = [v / 12.92 if v <= .03928 else ((v + .055) / 1.055) ** 2.4 for v in c]; return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]
 def contraste(box, fg):
-    x0, y0, x1, y1 = [int(v) for v in box[:4]]; r = im.crop((x0, y0, x1, y1)).resize((40, 12)).get_flattened_data()
-    r = [p for p in r if L(p) < .6] or list(r)   # fuera los píxeles del propio texto
+    # EJ20: a resolución real; se excluyen el texto y su borde antialias (máscara dilatada 9 px). Reducir a 40×12 mezclaba letra y fondo.
+    from PIL import ImageFilter
+    x0, y0, x1, y1 = [int(v) for v in box[:4]]; cr = im.crop((x0, y0, x1, y1))
+    m = cr.convert('L').point(lambda v: 255 if v > 165 else 0).filter(ImageFilter.MaxFilter(9))
+    r = [p for p, k in zip(cr.get_flattened_data(), m.get_flattened_data()) if not k] or list(cr.get_flattened_data())
     bg = sorted(r, key=L)[int(len(r) * .75)]   # fondo del área real (percentil 75: conservador)
     a, b = sorted([L(fg), L(bg)], reverse=True); return (a + .05) / (b + .05)
 if 'gancho' in P:

@@ -91,12 +91,14 @@ def make2(out, foto, gancho, caja, plantilla='B', etiqueta=None, recorte=None, c
     # gancho (170 px, o número de 260 px en C), blanco, máx. 2 líneas, interlineado 0,9
     sg = 260 if plantilla == 'C' else 170
     lineas = [gancho]
-    while d.textlength(max(lineas, key=len), font=F('Black', sg)) > maxw and sg > 107: sg -= 5
-    if d.textlength(gancho, font=F('Black', sg)) > maxw and ' ' in gancho:
-        w = gancho.split(); k = len(w) // 2; lineas = [' '.join(w[:k]), ' '.join(w[k:])]
+    if d.textlength(gancho, font=F('Black', sg)) > maxw and ' ' in gancho:   # EJ20: primero se parte (corte equilibrado), luego se reduce
+        w = gancho.split()
+        k = min(range(1, len(w)), key=lambda k: max(d.textlength(' '.join(w[:k]), font=F('Black', sg)), d.textlength(' '.join(w[k:]), font=F('Black', sg))))
+        lineas = [' '.join(w[:k]), ' '.join(w[k:])]
+    while max(d.textlength(l, font=F('Black', sg)) for l in lineas) > maxw and sg > 107: sg = max(107, sg - 5)
     fg = F('Black', sg); lh = int(sg * .9); PILA.clear()
     gy = cy - 18 - lh * len(lineas)
-    sc_ = Image.new('L', (W, H), 0); ImageDraw.Draw(sc_).rectangle([0, gy - 170, 760, H], fill=200)   # velo local tras la pila de texto (contraste ≥4,5:1)
+    sc_ = Image.new('L', (W, H), 0); ImageDraw.Draw(sc_).rectangle([0, gy - 170, 790, H], fill=228)   # velo local tras la pila de texto (contraste ≥4,5:1)
     im = Image.composite(Image.new('RGB', (W, H), NEGRO), im, sc_.filter(ImageFilter.GaussianBlur(70))); d = ImageDraw.Draw(im)
     if etiqueta:   # pestaña negra con texto amarillo, UNA palabra, >=107 px, pegada al borde superior izquierdo del gancho
         fe = F('Bold', 107) if os.path.exists(f'{KIT}/BarlowCondensed-Bold.ttf') else F('ExtraBold', 107)

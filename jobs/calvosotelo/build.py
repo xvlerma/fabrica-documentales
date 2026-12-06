@@ -101,13 +101,13 @@ U = {
      lista('¿Quién mataba?', [['Izquierda', 'milicias y pistoleros'], ['Derecha', 'pistoleros falangistas y otros'], ['Fuerzas del orden', 'en cargas y tiroteos']], 'Y reparten la violencia'),
      A('escanos_vacios', 'Aquel día no discutían'), L('cs_retrato_vidagallega', 'En su discurso')],
  7: [lectura('Considero que también sería loco el militar que al frente de su destino no estuviera dispuesto a sublevarse en favor de España y en contra de la anarquía.', 'Calvo Sotelo', 'Cortes, 16-6-1936')],
- 8: [A('v2b_cortes_1936', 'Un diputado'), L('casares_quiroga', 'Y el presidente del Gobierno', lt=['Santiago Casares Quiroga', 'Presidente del Gobierno'], lt_at=1.2)],
+ 8: [L('urumea_tribuna2', 'Un diputado'), L('casares_quiroga', 'Y el presidente del Gobierno', lt=['Santiago Casares Quiroga', 'Presidente del Gobierno'], lt_at=1.2)],
  9: [lectura('De cualquier cosa que pudiera ocurrir, que no ocurrirá, haré responsable ante el país a Su Señoría.', 'Casares Quiroga', 'Cortes, 16-6-1936')],
- 10: [L('urumea_tribuna', 'Fuertes aplausos')],
+ 10: [A('v2b_cortes_1936', 'Fuertes aplausos')],
  11: [lectura('Yo tengo, señor Casares Quiroga, anchas espaldas. […] Me doy por notificado de la amenaza de Su Señoría.', 'Calvo Sotelo', 'Cortes, 16-6-1936'),
-      L('urumea_tribuna2', 'Su Señoría es hombre'),
+      L('urumea_tribuna', 'Su Señoría es hombre'),
       lectura('«Señor, la vida podéis quitarme, pero más no podéis.» Y es preferible morir con gloria a vivir con vilipendio.', 'Calvo Sotelo', 'Cortes, 16-6-1936', 'Yo digo lo que'),
-      A('v2b_cortes_1936', 'Y es preferible')],
+      L('cs_retrato_vidagallega', 'Y es preferible')],
  12: [A('velazquez_vacia', 'Veintisiete días después', kw='27 DÍAS DESPUÉS', kw_at=0.3, kw_dur=2.4),
       L('pasionaria_1936', 'Y aquí hay que desmontar', lt=['Dolores Ibárruri, «Pasionaria»', 'Diputada del PCE'], lt_at=2.0),
       A('lista_papeles', 'No está en el Diario'),
@@ -155,7 +155,7 @@ U = {
       A('tiroteo', 'A la salida', sfx=TIRO, sfx_pre=0.1), A('diputacion', 'Miércoles, quince'),
       L('gilrobles_mitin', 'Y allí habla Gil-Robles')],
  21: [lectura('Cuando la vida de los ciudadanos está a merced del primer pistolero […] no pretendáis que las gentes crean ni en la legalidad ni en la democracia.', 'Gil-Robles', 'Diputación Permanente, 15-7-1936'),
-      A('censor', 'no pretendáis')],
+      ],
  22: [L('jose_diaz', 'Le contesta', lt=['José Díaz', 'Secretario general del PCE'], lt_at=1.0)],
  23: [lectura('Condenamos todo atentado. ¿Por qué no se levanta aquí el señor Gil-Robles a decir que condena también el atentado contra el teniente Castillo?', 'José Díaz', 'Diputación Permanente, 15-7-1936'),
       A('entierro_castillo', '¿Por qué no se levanta')],
@@ -198,7 +198,7 @@ CAPS = {12: 3.2, 22: 3.2, 38: 3.2, 61: 3.0, 77: 3.2, 93: 3.2}            # párr
 TITULOS = {12: 'El hombre al que más temían', 22: 'Veintisiete días antes', 38: 'Domingo, 12 de julio', 61: 'Dos entierros', 77: 'El avión que ya volaba', 93: 'Lo que cambió aquella noche'}
 GAP = {5: 1.4, 6: 1.8, 8: 2.4, 11: 2.0, 27: 1.6, 28: 1.6, 30: 1.6, 33: 2.2, 34: 1.8, 42: 2.0, 46: 1.6, 54: 1.8, 55: 1.4, 56: 3.0, 60: 1.6, 66: 1.8,
        72: 1.4, 74: 1.6, 76: 2.0, 82: 1.8, 92: 2.2, 103: 2.4}
-RESP = {8: dict(secs=3.0, shots=[A('v4_portal_escolta')]), 56: dict(secs=3.0, shots=[A('portal_cerrado')]), 92: dict(secs=2.6, shots=[L('montana_1936')])}
+RESP = {8: dict(secs=3.0, shots=[L('montana_1936')]), 56: dict(secs=3.0, shots=[A('portal_cerrado')]), 92: dict(secs=2.6, shots=[L('montana_1936')])}
 MUS = {1: ('tema', 0.0), 12: ('capitulo', 30.0), 22: ('clima', None), 38: ('tension', 173.0), 61: ('capitulo', 120.0), 77: ('guerra', None), 93: ('tema', 114.0)}
 AMBP = {22: AMB['murmullo'], 30: AMB['murmullo'], 67: AMB['multitud'], 70: AMB['multitud']}
 LECTURA = {o['n'] for o in VU if o['voz'] != 'narrador'}

@@ -334,7 +334,7 @@
    "secs": 3.0,
    "shots": [
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_v4_portal_escolta.jpg",
+     "image": "jobs/calvosotelo/archivo/img/montana_1936.jpg",
      "at": null
     }
    ]
@@ -936,7 +936,7 @@
    "url": "jobs/calvosotelo/voces/v08.mp3",
    "shots": [
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_v2b_cortes_1936.jpg",
+     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna2.jpg",
      "at": "Un diputado"
     },
     {
@@ -978,7 +978,7 @@
    "url": "jobs/calvosotelo/voces/v10.mp3",
    "shots": [
     {
-     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_v2b_cortes_1936.jpg",
      "at": "Fuertes aplausos"
     }
    ],
@@ -998,7 +998,7 @@
      }
     },
     {
-     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna2.jpg",
+     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna.jpg",
      "at": "Su Señoría es hombre"
     }
    ],
@@ -1023,7 +1023,7 @@
      "at": "Yo digo lo que"
     },
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_v2b_cortes_1936.jpg",
+     "image": "jobs/calvosotelo/archivo/img/cs_retrato_vidagallega.jpg",
      "at": "Y es preferible"
     }
    ],
@@ -2106,10 +2106,6 @@
       "text": "Cuando la vida de los ciudadanos está a merced del primer pistolero […] no pretendáis que las gentes crean ni en la legalidad ni en la democracia.",
       "attrib": "Gil-Robles · Diputación Permanente, 15-7-1936 · lectura actual del Diario de Sesiones"
      }
-    },
-    {
-     "ai": "jobs/calvosotelo/ai_free/cs_censor.jpg",
-     "at": "no pretendáis"
     }
    ],
    "gap": 1.4

@@ -799,3 +799,32 @@ def end_screen(out, bg_path=None, kit=None):
     for w_, c_ in (('Y ', (244, 243, 238)), ('ESCUCHA', BRAND_DOT), (' MÁS.', (244, 243, 238))):
         d.text((x, 962), w_, font=f2, fill=c_, anchor='lm'); x += d.textlength(w_, font=f2)
     fr.convert('RGB').save(out, quality=95)
+
+# ================= EJ18-D: apertura de capítulo sobre imagen =================
+def f_capitulo(spec, t, D):
+    """Transición gráfica de capítulo: imagen a sangre con acercamiento lento, viñeta, antetítulo pequeño,
+    fecha o lugar en grande con apertura de tracking y una regla que se dibuja. No es tarjeta de marca:
+    lleva el dato que sitúa al espectador (época, lugar o acontecimiento). `ai`/`image`/`commons` → `_path`."""
+    fr = Image.new('RGBA', (W, H), (0, 0, 0, 255))
+    if spec.get('_path'):
+        src = _img(spec); k = t / max(D, .1); z = 1.0 + 0.06 * k
+        im = src.resize((int(W * z), int(H * z)), Image.LANCZOS) if src.size != (W, H) or z != 1 else src
+        ox, oy = (im.width - W) // 2, int((im.height - H) * (0.5 - 0.15 * k))
+        im = im.crop((ox, max(0, oy), ox + W, max(0, oy) + H)).convert('RGBA')
+        dim = ease(t / 1.2) * spec.get('dim', 0.55)
+        fr.alpha_composite(im); fr.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, int(255 * dim))))
+        vg = Image.new('L', (W, H), 0); ImageDraw.Draw(vg).ellipse([-300, -200, W + 300, H + 200], fill=255)
+        vg = vg.filter(ImageFilter.GaussianBlur(160)); black = Image.new('RGBA', (W, H), (0, 0, 0, 255))
+        fr = Image.composite(fr, black, vg)
+    y = spec.get('y', H * 0.58)
+    if spec.get('kicker'):
+        kk = CASE(spec['kicker']); put(fr, text_layer(kk, font('cinzel400', 34), GOLD, TR(0.35)), W / 2, y - 120, ease((t - .3) / .8))
+    big = CASE(spec.get('title', '')); sp = TR(0.02 + 0.10 * ease((t - .4) / 2.2))
+    put(fr, text_layer(big, fit('cinzel600', 118, big, W - 260, sp), CREAM, sp), W / 2, y, ease((t - .5) / 1.0))
+    kr = ease((t - 1.0) / 1.2)
+    if kr > 0:
+        d = ImageDraw.Draw(fr); L = 520 * kr; d.line([(W / 2 - L, y + 92), (W / 2 + L, y + 92)], fill=GOLD + (220,), width=3)
+    if spec.get('sub'): put(fr, text_layer(spec['sub'], fit('corm500i', 48, spec['sub'], W - 400), CREAM), W / 2, y + 160, ease((t - 1.4) / .9))
+    if t > D - .6: fr.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, int(255 * ease((t - (D - .6)) / .6)))))
+    return fr
+KIND.update(capitulo=f_capitulo)

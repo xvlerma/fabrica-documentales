@@ -17,11 +17,16 @@ def get(url, timeout=60):
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
 
 
+import time
 def commons(q, n=30):
+    time.sleep(2.5)
     p = dict(action='query', generator='search', gsrsearch=q, gsrnamespace=6, gsrlimit=n, prop='imageinfo',
              iiprop='url|size|mime|extmetadata', iiextmetadatafilter='LicenseShortName|Artist|Credit|DateTimeOriginal|ImageDescription', format='json')
-    try: d = json.loads(get(API + '?' + urllib.parse.urlencode(p)))
-    except Exception as e: return [dict(error=str(e))]
+    for k in range(4):
+        try: d = json.loads(get(API + '?' + urllib.parse.urlencode(p))); break
+        except Exception as e:
+            if '429' in str(e) and k < 3: time.sleep(20 * (k + 1)); continue
+            return [dict(error=str(e))]
     out = []
     for pg in (d.get('query', {}).get('pages', {}) or {}).values():
         ii = (pg.get('imageinfo') or [{}])[0]; m = ii.get('extmetadata', {})
@@ -31,11 +36,11 @@ def commons(q, n=30):
     return out
 
 
-def ronda1():
+def ronda1(solo_faltan=False):
     Q = {
-        'musica': ['Albeniz filetype:audio', 'Granados filetype:audio', 'Tarrega filetype:audio', 'Falla filetype:audio',
+        'musica': [] if solo_faltan else ['Albeniz filetype:audio', 'Granados filetype:audio', 'Tarrega filetype:audio', 'Falla filetype:audio',
                    'Musopen Spanish filetype:audio', 'Sarasate filetype:audio', 'Chapi filetype:audio', 'Albeniz Iberia filetype:audio'],
-        'efectos': ['church bells filetype:audio', 'campanas filetype:audio', 'crowd murmur filetype:audio', 'wind filetype:audio',
+        'efectos': ([] if solo_faltan else ['church bells filetype:audio', 'campanas filetype:audio']) + ['crowd murmur filetype:audio', 'wind filetype:audio',
                     'distant gunfire filetype:audio', 'machine gun filetype:audio', 'rain filetype:audio', 'footsteps filetype:audio',
                     'typewriter filetype:audio', 'radio static filetype:audio', 'steam locomotive filetype:audio', 'mine explosion filetype:audio',
                     'artillery filetype:audio', 'marching soldiers filetype:audio', 'telegraph filetype:audio', 'city street 1930s filetype:audio'],
@@ -44,7 +49,7 @@ def ronda1():
                     'Oviedo 1934', 'Revolución de Asturias de 1934', 'Fets del sis d\'octubre', 'Companys 1934'],
     }
     R = {k: {q: commons(q) for q in qs} for k, qs in Q.items()}
-    json.dump(R, open(f'{OUT}/commons_ej18d.json', 'w'), ensure_ascii=False, indent=1)
+    json.dump(R, open(f'{OUT}/commons_ej18d' + ('_2' if solo_faltan else '') + '.json', 'w'), ensure_ascii=False, indent=1)
     print({k: sum(len(v) for v in d.values()) for k, d in R.items()})
     # Voces locales Piper (rhasspy/piper-voices): se descarga la tarjeta del modelo con su licencia y se sintetiza una lectura
     frases = {
@@ -66,7 +71,6 @@ def ronda1():
                 for k, txt in frases.items():
                     w = f'{OUT}/piper_{nm}_{k}.wav'
                     subprocess.run([sys.executable, '-m', 'piper', '-m', onnx, '-f', w], input=txt.encode(), check=True, capture_output=True)
-                    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', w, '-b:a', '96k', w[:-4] + '.mp3'], check=True); os.remove(w)
                 pv[nm]['ok'] = True
             except Exception as e: pv[nm] = dict(pv.get(nm, {}), error=str(e)[:300])
     except Exception as e: pv['_instalacion'] = str(e)[:300]
@@ -78,6 +82,7 @@ def ronda2(lista):
     """lista: {nombre_salida: url_directa_de_upload.wikimedia.org}"""
     res = {}
     for nm, u in lista.items():
+        time.sleep(2)
         try: open(f'{OUT}/{nm}', 'wb').write(get(u, 300)); res[nm] = 'ok'
         except Exception as e: res[nm] = str(e)[:200]
     json.dump(res, open(f'{OUT}/descargas_ej18d.json', 'w'), indent=1); print(res)
@@ -86,4 +91,4 @@ def ronda2(lista):
 if __name__ == '__main__':
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ej18d_bajar.json')
     if os.path.exists(p): ronda2(json.load(open(p)))
-    else: ronda1()
+    ronda1(solo_faltan=os.path.exists(p))

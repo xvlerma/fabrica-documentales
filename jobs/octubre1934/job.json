@@ -92,6 +92,14 @@
     },
     {
      "card": {
+      "type": "ficha",
+      "name": "Lluís Companys",
+      "role": "Presidente de la Generalitat"
+     },
+     "at": "el presidente de la Generalitat"
+    },
+    {
+     "card": {
       "type": "quote",
       "text": "El Gobierno que presido asume todas las facultades del poder en Cataluña.",
       "attrib": "Lluís Companys · 6 de octubre de 1934"
@@ -226,6 +234,10 @@
      "at": "Es una decisión legal"
     },
     {
+     "ai": "jobs/octubre1934/ai_free/o34_b3_cortes_1934.jpg",
+     "at": "la mayor fuerza de la Cámara"
+    },
+    {
      "card": {
       "type": "timeline",
       "header": "1933",
@@ -257,6 +269,14 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_b2_mitin_cine.jpg",
      "at": "El quince de octubre"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "José María Gil-Robles",
+      "role": "Líder de la CEDA"
+     },
+     "at": "Gil-Robles abre su campaña"
     },
     {
      "card": {
@@ -464,6 +484,27 @@
      "at": "Y se abre otro frente"
     },
     {
+     "card": {
+      "type": "list",
+      "header": "Ley de contratos de cultivo",
+      "items": [
+       [
+        "La aprueba",
+        "el Parlamento de Cataluña"
+       ],
+       [
+        "La recurren",
+        "los propietarios agrarios"
+       ],
+       [
+        "La anula",
+        "el Tribunal de Garantías"
+       ]
+      ]
+     },
+     "at": "Los propietarios agrarios"
+    },
+    {
      "ai": "jobs/octubre1934/ai_free/o34_g5_tribunal_garantias.jpg",
      "at": "el Tribunal de Garantías"
     },
@@ -574,6 +615,10 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_d1_madrid_huelga.jpg",
      "at": "En Madrid"
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_c4_periodicos.jpg",
+     "at": "la policía detiene"
     },
     {
      "commons": "Barricades in Barcelona, Daily Worker, November 23, 1934.png",
@@ -716,6 +761,23 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_g5_tribunal_garantias.jpg",
      "at": "Companys es detenido"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Tras el seis de octubre",
+      "items": [
+       [
+        "Companys",
+        "treinta años de cárcel"
+       ],
+       [
+        "Estatuto",
+        "suspendido"
+       ]
+      ]
+     },
+     "at": "Y el Estatuto"
     },
     {
      "card": {
@@ -949,6 +1011,10 @@
      "at": "En los pueblos mineros"
     },
     {
+     "ai": "jobs/octubre1934/ai_free/o34_e7_comite_mesa.jpg",
+     "at": "Comités que reparten"
+    },
+    {
      "ai": "jobs/octubre1934/ai_free/o34_h2_castillete.jpg",
      "at": "Durante unos días"
     },
@@ -1010,6 +1076,23 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_e5_escuela_turon.jpg",
      "at": "En Turón"
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Mártires de Turón",
+      "events": [
+       [
+        "9 oct 1934",
+        "Fusilados por el comité"
+       ],
+       [
+        "1999",
+        "Canonizados"
+       ]
+      ]
+     },
+     "at": "Serán canonizados"
     },
     {
      "card": {
@@ -1192,6 +1275,10 @@
      "at": "La Universidad arde"
     },
     {
+     "ai": "jobs/octubre1934/ai_free/o34_h1_oviedo_ocaso.jpg",
+     "at": "La responsabilidad de cada"
+    },
+    {
      "ai": "jobs/octubre1934/ai_free/o34_f10_periodista.jpg",
      "at": "Lo que nadie discute"
     },
@@ -1218,6 +1305,23 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_f6_balcon_sama.jpg",
      "at": "En Sama"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Dos caminos",
+      "items": [
+       [
+        "Seguir luchando",
+        "hasta la muerte"
+       ],
+       [
+        "Negociar",
+        "una rendición honrosa"
+       ]
+      ]
+     },
+     "at": "Les plantea dos caminos"
     },
     {
      "card": {
@@ -1307,6 +1411,14 @@
     },
     {
      "card": {
+      "type": "ficha",
+      "name": "Eduardo López Ochoa",
+      "role": "General · jefe de las operaciones en Asturias"
+     },
+     "at": "Aun así"
+    },
+    {
+     "card": {
       "type": "timeline",
       "header": "Eduardo López Ochoa",
       "events": [
@@ -1380,6 +1492,10 @@
      "at": "La CEDA presiona"
     },
     {
+     "ai": "jobs/octubre1934/ai_free/o34_g5_tribunal_garantias.jpg",
+     "at": "Alcalá-Zamora y Lerroux"
+    },
+    {
      "card": {
       "type": "ficha",
       "name": "Diego Vázquez",
@@ -1414,6 +1530,10 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_f11_legion_monte.jpg",
      "at": "Para la derecha"
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_e3_combate_calle.jpg",
+     "at": "Que los socialistas son capaces"
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_g2_patio_carcel.jpg",
@@ -1488,6 +1608,10 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_b1_votacion_1933.jpg",
      "at": "Lo que ocurrió"
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_g3_carteles_1936.jpg",
+     "at": "es otra historia"
     }
    ]
   },
@@ -1516,6 +1640,10 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_e3_combate_calle.jpg",
      "at": "Y conviene decirlo"
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_f8_monte.jpg",
+     "at": "Pero sí demostró"
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_e2_fabrica_armas.jpg",

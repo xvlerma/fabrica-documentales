@@ -31,8 +31,11 @@ def api(p):
 
 
 def fila(pg):
-    ii = (pg.get('imageinfo') or [{}])[0]; m = ii.get('extmetadata', {})
-    def v(k): return (m.get(k, {}).get('value') or '')[:200]
+    ii = (pg.get('imageinfo') or [{}])[0]; m = ii.get('extmetadata') or {}
+    if not isinstance(m, dict): m = {}
+    def v(k):
+        x = m.get(k) or {}
+        return str(x.get('value') if isinstance(x, dict) else x or '')[:200]
     return dict(title=pg['title'], lic=v('LicenseShortName'), artist=v('Artist'), credit=v('Credit'),
                 fecha=v('DateTimeOriginal'), desc=v('ImageDescription'), w=ii.get('width'), h=ii.get('height'),
                 url=ii.get('url'))
@@ -77,9 +80,11 @@ PRENSA = {
 
 inf = {'categorias': {}, 'busquedas': {}, 'prensa': {}}
 for c in CATS:
-    inf['categorias'][c] = categoria(c)
+    try: inf['categorias'][c] = categoria(c)
+    except Exception as e: inf['categorias'][c] = [{'error': str(e)}]
 for q in QS:
-    inf['busquedas'][q] = buscar(q)
+    try: inf['busquedas'][q] = buscar(q)
+    except Exception as e: inf['busquedas'][q] = [{'error': str(e)}]
 for k, u in PRENSA.items():
     try:
         r = get(u, timeout=60)

@@ -2,7 +2,7 @@
  "id": "octubre1934_d10",
  "title": "Octubre de 1934 · prólogo (muestra EJ18-D)",
  "channel": "DocuVox",
- "stage": "cast",
+ "stage": "render",
  "perfil": "editorial",
  "align": true,
  "align_model": "small",
@@ -84,6 +84,12 @@
   {
    "k": "M",
    "secs": 3.4,
+   "amb": {
+    "file": "assets/sfx/ej18d/murmullo_hombres_craigsmith.mp3",
+    "db": -30,
+    "pre": 0,
+    "post": 0.4
+   },
    "shots": [
     {
      "card": {
@@ -105,6 +111,10 @@
     8.36
    ],
    "gap": 0.8,
+   "amb": {
+    "file": "assets/sfx/ej18d/multitud_exterior_vilaplana.mp3",
+    "db": -34
+   },
    "text": "[serious] El seis de octubre de mil novecientos treinta y cuatro, hacia las ocho de la tarde, el presidente de la Generalitat sale al balcón de Barcelona.",
    "shots": [
     {
@@ -126,6 +136,10 @@
     5.1
    ],
    "gap": 2.2,
+   "amb": {
+    "file": "assets/sfx/ej18d/multitud_exterior_vilaplana.mp3",
+    "db": -32
+   },
    "text": "[serious] «El Gobierno que presido asume todas las facultades del poder en Cataluña.»",
    "shots": [
     {
@@ -184,27 +198,45 @@
     {
      "ai": "jobs/octubre1934/ai_free/o34_a2_mineros_carretera.jpg",
      "at": "llevan ya un día",
+     "sfx": [
+      "assets/sfx/ej18d/disparo_lejano_resaural.mp3",
+      -31
+     ],
      "sfx_pre": 0.2
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_v1_asalto_cuartel.jpg",
-     "at": "Dos insurrecciones"
+     "at": "Dos insurrecciones",
+     "sfx": [
+      "assets/sfx/ej18d/explosion_lejana_qvantor.mp3",
+      -33
+     ],
+     "sfx_pre": 0.0
     },
     {
      "ai": "jobs/octubre1934/ai_free/o34_h1_oviedo_ocaso.jpg",
      "at": "Y una pregunta",
      "kw": "¿QUIÉN ROMPIÓ PRIMERO LA BARAJA?",
-     "kw_at": 4.2,
-     "kw_dur": 5.5
+     "kw_at": 4.3,
+     "kw_dur": 2.2
     }
    ]
   },
   {
    "k": "M",
    "secs": 3.6,
+   "amb": {
+    "file": "assets/sfx/ej18d/rio_montana_gremaud.mp3",
+    "db": -34,
+    "pre": 0.3,
+    "post": 0.5
+   },
    "shots": [
     {
-     "ai": "jobs/octubre1934/ai_free/o34_h2_castillete.jpg"
+     "ai": "jobs/octubre1934/ai_free/o34_h2_castillete.jpg",
+     "kw": "¿QUIÉN ROMPIÓ PRIMERO LA BARAJA?",
+     "kw_at": 0.05,
+     "kw_dur": 3.3
     }
    ]
   },
@@ -261,6 +293,10 @@
       ]
      },
      "at": "Con documentos",
+     "sfx": [
+      "assets/sfx/ej18d/imprenta_antigua_craigsmith.mp3",
+      -30
+     ],
      "sfx_pre": 0.1
     }
    ]

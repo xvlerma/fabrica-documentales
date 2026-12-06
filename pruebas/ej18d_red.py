@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+"""EJ18-D · investigación de red (se ejecuta en GitHub Actions, que sí tiene salida a Internet).
+
+Ronda 1 (sin argumentos): busca en Wikimedia Commons música clásica española grabada,
+efectos y ambientes, y archivo audiovisual de 1934, con licencia, autor y duración;
+prueba voces locales Piper (código abierto, coste cero) con una lectura de prueba.
+Ronda 2 (pruebas/ej18d_bajar.json existe): descarga los títulos elegidos.
+Todo lo producido va a /tmp/pc (lo entrega el workflow en la rama out-pruebas)."""
+import json, os, subprocess, sys, urllib.parse, urllib.request
+
+OUT = '/tmp/pc'; os.makedirs(OUT, exist_ok=True)
+UA = {'User-Agent': 'DocuVox-fabrica/1.0 (investigacion de licencias)'}
+API = 'https://commons.wikimedia.org/w/api.php'
+
+
+def get(url, timeout=60):
+    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
+
+
+def commons(q, n=30):
+    p = dict(action='query', generator='search', gsrsearch=q, gsrnamespace=6, gsrlimit=n, prop='imageinfo',
+             iiprop='url|size|mime|extmetadata', iiextmetadatafilter='LicenseShortName|Artist|Credit|DateTimeOriginal|ImageDescription', format='json')
+    try: d = json.loads(get(API + '?' + urllib.parse.urlencode(p)))
+    except Exception as e: return [dict(error=str(e))]
+    out = []
+    for pg in (d.get('query', {}).get('pages', {}) or {}).values():
+        ii = (pg.get('imageinfo') or [{}])[0]; m = ii.get('extmetadata', {})
+        def v(k): return (m.get(k, {}).get('value') or '')[:160]
+        out.append(dict(title=pg['title'], lic=v('LicenseShortName'), artist=v('Artist'), credit=v('Credit'), fecha=v('DateTimeOriginal'),
+                        desc=v('ImageDescription'), mime=ii.get('mime'), dur=ii.get('duration'), size=ii.get('size'), url=ii.get('url')))
+    return out
+
+
+def ronda1():
+    Q = {
+        'musica': ['Albeniz filetype:audio', 'Granados filetype:audio', 'Tarrega filetype:audio', 'Falla filetype:audio',
+                   'Musopen Spanish filetype:audio', 'Sarasate filetype:audio', 'Chapi filetype:audio', 'Albeniz Iberia filetype:audio'],
+        'efectos': ['church bells filetype:audio', 'campanas filetype:audio', 'crowd murmur filetype:audio', 'wind filetype:audio',
+                    'distant gunfire filetype:audio', 'machine gun filetype:audio', 'rain filetype:audio', 'footsteps filetype:audio',
+                    'typewriter filetype:audio', 'radio static filetype:audio', 'steam locomotive filetype:audio', 'mine explosion filetype:audio',
+                    'artillery filetype:audio', 'marching soldiers filetype:audio', 'telegraph filetype:audio', 'city street 1930s filetype:audio'],
+        'archivo': ['Asturias 1934 filetype:video', 'revolución de Asturias filetype:video', 'Spain 1934 newsreel filetype:video',
+                    'Barcelona 1934 filetype:video', 'Segunda República filetype:video', 'Spanish Civil War newsreel filetype:video',
+                    'Oviedo 1934', 'Revolución de Asturias de 1934', 'Fets del sis d\'octubre', 'Companys 1934'],
+    }
+    R = {k: {q: commons(q) for q in qs} for k, qs in Q.items()}
+    json.dump(R, open(f'{OUT}/commons_ej18d.json', 'w'), ensure_ascii=False, indent=1)
+    print({k: sum(len(v) for v in d.values()) for k, d in R.items()})
+    # Voces locales Piper (rhasspy/piper-voices): se descarga la tarjeta del modelo con su licencia y se sintetiza una lectura
+    frases = {
+        'documento': 'Catalanes: el Gobierno que presido asume todas las facultades del poder en Cataluña.',
+        'testimonio': 'Llegamos a Oviedo de madrugada. Las calles estaban vacías y se oían disparos hacia la catedral.',
+    }
+    voces = ['es/es_ES/davefx/medium', 'es/es_ES/sharvard/medium', 'es/es_ES/carlfm/x_low', 'es/es_ES/mls_10246/low', 'es/es_ES/mls_9972/low', 'es/es_MX/ald/medium']
+    pv = {}
+    try:
+        subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'piper-tts'], check=True)
+        base = 'https://huggingface.co/rhasspy/piper-voices/resolve/main/'
+        for v in voces:
+            nm = v.split('/')[1] + '-' + v.split('/')[2] + '-' + v.split('/')[3]
+            try:
+                onnx = f'/tmp/{nm}.onnx'
+                open(onnx, 'wb').write(get(base + v + '/' + nm + '.onnx', 300)); open(onnx + '.json', 'wb').write(get(base + v + '/' + nm + '.onnx.json'))
+                card = get(base + v + '/MODEL_CARD').decode('utf8', 'ignore')
+                pv[nm] = dict(card=card[:1500])
+                for k, txt in frases.items():
+                    w = f'{OUT}/piper_{nm}_{k}.wav'
+                    subprocess.run([sys.executable, '-m', 'piper', '-m', onnx, '-f', w], input=txt.encode(), check=True, capture_output=True)
+                    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', w, '-b:a', '96k', w[:-4] + '.mp3'], check=True); os.remove(w)
+                pv[nm]['ok'] = True
+            except Exception as e: pv[nm] = dict(pv.get(nm, {}), error=str(e)[:300])
+    except Exception as e: pv['_instalacion'] = str(e)[:300]
+    json.dump(pv, open(f'{OUT}/piper_ej18d.json', 'w'), ensure_ascii=False, indent=1)
+    print('piper', {k: v.get('ok', v.get('error', '')[:60]) if isinstance(v, dict) else v for k, v in pv.items()})
+
+
+def ronda2(lista):
+    """lista: {nombre_salida: url_directa_de_upload.wikimedia.org}"""
+    res = {}
+    for nm, u in lista.items():
+        try: open(f'{OUT}/{nm}', 'wb').write(get(u, 300)); res[nm] = 'ok'
+        except Exception as e: res[nm] = str(e)[:200]
+    json.dump(res, open(f'{OUT}/descargas_ej18d.json', 'w'), indent=1); print(res)
+
+
+if __name__ == '__main__':
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ej18d_bajar.json')
+    if os.path.exists(p): ronda2(json.load(open(p)))
+    else: ronda1()

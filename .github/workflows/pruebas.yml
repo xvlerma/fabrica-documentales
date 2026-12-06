@@ -15,12 +15,12 @@ jobs:
         env:
           SMITHSONIAN_API_KEY: ${{ secrets.SMITHSONIAN_API_KEY }}
           FABRICA_CACHE: /tmp/pc
-        run: python3 pruebas/fuentes.py 2>&1 | tee /tmp/informe_fuentes.txt
+        run: python3 pruebas/$(cat pruebas/ACTIVA 2>/dev/null || echo fuentes.py) 2>&1 | tee /tmp/informe_fuentes.txt
       - name: entregar
         if: always()
         run: |
           git config --global user.name fabrica; git config --global user.email fabrica@users.noreply.github.com
           mkdir /tmp/r && cd /tmp/r && git init -q && git checkout -q -b out-pruebas
-          cp /tmp/informe_fuentes.txt . ; cp /tmp/pc/*.json . 2>/dev/null || true
+          cp /tmp/informe_fuentes.txt . ; cp -r /tmp/pc/. . 2>/dev/null || true
           git add -A; git commit -qm "pruebas de fuentes"
           git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} out-pruebas

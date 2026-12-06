@@ -48,7 +48,7 @@ U = [
                 C(dict(type='doc', commons='Ahora, diario gráfico,17 de octubre 1934.jpg', title='Ahora · 17 de octubre de 1934', lines=['La prensa de aquellos días', 'es una de las fuentes'],
                        source='Ahora, diario gráfico · dominio público', focus=[0.05, 0.02, 0.9, 0.42]), 'Con documentos', sfx=sfx('papel', -30), sfx_pre=0.1)]),
     # 4 · Apertura gráfica de capítulo con cambio de música
-    dict(k='B', track='capitulo', offset=0.0),
+    dict(k='B', track='capitulo', offset=30.0),
     dict(k='M', secs=5.4, shots=[C(dict(type='capitulo', ai=f'{AI}b1_votacion_1933.jpg', kicker='Un año antes', title='Noviembre de 1933',
                                         sub='Las primeras elecciones generales con voto femenino'))]),
     dict(k='N', url=f'{V}/v03.mp3', gap=1.6,
@@ -80,7 +80,7 @@ job = dict(id='octubre1934_d10', title='Octubre de 1934 · prólogo (muestra EJ1
            align=True, align_model='small', no_pad=True, reuse={'max': 1}, auto_sfx={}, sfx_max=4, max_shot=9.5, partir_largos=False, min_shot=1.6,
            anchor_lead=0.1, theme={'base': 'guerra_moderna', 'grade': 'neutro', 'dim': [158, 158, 150]},
            audio=dict(voice_db=-20, bed_db={}, inter_db=-22, pause_stretch=1.0, pause_cap=1.0, gap_n=1.5, gap_q=1.0,
-                      duck=dict(up=-21, down=-29.5, attack=0.3, release=1.1, hold=0.5, trim={'capitulo': 1.5})),
+                      duck=dict(up=-21, down=-29.5, attack=0.3, release=1.1, hold=0.5, nivelar_k=1.0, max_boost=15, trim={'capitulo': 1.5})),
            tempo=0.9, parts=1, codec='hevc', max_kbps=1200, audio_kbps='160k', intro=[], brand=dict(outro=False),
            music=dict(tema=LEY, capitulo=GOY), seed=1934, seguro=True, units=U,
            permitir_rerender='EJ18-D: segunda pasada de la MUESTRA (no del documental) tras revisar sincronía: arranque sin «ocho de la tarde» sobre imagen de día, cronologías con animación rápida por legibilidad, capitulo sin fundido interno')

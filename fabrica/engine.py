@@ -223,6 +223,10 @@ def mix_audio(A, extra, out):
         src = np.concatenate([src[:, off:], src[:, :off]], 1); a = int(s * SR); m = min(n, N - a)
         if gcurve is not None:  # nivel por pista relativo a 0 dB de referencia + curva de ducking
             y = fade(gain_to(loop_to(src, n), dk.get('trim', {}).get(b, 0)), 2.0, 2.5)  # 0 dB RMS de referencia; la curva fija el nivel real
+            if dk.get('nivelar', True):  # EJ18-D: pistas con mucho rango (clásica) se nivelan para que no desaparezcan en los pasajes suaves
+                R2 = 10; env_ = np.sqrt(np.convolve((y.mean(0)[:n - n % (SR // R2)].reshape(-1, SR // R2) ** 2).mean(1), np.ones(30) / 30, mode='same')) + 1e-6
+                ref = np.median(env_); gn = np.clip(ref / env_, 10 ** (-6 / 20), 10 ** (dk.get('max_boost', 12) / 20)) ** dk.get('nivelar_k', 0.7)
+                y = y * np.interp(np.arange(y.shape[1]) / SR, (np.arange(len(gn)) + .5) / R2, gn).astype(np.float32)
             y = y[:, :m] * (10 ** (gcurve[a:a + m] / 20))
         else: y = fade(gain_to(loop_to(src, n), A['BED'].get(b, -35)), 1.5, 2.0)[:, :m]
         bedmix[:, a:a + m] += y

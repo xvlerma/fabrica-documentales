@@ -39,6 +39,8 @@
    "attack": 0.3,
    "release": 1.1,
    "hold": 0.5,
+   "nivelar_k": 1.0,
+   "max_boost": 15,
    "trim": {
     "capitulo": 1.5
    }
@@ -304,7 +306,7 @@
   {
    "k": "B",
    "track": "capitulo",
-   "offset": 0.0
+   "offset": 30.0
   },
   {
    "k": "M",

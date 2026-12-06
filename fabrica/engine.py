@@ -503,7 +503,7 @@ def sync_report(job, shots, allw):
         sp = s['spec']; near = {nn for (tw, _, nn) in allw if s['t'] - 2 <= tw <= s['t'] + s['d'] + 2}
         if s.get('lt'):
             toks = [AL.norm(x) for x in re.split(r'[\s\-]+', s['lt'][0]) if len(AL.norm(x)) > 3]
-            if toks and not any(tk in near for tk in toks):
+            if toks and not any(tk in near or any(tk in w for w in near if len(w) > len(tk)) for tk in toks):  # EJ20: «Gil-Robles» se oye como una palabra
                 SYNC.append(f'plano {n} t={s["t"]:.1f}s: rótulo "{s["lt"][0]}" sin mención: retirado' + (f' [sub="{s["lt"][1]}"]' if len(s["lt"]) > 1 else ''))
                 s['lt'] = None; s['spec'] = dict(s['spec'], lt=None)
         if 'card' in sp and sp['card'].get('type') == 'title' and s['k'] not in ('T', 'M') and not sp.get('at'):

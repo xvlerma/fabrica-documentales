@@ -176,6 +176,14 @@
     {
      "ai": "jobs/calvosotelo/ai_free/cs_v1_camioneta_velazquez.jpg",
      "at": "Delante del portal"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Camioneta n.º 17",
+      "role": "Guardia de Asalto · cuartel de Pontejos"
+     },
+     "at": "La número diecisiete"
     }
    ],
    "gap": 0.9,
@@ -274,6 +282,10 @@
     {
      "ai": "jobs/calvosotelo/ai_free/cs_v5b_cementerio_alba.jpg",
      "at": "Nunca llegó"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_deposito.jpg",
+     "at": "un cadáver sin identificar"
     }
    ],
    "gap": 0.9,
@@ -322,7 +334,7 @@
    "secs": 3.0,
    "shots": [
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_rapide_croydon.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_v4_portal_escolta.jpg",
      "at": null
     }
    ]
@@ -421,9 +433,13 @@
    "shots": [
     {
      "ai": "jobs/calvosotelo/ai_free/cs_camioneta_alba.jpg",
-     "at": "Y al final podrás",
+     "at": "Y al final podrás"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_madrid_alba.jpg",
+     "at": "¿provocó este crimen",
      "kw": "¿CAUSA O PISTOLETAZO DE SALIDA?",
-     "kw_at": 4.0,
+     "kw_at": 0.6,
      "kw_dur": 3.4
     }
    ],
@@ -468,13 +484,16 @@
    "url": "jobs/calvosotelo/voces/v04.mp3",
    "shots": [
     {
+     "ai": "jobs/calvosotelo/ai_free/cs_tui_catedral.jpg",
+     "at": "José Calvo Sotelo nació"
+    },
+    {
      "image": "jobs/calvosotelo/archivo/img/cs_ministro.jpg",
-     "at": "José Calvo Sotelo nació",
-     "lt": [
-      "José Calvo Sotelo",
-      "Ministro de Hacienda (1925-1930)"
-     ],
-     "lt_at": 0.5
+     "at": "Abogado del Estado"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_hacienda_despacho.jpg",
+     "at": "Con treinta y dos años"
     }
    ],
    "gap": 0.9,
@@ -522,6 +541,14 @@
       "anim": "rapida"
      },
      "at": "Antes, como director"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_surtidor_1928.jpg",
+     "at": "Como ministro creó"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna.jpg",
+     "at": "Era un gestor"
     }
    ],
    "gap": 0.9,
@@ -537,8 +564,12 @@
    "url": "jobs/calvosotelo/voces/v04.mp3",
    "shots": [
     {
-     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_exilio_tren.jpg",
      "at": "Cuando llegó la República"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/urumea_mitin.jpg",
+     "at": "Volvió en mil"
     }
    ],
    "gap": 0.9,
@@ -554,7 +585,7 @@
    "url": "jobs/calvosotelo/voces/v04.mp3",
    "shots": [
     {
-     "image": "jobs/calvosotelo/archivo/img/urumea_mitin.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_mitin_multitud.jpg",
      "at": "Desde su escaño"
     },
     {
@@ -581,6 +612,10 @@
       "attrib": "Mariano Ansó, diputado republicano"
      },
      "at": "Un diputado republicano"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/cs_retrato_vidagallega.jpg",
+     "at": "Y él no lo negaba"
     }
    ],
    "gap": 0.9,
@@ -596,12 +631,20 @@
    "url": "jobs/calvosotelo/voces/v05.mp3",
    "shots": [
     {
+     "ai": "jobs/calvosotelo/ai_free/cs_mitin_multitud.jpg",
+     "at": "No era un demócrata"
+    },
+    {
      "card": {
       "type": "quote",
       "text": "Un Estado corporativo y autoritario.",
       "attrib": "José Calvo Sotelo · su modelo de Estado"
      },
-     "at": "No era un demócrata"
+     "at": "proponía, con sus propias"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna.jpg",
+     "at": "Lo decía en sus mítines"
     }
    ],
    "gap": 0.9,
@@ -618,15 +661,15 @@
    "shots": [
     {
      "image": "jobs/calvosotelo/archivo/img/gilrobles_mitin.jpg",
-     "at": "Gil-Robles, el líder",
+     "at": "había algo más",
      "lt": [
       "José María Gil-Robles",
       "Líder de la CEDA"
      ],
-     "lt_at": 0.2
+     "lt_at": 2.6
     },
     {
-     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna.jpg",
+     "image": "jobs/calvosotelo/archivo/img/cs_ministro.jpg",
      "at": "Y el que ocupó su lugar"
     }
    ],
@@ -665,6 +708,14 @@
    "url": "jobs/calvosotelo/voces/v05.mp3",
    "shots": [
     {
+     "ai": "jobs/calvosotelo/ai_free/cs_huelga_1936.jpg",
+     "at": "Después vinieron"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_iglesia_quemada.jpg",
+     "at": "quemas de iglesias"
+    },
+    {
      "card": {
       "type": "list",
       "header": "Febrero-julio de 1936",
@@ -683,7 +734,11 @@
        ]
       ]
      },
-     "at": "Después vinieron"
+     "at": "tiroteos entre pistoleros"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_escanos_vacios.jpg",
+     "at": "¿quién mantiene el orden?"
     }
    ],
    "gap": 1.4,
@@ -710,6 +765,10 @@
       "sub": "Congreso de los Diputados · 16 de junio de 1936",
       "ai": "jobs/calvosotelo/ai_free/cs_v2b_cortes_1936.jpg"
      }
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_congreso_fachada.jpg",
+     "at": "Congreso de los Diputados"
     }
    ],
    "gap": 0.9,
@@ -732,6 +791,10 @@
     {
      "image": "jobs/calvosotelo/archivo/img/urumea_tribuna2.jpg",
      "at": "Calvo Sotelo se levanta"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_lista_papeles.jpg",
+     "at": "Y trae una lista"
     }
    ],
    "gap": 0.9,
@@ -753,6 +816,10 @@
       "label": "muertos del 16 de febrero al 15 de junio · datos de Calvo Sotelo"
      },
      "at": "Según sus propios datos"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_iglesia_quemada.jpg",
+     "at": "ciento sesenta iglesias"
     }
    ],
    "gap": 0.9,
@@ -783,6 +850,27 @@
       ]
      },
      "at": "Son sus cifras"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "¿Quién mataba?",
+      "items": [
+       [
+        "Izquierda",
+        "milicias y pistoleros"
+       ],
+       [
+        "Derecha",
+        "pistoleros falangistas y otros"
+       ],
+       [
+        "Fuerzas del orden",
+        "en cargas y tiroteos"
+       ]
+      ]
+     },
+     "at": "Y reparten la violencia"
     }
    ],
    "gap": 0.9,
@@ -798,7 +886,7 @@
    "url": "jobs/calvosotelo/voces/v06.mp3",
    "shots": [
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_diputacion.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_escanos_vacios.jpg",
      "at": "Aquel día no discutían"
     }
    ],
@@ -908,6 +996,10 @@
       "text": "Yo tengo, señor Casares Quiroga, anchas espaldas. […] Me doy por notificado de la amenaza de Su Señoría.",
       "attrib": "Calvo Sotelo · Cortes, 16-6-1936 · lectura actual del Diario de Sesiones"
      }
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna2.jpg",
+     "at": "Su Señoría es hombre"
     }
    ],
    "gap": 0.9,
@@ -929,6 +1021,10 @@
       "attrib": "Calvo Sotelo · Cortes, 16-6-1936 · lectura actual del Diario de Sesiones"
      },
      "at": "Yo digo lo que"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v2b_cortes_1936.jpg",
+     "at": "Y es preferible"
     }
    ],
    "gap": 2.2,
@@ -971,6 +1067,10 @@
       "Diputada del PCE"
      ],
      "lt_at": 2.0
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_lista_papeles.jpg",
+     "at": "No está en el Diario"
     }
    ],
    "gap": 0.9,
@@ -1013,6 +1113,10 @@
       }
      },
      "at": "El acta sí recoge"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna.jpg",
+     "at": "Es un testimonio"
     }
    ],
    "gap": 0.9,
@@ -1030,6 +1134,10 @@
     {
      "image": "jobs/calvosotelo/archivo/img/cs_retrato_vidagallega.jpg",
      "at": "Lo que nadie discute"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_reloj.jpg",
+     "at": "Y no era el único"
     }
    ],
    "gap": 1.4,
@@ -1132,6 +1240,10 @@
     {
      "image": "jobs/calvosotelo/archivo/img/guardia_asalto_1936.jpg",
      "at": "la policía que la República"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v3b_pontejos_noche.jpg",
+     "at": "instructor de las milicias"
     }
    ],
    "gap": 0.9,
@@ -1147,8 +1259,12 @@
    "url": "jobs/calvosotelo/voces/v13.mp3",
    "shots": [
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_v3b_pontejos_noche.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_tiroteo.jpg",
      "at": "En abril"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_castillo_esquina.jpg",
+     "at": "la derecha radical"
     }
    ],
    "gap": 0.9,
@@ -1186,8 +1302,31 @@
    "url": "jobs/calvosotelo/voces/v14.mp3",
    "shots": [
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_castillo_esquina.jpg",
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/calvosotelo/archivo/img/ahora_19360714_portada.jpg",
+      "title": "El teniente José del Castillo",
+      "lines": [
+       "Asesinado el 12 de julio de 1936"
+      ],
+      "source": "Ahora, 14-7-1936 · Universidad Complutense de Madrid (CC BY 4.0)",
+      "focus": [
+       0.0,
+       0.08,
+       0.5,
+       0.75
+      ]
+     },
      "at": "Quién lo mató"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "¿Quién mató a Castillo?",
+      "role": "Pistoleros de extrema derecha, según la mayoría de los historiadores · autoría no establecida"
+     },
+     "at": "La mayoría de los historiadores"
     }
    ],
    "gap": 0.9,
@@ -1247,6 +1386,10 @@
       "source": "Plano nuevo de Madrid, 1930 · dominio público · trazado según testimonios"
      },
      "at": "Esa noche, en el cuartel"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/guardia_asalto_1936.jpg",
+     "at": "Guardias de Asalto y militantes"
     }
    ],
    "gap": 0.9,
@@ -1285,6 +1428,10 @@
       "role": "Capitán de la Guardia Civil · implicado en octubre de 1934, amnistiado en febrero de 1936"
      },
      "at": "Entre ellos está"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_condes_noche.jpg",
+     "at": "Había participado"
     }
    ],
    "gap": 0.9,
@@ -1332,6 +1479,10 @@
     {
      "image": "jobs/calvosotelo/archivo/img/gilrobles_mitin.jpg",
      "at": "Su primer objetivo"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_portal_cerrado.jpg",
+     "at": "Van a buscarle"
     }
    ],
    "gap": 0.9,
@@ -1417,6 +1568,10 @@
     {
      "ai": "jobs/calvosotelo/ai_free/cs_escalera.jpg",
      "at": "Arriba"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_reloj.jpg",
+     "at": "Le dicen que es"
     }
    ],
    "gap": 0.9,
@@ -1466,8 +1621,12 @@
    "url": "jobs/calvosotelo/voces/v17.mp3",
    "shots": [
     {
+     "ai": "jobs/calvosotelo/ai_free/cs_velazquez_vacia.jpg",
+     "at": "Apenas ha recorrido"
+    },
+    {
      "ai": "jobs/calvosotelo/ai_free/cs_interior_camioneta.jpg",
-     "at": "Apenas ha recorrido",
+     "at": "le dispara dos veces",
      "sfx": [
       "assets/sfx/ej18d/disparo_lejano_resaural.mp3",
       -30
@@ -1486,7 +1645,7 @@
    "secs": 3.0,
    "shots": [
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_reloj.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_portal_cerrado.jpg",
      "at": null
     }
    ]
@@ -1561,6 +1720,10 @@
     {
      "ai": "jobs/calvosotelo/ai_free/cs_v5b_cementerio_alba.jpg",
      "at": "Allí, de madrugada"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_deposito.jpg",
+     "at": "como el de un desconocido"
     }
    ],
    "gap": 1.4,
@@ -1603,6 +1766,10 @@
       }
      },
      "at": "¿Sabía Condés"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_condes_noche.jpg",
+     "at": "Otros creen que"
     }
    ],
    "gap": 0.9,
@@ -1619,11 +1786,23 @@
    "shots": [
     {
      "card": {
+      "type": "ficha",
+      "name": "Juan-Simeón Vidarte",
+      "role": "Dirigente socialista · «Todos fuimos culpables» (memorias, 1973)"
+     },
+     "at": "Años después"
+    },
+    {
+     "card": {
       "type": "quote",
       "text": "Anoche matamos a Calvo Sotelo.",
-      "attrib": "Fernando Condés, según Juan-Simeón Vidarte · «Todos fuimos culpables» (1973)"
+      "attrib": "Fernando Condés, según Juan-Simeón Vidarte"
      },
      "at": "Anoche matamos"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_madrid_alba.jpg",
+     "at": "Y añadió que"
     }
    ],
    "gap": 1.6,
@@ -1651,6 +1830,10 @@
       "sub": "Madrid · 13-15 de julio de 1936",
       "ai": "jobs/calvosotelo/ai_free/cs_madrid_alba.jpg"
      }
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_familia_comisaria.jpg",
+     "at": "La familia lleva horas"
     }
    ],
    "gap": 0.9,
@@ -1667,7 +1850,7 @@
    "url": "jobs/calvosotelo/voces/v19.mp3",
    "shots": [
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_v5b_cementerio_alba.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_deposito.jpg",
      "at": "Por la mañana"
     }
    ],
@@ -1699,6 +1882,14 @@
       ]
      },
      "at": "Madrid se despierta"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_castillo_esquina.jpg",
+     "at": "Uno cometido"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/guardia_asalto_1936.jpg",
+     "at": "El otro, por un grupo"
     }
    ],
    "gap": 0.9,
@@ -1717,20 +1908,24 @@
      "card": {
       "type": "doc",
       "layout": "pleno",
-      "image": "jobs/calvosotelo/archivo/img/ahora_19360714_p3.jpg",
-      "title": "Clausura de centros",
+      "image": "jobs/calvosotelo/archivo/img/ahora_19360714_p4.jpg",
+      "title": "La nota del Gobierno",
       "lines": [
-       "Renovación Española y sindicatos de la CNT"
+       "Ahora, 14-7-1936"
       ],
       "source": "Ahora, 14-7-1936 · Universidad Complutense de Madrid (CC BY 4.0)",
       "focus": [
        0.0,
-       0.3,
+       0.0,
        1.0,
-       0.18
+       0.4
       ]
      },
      "at": "El Gobierno condena"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_escanos_vacios.jpg",
+     "at": "Y decide suspender"
     }
    ],
    "gap": 0.9,
@@ -1764,9 +1959,13 @@
    "shots": [
     {
      "ai": "jobs/calvosotelo/ai_free/cs_camioneta_alba.jpg",
-     "at": "Para la derecha",
+     "at": "Para la derecha"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_interior_camioneta.jpg",
+     "at": "Si un diputado puede",
      "kw": "¿QUÉ LEY PROTEGE A NADIE?",
-     "kw_at": 3.5,
+     "kw_at": 3.0,
      "kw_dur": 3.0
     }
    ],
@@ -1783,7 +1982,7 @@
    "url": "jobs/calvosotelo/voces/v20.mp3",
    "shots": [
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_entierro_castillo.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_v5b_cementerio_alba.jpg",
      "at": "Martes, catorce"
     }
    ],
@@ -1803,6 +2002,10 @@
    "text": "[serious] El de Castillo, con puños en alto y banderas rojas. El de Calvo Sotelo, con brazos en alto y miles de personas que no caben en el recinto.",
    "url": "jobs/calvosotelo/voces/v20.mp3",
    "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_entierro_castillo.jpg",
+     "at": "El de Castillo"
+    },
     {
      "ai": "jobs/calvosotelo/ai_free/cs_entierro_cs.jpg",
      "at": "El de Calvo Sotelo"
@@ -1828,6 +2031,14 @@
       "Jefe de Renovación Española"
      ],
      "lt_at": 1.2
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Imitar su ejemplo, vengar su muerte, salvar a España.",
+      "attrib": "Juramento de Antonio Goicoechea · 14-7-1936"
+     },
+     "at": "imitar su ejemplo"
     }
    ],
    "gap": 0.9,
@@ -1871,6 +2082,10 @@
     {
      "ai": "jobs/calvosotelo/ai_free/cs_diputacion.jpg",
      "at": "Miércoles, quince"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/gilrobles_mitin.jpg",
+     "at": "Y allí habla Gil-Robles"
     }
    ],
    "gap": 1.4,
@@ -1891,6 +2106,10 @@
       "text": "Cuando la vida de los ciudadanos está a merced del primer pistolero […] no pretendáis que las gentes crean ni en la legalidad ni en la democracia.",
       "attrib": "Gil-Robles · Diputación Permanente, 15-7-1936 · lectura actual del Diario de Sesiones"
      }
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_censor.jpg",
+     "at": "no pretendáis"
     }
    ],
    "gap": 1.4
@@ -1925,6 +2144,10 @@
       "text": "Condenamos todo atentado. ¿Por qué no se levanta aquí el señor Gil-Robles a decir que condena también el atentado contra el teniente Castillo?",
       "attrib": "José Díaz · Diputación Permanente, 15-7-1936 · lectura actual del Diario de Sesiones"
      }
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_entierro_castillo.jpg",
+     "at": "¿Por qué no se levanta"
     }
    ],
    "gap": 1.6
@@ -2019,7 +2242,7 @@
    "url": "jobs/calvosotelo/voces/v25.mp3",
    "shots": [
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_mola_mesa.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_roma_contrato.jpg",
      "at": "Primero de julio"
     }
    ],
@@ -2038,6 +2261,14 @@
     {
      "ai": "jobs/calvosotelo/ai_free/cs_rapide_croydon.jpg",
      "at": "Nueve de julio"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Luis Bolín y Juan March",
+      "role": "Bolín, corresponsal de ABC, alquila el avión · March, banquero, lo paga"
+     },
+     "at": "con dinero del banquero"
     },
     {
      "image": "jobs/calvosotelo/archivo/img/dragon_rapide_museo.jpg",
@@ -2118,6 +2349,14 @@
     {
      "image": "jobs/calvosotelo/archivo/img/franco_mola_burgos.jpg",
      "at": "El golpe no nació"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_mola_mesa.jpg",
+     "at": "Y el propio Calvo Sotelo"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/cs_retrato_vidagallega.jpg",
+     "at": "según el historiador Ángel Viñas"
     }
    ],
    "gap": 1.4,
@@ -2133,7 +2372,7 @@
    "url": "jobs/calvosotelo/voces/v26.mp3",
    "shots": [
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_mola_mesa.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_lista_papeles.jpg",
      "at": "Entonces, ¿qué cambió"
     }
    ],
@@ -2152,6 +2391,10 @@
     {
      "image": "jobs/calvosotelo/archivo/img/mola.jpg",
      "at": "Mola tenía la trama"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_mola_mesa.jpg",
+     "at": "Y uno de los más importantes"
     }
    ],
    "gap": 0.9,
@@ -2169,6 +2412,18 @@
     {
      "ai": "jobs/calvosotelo/ai_free/cs_carta_franco.jpg",
      "at": "El veintitrés de junio"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Carta de Franco a Casares Quiroga",
+      "role": "23 de junio de 1936 · nunca tuvo respuesta"
+     },
+     "at": "se ofrecía, entre líneas"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/casares_quiroga.jpg",
+     "at": "Casares no contestó"
     }
    ],
    "gap": 0.9,
@@ -2249,6 +2504,31 @@
     {
      "ai": "jobs/calvosotelo/ai_free/cs_rapide_gando.jpg",
      "at": "Y en Canarias ocurre"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_funeral_laspalmas.jpg",
+     "at": "El dieciséis de julio"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "La muerte del general Balmes",
+      "items": [
+       [
+        "Versión oficial",
+        "accidente al limpiar su pistola"
+       ],
+       [
+        "Ángel Viñas",
+        "un asesinato"
+       ]
+      ]
+     },
+     "at": "La versión oficial"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_rapide_croydon.jpg",
+     "at": "Lo cierto es que"
     }
    ],
    "gap": 1.4,
@@ -2295,6 +2575,10 @@
       "links": []
      },
      "at": "Lo que sí está documentado"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_melilla_cuartel.jpg",
+     "at": "se subleva la guarnición"
     }
    ],
    "gap": 0.9,
@@ -2310,7 +2594,7 @@
    "url": "jobs/calvosotelo/voces/v27.mp3",
    "shots": [
     {
-     "image": "jobs/calvosotelo/archivo/img/franco_mola_burgos.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_rapide_marruecos.jpg",
      "at": "Al día siguiente"
     }
    ],
@@ -2368,7 +2652,7 @@
       "kicker": "Capítulo 6",
       "title": "Lo que cambió aquella noche",
       "sub": "La respuesta",
-      "ai": "jobs/calvosotelo/ai_free/cs_velazquez_vacia.jpg"
+      "ai": "jobs/calvosotelo/ai_free/cs_portal_cerrado.jpg"
      }
     }
    ],
@@ -2437,8 +2721,16 @@
    "url": "jobs/calvosotelo/voces/v28.mp3",
    "shots": [
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_v1_camioneta_velazquez.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_tiroteo.jpg",
      "at": "Hasta entonces"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v1_camioneta_velazquez.jpg",
+     "at": "El trece de julio, la ejerció"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_condes_noche.jpg",
+     "at": "y un capitán de la Guardia Civil"
     }
    ],
    "gap": 0.9,
@@ -2456,6 +2748,10 @@
     {
      "image": "jobs/calvosotelo/archivo/img/cs_retrato_vidagallega.jpg",
      "at": "Y la víctima era"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/casares_quiroga.jpg",
+     "at": "el mismo hombre al que"
     }
    ],
    "gap": 0.9,
@@ -2471,13 +2767,12 @@
    "url": "jobs/calvosotelo/voces/v28.mp3",
    "shots": [
     {
-     "image": "jobs/calvosotelo/archivo/img/montana_1936.jpg",
-     "at": "Para millones",
-     "lt": [
-      "Cuartel de la Montaña, Madrid",
-      "20 de julio de 1936"
-     ],
-     "lt_at": 0.4
+     "ai": "jobs/calvosotelo/ai_free/cs_huelga_1936.jpg",
+     "at": "Para millones"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/franco_mola_burgos.jpg",
+     "at": "Para los conspiradores"
     }
    ],
    "gap": 1.4,
@@ -2499,6 +2794,10 @@
       "role": "Historiador · Universidad Rey Juan Carlos"
      },
      "at": "El historiador Roberto"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/prieto.jpg",
+     "at": "porque no querían desarmar"
     }
    ],
    "gap": 0.9,
@@ -2513,6 +2812,10 @@
    "text": "[serious] Fernando Condés murió el veintitrés de julio, combatiendo en la sierra de Madrid, en Somosierra. Luis Cuenca murió también en aquellos primeros días de guerra. Ninguno de los dos llegó a ser juzgado.",
    "url": "jobs/calvosotelo/voces/v29.mp3",
    "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_somosierra.jpg",
+     "at": "Fernando Condés murió"
+    },
     {
      "card": {
       "type": "list",
@@ -2532,7 +2835,7 @@
        ]
       ]
      },
-     "at": "Fernando Condés murió"
+     "at": "Luis Cuenca murió"
     }
    ],
    "gap": 0.9,
@@ -2584,6 +2887,14 @@
     {
      "ai": "jobs/calvosotelo/ai_free/cs_camioneta_alba.jpg",
      "at": "Visto con los documentos"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "El crimen no fue la causa de la guerra. Fue el momento en que dejó de parecer evitable.",
+      "attrib": "Conclusión de este documental"
+     },
+     "at": "el crimen no fue la causa"
     }
    ],
    "gap": 2.4,
@@ -2603,7 +2914,7 @@
      "at": "Cuatro días después"
     },
     {
-     "ai": "jobs/calvosotelo/ai_free/cs_madrid_alba.jpg",
+     "ai": "jobs/calvosotelo/ai_free/cs_oro_banco.jpg",
      "at": "Y en apenas dos meses"
     }
    ],
@@ -2622,6 +2933,10 @@
     {
      "image": "jobs/calvosotelo/archivo/img/urumea_mitin.jpg",
      "at": "En DocuVox"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_congreso_fachada.jpg",
+     "at": "Si quieres ver"
     }
    ],
    "gap": 1.4,

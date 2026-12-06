@@ -2,7 +2,7 @@
  "id": "calvosotelo",
  "title": "4 días antes de la Guerra Civil: el asesinato de Calvo Sotelo",
  "channel": "DocuVox",
- "stage": "cast",
+ "stage": "render",
  "perfil": "editorial",
  "align": true,
  "align_model": "small",
@@ -2929,5 +2929,6 @@
     13.49
    ]
   }
- ]
+ ],
+ "permitir_rerender": "Render 1 (47701792079) con las 9 tarjetas ficha sin nombre por una regresión propia en cards.f_ficha_v3 y cargos desbordados; corregido en cards.py. Nota en jobs/calvosotelo/ESTADO.md e informe EJ20-B."
 }

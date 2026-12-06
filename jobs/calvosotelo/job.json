@@ -1,39 +1,2634 @@
 {
  "id": "calvosotelo",
- "stage": "espera",
- "nota": "marcadores de voz; build.py regenera este archivo",
- "voces": {
-  "01": "jobs/calvosotelo/voces/v01.mp3",
-  "02": "jobs/calvosotelo/voces/v02.mp3",
-  "03": "jobs/calvosotelo/voces/v03.mp3",
-  "04": "jobs/calvosotelo/voces/v04.mp3",
-  "05": "jobs/calvosotelo/voces/v05.mp3",
-  "06": "jobs/calvosotelo/voces/v06.mp3",
-  "07": "jobs/calvosotelo/voces/v07.mp3",
-  "08": "jobs/calvosotelo/voces/v08.mp3",
-  "09": "jobs/calvosotelo/voces/v09.mp3",
-  "10": "jobs/calvosotelo/voces/v10.mp3",
-  "11": "jobs/calvosotelo/voces/v11.mp3",
-  "12": "jobs/calvosotelo/voces/v12.mp3",
-  "13": "jobs/calvosotelo/voces/v13.mp3",
-  "14": "jobs/calvosotelo/voces/v14.mp3",
-  "15": "jobs/calvosotelo/voces/v15.mp3",
-  "16": "jobs/calvosotelo/voces/v16.mp3",
-  "17": "jobs/calvosotelo/voces/v17.mp3",
-  "18": "jobs/calvosotelo/voces/v18.mp3",
-  "19": "jobs/calvosotelo/voces/v19.mp3",
-  "20": "jobs/calvosotelo/voces/v20.mp3",
-  "21": "jobs/calvosotelo/voces/v21.mp3",
-  "22": "jobs/calvosotelo/voces/v22.mp3",
-  "23": "jobs/calvosotelo/voces/v23.mp3",
-  "24": "jobs/calvosotelo/voces/v24.mp3",
-  "25": "jobs/calvosotelo/voces/v25.mp3",
-  "26": "jobs/calvosotelo/voces/v26.mp3",
-  "27": "jobs/calvosotelo/voces/v27.mp3",
-  "28": "jobs/calvosotelo/voces/v28.mp3",
-  "29": "jobs/calvosotelo/voces/v29.mp3",
-  "30": "jobs/calvosotelo/voces/v30.mp3"
+ "title": "4 días antes de la Guerra Civil: el asesinato de Calvo Sotelo",
+ "channel": "DocuVox",
+ "stage": "cast",
+ "perfil": "editorial",
+ "align": true,
+ "align_model": "small",
+ "no_pad": true,
+ "reuse": {
+  "max": 1
  },
- "units": [],
- "rev": 1
+ "auto_sfx": {},
+ "sfx_max": 6,
+ "max_shot": 9.5,
+ "partir_largos": false,
+ "min_shot": 1.6,
+ "anchor_lead": 0.1,
+ "theme": {
+  "base": "guerra_moderna",
+  "grade": "neutro",
+  "dim": [
+   158,
+   158,
+   150
+  ]
+ },
+ "music": {
+  "tema": {
+   "url": "assets/musica/albeniz_leyenda_musopen.ogg",
+   "fuente": "wikimedia",
+   "title": "Asturias (Leyenda), Suite española op. 47 — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación de Musopen",
+   "license": "Dominio público",
+   "page": "https://commons.wikimedia.org/wiki/File:Isaac_Albeniz_-_suite_espanola_op._47_-_leyenda.ogg",
+   "revisado": true
+  },
+  "capitulo": {
+   "url": "assets/musica/granados_goyescas_intermezzo_usmb.ogg",
+   "fuente": "wikimedia",
+   "title": "Intermezzo de Goyescas — Enrique Granados",
+   "credit": "Enrique Granados (composición) · U.S. Marine Band",
+   "license": "Dominio público (obra del Gobierno de EE. UU.)",
+   "page": "https://commons.wikimedia.org/wiki/File:Intermezzo_from_Goyescas_-_U.S._Marine_Band.ogg",
+   "revisado": true
+  },
+  "tension": {
+   "url": "assets/musica/albeniz_rondena_iberia.ogg",
+   "fuente": "wikimedia",
+   "title": "Rondeña (Iberia) — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación CC0",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Albéniz_-_Rondeña_from_Iberia.ogg",
+   "revisado": true
+  },
+  "clima": {
+   "mixkit": "https://assets.mixkit.co/music/188/188.mp3",
+   "title": "Echoes",
+   "artist": "Andrew Ev",
+   "min_secs": 120
+  },
+  "guerra": {
+   "mixkit": "https://assets.mixkit.co/music/597/597.mp3",
+   "title": "Vertigo",
+   "artist": "Eugenio Mininni",
+   "min_secs": 90
+  }
+ },
+ "audio": {
+  "voice_db": -20,
+  "bed_db": {},
+  "inter_db": -22,
+  "pause_stretch": 1.0,
+  "pause_cap": 1.0,
+  "gap_n": 1.4,
+  "gap_q": 1.0,
+  "duck": {
+   "up": -21,
+   "down": -29.5,
+   "attack": 0.3,
+   "release": 1.1,
+   "hold": 0.5,
+   "nivelar_k": 1.0,
+   "max_boost": 15,
+   "trim": {
+    "capitulo": 1.5,
+    "tension": 0.5
+   }
+  }
+ },
+ "tempo": 0.9,
+ "parts": 4,
+ "codec": "hevc",
+ "max_kbps": 750,
+ "audio_kbps": "112k",
+ "intro": [
+  "assets/intro/docuvox.mp4"
+ ],
+ "seed": 1936,
+ "seguro": true,
+ "chapters": [
+  {
+   "unit": 14,
+   "title": "El hombre al que más temían"
+  },
+  {
+   "unit": 25,
+   "title": "Veintisiete días antes"
+  },
+  {
+   "unit": 42,
+   "title": "Domingo, 12 de julio"
+  },
+  {
+   "unit": 66,
+   "title": "Dos entierros"
+  },
+  {
+   "unit": 83,
+   "title": "El avión que ya volaba"
+  },
+  {
+   "unit": 100,
+   "title": "Lo que cambió aquella noche"
+  }
+ ],
+ "units": [
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Madrugada del lunes trece de julio de mil novecientos treinta y seis. Madrid. Calle de Velázquez, número ochenta y nueve.",
+   "url": "jobs/calvosotelo/voces/v01.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "plano",
+      "image": "jobs/calvosotelo/archivo/img/plano_madrid_1930_16x9.jpg",
+      "title": "Madrid · madrugada del 13 de julio de 1936",
+      "points": [
+       {
+        "name": "Velázquez, 89",
+        "x": 0.576,
+        "y": 0.193,
+        "pulse": true,
+        "at": 1.0
+       }
+      ],
+      "route": [],
+      "dashed_from": 0,
+      "focus": [
+       0.576,
+       0.193
+      ],
+      "route_at": 1.4,
+      "source": "Plano nuevo de Madrid, 1930 · dominio público · trazado según testimonios"
+     }
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    7.538
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Delante del portal se detiene una camioneta de la Guardia de Asalto. La número diecisiete.",
+   "url": "jobs/calvosotelo/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v1_camioneta_velazquez.jpg",
+     "at": "Delante del portal"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    7.538,
+    5.753
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Los hombres que suben traen una explicación: el diputado debe acompañarlos a la Dirección General de Seguridad. Los manda un capitán de la Guardia Civil.",
+   "url": "jobs/calvosotelo/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_escalera.jpg",
+     "at": "Los hombres que suben"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    13.291,
+    9.105
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] José Calvo Sotelo es el jefe de la oposición monárquica en las Cortes. Como diputado, no se le puede detener. Pero quien ha llamado a su puerta es la policía.",
+   "url": "jobs/calvosotelo/voces/v01.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/cs_retrato_vidagallega.jpg",
+     "at": "José Calvo Sotelo es el jefe",
+     "lt": [
+      "José Calvo Sotelo",
+      "Diputado · jefe del Bloque Nacional"
+     ],
+     "lt_at": 0.3
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v4_portal_escolta.jpg",
+     "at": "Pero quien ha llamado"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    22.396,
+    9.668
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Antes de salir, entra en el cuarto de su hija, que está enferma. Le da un beso en la frente. «Mañana ya estarás buena.»",
+   "url": "jobs/calvosotelo/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_hija_cuarto.jpg",
+     "at": "Antes de salir"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_reloj.jpg",
+     "at": "Le da un beso"
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    32.064,
+    7.776
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Y baja.",
+   "url": "jobs/calvosotelo/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_velazquez_vacia.jpg",
+     "at": "Y baja"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    0.0,
+    1.051
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Nunca llegó a la Dirección General de Seguridad. Horas después, un cadáver sin identificar entraba en el depósito del cementerio del Este.",
+   "url": "jobs/calvosotelo/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v5b_cementerio_alba.jpg",
+     "at": "Nunca llegó"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    1.051,
+    8.58
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Cuatro días más tarde, España estaba en guerra.",
+   "url": "jobs/calvosotelo/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/calvosotelo/archivo/img/ahora_19360714_p3.jpg",
+      "title": "Ahora · Madrid, 14 de julio de 1936",
+      "lines": [],
+      "source": "Ahora, 14-7-1936 · Universidad Complutense de Madrid (CC BY 4.0)",
+      "focus": [
+       0.0,
+       0.03,
+       1.0,
+       0.33
+      ]
+     },
+     "at": "Cuatro días más tarde",
+     "sfx": [
+      "assets/sfx/ej18d/imprenta_antigua_craigsmith.mp3",
+      -31
+     ],
+     "sfx_pre": 0.1
+    }
+   ],
+   "gap": 2.4,
+   "clip": [
+    9.63,
+    3.49
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_rapide_croydon.jpg",
+     "at": null
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Durante noventa años, esta noche se ha contado de dos maneras. Para unos, fue el crimen que empujó al Ejército a sublevarse. Para otros, la excusa perfecta para un golpe que ya estaba preparado.",
+   "url": "jobs/calvosotelo/voces/v03.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Dos lecturas",
+      "left": {
+       "name": "El crimen que empujó al Ejército",
+       "lines": [
+        "Para unos"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "La excusa de un golpe ya preparado",
+       "lines": [
+        "Para otros"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Durante noventa años"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/monumento_calvo_sotelo.jpg",
+     "at": "Para unos"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_rapide_croydon.jpg",
+     "at": "Para otros"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    13.119
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Hoy vamos a reconstruirla hora a hora, con los papeles de la época: el Diario de Sesiones de las Cortes, la prensa de aquellos días y los testimonios de quienes la vivieron.",
+   "url": "jobs/calvosotelo/voces/v03.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/calvosotelo/archivo/img/ahora_19360714_portada.jpg",
+      "title": "Ahora · 14 de julio de 1936",
+      "lines": [
+       "El teniente Castillo y José Calvo Sotelo"
+      ],
+      "source": "Ahora, 14-7-1936 · Universidad Complutense de Madrid (CC BY 4.0)",
+      "focus": [
+       0.0,
+       0.1,
+       1.0,
+       0.55
+      ]
+     },
+     "at": "Hoy vamos a reconstruirla"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_diputacion.jpg",
+     "at": "el Diario de Sesiones"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    13.119,
+    10.362
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Y al final podrás responder tú a la pregunta que todavía divide a España: ¿provocó este crimen la Guerra Civil, o solo fue el pistoletazo de salida?",
+   "url": "jobs/calvosotelo/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_camioneta_alba.jpg",
+     "at": "Y al final podrás",
+     "kw": "¿CAUSA O PISTOLETAZO DE SALIDA?",
+     "kw_at": 4.0,
+     "kw_dur": 3.4
+    }
+   ],
+   "gap": 2.0,
+   "clip": [
+    23.481,
+    9.159
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 30.0
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Para entender por qué fueron a buscarle a él, hay que saber quién era.",
+   "url": "jobs/calvosotelo/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 1",
+      "title": "El hombre al que más temían",
+      "sub": "José Calvo Sotelo (1893-1936)",
+      "image": "jobs/calvosotelo/archivo/img/urumea_mitin.jpg"
+     }
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    4.714
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] José Calvo Sotelo nació en Tui en mil ochocientos noventa y tres. Abogado del Estado, brillante, ambicioso. Con treinta y dos años ya era ministro de Hacienda de la dictadura de Primo de Rivera.",
+   "url": "jobs/calvosotelo/voces/v04.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/cs_ministro.jpg",
+     "at": "José Calvo Sotelo nació",
+     "lt": [
+      "José Calvo Sotelo",
+      "Ministro de Hacienda (1925-1930)"
+     ],
+     "lt_at": 0.5
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    4.714,
+    12.504
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Antes, como director general de Administración Local, había escrito el Estatuto Municipal. Como ministro creó el monopolio de petróleos, la Campsa. Era un gestor, no un tribuno de café.",
+   "url": "jobs/calvosotelo/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "José Calvo Sotelo",
+      "events": [
+       [
+        "1893",
+        "Nace en Tui"
+       ],
+       [
+        "1924",
+        "Estatuto Municipal"
+       ],
+       [
+        "1925",
+        "Ministro de Hacienda"
+       ],
+       [
+        "1927",
+        "Crea la Campsa"
+       ],
+       [
+        "1931",
+        "Exilio"
+       ],
+       [
+        "1934",
+        "Vuelve con la amnistía"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "Antes, como director"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    17.218,
+    11.714
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Cuando llegó la República, en mil novecientos treinta y uno, se marchó al exilio. Volvió en mil novecientos treinta y cuatro gracias a una amnistía, y no volvió para callarse.",
+   "url": "jobs/calvosotelo/voces/v04.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna.jpg",
+     "at": "Cuando llegó la República"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    28.932,
+    10.156
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Desde su escaño, primero por Renovación Española y después al frente del Bloque Nacional, se convirtió en la voz más dura contra el Frente Popular. Hablaba bien, preparaba sus cifras y no pedía perdón.",
+   "url": "jobs/calvosotelo/voces/v04.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/urumea_mitin.jpg",
+     "at": "Desde su escaño"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna2.jpg",
+     "at": "Hablaba bien"
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    39.088,
+    12.272
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Un diputado republicano, Mariano Ansó, lo definió como «el más distinguido enemigo de la República». Y él no lo negaba.",
+   "url": "jobs/calvosotelo/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "El más distinguido enemigo de la República.",
+      "attrib": "Mariano Ansó, diputado republicano"
+     },
+     "at": "Un diputado republicano"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    8.385
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] No era un demócrata a la manera de hoy. Despreciaba el parlamentarismo de la República y proponía, con sus propias palabras, un «Estado corporativo y autoritario». Lo decía en sus mítines, sin rodeos.",
+   "url": "jobs/calvosotelo/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Un Estado corporativo y autoritario.",
+      "attrib": "José Calvo Sotelo · su modelo de Estado"
+     },
+     "at": "No era un demócrata"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    8.385,
+    13.285
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Pero en la primavera de mil novecientos treinta y seis había algo más. Gil-Robles, el líder de la derecha católica, había perdido las elecciones de febrero. Y el que ocupó su lugar como gran enemigo del Gobierno fue Calvo Sotelo.",
+   "url": "jobs/calvosotelo/voces/v05.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/gilrobles_mitin.jpg",
+     "at": "Gil-Robles, el líder",
+     "lt": [
+      "José María Gil-Robles",
+      "Líder de la CEDA"
+     ],
+     "lt_at": 0.2
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna.jpg",
+     "at": "Y el que ocupó su lugar"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    21.67,
+    14.576
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Febrero de mil novecientos treinta y seis. Las elecciones más disputadas de la República. Las mismas que te contamos en «El pucherazo del 36».",
+   "url": "jobs/calvosotelo/voces/v05.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/elecciones_feb1936.jpg",
+     "at": "Febrero de mil novecientos",
+     "lt": [
+      "Madrid, 16 de febrero de 1936",
+      "Elecciones generales"
+     ],
+     "lt_at": 0.3
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    36.246,
+    9.979
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Después vinieron cinco meses de huelgas, quemas de iglesias, tiroteos entre pistoleros de uno y otro lado, y una pregunta que se repetía cada semana en las Cortes: ¿quién mantiene el orden?",
+   "url": "jobs/calvosotelo/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Febrero-julio de 1936",
+      "items": [
+       [
+        "Huelgas",
+        "en el campo y en las ciudades"
+       ],
+       [
+        "Iglesias",
+        "quemadas y asaltadas"
+       ],
+       [
+        "Tiroteos",
+        "entre pistoleros de uno y otro lado"
+       ]
+      ]
+     },
+     "at": "Después vinieron"
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    46.225,
+    12.655
+   ]
+  },
+  {
+   "k": "B",
+   "track": "clima"
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Martes, dieciséis de junio de mil novecientos treinta y seis. Congreso de los Diputados.",
+   "url": "jobs/calvosotelo/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 2",
+      "title": "Veintisiete días antes",
+      "sub": "Congreso de los Diputados · 16 de junio de 1936",
+      "ai": "jobs/calvosotelo/ai_free/cs_v2b_cortes_1936.jpg"
+     }
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    5.779
+   ],
+   "lead": 3.2,
+   "amb": {
+    "file": "assets/sfx/ej18d/murmullo_hombres_craigsmith.mp3",
+    "db": -32
+   }
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Calvo Sotelo se levanta por cuarta vez en tres meses para hablar del orden público. Y trae una lista.",
+   "url": "jobs/calvosotelo/voces/v06.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna2.jpg",
+     "at": "Calvo Sotelo se levanta"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    5.779,
+    6.534
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Según sus propios datos, del dieciséis de febrero al quince de junio: ciento sesenta iglesias destruidas y doscientos sesenta y nueve muertos.",
+   "url": "jobs/calvosotelo/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 269,
+      "label": "muertos del 16 de febrero al 15 de junio · datos de Calvo Sotelo"
+     },
+     "at": "Según sus propios datos"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    12.312,
+    8.754
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Son sus cifras, no las de un historiador. Los recuentos posteriores, hechos con otros métodos y hasta julio, van de unos trescientos ochenta a casi quinientos muertos, según el estudio. Y reparten la violencia entre la izquierda, la derecha y las propias fuerzas del orden.",
+   "url": "jobs/calvosotelo/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "¿Cuántos muertos?",
+      "items": [
+       [
+        "269",
+        "datos de Calvo Sotelo, hasta el 15 de junio"
+       ],
+       [
+        "384-484",
+        "recuentos posteriores, hasta julio"
+       ]
+      ]
+     },
+     "at": "Son sus cifras"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    21.066,
+    16.774
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Aquel día no discutían cifras. Discutían quién tenía la culpa.",
+   "url": "jobs/calvosotelo/voces/v06.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_diputacion.jpg",
+     "at": "Aquel día no discutían"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    37.84,
+    4.719
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] En su discurso, Calvo Sotelo ha dicho algo más. Algo que la izquierda escuchó como una invitación.",
+   "url": "jobs/calvosotelo/voces/v06.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/cs_retrato_vidagallega.jpg",
+     "at": "En su discurso"
+    }
+   ],
+   "gap": 1.6,
+   "clip": [
+    42.559,
+    6.321
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[lectura] Considero que también sería loco el militar que al frente de su destino no estuviera dispuesto a sublevarse en favor de España y en contra de la anarquía.",
+   "url": "jobs/calvosotelo/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Considero que también sería loco el militar que al frente de su destino no estuviera dispuesto a sublevarse en favor de España y en contra de la anarquía.",
+      "attrib": "Calvo Sotelo · Cortes, 16-6-1936 · lectura actual del Diario de Sesiones"
+     }
+    }
+   ],
+   "gap": 1.6
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Un diputado, desde la tribuna, hablando de militares que se sublevan. Para el Gobierno, aquello era una incitación al golpe. Y el presidente del Gobierno, Santiago Casares Quiroga, responde.",
+   "url": "jobs/calvosotelo/voces/v08.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v2b_cortes_1936.jpg",
+     "at": "Un diputado"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/casares_quiroga.jpg",
+     "at": "Y el presidente del Gobierno",
+     "lt": [
+      "Santiago Casares Quiroga",
+      "Presidente del Gobierno"
+     ],
+     "lt_at": 1.2
+    }
+   ],
+   "gap": 1.4
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[lectura] De cualquier cosa que pudiera ocurrir, que no ocurrirá, haré responsable ante el país a Su Señoría.",
+   "url": "jobs/calvosotelo/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "De cualquier cosa que pudiera ocurrir, que no ocurrirá, haré responsable ante el país a Su Señoría.",
+      "attrib": "Casares Quiroga · Cortes, 16-6-1936 · lectura actual del Diario de Sesiones"
+     }
+    }
+   ],
+   "gap": 1.6,
+   "amb": {
+    "file": "assets/sfx/ej18d/murmullo_hombres_craigsmith.mp3",
+    "db": -32
+   }
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[serious] Fuertes aplausos en la Cámara. Calvo Sotelo vuelve a pedir la palabra.",
+   "url": "jobs/calvosotelo/voces/v10.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/urumea_tribuna.jpg",
+     "at": "Fuertes aplausos"
+    }
+   ],
+   "gap": 1.4
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[lectura] Yo tengo, señor Casares Quiroga, anchas espaldas. Su Señoría es hombre fácil y pronto para el gesto de reto y para las palabras de amenaza. Me doy por notificado de la amenaza de Su Señoría.",
+   "url": "jobs/calvosotelo/voces/v11.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Yo tengo, señor Casares Quiroga, anchas espaldas. […] Me doy por notificado de la amenaza de Su Señoría.",
+      "attrib": "Calvo Sotelo · Cortes, 16-6-1936 · lectura actual del Diario de Sesiones"
+     }
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    11.384
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[lectura] Yo digo lo que Santo Domingo de Silos contestó a un rey castellano: «Señor, la vida podéis quitarme, pero más no podéis.» Y es preferible morir con gloria a vivir con vilipendio.",
+   "url": "jobs/calvosotelo/voces/v11.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "«Señor, la vida podéis quitarme, pero más no podéis.» Y es preferible morir con gloria a vivir con vilipendio.",
+      "attrib": "Calvo Sotelo · Cortes, 16-6-1936 · lectura actual del Diario de Sesiones"
+     },
+     "at": "Yo digo lo que"
+    }
+   ],
+   "gap": 2.2,
+   "clip": [
+    11.384,
+    11.736
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Veintisiete días después, estaba muerto.",
+   "url": "jobs/calvosotelo/voces/v12.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_velazquez_vacia.jpg",
+     "at": "Veintisiete días después",
+     "kw": "27 DÍAS DESPUÉS",
+     "kw_at": 0.3,
+     "kw_dur": 2.4
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    0.0,
+    3.454
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Y aquí hay que desmontar un mito. A Dolores Ibárruri, «Pasionaria», se le atribuye una amenaza aquella tarde: «Este es tu último discurso». No está en el Diario de Sesiones.",
+   "url": "jobs/calvosotelo/voces/v12.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/pasionaria_1936.jpg",
+     "at": "Y aquí hay que desmontar",
+     "lt": [
+      "Dolores Ibárruri, «Pasionaria»",
+      "Diputada del PCE"
+     ],
+     "lt_at": 2.0
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    3.454,
+    9.488
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] El acta sí recoge otras interrupciones suyas. La amenaza solo la contaron después algunos diputados que estaban en la sala. Es un testimonio, no un documento.",
+   "url": "jobs/calvosotelo/voces/v12.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "«Este es tu último discurso»",
+      "left": {
+       "name": "En el Diario de Sesiones",
+       "lines": [
+        "Otras interrupciones suyas, sí"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      },
+      "right": {
+       "name": "En testimonios posteriores",
+       "lines": [
+        "La amenaza atribuida"
+       ],
+       "color": [
+        214,
+        150,
+        60
+       ]
+      }
+     },
+     "at": "El acta sí recoge"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    12.942,
+    11.903
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Lo que nadie discute es el ambiente. Calvo Sotelo creía que su vida corría peligro. Y no era el único que lo pensaba.",
+   "url": "jobs/calvosotelo/voces/v12.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/cs_retrato_vidagallega.jpg",
+     "at": "Lo que nadie discute"
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    24.845,
+    7.235
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 173.0
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] Pasan cuatro semanas. Domingo, doce de julio. Madrid se va a dormir con calor.",
+   "url": "jobs/calvosotelo/voces/v13.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 3",
+      "title": "Domingo, 12 de julio",
+      "sub": "Madrid · diez de la noche",
+      "ai": "jobs/calvosotelo/ai_free/cs_castillo_esquina.jpg"
+     }
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    4.075
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] Pasadas las diez de la noche, el teniente José del Castillo sale de su casa, en la calle de Augusto Figueroa, para entrar de servicio.",
+   "url": "jobs/calvosotelo/voces/v13.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "plano",
+      "image": "jobs/calvosotelo/archivo/img/plano_madrid_1930_16x9.jpg",
+      "title": "Domingo, 12 de julio · 22:00",
+      "points": [
+       {
+        "name": "Augusto Figueroa con Fuencarral",
+        "x": 0.175,
+        "y": 0.608,
+        "pulse": true,
+        "at": 0.8
+       }
+      ],
+      "route": [],
+      "dashed_from": 0,
+      "focus": [
+       0.175,
+       0.608
+      ],
+      "route_at": 1.4,
+      "source": "Plano nuevo de Madrid, 1930 · dominio público · trazado según testimonios"
+     },
+     "at": "Pasadas las diez"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    4.075,
+    10.527
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] Castillo es oficial de la Guardia de Asalto, la policía que la República creó para las calles. Y es algo más: instructor de las milicias de las Juventudes Socialistas.",
+   "url": "jobs/calvosotelo/voces/v13.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/calvosotelo/archivo/img/ahora_19360714_portada.jpg",
+      "title": "El teniente José del Castillo",
+      "lines": [
+       "Ahora, 14-7-1936"
+      ],
+      "source": "Ahora, 14-7-1936 · Universidad Complutense de Madrid (CC BY 4.0)",
+      "focus": [
+       0.0,
+       0.08,
+       0.5,
+       0.75
+      ]
+     },
+     "at": "Castillo es oficial"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/guardia_asalto_1936.jpg",
+     "at": "la policía que la República"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    14.602,
+    10.304
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] En abril, durante unos disturbios, había herido a tiros a un joven tradicionalista. Desde entonces, la derecha radical lo tenía señalado.",
+   "url": "jobs/calvosotelo/voces/v13.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v3b_pontejos_noche.jpg",
+     "at": "En abril"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    24.906,
+    8.615
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] En la esquina con Fuencarral le esperan varios hombres. Le disparan. Muere poco después.",
+   "url": "jobs/calvosotelo/voces/v13.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/esquina_fuencarral_figueroa.jpg",
+     "at": "En la esquina con Fuencarral",
+     "sfx": [
+      "assets/sfx/ej18d/disparo_lejano_resaural.mp3",
+      -30
+     ],
+     "sfx_pre": 0.2
+    }
+   ],
+   "gap": 2.0,
+   "clip": [
+    33.521,
+    6.159
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Quién lo mató, todavía hoy no se sabe con certeza. La mayoría de los historiadores apunta a pistoleros de extrema derecha, falangistas o tradicionalistas.",
+   "url": "jobs/calvosotelo/voces/v14.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_castillo_esquina.jpg",
+     "at": "Quién lo mató"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    10.342
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Y Castillo no era el primero. En mayo habían asesinado al capitán Carlos Faraudo, otro instructor de las milicias socialistas.",
+   "url": "jobs/calvosotelo/voces/v14.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Carlos Faraudo",
+      "role": "Capitán · instructor de milicias socialistas · asesinado en mayo de 1936"
+     },
+     "at": "Y Castillo no era el primero"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    10.342,
+    8.478
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Esa noche, en el cuartel de Pontejos, junto a la Puerta del Sol, se juntan los compañeros de Castillo. Guardias de Asalto y militantes socialistas.",
+   "url": "jobs/calvosotelo/voces/v14.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "plano",
+      "image": "jobs/calvosotelo/archivo/img/plano_madrid_1930_16x9.jpg",
+      "title": "Cuartel de Pontejos",
+      "points": [
+       {
+        "name": "Pontejos · Puerta del Sol",
+        "x": 0.127,
+        "y": 0.877,
+        "pulse": true,
+        "at": 0.6
+       }
+      ],
+      "route": [],
+      "dashed_from": 0,
+      "focus": [
+       0.127,
+       0.877
+      ],
+      "route_at": 1.4,
+      "source": "Plano nuevo de Madrid, 1930 · dominio público · trazado según testimonios"
+     },
+     "at": "Esa noche, en el cuartel"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    18.82,
+    9.256
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] La rabia es de las que no esperan a la justicia. Alguien dice que hay que responder. Y alguien sugiere a quién.",
+   "url": "jobs/calvosotelo/voces/v14.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v3b_pontejos_noche.jpg",
+     "at": "La rabia es"
+    }
+   ],
+   "gap": 1.6,
+   "clip": [
+    28.076,
+    7.604
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Entre ellos está Fernando Condés, capitán de la Guardia Civil. Había participado en la revolución de octubre de mil novecientos treinta y cuatro, acabó en prisión y salió libre con la amnistía de febrero.",
+   "url": "jobs/calvosotelo/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Fernando Condés",
+      "role": "Capitán de la Guardia Civil · implicado en octubre de 1934, amnistiado en febrero de 1936"
+     },
+     "at": "Entre ellos está"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    11.61
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] A Condés le acompañan guardias de Asalto y varios militantes socialistas de «La Motorizada», un grupo armado próximo al dirigente Indalecio Prieto. Uno de ellos, Luis Cuenca, era escolta del propio Prieto.",
+   "url": "jobs/calvosotelo/voces/v15.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/prieto.jpg",
+     "at": "A Condés le acompañan",
+     "lt": [
+      "Indalecio Prieto",
+      "Dirigente socialista"
+     ],
+     "lt_at": 3.0
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Luis Cuenca",
+      "role": "Militante socialista de «La Motorizada» · escolta de Indalecio Prieto"
+     },
+     "at": "Uno de ellos"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    11.61,
+    11.935
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Su primer objetivo es José María Gil-Robles. Van a buscarle, pero no está en su casa.",
+   "url": "jobs/calvosotelo/voces/v15.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/gilrobles_mitin.jpg",
+     "at": "Su primer objetivo"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    23.545,
+    5.416
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Entonces la camioneta sube por la calle de Velázquez. Hacia el número ochenta y nueve.",
+   "url": "jobs/calvosotelo/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "plano",
+      "image": "jobs/calvosotelo/archivo/img/plano_madrid_1930_16x9.jpg",
+      "title": "De Pontejos a Velázquez",
+      "points": [
+       {
+        "name": "Pontejos",
+        "x": 0.127,
+        "y": 0.877
+       },
+       {
+        "name": "Velázquez, 89",
+        "x": 0.576,
+        "y": 0.193,
+        "pulse": true
+       }
+      ],
+      "route": [
+       [
+        0.127,
+        0.877
+       ],
+       [
+        0.576,
+        0.193
+       ]
+      ],
+      "dashed_from": 0,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "route_at": 0.8,
+      "source": "Plano nuevo de Madrid, 1930 · dominio público · trazado según testimonios"
+     },
+     "at": "Entonces la camioneta"
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    28.961,
+    4.879
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] En el portal hay dos policías de escolta. Ven la documentación de Condés, capitán de la Guardia Civil, y les dejan pasar.",
+   "url": "jobs/calvosotelo/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v4_portal_escolta.jpg",
+     "at": "En el portal"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    7.041
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Arriba, Calvo Sotelo desconfía. Pide ver la orden. Le dicen que es una gestión en la Dirección General de Seguridad. La placa de Condés le tranquiliza lo suficiente.",
+   "url": "jobs/calvosotelo/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_escalera.jpg",
+     "at": "Arriba"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    7.041,
+    9.976
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Se viste, se despide de los suyos y baja con ellos. Sube a la camioneta y se sienta en un banco, entre los guardias.",
+   "url": "jobs/calvosotelo/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_hija_cuarto.jpg",
+     "at": "Se viste"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    17.017,
+    7.129
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] La camioneta arranca.",
+   "url": "jobs/calvosotelo/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v1_camioneta_velazquez.jpg",
+     "at": "La camioneta arranca"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    24.146,
+    1.534
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Apenas ha recorrido unas calles cuando Luis Cuenca, sentado detrás, le dispara dos veces en la nuca.\n\nDespués, silencio.",
+   "url": "jobs/calvosotelo/voces/v17.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_interior_camioneta.jpg",
+     "at": "Apenas ha recorrido",
+     "sfx": [
+      "assets/sfx/ej18d/disparo_lejano_resaural.mp3",
+      -30
+     ],
+     "sfx_pre": 0.0
+    }
+   ],
+   "gap": 3.0,
+   "clip": [
+    0.0,
+    9.297
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_reloj.jpg",
+     "at": null
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] La camioneta no va a la Dirección General de Seguridad. Cruza Madrid hacia el este, hasta el cementerio del Este.",
+   "url": "jobs/calvosotelo/voces/v17.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "plano",
+      "image": "jobs/calvosotelo/archivo/img/plano_madrid_1930_16x9.jpg",
+      "title": "13 de julio · madrugada",
+      "points": [
+       {
+        "name": "Velázquez, 89",
+        "x": 0.576,
+        "y": 0.193
+       },
+       {
+        "name": "Velázquez con Ayala",
+        "x": 0.576,
+        "y": 0.291,
+        "pulse": true
+       },
+       {
+        "name": "Hacia el cementerio del Este",
+        "x": 0.985,
+        "y": 0.405,
+        "dx": -18
+       }
+      ],
+      "route": [
+       [
+        0.576,
+        0.193
+       ],
+       [
+        0.576,
+        0.291
+       ],
+       [
+        0.985,
+        0.405
+       ]
+      ],
+      "dashed_from": 0,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "route_at": 0.5,
+      "source": "Plano nuevo de Madrid, 1930 · dominio público · trazado según testimonios"
+     },
+     "at": "La camioneta no va"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    9.297,
+    7.3
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Allí, de madrugada, entregan el cuerpo en el depósito como el de un desconocido. Y se marchan.",
+   "url": "jobs/calvosotelo/voces/v17.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v5b_cementerio_alba.jpg",
+     "at": "Allí, de madrugada"
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    16.596,
+    6.284
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] ¿Sabía Condés que aquella detención iba a terminar así? El historiador Hugh Thomas pensaba que probablemente no. Otros creen que una detención de madrugada, sin orden judicial, solo podía acabar de una manera.",
+   "url": "jobs/calvosotelo/voces/v18.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "¿Sabía Condés cómo acabaría?",
+      "left": {
+       "name": "Probablemente no",
+       "lines": [
+        "Hugh Thomas"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      },
+      "right": {
+       "name": "Solo podía acabar así",
+       "lines": [
+        "Otros historiadores"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      }
+     },
+     "at": "¿Sabía Condés"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    14.26
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] Años después, el dirigente socialista Juan-Simeón Vidarte contó en sus memorias que, horas más tarde, Condés se presentó ante él, descompuesto. «Anoche matamos a Calvo Sotelo», le dijo. Y añadió que esa no había sido su intención.",
+   "url": "jobs/calvosotelo/voces/v18.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Anoche matamos a Calvo Sotelo.",
+      "attrib": "Fernando Condés, según Juan-Simeón Vidarte · «Todos fuimos culpables» (1973)"
+     },
+     "at": "Anoche matamos"
+    }
+   ],
+   "gap": 1.6,
+   "clip": [
+    14.26,
+    16.62
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] Lunes trece de julio. La familia lleva horas buscándole por comisarías y hospitales.",
+   "url": "jobs/calvosotelo/voces/v19.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 4",
+      "title": "Dos entierros",
+      "sub": "Madrid · 13-15 de julio de 1936",
+      "ai": "jobs/calvosotelo/ai_free/cs_madrid_alba.jpg"
+     }
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    5.782
+   ],
+   "lead": 3.0
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] Por la mañana, en el depósito del cementerio del Este, identifican el cadáver.",
+   "url": "jobs/calvosotelo/voces/v19.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v5b_cementerio_alba.jpg",
+     "at": "Por la mañana"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    5.782,
+    4.955
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] Madrid se despierta con dos asesinatos en menos de doce horas. Uno cometido por pistoleros de derechas. El otro, por un grupo que salió de un cuartel de la policía del Estado.",
+   "url": "jobs/calvosotelo/voces/v19.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/calvosotelo/archivo/img/ahora_19360714_p3.jpg",
+      "title": "Ahora · 14 de julio de 1936",
+      "lines": [],
+      "source": "Ahora, 14-7-1936 · Universidad Complutense de Madrid (CC BY 4.0)",
+      "focus": [
+       0.0,
+       0.03,
+       1.0,
+       0.33
+      ]
+     },
+     "at": "Madrid se despierta"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    10.736,
+    10.963
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] El Gobierno condena los dos crímenes, cierra los locales de Renovación Española, el partido de Calvo Sotelo, y también los de la CNT. Y decide suspender las sesiones de las Cortes durante unos días.",
+   "url": "jobs/calvosotelo/voces/v19.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/calvosotelo/archivo/img/ahora_19360714_p3.jpg",
+      "title": "Clausura de centros",
+      "lines": [
+       "Renovación Española y sindicatos de la CNT"
+      ],
+      "source": "Ahora, 14-7-1936 · Universidad Complutense de Madrid (CC BY 4.0)",
+      "focus": [
+       0.0,
+       0.3,
+       1.0,
+       0.18
+      ]
+     },
+     "at": "El Gobierno condena"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    21.699,
+    12.008
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] Al mismo tiempo, impone la censura. La prensa no puede contar libremente qué ha pasado.",
+   "url": "jobs/calvosotelo/voces/v19.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_censor.jpg",
+     "at": "Al mismo tiempo"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    33.707,
+    5.753
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] Para la derecha, ya no hay matices. Si un diputado puede ser sacado de su casa por la policía y asesinado en una camioneta oficial, ¿qué ley protege a nadie?",
+   "url": "jobs/calvosotelo/voces/v19.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_camioneta_alba.jpg",
+     "at": "Para la derecha",
+     "kw": "¿QUÉ LEY PROTEGE A NADIE?",
+     "kw_at": 3.5,
+     "kw_dur": 3.0
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    39.459,
+    9.741
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Martes, catorce de julio. Dos entierros en el mismo cementerio, casi a la misma hora.",
+   "url": "jobs/calvosotelo/voces/v20.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_entierro_castillo.jpg",
+     "at": "Martes, catorce"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    6.452
+   ],
+   "amb": {
+    "file": "assets/sfx/ej18d/multitud_exterior_vilaplana.mp3",
+    "db": -33
+   }
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] El de Castillo, con puños en alto y banderas rojas. El de Calvo Sotelo, con brazos en alto y miles de personas que no caben en el recinto.",
+   "url": "jobs/calvosotelo/voces/v20.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_entierro_cs.jpg",
+     "at": "El de Calvo Sotelo"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    6.452,
+    8.882
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Ante su tumba, el monárquico Antonio Goicoechea pronuncia un juramento: imitar su ejemplo, vengar su muerte, salvar a España.",
+   "url": "jobs/calvosotelo/voces/v20.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/goicoechea.jpg",
+     "at": "Ante su tumba",
+     "lt": [
+      "Antonio Goicoechea",
+      "Jefe de Renovación Española"
+     ],
+     "lt_at": 1.2
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    15.334,
+    9.213
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] A la salida hay tiroteos con los guardias de Asalto. Hay varios muertos.",
+   "url": "jobs/calvosotelo/voces/v20.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_tiroteo.jpg",
+     "at": "A la salida",
+     "sfx": [
+      "assets/sfx/ej18d/disparo_lejano_resaural.mp3",
+      -30
+     ],
+     "sfx_pre": 0.1
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    24.546,
+    4.644
+   ],
+   "amb": {
+    "file": "assets/sfx/ej18d/multitud_exterior_vilaplana.mp3",
+    "db": -33
+   }
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Miércoles, quince de julio. Las Cortes no se reúnen, pero sí su Diputación Permanente. Y allí habla Gil-Robles.",
+   "url": "jobs/calvosotelo/voces/v20.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_diputacion.jpg",
+     "at": "Miércoles, quince"
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    29.19,
+    8.49
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[lectura] Cuando la vida de los ciudadanos está a merced del primer pistolero, cuando el Gobierno es incapaz de poner fin a este estado de cosas, no pretendáis que las gentes crean ni en la legalidad ni en la democracia.",
+   "url": "jobs/calvosotelo/voces/v21.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Cuando la vida de los ciudadanos está a merced del primer pistolero […] no pretendáis que las gentes crean ni en la legalidad ni en la democracia.",
+      "attrib": "Gil-Robles · Diputación Permanente, 15-7-1936 · lectura actual del Diario de Sesiones"
+     }
+    }
+   ],
+   "gap": 1.4
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] Le contesta el secretario general del Partido Comunista, José Díaz.",
+   "url": "jobs/calvosotelo/voces/v22.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/jose_diaz.jpg",
+     "at": "Le contesta",
+     "lt": [
+      "José Díaz",
+      "Secretario general del PCE"
+     ],
+     "lt_at": 1.0
+    }
+   ],
+   "gap": 1.4
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[lectura] Condenamos todo atentado. ¿Por qué no se levanta aquí el señor Gil-Robles a decir con toda sinceridad que condena también a fondo el atentado contra el teniente Castillo?",
+   "url": "jobs/calvosotelo/voces/v23.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Condenamos todo atentado. ¿Por qué no se levanta aquí el señor Gil-Robles a decir que condena también el atentado contra el teniente Castillo?",
+      "attrib": "José Díaz · Diputación Permanente, 15-7-1936 · lectura actual del Diario de Sesiones"
+     }
+    }
+   ],
+   "gap": 1.6
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Los dos hablan de crímenes. Ninguno habla ya de convivir.",
+   "url": "jobs/calvosotelo/voces/v24.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_diputacion.jpg",
+     "at": "Los dos hablan"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    4.087
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Y mientras discutían en Madrid, un pequeño avión inglés ya esperaba en Canarias.",
+   "url": "jobs/calvosotelo/voces/v24.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_rapide_gando.jpg",
+     "at": "Y mientras discutían"
+    }
+   ],
+   "gap": 2.0,
+   "clip": [
+    4.087,
+    5.033
+   ]
+  },
+  {
+   "k": "B",
+   "track": "guerra"
+  },
+  {
+   "k": "N",
+   "n": 25,
+   "text": "[serious] Para responder a la pregunta de este documental, hay que mirar el calendario. No el del crimen. El de los conspiradores.",
+   "url": "jobs/calvosotelo/voces/v25.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 5",
+      "title": "El avión que ya volaba",
+      "sub": "Mayo-julio de 1936",
+      "ai": "jobs/calvosotelo/ai_free/cs_rapide_croydon.jpg"
+     }
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    7.43
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 25,
+   "text": "[serious] Veinticinco de mayo. El general Emilio Mola, desde Pamplona, firma su primera instrucción reservada para un golpe de Estado.",
+   "url": "jobs/calvosotelo/voces/v25.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/mola.jpg",
+     "at": "Veinticinco de mayo",
+     "lt": [
+      "General Emilio Mola",
+      "«El Director» de la conspiración"
+     ],
+     "lt_at": 1.0
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    7.43,
+    7.84
+   ]
+  },
+  {
+   "k": "N",
+   "n": 25,
+   "text": "[serious] Primero de julio. En Roma, monárquicos españoles firman contratos para comprar aviones italianos.",
+   "url": "jobs/calvosotelo/voces/v25.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_mola_mesa.jpg",
+     "at": "Primero de julio"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    15.27,
+    6.269
+   ]
+  },
+  {
+   "k": "N",
+   "n": 25,
+   "text": "[serious] Nueve de julio. En Londres, el corresponsal de ABC Luis Bolín alquila, con dinero del banquero Juan March, un avión: un De Havilland Dragon Rapide. Su misión: recoger en Canarias al general Francisco Franco y llevarlo a Marruecos.",
+   "url": "jobs/calvosotelo/voces/v25.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_rapide_croydon.jpg",
+     "at": "Nueve de julio"
+    },
+    {
+     "image": "jobs/calvosotelo/archivo/img/dragon_rapide_museo.jpg",
+     "at": "Su misión",
+     "lt": [
+      "Dragon Rapide G-ACYR",
+      "El avión de Franco · hoy en el Museo del Aire"
+     ],
+     "lt_at": 0.3
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    21.539,
+    15.006
+   ]
+  },
+  {
+   "k": "N",
+   "n": 25,
+   "text": "[serious] Once de julio. El Dragon Rapide despega del aeródromo de Croydon, en Londres.\n\nEs decir: dos días antes de que mataran a Calvo Sotelo, el avión de Franco ya estaba en el aire. El catorce aterriza en Gran Canaria.",
+   "url": "jobs/calvosotelo/voces/v25.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "El calendario de la conspiración",
+      "events": [
+       [
+        "25 may",
+        "Instrucción de Mola"
+       ],
+       [
+        "1 jul",
+        "Aviones en Roma"
+       ],
+       [
+        "9 jul",
+        "Se alquila el avión"
+       ],
+       [
+        "11 jul",
+        "Despega de Croydon"
+       ],
+       [
+        "13 jul",
+        "Asesinato de Calvo Sotelo"
+       ],
+       [
+        "14 jul",
+        "Llega a Gran Canaria"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "Once de julio"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_rapide_gando.jpg",
+     "at": "Es decir",
+     "kw": "EL AVIÓN YA VOLABA",
+     "kw_at": 3.0,
+     "kw_dur": 2.6
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    36.545,
+    13.38
+   ]
+  },
+  {
+   "k": "N",
+   "n": 25,
+   "text": "[serious] El golpe no nació aquella noche. Llevaba semanas preparándose. Y el propio Calvo Sotelo lo sabía: estaba en contacto con los militares conspiradores y, según el historiador Ángel Viñas, les había empujado a actuar.",
+   "url": "jobs/calvosotelo/voces/v25.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/franco_mola_burgos.jpg",
+     "at": "El golpe no nació"
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    49.926,
+    13.434
+   ]
+  },
+  {
+   "k": "N",
+   "n": 26,
+   "text": "[serious] Entonces, ¿qué cambió el trece de julio?",
+   "url": "jobs/calvosotelo/voces/v26.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_mola_mesa.jpg",
+     "at": "Entonces, ¿qué cambió"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    3.196
+   ]
+  },
+  {
+   "k": "N",
+   "n": 26,
+   "text": "[serious] Mola tenía la trama, pero no tenía a todos. Muchos oficiales dudaban. Y uno de los más importantes, Francisco Franco, había dudado hasta el último momento.",
+   "url": "jobs/calvosotelo/voces/v26.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/mola.jpg",
+     "at": "Mola tenía la trama"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    3.196,
+    11.201
+   ]
+  },
+  {
+   "k": "N",
+   "n": 26,
+   "text": "[serious] El veintitrés de junio, Franco, comandante general de Canarias, había escrito una carta al propio Casares Quiroga: le avisaba del malestar del Ejército y se ofrecía, entre líneas, a contenerlo. Casares no contestó.",
+   "url": "jobs/calvosotelo/voces/v26.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_carta_franco.jpg",
+     "at": "El veintitrés de junio"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    14.396,
+    12.562
+   ]
+  },
+  {
+   "k": "N",
+   "n": 26,
+   "text": "[serious] Los conspiradores, cansados de sus vacilaciones, le pusieron un apodo burlón: «Miss Canarias mil novecientos treinta y seis».",
+   "url": "jobs/calvosotelo/voces/v26.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "«Miss Canarias 1936»",
+      "attrib": "Apodo de Franco entre los conspiradores"
+     },
+     "at": "Los conspiradores, cansados"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    26.958,
+    10.33
+   ]
+  },
+  {
+   "k": "N",
+   "n": 26,
+   "text": "[serious] Para historiadores como Stanley Payne, el asesinato fue lo que terminó de decidir a Franco y a muchos indecisos. Para otros, como Ángel Viñas, Franco ya estaba comprometido y el crimen solo le dio un argumento.",
+   "url": "jobs/calvosotelo/voces/v26.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "¿Qué decidió a Franco?",
+      "left": {
+       "name": "Stanley Payne",
+       "lines": [
+        "El crimen le decidió"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      },
+      "right": {
+       "name": "Ángel Viñas",
+       "lines": [
+        "Ya estaba comprometido"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      }
+     },
+     "at": "Para historiadores como"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    37.288,
+    13.383
+   ]
+  },
+  {
+   "k": "N",
+   "n": 26,
+   "text": "[serious] Y en Canarias ocurre algo extraño. Franco vive en Tenerife, pero el avión le espera en Gran Canaria. El dieciséis de julio muere de un disparo el general Amado Balmes, jefe militar de Las Palmas. La versión oficial: un accidente al limpiar su pistola. Ángel Viñas sostiene que fue un asesinato. Lo cierto es que el entierro dio a Franco el motivo perfecto para viajar a Gran Canaria.",
+   "url": "jobs/calvosotelo/voces/v26.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_rapide_gando.jpg",
+     "at": "Y en Canarias ocurre"
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    50.672,
+    24.128
+   ]
+  },
+  {
+   "k": "N",
+   "n": 27,
+   "text": "[serious] Lo que sí está documentado es que los conspiradores aceleraron sus planes. El diecisiete de julio, por la tarde, se subleva la guarnición de Melilla.",
+   "url": "jobs/calvosotelo/voces/v27.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "map",
+      "title": "17-19 de julio de 1936",
+      "bbox": [
+       -10.5,
+       34.6,
+       4.5,
+       44.2
+      ],
+      "pulse": true,
+      "points": [
+       {
+        "name": "Melilla",
+        "lon": -2.94,
+        "lat": 35.29
+       },
+       {
+        "name": "Tetuán",
+        "lon": -5.37,
+        "lat": 35.57
+       },
+       {
+        "name": "Madrid",
+        "lon": -3.7,
+        "lat": 40.42
+       }
+      ],
+      "arrows": [],
+      "links": []
+     },
+     "at": "Lo que sí está documentado"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    9.111
+   ]
+  },
+  {
+   "k": "N",
+   "n": 27,
+   "text": "[serious] Al día siguiente, Franco despega de Gran Canaria en aquel mismo Dragon Rapide, rumbo a Marruecos.",
+   "url": "jobs/calvosotelo/voces/v27.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/franco_mola_burgos.jpg",
+     "at": "Al día siguiente"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    9.111,
+    6.031
+   ]
+  },
+  {
+   "k": "N",
+   "n": 27,
+   "text": "[serious] Habían pasado cuatro días.",
+   "url": "jobs/calvosotelo/voces/v27.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 4,
+      "label": "días entre el crimen y la sublevación"
+     },
+     "at": "Habían pasado"
+    }
+   ],
+   "gap": 2.2,
+   "clip": [
+    15.142,
+    2.218
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 2.6,
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/montana_1936.jpg",
+     "at": null
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 114.0
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] Entonces, volvamos a la pregunta. ¿Provocó este crimen la Guerra Civil?",
+   "url": "jobs/calvosotelo/voces/v28.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 6",
+      "title": "Lo que cambió aquella noche",
+      "sub": "La respuesta",
+      "ai": "jobs/calvosotelo/ai_free/cs_velazquez_vacia.jpg"
+     }
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    4.955
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] Con los documentos en la mano, la respuesta es no. La conspiración existía antes, tenía fecha, dinero y un avión.",
+   "url": "jobs/calvosotelo/voces/v28.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Antes del 13 de julio",
+      "items": [
+       [
+        "Fecha",
+        "plan de Mola, 25 de mayo"
+       ],
+       [
+        "Dinero",
+        "aviones contratados en Roma"
+       ],
+       [
+        "Avión",
+        "despega de Londres el 11 de julio"
+       ]
+      ]
+     },
+     "at": "Con los documentos"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    4.955,
+    7.869
+   ]
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] Pero eso no lo convierte en un detalle. Aquella noche se rompió algo que ninguna conspiración podía romper por sí sola.",
+   "url": "jobs/calvosotelo/voces/v28.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_interior_camioneta.jpg",
+     "at": "Pero eso no lo convierte"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    12.823,
+    7.338
+   ]
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] Hasta entonces, la violencia política la ejercían pistoleros. El trece de julio, la ejerció un grupo salido de un cuartel del Estado, con un vehículo oficial y un capitán de la Guardia Civil al frente.",
+   "url": "jobs/calvosotelo/voces/v28.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_v1_camioneta_velazquez.jpg",
+     "at": "Hasta entonces"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    20.161,
+    12.005
+   ]
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] Y la víctima era el jefe de la oposición, el mismo hombre al que el presidente del Gobierno había hecho responsable de lo que pudiera ocurrir.",
+   "url": "jobs/calvosotelo/voces/v28.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/cs_retrato_vidagallega.jpg",
+     "at": "Y la víctima era"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    32.165,
+    8.153
+   ]
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] Para millones de españoles que no querían una guerra, fue la prueba de que el Gobierno ya no podía protegerles. Para los conspiradores, fue la mejor bandera que podían soñar.",
+   "url": "jobs/calvosotelo/voces/v28.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/montana_1936.jpg",
+     "at": "Para millones",
+     "lt": [
+      "Cuartel de la Montaña, Madrid",
+      "20 de julio de 1936"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    40.319,
+    10.081
+   ]
+  },
+  {
+   "k": "N",
+   "n": 29,
+   "text": "[serious] El historiador Roberto Villa García añade otra cosa: los dirigentes socialistas no aprobaron aquel crimen, pero protegieron a sus autores, porque no querían desarmar a sus milicias ante una guerra que ya daban por segura.",
+   "url": "jobs/calvosotelo/voces/v29.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Roberto Villa García",
+      "role": "Historiador · Universidad Rey Juan Carlos"
+     },
+     "at": "El historiador Roberto"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    12.997
+   ]
+  },
+  {
+   "k": "N",
+   "n": 29,
+   "text": "[serious] Fernando Condés murió el veintitrés de julio, combatiendo en la sierra de Madrid, en Somosierra. Luis Cuenca murió también en aquellos primeros días de guerra. Ninguno de los dos llegó a ser juzgado.",
+   "url": "jobs/calvosotelo/voces/v29.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Qué fue de ellos",
+      "items": [
+       [
+        "Condés",
+        "muere el 23-7-1936 en Somosierra"
+       ],
+       [
+        "Cuenca",
+        "muere en los primeros días de la guerra"
+       ],
+       [
+        "Juicio",
+        "ninguno de los dos"
+       ]
+      ]
+     },
+     "at": "Fernando Condés murió"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    12.997,
+    12.164
+   ]
+  },
+  {
+   "k": "N",
+   "n": 29,
+   "text": "[serious] Calvo Sotelo se convirtió en el «protomártir» del bando nacional. El franquismo le levantó un monumento en Madrid, en la plaza de Castilla.",
+   "url": "jobs/calvosotelo/voces/v29.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/monumento_calvo_sotelo.jpg",
+     "at": "Calvo Sotelo se convirtió"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    25.162,
+    8.742
+   ]
+  },
+  {
+   "k": "N",
+   "n": 29,
+   "text": "[serious] Noventa años después, la camioneta diecisiete sigue siendo un espejo. Cada uno ve en ella la culpa del otro.",
+   "url": "jobs/calvosotelo/voces/v29.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/tumba_castillo.jpg",
+     "at": "Noventa años después"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    33.904,
+    7.541
+   ]
+  },
+  {
+   "k": "N",
+   "n": 29,
+   "text": "[serious] Visto con los documentos, la conclusión de DocuVox es esta: el crimen no fue la causa de la guerra. Fue el momento en que dejó de parecer evitable.",
+   "url": "jobs/calvosotelo/voces/v29.mp3",
+   "shots": [
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_camioneta_alba.jpg",
+     "at": "Visto con los documentos"
+    }
+   ],
+   "gap": 2.4,
+   "clip": [
+    41.445,
+    9.675
+   ]
+  },
+  {
+   "k": "N",
+   "n": 30,
+   "text": "[serious] Cuatro días después, España estaba en guerra. Y en apenas dos meses, el Gobierno tomaría la decisión más discutida de toda la contienda: sacar el oro del Banco de España. Esa historia te espera aquí.",
+   "url": "jobs/calvosotelo/voces/v30.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/montana_1936.jpg",
+     "at": "Cuatro días después"
+    },
+    {
+     "ai": "jobs/calvosotelo/ai_free/cs_madrid_alba.jpg",
+     "at": "Y en apenas dos meses"
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    0.0,
+    11.07
+   ]
+  },
+  {
+   "k": "N",
+   "n": 30,
+   "text": "[serious] En DocuVox estamos reconstruyendo, capítulo a capítulo, el camino a mil novecientos treinta y seis con los documentos de la época, sin quitar a nadie la parte que le toca. Si quieres ver el siguiente, suscríbete.",
+   "url": "jobs/calvosotelo/voces/v30.mp3",
+   "shots": [
+    {
+     "image": "jobs/calvosotelo/archivo/img/urumea_mitin.jpg",
+     "at": "En DocuVox"
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    11.07,
+    13.49
+   ]
+  }
+ ]
 }

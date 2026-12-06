@@ -91,11 +91,21 @@ Las cuotas de referencia vienen de pilotos con un solo episodio de cada tipo: so
   o se reduce. El título cortado por el borde es el defecto más visible y más barato de evitar.
 - Los rótulos de nombre solo aparecen si ese nombre suena en ±2 s. Si no, se retiran solos.
 
-### Puerta 6 · Música
-- Cada capa musical corresponde a la emoción de su tramo. Una capa que no cambia en diez minutos
-  aplana el episodio.
-- La música baja bajo la voz y respira en los silencios marcados.
-- Se elige antes que nada visual, porque marca el ritmo del montaje.
+### Puerta 6 · Música y sonido (EJ18-D: ahora lo hace el motor, no solo lo dice el manual)
+- **Plan musical** en `plan.md`: tema del episodio (o de la colección), motivos, apertura, tensión, transiciones,
+  reflexión, tramos **sin música** y cierre. Cada pista con procedencia, licencia de la **composición** y de la
+  **grabación** por separado y ficha en `assets/musica/<pista>.json` (`docs/RECURSOS.md`).
+- **Ducking obligatorio** en `job.json`: `"audio": {"duck": {"up": -21, "down": -29.5, ...}}`. La música baja bajo la voz y
+  **sube sola** en pausas y respiros. Sin `duck` el motor usa el nivel fijo antiguo (en EJ18-B, −37 dB: inaudible).
+- Entrada elegida de cada pista: `{"k": "B", "track": "tema", "offset": 0}`; se escoge con `fabrica/escucha.py`
+  (tramos de calma para ir bajo voz, subidas para revelaciones) y se manda una **muestra breve al creador**:
+  el agente mide, no oye.
+- **Diseño sonoro:** ambiente por unidad (`"amb": {"file": "assets/sfx/...", "db": -33}`) y efectos puntuales por plano
+  (`"sfx": [archivo, dB]`). Todo efecto vive en el repo con su ficha al lado (`<archivo>.json`). Solo si aporta
+  información o tensión; nada genérico ni anacrónico; un sonido recreado que pueda pasar por registro auténtico se
+  declara como recreación.
+- El motor escribe `out/mezcla.json` (música presente %, nivel bajo la voz, nivel en pausas, respiros) y la revisión
+  cruzada lo enseña. La aceptación final de la mezcla exige escucha humana.
 
 ### Puerta 7 · Render y comprobación
 - Se abren **todas** las hojas `sincronia_NN.jpg`.
@@ -165,6 +175,27 @@ Son **capacidades**, no agentes ni documentos obligatorios. Cada una se resuelve
 
 **Plan narrativo (para los especialistas visuales y sonoros).** Por cada bloque del guion, una línea: *qué debe entender* el espectador, *qué debe sentir*, y *qué aporta la imagen que la voz no da* (o «sostener / silencio»). Va en el `plan.md` del job y es lo único que los demás roles necesitan para elegir imagen, prompt, animación, voz y música.
 
+**Plan de tiempo audiovisual (EJ18-D, contra el efecto «metralleta»).** El guion marca, con intención, dónde respira el
+documental, y `build.py` lo traduce a unidades del motor:
+
+| Momento | Qué se hace | En el job |
+|---|---|---|
+| Pregunta, revelación, cita fuerte | pausa perceptible; la música sube | `"gap": 2.0` en la unidad, o unidad `M` sin pista |
+| Cambio de época, lugar o capítulo | apertura gráfica sobre imagen + cambio de pista; el título **sigue en pantalla mientras la voz lo dice** | `B` con `offset` + tarjeta `capitulo` como primer plano de la unidad de voz con `"lead": 3` (segundos sin voz antes de hablar). El motor avisa si el título se va y la voz lo repite |
+| Pregunta destacada | se prepara con una pausa, aparece **una sola vez**, se deja leer y después queda un espacio | `kw` en un plano; el siguiente respiro sin texto. Repetir el mismo `kw` o `lt` en planos seguidos **bloquea** |
+| Tras una explicación compleja | 2–4 s de imagen y música sin voz | `{"k": "M", "secs": 3, "shots": [...]}` |
+| Arranque en frío / secuencia visual | ambiente y música antes de la primera palabra | `M` con `amb` |
+| Presentación de un documento | el documento se ve antes de leerlo | plano `doc` con ancla un poco antes |
+| Entre párrafos | respiración natural de la voz | `"pause_stretch": 1.0` (no comprimir pausas) |
+
+Una frase larga se parte en dos unidades con `"clip": [inicio, duración]` sobre la misma voz: no cuesta voz nueva.
+La duración de cada pausa sale del contenido y la emoción; no hay intervalos fijos. La «Arquitectura vocal» (narrador,
+lectores de documentos, citas) y sus reglas están en la sección «Audio».
+
+**Colaboración en un solo flujo:** guionista (pregunta, giros, pausas en el guion) → dirección audiovisual (plan narrativo y
+de tiempo) → tecnología creativa (qué recurso o herramienta) → prompts (imágenes IA) → arte (componentes del Design System)
+→ voz y sonido (voces, música, efectos, mezcla) → montaje (`build.py`, casting) → calidad (revisión, hojas, mezcla, escucha).
+
 ## Clasificación de controles (EJ17)
 | Clase | Qué es | Controles | Cómo actúan |
 |---|---|---|---|
@@ -180,9 +211,26 @@ Son **capacidades**, no agentes ni documentos obligatorios. Cada una se resuelve
 ## Audio: lo técnico y lo artístico
 - **Técnico (código, `metricas.py audio`):** sonoridad integrada −18…−14 LUFS (pauta del canal −16), pico real ≤ −1 dBTP, silencios >2 s, desfase de locución fija (`prevuelo.py audio`), integridad del MP3 de cada voz (`voces.py`).
 - **Artístico (requiere escucha; el agente no puede escuchar):** naturalidad e interpretación de la voz, ritmo de respiración, adecuación de la banda sonora a cada escena, mezcla de efectos y ambientes. El informe lo marca «escucha pendiente» y se pide una escucha al creador, nunca se da por válido.
+- **Arquitectura vocal (EJ18-D):** un narrador con autoridad (Pepe García en historia y política) y, cuando aporte contexto,
+  contraste o emoción, **voces de lectura** para documentos, discursos y cartas. Reglas: la lectura sintética se rotula
+  «Lectura dramatizada» y nunca se procesa para parecer una grabación de época; no se inventan testimonios ni
+  declaraciones de expertos; una grabación auténtica solo si tiene ficha y licencia. Proveedor principal: **ElevenLabs**
+  (narrador Pepe García; otras voces de la cuenta para lecturas dramatizadas, documentos y registros distintos, elegidas por
+  calidad, interpretación, naturalidad, pronunciación y género). Piper (gratis) quedó **descartado** por falta de
+  naturalidad (escucha del creador, EJ18-D); MiniMax es candidato a evaluación y posible migración futura
+  (`catalogo.py ficha minimax_tts`). No se cambia de proveedor sin esa evaluación. Pronunciaciones: `docs/LECCIONES_PUBLICACION.md`.
 - **Criterios de dirección:** voz según género (grave y sobria para historia/política, más ligera para ciencia); eleven_v4 con puntuación que dirija el ritmo; pausas y silencios decididos por el guion (N/R/P), no por relleno; música elegida **antes** del montaje, una capa por emoción, baja bajo la voz; efectos solo si aportan información o tensión.
 
 ## Rendimiento y tokens
+- **Continuidad (EJ18-D, causa de las interrupciones de EJ18-B):** el trabajo solo avanza mientras dura un turno del agente; un
+  workflow de Actions sigue solo, pero nadie recoge su resultado si el turno ya terminó, y en la interfaz no se ve «Ejecutando».
+  Receta: (1) mantener el turno vivo durante las esperas con consultas en primer plano (`until`/`sleep` ≤ 10 min por llamada) en
+  lugar de cerrar el turno; (2) mientras corre Actions, avanzar trabajo independiente en local (documentación, fichas, ensayo);
+  (3) `jobs/<id>/ESTADO.md` con hecho / en curso (id de la ejecución) / pendiente / siguiente acción, actualizado en cada hito;
+  (4) solo si la espera supera la sesión, aviso programado (`send_later`) que reanuda desde `ESTADO.md`. Al usuario se le dice
+  siempre cuál de estos estados hay: trabajo en ejecución, operación externa pendiente (id), tarea programada, bloqueo real o
+  turno terminado.
+- **Ensayo local antes de Actions (EJ18-D):** `python3 fabrica/ensayo.py jobs/<id>` reproduce en segundos las comprobaciones deterministas (recursos, tarjetas, repeticiones, planos largos/cortos, rótulos, respiros y mezcla) con alineación proporcional. En EJ18-B cada defecto se descubría en un casting de Actions distinto (seis castings); el ensayo los adelanta a una sola pasada local.
 - **Carga bajo demanda:** el contexto fijo es `CLAUDE.md` (≤60 líneas, lo comprueba R22). Todo lo demás se abre solo en su paso: catálogo (`catalogo.py lista`), manual (`DOCUMENTO_MAESTRO.md` por sección), Design System, RECURSOS (por sección). No se pegan documentos enteros en el contexto.
 - **Determinista antes que modelo:** alineación, anclas, revisión, licencias, métricas y regresión son código; el modelo decide guion, casting y juicio editorial. Tareas independientes en paralelo (casting por lotes, voces).
 - **Evitar trabajo repetido:** la caché de planos por contenido se conserva entre ejecuciones (`/tmp/fabrica_work/shots` en la caché de Actions); lo ya generado (voces, imágenes aprobadas) no se regenera; el pre-vuelo falla antes de gastar render.
@@ -190,6 +238,12 @@ Son **capacidades**, no agentes ni documentos obligatorios. Cada una se resuelve
 
 ## Investigación permanente de tecnologías
 `python3 fabrica/catalogo.py lista|ficha|registra|prueba` (50 entradas: recursos, modelos de imagen, voces, vídeo IA, música generativa, motion, herramientas). Protocolo (en la cabecera del módulo): consultar el catálogo → si no hay ajuste, buscar y registrar candidata → probarla **aislada** en rama `prueba-<id>` sin gastar sin permiso → adoptar solo con ventaja medida (calidad, coste, velocidad, fiabilidad) y licencia comercial verificada → descartar con evidencia. Prioridad: gratis y código abierto; de pago de bajo coste cuando el beneficio lo justifique y con permiso explícito para ese gasto (clips de vídeo IA).
+
+**Líneas abiertas de investigación (EJ18-D, bajo demanda):** mapas históricos y geográficos (punto de partida aceptado: `map` con
+`pulse`/`links`), motion graphics y animación, documentos animados, retratos y archivo histórico (Biblioteca Virtual de Prensa
+Histórica, Hemeroteca de la BNE, Memòria Digital de Catalunya), composición cinematográfica (`parallax.py` 2,5D sin usar aún),
+recursos gratuitos, música y efectos. Se evalúa por utilidad real, calidad, coste e integración; la investigación de red se
+ejecuta en Actions con `pruebas/` y el workflow `pruebas-fuentes` (salida en la rama `out-pruebas`).
 
 ## Roadmap de crecimiento (fases siguientes; solo ganchos, nada de esto se activa en EJ17)
 Inteligencia de mercado y selección de temas (vidIQ outliers/keywords) · títulos y miniaturas con test de Studio (`MINIATURAS.md`) · analítica de YouTube (medición a 48 h y 7 días → `metricas.py`) · Shorts y redes (`shorts.py`, `publish.py`) · audio para iVoox/Spotify (MP3 propio, `LECCIONES_PUBLICACION.md`) · monetización y expansión (a definir por el creador).
@@ -213,7 +267,8 @@ reintentos y correcciones técnicas; perfil de pantalla; orden de tandas. **Se d
 Todas las credenciales y sesiones están en el Chrome externo: no se piden secretos. Lo publicable se optimiza para retención y suscripciones (ver `CLAUDE.md`).
 
 ### Línea editorial
-Rige el criterio de `CLAUDE.md`. Puerta de guion y de revisión cruzada: el tono sigue la línea vigente para el tipo de tema y NO hay datos sin fuente ni atribuciones inventadas. Un dato dudoso bloquea.
+Rige `docs/CARTA_EDITORIAL.md` (desde EJ18-D): las cinco decisiones del plan narrativo (pregunta, ángulo, tesis provisional,
+mejor argumento contrario, conclusión) y la tabla de categorías de afirmación en `verificacion.md`. Puerta de guion y de revisión cruzada: el tono sigue la línea vigente para el tipo de tema y NO hay datos sin fuente ni atribuciones inventadas. Un dato dudoso bloquea.
 
 ### Shorts (puerta 9) · `python3 fabrica/shorts.py jobs/<id> --dir out` desde `jobs/<id>/shorts.json`; reglas en `docs/SHORTS.md`. «Vídeo relacionado» en Studio es obligatorio.
 ### Lecciones de publicación: `docs/LECCIONES_PUBLICACION.md`. Aprendizajes de los pilotos: `docs/APRENDIZAJES_PILOTOS.md`.

@@ -12,21 +12,21 @@
    "disponibilidad": "conector MCP en sesión",
    "fiabilidad": "URLs firmadas caducan ~2 h: se versionan con el workflow voces",
    "automatizable": "sí (voces.py)",
-   "evidencia": "docs/PRODUCCION.md · Voces",
+   "evidencia": "docs/PRODUCCION.md · Voces · EJ18-D: proveedor principal también para lecturas dramatizadas y de documentos (otras voces de la cuenta)",
    "actualizado": "2026-12-05"
   },
   {
    "id": "minimax_tts",
    "categoria": "voz",
    "nombre": "MiniMax TTS (workflow archivado)",
-   "estado": "vigilar",
+   "estado": "candidata",
    "coste": null,
    "calidad": null,
    "licencia": null,
    "disponibilidad": ".github/workflows_archivo/minimax-prueba.yml",
    "fiabilidad": null,
    "automatizable": "parcial",
-   "evidencia": "prueba puntual sin registro de resultado",
+   "evidencia": "prueba puntual sin registro de resultado · EJ18-D: candidata a evaluación futura y posible migración; no se cambia el proveedor principal (decisión del creador, 6-12-2026)",
    "actualizado": "2026-12-05"
   },
   {
@@ -146,14 +146,14 @@
    "id": "voz_pepe_garcia",
    "categoria": "voz",
    "nombre": "ElevenLabs · Pepe García (es-peninsular, grave y cálida)",
-   "estado": "candidata",
+   "estado": "en_uso",
    "coste": "créditos ElevenLabs ya contratados",
    "calidad": null,
    "licencia": "voz de biblioteca ElevenLabs; revisar términos comerciales",
    "disponibilidad": null,
    "fiabilidad": null,
    "automatizable": null,
-   "evidencia": "EJ18-A.10: candidata de narrador; falta escucha de Joaquín",
+   "evidencia": "EJ18-A.10: candidata de narrador; falta escucha de Joaquín · Narrador aprobado en EJ18-B/D",
    "actualizado": "2026-12-05"
   },
   {
@@ -197,6 +197,48 @@
    "automatizable": null,
    "evidencia": "EJ18-A.8: fuente principal de fotografía; revisar ficha de cada imagen",
    "actualizado": "2026-12-05"
+  },
+  {
+   "id": "piper_tts",
+   "categoria": "voz",
+   "nombre": "Piper TTS (código abierto, voces davefx/sharvard/carlfm/mls/ald)",
+   "estado": "descartada",
+   "coste": "0 €",
+   "calidad": null,
+   "licencia": "modelos CC0 / CC BY 3.0 / DP / CC BY 4.0 / Unlicense",
+   "disponibilidad": null,
+   "fiabilidad": null,
+   "automatizable": null,
+   "evidencia": "EJ18-D (6-12-2026): lectura de la proclama de Companys con 3 voces (assets/voces_lectura/); escucha del creador: falta de naturalidad, descartada para producción",
+   "actualizado": "2026-12-06"
+  },
+  {
+   "id": "escucha_tecnica",
+   "categoria": "herramienta",
+   "nombre": "fabrica/escucha.py (medición musical)",
+   "estado": "adoptada",
+   "coste": "0 €",
+   "calidad": null,
+   "licencia": null,
+   "disponibilidad": null,
+   "fiabilidad": null,
+   "automatizable": null,
+   "evidencia": "EJ18-D",
+   "actualizado": "2026-12-06"
+  },
+  {
+   "id": "freesound_api_sfx",
+   "categoria": "musica",
+   "nombre": "Freesound API (efectos y ambientes CC0/CC BY)",
+   "estado": "adoptada",
+   "coste": "0 €",
+   "calidad": null,
+   "licencia": "CC0 / CC BY",
+   "disponibilidad": null,
+   "fiabilidad": null,
+   "automatizable": null,
+   "evidencia": "EJ18-D: vía Actions",
+   "actualizado": "2026-12-06"
   }
  ]
 }

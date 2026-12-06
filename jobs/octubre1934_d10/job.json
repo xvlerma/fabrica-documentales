@@ -1,0 +1,414 @@
+{
+ "id": "octubre1934_d10",
+ "title": "Octubre de 1934 · prólogo (muestra EJ18-D)",
+ "channel": "DocuVox",
+ "stage": "render",
+ "perfil": "editorial",
+ "align": true,
+ "align_model": "small",
+ "no_pad": true,
+ "reuse": {
+  "max": 1
+ },
+ "auto_sfx": {},
+ "sfx_max": 4,
+ "max_shot": 9.5,
+ "partir_largos": false,
+ "min_shot": 1.6,
+ "anchor_lead": 0.1,
+ "theme": {
+  "base": "guerra_moderna",
+  "grade": "neutro",
+  "dim": [
+   158,
+   158,
+   150
+  ]
+ },
+ "audio": {
+  "voice_db": -20,
+  "bed_db": {},
+  "inter_db": -22,
+  "pause_stretch": 1.0,
+  "pause_cap": 1.0,
+  "gap_n": 1.5,
+  "gap_q": 1.0,
+  "duck": {
+   "up": -21,
+   "down": -29.5,
+   "attack": 0.3,
+   "release": 1.1,
+   "hold": 0.5,
+   "nivelar_k": 1.0,
+   "max_boost": 15,
+   "trim": {
+    "capitulo": 1.5
+   }
+  }
+ },
+ "tempo": 0.9,
+ "parts": 1,
+ "codec": "hevc",
+ "max_kbps": 1200,
+ "audio_kbps": "160k",
+ "intro": [],
+ "brand": {
+  "outro": false
+ },
+ "music": {
+  "tema": {
+   "url": "assets/musica/albeniz_leyenda_musopen.ogg",
+   "fuente": "wikimedia",
+   "title": "Asturias (Leyenda), Suite española op. 47 — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación de Musopen",
+   "license": "Dominio público",
+   "page": "https://commons.wikimedia.org/wiki/File:Isaac_Albeniz_-_suite_espanola_op._47_-_leyenda.ogg",
+   "revisado": true
+  },
+  "capitulo": {
+   "url": "assets/musica/granados_goyescas_intermezzo_usmb.ogg",
+   "fuente": "wikimedia",
+   "title": "Intermezzo de Goyescas — Enrique Granados",
+   "credit": "Enrique Granados (composición) · U.S. Marine Band",
+   "license": "Dominio público (obra del Gobierno de EE. UU.)",
+   "page": "https://commons.wikimedia.org/wiki/File:Intermezzo_from_Goyescas_-_U.S._Marine_Band.ogg",
+   "revisado": true
+  }
+ },
+ "seed": 1934,
+ "seguro": true,
+ "units": [
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "url": "jobs/octubre1934/voces/v01.mp3",
+   "clip": [
+    0.0,
+    8.36
+   ],
+   "gap": 0.8,
+   "lead": 3.0,
+   "amb": {
+    "file": "assets/sfx/ej18d/multitud_exterior_vilaplana.mp3",
+    "db": -32,
+    "pre": 0
+   },
+   "text": "[serious] El seis de octubre de mil novecientos treinta y cuatro, hacia las ocho de la tarde, el presidente de la Generalitat sale al balcón de Barcelona.",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "ai": "jobs/octubre1934/ai_free/o34_d2_escamots.jpg",
+      "kicker": "Barcelona",
+      "title": "6 de octubre de 1934",
+      "dim": 0.5
+     }
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_a1_balcon_noche.jpg",
+     "at": "el presidente de la Generalitat",
+     "lt": [
+      "Palau de la Generalitat",
+      "Plaça de Sant Jaume · recreación"
+     ],
+     "lt_at": 0.8
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "url": "jobs/octubre1934/voces/v01.mp3",
+   "clip": [
+    8.36,
+    5.1
+   ],
+   "gap": 2.2,
+   "amb": {
+    "file": "assets/sfx/ej18d/multitud_exterior_vilaplana.mp3",
+    "db": -32
+   },
+   "text": "[serious] «El Gobierno que presido asume todas las facultades del poder en Cataluña.»",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "El Gobierno que presido asume todas las facultades del poder en Cataluña.",
+      "attrib": "Lluís Companys · 6 de octubre de 1934"
+     },
+     "at": "El Gobierno que presido"
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "url": "jobs/octubre1934/voces/v02.mp3",
+   "clip": [
+    0.0,
+    14.72
+   ],
+   "gap": 0.35,
+   "text": "[serious] Esa misma noche, a setecientos kilómetros, los mineros asturianos llevan ya un día disparando.\n\nDos insurrecciones. Un mismo Gobierno enfrente.\n\nY una pregunta que sigue abierta noventa años después: ¿quién rompió primero la baraja?",
+   "shots": [
+    {
+     "card": {
+      "type": "map",
+      "title": "Dos insurrecciones",
+      "bbox": [
+       -10.5,
+       35.5,
+       4.5,
+       44.2
+      ],
+      "pulse": true,
+      "points": [
+       {
+        "name": "Barcelona",
+        "lon": 2.17,
+        "lat": 41.39
+       },
+       {
+        "name": "Oviedo",
+        "lon": -5.85,
+        "lat": 43.36
+       }
+      ],
+      "links": [
+       [
+        0,
+        1,
+        "700 km"
+       ]
+      ]
+     },
+     "at": "Esa misma noche"
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_a2_mineros_carretera.jpg",
+     "at": "llevan ya un día",
+     "sfx": [
+      "assets/sfx/ej18d/disparo_lejano_resaural.mp3",
+      -31
+     ],
+     "sfx_pre": 0.2
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_v1_asalto_cuartel.jpg",
+     "at": "Dos insurrecciones",
+     "sfx": [
+      "assets/sfx/ej18d/explosion_lejana_qvantor.mp3",
+      -33
+     ],
+     "sfx_pre": 0.0
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_h1_oviedo_ocaso.jpg",
+     "at": "Y una pregunta",
+     "kw": "¿QUIÉN ROMPIÓ PRIMERO LA BARAJA?",
+     "kw_at": 4.3,
+     "kw_dur": 1.9
+    }
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.2,
+   "amb": {
+    "file": "assets/sfx/ej18d/rio_montana_gremaud.mp3",
+    "db": -34,
+    "pre": 0.3,
+    "post": 0.5
+   },
+   "shots": [
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_h2_castillete.jpg"
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "url": "jobs/octubre1934/voces/v02.mp3",
+   "clip": [
+    14.72,
+    10.6
+   ],
+   "gap": 1.4,
+   "text": "[serious] Esta es la historia de quince días de octubre. Con documentos, con cifras y con sus responsables. Y con una norma: cuando los historiadores discrepen, lo diremos.",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "anim": "rapida",
+      "header": "Quince días de octubre",
+      "events": [
+       [
+        "4 oct",
+        "Huelga general"
+       ],
+       [
+        "6 oct",
+        "Estado Catalán"
+       ],
+       [
+        "12 oct",
+        "Tropas en Oviedo"
+       ],
+       [
+        "19 oct",
+        "Fin en Asturias"
+       ]
+      ]
+     },
+     "at": "Esta es la historia"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "commons": "Ahora, diario gráfico,17 de octubre 1934.jpg",
+      "title": "Ahora · 17 de octubre de 1934",
+      "layout": "pleno",
+      "source": "Ahora, diario gráfico · dominio público",
+      "focus": [
+       0.05,
+       0.02,
+       0.9,
+       0.42
+      ]
+     },
+     "at": "Con documentos",
+     "sfx": [
+      "assets/sfx/ej18d/imprenta_antigua_craigsmith.mp3",
+      -30
+     ],
+     "sfx_pre": 0.1
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 30.0
+  },
+  {
+   "k": "N",
+   "url": "jobs/octubre1934/voces/v03.mp3",
+   "gap": 1.6,
+   "lead": 3.2,
+   "text": "[serious] Para entender octubre hay que volver a noviembre de mil novecientos treinta y tres.\n\nEse mes, las derechas ganan las elecciones. La CEDA, el partido católico de José María Gil-Robles, es el grupo más numeroso del Congreso. Pero el presidente de la República, Niceto Alcalá-Zamora, no le encarga formar Gobierno. Se lo encarga a Alejandro Lerroux, el líder de los radicales.\n\nEs una decisión legal. Y deja una situación extraña: la mayor fuerza de la Cámara sostiene desde fuera a un Gobierno que no es el suyo.\n\nDurante once meses, la CEDA apoya a los radicales y espera. Y cada vez que sube el tono, la izquierda escucha lo mismo: que la derecha católica no ama la República, que la utiliza.",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "ai": "jobs/octubre1934/ai_free/o34_b1_votacion_1933.jpg",
+      "kicker": "Un año antes",
+      "title": "Noviembre de 1933",
+      "sub": "Las primeras elecciones generales con voto femenino"
+     }
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_b2_mitin_cine.jpg",
+     "at": "Ese mes"
+    },
+    {
+     "card": {
+      "type": "ficha_ctx",
+      "ai": "jobs/octubre1934/ai_free/o34_b3_cortes_1934.jpg",
+      "name": "José María Gil-Robles",
+      "role": "Líder de la CEDA, el grupo más numeroso del Congreso",
+      "color": [
+       88,
+       128,
+       176
+      ],
+      "ctx": "Recreación · Congreso de los Diputados"
+     },
+     "at": "La CEDA, el partido"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Niceto Alcalá-Zamora",
+      "role": "Presidente de la República"
+     },
+     "at": "Pero el presidente"
+    },
+    {
+     "card": {
+      "type": "ficha_ctx",
+      "ai": "jobs/octubre1934/ai_free/o34_c5_ministros_1934.jpg",
+      "name": "Alejandro Lerroux",
+      "role": "Líder del Partido Radical, presidente del Gobierno",
+      "color": [
+       214,
+       150,
+       60
+      ],
+      "ctx": "Recreación · Consejo de Ministros"
+     },
+     "at": "Se lo encarga"
+    },
+    {
+     "card": {
+      "type": "versus",
+      "title": "Una situación extraña",
+      "left": {
+       "name": "CEDA",
+       "lines": [
+        "Primera fuerza del Congreso",
+        "Fuera del Gobierno"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      },
+      "right": {
+       "name": "Radicales",
+       "lines": [
+        "Segunda fuerza",
+        "Gobiernan con su apoyo"
+       ],
+       "color": [
+        214,
+        150,
+        60
+       ]
+      }
+     },
+     "at": "Y deja una situación"
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "anim": "rapida",
+      "header": "1933-1934",
+      "events": [
+       [
+        "19 nov 1933",
+        "Elecciones generales"
+       ],
+       [
+        "Dic 1933",
+        "Gobierno radical de Lerroux"
+       ],
+       [
+        "1934",
+        "La CEDA lo sostiene desde fuera"
+       ]
+      ]
+     },
+     "at": "Durante once meses"
+    },
+    {
+     "ai": "jobs/octubre1934/ai_free/o34_b2_mitin_cine.jpg",
+     "at": "Y cada vez que sube el tono"
+    }
+   ]
+  }
+ ],
+ "permitir_rerender": "EJ18-D: segunda pasada de la MUESTRA (no del documental) tras revisar sincronía: arranque sin «ocho de la tarde» sobre imagen de día, cronologías con animación rápida por legibilidad, capitulo sin fundido interno"
+}

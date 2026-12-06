@@ -111,6 +111,12 @@ def repeticiones(edl):
                     out.append((j, i, s.get('t', 0), k[1][:60]))
                     break
         vistos.append(k)
+        # EJ18-D: el mismo texto destacado (kw) o rótulo (lt) en dos planos seguidos es redundancia visual (la pregunta repetida del prólogo)
+        if i > 0:
+            for campo in ('kw', 'lt'):
+                a_, b_ = E[i - 1]['spec'].get(campo), s['spec'].get(campo)
+                if a_ and b_ and json.dumps(a_, ensure_ascii=False) == json.dumps(b_, ensure_ascii=False):
+                    out.append((i - 1, i, s.get('t', 0), f'{campo} repetido: {str(a_)[:50]}'))
     return out
 
 

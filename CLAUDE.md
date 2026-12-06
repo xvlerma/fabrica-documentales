@@ -15,7 +15,7 @@ si es imprescindible, hay una decisión irreversible no autorizada o se agotaron
 ## Flujo (detalle y criterios en `docs/PRODUCCION.md`)
 1 estrategia y título → 2 guion completo y verificado → 3 recursos (archivo, imágenes IA, clips, música, mapas) → 4 casting → 5 revisión (`revision.py`, `coherencia.py`,
 `licencias.py`, hojas `cast_NN.jpg`) → 6 UN render → 7 revisión cruzada y de sincronía → 8 publicar. El orden está **bloqueado por código** (`fabrica/puertas.py`): sin
-recursos no hay casting, sin revisión vigente no hay render, un segundo render exige `"permitir_rerender": "<motivo>"` en `job.json` y nota en el historial. Antes del
+recursos no hay casting, sin revisión vigente no hay render, un segundo render exige `"permitir_rerender": "<motivo>"` en `job.json` y nota en el historial. Antes del casting, ensayo local (`fabrica/ensayo.py jobs/<id>`, segundos, sin red); antes del
 render corre el pre-vuelo (`prevuelo.py`) y la regresión de la fábrica es `python3 tests/regresion.py` (workflow `regresion`); métricas por episodio: `fabrica/metricas.py`; investigar tecnologías: `fabrica/catalogo.py`.
 
 ## Reglas duras
@@ -29,7 +29,8 @@ render corre el pre-vuelo (`prevuelo.py`) y la regresión de la fábrica es `pyt
 - **Clips de vídeo IA de pago** (Weave/Figma, Kling, MiniMax…): prohibidos sin permiso explícito de Joaquin para ESE gasto; solo herramientas gratuitas o sin clips. Los gastos de pago se comunican antes.
 - **Voces ElevenLabs:** generar con el conector, guardar cada `generation_id` en `jobs/<id>/voz_plan.json` (lo ya generado no se regenera), URLs frescas a `voz_urls.json` (fuera de git), y workflow `voces` (`fabrica/voces.py`) para versionar los MP3 en `jobs/<id>/voces/`. Nunca URLs firmadas en el repo. Detalle en `docs/PRODUCCION.md`.
 - **Miniaturas:** `docs/MINIATURAS.md` (reglas duras comprobadas por `fabrica/miniatura_check.py`; siempre a color, formato del canal, etiqueta de formato de una palabra). **Shorts:** se recortan del documental renderizado (`fabrica/shorts.py`, `docs/SHORTS.md`), 0 renders y 0 voces nuevas.
-- **Criterio editorial:** rigor factual primero: hechos, cifras, citas y fechas correctos y con fuente; la línea editorial decide qué se destaca, nunca se inventa ni tergiversa un dato; las opiniones se atribuyen, se distingue hecho de valoración y se reconoce al otro lado su mejor argumento. **Temas políticos o históricos controvertidos** (confirmado por el creador en EJ17): enfoque sobrio, conservador/de centro-derecha (orden institucional, ley y continuidad, coste del radicalismo y de la injerencia, reconciliación y Transición, escepticismo ante el relato oficial y el gasto público), sin fanatismo ni panfleto (decisión del creador, 2-12-2026). En el resto de temas no se impone sesgo: manda la narrativa.
+- **Criterio editorial:** `docs/CARTA_EDITORIAL.md` (EJ18-D, decisión del creador): productora generalista, democrática, liberal-conservadora, con independencia de criterio (también frente a la derecha). Rigor primero: hecho, testimonio, interpretación, valoración, dato discutido, hipótesis y contrafactual se distinguen; nunca se inventa ni tergiversa; se expone el mejor argumento contrario.
+- **Tiempo y sonido (EJ18-D):** el documental respira: plan de tiempo audiovisual (pausas, respiros `M`, aperturas `capitulo`), música con ducking y entrada elegida (`escucha.py`), ambientes y efectos con ficha; `out/mezcla.json` se revisa y la mezcla exige escucha humana (`docs/PRODUCCION.md`, Puerta 6).
 - **Experiencia:** emoción, intriga, ritmo, giros cada 45-60 s, ganchos y bucles abiertos. En cada giro o cierre: «¿Qué entiende o descubre el espectador gracias a esta imagen que la voz por sí sola no le da?» (sostener la imagen y dejar hablar a la voz es válido).
 
 ## Publicación y SEO

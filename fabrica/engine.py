@@ -60,7 +60,11 @@ def tempo(path, factor):
     return out
 
 def sfx_file(q, credits):
-    if q.startswith('http') or q.startswith('assets/'): return fetch(q)
+    if q.startswith('http') or q.startswith('assets/') or q.startswith('jobs/'):
+        p = fetch(q)
+        if os.path.exists(p + '.json'):  # EJ18-D: efecto permanente en el repo con su ficha al lado (<archivo>.json)
+            c = json.load(open(p + '.json')); c.setdefault('id', q); c.setdefault('url', q); credits.append(('sonido', c))
+        return p
     c = SRC.freesound(q)
     if not c: raise RuntimeError(f'sin efecto para "{q}"')
     c = c[0]; credits.append(('sonido', c)); return SRC.download(c['url'], '.mp3')
@@ -124,21 +128,24 @@ def build_audio(job, U):
     if _bad:
         for _b in _bad: log('  VOZ CON ERROR:', _b)
         raise SystemExit(f'{len(_bad)} voces no se descargan: revisar firmas')
-    t = 0.0; bed = None; bedstart = 0; used = {}; words = 0; vsec = 0
+    t = 0.0; bed = None; bedstart = 0; bedoff = None; used = {}; words = 0; vsec = 0; vspans = []; respiros = []; ambs = []
     for i, u in enumerate(U):
-        k = u['k']
+        k = u['k']; t0_ = t
         if k in ('N', 'P', 'R'):
-            y, real = voice(u); VY[i] = (y, real)
-            events.append((int(t * SR), y)); d = y.shape[1] / SR; vsec += d
-            tl.append(dict(i=i, k=k, t=round(t, 3), d=round(d, 3)))
+            y, real = voice(u); VY[i] = (y, real); ld_ = float(u.get('lead', 0))  # EJ18-D: lead = segundos de imagen y música antes de la voz, dentro de la unidad
+            events.append((int((t + ld_) * SR), y)); d = y.shape[1] / SR; vsec += d; vspans.append((t + ld_, d))
+            tl.append(dict(i=i, k=k, t=round(t, 3), d=round(d + ld_, 3), **({'va': ld_} if ld_ else {}))); d += ld_
+            if ld_: respiros.append((t, ld_))
             if k == 'N': words += len(re.sub(r'\[[^\]]*\]', '', u.get('text', '')).split())
             nxt = U[i + 1]['k'] if i + 1 < len(U) else None
             gap = u.get('gap', GAP_N if k == 'N' else GAP_Q)
             if nxt in ('R', 'P'): gap = 0.9
             t += d + gap
         elif k == 'B':
-            if bed is not None: bedspans.append((bed, bedstart, t + 0.8))
-            bed = u.get('track'); bedstart = max(0, t - 0.6)
+            if bed is not None: bedspans.append((bed, bedstart, t + 0.8, bedoff))
+            bed = u.get('track'); bedstart = max(0, t - 0.6); bedoff = u.get('offset')  # EJ18-D: entrada en un punto elegido de la pista
+        elif k == 'M' and not u.get('track'):  # EJ18-D: respiro sin locución; la cama musical sube sola (ducking) y suena el ambiente
+            secs = u['secs']; tl.append(dict(i=i, k='M', t=round(t, 3), d=secs)); respiros.append((t, secs)); t += secs
         elif k == 'M':
             tr, secs = u['track'], u['secs']; src = music[tr]; L = src.shape[1] / SR
             if u.get('end'): o = max(0, L - secs)
@@ -150,7 +157,7 @@ def build_audio(job, U):
         elif k == 'T':  # título o capítulo con pausa propia: golpe de música, tarjeta y (opcional) el narrador diciéndolo
             secs = u.get('secs', 4.5); va = u.get('voice_at', 0.7)
             if u.get('url') or u.get('text'):
-                y, real = voice(u); VY[i] = (y, real); events.append((int((t + va) * SR), y)); secs = max(secs, va + y.shape[1] / SR + 1.0)
+                y, real = voice(u); VY[i] = (y, real); events.append((int((t + va) * SR), y)); secs = max(secs, va + y.shape[1] / SR + 1.0); vspans.append((t + va, y.shape[1] / SR))
             if u.get('sting') and u['sting'] in music:
                 src = music[u['sting']]; o = u.get('offset', 0); seg = src[:, int(o * SR):int((o + secs + 1.5) * SR)]
                 events.append((int(t * SR), fade(gain_to(seg, INTER + u.get('sting_db', 0)), 0.05, 1.6)))
@@ -158,9 +165,20 @@ def build_audio(job, U):
         elif k == 'S':
             y = fade(gain_to(load(sfx_file(u['sfx'], credits)), u.get('db', -29)), 0.3, 1.0)
             events.append((int(t * SR), y)); tl.append(dict(i=i, k='S', t=round(t, 3), d=1.2)); t += 1.2
-    if bed is not None: bedspans.append((bed, bedstart, t))
-    log(f'voz: {vsec/60:.1f} min, {words} palabras narrador, total {t/60:.1f} min')
-    return dict(events=events, bedspans=bedspans, beds=beds, BED=BED, end=t, tl=tl, credits=credits, VY=VY)
+        if u.get('amb'):  # EJ18-D: ambiente de la escena (archivo local o URL con ficha), en bucle bajo toda la unidad
+            am = u['amb'] if isinstance(u['amb'], dict) else dict(file=u['amb'])
+            ambs.append((t0_ - am.get('pre', 0.4), t + am.get('post', 0.6), am))
+    if bed is not None: bedspans.append((bed, bedstart, t, bedoff))
+    for a0, a1, am in ambs:
+        try:
+            y = load(sfx_file(am['file'], credits)) if not isinstance(am['file'], dict) else load(music_file(am['file'], credits, 'amb'))
+            n = int((a1 - max(0, a0)) * SR); y = fade(gain_to(loop_to(y, n, xf=1.0), am.get('db', -34)), am.get('fi', 1.2), am.get('fo', 1.5))
+            events.append((int(max(0, a0) * SR), y))
+        except Exception as e:
+            if job.get('stage') != 'cast': raise
+            log(f'  aviso ambiente {am}: {e}')
+    log(f'voz: {vsec/60:.1f} min, {words} palabras narrador, total {t/60:.1f} min · respiros sin voz: {len(respiros)} ({sum(d for _, d in respiros):.1f} s) · ambientes: {len(ambs)}')
+    return dict(events=events, bedspans=bedspans, beds=beds, BED=BED, end=t, tl=tl, credits=credits, VY=VY, vspans=vspans, duck=A.get('duck'), respiros=respiros)
 
 def align_audio(job, U, A, job_dir, out_dir):
     """Marca de tiempo de cada palabra del guion (absoluta en la línea de tiempo). Se guarda en align.json."""
@@ -170,7 +188,7 @@ def align_audio(job, U, A, job_dir, out_dir):
     for e in A['tl']:
         i = e['i']; u = U[i]
         if i not in A['VY'] or not u.get('text'): continue
-        y, real = A['VY'][i]; off = e['t'] + (e.get('va', 0) if e['k'] == 'T' else 0)
+        y, real = A['VY'][i]; off = e['t'] + e.get('va', 0)
         key = f"{i}:{u.get('url', '')[-40:]}"
         if str(i) in pre and pre[str(i)].get('key') == key: ws = pre[str(i)]['words']
         elif real and job.get('align', False): ws = AL.align_unit(u['text'], y, SR, model, SRC.CACHE); n_wh += 1
@@ -181,18 +199,52 @@ def align_audio(job, U, A, job_dir, out_dir):
     A['words'] = words
     A['allw'] = [x[1:] for x in sorted([((v['off'] + w['t'], q), v['off'] + w['t'], w['w'], w['n']) for v in words.values() for q, w in enumerate(v['words'])])]
 
+MEZCLA = {}
 def mix_audio(A, extra, out):
     N = int((A['end'] + 3) * SR); mix = np.zeros((2, N), np.float32)
     for s, y in A['events'] + extra:
         e = min(N, s + y.shape[1]);
         if e > s: mix[:, s:e] += y[:, :e - s]
-    for b, s, e in A['bedspans']:
+    dk = A.get('duck'); gcurve = None
+    if dk:  # EJ18-D: la música baja bajo la voz y sube en pausas y respiros (envolvente suavizada a 100 Hz)
+        R = 100; m_ = np.zeros(int(N / SR * R) + 2, np.float32)
+        for a, d in A.get('vspans', []): m_[int(a * R):int((a + d) * R) + 1] = 1
+        hold = int(dk.get('hold', 0.6) * R)  # pausas cortas entre frases no disparan la subida
+        if hold: m_ = np.maximum.reduce([np.roll(m_, k) for k in range(0, hold + 1, 5)])
+        att, rel = 1 - np.exp(-1 / (dk.get('attack', .25) * R)), 1 - np.exp(-1 / (dk.get('release', 1.2) * R))
+        env = np.zeros_like(m_); v = 1.0
+        for k in range(len(m_)): v += (m_[k] - v) * (att if m_[k] > v else rel); env[k] = v
+        gdb = dk.get('up', -22) * (1 - env) + dk.get('down', -30) * env
+        gcurve = np.interp(np.arange(N) / SR, np.arange(len(gdb)) / R, gdb).astype(np.float32)
+    bedmix = np.zeros((2, N), np.float32)
+    for b, s, e, *o_ in A['bedspans']:
         if not b: continue
         src = A['beds'][b]; n = int((e - s) * SR)
-        off = np.random.RandomState(int(s)).randint(0, max(1, src.shape[1] - SR * 5))
-        src = np.concatenate([src[:, off:], src[:, :off]], 1)
-        y = fade(gain_to(loop_to(src, n), A['BED'].get(b, -35)), 1.5, 2.0); a = int(s * SR); m = min(n, N - a)
-        mix[:, a:a + m] += y[:, :m]
+        off = int(o_[0] * SR) if o_ and o_[0] is not None else np.random.RandomState(int(s)).randint(0, max(1, src.shape[1] - SR * 5))
+        src = np.concatenate([src[:, off:], src[:, :off]], 1); a = int(s * SR); m = min(n, N - a)
+        if gcurve is not None:  # nivel por pista relativo a 0 dB de referencia + curva de ducking
+            y = fade(gain_to(loop_to(src, n), dk.get('trim', {}).get(b, 0)), 2.0, 2.5)  # 0 dB RMS de referencia; la curva fija el nivel real
+            if dk.get('nivelar', True):  # EJ18-D: pistas con mucho rango (clásica) se nivelan para que no desaparezcan en los pasajes suaves
+                R2 = 10; env_ = np.sqrt(np.convolve((y.mean(0)[:n - n % (SR // R2)].reshape(-1, SR // R2) ** 2).mean(1), np.ones(30) / 30, mode='same')) + 1e-6
+                ref = np.median(env_); gn = np.clip(ref / env_, 10 ** (-6 / 20), 10 ** (dk.get('max_boost', 12) / 20)) ** dk.get('nivelar_k', 0.7)
+                y = y * np.interp(np.arange(y.shape[1]) / SR, (np.arange(len(gn)) + .5) / R2, gn).astype(np.float32)
+            y = y[:, :m] * (10 ** (gcurve[a:a + m] / 20))
+        else: y = fade(gain_to(loop_to(src, n), A['BED'].get(b, -35)), 1.5, 2.0)[:, :m]
+        bedmix[:, a:a + m] += y
+    mix += bedmix
+    try:  # informe de mezcla: ¿se oye la música? (diferencia RMS voz/música por ventanas de 1 s)
+        vm = mix - bedmix; w = SR; nw = N // w
+        vr = 20 * np.log10(np.sqrt((vm[:, :nw * w].reshape(2, nw, w) ** 2).mean((0, 2))) + 1e-9)
+        br_ = 20 * np.log10(np.sqrt((bedmix[:, :nw * w].reshape(2, nw, w) ** 2).mean((0, 2))) + 1e-9)
+        hab = vr > -45; sil = ~hab
+        rep = dict(segundos=int(nw), musica_presente_pct=round(100 * float((br_ > -50).mean()), 1),
+                   musica_bajo_voz_db=round(float(np.median((br_ - vr)[hab & (br_ > -60)])), 1) if (hab & (br_ > -60)).any() else None,
+                   musica_en_pausas_db=round(float(np.median(br_[sil & (br_ > -60)])) if (sil & (br_ > -60)).any() else -99, 1),
+                   respiros=len(A.get('respiros', [])), respiros_s=round(sum(d for _, d in A.get('respiros', [])), 1),
+                   ducking=bool(dk))
+        json.dump(rep, open(os.path.join(os.path.dirname(out), 'mezcla.json'), 'w'), indent=1)
+        MEZCLA.update(rep); log('   mezcla:', rep)
+    except Exception as e: log('  aviso informe de mezcla:', e)
     mix /= max(1, np.abs(mix).max() / 0.95)
     sf.write(out + '.raw.wav', mix.T, SR, subtype='PCM_16')
     sh(['ffmpeg', '-loglevel', 'error', '-y', '-i', out + '.raw.wav', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000', '-ac', '2', out])
@@ -249,6 +301,7 @@ def resolve(spec, need, credits, pick=None, t=0.0):
                 if o.get('commons'):
                     m = SRC.commons_file(o['commons']); credits.append(('archivo', m)); o['_path'] = SRC.download(m['url'], '.jpg')
                 elif o.get('image'): o['_path'] = fetch(o['image'], '.jpg')
+                elif o.get('ai') and isinstance(o['ai'], str): o['_path'] = fetch(o['ai'], '.jpg')  # EJ18-D: tarjeta sobre imagen IA aprobada
                 for v in o.values(): walk(v)
             elif isinstance(o, list):
                 for v in o: walk(v)
@@ -447,6 +500,13 @@ def sync_report(job, shots, allw):
         if 'card' in sp and sp['card'].get('type') == 'title' and s['k'] not in ('T', 'M') and not sp.get('at'):
             SYNC.append(f'plano {n} t={s["t"]:.1f}s: título dentro de una unidad de voz (usa una unidad T)')
         if s['d'] > maxd and 'card' not in sp: SYNC.append(f'plano {n} t={s["t"]:.1f}s: dura {s["d"]:.1f} s; añade un plano o una tarjeta')
+        c_ = sp.get('card') or {}
+        if c_.get('type') == 'capitulo' and c_.get('title'):  # EJ18-D: el título desaparece y la voz lo repite enseguida
+            e_ = s['t'] + s['d']; tk = [AL.norm(x) for x in re.split(r'[\s\-]+', c_['title']) if len(AL.norm(x)) > 3]
+            dich = {nn for (tw, _, nn) in allw if e_ - 0.2 <= tw <= e_ + 4}
+            if tk and sum(x in dich for x in tk) >= max(1, len(tk) // 2):
+                SYNC.append(f'plano {n} t={s["t"]:.1f}s: el título «{c_["title"]}» se va y la voz lo repite al momento: '
+                            'pon la tarjeta como primer plano de la unidad de voz con "lead" para que siga en pantalla mientras se dice')
     for x in SYNC: log('  sincronía:', x)
 
 def escribe_sincronia(out_dir, shots, evaluada=True):
@@ -957,6 +1017,7 @@ def run(job_dir):
         escribe_cache_log(f'{out_dir}/cache_planos_parte{k_}.json')
         log('FIN PARTE'); open(f'{out_dir}/informe_parte{k_}.txt', 'w').write('\n'.join(LOG) + '\n'); return
     log('== 4/5 mezcla final de audio'); mix_audio(A, extra, f'{wd}/doc.wav')
+    if MEZCLA: json.dump(MEZCLA, open(f'{out_dir}/mezcla.json', 'w'), indent=1)
     log('== 4/5 renderizando planos')
     with ThreadPoolExecutor(int(os.environ.get('FABRICA_THREADS', '2'))) as ex:
         futs = [ex.submit(render_shot, s, f'{wd}/shots/{s["n"]:04d}.mp4', wd) for s in shots]
@@ -1013,7 +1074,7 @@ def run(job_dir):
                 cur.append(w)
                 if re.search(r'[.!?…:;]$', w['w']) or len(' '.join(x['w'] for x in cur)) > 78: chunks.append(cur); cur = []
             if cur: chunks.append(cur)
-            vend = wu['off'] + e['d'] - (e.get('va', 0) if e['k'] == 'T' else 0)
+            vend = wu['off'] + e['d'] - e.get('va', 0)
             for c_, ch_ in enumerate(chunks):
                 a = wu['off'] + ch_[0]['t']; b = (wu['off'] + chunks[c_ + 1][0]['t'] - 0.05) if c_ + 1 < len(chunks) else min(vend, a + 6)
                 srt.append(f"{n}\n{srt_time(T(a))} --> {srt_time(T(max(b, a + 0.8)))}\n{' '.join(x['w'] for x in ch_)}\n"); n += 1

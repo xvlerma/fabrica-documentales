@@ -276,6 +276,22 @@ def f_map(spec, t, D):
         x, y = P(p['lon'], p['lat']); r = 9 * k
         d.ellipse([x - r, y - r, x + r, y + r], fill=GOLD, outline=(20, 15, 10))
         put(fr, text_layer(p['name'], font('corm600', 40), CREAM), x + 16, y, k, anchor='lm')
+    for i, p in enumerate(pts):  # EJ18-D: anillos de pulso = acontecimientos simultáneos
+        if not (spec.get('pulse') or p.get('pulse')): continue
+        x, y = P(p['lon'], p['lat'])
+        for q in (0, .5):
+            ph = ((t - .5 - i * .35) * .8 + q) % 1
+            if t < .9 + i * .35: break
+            R_ = 12 + 70 * ph; d.ellipse([x - R_, y - R_, x + R_, y + R_], outline=tuple(p.get('color', RED))[:3] + (int(230 * (1 - ph)),), width=4)
+    for a_, b_, lab in spec.get('links', []):  # EJ18-D: distancia o relación entre dos puntos (línea discontinua que se traza)
+        k = ease((t - .9 - len(pts) * .35) / 1.2)
+        if k <= 0: continue
+        (x0, y0), (x1, y1) = P(pts[a_]['lon'], pts[a_]['lat']), P(pts[b_]['lon'], pts[b_]['lat'])
+        n = 40
+        for j in range(n):
+            if j % 2 or j / n > k: continue
+            d.line([(x0 + (x1 - x0) * j / n, y0 + (y1 - y0) * j / n), (x0 + (x1 - x0) * (j + 1) / n, y0 + (y1 - y0) * (j + 1) / n)], fill=CREAM + (220,), width=4)
+        if lab and k > .7: put(fr, text_layer(lab, font('cinzel600', 44), CREAM, TR(0.08)), (x0 + x1) / 2, (y0 + y1) / 2 - 46, ease((k - .7) / .3))
     t0 = .6 + len(pts) * .35
     for i, a in enumerate(arrows):
         path = [P(lon, lat) for lon, lat in a['path']]
@@ -430,15 +446,26 @@ def f_doc(spec, t, D):
     w0, h0 = src.size; vw = _lerp(1, fw, k) * w0; vh = _lerp(1, fh, k) * h0
     cx = _lerp(w0 / 2, (fx + fw / 2) * w0, k); cy = _lerp(h0 / 2, (fy + fh / 2) * h0, k)
     box = [cx - vw / 2, cy - vh / 2, cx + vw / 2, cy + vh / 2]
-    view = src.crop(tuple(int(v) for v in box)); view = _fit(view, 1100, 820)
-    ox, oy = 110, (H - view.height) // 2 - 20; fr.alpha_composite(view.convert('RGBA'), (ox, oy)); d = ImageDraw.Draw(fr)
+    pleno = spec.get('layout') == 'pleno' or not spec.get('lines')  # EJ18-D: el documento es el protagonista
+    view = src.crop(tuple(int(v) for v in box)); view = _fit(view, 1760, 960) if pleno else _fit(view, 1240, 960)
+    ox = (W - view.width) // 2 if pleno else max(70, 1220 - view.width); oy = (H - view.height) // 2 - (40 if pleno else 0)
+    sh_ = Image.new('RGBA', (view.width + 60, view.height + 60), (0, 0, 0, 0)); ImageDraw.Draw(sh_).rectangle([30, 30, view.width + 30, view.height + 30], fill=(0, 0, 0, 170))
+    fr.alpha_composite(sh_.filter(ImageFilter.GaussianBlur(18)), (ox - 22, oy - 18)); fr.alpha_composite(view.convert('RGBA'), (ox, oy)); d = ImageDraw.Draw(fr)
+    if pleno:
+        d.rectangle([ox - 2, oy - 2, ox + view.width + 2, oy + view.height + 2], outline=GOLD + (120,), width=2)
+        g = Image.new('RGBA', (W, 200), (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
+        for yy in range(200): gd.line([(0, yy), (W, yy)], fill=(6, 6, 8, int(225 * (yy / 200) ** 1.2)))
+        fr.alpha_composite(g, (0, H - 200))
+        put(fr, text_layer(CASE(spec.get('title', '')), fit('cinzel600', 44, CASE(spec.get('title', '')), W - 300, TR(0.08)), GOLD, TR(0.08)), 150, H - 112, ease((t - .3) / .8), anchor='lm')
+        if spec.get('source'): put(fr, text_layer(spec['source'], font('corm500', 30), CREAM), 152, H - 62, ease((t - .8) / .8), anchor='lm')
+        return fr
     d.rectangle([ox - 2, oy - 2, ox + view.width + 2, oy + view.height + 2], outline=GOLD + (120,), width=2)
     if spec.get('hl'):
         hx, hy, hw, hh = spec['hl']; kk = ease((t - D * .5) / .6)
         if kk > 0:
             X0, Y0 = ox + hx * view.width, oy + hy * view.height; d.rectangle([X0, Y0, X0 + hw * view.width * kk, Y0 + hh * view.height], outline=GOLD + (255,), width=4)
     ty = 170
-    for tl_ in wrap(CASE(spec.get('title', '')), font('cinzel600', 38), 520):
+    for tl_ in wrap(CASE(spec.get('title', '')), font('cinzel600', 38), 560):
         put(fr, text_layer(tl_, font('cinzel600', 38), GOLD, TR(0.06)), 1290, ty, ease(t / .8), anchor='lm'); ty += 52
     put(fr, rule_layer(260), 1290 + 140, ty + 5, ease((t - .3) / .8))
     lines = spec.get('lines', []); step = (D * .7) / max(1, len(lines)); y = ty + 70
@@ -648,20 +675,31 @@ def f_seats(spec, t, D):
     return fr
 
 def f_versus(spec, t, D):
-    """Dos bandos frente a frente: foto del líder, nombre del bloque y quiénes lo forman."""
-    fr = bg(spec.get('seed', 23)); d = ImageDraw.Draw(fr); k0 = ease((t - .1) / .7)
-    d.line([(W / 2, H / 2 - 400 * k0), (W / 2, H / 2 + 400 * k0)], fill=GOLD, width=2)
-    if spec.get('title'): put(fr, text_layer(CASE(spec['title']), font('cinzel600', 44), GOLD, TR(0.12)), W / 2, 70, ease(t / .8))
-    for side, cx in (('left', W / 4), ('right', 3 * W / 4)):
-        s_ = spec[side]; col = _col(s_.get('color')); at = .3 if side == 'left' else .9; k = ease((t - at) / .7)
-        ph = _photo(s_, 340, 400)
-        if ph is not None: put(fr, ph, cx, 340 + int(20 * (1 - k)), k)
-        put(fr, text_layer(CASE(s_['name']), fit('cinzel600', 56, CASE(s_['name']), 760, TR(0.08)), col, TR(0.08)), cx, 590, k)
-        if k > 0: d.rectangle([cx - 160 * k, 632, cx + 160 * k, 637], fill=col)
-        y = 690
+    """Dos bandos o posiciones frente a frente (EJ18-D: paneles a pantalla completa con el color de cada lado,
+    nombre grande, rasgos con marcador y, opcional, foto con licencia del líder o del bloque)."""
+    fr = bg(spec.get('seed', 23)); k0 = ease((t - .1) / .7)
+    for side, x0 in (('left', 0), ('right', W // 2)):
+        col = _col(spec[side].get('color')); at = .2 if side == 'left' else .6; k = ease((t - at) / .7)
+        pan = Image.new('RGBA', (W // 2, H), (0, 0, 0, 0)); pd = ImageDraw.Draw(pan)
+        for yy in range(0, H, 4): pd.rectangle([0, yy, W // 2, yy + 4], fill=col + (int((30 + 40 * (yy / H)) * k),))
+        fr.alpha_composite(pan, (x0, 0)); s_ = spec[side]; cx = x0 + W // 4
+        ph = _photo(s_, 300, 360); y = 440
+        if ph is not None: put(fr, ph, cx, 360, k); y = 620
+        nm = CASE(s_['name']); put(fr, text_layer(nm, fit('cinzel600', 96, nm, W // 2 - 160, TR(0.06)), col, TR(0.06)), cx, y, k)
+        d = ImageDraw.Draw(fr)
+        if k > 0: d.rectangle([cx - 220 * k, y + 72, cx + 220 * k, y + 78], fill=col)
+        yy = y + 150
         for i, l in enumerate(s_.get('lines', [])):
-            kk = ease((t - at - .5 - i * .35) / .6)
-            for ww in wrap(l, font('corm500', 40), 760): put(fr, text_layer(ww, font('corm500', 40), CREAM), cx, y, kk); y += 52
+            kk = ease((t - at - .5 - i * .4) / .6)
+            for j, ww in enumerate(wrap(l, font('corm500', 50), W // 2 - 240)):
+                lay = text_layer(ww, font('corm500', 50), CREAM); put(fr, lay, cx, yy, kk)
+                if j == 0 and kk > 0: d.ellipse([cx - lay.width / 2 - 34, yy - 7, cx - lay.width / 2 - 20, yy + 7], fill=col + (int(255 * kk),))
+                yy += 64
+            yy += 22
+    d = ImageDraw.Draw(fr); d.line([(W / 2, H / 2 - 430 * k0), (W / 2, H / 2 + 430 * k0)], fill=GOLD, width=3)
+    if spec.get('title'):
+        tt = CASE(spec['title']); lay = text_layer(tt, fit('cinzel600', 60, tt, W - 200, TR(0.12)), GOLD, TR(0.12))
+        bx = Image.new('RGBA', (lay.width + 80, lay.height + 36), BG0 + (235,)); put(fr, bx, W / 2, 110, ease(t / .8)); put(fr, lay, W / 2, 110, ease(t / .8))
     return fr
 
 def f_recap(spec, t, D):
@@ -799,3 +837,61 @@ def end_screen(out, bg_path=None, kit=None):
     for w_, c_ in (('Y ', (244, 243, 238)), ('ESCUCHA', BRAND_DOT), (' MÁS.', (244, 243, 238))):
         d.text((x, 962), w_, font=f2, fill=c_, anchor='lm'); x += d.textlength(w_, font=f2)
     fr.convert('RGB').save(out, quality=95)
+
+# ================= EJ18-D: apertura de capítulo sobre imagen =================
+def f_capitulo(spec, t, D):
+    """Transición gráfica de capítulo: imagen a sangre con acercamiento lento, viñeta, antetítulo pequeño,
+    fecha o lugar en grande con apertura de tracking y una regla que se dibuja. No es tarjeta de marca:
+    lleva el dato que sitúa al espectador (época, lugar o acontecimiento). `ai`/`image`/`commons` → `_path`."""
+    fr = Image.new('RGBA', (W, H), (0, 0, 0, 255))
+    if spec.get('_path'):
+        src = _img(spec); k = t / max(D, .1); z = 1.0 + 0.06 * k
+        im = src.resize((int(W * z), int(H * z)), Image.LANCZOS) if src.size != (W, H) or z != 1 else src
+        ox, oy = (im.width - W) // 2, int((im.height - H) * (0.5 - 0.15 * k))
+        im = im.crop((ox, max(0, oy), ox + W, max(0, oy) + H)).convert('RGBA')
+        dim = ease(t / 1.2) * spec.get('dim', 0.55)
+        fr.alpha_composite(im); fr.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, int(255 * dim))))
+        vg = Image.new('L', (W, H), 0); ImageDraw.Draw(vg).ellipse([-300, -200, W + 300, H + 200], fill=255)
+        vg = vg.filter(ImageFilter.GaussianBlur(160)); black = Image.new('RGBA', (W, H), (0, 0, 0, 255))
+        fr = Image.composite(fr, black, vg)
+    y = spec.get('y', H * 0.58)
+    if spec.get('kicker'):
+        kk = CASE(spec['kicker']); put(fr, text_layer(kk, font('cinzel400', 34), GOLD, TR(0.35)), W / 2, y - 120, ease((t - .3) / .8))
+    big = CASE(spec.get('title', '')); sp = TR(0.02 + 0.10 * ease((t - .4) / 2.2))
+    put(fr, text_layer(big, fit('cinzel600', 118, big, W - 260, sp), CREAM, sp), W / 2, y, ease((t - .5) / 1.0))
+    kr = ease((t - 1.0) / 1.2)
+    if kr > 0:
+        d = ImageDraw.Draw(fr); L = 520 * kr; d.line([(W / 2 - L, y + 92), (W / 2 + L, y + 92)], fill=GOLD + (220,), width=3)
+    if spec.get('sub'): put(fr, text_layer(spec['sub'], fit('corm500i', 48, spec['sub'], W - 400), CREAM), W / 2, y + 160, ease((t - 1.4) / .9))
+    return fr  # el fundido de salida lo hace el plano (unidad M), no la tarjeta: así la legibilidad se mide bien
+KIND.update(capitulo=f_capitulo)
+
+
+# ================= EJ18-D: presentación de personaje sobre contexto =================
+def f_ficha_ctx(spec, t, D):
+    """Ficha de personaje integrada en una imagen de contexto (lugar, acto, documento) en lugar del fondo oscuro.
+    La imagen NO se presenta como retrato: lleva su propia etiqueta de procedencia (`ctx`, p. ej. «Recreación · Cortes, 1934»).
+    Con retrato documentado (`_path` de `retrato`) se usa ese retrato en el panel."""
+    if not spec.get('_path'): return f_ficha(spec, t, D)
+    src = _img(spec); k = t / max(D, .1); z = 1.04 + 0.05 * k
+    im = src.resize((int(W * z), int(H * z)), Image.LANCZOS)
+    ox, oy = int((im.width - W) * (0.3 + 0.4 * k)), (im.height - H) // 2
+    fr = im.crop((ox, oy, ox + W, oy + H)).convert('RGBA')
+    g = Image.new('RGBA', (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
+    for x in range(0, 1300, 6): gd.rectangle([x, 0, x + 6, H], fill=(6, 6, 8, int(235 * min(1, 1.35 * (1 - x / 1300)) ** 1.1)))
+    fr.alpha_composite(g)
+    col = _col(spec.get('color')); a = ease((t - .2) / .7); d = ImageDraw.Draw(fr)
+    if a > 0: d.rectangle([140, H / 2 - 120, 148, H / 2 - 120 + 250 * a], fill=col)
+    if THEME.get('brand_dot', True) and a > .5: d.ellipse([166, H / 2 - 122, 178, H / 2 - 110], fill=BRAND_DOT)
+    nm = CASE(spec['name']); MAXW = 900
+    put(fr, text_layer(nm, fit('cinzel600', 86, nm, MAXW, TR(0.06)), GOLD, TR(0.06)), 196, H / 2 - 92, ease((t - .3) / .8), anchor='lt')
+    f_ = font('corm500i', 48); y = H / 2 + 10
+    for ln in wrap(spec.get('role', ''), f_, MAXW)[:3]:
+        put(fr, text_layer(ln, f_, CREAM), 198, y, ease((t - .7) / .8), anchor='lt'); y += 60
+    if spec.get('group'): put(fr, text_layer(CASE(spec['group']), font('cinzel400', 32), col, TR(0.14)), 198, y + 14, ease((t - 1.0) / .8), anchor='lt')
+    spec.setdefault('ctx', 'Imagen de contexto')  # EJ18-D: nunca sin etiqueta; no se confunde con un retrato
+    if spec.get('ctx'):
+        lab = text_layer(spec['ctx'], font('corm500', 30), CREAM); bx = Image.new('RGBA', (lab.width + 36, lab.height + 20), (0, 0, 0, 150))
+        put(fr, bx, W - 60 - bx.width / 2, H - 60, ease((t - .5) / .8)); put(fr, lab, W - 78 - lab.width, H - 60, ease((t - .5) / .8), anchor='lm')
+    return fr
+KIND.update(ficha_ctx=f_ficha_ctx)

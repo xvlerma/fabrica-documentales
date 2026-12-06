@@ -24,3 +24,14 @@ que se convirtió en regla de fábrica; las soluciones propias de Lehman no se g
 - El ajuste final de B (`tpad`/`adelay`, 0,18 s) es una receta de edición de silencio para comparar A/B, no parte del motor.
 - Los giros «Era suyo» (1:16 / 2:58 / 4:33): ejemplos de la pregunta de giros. El cierre de las obras (4:33) sigue **pendiente de decisión** del creador.
 - Referencias de regresión (vídeos, fuera del repo; huella en `docs/archivo/pilotos_ej15/REGRESION_EJ15.md`): A, B y B con desfase. Receta: `docs/archivo/pilotos_ej15/RECETA_AJUSTE_B_EJ15.md`.
+
+
+## EJ18-D · observaciones del creador sobre la muestra del prólogo de «Octubre de 1934» (6-12-2026)
+- Aprobado: ritmo con pausas, respiros sin voz, música dinámica, sonido y grafismo nuevos; la muestra supera al original.
+- Redundancia: la pregunta destacada salió dos veces seguidas → ahora bloquea (`revision.repeticiones`, `kw`/`lt`).
+- Títulos de fecha que se van y la voz repite → `lead` en la unidad de voz + aviso del motor.
+- El periódico *Ahora* desaprovechaba la pantalla → `doc` a pantalla completa.
+- Fichas sobre negro: repetitivas → último recurso; preferir retrato documentado, documento o contexto identificado.
+- «Una situación extraña»: composición pobre → `versus` rediseñado; revisión de arte por composición.
+- Voces Piper: descartadas por naturalidad. ElevenLabs sigue de proveedor; MiniMax, candidato.
+- Efectos: se seguirán valorando en producciones reales.

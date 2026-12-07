@@ -215,6 +215,7 @@ def _ventana(E, desde, hasta):
     return [s for s in E if (desde is None or s.get('t', 0) >= desde) and (hasta is None or s.get('t', 0) < hasta)]
 
 
+MEDIO_BLOQUEA = ('quote', 'ficha')   # EJ20-C: ver tarjetas()
 MINIMOS_PROBADOS = ('counter',)   # tiempo de lectura probado en vídeo (Ejecuciones 06-07); el resto de mínimos es provisional
 
 
@@ -235,17 +236,54 @@ def tarjetas(edl, theme='antiguo', desde=None, hasta=None, cache={}):
         k = (json.dumps(c, sort_keys=True, ensure_ascii=False), round(s['d'], 2))
         if k not in cache: cache[k] = CARDS.completo_a(c, s['d'])
         comp = cache[k]; leg = s['d'] - comp; need = CARDS.lectura_min(c)
-        f = dict(n=s.get('n'), t=round(s['t'], 2), tipo=c['type'], etiqueta=str(c.get('label') or c.get('title') or c.get('header') or '')[:30],
+        f = dict(n=s.get('n'), t=round(s['t'], 2), tipo=c['type'], etiqueta=str(c.get('label') or c.get('title') or c.get('header') or c.get('name') or c.get('text') or '')[:30],
                  d=round(s['d'], 2), completa_a=comp, legible=round(leg, 2), minimo=round(need, 2), ok=leg >= need,
                  probado=c['type'] in MINIMOS_PROBADOS)
         filas.append(f)
-        if not f['ok'] and not f['probado']:
+        # EJ20-C: en citas y fichas, quedarse por debajo de la MITAD del mínimo provisional sí bloquea. Contrastado con el máster EJ20-B:
+        # las tres tarjetas que Joaquín marcó (0,92 s de 6,3; 0,19 s de 8,1; ficha 1,09 s de 3,2) caen ahí y ninguna de las que funcionaron.
+        if not f['ok'] and c['type'] in MEDIO_BLOQUEA and leg < need / 2:
+            fallos.append(f"tarjeta {c['type']} «{f['etiqueta']}» (plano {f['n']}, t={f['t']:.1f}s): solo {f['legible']:.2f} s con el texto completo "
+                          f"(el mínimo provisional es {f['minimo']:.1f} s y por debajo de la mitad no da tiempo a leerla). Alarga el plano, adelanta su entrada o acorta el texto")
+        elif not f['ok'] and not f['probado']:
             avisos.append(f"AVISO (mínimo provisional, no bloquea): tarjeta {c['type']} «{f['etiqueta']}» (plano {f['n']}, t={f['t']:.1f}s): queda {f['legible']:.2f} s legible "
                           f"y el mínimo provisional es {f['minimo']:.1f} s. Se registra para contrastarlo con más ejemplos")
         elif not f['ok']:
             fallos.append(f"tarjeta {c['type']} «{f['etiqueta']}» (plano {f['n']}, t={f['t']:.1f}s): dura {f['d']:.2f} s, el dato está completo a los "
                           f"{comp:.2f} s y queda {f['legible']:.2f} s legible (mínimo {f['minimo']:.1f} s). Corrige la animación de esa tarjeta "
                           f"(\"anim\": \"rapida\" o \"estatica\") o alarga/mueve el plano, y vuelve a revisar")
+    return filas, fallos, avisos
+
+
+def lecturas(edl, desde=None, hasta=None):
+    """EJ20-C. Citas que la voz lee en voz alta: el final del texto de la tarjeta tiene que oírse MIENTRAS la tarjeta está en pantalla.
+    Bloquea si las últimas palabras de la cita se oyen en un plano posterior (la tarjeta se fue antes de que acabara la lectura:
+    6:10 y 13:52 de EJ20-B). Avisa si la tarjeta entra mucho antes que sus palabras (6:24 de EJ20-B). Usa 'heard' del EDL."""
+    E = json.load(open(edl)) if isinstance(edl, str) else edl
+    filas, fallos, avisos = [], [], []
+    W_ = [s_ for s_ in _ventana(E, desde, hasta)]
+    for k, s in enumerate(W_):
+        c = (s.get('spec') or {}).get('card') or {}
+        if c.get('type') != 'quote': continue
+        ct = _toks(re.sub(r'\[…\]|\[\.\.\.\]', ' ', str(c.get('text', '')))); hd = _toks(s.get('heard', ''))
+        if len(ct) < 4: continue
+        ini, fin = ct[:3], ct[-4:]
+        def pos(seq, a):
+            return next((i for i in range(len(a) - len(seq) + 1) if a[i:i + len(seq)] == seq), None)
+        p_ini = pos(ini, hd)
+        nxt = ' '.join(x.get('heard', '') for x in W_[k + 1:k + 3])
+        leida = p_ini is not None or pos(ini, _toks(nxt)) is not None
+        if not leida: continue
+        f = dict(n=s.get('n'), t=round(s['t'], 2), d=round(s['d'], 2), texto=' '.join(ct[:6]))
+        if pos(fin, hd) is None and pos(fin, _toks(nxt)) is not None:
+            f['fallo'] = 'sigue oyéndose después'; fallos.append(
+                f"cita «{f['texto']}…» (plano {f['n']}, t={f['t']:.1f}s): sus últimas palabras («{' '.join(fin)}») se oyen cuando la tarjeta ya no está. "
+                "Alarga la tarjeta hasta el final de la lectura o retira el plano que la corta")
+        elif p_ini and hd:
+            adel = s['d'] * p_ini / max(1, len(hd))
+            f['adelanto_s'] = round(adel, 2)
+            if adel > 3.0: avisos.append(f"AVISO: cita «{f['texto']}…» (plano {f['n']}, t={f['t']:.1f}s) entra {adel:.1f} s antes de que se oigan sus palabras")
+        filas.append(f)
     return filas, fallos, avisos
 
 
@@ -430,6 +468,7 @@ def revisa(job_dir, edl, perfil=None, desde=None, hasta=None, theme=None):
     try:
         th = theme or (json.load(open(os.path.join(job_dir, 'job.json'))).get('theme', 'antiguo') if os.path.exists(os.path.join(job_dir, 'job.json')) else 'antiguo')
         filas, f_t, av_t = tarjetas(edl, th, desde, hasta); fallos += f_t
+        fl, f_l, av_l = lecturas(edl, desde, hasta); fallos += f_l; av_t = av_t + av_l; REVISION_DETALLE['lecturas'] = fl
         resumen, f_r = rotulos(job_dir, edl, desde, hasta); fallos += f_r
         REVISION_DETALLE.update(tarjetas=filas, rotulos=resumen, avisos=av_t)
     except Exception as ex:

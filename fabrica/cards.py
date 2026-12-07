@@ -699,7 +699,8 @@ def f_versus(spec, t, D):
                 if j == 0 and kk > 0: d.ellipse([cx - lay.width / 2 - 34, yy - 7, cx - lay.width / 2 - 20, yy + 7], fill=col + (int(255 * kk),))
                 yy += 64
             yy += 22
-    d = ImageDraw.Draw(fr); d.line([(W / 2, H / 2 - 430 * k0), (W / 2, H / 2 + 430 * k0)], fill=GOLD, width=3)
+    # EJ20-C: la divisoria crece desde el centro hasta los bordes superior e inferior (antes se quedaba a 110 px del borde de abajo)
+    d = ImageDraw.Draw(fr); d.line([(W / 2, H / 2 - (H / 2 + 2) * k0), (W / 2, H / 2 + (H / 2 + 2) * k0)], fill=GOLD, width=3)
     if spec.get('title'):
         tt = CASE(spec['title']); lay = text_layer(tt, fit('cinzel600', 60, tt, W - 200, TR(0.12)), GOLD, TR(0.12))
         bx = Image.new('RGBA', (lay.width + 80, lay.height + 36), BG0 + (235,)); put(fr, bx, W / 2, 110, ease(t / .8)); put(fr, lay, W / 2, 110, ease(t / .8))
@@ -782,6 +783,8 @@ def lectura_min(spec):
     if t == 'quote': return max(2.0, 0.35 * len(str(spec.get('text', '')).split()))
     if t == 'list': return 0.8 * n('items')
     if t == 'flow': return 2.5   # esquema: el estado final (corte) debe poder leerse
+    if t == 'ficha':   # EJ20-C: la ficha no la lee la voz: 0,2 s por palabra de nombre y cargo (mín. 1 s), provisional
+        return max(1.0, 0.2 * len((str(spec.get('name', '')) + ' ' + str(spec.get('role', ''))).split()))
     return 1.0
 
 def render_card(spec, dur, out, fade_in=.25, fade_out=.0):

@@ -384,6 +384,42 @@ def _():
     shutil.rmtree(j); return a.returncode == 0 and 'revision.py' in a.stdout and b.returncode == 0 and 'AVISO' in b.stdout, f'siguiente→{a.stdout.splitlines()[1] if a.returncode == 0 else a.stderr[:60]}; sin fase0.json → aviso'
 
 
+def _mini(grande, caja='', etiqueta=None, **man):
+    """Genera una miniatura de prueba con thumb.py (sin red ni créditos) y devuelve (resultado del comprobador, salida)."""
+    d = tempfile.mkdtemp(); out = f'{d}/t.jpg'; foto = 'jobs/ej21/miniaturas/A.jpg'
+    a = ['fabrica/thumb.py', out, '--foto', foto, '--grande', grande, '--caja', caja, '--plantilla', 'A'] + (['--etiqueta', etiqueta] if etiqueta else [])
+    g = run(*a); m = dict(nivel=1, fuente='x', autor='y', licencia='PD', consulta='2026-12-07', **man); json.dump(m, open(f'{d}/m.json', 'w'))
+    r = run('fabrica/miniatura_check.py', out, f'{d}/m.json'); return g, r, d
+
+
+@check('R33', 'BLOQUEANTE', 'Miniaturas (dirección creativa 7-12-2026): sin etiqueta, sin caja, >6 palabras y copy débil solo AVISAN; el archivo existente de EJ21 sigue pasando')
+def _():
+    g, r, d = _mini('TE MINTIERON SOBRE FRANCO Y OCTUBRE'); shutil.rmtree(d)
+    e = run('fabrica/miniatura_check.py', 'jobs/ej21/miniaturas/A.jpg', 'jobs/ej21/miniaturas/A_manifiesto.json')
+    ok = g.returncode == 0 and r.returncode == 0 and 'alerta' in r.stdout and 'copy desaconsejado' in r.stdout and e.returncode == 0
+    return ok, f'nueva→exit {r.returncode}, alertas: {r.stdout.count("alerta")}; EJ21→exit {e.returncode}'
+
+
+@check('R34', 'BLOQUEANTE', 'Miniaturas: un archivo realmente defectuoso (tamaño erróneo) y un problema factual marcado siguen BLOQUEANDO')
+def _():
+    from PIL import Image
+    g, r, d = _mini('FRANCO NO EMPEZÓ LA GUERRA', 'OCTUBRE 1934'); ok_base = r.returncode == 0
+    _, rf, d2 = _mini('FRANCO NO EMPEZÓ LA GUERRA', 'OCTUBRE 1934', revision_factual='PENDIENTE')
+    Image.open(f'{d}/t.jpg').resize((1000, 562)).save(f'{d}/t.jpg'); rt = run('fabrica/miniatura_check.py', f'{d}/t.jpg', f'{d}/m.json')
+    shutil.rmtree(d); shutil.rmtree(d2)
+    return ok_base and rf.returncode == 1 and 'factual' in rf.stdout and rt.returncode == 1 and 'tamaño' in rt.stdout, f'correcta→{r.returncode}, factual→{rf.returncode}, tamaño→{rt.returncode}'
+
+
+@check('R35', 'BLOQUEANTE', 'Miniaturas: la directriz canónica se descubre desde CLAUDE.md y el roadmap la sitúa en 0.7 (sede), 0.9, 0.11, 1.4 y 1.6')
+def _():
+    rm = open('docs/ROADMAP_MAESTRO.md', encoding='utf-8').read(); mi = open('docs/MINIATURAS.md', encoding='utf-8').read()
+    def sec(a, b): return rm[rm.index(a):rm.index(b)]
+    tr = [('## 0.7', '## 0.8'), ('## 0.9', '## 0.10'), ('## 0.11', '### Último tramo'), ('## 1.4', '## 1.5'), ('## 1.6', '## 1.7')]
+    falta = [a for a, b in tr if 'MINIATURAS.md' not in sec(a, b)]
+    ok = not falta and 'MINIATURAS.md' in open('CLAUDE.md', encoding='utf-8').read() and 'DIRECCIÓN CREATIVA DE PORTADAS' in mi and 'sede principal' in sec('## 0.7', '## 0.8')
+    return ok, 'enlazada desde CLAUDE.md y 0.7/0.9/0.11/1.4/1.6' if ok else f'faltan: {falta}'
+
+
 if __name__ == '__main__':
     inf = sys.argv[sys.argv.index('--informe') + 1] if '--informe' in sys.argv else None
     L = ['REGRESIÓN DE LA FÁBRICA · ' + time.strftime('%Y-%m-%d %H:%M'), '']

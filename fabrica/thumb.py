@@ -84,20 +84,36 @@ def make2(out, foto, gancho, caja, plantilla='B', etiqueta=None, recorte=None, c
     maxw = (704 if W == 1280 else int(W * .55)) - M   # zona de texto x 64-704 (docs/MINIATURAS.md §2)
     # caja (2.ª línea, 120 px, relleno 0,18 em)
     sc = 120
-    while d.textlength(caja, font=F('ExtraBold', sc)) > maxw - 2 * int(sc * .18) and sc > 107: sc -= 5
-    fc = F('ExtraBold', sc); bb = d.textbbox((0, 0), caja, font=fc); pad = int(sc * .18)
-    cw, ch = bb[2] - bb[0] + 2 * pad, bb[3] - bb[1] + 2 * pad
+    if not caja: caja = None   # dirección creativa 7-12-2026: la caja es opcional
+    while caja and d.textlength(caja, font=F('ExtraBold', sc)) > maxw - 2 * int(sc * .18) and sc > 107: sc -= 5
+    fc = F('ExtraBold', sc); bb = d.textbbox((0, 0), caja or 'X', font=fc); pad = int(sc * .18)
+    cw, ch = (bb[2] - bb[0] + 2 * pad, bb[3] - bb[1] + 2 * pad) if caja else (0, 0)
     cy = H - M - ch if plantilla != 'A' else 380
+    if not caja and plantilla == 'A': cy = 380 + 120
     # gancho (170 px, o número de 260 px en C), blanco, máx. 2 líneas, interlineado 0,9
     sg = 260 if plantilla == 'C' else 170
-    lineas = [gancho]
-    if d.textlength(gancho, font=F('Black', sg)) > maxw and ' ' in gancho:   # EJ20: primero se parte (corte equilibrado), luego se reduce
-        w = gancho.split()
-        k = min(range(1, len(w)), key=lambda k: max(d.textlength(' '.join(w[:k]), font=F('Black', sg)), d.textlength(' '.join(w[k:]), font=F('Black', sg))))
-        lineas = [' '.join(w[:k]), ' '.join(w[k:])]
-    while max(d.textlength(l, font=F('Black', sg)) for l in lineas) > maxw and sg > 107: sg = max(107, sg - 5)
+    # Dirección creativa 7-12-2026: titulares de más de 6 palabras admitidos. Se prueba con 1-4 líneas (cortes por el sentido, equilibrados)
+    # y se elige la que permite el cuerpo mayor (≥107 px) con la pila total dentro de 592 px; a igualdad, menos líneas.
+    import itertools
+    w = gancho.split(); mejor = None
+    for n in range(1, min(4, len(w)) + 1):
+        for cuts in itertools.combinations(range(1, len(w)), n - 1):
+            ls = [' '.join(w[a:b]) for a, b in zip((0,) + cuts, cuts + (len(w),))]
+            s_ = sg
+            while max(d.textlength(l, font=F('Black', s_)) for l in ls) > maxw and s_ > 107: s_ = max(107, s_ - 5)
+            if max(d.textlength(l, font=F('Black', s_)) for l in ls) > maxw: continue
+            if int(s_ * .9) * n + (18 + ch if caja else 0) + (130 if etiqueta else 0) > 592: continue
+            ancho = max(d.textlength(l, font=F('Black', s_)) for l in ls)
+            if mejor is None or (s_, -n, -ancho) > mejor[0]: mejor = ((s_, -n, -ancho), s_, ls)
+    if mejor: sg, lineas = mejor[1], mejor[2]
+    else:   # nada cabe: comportamiento anterior (partir en 2 y reducir); el comprobador lo marcará como defecto técnico
+        lineas = [gancho]
+        if ' ' in gancho:
+            k = min(range(1, len(w)), key=lambda k: max(d.textlength(' '.join(w[:k]), font=F('Black', sg)), d.textlength(' '.join(w[k:]), font=F('Black', sg))))
+            lineas = [' '.join(w[:k]), ' '.join(w[k:])]
+        while max(d.textlength(l, font=F('Black', sg)) for l in lineas) > maxw and sg > 107: sg = max(107, sg - 5)
     fg = F('Black', sg); lh = int(sg * .9); PILA.clear()
-    gy = cy - 18 - lh * len(lineas)
+    gy = cy - (18 if caja else 0) - lh * len(lineas)
     sc_ = Image.new('L', (W, H), 0); ImageDraw.Draw(sc_).rectangle([0, gy - 170, 790, H], fill=228)   # velo local tras la pila de texto (contraste ≥4,5:1)
     im = Image.composite(Image.new('RGB', (W, H), NEGRO), im, sc_.filter(ImageFilter.GaussianBlur(70))); d = ImageDraw.Draw(im)
     if etiqueta:   # pestaña negra con texto amarillo, UNA palabra, >=107 px, pegada al borde superior izquierdo del gancho
@@ -109,18 +125,19 @@ def make2(out, foto, gancho, caja, plantilla='B', etiqueta=None, recorte=None, c
     for i, l in enumerate(lineas):
         y = gy + i * lh - fg.getbbox(l)[1] + 8
         d.text((M + 4, y + 4), l, font=fg, fill=(0, 0, 0)); d.text((M, y), l, font=fg, fill=(247, 245, 240))
-    d.rectangle([M, cy, M + cw, cy + ch], fill=Y); d.text((M + pad - bb[0], cy + pad - bb[1]), caja, font=fc, fill=NEGRO)
-    PILA.update(gancho=(M, gy, M + int(max(d.textlength(l, font=fg) for l in lineas)), gy + lh * len(lineas), sg), caja=(M, cy, M + cw, cy + ch, sc))
+    if caja: d.rectangle([M, cy, M + cw, cy + ch], fill=Y); d.text((M + pad - bb[0], cy + pad - bb[1]), caja, font=fc, fill=NEGRO)
+    PILA.update(gancho=(M, gy, M + int(max(d.textlength(l, font=fg) for l in lineas)), gy + lh * len(lineas), sg))
+    if caja: PILA.update(caja=(M, cy, M + cw, cy + ch, sc))
     logo = Image.open(f'{KIT}/DocuVox_Logo_Horizontal_Amarillo-Blanco.png').convert('RGBA'); lw = 190
     logo = logo.resize((lw, int(logo.height * lw / logo.width)), Image.LANCZOS); im.paste(logo, (M, 48), logo)
-    import json; json.dump(dict(PILA, textos=[etiqueta or '', gancho, caja]), open(os.path.splitext(out)[0] + '_pila.json', 'w'))
+    import json; json.dump(dict(PILA, textos=[etiqueta or '', gancho, caja or '']), open(os.path.splitext(out)[0] + '_pila.json', 'w'))
     im.save(out, quality=93)
     im.resize((170, 96), Image.LANCZOS).save(os.path.splitext(out)[0] + '_170.jpg', quality=92)
     return out
 
 if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('out'); a.add_argument('--foto', required=True); a.add_argument('--grande', required=True)
-    a.add_argument('--caja', required=True); a.add_argument('--sub', default=''); a.add_argument('--fondo'); a.add_argument('--recorte'); a.add_argument('--fondo_recorte')
+    a.add_argument('--caja', default=''); a.add_argument('--sub', default=''); a.add_argument('--fondo'); a.add_argument('--recorte'); a.add_argument('--fondo_recorte')
     a.add_argument('--plantilla'); a.add_argument('--etiqueta'); a.add_argument('--centrado')
     r = a.parse_args(); tup = lambda s: tuple(int(v) for v in s.split(',')) if s else None
     if r.plantilla:

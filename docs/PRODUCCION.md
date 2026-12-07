@@ -163,11 +163,11 @@ Son **capacidades**, no agentes ni documentos obligatorios. Cada una se resuelve
 | Dirección | Responde de | Criterio / dónde está | Se consulta cuando |
 |---|---|---|---|
 | 1 Ejecutiva y estrategia | prioridades, coste, qué se produce | `CLAUDE.md` (autonomía, gasto), `docs/INFORME_EJ*.md`, métricas | elegir tema, gastar, decidir ante conflicto |
-| 2 Estrategia de canal, programación editorial y audiencias | tema, título, miniatura, SEO, colecciones, medición | `docs/ESTRATEGIA_CANAL.md` (acceso a VidIQ/Studio, línea base, criterios, referentes), `MINIATURAS.md`, `metricas.py` | paso 1 y paso 8 |
+| 2 Estrategia de canal, programación editorial y audiencias | tema, título, miniatura, SEO, colecciones, medición | `docs/ESTRATEGIA_CANAL.md` (acceso a VidIQ/Studio, línea base, criterios, referentes), responde del paquete título+portada (`MINIATURAS.md`, bloque «Dirección creativa»), `metricas.py` | paso 1 y paso 8 |
 | 3 Guion, narrativa y retención | promesa, gancho, giros, intención de cada escena | Puertas 0–1; pregunta de giros; «plan narrativo» (abajo) | paso 2 |
 | 4 Investigación, rigor y derechos | datos con fuente, licencias, créditos | `licencias.py`, `RECURSOS.md`, revisión cruzada | pasos 2, 3 y 5 |
 | 5 Audiovisual | casting, coherencia imagen-locución, ritmo | `coherencia.py`, `identidad.py`, hojas `cast_NN`/`sincronia_NN` | pasos 4–7 |
-| 6 Arte y Design System | piel, tarjetas, legibilidad | `docs/DESIGN_SYSTEM.md`, `themes.json`, `cards.py` | al abrir el job y al crear un grafismo |
+| 6 Arte y Design System (incluye la dirección de arte de portadas) | piel, tarjetas, legibilidad, ángulo, texto y realización de la miniatura | `docs/DESIGN_SYSTEM.md`, `themes.json`, `cards.py`, `docs/MINIATURAS.md` | al abrir el job y al crear un grafismo |
 | 7 Tecnología creativa e IA | generadores, prompts, nuevas herramientas | `fabrica/catalogo.py` (protocolo de prueba aislada), `WEAVE_LOTES.md` | cuando una tarea no tiene buen recurso |
 | 8 Vocal, musical y sonora | voz, música, efectos, mezcla | sección «Audio» (abajo), `metricas.py audio` | paso 3 (música primero) y paso 7 |
 | 9 Ingeniería y rendimiento | tiempos, tokens, cachés, módulos | sección «Rendimiento» (abajo), `metricas.py`, `regresion` | cada episodio y cada cambio de código |

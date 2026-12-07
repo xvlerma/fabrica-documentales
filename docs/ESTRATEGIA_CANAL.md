@@ -13,6 +13,9 @@ Receta comprobada (Claude in Chrome): `tabs_context_mcp(createIfEmpty)` → **un
 - Si falla el acceso: diagnosticar (¿Chrome conectado? `list_connected_browsers`; ¿sesión? ¿cuenta correcta?) y pedir a Joaquín solo lo imprescindible (iniciar sesión). Nunca guardar contraseñas, cookies ni tokens en el repo.
 - **Incidente registrado (EJ18-A):** se eligió primero el conector interno de VidIQ y el navegador por defecto en lugar del método fijado. Prevención: esta tabla y la línea de `CLAUDE.md`.
 
+## Portada y título (decisión de Joaquín, 7-12-2026)
+Estrategia responde del paquete título+portada; el ángulo, el texto de la imagen y su realización los dirige Arte según `docs/MINIATURAS.md` (bloque «Dirección creativa»). Al elegir tema se deja una hipótesis de portada que puede cambiar; antes de publicar se comprueba que la evidencia de vidIQ/Studio respalda la presentación definitiva (no solo el tema). Las pruebas se escriben como hipótesis y se leen según su alcance (sin atribuir suscripciones a una variante, sin reglas universales).
+
 ## Criterios de selección de un documental (modalidad A: iniciativa estratégica; modalidad B: manda Joaquín)
 Demanda verificable (VidIQ: volumen/competencia; interés del canal) · precedente propio · diferenciación · retención (¿hay giros cada 45-60 s?) · conversión (¿hay siguiente capítulo?) · viabilidad factual y de recursos (archivo de dominio público o licencia segura) · coste · riesgos. Se distinguen siempre **datos observados / estimaciones de herramientas / hipótesis / no obtenido**.
 

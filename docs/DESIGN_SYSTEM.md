@@ -4,7 +4,7 @@ Un sistema, no una colección: **identidad de marca fija** + **piel por género*
 
 ## Identidad fija (no cambia entre episodios)
 - Canal @DocuVoxES; documentales sonoros en español; intro estándar del canal; punto de marca amarillo `(242,255,0)` solo como detalle mínimo en rótulos. **Cero tarjetas de título/marca dentro del episodio.**
-- Formato 16:9, 1920×1080, 25 fps. Miniaturas: `docs/MINIATURAS.md` (1280×720, formato del canal, siempre a color, etiqueta de una palabra). Shorts, TikTok, iVoox (portada 1400×1400) y Spotify heredan paleta y tipografía de la piel del episodio.
+- Formato 16:9, 1920×1080, 25 fps. Miniaturas: `docs/MINIATURAS.md` (1280×720, siempre a color; dirección creativa y reglas en ese documento). Shorts, TikTok, iVoox (portada 1400×1400) y Spotify heredan paleta y tipografía de la piel del episodio.
 
 ## Piel por género (`themes.json`; en el job: `"theme": "<nombre>"` o `{"base": "<nombre>", ...cambios}`)
 | Piel | Uso | Tipografía display / cuerpo |

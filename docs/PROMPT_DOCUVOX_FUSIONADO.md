@@ -43,8 +43,7 @@ IDENTIDAD Y CRÉDITOS
 - Si hay imágenes realistas generadas de personas o hechos reales, aplica la etiqueta de contenido sintético/alterado de YouTube. Imagen IA solo en escenas, sin caras reconocibles.
 
 MINIATURA
-- Siempre a color, formato del canal: caja amarilla (#F2FF00) + texto grande llamativo + foto a la derecha.
-- Sin estilo «miniatura cutre de YouTube» y sin cambiar de estética.
+- Siempre a color, con la marca DocuVox. Dirección creativa vigente (7-12-2026, decide Arte con Estrategia): portada rompedora, provocadora y con personalidad, ángulo propio de cada episodio; ver `docs/MINIATURAS.md` (bloque «Dirección creativa»). La caja amarilla y la etiqueta son opcionales; los defectos técnicos y factuales siguen bloqueando.
 
 LICENCIAS (modo seguro por defecto)
 - Sigue docs/RECURSOS.md y fabrica/licencias.py. Antes de publicar, out/licencias_estado.txt debe decir PUBLICAR: SÍ.

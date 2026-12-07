@@ -155,6 +155,8 @@ Comprobaciones especialmente relevantes:
 - Miniatura final revisada en móvil junto al título, con procedencia comprobada de sus elementos.
 - Coherencia visual entre documental, portada y adaptaciones sin imponer idéntica composición a todos los formatos.
 
+**Portadas (sede principal de la política creativa, decisión de Joaquín 7-12-2026):** Arte (Dirección 6, especialidad de portadas) elige el mecanismo de impacto, redacta el titular, dirige la imagen, compone y verifica la lectura en móvil; Estrategia responde del paquete. Criterio: la máxima intensidad defendible, no la versión institucional. Procedimiento y clasificación de reglas (qué bloquea, qué avisa, qué es preferencia artística) en `docs/MINIATURAS.md`, bloque «Dirección creativa».
+
 **Estado:** implementado y probado en producción (Design System, tarjetas, miniaturas con `miniatura_check.py`); encuadre de rótulos en mapas **pendiente** (ver 0.2). **Dónde:** `docs/DESIGN_SYSTEM.md`, `fabrica/cards.py`, `docs/MINIATURAS.md`.
 ## 0.8 · Guion por género, dirección narrativa y sonido
 
@@ -195,6 +197,7 @@ La fábrica admite dos vías igualmente válidas.
 4. Contrastar intención de búsqueda, idioma, competencia reciente, saturación, demanda, comentarios y oportunidad de descubrimiento en Inicio y Sugeridos. Una palabra clave ambigua puede mezclar públicos distintos, como ocurrió con «Calvo Sotelo».
 5. Valorar encaje de marca, público nuevo, fidelización, colecciones, continuidad con vídeos publicados, disponibilidad real de archivo, derechos, viabilidad narrativa, presupuesto y fecha de estreno.
 6. Presentar recomendación, alternativas, título y concepto de miniatura provisionales, promesa, apertura y recorrido al siguiente vídeo. Identificar qué viene de Studio, qué es una estimación de vidIQ y qué constituye una hipótesis editorial.
+7. **Hipótesis de portada:** Estrategia aporta audiencia, intención de búsqueda, contexto de Inicio/Sugeridos y promesa preliminar; Arte propone la oportunidad visual del tema (ángulo y reacción buscada, `docs/MINIATURAS.md`, «Dirección creativa»). Es una hipótesis que puede evolucionar durante la producción.
 
 **Evidencia y límite:** EJ18-A y EJ20-A aplicaron buena parte del procedimiento. El paso de Garbo a Calvo Sotelo se produjo después de que Joaquín pidiera reconsiderar la estrategia del catálogo. La fábrica debe demostrar en el próximo encargo que incorpora por iniciativa propia esa perspectiva.
 
@@ -218,6 +221,7 @@ Conservar una referencia recuperable. Ejecutar las comprobaciones pertinentes al
 
 - Cerrar título y descripción con la película terminada delante.
 - Revisar portada y título juntos a tamaño móvil.
+- Miniatura final con identidad de versión, vista conjunta en móvil (simulación o captura real), idea en una frase, respaldo de la promesa, procedencia y variante B si hay hipótesis distinta. Arte entrega la elegida; Calidad comprueba el archivo exacto junto al título definitivo y, si hay subida autorizada, su aplicación en Studio (`docs/MINIATURAS.md`, apartado E).
 - Comprobar que los capítulos y subtítulos corresponden al MP4 exacto. Una reedición puede desplazar escenas y tiempos.
 - Revisar atribuciones, fuentes, créditos y enlaces. El siguiente vídeo recomendado debe estar accesible al público cuando se utilice ese enlace.
 - Guardar juntos la referencia del máster, el SRT, la portada y los textos finales.
@@ -287,7 +291,7 @@ Si conviene presentar una colección de episodios completos como pódcast dentro
 
 Analizar Inicio, Sugeridos y Búsqueda por separado. Utilizar Studio para rendimiento observado y vidIQ para contexto de mercado. Si los datos justifican ensayar otro título o portada, formular la hipótesis, guardar la versión y registrar cuándo se produjo el cambio.
 
-**Entrega:** decisión fundada de mantener o ajustar la presentación, con el dato que la motiva y las limitaciones de atribución.
+**Entrega:** decisión fundada de mantener, cambiar o seguir observando la presentación, con el dato que la motiva y las limitaciones de atribución. Las pruebas de portada se formulan como hipótesis y se leen según su alcance (`docs/MINIATURAS.md`, apartado F); «Octubre de 1934» es una prueba iniciada, sin ganadora demostrada.
 
 ## 1.5 · Retención y calidad narrativa
 
@@ -299,7 +303,7 @@ Examinar apertura, primeras caídas relevantes, picos y capítulos. Ver o escuch
 
 Seguir suscriptores ganados por mil vistas, espectadores recurrentes, clics al siguiente documental y paso de Shorts al largo cuando sea observable. Estudiar qué tema trae público nuevo y cuál hace que el público continúe.
 
-**Entrega:** un recorrido de catálogo evaluado. Cuando la plataforma no permita atribuir una conversión, anotar «atribución desconocida».
+**Entrega:** un recorrido de catálogo evaluado. Cuando la plataforma no permita atribuir una conversión, anotar «atribución desconocida». Al evaluar portadas, no atribuir suscripciones a una variante si Studio solo las da por episodio; trasladar observaciones concretas, no reglas universales (`docs/MINIATURAS.md`, apartado F).
 
 ## 1.7 · Monetización y economía del episodio
 

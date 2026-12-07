@@ -30,3 +30,6 @@ Favorita provisional: **la Sanjurjada (10-ago-1932) como primer golpe contra la 
 ## Recursos · archivo (7-12 · tarde)
 - 23 imágenes de Commons/Gallica descargadas al repo con ficha (workflow `ej21_archivo`, push a rama ej21; 0 €, 0 créditos). Revisión de contenido sobre hojas de contacto: 20 revisadas; **excluidas/limitadas**: «Départ d'un régiment… pour Séville» (Gallica la indexa como fuerzas armadas italianas → no se presenta como tropas a Sevilla), Galapagar 1931 (Sanjurjo no identificado). Funeral y Cabanellas = solo 1936 rotulado; Neila/Franco = Rif 1921.
 - Faltan para escenas clave: noche del 10-8 en Madrid/Sevilla (solo hay la foto ABC con Justo Sanjurjo), Plaza de España/Tablada, huelga, Huelva. Resto lo cubrirán mapas/tarjetas/documento y imágenes IA (Weave ≤150 créditos).
+
+## Voz (7-12)
+- 7 unidades ElevenLabs (Pepe García, eleven_v4, 1 toma cada una, 7.379 caracteres de ≤25.000; 0 € extra). IDs en `voz_plan.json` (flow Bi5AjBnklctenqPoUAcH). Pendiente: traer los MP3 a `jobs/ej21/voces/` (workflow `voces` es solo dispatch → plan: URLs por Chrome/ElevenLabs web → Descargas → stage → commit; si falla, única petición a Joaquín: sesión GitHub xvlerma), transcribir y comprobar pronunciación.

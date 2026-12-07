@@ -32,6 +32,8 @@ def main(job_dir):
         if s['d'] > 14 and 'card' not in s['spec']: bloq.append(f'plano {n} dura {s["d"]:.1f} s (>14)')
     E_ = [dict(n=k, t=x['t'], d=x['d'], unit=x['unit'], heard=x.get('heard', ''), spec=x['spec']) for k, x in enumerate(shots)]
     bloq += [f'auditoría: {x}' for x in REV.auditoria(E_)]
+    import encuadre as ENC   # EJ22: rótulos y capas dentro del encuadre, medido sobre la salida real de cards.py
+    f_enc, ne_enc = ENC.revisa_edl(E_); bloq += [f'encuadre: {x}' for x in f_enc]; avis += [f'encuadre: {x}' for x in ne_enc]
     con_lt = [s for s in shots if s['spec'].get('lt')]
     if con_lt and not os.path.exists(f'{job_dir}/rotulos_evidencia.json'): bloq.append(f'{len(con_lt)} rótulos sin rotulos_evidencia.json')
     E.mix_audio(A, [], '/tmp/ensayo_out/mezcla.wav')

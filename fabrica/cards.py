@@ -105,7 +105,9 @@ def fit(name, size, text, maxw, spacing=0.0):
 
 def put(frame, layer, cx, cy, a, anchor='mm', dy=0):
     if a <= 0: return
-    x = int(cx - layer.width / 2) if anchor == 'mm' else int(cx); y = int(cy - layer.height / 2 + dy)
+    # EJ22: 'rm'/'rt' anclan el borde DERECHO en cx (antes se trataban como 'lm' y el texto se salía por la derecha: rótulo de mapa de EJ20-C
+    # y línea de fuente de las tarjetas «plano»). 'mm' centra; el resto ancla el borde izquierdo en cx.
+    x = int(cx - layer.width / 2) if anchor == 'mm' else int(cx - layer.width) if anchor in ('rm', 'rt') else int(cx); y = int(cy - layer.height / 2 + dy)
     if a < 1:
         r, g, b, al = layer.split(); al = al.point(lambda v: int(v * a)); layer = Image.merge('RGBA', (r, g, b, al))
     frame.alpha_composite(layer, (max(0, x), max(0, y)))

@@ -473,6 +473,15 @@ def revisa(job_dir, edl, perfil=None, desde=None, hasta=None, theme=None):
         REVISION_DETALLE.update(tarjetas=filas, rotulos=resumen, avisos=av_t)
     except Exception as ex:
         fallos.append(f"no se pudo ejecutar la comprobación de tarjetas/rótulos: {ex}")
+    # EJ22: encuadre medido sobre la salida real del motor (fabrica/encuadre.py): ninguna capa visible sale por el borde derecho o inferior.
+    try:
+        import encuadre as ENC
+        E_enc = json.load(open(edl)) if isinstance(edl, str) else edl
+        if parcial: E_enc = list(_ventana(E_enc, desde, hasta))
+        f_enc, ne_enc = ENC.revisa_edl(E_enc); fallos += f_enc
+        REVISION_DETALLE['encuadre'] = dict(defectos=len(f_enc), no_evaluables=ne_enc)
+    except Exception as ex:
+        fallos.append(f"no se pudo ejecutar la comprobación de encuadre: {type(ex).__name__}: {ex}")
     REVISION_DETALLE['alcance'] = dict(tipo='parcial' if parcial else 'global', desde=desde, hasta=hasta,
         no_evaluado=(['reparto de pantalla', 'auditoría de recursos', 'planos fuera del tramo'] if parcial else []))
     return r, fallos, acc

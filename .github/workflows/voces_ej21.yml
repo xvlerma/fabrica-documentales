@@ -1,0 +1,40 @@
+name: voces_ej21
+# Baja a la rama ej21 las locuciones de EJ21 ya generadas (sin regenerar). Entrada por workflow_dispatch: líneas "<n> <url firmada>" (nunca se guardan en el repo; se enmascaran en el log).
+on:
+  workflow_dispatch:
+    inputs:
+      voces: {description: 'líneas "<n> <url firmada>"', required: true}
+permissions: {contents: write}
+concurrency: {group: voces-ej21, cancel-in-progress: false}
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: ej21}
+      - name: enmascarar URLs
+        env: {VOCES: '${{ inputs.voces }}'}
+        run: printf '%s\n' "$VOCES" | while read -r n u; do [ -n "$u" ] && echo "::add-mask::$u"; done
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: descargar y validar
+        env: {VOCES: '${{ inputs.voces }}'}
+        run: |
+          python3 - <<'PY'
+          import os, sys, subprocess
+          sys.path.insert(0, 'fabrica'); import voces
+          os.makedirs('jobs/ej21/voces', exist_ok=True); mal = 0
+          for l in os.environ['VOCES'].splitlines():
+              if not l.strip(): continue
+              n, url = l.split(None, 1); rel = f'jobs/ej21/voces/v{int(n):02d}.mp3'
+              if not voces.valida(rel):
+                  e = voces.baja(url.strip(), rel)
+                  if e: print('FALLO', n, e); mal += 1; continue
+              d = subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',rel],capture_output=True,text=True).stdout.strip()
+              print('ok', n, os.path.getsize(rel), 'bytes', d, 's')
+          sys.exit(1 if mal else 0)
+          PY
+      - name: guardar
+        run: |
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add jobs/ej21/voces; git commit -qm "voces: ej21 descargadas al repo"
+          git pull -q --rebase origin ej21 && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:ej21

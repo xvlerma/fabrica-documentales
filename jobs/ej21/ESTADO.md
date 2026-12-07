@@ -1,0 +1,28 @@
+# EJ21 · Prueba de autonomía de la Fase 0 · ESTADO (7-12-2026, 12:4x Madrid)
+
+**Siguiente acción:** cerrar la elección del tema con la tabla de abajo y arrancar el job `jobs/ej21/` (Puerta 0). Nada gastado todavía (0 €, 0 créditos, 0 castings, 0 renders).
+
+## Accesos comprobados
+| Acceso | Resultado |
+|---|---|
+| Repo `xvlerma/fabrica-documentales` | clonado, push OK (proxy de sesión). `GH_TOKEN` del entorno **inválido**: `gh` no sirve. |
+| Lanzar workflows | El Chrome externo está logueado en GitHub como `vergellermatube-debug` (sin permiso de escritura): **no aparece «Run workflow»**. Alternativa verificada: workflow con `on: push` en una rama (ver `.github/workflows/ej21_inventario.yml`, rama `ej21-seleccion`, run OK en 41 s). |
+| Chrome externo | Conectado. Studio en canal DocuVox (`UCKTktSCfWs-X8rpq-tjFV6A`, 580 subs). vidIQ web con sesión (research/search funciona). |
+| ElevenLabs | Creator: 662.993 / 758.322 caracteres usados → quedan ≈95.300 (reset ≈17-12-2026). |
+| vidIQ conector | Cuenta equivocada (canal `@undergroundsoldiers`, 0 vídeos): excluido por CLAUDE.md. |
+| Weave / Figma | `whoami` OK (plan starter, seat View). **Saldo de créditos NO comprobado.** |
+| Carpeta local | `C:\Users\verge\Desktop\CLAUDE\DocuVox` concedida. **No hay shell en el PC** (sin `device_bash`): solo listar/stage/commit de ficheros. |
+| Continuidad | Sin tarea programada creada. Las ejecuciones largas viven en Actions; el estado se recupera de este fichero y de `jobs/ej21/`. |
+
+## Datos de selección (observados vs estimados)
+- vidIQ (volumen mensual estimado): guerra civil española 112.459 (competencia alta 62); asedio del Alcázar <750 (baja 38); 23-F <750; 18 de julio de 1936 <750 (media 57). La demanda por búsqueda de episodios concretos es baja; el canal vive de exploración (61 % de los largos, Studio nov-dic).
+- Studio: 580 subs, 113,9 mil visualizaciones en 28 días; mejor largo = pucherazo del 36 (45 k). Un comentario en ese vídeo pide la quema de conventos como contexto (señal de demanda, n=1).
+- Archivo verificado en Commons (`inventario.json`, 91 ficheros, licencias libres):
+  - **Quema de conventos 1931: 1 fichero útil → descartada** (sin archivo de la escena decisiva).
+  - **Asedio del Alcázar: 75 ficheros, pero casi todos de la reconstrucción de 1948 y dibujos → escena decisiva sin archivo de 1936 verificado → descartada por ahora.**
+  - **Sanjurjada (agosto 1932): 9 fotos de dominio público (Gallica/Agence Rol: Dueso, regimiento a Sevilla…)** → viable como capítulo 0 de «El camino a 1936».
+  - Casas Viejas 1933: 5 ficheros, escasos.
+- Voz: Pepe García como único narrador (sin dependencia de voz alterna).
+
+## Estado de la elección
+Favorita provisional: **la Sanjurjada (10-ago-1932) como primer golpe contra la República, capítulo previo de «El camino a 1936»**; alternativa: ampliar archivo de Casas Viejas/1932-33 con Gallica. **No bloqueada**: faltan 2-3 escenas imprescindibles comprobadas una a una (salida de Sanjurjo de Madrid/Sevilla, detención, traslado a Dueso) y el saldo de Weave.

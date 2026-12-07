@@ -1,0 +1,59 @@
+{
+ "caso": "EJ20-C, máster 10:22-10:30 (plano 95): rótulo «Hacia el cementerio del Este» en x=0.985 queda cortado por el borde derecho",
+ "esperado": "el control debe BLOQUEAR este plano y ACEPTAR la misma tarjeta con el punto dentro del área visible",
+ "plano": {
+  "n": 95,
+  "t": 615.17,
+  "d": 8.09,
+  "unit": 66,
+  "heard": "La camioneta no va a la Dirección General de Seguridad. Cruza Madrid hacia el este, hasta el cementerio del Este.",
+  "spec": {
+   "card": {
+    "type": "plano",
+    "image": "jobs/calvosotelo/archivo/img/plano_madrid_1930_16x9.jpg",
+    "title": "13 de julio · madrugada",
+    "points": [
+     {
+      "name": "Velázquez, 89",
+      "x": 0.576,
+      "y": 0.193
+     },
+     {
+      "name": "Velázquez con Ayala",
+      "x": 0.576,
+      "y": 0.291,
+      "pulse": true
+     },
+     {
+      "name": "Hacia el cementerio del Este",
+      "x": 0.985,
+      "y": 0.405,
+      "dx": -18
+     }
+    ],
+    "route": [
+     [
+      0.576,
+      0.193
+     ],
+     [
+      0.576,
+      0.291
+     ],
+     [
+      0.985,
+      0.405
+     ]
+    ],
+    "dashed_from": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "route_at": 0.5,
+    "source": "Plano nuevo de Madrid, 1930 · dominio público · trazado según testimonios"
+   },
+   "at": "La camioneta no va"
+  }
+ }
+}

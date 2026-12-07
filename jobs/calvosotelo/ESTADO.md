@@ -1,5 +1,5 @@
-# ESTADO · EJ20-B · Calvo Sotelo · MÁSTER ENTREGADO
-- Máster: rama out-calvosotelo (render 2, ejecución 47707858560, sha c77aea1f…, 20:42, PUBLICAR: SÍ).
-- Render 1 (47701792079) descartado: fichas sin nombre por regresión propia en cards.py (corregida). Detalle en docs/historial/INFORME_EJ20B_CALVOSOTELO.md.
-- Miniatura principal D (CALVO SOTELO / ASESINADO POR UN SOCIALISTA, por orden de Joaquín); variantes A y C para test A/B.
-- Publicación: pendiente de orden expresa de Joaquín. Antes: escucha humana de la mezcla.
+# ESTADO · EJ20-C · Calvo Sotelo · APROBADO COMO DOCUMENTAL MODELO (7-12-2026)
+- Máster aprobado: ejecución 47728864065, sha256 7b242abe0881bce7…, rama protegida `out-calvosotelo-ej20c-aprobado` (commit f70e93d). 20:08, PUBLICAR: SÍ.
+- Máster anterior EJ20-B conservado en `out-calvosotelo-ej20b`.
+- Cerrado: sin reedición, voces, render ni publicación. Publicar requiere orden expresa de Joaquín.
+- Decisiones y pendientes que heredan los próximos episodios: `docs/PENDIENTES.md`. Historial: `docs/historial/EJ20C_CALVOSOTELO_RENDER.md`.

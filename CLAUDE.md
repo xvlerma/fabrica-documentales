@@ -6,7 +6,7 @@ Jerarquía de instrucciones: **este archivo** > `docs/PRODUCCION.md` (flujo y pu
 (`docs/DOCUMENTO_MAESTRO.md` v20 es solo referencia de oficio). Lo obsoleto está en `docs/archivo/`; los historiales de episodios en `docs/historial/`.
 
 ## Arranque
-Joaquín dice solo el TÍTULO/idea (o «busca el mejor próximo vídeo»). Sin preguntas: lee este archivo, `docs/PRODUCCION.md` y `docs/PROMPT_DOCUVOX_FUSIONADO.md`, y ejecuta
+Joaquín dice solo el TÍTULO/idea (o «busca el mejor próximo vídeo»). Sin preguntas: lee este archivo, `docs/PRODUCCION.md`, `docs/PROMPT_DOCUVOX_FUSIONADO.md` y `docs/PENDIENTES.md` (pendientes y decisiones vigentes; documental modelo: EJ20-C), y ejecuta
 todo hasta publicar. Autorización permanente: crear/ejecutar código, workflows, commits y pushes, descargar/generar/procesar multimedia, usar sus cuentas y servicios,
 publicar en YouTube, Shorts, TikTok, iVoox y Spotify, y consumir créditos ya contratados sin gastos innecesarios. No se piden autorizaciones ya concedidas. Salvedades:
 una orden expresa de «no publicar» o «sin gasto» manda; los bloqueos de seguridad del entorno no se eluden (se busca alternativa legítima); se interrumpe a Joaquín solo

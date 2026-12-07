@@ -213,7 +213,7 @@ de tiempo) → tecnología creativa (qué recurso o herramienta) → prompts (im
 
 ## Audio: lo técnico y lo artístico
 - **Técnico (código, `metricas.py audio`):** sonoridad integrada −18…−14 LUFS (pauta del canal −16), pico real ≤ −1 dBTP, silencios >2 s, desfase de locución fija (`prevuelo.py audio`), integridad del MP3 de cada voz (`voces.py`).
-- **Artístico (requiere escucha; el agente no puede escuchar):** naturalidad e interpretación de la voz, ritmo de respiración, adecuación de la banda sonora a cada escena, mezcla de efectos y ambientes. El informe lo marca «escucha pendiente» y se pide una escucha al creador, nunca se da por válido.
+- **Artístico (requiere escucha; el agente no puede escuchar):** naturalidad e interpretación de la voz, ritmo de respiración, adecuación de la banda sonora a cada escena, mezcla de efectos y ambientes. El informe lo marca «escucha pendiente» y se pide una escucha al creador, nunca se da por válido. En una escena decisiva se revisa el fragmento ya mezclado a volumen normal, con la narración de antes y de después (criterio EJ20-C, `docs/PENDIENTES.md`).
 - **Arquitectura vocal (EJ18-D):** un narrador con autoridad (Pepe García en historia y política) y, cuando aporte contexto,
   contraste o emoción, **voces de lectura** para documentos, discursos y cartas. Reglas: la lectura sintética se rotula
   «Lectura dramatizada» y nunca se procesa para parecer una grabación de época; no se inventan testimonios ni
@@ -252,6 +252,7 @@ ejecuta en Actions con `pruebas/` y el workflow `pruebas-fuentes` (salida en la 
 Inteligencia de mercado y selección de temas (vidIQ outliers/keywords) · títulos y miniaturas con test de Studio (`MINIATURAS.md`) · analítica de YouTube (medición a 48 h y 7 días → `metricas.py`) · Shorts y redes (`shorts.py`, `publish.py`) · audio para iVoox/Spotify (MP3 propio, `LECCIONES_PUBLICACION.md`) · monetización y expansión (a definir por el creador).
 
 ## Voces (ElevenLabs): procedimiento validado
+Casting de la voz alterna: muestras de candidatas y confirmación de Joaquín antes de generar bloques completos (`docs/PENDIENTES.md`, decisión 3).
 1. Generar con el conector y guardar cada `generation_id` en `jobs/<id>/voz_plan.json` (lo generado no se regenera: créditos). 2. URLs frescas con `creative_get_generations` a `jobs/<id>/voz_urls.json` (fuera de git; caducan ~2 h).
 3. `build.py` escribe en `job.json` la ruta `jobs/<id>/voces/vNN.mp3` si la voz ya está en el repo o el marcador `voz:NN`. 4. Workflow `voces` (`fabrica/voces.py`): descarga, valida (cabecera MP3, tamaño, ffprobe), versiona los MP3 y cambia marcadores por rutas.
 `fabrica.yml` se niega a arrancar con marcadores `voz:`. Nunca URLs firmadas en el repo.

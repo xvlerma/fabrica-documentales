@@ -91,6 +91,10 @@ def revision_vigente(job_dir, edl):
 
 def exige(job_dir, job, fase, edl=None):
     """Llamada desde engine.run. Lanza SystemExit si se salta el orden. Con `edl`, comprueba que la revisión corresponde a ese montaje."""
+    if fase in ('casting', 'render'):
+        import fase0 as F0   # EJ21: la duración justificada y el presupuesto se comprueban antes de seguir (solo si el job tiene fase0.json)
+        faltas = F0.chequea(job_dir, 'voz') + (F0.chequea(job_dir, 'render') if fase == 'render' else [])
+        if faltas: raise SystemExit('FASE 0 incompleta (fabrica/fase0.py): ' + '; '.join(faltas[:6]))
     if fase == 'casting' and not hay(job_dir, 'recursos_ok'):
         raise SystemExit('ORDEN: no se hace casting antes de generar y obtener TODOS los recursos. '
                          f'Ejecuta: python3 fabrica/puertas.py recursos {job_dir}')

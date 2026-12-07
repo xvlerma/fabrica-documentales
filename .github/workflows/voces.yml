@@ -8,6 +8,10 @@ on:
       voces:
         description: 'líneas "<n> <url firmada>" (no se guardan en el repo)'
         required: true
+      lanzar_fabrica:
+        description: 'true = al terminar lanza fabrica.yml (puede renderizar según el stage del job). Por defecto NO: no hay render extra'
+        required: false
+        default: 'false'
 permissions:
   contents: write
   actions: write
@@ -19,20 +23,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: enmascarar URLs
+        env:
+          VOCES: ${{ inputs.voces }}
+        run: printf '%s\n' "$VOCES" | while read -r n u; do [ -n "$u" ] && echo "::add-mask::$u"; done; true
       - run: sudo apt-get install -y -qq ffmpeg >/dev/null
       - name: descargar y validar
         env:
           VOCES: ${{ inputs.voces }}
         run: python3 fabrica/voces.py jobs/${{ inputs.job }}
-      - name: guardar (lanza el workflow fabrica al cambiar job.json)
+      - name: guardar en la rama desde la que se lanza (ref)
         run: |
           ! grep -q elevenlabsusercontent jobs/${{ inputs.job }}/job.json
           git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
           git add jobs/${{ inputs.job }}/voces jobs/${{ inputs.job }}/job.json
           git commit -qm "voces: ${{ inputs.job }} descargadas al repo"
-          git pull -q --rebase origin main && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:main
-      - name: lanzar la fábrica
+          git pull -q --rebase origin ${{ github.ref_name }} && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:${{ github.ref_name }}
+      - name: lanzar la fábrica (solo si lanzar_fabrica=true)
+        if: ${{ inputs.lanzar_fabrica == 'true' }}
         run: |
           curl -s -X POST -H "Authorization: Bearer ${{ github.token }}" -H "Accept: application/vnd.github+json" \
             https://api.github.com/repos/${{ github.repository }}/actions/workflows/fabrica.yml/dispatches \
-            -d '{"ref":"main","inputs":{"job":"${{ inputs.job }}"}}' -w '%{http_code}\n'
+            -d '{"ref":"${{ github.ref_name }}","inputs":{"job":"${{ inputs.job }}"}}' -w '%{http_code}\n'

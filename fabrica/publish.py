@@ -89,6 +89,9 @@ def subir_video(tk, path, meta):
 
 
 def main(jobdir):
+    import fase0 as F0   # EJ21: título+miniatura finales con evidencia fechada antes de publicar (solo jobs con fase0.json)
+    faltas = F0.chequea(jobdir, 'publicar')
+    if faltas: raise SystemExit('FASE 0 · publicación pendiente: ' + '; '.join(faltas))
     meta = json.load(open(os.path.join(jobdir, 'youtube.json')))
     out = os.path.join(jobdir, 'out')
     mp4 = sorted(glob.glob(os.path.join(out, '*.mp4')))[0]

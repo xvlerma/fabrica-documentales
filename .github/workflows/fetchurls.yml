@@ -19,6 +19,10 @@ jobs:
         with:
           fetch-depth: 2
       - run: pip install -q pillow
+      - name: enmascarar URLs en el log
+        env:
+          URLS: ${{ inputs.urls }}
+        run: python3 -c "import json,os;[print('::add-mask::'+u) for u in json.loads(os.environ.get('URLS') or '{}').values()]"
       - name: descargar
         env:
           URLS: ${{ inputs.urls }}

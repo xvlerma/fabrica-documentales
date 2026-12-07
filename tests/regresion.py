@@ -314,6 +314,76 @@ def _():
     return bool(fm) and not fb and bool(tm) and not tb, f'defectuosa: lecturas {len(fm)} fallo(s), tarjetas {len(tm)}; correcta: lecturas {len(fb)}, tarjetas {len(tb)}'
 
 
+def _f0():
+    import fase0 as F0
+    d = F0.plantilla(); du = d['duracion']
+    du.update(objetivo_min=[9, 11], fundamento='La historia sostiene 9-11 min con el archivo verificado', material='23 imágenes de archivo', formato='documental corto',
+              comparables='Octubre 1934 20 min', voz_estimada_min=8.1, final_estimado_min=9.5, fecha='2026-12-07')
+    du['monetizacion'] = {'disponible': False, 'nota': 'sin Monetización en Studio'}
+    d['autorizacion']['proveedores'] = {'weave': {'tope': 150, 'unidad': 'creditos'}}
+    d['revision_cruzada'] = {'atribucion': 'misma_instancia', 'detalle': 'una instancia, tres perspectivas'}
+    d['audio'] = {'escucha': 'solo_medido', 'alcance': 'LUFS y pico'}
+    d['titulo_definitivo'] = {'titulo': 'T', 'miniatura': 'A', 'evidencia': {'fuente': 'vidiq', 'fecha': '2026-12-07', 'resumen': 'volumen'}, 'vigencia': '7 días'}
+    return F0, d
+
+
+@check('R26', 'BLOQUEANTE', 'Fase 0: un guion sin criterio de duración queda incompleto ANTES de la voz; el correcto sigue sin bloqueos')
+def _():
+    F0, d = _f0(); bien = F0.faltan_voz(d)
+    mal = F0.plantilla(); mal['autorizacion']['proveedores'] = d['autorizacion']['proveedores']; fm = F0.faltan_voz(mal)
+    inc = json.loads(json.dumps(d)); inc['duracion']['final_estimado_min'] = 14; fi = F0.faltan_voz(inc)
+    return not bien and bool(fm) and any('incoherencia' in x for x in fi), f'correcto {len(bien)} faltas; sin criterio {len(fm)}; incoherente {len(fi)}'
+
+
+@check('R27', 'BLOQUEANTE', 'Fase 0: el presupuesto vigente cubre una operación autorizada y detiene la que supera el tope; sin autorización se pide')
+def _():
+    F0, d = _f0(); j = tempfile.mkdtemp(); json.dump({'gasto_creditos': 38}, open(f'{j}/PRESUPUESTO.json', 'w'))
+    a = F0.gasto(j, d, 'weave', 2)[0]; b = F0.gasto(j, d, 'weave', 120)[0]; c = F0.gasto(j, d, 'kling', 5)[0]
+    shutil.rmtree(j); return (a, b, c) == ('CUBIERTA', 'EXCEDE', 'SIN_AUTORIZACION'), f'{a}/{b}/{c}'
+
+
+@check('R28', 'BLOQUEANTE', 'Fase 0: un diagnóstico antiguo («token inválido») no sustituye la comprobación efectiva de la sesión actual')
+def _():
+    F0, d = _f0(); d['estado']['ultima_accion'] = 'resumen previo: token inválido'
+    ok = lambda sim: (os.environ.update(FASE0_GH_SIMULADO=sim), F0.accesos())[1]
+    try: bien = ok('xvlerma:push'); sin = ok(':')
+    finally: os.environ.pop('FASE0_GH_SIMULADO', None)
+    return bien[0] and bien[2] and not sin[0], f'sesión válida → acceso {bien[0]}; sin sesión → {sin[0]} (el resumen antiguo no influye)'
+
+
+@check('R29', 'BLOQUEANTE', 'Fase 0: un título final sin evidencia específica de vidIQ/Studio queda pendiente antes de publicar')
+def _():
+    F0, d = _f0(); bien = F0.faltan_publicar(d); d['titulo_definitivo']['evidencia'] = {'fuente': '', 'fecha': '', 'resumen': ''}
+    return not bien and len(F0.faltan_publicar(d)) >= 3, f'con evidencia {len(bien)} faltas; sin evidencia {len(F0.faltan_publicar(d))}'
+
+
+@check('R30', 'BLOQUEANTE', 'Fase 0: la revisión de una sola instancia conserva esa atribución y exige declarar la escucha (medir ≠ escuchar)')
+def _():
+    import revision_cruzada as RC
+    F0, d = _f0(); f = lambda **k: {'ronda': 1, **{r: {'estado': 'APROBADO', 'cambios': []} for r in RC.ROLES}, **k}
+    p = tempfile.mktemp(suffix='.json'); lic = tempfile.mktemp(suffix='.txt'); open(lic, 'w').write('PUBLICAR: SÍ')
+    json.dump(f(), open(p, 'w')); sin = RC.decide(p, lic)
+    json.dump(f(atribucion='misma_instancia'), open(p, 'w')); con = RC.decide(p, lic)
+    d['audio']['escucha'] = ''; sinesc = F0.faltan_render(d)
+    return sin[0] == 'INCOMPLETO' and 'UNA sola instancia' in con[1] and bool(sinesc), f'sin atribución {sin[0]}; misma_instancia → «{con[1][-60:]}»; sin escucha {len(sinesc)} falta(s)'
+
+
+@check('R31', 'BLOQUEANTE', 'Fase 0: un episodio correcto sigue avanzando (sin faltas de render, publicación ni cobertura completa)')
+def _():
+    F0, d = _f0()
+    for k in F0.SUBFASES: d['subfases'][k].update(responsable='R', decision='D', evidencia='E', estado='ejecutada_en_el_episodio', siguiente='-')
+    for k in F0.DIRECCIONES: d['direcciones'][k].update(decision='D', evidencia='E', fecha='2026-12-07', revisor_real='Claude (misma instancia)')
+    t = F0.faltan_voz(d) + F0.faltan_render(d) + F0.faltan_publicar(d) + F0.faltan_cobertura(d)
+    return not t, 'sin faltas' if not t else '; '.join(t[:3])
+
+
+@check('R32', 'BLOQUEANTE', 'Fase 0: una conversación nueva recupera el siguiente paso de un job interrumpido y el job sin fase0.json solo recibe aviso')
+def _():
+    F0, d = _f0(); j = tempfile.mkdtemp(); d['estado'] = {'ultima_accion': 'casting 4 hecho', 'siguiente': 'revision.py', 'procesos': [{'id': 'run 1', 'recoger': 'gh run view 1'}], 'situacion': 'proceso_ejecutandose'}
+    json.dump(d, open(f'{j}/fase0.json', 'w')); a = run('fabrica/fase0.py', 'siguiente', j); b = run('fabrica/fase0.py', 'render', tempfile.mkdtemp())
+    shutil.rmtree(j); return a.returncode == 0 and 'revision.py' in a.stdout and b.returncode == 0 and 'AVISO' in b.stdout, f'siguiente→{a.stdout.splitlines()[1] if a.returncode == 0 else a.stderr[:60]}; sin fase0.json → aviso'
+
+
 if __name__ == '__main__':
     inf = sys.argv[sys.argv.index('--informe') + 1] if '--informe' in sys.argv else None
     L = ['REGRESIÓN DE LA FÁBRICA · ' + time.strftime('%Y-%m-%d %H:%M'), '']

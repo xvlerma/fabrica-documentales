@@ -292,3 +292,6 @@ mejor argumento contrario, conclusión) y la tabla de categorías de afirmación
 
 ## Autorización de gasto ya concedida (regla permanente, EJ21)
 Cuando el encargo ya autoriza proveedor, tipo de recurso y presupuesto acumulado, **consultar esa autorización antes de formular preguntas de gasto**: llevar la cuenta del saldo (`PRESUPUESTO.json`) y continuar de forma autónoma dentro del alcance (en Weave, `weave_run_model` pide `acknowledgedCost`: se repite con el coste cotizado si cabe en el tope). Volver a Joaquín solo para ampliar el alcance o si la aplicación exige realmente una acción suya. Si existe un permiso oficial persistente o por proyecto en la herramienta, identificar su alcance antes de recomendarlo.
+
+## Fase 0 integrada (EJ21)
+Procedimiento, puertas y registro por episodio en `docs/FASE0.md` (`fabrica/fase0.py`, `jobs/<id>/fase0.json`). Pruebas R26–R32 en `tests/regresion.py`.

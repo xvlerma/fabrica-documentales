@@ -129,13 +129,17 @@ def decide(firmas_path, licencias='out/licencias_estado.txt'):
     pendientes = [r for r in ROLES if F[r].get('estado') not in ('APROBADO', 'CAMBIOS')]
     if pendientes:
         return 'INCOMPLETO', f'Faltan firmas de {", ".join(pendientes)}. Nadie aprueba su propio trabajo sin pasar por la fase.'
+    atr = F.get('atribucion')
+    if atr not in ('misma_instancia', 'segunda_instancia', 'persona'):
+        return 'INCOMPLETO', 'Falta "atribucion" en firmas.json: misma_instancia | segunda_instancia | persona (quién revisó de verdad; EJ21).'
+    nota = ' (revisión de UNA sola instancia con tres perspectivas: no es revisión independiente)' if atr == 'misma_instancia' else ''
     cambios = [(r, c) for r in ROLES for c in F[r].get('cambios', [])]
     if any(F[r]['estado'] == 'CAMBIOS' for r in ROLES) and not cambios:
         return 'INCOMPLETO', 'Un rol marca CAMBIOS sin lista numerada (minuto + problema + arreglo).'
     if lic_no:
         return 'NO PUBLICAR', f'{licencias} no dice PUBLICAR: SÍ. Se corrigen los bloqueos y se relanza.'
     if all(F[r]['estado'] == 'APROBADO' for r in ROLES):
-        return 'PUBLICAR', 'Los tres roles aprueban: pasar a thumb.py y publish.py.'
+        return 'PUBLICAR', 'Los tres roles aprueban: pasar a thumb.py y publish.py.' + nota
     duros = [(r, c) for r, c in cambios if c.get('tipo', 'otro') in DUROS]
     if ronda < 2:
         return 'CORREGIR', f'Ronda {ronda}: corrige solo lo señalado ({len(cambios)} cambios), vuelve a renderizar y repite la revisión (ronda {ronda + 1}).'

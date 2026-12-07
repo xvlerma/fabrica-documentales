@@ -1,0 +1,208 @@
+{
+ "tema": {
+  "origen": "delegado (\"busca el mejor próximo vídeo\" → EJ21 por selección)",
+  "comparacion": "jobs/ej21/SELECCION.md (candidatos y beneficio para el catálogo)",
+  "alternativa_otro_genero": "NO propuesta de forma autónoma: Joaquín tuvo que indicar que DocuVox es generalista (hallazgo EJ21)"
+ },
+ "duracion": {
+  "objetivo_min": [
+   9,
+   11
+  ],
+  "fundamento": "guion.md (12:50): archivo verificado y rigor aconsejan no alargar sin fuente. Contradice SELECCION.md (12:48: 12-14 min) y no cita comparables ni monetización: criterio parcial",
+  "material": "23 imágenes de archivo con ficha + 19 IA",
+  "formato": "documental corto de pregunta única",
+  "comparables": "no registrados antes de la voz",
+  "voz_estimada_min": 8.1,
+  "final_estimado_min": 9.5,
+  "monetizacion": {
+   "disponible": false,
+   "nota": "el menú de Studio no muestra Monetización en el canal (7-12-2026); no se activaron mid-rolls"
+  },
+  "fecha": "2026-12-07 (guion 12:50; voz generada 12:54)",
+  "responsables": [
+   "Guion",
+   "Estrategia"
+  ]
+ },
+ "autorizacion": {
+  "proveedores": {
+   "weave": {
+    "tope": 150,
+    "unidad": "creditos",
+    "campo_gasto": "gasto_creditos"
+   },
+   "elevenlabs": {
+    "tope": 25000,
+    "unidad": "caracteres",
+    "campo_gasto": "elevenlabs_caracteres"
+   }
+  },
+  "publicacion": "orden expresa en el encargo EJ21: subida privada una vez y paso a público del mismo vídeo"
+ },
+ "revision_cruzada": {
+  "atribucion": "misma_instancia",
+  "detalle": "una instancia de Claude asumió los tres roles; sin segunda instancia ni persona"
+ },
+ "audio": {
+  "escucha": "solo_medido",
+  "alcance": "-16,1 LUFS, pico -1,8 dBFS; sin escucha humana"
+ },
+ "titulo_definitivo": {
+  "titulo": "La Sanjurjada: el golpe de 1932 que fracasó en un día | Documental completo",
+  "miniatura": "A (DOCUMENTAL / SANJURJADA / 10-8-1932)",
+  "evidencia": {
+   "fuente": "",
+   "fecha": "",
+   "resumen": "vidIQ NO consultado para el título final; solo investigación del tema previa. PENDIENTE de contraste"
+  },
+  "vigencia": ""
+ },
+ "subfases": {
+  "0.1": {
+   "responsable": "Calidad, analítica y aprendizaje",
+   "decision": "Defectos conocidos: repeticiones, rótulos sin evidencia, voz sin comprobar",
+   "evidencia": "jobs/ej21/AUDITORIA_AUTONOMIA.md; revision.py global OK",
+   "estado": "ejecutada_en_el_episodio",
+   "siguiente": ""
+  },
+  "0.2": {
+   "responsable": "Ingeniería y rendimiento",
+   "decision": "Puertas de orden, huella de revisión, licencias",
+   "evidencia": "tests/regresion.py 24/25 antes; ahora 31/32; vigente porque no cambió el código de puertas salvo fase0",
+   "estado": "cubierta_por_evidencia_previa_vigente",
+   "siguiente": ""
+  },
+  "0.3": {
+   "responsable": "Tecnología creativa e IA",
+   "decision": "5 muestras Weave revisadas antes de escalar",
+   "evidencia": "jobs/ej21/auditoria_visual.json; vigente: mismo modelo GPT Image 2.6",
+   "estado": "ejecutada_en_el_episodio",
+   "siguiente": ""
+  },
+  "0.4": {
+   "responsable": "Ingeniería y rendimiento",
+   "decision": "Recuperación de estado por sesión nueva",
+   "evidencia": "jobs/ej21/ESTADO.md; fase0.py siguiente (nuevo)",
+   "estado": "ejecutada_en_el_episodio",
+   "siguiente": ""
+  },
+  "0.5": {
+   "responsable": "Tecnología creativa e IA",
+   "decision": "Escenas decisivas: archivo real (BNF/Commons) antes que IA; IA en escenas sin imagen",
+   "evidencia": "jobs/ej21/recursos.json y fichas; 0 € extra",
+   "estado": "ejecutada_en_el_episodio",
+   "siguiente": ""
+  },
+  "0.6": {
+   "responsable": "Ingeniería y rendimiento",
+   "decision": "Weave 38/150 (incluye e14 descartada y 3 escenas de reparto); ElevenLabs 7.379 car.",
+   "evidencia": "jobs/ej21/PRESUPUESTO.json; tokens no medidos (sin estimación registrada)",
+   "estado": "ejecutada_en_el_episodio",
+   "siguiente": "registrar tokens"
+  },
+  "0.7": {
+   "responsable": "Arte y Design System",
+   "decision": "Hojas cast/sincronia abiertas; mapas con etiquetas corregidas; miniatura A",
+   "evidencia": "jobs/ej21/out_render (sincronia_00-05), miniaturas/A.jpg; miniatura en móvil: A_170.jpg",
+   "estado": "ejecutada_en_el_episodio",
+   "siguiente": ""
+  },
+  "0.8": {
+   "responsable": "Guion, narrativa y retención",
+   "decision": "Duración 9-11 min con criterio parcial; mejor argumento contrario incluido",
+   "evidencia": "jobs/ej21/guion.md; escucha de la mezcla: solo medida",
+   "estado": "ejecutada_en_el_episodio",
+   "siguiente": "escucha humana pendiente"
+  },
+  "0.9": {
+   "responsable": "Estrategia de canal, programación y audiencias",
+   "decision": "Tema delegado; título final sin contraste vidIQ",
+   "evidencia": "jobs/ej21/SELECCION.md; titulo_definitivo.evidencia vacía",
+   "estado": "parcial",
+   "siguiente": "contrastar título/miniatura en vidIQ y Studio con datos a 48 h"
+  },
+  "0.10": {
+   "responsable": "Ingeniería y rendimiento",
+   "decision": "Controles integrados en main (fase0.py, R26-R32)",
+   "evidencia": "docs/FASE0.md; tests/regresion.py",
+   "estado": "ejecutada_en_el_episodio",
+   "siguiente": ""
+  },
+  "0.11": {
+   "responsable": "Audiovisual",
+   "decision": "Entrega: máster exacto sha256 fa644e6d…, SRT, privado, público 15:40",
+   "evidencia": "docs/historial/ej21.md; youtu.be/zOY084nwlws",
+   "estado": "ejecutada_en_el_episodio",
+   "siguiente": "Shorts, TikTok, iVoox, Spotify pendientes"
+  }
+ },
+ "direcciones": {
+  "1": {
+   "decision": "Alcance, autorización y límites aplicados (Weave 150, ElevenLabs 25.000)",
+   "evidencia": "jobs/ej21/PRESUPUESTO.json",
+   "fecha": "2026-12-07",
+   "revisor_real": "Claude"
+  },
+  "2": {
+   "decision": "Tema delegado; título sin contraste final",
+   "evidencia": "jobs/ej21/SELECCION.md",
+   "fecha": "2026-12-07",
+   "revisor_real": "Claude (misma instancia; sin segunda revisión)"
+  },
+  "3": {
+   "decision": "Promesa y pregunta única; duración 9-11 con criterio parcial",
+   "evidencia": "jobs/ej21/guion.md",
+   "fecha": "2026-12-07",
+   "revisor_real": "Claude"
+  },
+  "4": {
+   "decision": "37 notas de verificación; fichas de archivo",
+   "evidencia": "jobs/ej21/verificacion.md",
+   "fecha": "2026-12-07",
+   "revisor_real": "Claude"
+  },
+  "5": {
+   "decision": "Casting x4 y sincronía 6 hojas; capítulos",
+   "evidencia": "jobs/ej21/out_render/ y rama out-ej21",
+   "fecha": "2026-12-07",
+   "revisor_real": "Claude"
+  },
+  "6": {
+   "decision": "Mapas, rótulos, miniatura A",
+   "evidencia": "jobs/ej21/miniaturas/",
+   "fecha": "2026-12-07",
+   "revisor_real": "Claude"
+  },
+  "7": {
+   "decision": "GPT Image 2.6 con auditoría visual; sin clips de pago",
+   "evidencia": "jobs/ej21/auditoria_visual.json",
+   "fecha": "2026-12-07",
+   "revisor_real": "Claude"
+  },
+  "8": {
+   "decision": "Pepe García; música Mixkit/Albéniz; mezcla solo medida",
+   "evidencia": "jobs/ej21/out/mezcla.json",
+   "fecha": "2026-12-07",
+   "revisor_real": "Claude (sin escucha humana)"
+  },
+  "9": {
+   "decision": "Acceso gh api verificado; 0 renders extra; workflows archivados",
+   "evidencia": "docs/PRODUCCION.md",
+   "fecha": "2026-12-07",
+   "revisor_real": "Claude"
+  },
+  "10": {
+   "decision": "Dictamen y tabla fallo→prevención→prueba",
+   "evidencia": "docs/historial/ej21.md",
+   "fecha": "2026-12-07",
+   "revisor_real": "Claude"
+  }
+ },
+ "estado": {
+  "ultima_accion": "Publicado en YouTube 15:40 con comentario fijado",
+  "siguiente": "YouTube Podcast, 5 Shorts (shorts.py), TikTok, iVoox, Spotify; medición 48 h el 9-12-2026",
+  "procesos": [],
+  "situacion": "tarea_preparada"
+ }
+}

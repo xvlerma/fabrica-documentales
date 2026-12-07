@@ -39,13 +39,15 @@ def doc(name, title, lines, at, focus=None, source=None, **kw):
 def mapa(title, bbox, pts, at): return C(dict(type='map', title=title, bbox=bbox, pulse=True, anim='rapida', points=[dict(name=n, lon=x, lat=y) for n, x, y in pts], arrows=[], links=[]), at)
 ROJO = [170, 60, 50]; AZUL = [88, 128, 176]; AMB_C = [214, 150, 60]
 ESP = [-10.5, 34.6, 4.5, 44.2]
+AND = [-10.0, 35.6, -3.0, 39.8]   # Andalucía occidental y Portugal: separa Sevilla y Huelva
+POR = ('Portugal', -8.2, 38.7)
 SEV, MAD, HUE = ('Sevilla', -5.99, 37.39), ('Madrid', -3.70, 40.42), ('Huelva', -6.95, 37.26)
 
 U = {
  0: [A('e1_coche_sevilla', 'Sevilla. Madrugada', kw='SEVILLA · 10 DE AGOSTO DE 1932', kw_at=0.4, kw_dur=3.0),
      L('jose_sanjurjo_sacanell', 'Uno es un general condecorado'),
      L('general_sanjurjo', 'El general se llama', lt=['José Sanjurjo', 'General · marqués del Rif'], lt_at=0.6),
-     mapa('Sevilla · Huelva · frontera de Portugal', ESP, [SEV, HUE], 'huirá hacia Portugal'),
+     mapa('Sevilla · Huelva · frontera de Portugal', AND, [SEV, HUE, POR], 'huirá hacia Portugal'),
      L('sanjurjada_10_de_agosto_de_1932', 'tiene nombre'),
      ficha('La Sanjurjada', '10 de agosto de 1932 · primer golpe militar contra la Segunda República', 'Fue el primer golpe'),
      A('e15_mola_despacho', 'Es qué aprendieron'),
@@ -71,7 +73,7 @@ U = {
      A('e7_huelga_sevilla', 'Pero los sindicatos')],
  3: [A('e3_comision_oficiales', 'La una de la madrugada'),
      A('g1_oficiales_sevilla', 'Se acabó'),
-     mapa('La huida', ESP, [SEV, HUE], 'Sanjurjo sale de Sevilla'),
+     mapa('La huida', AND, [SEV, HUE, POR], 'Sanjurjo sale de Sevilla'),
      A('e4_policia_huelva', 'A primera hora'),
      A('g2_camino_huelva', 'El policía levantó el fusil'),
      L('arrestation_du_general_sanjuijo_btv1b9035454m', 'Fue detenido junto'),

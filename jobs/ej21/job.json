@@ -198,10 +198,10 @@
       "type": "map",
       "title": "Sevilla · Huelva · frontera de Portugal",
       "bbox": [
-       -10.5,
-       34.6,
-       4.5,
-       44.2
+       -10.0,
+       35.6,
+       -3.0,
+       39.8
       ],
       "pulse": true,
       "anim": "rapida",
@@ -215,6 +215,11 @@
         "name": "Huelva",
         "lon": -6.95,
         "lat": 37.26
+       },
+       {
+        "name": "Portugal",
+        "lon": -8.2,
+        "lat": 38.7
        }
       ],
       "arrows": [],
@@ -816,10 +821,10 @@
       "type": "map",
       "title": "La huida",
       "bbox": [
-       -10.5,
-       34.6,
-       4.5,
-       44.2
+       -10.0,
+       35.6,
+       -3.0,
+       39.8
       ],
       "pulse": true,
       "anim": "rapida",
@@ -833,6 +838,11 @@
         "name": "Huelva",
         "lon": -6.95,
         "lat": 37.26
+       },
+       {
+        "name": "Portugal",
+        "lon": -8.2,
+        "lat": 38.7
        }
       ],
       "arrows": [],

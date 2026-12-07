@@ -6,12 +6,12 @@ Jerarquía de instrucciones: **este archivo** > `docs/PRODUCCION.md` (flujo y pu
 (`docs/DOCUMENTO_MAESTRO.md` v20 es solo referencia de oficio). Lo obsoleto está en `docs/archivo/`; los historiales de episodios en `docs/historial/`.
 
 ## Arranque
-Joaquín dice solo el TÍTULO/idea (o «busca el mejor próximo vídeo»). Sin preguntas: lee este archivo, `docs/PRODUCCION.md`, `docs/PROMPT_DOCUVOX_FUSIONADO.md`, `docs/PENDIENTES.md` (pendientes y decisiones vigentes; documental modelo: EJ20-C) y
-`docs/ROADMAP_MAESTRO.md` (fases 0–3, estado, responsables y siguiente paso), y ejecuta todo hasta el paquete de lanzamiento. **Subida privada, programación y publicación
-requieren la orden de Joaquín** (decisión vigente, roadmap §5). Autorización permanente: crear/ejecutar código, workflows, commits y pushes, descargar/generar/procesar multimedia, usar sus cuentas y servicios,
-publicar en YouTube, Shorts, TikTok, iVoox y Spotify una vez dada su orden, y consumir créditos ya contratados sin gastos innecesarios. No se piden autorizaciones ya concedidas. Salvedades:
-una orden expresa de «no publicar» o «sin gasto» manda; los bloqueos de seguridad del entorno no se eluden (se busca alternativa legítima); se interrumpe a Joaquín solo
-si es imprescindible, hay una decisión irreversible no autorizada o se agotaron las alternativas.
+Joaquín dice solo el TÍTULO/idea (o «busca el mejor próximo vídeo»). Sin preguntas: abre el repo `xvlerma/fabrica-documentales` (si la conversación no lo tiene, conéctalo; la memoria personal no hace falta), lee este archivo y
+**`docs/OPERATIVA.md` (procedimiento maestro único)**, y ejecuta `python3 fabrica/fase0.py arranque "<título>"`. Después: `docs/PRODUCCION.md` (puertas), `docs/PENDIENTES.md` (decisiones vigentes; modelo: EJ20-C),
+`docs/ROADMAP_MAESTRO.md` y `docs/PROMPT_DOCUVOX_FUSIONADO.md`; el estado del episodio está en `jobs/<id>/fase0.json` (`fase0.py hitos|siguiente`). Se ejecuta todo hasta el paquete de lanzamiento. **Subida privada, programación y
+publicación requieren la orden de Joaquín** (decisión vigente, roadmap §5; `fase0.py studio` lo comprueba antes de actuar). Autorización permanente: crear/ejecutar código, workflows, commits y pushes, generar/procesar multimedia, usar sus
+cuentas y servicios, y consumir créditos ya contratados dentro de los topes registrados (`fase0.py operacion`). No se piden autorizaciones ya concedidas. Salvedades: «no publicar» o «sin gasto» manda; los bloqueos de seguridad
+no se eluden; se interrumpe a Joaquín solo si es imprescindible, hay una decisión irreversible no autorizada o se agotaron las alternativas.
 
 ## Flujo (detalle y criterios en `docs/PRODUCCION.md`)
 1 estrategia y título → 2 guion completo y verificado → 3 recursos (archivo, imágenes IA, clips, música, mapas) → 4 casting → 5 revisión (`revision.py`, `coherencia.py`,
@@ -37,8 +37,8 @@ render corre el pre-vuelo (`prevuelo.py`) y la regresión de la fábrica es `pyt
 ## Acceso a GitHub por API (regla permanente)
 Antes de cualquier ejecución que necesite GitHub Actions, comprobar la API autorizada de la sesión: `gh api user --jq .login` (cuenta efectiva) y `gh api repos/xvlerma/fabrica-documentales --jq .permissions`; la cuenta visible en Chrome, el navegador interno y los diagnósticos de turnos anteriores NO prueban nada sobre la API. Nunca declarar un bloqueo sin esta comprobación. Procedimiento, verificación con audio existente y efectos del workflow: `docs/PRODUCCION.md` («Acceso a GitHub por API»). Tokens y URLs firmadas fuera de Git y de los logs.
 
-## Fase 0 (EJ21)
-Al empezar: `python3 fabrica/fase0.py iniciar jobs/<id>` y seguir `docs/FASE0.md`: duración justificada y presupuesto ANTES de la voz, atribución real de la revisión antes del render, título+miniatura contrastados en vidIQ/Studio antes de publicar; `fase0.py siguiente jobs/<id>` recupera el paso de un job interrumpido.
+## Fase 0 (EJ21/EJ22)
+Un episodio nuevo sin `fase0.json` se detiene antes de la voz/casting; el trabajo anterior o la reedición se declaran con `iniciar --historico|--reedicion "<motivo>"`. Detalle y comandos: `docs/OPERATIVA.md`, `docs/FASE0.md`.
 
 ## Publicación y SEO
 Checklist obligatorio (cópialo al resumen final): YouTube (título/descripción SEO, miniatura, etiquetas, subtítulos .srt y Publicar en el editor, mid-rolls si ≥8 min, pantalla final, listas, «No se han encontrado problemas», Público, comentario fijado; ID del vídeo copiado del href de Studio, nunca a mano) · YouTube Podcast · 5 Shorts (con «Vídeo relacionado» = documental y comentario fijado) · TikTok (etiqueta de contenido IA) · iVoox (MP3 + portada 1400×1400, «Uso de la IA: Sí») · Spotify desde Spotify for Creators (`creators.spotify.com/pod/show/0ljuy4XAHcWJft9Ts6ZAKd/episode/wizard`) con el MP3 propio · historial, medición a 48 h y 7 días. Recetas y errores: `docs/LECCIONES_PUBLICACION.md` (léelo antes de publicar). Todo título, miniatura, descripción, etiquetas, capítulos y Shorts se optimiza para retención y suscripciones (gancho en los primeros 70 caracteres, palabra clave al principio, pregunta abierta + comentario fijado, hashtags relevantes al tema); vidIQ antes de fijar título/etiquetas. Revisión cruzada antes de publicar: `fabrica/revision_cruzada.py` (un CAMBIOS bloquea; máx. 2 rondas).

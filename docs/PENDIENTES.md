@@ -15,7 +15,7 @@ Historial anterior: `docs/PENDIENTES_EJ18.md`. Detalle del cierre de EJ20-C: `do
    el montaje; lo detectó Joaquín en el máster. **Pendiente de prevención (técnico y arte):** comprobar en la salida real del motor
    que texto y fondo de cada etiqueta quedan dentro del área visible durante toda la animación, también en puntos cercanos a los
    bordes. Caso de regresión conservado: `tests/casos/ej20c_rotulo_mapa_borde.json`. El control solo se declara operativo cuando
-   detecte este caso, acepte un caso correcto y corra en la ruta habitual antes del render completo. Hoy: **no operativo**.
+   detecte este caso, acepte un caso correcto y corra en la ruta habitual antes del render completo. Hoy: **operativo desde EJ22** (`fabrica/encuadre.py`, enganchado a `revision.py` y `ensayo.py`; arreglo de `cards.put`, anclajes `rm`/`rt`; prueba R39 con este caso). Sigue siendo cierto que no prueba legibilidad ni estética: revisar hojas de casting.
    Mientras tanto, revisar a mano los rótulos de mapas y planos cerca de los bordes en las hojas de casting.
 2. **Escena decisiva · criterio de dirección sonora.** En la escucha de Joaquín (10:14) los dos disparos apenas se reconocían como
    tales, tenían poca presencia y la pausa fue demasiado breve para el peso del asesinato. La medición (dos eventos + silencio) no

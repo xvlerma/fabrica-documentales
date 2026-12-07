@@ -142,7 +142,7 @@ for i, u in U:
     units.append(u)
     if i in RESP:
         secs, img = RESP[i]; units.append(dict(k='M', secs=secs, shots=[dict(ai=f'jobs/cortes/ai_free/{img}.jpg')]))
-chapters.insert(0, dict(unit=0, title='Introducción'))
+# (el motor antepone «0:00 Introducción»; mi entrada unit=0 hacía fallar el montaje final: StopIteration en engine.py:1101, render 1 → incidencia propia)
 
 job = {k: v for k, v in A.items() if k not in ('units', 'permitir_rerender', 'qpicks', 'rev', 'picks')}
 job.update(id='cortes_reed', stage=stage, perfil='editorial', partir_largos=False, max_shot=11.0, min_shot=1.6, anchor_lead=0.1,

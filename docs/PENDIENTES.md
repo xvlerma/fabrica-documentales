@@ -38,5 +38,5 @@ de Joaquín en 0.8 (voces).
 ## Otros pendientes abiertos
 - Música «Echoes» (Mixkit) sin copia en el repositorio: depende de la URL de Mixkit y no se puede previsualizar en local.
 - El motor no renderiza fragmentos de vídeo sueltos para previsualizar antes del render completo.
-- Subida privada del máster EJ20-C a YouTube (0.11, último tramo): pendiente de una ejecución autorizada.
+- Calvo Sotelo en YouTube PRIVADO (EJ20-D): paquete aplicado y comprobado; pendiente de la aprobación de Joaquín tal como se ve en Studio y, después, de su orden de estreno. Pendiente técnico: que la fábrica localice por código un vídeo ya subido (registro `publicacion/youtube.json`) antes de cualquier transferencia.
 - Los puntos aún vigentes de `docs/PENDIENTES_EJ18.md` (contraste de temas, jobs antiguos con URLs temporales, jitter de sincronía).

@@ -241,7 +241,7 @@ Joaquín aprueba *Calvo Sotelo* EJ20-C como referencia editorial. El rótulo fue
 - **Producción nueva:** tema, investigación, guion, recursos, voces, montaje, revisión, entrega y medición. Permite evaluar autonomía de principio a fin.
 - **Reedición:** proteger el original, inventariar material recuperable, fijar qué se conserva y comparar el resultado. EJ19 siguió esta vía. La propuesta de Cortés permanece pendiente hasta que se ejecute.
 
-**Estado:** **aceptado por Joaquín** (7-12-2026): EJ20-C es el documental modelo (máster run 47728864065, sha256 `7b242abe…`, rama protegida `out-calvosotelo-ej20c-aprobado`). Paquete de YouTube de EJ20-C: título, miniatura D y variantes, créditos y capítulos preparados; **pendiente** de comprobar en destino. Subida privada: **pendiente de validación** (las subidas anteriores fueron públicas directas, vía GitHub raw + `DataTransfer`). **Dónde:** `docs/historial/EJ20C_CALVOSOTELO_RENDER.md`, `docs/LECCIONES_PUBLICACION.md`, `fabrica/publish.py`.
+**Estado:** **aceptado por Joaquín** (7-12-2026): EJ20-C es el documental modelo (máster run 47728864065, sha256 `7b242abe…`, rama protegida `out-calvosotelo-ej20c-aprobado`). Paquete de YouTube de EJ20-C (EJ20-D, 7-12-2026): **aplicado y comprobado en Studio**, vídeo **privado** sin programar; **pendiente de aprobación de Joaquín** (antes solo existían piezas sueltas de EJ20-B: título de trabajo y miniaturas; no estaba preparado). Subida privada: **probada en producción por Studio** (una transferencia, huella verificada); recuperación por registro demostrada como localización manual; recuperación automática y reanudación de transferencia: **pendientes**. **Dónde:** `docs/historial/EJ20D_CALVOSOTELO_SUBIDA_PRIVADA.md`, `docs/historial/EJ20C_CALVOSOTELO_RENDER.md`, `docs/LECCIONES_PUBLICACION.md`, `fabrica/publish.py`.
 
 ---
 
@@ -393,9 +393,8 @@ Decidir qué líneas sostener, ampliar o cerrar según margen, repetibilidad y t
 
 ## 6. Siguiente paso y reglas para no repetir trabajo
 
-- **Siguiente paso operativo recomendado:** prueba de subida privada del máster EJ20-C a YouTube (0.11, último tramo), con su
-  paquete (título, miniatura D, descripción con capítulos y créditos, .srt), en el Chrome externo y con autorización expresa de
-  Joaquín para esa subida. Sin render ni voces nuevas.
+- **Siguiente paso:** aprobación de Joaquín del paquete de *Calvo Sotelo* tal como se ve en Studio (vídeo privado, EJ20-D); después,
+  su orden de estreno (Fase 1.3).
 - **No repetir:** el máster EJ20-C no se vuelve a renderizar; las pruebas ya acreditadas (regresión R01–R25, pilotos de 0.3) se
   reutilizan mientras sigan vigentes; no se generan voces ni imágenes para cerrar documentación.
 - **Discrepancias registradas al integrar este roadmap (7-12-2026):**

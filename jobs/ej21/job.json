@@ -204,6 +204,7 @@
        44.2
       ],
       "pulse": true,
+      "anim": "rapida",
       "points": [
        {
         "name": "Sevilla",
@@ -563,6 +564,7 @@
        44.2
       ],
       "pulse": true,
+      "anim": "rapida",
       "points": [
        {
         "name": "Sevilla",
@@ -788,11 +790,7 @@
    "url": "jobs/ej21/voces/v03.mp3",
    "shots": [
     {
-     "card": {
-      "type": "ficha",
-      "name": "Sevilla · 1 de la madrugada",
-      "role": "Los oficiales de la guarnición no se enfrentarán a las tropas que llegan de Madrid"
-     },
+     "ai": "jobs/ej21/ai_free/g1_oficiales_sevilla.jpg",
      "at": "Se acabó"
     }
    ],
@@ -824,6 +822,7 @@
        44.2
       ],
       "pulse": true,
+      "anim": "rapida",
       "points": [
        {
         "name": "Sevilla",
@@ -872,11 +871,7 @@
    "url": "jobs/ej21/voces/v03.mp3",
    "shots": [
     {
-     "card": {
-      "type": "ficha",
-      "name": "Huelva · 11 de agosto de 1932",
-      "role": "Un policía, Joaquín Segovia, detiene al general Sanjurjo"
-     },
+     "ai": "jobs/ej21/ai_free/g2_camino_huelva.jpg",
      "at": "El policía levantó el fusil"
     }
    ],
@@ -1187,11 +1182,7 @@
      "at": "Para algunos historiadores"
     },
     {
-     "card": {
-      "type": "ficha",
-      "name": "Septiembre de 1932",
-      "role": "Las Cortes aprueban el Estatuto de Cataluña y la ley de reforma agraria"
-     },
+     "ai": "jobs/ej21/ai_free/g3_cortes.jpg",
      "at": "Pocas semanas después"
     }
    ],
@@ -1290,6 +1281,7 @@
        44.2
       ],
       "pulse": true,
+      "anim": "rapida",
       "points": [
        {
         "name": "Madrid",

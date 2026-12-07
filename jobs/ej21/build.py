@@ -36,7 +36,7 @@ def counter(to, label, at): return C(dict(type='counter', to=to, label=label), a
 def tline(header, ev, at): return C(dict(type='timeline', header=header, events=ev, anim='rapida'), at)
 def doc(name, title, lines, at, focus=None, source=None, **kw):
     return dict(card=dict(type='doc', layout='pleno', image=IMG + name + '.jpg', title=title, lines=lines, source=source, focus=focus or [0.0, 0.0, 1.0, 0.5]), at=at, **kw)
-def mapa(title, bbox, pts, at): return C(dict(type='map', title=title, bbox=bbox, pulse=True, points=[dict(name=n, lon=x, lat=y) for n, x, y in pts], arrows=[], links=[]), at)
+def mapa(title, bbox, pts, at): return C(dict(type='map', title=title, bbox=bbox, pulse=True, anim='rapida', points=[dict(name=n, lon=x, lat=y) for n, x, y in pts], arrows=[], links=[]), at)
 ROJO = [170, 60, 50]; AZUL = [88, 128, 176]; AMB_C = [214, 150, 60]
 ESP = [-10.5, 34.6, 4.5, 44.2]
 SEV, MAD, HUE = ('Sevilla', -5.99, 37.39), ('Madrid', -3.70, 40.42), ('Huelva', -6.95, 37.26)
@@ -70,10 +70,10 @@ U = {
      A('e9_guarnicion_sevilla', 'Durante unas horas'), A('e8_tablada', 'Solo el aeródromo'),
      A('e7_huelga_sevilla', 'Pero los sindicatos')],
  3: [A('e3_comision_oficiales', 'La una de la madrugada'),
-     ficha('Sevilla · 1 de la madrugada', 'Los oficiales de la guarnición no se enfrentarán a las tropas que llegan de Madrid', 'Se acabó'),
+     A('g1_oficiales_sevilla', 'Se acabó'),
      mapa('La huida', ESP, [SEV, HUE], 'Sanjurjo sale de Sevilla'),
      A('e4_policia_huelva', 'A primera hora'),
-     ficha('Huelva · 11 de agosto de 1932', 'Un policía, Joaquín Segovia, detiene al general Sanjurjo', 'El policía levantó el fusil'),
+     A('g2_camino_huelva', 'El policía levantó el fusil'),
      L('arrestation_du_general_sanjuijo_btv1b9035454m', 'Fue detenido junto'),
      tline('La Sanjurjada', [['10 ago 1932', 'Golpe en Sevilla y Madrid'], ['11 ago 1932', 'Sanjurjo, detenido en Huelva']], 'La Sanjurjada había terminado')],
  4: [ficha('Cortes · 11 de agosto de 1932', 'Azaña presenta un proyecto para apartar de sus puestos a los funcionarios implicados', 'Un día después del golpe'),
@@ -92,7 +92,7 @@ U = {
      ficha('Marzo de 1934', 'El Gobierno de Lerroux amnistía a Sanjurjo', 'En marzo de'),
      A('e13_estoril', 'Se instaló')],
  5: [versus('¿Radicalizó a la izquierda?', 'Para algunos historiadores', 'Para otros', 'Para algunos historiadores', cl=ROJO, cr=AZUL, ll=['Estatuto de Cataluña y reforma agraria, semanas después'], lr=['Esos proyectos ya se tramitaban desde 1931']),
-     ficha('Septiembre de 1932', 'Las Cortes aprueban el Estatuto de Cataluña y la ley de reforma agraria', 'Pocas semanas después'),
+     A('g3_cortes', 'Pocas semanas después'),
      lista('Por qué no bastó', [['Improvisación', 'sin una preparación sólida'], ['Un general famoso', 'a la cabeza'], ['Sin coordinación', 'entre las guarniciones']], 'Para los conspiradores'),
      counter(5, '% de los oficiales apoyó la Sanjurjada · estimación de Stanley Payne', 'El historiador Stanley Payne'),
      A('e15_mola_despacho', 'En mil novecientos treinta y seis'),

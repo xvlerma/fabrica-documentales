@@ -26,3 +26,23 @@
 
 ## Estado de la elección
 Favorita provisional: **la Sanjurjada (10-ago-1932) como primer golpe contra la República, capítulo previo de «El camino a 1936»**; alternativa: ampliar archivo de Casas Viejas/1932-33 con Gallica. **No bloqueada**: faltan 2-3 escenas imprescindibles comprobadas una a una (salida de Sanjurjo de Madrid/Sevilla, detención, traslado a Dueso) y el saldo de Weave.
+<<<<<<< HEAD
+=======
+
+## Recursos · archivo (7-12 · tarde)
+- 23 imágenes de Commons/Gallica descargadas al repo con ficha (workflow `ej21_archivo`, push a rama ej21; 0 €, 0 créditos). Revisión de contenido sobre hojas de contacto: 20 revisadas; **excluidas/limitadas**: «Départ d'un régiment… pour Séville» (Gallica la indexa como fuerzas armadas italianas → no se presenta como tropas a Sevilla), Galapagar 1931 (Sanjurjo no identificado). Funeral y Cabanellas = solo 1936 rotulado; Neila/Franco = Rif 1921.
+- Faltan para escenas clave: noche del 10-8 en Madrid/Sevilla (solo hay la foto ABC con Justo Sanjurjo), Plaza de España/Tablada, huelga, Huelva. Resto lo cubrirán mapas/tarjetas/documento y imágenes IA (Weave ≤150 créditos).
+
+## Voz (7-12)
+- 7 unidades ElevenLabs (Pepe García, eleven_v4, 1 toma cada una, 7.379 caracteres de ≤25.000; 0 € extra). IDs en `voz_plan.json` (flow Bi5AjBnklctenqPoUAcH). Pendiente: traer los MP3 a `jobs/ej21/voces/` (workflow `voces` es solo dispatch → plan: URLs por Chrome/ElevenLabs web → Descargas → stage → commit; si falla, única petición a Joaquín: sesión GitHub xvlerma), transcribir y comprobar pronunciación.
+
+## Parte 7-12 13:30 · Voces bloqueadas por acceso
+- MP3 verificados en repo: **0 de 7** (generadas las 7; sin regenerar). Descarga lanzada en Chrome de la sección 0, sin poder confirmarla (sin acceso a Descargas).
+- Evidencia de cómo llegaron las de Calvo Sotelo: workflow `voces`, ejecuciones #1–#6 «Manually run by xvlerma»; commits `fabrica` 71ad6b9 / 5a6d60c. Hoy: Chrome = `vergellermatube-debug` (verificado), sin token → sin dispatch. «Guardar como» imposible (gesto + diálogo nativo). Permiso a Descargas denegado una vez.
+- Desbloqueo: una sola acción de Joaquín (ver parte). Trabajo independiente continúa: Weave (también necesita ZIP → mismo acceso), build.py.
+
+## Parte 7-12 14:00 · Voces en el repo
+- **7 de 7 MP3 verificados** en `jobs/ej21/voces/v00–v06.mp3` (rama ej21): 8,1 min en total (14,5–15,6 car/s coherente con el texto de cada sección; decodifican con ffmpeg). Vía: `gh api` como xvlerma → `voces_ej21.yml` (runs 47824809095 y 47825144198). 0 regeneraciones. Corresponde a sección por construcción (generation_id ↔ prompt devuelto por ElevenLabs); la alineación palabra a palabra se comprobará en el ensayo/casting (whisper).
+- Duración 8,1 min < objetivo 9–11 (el rigor no aconsejó alargar sin fuente); ≥ 8 min → mid-rolls aplican.
+- Siguiente: cortes por párrafo, build.py/job.json, imágenes (Weave: ZIP aún requiere Descargas o tanda por API), música, ensayo, casting.
+>>>>>>> ca61b99 (EJ21: 7 voces verificadas; ruta gh api documentada en PRODUCCION; auditoría)

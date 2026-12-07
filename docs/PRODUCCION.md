@@ -257,6 +257,13 @@ EJ20-C, *Calvo Sotelo*. Pendientes vigentes: `docs/PENDIENTES.md`.
 Casting de la voz alterna: muestras de candidatas y confirmación de Joaquín antes de generar bloques completos (`docs/PENDIENTES.md`, decisión 3).
 1. Generar con el conector y guardar cada `generation_id` en `jobs/<id>/voz_plan.json` (lo generado no se regenera: créditos). 2. URLs frescas con `creative_get_generations` a `jobs/<id>/voz_urls.json` (fuera de git; caducan ~2 h).
 3. `build.py` escribe en `job.json` la ruta `jobs/<id>/voces/vNN.mp3` si la voz ya está en el repo o el marcador `voz:NN`. 4. Workflow `voces` (`fabrica/voces.py`): descarga, valida (cabecera MP3, tamaño, ffprobe), versiona los MP3 y cambia marcadores por rutas.
+<<<<<<< HEAD
+=======
+**Ruta de transferencia comprobada (7-12-2026, EJ21):** los MP3 de Calvo Sotelo y Octubre llegaron con el workflow `voces` lanzado como «Manually run by **xvlerma**» (6 ejecuciones, commits del bot `fabrica`); las URLs firmadas solo viajaron como entrada del workflow. Requisito: sesión GitHub del propietario `xvlerma` (o token válido) para «Run workflow». Con otra cuenta (p. ej. `vergellermatube-debug`, sin escritura) o sin token **no hay dispatch**. Vías descartadas hoy: URLs desde el sandbox (sin red a elevenlabsusercontent.com), `showDirectoryPicker`/«Guardar como» desde Chrome (exige gesto de usuario y diálogo nativo), gist (sandbox sin acceso), URLs en el repo (prohibido). Vía alternativa: Chrome descarga a Descargas y `device_stage_files` (requiere permiso «Permitir» a `C:\Users\verge\Downloads`).
+**Vía que funcionó (7-12-2026, EJ21), verificada:** `gh api` de la sesión autentica como `xvlerma` (permisos push/admin; no hace falta sesión web ni Descargas). `POST /repos/xvlerma/fabrica-documentales/actions/workflows/<id>/dispatches` con `ref=main` e `inputs[voces]` = líneas `<n> <url>` → HTTP 204; ejecución 47824809095 (v00) y 47825144198 (v01–v06), éxito; los MP3 llegan por commit del bot a `jobs/ej21/voces/` y se validan con ffprobe/ffmpeg. Para EJ21 se usa `voces_ej21.yml` (baja a la rama `ej21`, enmascara las URLs en el log, no toca `job.json` ni lanza la fábrica). Con la URL «preview» de `creative_get_generations` (≈2 h de vigencia). Comprobar SIEMPRE antes `gh api user -q .login` y `.permissions` del repo.
+**Comprobación previa obligatoria (antes de generar un lote):** con UN audio ya existente, comprobar de extremo a extremo ElevenLabs → `jobs/<id>/voces/vNN.mp3` (decodifica con ffprobe y corresponde a su sección). Si falla, resolver el acceso ANTES de gastar créditos.
+
+>>>>>>> ca61b99 (EJ21: 7 voces verificadas; ruta gh api documentada en PRODUCCION; auditoría)
 `fabrica.yml` se niega a arrancar con marcadores `voz:`. Nunca URLs firmadas en el repo.
 
 ## Capacidades y madurez (EJ16; estado actualizado en `docs/ROADMAP_MAESTRO.md`)
@@ -278,3 +285,10 @@ mejor argumento contrario, conclusión) y la tabla de categorías de afirmación
 
 ### Shorts (puerta 9) · `python3 fabrica/shorts.py jobs/<id> --dir out` desde `jobs/<id>/shorts.json`; reglas en `docs/SHORTS.md`. «Vídeo relacionado» en Studio es obligatorio.
 ### Lecciones de publicación: `docs/LECCIONES_PUBLICACION.md`. Aprendizajes de los pilotos: `docs/APRENDIZAJES_PILOTOS.md`.
+
+## Acceso a GitHub por API (regla permanente, EJ21 · 7-12-2026)
+1. **Comprobación inicial** (siempre antes de una ejecución que use Actions): `gh api user --jq .login` → cuenta efectiva; `gh api repos/xvlerma/fabrica-documentales --jq .permissions` → lectura/push/admin; `gh api repos/xvlerma/fabrica-documentales/actions/workflows --jq '.workflows[]|[.id,.name]'` → el workflow previsto existe en `main`. Distinguir: leer el repo, poder hacer push y poder lanzar el workflow (un 204 solo acredita recepción; confirmar el ID de ejecución y su resultado). No disparar un render para probar permisos.
+2. **Caso EJ21:** `gh api` funcionó como `xvlerma` mientras el Chrome externo mostraba `vergellermatube-debug` y el navegador interno no tenía sesión; el diagnóstico previo («token inválido») era de EJ11/otro turno y no se reverificó (≈1,5 h perdidas). Evidencia: ejecuciones 47824809095 (v00) y 47825144198 (v01–v06), HTTP 204.
+3. **Antes de un lote de voces:** probar con un audio ya existente el recorrido completo; revisar rama de destino, entradas y efectos del workflow (`voces.yml` escribe en `main` y al final lanza `fabrica.yml`: usar la variante `voces_<id>.yml`, que baja a la rama del job, enmascara las URLs y no lanza render); registrar el ID de ejecución; comprobar que el MP3 llega al job y decodifica.
+4. **Si la API falla:** leer el error actual y probar la vía por proxy autorizada del proyecto; pedir a Joaquín solo cuando se pueda explicar qué acceso falta y por qué impide seguir. Tokens y URLs firmadas nunca en Git ni en logs visibles (`::add-mask::`).
+5. **vidIQ y YouTube Studio:** siempre en el Chrome externo de Joaquín; la comprobación de GitHub por API no exige cambiar esas sesiones.

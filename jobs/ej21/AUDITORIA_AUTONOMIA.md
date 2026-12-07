@@ -11,3 +11,9 @@
 - Clonado del repo, concesión de carpeta DocuVox, lectura de Studio/vidIQ/Weave en el Chrome externo.
 ## Puntos en los que necesité que Joaquín me impulsara
 - #1 (arriba): cerré un turno por una pregunta que no hacía falta.
+<<<<<<< HEAD
+=======
+
+| 2 | 7-12 13:21 y 13:23 | Intervención de continuidad: transferir voces con la vía que funcionó | Puntos donde se necesitó su empuje: dispatch de `voces` (requiere xvlerma) o permiso a Descargas. Problemas de acceso resueltos por mí: localizar la evidencia (runs #1–#6 por xvlerma), descartar vías (picker, gist, sandbox). |
+| 3 | 7-12 13:53 | Joaquín indicó comprobar la vía API histórica antes de pedirle login | Vía disponible: `gh api` autentica como xvlerma (la había descartado por error del summary: «token inválido»). Error mío: no volví a comprobarlo antes de pedirle acciones; coste: ≈1,5 h de espera. Lección registrada en PRODUCCION.md (comprobar `gh api user` primero). |
+>>>>>>> ca61b99 (EJ21: 7 voces verificadas; ruta gh api documentada en PRODUCCION; auditoría)

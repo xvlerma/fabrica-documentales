@@ -2,241 +2,431 @@
  {
   "n": 1,
   "a": 1,
-  "b": 5,
+  "b": 4,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Madrugada del lunes trece de julio de mil novecientos treinta y seis. Madrid. Calle de Velázquez, número ochenta y nueve.\n\nDelante del portal se detiene una camioneta de la Guardia de Asalto. La número diecisiete.\n\nLos hombres que suben traen una explicación: el diputado debe acompañarlos a la Dirección General de Seguridad. Los manda un capitán de la Guardia Civil.\n\nJosé Calvo Sotelo es el jefe de la oposición monárquica en las Cortes. Como diputado, no se le puede detener. Pero quien ha llamado a su puerta es la policía.\n\nAntes de salir, entra en el cuarto de su hija, que está enferma. Le da un beso en la frente. «Mañana ya estarás buena.»"
+  "src": {
+   "unidad": 1,
+   "a": 1,
+   "b": 5,
+   "pa": 1,
+   "pb": 4
+  }
  },
  {
   "n": 2,
-  "a": 6,
-  "b": 8,
-  "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Y baja.\n\nNunca llegó a la Dirección General de Seguridad. Horas después, un cadáver sin identificar entraba en el depósito del cementerio del Este.\n\nCuatro días más tarde, España estaba en guerra."
+  "a": 5,
+  "b": 5,
+  "voz": "narrador"
  },
  {
   "n": 3,
-  "a": 9,
-  "b": 11,
+  "a": 6,
+  "b": 8,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Durante noventa años, esta noche se ha contado de dos maneras. Para unos, fue el crimen que empujó al Ejército a sublevarse. Para otros, la excusa perfecta para un golpe que ya estaba preparado.\n\nHoy vamos a reconstruirla hora a hora, con los papeles de la época: el Diario de Sesiones de las Cortes, la prensa de aquellos días y los testimonios de quienes la vivieron.\n\nY al final podrás responder tú a la pregunta que todavía divide a España: ¿provocó este crimen la Guerra Civil, o solo fue el pistoletazo de salida?"
+  "src": {
+   "unidad": 2,
+   "a": 6,
+   "b": 8,
+   "pa": 6,
+   "pb": 8
+  }
  },
  {
   "n": 4,
-  "a": 12,
-  "b": 16,
+  "a": 9,
+  "b": 11,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Para entender por qué fueron a buscarle a él, hay que saber quién era.\n\nJosé Calvo Sotelo nació en Tui en mil ochocientos noventa y tres. Abogado del Estado, brillante, ambicioso. Con treinta y dos años ya era ministro de Hacienda de la dictadura de Primo de Rivera.\n\nAntes, como director general de Administración Local, había escrito el Estatuto Municipal. Como ministro creó el monopolio de petróleos, la Campsa. Era un gestor, no un tribuno de café.\n\nCuando llegó la República, en mil novecientos treinta y uno, se marchó al exilio. Volvió en mil novecientos treinta y cuatro gracias a una amnistía, y no volvió para callarse.\n\nDesde su escaño, primero por Renovación Española y después al frente del Bloque Nacional, se convirtió en la voz más dura contra el Frente Popular. Hablaba bien, preparaba sus cifras y no pedía perdón."
+  "src": {
+   "unidad": 3,
+   "a": 9,
+   "b": 11,
+   "pa": 9,
+   "pb": 11
+  }
  },
  {
   "n": 5,
-  "a": 17,
-  "b": 21,
+  "a": 12,
+  "b": 16,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Un diputado republicano, Mariano Ansó, lo definió como «el más distinguido enemigo de la República». Y él no lo negaba.\n\nNo era un demócrata a la manera de hoy. Despreciaba el parlamentarismo de la República y proponía, con sus propias palabras, un «Estado corporativo y autoritario». Lo decía en sus mítines, sin rodeos.\n\nPero en la primavera de mil novecientos treinta y seis había algo más. Gil-Robles, el líder de la derecha católica, había perdido las elecciones de febrero. Y el que ocupó su lugar como gran enemigo del Gobierno fue Calvo Sotelo.\n\nFebrero de mil novecientos treinta y seis. Las elecciones más disputadas de la República. Las mismas que te contamos en «El pucherazo del 36».\n\nDespués vinieron cinco meses de huelgas, quemas de iglesias, tiroteos entre pistoleros de uno y otro lado, y una pregunta que se repetía cada semana en las Cortes: ¿quién mantiene el orden?"
+  "src": {
+   "unidad": 4,
+   "a": 12,
+   "b": 16,
+   "pa": 12,
+   "pb": 16
+  }
  },
  {
   "n": 6,
-  "a": 22,
-  "b": 27,
+  "a": 17,
+  "b": 21,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Martes, dieciséis de junio de mil novecientos treinta y seis. Congreso de los Diputados.\n\nCalvo Sotelo se levanta por cuarta vez en tres meses para hablar del orden público. Y trae una lista.\n\nSegún sus propios datos, del dieciséis de febrero al quince de junio: ciento sesenta iglesias destruidas y doscientos sesenta y nueve muertos.\n\nSon sus cifras, no las de un historiador. Los recuentos posteriores, hechos con otros métodos y hasta julio, van de unos trescientos ochenta a casi quinientos muertos, según el estudio. Y reparten la violencia entre la izquierda, la derecha y las propias fuerzas del orden.\n\nAquel día no discutían cifras. Discutían quién tenía la culpa.\n\nEn su discurso, Calvo Sotelo ha dicho algo más. Algo que la izquierda escuchó como una invitación."
+  "src": {
+   "unidad": 5,
+   "a": 17,
+   "b": 21,
+   "pa": 17,
+   "pb": 21
+  }
  },
  {
   "n": 7,
-  "a": 28,
-  "b": 28,
-  "voz": "calvo",
-  "voice_id": "6dk05W2awjN3BwgSZj5U",
-  "texto": "Considero que también sería loco el militar que al frente de su destino no estuviera dispuesto a sublevarse en favor de España y en contra de la anarquía."
+  "a": 22,
+  "b": 24,
+  "voz": "narrador",
+  "src": {
+   "unidad": 6,
+   "a": 22,
+   "b": 27,
+   "pa": 22,
+   "pb": 24
+  }
  },
  {
   "n": 8,
-  "a": 29,
-  "b": 29,
-  "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Un diputado, desde la tribuna, hablando de militares que se sublevan. Para el Gobierno, aquello era una incitación al golpe. Y el presidente del Gobierno, Santiago Casares Quiroga, responde."
+  "a": 25,
+  "b": 26,
+  "voz": "narrador2"
  },
  {
   "n": 9,
-  "a": 30,
-  "b": 30,
-  "voz": "casares",
-  "voice_id": "4ui1DEkTGfRSG3GdvCcf",
-  "texto": "De cualquier cosa que pudiera ocurrir, que no ocurrirá, haré responsable ante el país a Su Señoría."
+  "a": 27,
+  "b": 27,
+  "voz": "narrador"
  },
  {
   "n": 10,
-  "a": 31,
-  "b": 31,
-  "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Fuertes aplausos en la Cámara. Calvo Sotelo vuelve a pedir la palabra."
+  "a": 28,
+  "b": 28,
+  "voz": "calvo",
+  "src": {
+   "unidad": 7,
+   "a": 28,
+   "b": 28,
+   "pa": 28,
+   "pb": 28
+  }
  },
  {
   "n": 11,
-  "a": 32,
-  "b": 33,
-  "voz": "calvo",
-  "voice_id": "6dk05W2awjN3BwgSZj5U",
-  "texto": "Yo tengo, señor Casares Quiroga, anchas espaldas. Su Señoría es hombre fácil y pronto para el gesto de reto y para las palabras de amenaza. Me doy por notificado de la amenaza de Su Señoría.\n\nYo digo lo que Santo Domingo de Silos contestó a un rey castellano: «Señor, la vida podéis quitarme, pero más no podéis.» Y es preferible morir con gloria a vivir con vilipendio."
+  "a": 29,
+  "b": 29,
+  "voz": "narrador",
+  "src": {
+   "unidad": 8,
+   "a": 29,
+   "b": 29,
+   "pa": 29,
+   "pb": 29
+  }
  },
  {
   "n": 12,
-  "a": 34,
-  "b": 37,
-  "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Veintisiete días después, estaba muerto.\n\nY aquí hay que desmontar un mito. A Dolores Ibárruri, «Pasionaria», se le atribuye una amenaza aquella tarde: «Este es tu último discurso». No está en el Diario de Sesiones.\n\nEl acta sí recoge otras interrupciones suyas. La amenaza solo la contaron después algunos diputados que estaban en la sala. Es un testimonio, no un documento.\n\nLo que nadie discute es el ambiente. Calvo Sotelo creía que su vida corría peligro. Y no era el único que lo pensaba."
+  "a": 30,
+  "b": 30,
+  "voz": "casares",
+  "src": {
+   "unidad": 9,
+   "a": 30,
+   "b": 30,
+   "pa": 30,
+   "pb": 30
+  }
  },
  {
   "n": 13,
-  "a": 38,
-  "b": 42,
+  "a": 31,
+  "b": 31,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Pasan cuatro semanas. Domingo, doce de julio. Madrid se va a dormir con calor.\n\nPasadas las diez de la noche, el teniente José del Castillo sale de su casa, en la calle de Augusto Figueroa, para entrar de servicio.\n\nCastillo es oficial de la Guardia de Asalto, la policía que la República creó para las calles. Y es algo más: instructor de las milicias de las Juventudes Socialistas.\n\nEn abril, durante unos disturbios, había herido a tiros a un joven tradicionalista. Desde entonces, la derecha radical lo tenía señalado.\n\nEn la esquina con Fuencarral le esperan varios hombres. Le disparan. Muere poco después."
+  "src": {
+   "unidad": 10,
+   "a": 31,
+   "b": 31,
+   "pa": 31,
+   "pb": 31
+  }
  },
  {
   "n": 14,
-  "a": 43,
-  "b": 46,
-  "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Quién lo mató, todavía hoy no se sabe con certeza. La mayoría de los historiadores apunta a pistoleros de extrema derecha, falangistas o tradicionalistas.\n\nY Castillo no era el primero. En mayo habían asesinado al capitán Carlos Faraudo, otro instructor de las milicias socialistas.\n\nEsa noche, en el cuartel de Pontejos, junto a la Puerta del Sol, se juntan los compañeros de Castillo. Guardias de Asalto y militantes socialistas.\n\nLa rabia es de las que no esperan a la justicia. Alguien dice que hay que responder. Y alguien sugiere a quién."
+  "a": 32,
+  "b": 33,
+  "voz": "calvo",
+  "src": {
+   "unidad": 11,
+   "a": 32,
+   "b": 33,
+   "pa": 32,
+   "pb": 33
+  }
  },
  {
   "n": 15,
-  "a": 47,
-  "b": 50,
+  "a": 34,
+  "b": 34,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Entre ellos está Fernando Condés, capitán de la Guardia Civil. Había participado en la revolución de octubre de mil novecientos treinta y cuatro, acabó en prisión y salió libre con la amnistía de febrero.\n\nA Condés le acompañan guardias de Asalto y varios militantes socialistas de «La Motorizada», un grupo armado próximo al dirigente Indalecio Prieto. Uno de ellos, Luis Cuenca, era escolta del propio Prieto.\n\nSu primer objetivo es José María Gil-Robles. Van a buscarle, pero no está en su casa.\n\nEntonces la camioneta sube por la calle de Velázquez. Hacia el número ochenta y nueve."
+  "src": {
+   "unidad": 12,
+   "a": 34,
+   "b": 37,
+   "pa": 34,
+   "pb": 34
+  }
  },
  {
   "n": 16,
-  "a": 51,
-  "b": 54,
-  "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "En el portal hay dos policías de escolta. Ven la documentación de Condés, capitán de la Guardia Civil, y les dejan pasar.\n\nArriba, Calvo Sotelo desconfía. Pide ver la orden. Le dicen que es una gestión en la Dirección General de Seguridad. La placa de Condés le tranquiliza lo suficiente.\n\nSe viste, se despide de los suyos y baja con ellos. Sube a la camioneta y se sienta en un banco, entre los guardias.\n\nLa camioneta arranca."
+  "a": 35,
+  "b": 38,
+  "voz": "narrador2"
  },
  {
   "n": 17,
-  "a": 55,
-  "b": 58,
+  "a": 39,
+  "b": 43,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Apenas ha recorrido unas calles cuando Luis Cuenca, sentado detrás, le dispara dos veces en la nuca.\n\nDespués, silencio.\n\nLa camioneta no va a la Dirección General de Seguridad. Cruza Madrid hacia el este, hasta el cementerio del Este.\n\nAllí, de madrugada, entregan el cuerpo en el depósito como el de un desconocido. Y se marchan."
+  "src": {
+   "unidad": 13,
+   "a": 38,
+   "b": 42,
+   "pa": 38,
+   "pb": 42
+  }
  },
  {
   "n": 18,
-  "a": 59,
-  "b": 60,
+  "a": 44,
+  "b": 47,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "¿Sabía Condés que aquella detención iba a terminar así? El historiador Hugh Thomas pensaba que probablemente no. Otros creen que una detención de madrugada, sin orden judicial, solo podía acabar de una manera.\n\nAños después, el dirigente socialista Juan-Simeón Vidarte contó en sus memorias que, horas más tarde, Condés se presentó ante él, descompuesto. «Anoche matamos a Calvo Sotelo», le dijo. Y añadió que esa no había sido su intención."
+  "src": {
+   "unidad": 14,
+   "a": 43,
+   "b": 46,
+   "pa": 43,
+   "pb": 46
+  }
  },
  {
   "n": 19,
-  "a": 61,
-  "b": 66,
+  "a": 48,
+  "b": 51,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Lunes trece de julio. La familia lleva horas buscándole por comisarías y hospitales.\n\nPor la mañana, en el depósito del cementerio del Este, identifican el cadáver.\n\nMadrid se despierta con dos asesinatos en menos de doce horas. Uno cometido por pistoleros de derechas. El otro, por un grupo que salió de un cuartel de la policía del Estado.\n\nEl Gobierno condena los dos crímenes, cierra los locales de Renovación Española, el partido de Calvo Sotelo, y también los de la CNT. Y decide suspender las sesiones de las Cortes durante unos días.\n\nAl mismo tiempo, impone la censura. La prensa no puede contar libremente qué ha pasado.\n\nPara la derecha, ya no hay matices. Si un diputado puede ser sacado de su casa por la policía y asesinado en una camioneta oficial, ¿qué ley protege a nadie?"
+  "src": {
+   "unidad": 15,
+   "a": 47,
+   "b": 50,
+   "pa": 47,
+   "pb": 50
+  }
  },
  {
   "n": 20,
-  "a": 67,
-  "b": 71,
+  "a": 52,
+  "b": 55,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Martes, catorce de julio. Dos entierros en el mismo cementerio, casi a la misma hora.\n\nEl de Castillo, con puños en alto y banderas rojas. El de Calvo Sotelo, con brazos en alto y miles de personas que no caben en el recinto.\n\nAnte su tumba, el monárquico Antonio Goicoechea pronuncia un juramento: imitar su ejemplo, vengar su muerte, salvar a España.\n\nA la salida hay tiroteos con los guardias de Asalto. Hay varios muertos.\n\nMiércoles, quince de julio. Las Cortes no se reúnen, pero sí su Diputación Permanente. Y allí habla Gil-Robles."
+  "src": {
+   "unidad": 16,
+   "a": 51,
+   "b": 54,
+   "pa": 51,
+   "pb": 54
+  }
  },
  {
   "n": 21,
-  "a": 72,
-  "b": 72,
-  "voz": "gilrobles",
-  "voice_id": "OMWmRY8slGlr6mHJSqwy",
-  "texto": "Cuando la vida de los ciudadanos está a merced del primer pistolero, cuando el Gobierno es incapaz de poner fin a este estado de cosas, no pretendáis que las gentes crean ni en la legalidad ni en la democracia."
+  "a": 56,
+  "b": 59,
+  "voz": "narrador",
+  "src": {
+   "unidad": 17,
+   "a": 55,
+   "b": 58,
+   "pa": 55,
+   "pb": 58
+  }
  },
  {
   "n": 22,
-  "a": 73,
-  "b": 73,
+  "a": 60,
+  "b": 61,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Le contesta el secretario general del Partido Comunista, José Díaz."
+  "src": {
+   "unidad": 18,
+   "a": 59,
+   "b": 60,
+   "pa": 59,
+   "pb": 60
+  }
  },
  {
   "n": 23,
-  "a": 74,
-  "b": 74,
-  "voz": "diaz",
-  "voice_id": "t9LRTh3y1ioN00e9wsNh",
-  "texto": "Condenamos todo atentado. ¿Por qué no se levanta aquí el señor Gil-Robles a decir con toda sinceridad que condena también a fondo el atentado contra el teniente Castillo?"
+  "a": 62,
+  "b": 63,
+  "voz": "narrador",
+  "src": {
+   "unidad": 19,
+   "a": 61,
+   "b": 66,
+   "pa": 61,
+   "pb": 62
+  }
  },
  {
   "n": 24,
-  "a": 75,
-  "b": 76,
-  "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Los dos hablan de crímenes. Ninguno habla ya de convivir.\n\nY mientras discutían en Madrid, un pequeño avión inglés ya esperaba en Canarias."
+  "a": 64,
+  "b": 64,
+  "voz": "narrador"
  },
  {
   "n": 25,
-  "a": 77,
-  "b": 83,
-  "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Para responder a la pregunta de este documental, hay que mirar el calendario. No el del crimen. El de los conspiradores.\n\nVeinticinco de mayo. El general Emilio Mola, desde Pamplona, firma su primera instrucción reservada para un golpe de Estado.\n\nPrimero de julio. En Roma, monárquicos españoles firman contratos para comprar aviones italianos.\n\nNueve de julio. En Londres, el corresponsal de ABC Luis Bolín alquila, con dinero del banquero Juan March, un avión: un De Havilland Dragon Rapide. Su misión: recoger en Canarias al general Francisco Franco y llevarlo a Marruecos.\n\nOnce de julio. El Dragon Rapide despega del aeródromo de Croydon, en Londres.\n\nEs decir: dos días antes de que mataran a Calvo Sotelo, el avión de Franco ya estaba en el aire. El catorce aterriza en Gran Canaria.\n\nEl golpe no nació aquella noche. Llevaba semanas preparándose. Y el propio Calvo Sotelo lo sabía: estaba en contacto con los militares conspiradores y, según el historiador Ángel Viñas, les había empujado a actuar."
+  "a": 65,
+  "b": 67,
+  "voz": "narrador2"
  },
  {
   "n": 26,
-  "a": 84,
-  "b": 89,
-  "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Entonces, ¿qué cambió el trece de julio?\n\nMola tenía la trama, pero no tenía a todos. Muchos oficiales dudaban. Y uno de los más importantes, Francisco Franco, había dudado hasta el último momento.\n\nEl veintitrés de junio, Franco, comandante general de Canarias, había escrito una carta al propio Casares Quiroga: le avisaba del malestar del Ejército y se ofrecía, entre líneas, a contenerlo. Casares no contestó.\n\nLos conspiradores, cansados de sus vacilaciones, le pusieron un apodo burlón: «Miss Canarias mil novecientos treinta y seis».\n\nPara historiadores como Stanley Payne, el asesinato fue lo que terminó de decidir a Franco y a muchos indecisos. Para otros, como Ángel Viñas, Franco ya estaba comprometido y el crimen solo le dio un argumento.\n\nY en Canarias ocurre algo extraño. Franco vive en Tenerife, pero el avión le espera en Gran Canaria. El dieciséis de julio muere de un disparo el general Amado Balmes, jefe militar de Las Palmas. La versión oficial: un accidente al limpiar su pistola. Ángel Viñas sostiene que fue un asesinato. Lo cierto es que el entierro dio a Franco el motivo perfecto para viajar a Gran Canaria."
+  "a": 68,
+  "b": 68,
+  "voz": "narrador"
  },
  {
   "n": 27,
-  "a": 90,
-  "b": 92,
+  "a": 69,
+  "b": 73,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Lo que sí está documentado es que los conspiradores aceleraron sus planes. El diecisiete de julio, por la tarde, se subleva la guarnición de Melilla.\n\nAl día siguiente, Franco despega de Gran Canaria en aquel mismo Dragon Rapide, rumbo a Marruecos.\n\nHabían pasado cuatro días."
+  "src": {
+   "unidad": 20,
+   "a": 67,
+   "b": 71,
+   "pa": 67,
+   "pb": 71
+  }
  },
  {
   "n": 28,
-  "a": 93,
-  "b": 98,
-  "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Entonces, volvamos a la pregunta. ¿Provocó este crimen la Guerra Civil?\n\nCon los documentos en la mano, la respuesta es no. La conspiración existía antes, tenía fecha, dinero y un avión.\n\nPero eso no lo convierte en un detalle. Aquella noche se rompió algo que ninguna conspiración podía romper por sí sola.\n\nHasta entonces, la violencia política la ejercían pistoleros. El trece de julio, la ejerció un grupo salido de un cuartel del Estado, con un vehículo oficial y un capitán de la Guardia Civil al frente.\n\nY la víctima era el jefe de la oposición, el mismo hombre al que el presidente del Gobierno había hecho responsable de lo que pudiera ocurrir.\n\nPara millones de españoles que no querían una guerra, fue la prueba de que el Gobierno ya no podía protegerles. Para los conspiradores, fue la mejor bandera que podían soñar."
+  "a": 74,
+  "b": 74,
+  "voz": "gilrobles",
+  "src": {
+   "unidad": 21,
+   "a": 72,
+   "b": 72,
+   "pa": 72,
+   "pb": 72
+  }
  },
  {
   "n": 29,
-  "a": 99,
-  "b": 103,
+  "a": 75,
+  "b": 75,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "El historiador Roberto Villa García añade otra cosa: los dirigentes socialistas no aprobaron aquel crimen, pero protegieron a sus autores, porque no querían desarmar a sus milicias ante una guerra que ya daban por segura.\n\nFernando Condés murió el veintitrés de julio, combatiendo en la sierra de Madrid, en Somosierra. Luis Cuenca murió también en aquellos primeros días de guerra. Ninguno de los dos llegó a ser juzgado.\n\nCalvo Sotelo se convirtió en el «protomártir» del bando nacional. El franquismo le levantó un monumento en Madrid, en la plaza de Castilla.\n\nNoventa años después, la camioneta diecisiete sigue siendo un espejo. Cada uno ve en ella la culpa del otro.\n\nVisto con los documentos, la conclusión de DocuVox es esta: el crimen no fue la causa de la guerra. Fue el momento en que dejó de parecer evitable."
+  "src": {
+   "unidad": 22,
+   "a": 73,
+   "b": 73,
+   "pa": 73,
+   "pb": 73
+  }
  },
  {
   "n": 30,
-  "a": 104,
+  "a": 76,
+  "b": 76,
+  "voz": "diaz",
+  "src": {
+   "unidad": 23,
+   "a": 74,
+   "b": 74,
+   "pa": 74,
+   "pb": 74
+  }
+ },
+ {
+  "n": 31,
+  "a": 77,
+  "b": 78,
+  "voz": "narrador",
+  "src": {
+   "unidad": 24,
+   "a": 75,
+   "b": 76,
+   "pa": 75,
+   "pb": 76
+  }
+ },
+ {
+  "n": 32,
+  "a": 79,
+  "b": 84,
+  "voz": "narrador2"
+ },
+ {
+  "n": 33,
+  "a": 85,
+  "b": 90,
+  "voz": "narrador2"
+ },
+ {
+  "n": 34,
+  "a": 91,
+  "b": 93,
+  "voz": "narrador2"
+ },
+ {
+  "n": 35,
+  "a": 94,
+  "b": 94,
+  "voz": "narrador",
+  "src": {
+   "unidad": 27,
+   "a": 90,
+   "b": 92,
+   "pa": 92,
+   "pb": 92
+  }
+ },
+ {
+  "n": 36,
+  "a": 95,
+  "b": 99,
+  "voz": "narrador",
+  "src": {
+   "unidad": 28,
+   "a": 93,
+   "b": 98,
+   "pa": 93,
+   "pb": 97
+  }
+ },
+ {
+  "n": 37,
+  "a": 100,
+  "b": 100,
+  "voz": "narrador"
+ },
+ {
+  "n": 38,
+  "a": 101,
   "b": 105,
   "voz": "narrador",
-  "voice_id": "7LgubCiTdepr3xQCpZtv",
-  "texto": "Cuatro días después, España estaba en guerra. Y en apenas dos meses, el Gobierno tomaría la decisión más discutida de toda la contienda: sacar el oro del Banco de España. Esa historia te espera aquí.\n\nEn DocuVox estamos reconstruyendo, capítulo a capítulo, el camino a mil novecientos treinta y seis con los documentos de la época, sin quitar a nadie la parte que le toca. Si quieres ver el siguiente, suscríbete."
+  "src": {
+   "unidad": 29,
+   "a": 99,
+   "b": 103,
+   "pa": 99,
+   "pb": 103
+  }
+ },
+ {
+  "n": 39,
+  "a": 106,
+  "b": 107,
+  "voz": "narrador",
+  "src": {
+   "unidad": 30,
+   "a": 104,
+   "b": 105,
+   "pa": 104,
+   "pb": 105
+  }
  }
 ]

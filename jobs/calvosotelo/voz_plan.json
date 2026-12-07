@@ -75,5 +75,40 @@
    "30": 423
   },
   "creditos_total": 14972
+ },
+ "ej20c": {
+  "fecha": "2026-12-07",
+  "narrador2": "S7bOxFEwwuJG764dSujP (Francesca Dari)",
+  "flow": "iXv6A1JdXIxDEGBhUs2w",
+  "modelo": "eleven_v4",
+  "tomas": 1,
+  "unidades": {
+   "102": "5wv2q4fxudvO42b14Q68",
+   "109": "lEkk26RB6zn8DpZIKnrR",
+   "124": "51quHR4dVof8aresSnhQ",
+   "126": "F6V3Q2l4urh4i9YafjSM",
+   "137": "u9YB7hq3AuPUipu1cQm7",
+   "108": "KGdgERpQnYZoqSQ7RPZ6",
+   "116": "up2FjuwGqgIyh6KNbYsj",
+   "125": "Fonuyp1VhwMhbDNjygMg",
+   "132": "zCei5XmJniBs63L2e946",
+   "133": "YXVBb4JQwRcJp13f0tRF",
+   "134": "Mq7yFXIiACFEhu5gkCtg"
+  },
+  "creditos": {
+   "102": 237,
+   "109": 144,
+   "124": 191,
+   "126": 177,
+   "137": 221,
+   "108": 393,
+   "116": 850,
+   "125": 718,
+   "132": 791,
+   "133": 968,
+   "134": 633
+  },
+  "creditos_total": 5323,
+  "nota": "Archivos jobs/calvosotelo/voces/vNNN.mp3 (n = unidad de voz_unidades.json + 100). El resto de unidades reutiliza los MP3 de EJ20-B (src)."
  }
 }

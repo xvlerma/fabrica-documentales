@@ -1,5 +1,5 @@
-# 4 días antes de la Guerra Civil: el asesinato de Calvo Sotelo · guion v1 (EJ20-B)
-> Narración: Pepe García. Las líneas que empiezan por {clave} son LECTURAS ACTUALES de documentos (voces de lectura) y se rotulan como tales.
+# 4 días antes de la Guerra Civil: el asesinato de Calvo Sotelo · guion v2 (EJ20-C)
+> Narración: Pepe García (narrador principal) y {v2} segunda voz editorial (Francesca Dari): examina documentos, cifras, instituciones y la conspiración. Las líneas que empiezan por {clave} son LECTURAS ACTUALES de documentos (voces de lectura) y se rotulan como tales.
 > Cada línea = una unidad de respiración. [V…] = nota de verificación (no se locuta); ver verificacion.md.
 > Objetivo: 25-27 min. Pregunta del episodio: ¿provocó este crimen la Guerra Civil, o fue solo el pistoletazo de salida?
 
@@ -13,7 +13,7 @@ Los hombres que suben traen una explicación: el diputado debe acompañarlos a l
 
 José Calvo Sotelo es el jefe de la oposición monárquica en las Cortes. Como diputado, no se le puede detener. Pero quien ha llamado a su puerta es la policía.
 
-Antes de salir, entra en el cuarto de su hija, que está enferma. Le da un beso en la frente. «Mañana ya estarás buena.» [V: testimonio familiar, El Debate 22-7-2026]
+Su hija Enriqueta, de quince años, estaba algo enferma. Ella lo recordó toda su vida, y así lo ha contado su hijo: aquella noche, su padre la besó en la frente y le dijo: «Mañana ya estarás buena». Fueron las últimas palabras que le oyó. [V: testimonio familiar, P. Campos Calvo-Sotelo, El Debate 22-7-2026]
 
 Y baja.
 
@@ -57,11 +57,11 @@ Calvo Sotelo se levanta por cuarta vez en tres meses para hablar del orden públ
 
 Según sus propios datos, del dieciséis de febrero al quince de junio: ciento sesenta iglesias destruidas y doscientos sesenta y nueve muertos. [V: cifras del orador, Diario de Sesiones 16-6-1936; se rotulan como «datos de Calvo Sotelo»]
 
-Son sus cifras, no las de un historiador. Los recuentos posteriores, hechos con otros métodos y hasta julio, van de unos trescientos ochenta a casi quinientos muertos, según el estudio. Y reparten la violencia entre la izquierda, la derecha y las propias fuerzas del orden. [V: Wikipedia, 384 muertos: 111 izquierda, 122 derecha, 84 fuerzas de seguridad]
+{v2} Esa lista hay que mirarla con cuidado. Son sus cifras, no las de un historiador. Los recuentos posteriores, hechos con otros métodos y hasta julio, van de unos trescientos ochenta a casi quinientos muertos, según el estudio. Y reparten la violencia entre la izquierda, la derecha y las propias fuerzas del orden. [V: Wikipedia, 384 muertos: 111 izquierda, 122 derecha, 84 fuerzas de seguridad]
 
-Aquel día no discutían cifras. Discutían quién tenía la culpa.
+{v2} Aquel día, en la Cámara, nadie discutía cifras. Discutían quién tenía la culpa.
 
-En su discurso, Calvo Sotelo ha dicho algo más. Algo que la izquierda escuchó como una invitación.
+En su discurso, Calvo Sotelo ha dicho algo más. Algo que el Gobierno y los diputados del Frente Popular escucharon como una invitación al golpe.
 
 {calvo} Considero que también sería loco el militar que al frente de su destino no estuviera dispuesto a sublevarse en favor de España y en contra de la anarquía.
 
@@ -77,11 +77,13 @@ Fuertes aplausos en la Cámara. Calvo Sotelo vuelve a pedir la palabra.
 
 Veintisiete días después, estaba muerto.
 
-Y aquí hay que desmontar un mito. A Dolores Ibárruri, «Pasionaria», se le atribuye una amenaza aquella tarde: «Este es tu último discurso». No está en el Diario de Sesiones.
+{v2} Y aquí hay que desmontar un mito. A Dolores Ibárruri, «Pasionaria», se le atribuye una amenaza aquella tarde: «Este es tu último discurso». No está en el Diario de Sesiones.
 
-El acta sí recoge otras interrupciones suyas. La amenaza solo la contaron después algunos diputados que estaban en la sala. Es un testimonio, no un documento. [V: Actas2 UV; categoría testimonio]
+{v2} El acta sí recoge otras interrupciones suyas. La amenaza solo la contaron después algunos diputados que estaban en la sala. Es un testimonio, no un documento. [V: Actas2 UV; categoría testimonio]
 
-Lo que nadie discute es el ambiente. Calvo Sotelo creía que su vida corría peligro. Y no era el único que lo pensaba.
+{v2} Lo que nadie discute es el ambiente. Calvo Sotelo creía que su vida corría peligro. Y no era el único que lo pensaba.
+
+{v2} Lo cuentan la Causa General, la investigación que abrió después el franquismo, y las memorias de Gil-Robles. El tres de julio, la Dirección General de Seguridad le cambió los escoltas. Y uno de los nuevos agentes confesó a un diputado que sus órdenes eran vigilarle, no protegerle, y no intervenir si le atacaban. Son fuentes de un solo lado. Pero diez días después, la policía llamó a su puerta. [V: Causa General y memorias de Gil-Robles, vía El Debate 11-7-2024; testimonio, fuente de parte]
 
 ## 3 · Domingo, doce de julio
 
@@ -139,13 +141,15 @@ Lunes trece de julio. La familia lleva horas buscándole por comisarías y hospi
 
 Por la mañana, en el depósito del cementerio del Este, identifican el cadáver.
 
-Madrid se despierta con dos asesinatos en menos de doce horas. Uno cometido por pistoleros de derechas. El otro, por un grupo que salió de un cuartel de la policía del Estado.
+Madrid se despierta con dos asesinatos en menos de doce horas. Uno, atribuido a pistoleros de extrema derecha. El otro, cometido por un grupo que salió de un cuartel de la policía del Estado.
 
-El Gobierno condena los dos crímenes, cierra los locales de Renovación Española, el partido de Calvo Sotelo, y también los de la CNT. Y decide suspender las sesiones de las Cortes durante unos días. [V: Ahora 14-7; Política 14-7-1936]
+{v2} Y aquí conviene mirar qué hizo el Estado. El Gobierno condena los dos crímenes, cierra los locales de Renovación Española, el partido de Calvo Sotelo, y también los de la CNT. Y decide suspender las sesiones de las Cortes durante unos días. [V: Ahora 14-7; Política 14-7-1936]
 
-Al mismo tiempo, impone la censura. La prensa no puede contar libremente qué ha pasado. [V: Villa García, Aportes 2026]
+{v2} Al mismo tiempo, impone la censura. La prensa no puede contar libremente qué ha pasado. [V: Villa García, Aportes 2026]
 
-Para la derecha, ya no hay matices. Si un diputado puede ser sacado de su casa por la policía y asesinado en una camioneta oficial, ¿qué ley protege a nadie?
+{v2} La investigación judicial tropieza desde el principio. El juez de guardia, Ursicino Gómez Carbajo, que había empezado a instruir el caso esa misma mañana, es apartado de él. Un juez especial continúa y llega a ordenar detenciones. Pero el veinticinco de julio, ya en guerra, un grupo de milicianos armados entra en el Tribunal Supremo y se lleva el sumario. El caso nunca llegó a juicio. [V: Wikipedia EN José Calvo Sotelo (juez apartado); Villa García, Aportes 121 (juez especial Iglesias Portal, detenciones, milicianos en el Supremo); El Debate 11-7-2024 (25 de julio)]
+
+Para los monárquicos y para la CEDA, ya no hay matices. Si un diputado puede ser sacado de su casa por la policía y asesinado en una camioneta oficial, ¿qué ley protege a nadie?
 
 Martes, catorce de julio. Dos entierros en el mismo cementerio, casi a la misma hora.
 
@@ -169,35 +173,35 @@ Y mientras discutían en Madrid, un pequeño avión inglés ya esperaba en Canar
 
 ## 6 · El avión que ya volaba
 
-Para responder a la pregunta de este documental, hay que mirar el calendario. No el del crimen. El de los conspiradores.
+{v2} Para responder a la pregunta de este documental, hay que mirar el calendario. No el del crimen. El de los conspiradores.
 
-Veinticinco de mayo. El general Emilio Mola, desde Pamplona, firma su primera instrucción reservada para un golpe de Estado. [V: Instrucción reservada nº 1]
+{v2} Veinticinco de mayo. El general Emilio Mola, desde Pamplona, firma su primera instrucción reservada para un golpe de Estado. [V: Instrucción reservada nº 1]
 
-Primero de julio. En Roma, monárquicos españoles firman contratos para comprar aviones italianos. [V: El Salto, cronología]
+{v2} Primero de julio. En Roma, monárquicos españoles firman contratos para comprar aviones italianos. [V: El Salto, cronología]
 
-Nueve de julio. En Londres, el corresponsal de ABC Luis Bolín alquila, con dinero del banquero Juan March, un avión: un De Havilland Dragon Rapide. Su misión: recoger en Canarias al general Francisco Franco y llevarlo a Marruecos.
+{v2} Nueve de julio. En Londres, el corresponsal de ABC Luis Bolín alquila, con dinero del banquero Juan March, un avión: un De Havilland Dragon Rapide. Su misión: recoger en Canarias al general Francisco Franco y llevarlo a Marruecos.
 
-Once de julio. El Dragon Rapide despega del aeródromo de Croydon, en Londres.
+{v2} Once de julio. El Dragon Rapide despega del aeródromo de Croydon, en Londres.
 
-Es decir: dos días antes de que mataran a Calvo Sotelo, el avión de Franco ya estaba en el aire. El catorce aterriza en Gran Canaria.
+{v2} Es decir: dos días antes de que mataran a Calvo Sotelo, el avión de Franco ya estaba en el aire. El catorce aterriza en Gran Canaria.
 
-El golpe no nació aquella noche. Llevaba semanas preparándose. Y el propio Calvo Sotelo lo sabía: estaba en contacto con los militares conspiradores y, según el historiador Ángel Viñas, les había empujado a actuar. [V: Wikipedia; Viñas/eldiario.es — conocimiento de la trama, no fecha]
+{v2} El golpe no nació aquella noche. Llevaba semanas preparándose. Y el propio Calvo Sotelo lo sabía: estaba en contacto con los militares conspiradores y, según el historiador Ángel Viñas, les había empujado a actuar. [V: Wikipedia; Viñas/eldiario.es — conocimiento de la trama, no fecha]
 
-Entonces, ¿qué cambió el trece de julio?
+{v2} Entonces, ¿qué cambió el trece de julio?
 
-Mola tenía la trama, pero no tenía a todos. Muchos oficiales dudaban. Y uno de los más importantes, Francisco Franco, había dudado hasta el último momento.
+{v2} Mola tenía la trama, pero no tenía a todos. Muchos oficiales dudaban. Y uno de los más importantes, Francisco Franco, había dudado hasta el último momento.
 
-El veintitrés de junio, Franco, comandante general de Canarias, había escrito una carta al propio Casares Quiroga: le avisaba del malestar del Ejército y se ofrecía, entre líneas, a contenerlo. Casares no contestó.
+{v2} El veintitrés de junio, Franco, comandante general de Canarias, había escrito una carta al propio Casares Quiroga: le avisaba del malestar del Ejército y se ofrecía, entre líneas, a contenerlo. Casares no contestó.
 
-Los conspiradores, cansados de sus vacilaciones, le pusieron un apodo burlón: «Miss Canarias mil novecientos treinta y seis».
+{v2} Los conspiradores, cansados de sus vacilaciones, le pusieron un apodo burlón: «Miss Canarias mil novecientos treinta y seis».
 
-Para historiadores como Stanley Payne, el asesinato fue lo que terminó de decidir a Franco y a muchos indecisos. Para otros, como Ángel Viñas, Franco ya estaba comprometido y el crimen solo le dio un argumento. [V: debate historiográfico]
+{v2} Para historiadores como Stanley Payne, el asesinato fue lo que terminó de decidir a Franco y a muchos indecisos. Para otros, como Ángel Viñas, Franco ya estaba comprometido y el crimen solo le dio un argumento. [V: debate historiográfico]
 
-Y en Canarias ocurre algo extraño. Franco vive en Tenerife, pero el avión le espera en Gran Canaria. El dieciséis de julio muere de un disparo el general Amado Balmes, jefe militar de Las Palmas. La versión oficial: un accidente al limpiar su pistola. Ángel Viñas sostiene que fue un asesinato. Lo cierto es que el entierro dio a Franco el motivo perfecto para viajar a Gran Canaria. [V: dato discutido]
+{v2} Y en Canarias ocurre algo extraño. Franco vive en Tenerife, pero el avión le espera en Gran Canaria. El dieciséis de julio muere de un disparo el general Amado Balmes, jefe militar de Las Palmas. La versión oficial: un accidente al limpiar su pistola. Ángel Viñas sostiene que fue un asesinato. Lo cierto es que el entierro dio a Franco el motivo perfecto para viajar a Gran Canaria. [V: dato discutido]
 
-Lo que sí está documentado es que los conspiradores aceleraron sus planes. El diecisiete de julio, por la tarde, se subleva la guarnición de Melilla.
+{v2} Lo que sí está documentado es que los conspiradores aceleraron sus planes. El diecisiete de julio, por la tarde, se subleva la guarnición de Melilla.
 
-Al día siguiente, Franco despega de Gran Canaria en aquel mismo Dragon Rapide, rumbo a Marruecos.
+{v2} Al día siguiente, Franco despega de Gran Canaria en aquel mismo Dragon Rapide, rumbo a Marruecos.
 
 Habían pasado cuatro días.
 
@@ -213,7 +217,7 @@ Hasta entonces, la violencia política la ejercían pistoleros. El trece de juli
 
 Y la víctima era el jefe de la oposición, el mismo hombre al que el presidente del Gobierno había hecho responsable de lo que pudiera ocurrir.
 
-Para millones de españoles que no querían una guerra, fue la prueba de que el Gobierno ya no podía protegerles. Para los conspiradores, fue la mejor bandera que podían soñar.
+Para la derecha parlamentaria, el crimen fue la prueba de que el Gobierno ya no podía protegerles. Para muchos oficiales que aún dudaban, el empujón definitivo. Y para los conspiradores, la mejor bandera que podían soñar. [V: Gil-Robles 15-7-1936; «swayed many hesitant officers», Wikipedia EN Assassination of J. C. S.; I]
 
 El historiador Roberto Villa García añade otra cosa: los dirigentes socialistas no aprobaron aquel crimen, pero protegieron a sus autores, porque no querían desarmar a sus milicias ante una guerra que ya daban por segura. [V: Villa García, Aportes 121, 2026]
 

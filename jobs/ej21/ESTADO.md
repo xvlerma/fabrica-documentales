@@ -38,3 +38,8 @@ Favorita provisional: **la Sanjurjada (10-ago-1932) como primer golpe contra la 
 - MP3 verificados en repo: **0 de 7** (generadas las 7; sin regenerar). Descarga lanzada en Chrome de la sección 0, sin poder confirmarla (sin acceso a Descargas).
 - Evidencia de cómo llegaron las de Calvo Sotelo: workflow `voces`, ejecuciones #1–#6 «Manually run by xvlerma»; commits `fabrica` 71ad6b9 / 5a6d60c. Hoy: Chrome = `vergellermatube-debug` (verificado), sin token → sin dispatch. «Guardar como» imposible (gesto + diálogo nativo). Permiso a Descargas denegado una vez.
 - Desbloqueo: una sola acción de Joaquín (ver parte). Trabajo independiente continúa: Weave (también necesita ZIP → mismo acceso), build.py.
+
+## Parte 7-12 14:00 · Voces en el repo
+- **7 de 7 MP3 verificados** en `jobs/ej21/voces/v00–v06.mp3` (rama ej21): 8,1 min en total (14,5–15,6 car/s coherente con el texto de cada sección; decodifican con ffmpeg). Vía: `gh api` como xvlerma → `voces_ej21.yml` (runs 47824809095 y 47825144198). 0 regeneraciones. Corresponde a sección por construcción (generation_id ↔ prompt devuelto por ElevenLabs); la alineación palabra a palabra se comprobará en el ensayo/casting (whisper).
+- Duración 8,1 min < objetivo 9–11 (el rigor no aconsejó alargar sin fuente); ≥ 8 min → mid-rolls aplican.
+- Siguiente: cortes por párrafo, build.py/job.json, imágenes (Weave: ZIP aún requiere Descargas o tanda por API), música, ensayo, casting.

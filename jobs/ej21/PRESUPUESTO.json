@@ -1,11 +1,27 @@
 {
  "proveedor": "Weave (Figma)",
  "tope_creditos": 150,
- "gasto_creditos": 10,
+ "gasto_creditos": 32,
  "modelo": "GPT Image 2.6 medium 1536x864 (~2 cr/imagen)",
  "extra_euros": 0,
  "elevenlabs_caracteres": 7379,
  "castings": 0,
  "renders": 0,
- "nota": "tope acumulado: muestras, descartes y reintentos incluidos"
+ "nota": "tope acumulado: muestras, descartes y reintentos incluidos",
+ "imagenes_generadas": 16,
+ "runs": {
+  "c7780629-8534-45da-8da8-80d3745dcb38": "e6_gobierno_sabe",
+  "768747f2-1399-4b02-876d-86935647e3a9": "e7_huelga_sevilla",
+  "47d99520-6747-4744-bb71-44e3b9427615": "e8_tablada",
+  "97d8008a-8641-4615-88d8-afed6a4c8c35": "e9_guarnicion_sevilla",
+  "7360a03b-e2b0-46b1-a2c9-3410a2e89413": "e10_prensa_cerrada",
+  "2e4798ae-9ca0-4cd5-9f35-59b7ee6f2399": "e11_vapor_deportados",
+  "7ef4dd1e-a78b-4378-9e26-0f9391cd8684": "e12_barco_pesca",
+  "abfc8bc6-d299-42f5-9ee1-3ffd91b75b50": "e13_estoril",
+  "fe9a2013-7673-43a1-a610-5386df0a202b": "e14_avioneta",
+  "38c648d2-a75c-4471-ac40-6e445b1ada1e": "e15_mola_despacho"
+ },
+ "notas": [
+  "e14 rechazada (mujer en escena) y sustituida por e14b: +2 créditos (32/150)"
+ ]
 }

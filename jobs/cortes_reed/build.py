@@ -13,7 +13,7 @@ A = json.load(open(os.path.join(HERE, '..', 'cortes', 'job.json'), encoding='utf
 LOG = []
 def log(m): LOG.append(m)
 
-KEEP_VIDEO = {'Popocatepetl volcano', 'Popocatepetl eruption smoke', 'Cholula pyramid'}   # paisaje actual con el nombre que suena; se rotulan «hoy»
+KEEP_VIDEO = set()   # casting 2: los candidatos «Popocatepetl»/«Cholula pyramid» eran Teide, Tikal, Teotihuacan, lava de Islandia, un neón: ninguno sirve   # paisaje actual con el nombre que suena; se rotulan «hoy»
 DROP_PHOTO = {'Bernal Díaz del Castillo', 'Bernal Díaz del Castillo Historia verdadera de la conquista'}  # busto moderno bajo frases de armas y artillería (H5)
 
 def num(n): return n
@@ -55,8 +55,8 @@ for i, u in U:
         sh[:] = [s for s in sh if not (s.get('photo') == 'Cozumel Yucatán isla mapa')]
         sh[:] = [s for s in sh if s.get('photo') not in ('Florentine Codex conquest battle', 'Conquest of Mexico painting 17th century', 'Codex Mendoza')]
         sh.append(dict(photo='Florentine Codex conquest battle', src='commons,loc,europeana,smithsonian', at='Los indios le hablan'))
-        sh.append(dict(ai='jobs/cortes/ai_free/u10_0.jpg', at='dos hombres barbudos'))
-        sh.append(dict(ai='jobs/cortes/ai_free/u12_0.jpg', at='Náufragos desde hacía'))
+        sh.append(dict(ai='jobs/cortes/ai_free/u10_0.jpg', at='Quedaron solo dos'))
+        sh.append(dict(ai='jobs/cortes/ai_free/u12_0.jpg', at='Gonzalo Guerrero'))
         log('u11: tres fotos genéricas sin ancla (11,5 s cada una) sustituidas por dos planos anclados («Los indios le hablan», «dos hombres barbudos» → imagen IA aprobada u10_0 sin usar en A)')
         log('u11: mapa de Cozumel anclado a la palabra; fuera el grabado de galeón con consulta «Cozumel Yucatán isla mapa»; fuera el dron moderno (sin evidencia de lugar)')
     if i == 40:      # H13: el contador decía Cholula, la voz dice Tlaxcala
@@ -71,13 +71,14 @@ for i, u in U:
         ai = lambda n: dict(ai=f'jobs/cortes/ai_free/u74_{n}.jpg')
         sh[:] = [dict(**ai(0)),
                  dict(photo='Catedral Metropolitana Ciudad de México', src=SRC, at='ciudades virreinales'),
-                 dict(photo='Spanish language Mexico street', src=SRC, at='una lengua que hablan'),
                  dict(photo='Codex Mendoza Tenochtitlan', src=SRC, at='la pérdida de un mundo'),
                  dict(**ai(2), at='Volvamos a aquella noche'),
                  dict(**ai(4), at='trece meses después'),
                  dict(photo='Malintzin Lienzo de Tlaxcala', src=SRC, at='la de Malintzin'),
                  dict(**ai(3), at='Con trece barcos'),
-                 dict(**ai(6), at='Esa es la hazaña')]
+                 dict(**ai(6), at='Esa es la hazaña'),
+                 dict(**ai(0), at='Esa es la historia de Hernán'),
+                 dict(**ai(4), at='cuéntanos en los comentarios')]
         for x in sh: x.pop('ai_', None)
         log('u82: cierre rehecho con 9 planos anclados (sin racimos de anclas a <3 s) a la frase; fuera la imagen de niños en un aula (u74_5, ajena a 1519) y la consulta «Universidad de México siglo XVI»')
     if i == 82:      # cierre: el mapa del cerco no explica «ciudades virreinales, catedrales, universidades»
@@ -120,7 +121,8 @@ for i, u in U:
         u['shots'].insert(0, dict(card=dict(type='capitulo', kicker=f'Capítulo {NUM[i]}', title=t, sub=sub)))
         u['lead'] = CAPLEAD; chapters.append(dict(unit=len(units), title=t))
     u['gap'] = GAP.get(i, 0.9)
-    need = int(dur(i) / 9.0) + 1 - len(u['shots'])           # planos de ≤ 9 s de media
+    need = 0   # relleno automático desactivado: imágenes sin usar elegidas por proximidad de unidad metían planos ajenos (p. ej. niños en un aula); la cobertura se ancla a mano
+    # need = int(dur(i) / 9.0) + 1 - len(u['shots'])
     if need > 0:
         cand = sorted((f for f in FREE if abs(srcunit(f) - i) <= 14), key=lambda f: abs(srcunit(f) - i))[:need]
         for f in cand:
@@ -140,6 +142,7 @@ job['audio'] = dict(voice_db=-20, bed_db={}, inter_db=-22, pause_stretch=1.0, pa
                     duck=dict(up=-21, down=-29.5, attack=0.3, release=1.1, hold=0.5, nivelar_k=1.0, max_boost=15))
 job['units'] = units
 job['permitir_rerender'] = ''
+job['qpicks'].update({'photo:Catedral Metropolitana Ciudad de México': [2, 0], 'photo:Codex Mendoza Tenochtitlan': [2]})
 # align.json con los índices nuevos (las palabras son las mismas: misma locución)
 al2 = {}
 for old, new in NEWIDX.items():

@@ -1654,6 +1654,13 @@
    5,
    6,
    7
+  ],
+  "photo:Catedral Metropolitana Ciudad de México": [
+   2,
+   0
+  ],
+  "photo:Codex Mendoza Tenochtitlan": [
+   2
   ]
  },
  "picks": {},
@@ -1912,11 +1919,6 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u5_1.jpg"
-    },
-    {
-     "video": "Popocatepetl volcano",
-     "src": "pixabay",
-     "free": true
     },
     {
      "ai": "jobs/cortes/ai_free/u5_2.jpg"
@@ -2181,11 +2183,11 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u10_0.jpg",
-     "at": "dos hombres barbudos"
+     "at": "Quedaron solo dos"
     },
     {
      "ai": "jobs/cortes/ai_free/u12_0.jpg",
-     "at": "Náufragos desde hacía"
+     "at": "Gonzalo Guerrero"
     }
    ],
    "url": "jobs/cortes/voces/v09.mp3",
@@ -2610,11 +2612,6 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u19_3.jpg"
-    },
-    {
-     "video": "Popocatepetl volcano",
-     "src": "pixabay",
-     "free": true
     },
     {
      "file": "jobs/cortes/clips_ia/u19_4.mp4",
@@ -3125,11 +3122,6 @@
      "ai": "jobs/cortes/ai_free/u29_3.jpg"
     },
     {
-     "video": "Popocatepetl volcano",
-     "src": "pixabay",
-     "free": true
-    },
-    {
      "ai": "jobs/cortes/ai_free/u29_4.jpg"
     },
     {
@@ -3549,11 +3541,6 @@
      "ai": "jobs/cortes/ai_free/u38_1.jpg"
     },
     {
-     "video": "Cholula pyramid",
-     "src": "pixabay",
-     "free": true
-    },
-    {
      "ai": "jobs/cortes/ai_free/u38_2.jpg"
     },
     {
@@ -3629,11 +3616,6 @@
      "ai": "jobs/cortes/ai_free/u40_1.jpg"
     },
     {
-     "video": "Cholula pyramid",
-     "src": "pixabay",
-     "free": true
-    },
-    {
      "card": {
       "type": "map",
       "bbox": [
@@ -3667,11 +3649,6 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u40_3.jpg"
-    },
-    {
-     "video": "Popocatepetl eruption smoke",
-     "src": "pixabay",
-     "free": true
     },
     {
      "ai": "jobs/cortes/ai_free/u40_4.jpg"
@@ -4602,11 +4579,6 @@
      "ai": "jobs/cortes/ai_free/u60_0.jpg"
     },
     {
-     "video": "Popocatepetl eruption smoke",
-     "src": "pixabay",
-     "free": true
-    },
-    {
      "photo": "Templo Mayor Tenochtitlan reconstruction",
      "src": "commons,loc,europeana,smithsonian"
     }
@@ -4665,11 +4637,6 @@
     {
      "file": "jobs/cortes/clips_ia/u62_1.mp4",
      "video_ia": "u62_1"
-    },
-    {
-     "video": "Popocatepetl eruption smoke",
-     "src": "pixabay",
-     "free": true
     },
     {
      "ai": "jobs/cortes/ai_free/u62_2.jpg"
@@ -5247,9 +5214,6 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u72_2.jpg"
-    },
-    {
-     "ai": "jobs/cortes/ai_free/u74_5.jpg"
     }
    ],
    "url": "jobs/cortes/voces/v72.mp3",
@@ -5353,11 +5317,6 @@
      "at": "ciudades virreinales"
     },
     {
-     "photo": "Spanish language Mexico street",
-     "src": "commons,loc,europeana,smithsonian",
-     "at": "una lengua que hablan"
-    },
-    {
      "photo": "Codex Mendoza Tenochtitlan",
      "src": "commons,loc,europeana,smithsonian",
      "at": "la pérdida de un mundo"
@@ -5384,10 +5343,12 @@
      "at": "Esa es la hazaña"
     },
     {
-     "ai": "jobs/cortes/ai_free/u73_3.jpg"
+     "ai": "jobs/cortes/ai_free/u74_0.jpg",
+     "at": "Esa es la historia de Hernán"
     },
     {
-     "ai": "jobs/cortes/ai_free/u70_7.jpg"
+     "ai": "jobs/cortes/ai_free/u74_4.jpg",
+     "at": "cuéntanos en los comentarios"
     }
    ],
    "url": "jobs/cortes/voces/v74.mp3",

@@ -160,7 +160,7 @@ U = {   # EJ20-C: claves = unidades de voz_unidades.json v2 (39). Las anclas son
       L('gilrobles_mitin', 'Y allí habla Gil-Robles')],
  28: [lectura('Cuando la vida de los ciudadanos está a merced del primer pistolero […] no pretendáis que las gentes crean ni en la legalidad ni en la democracia.', 'Gil-Robles', 'Diputación Permanente, 15-7-1936')],
  29: [L('jose_diaz', 'Le contesta', lt=['José Díaz', 'Secretario general del PCE'], lt_at=1.0)],
- 30: [lectura('Condenamos todo atentado. ¿Por qué no se levanta aquí el señor Gil-Robles a decir que condena también el atentado contra el teniente Castillo?', 'José Díaz', 'Diputación Permanente, 15-7-1936')],
+ 30: [lectura('Condenamos todo atentado. ¿Por qué no se levanta aquí el señor Gil-Robles a decir con toda sinceridad que condena también a fondo el atentado contra el teniente Castillo?', 'José Díaz', 'Diputación Permanente, 15-7-1936')],
  31: [A('diputacion', 'Los dos hablan'), A('rapide_gando', 'Y mientras discutían')],
  32: [cap(5, 'El avión que ya volaba', 'Mayo-julio de 1936', k='rapide_croydon'),
       L('mola', 'Veinticinco de mayo', lt=['General Emilio Mola', '«El Director» de la conspiración'], lt_at=1.0),

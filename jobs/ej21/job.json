@@ -102,23 +102,23 @@
    "title": "Un general apartado"
   },
   {
-   "unit": 16,
+   "unit": 17,
    "title": "La noche del diez de agosto"
   },
   {
-   "unit": 26,
+   "unit": 27,
    "title": "Veinticuatro horas"
   },
   {
-   "unit": 32,
+   "unit": 36,
    "title": "Lo que hizo la República"
   },
   {
-   "unit": 41,
+   "unit": 45,
    "title": "Qué aprendió cada uno"
   },
   {
-   "unit": 49,
+   "unit": 53,
    "title": "¿Ensayo o precedente?"
   }
  ],
@@ -312,12 +312,7 @@
    "shots": [
     {
      "image": "jobs/ej21/archivo/img/sanjurjo_neila_ciria.jpg",
-     "at": "hay que mirar el Ejército",
-     "lt": [
-      "Marruecos, 1921",
-      "Neila Ciria (izq.) y Sanjurjo"
-     ],
-     "lt_at": 0.6
+     "at": "hay que mirar el Ejército"
     }
    ],
    "gap": 0.7,
@@ -487,7 +482,7 @@
   {
    "k": "N",
    "n": 1,
-   "text": "[serious] Y aquí hay una discusión que los historiadores no han cerrado. ¿Buscaban devolver la monarquía? ¿O solo cambiar el Gobierno y corregir el rumbo de la República?\n\nSanjurjo afirmó que su rebelión era contra el Gobierno, no contra el régimen. Otros ven en ella un intento de acabar con la República. Las dos lecturas existen, y conviene tenerlas presentes.",
+   "text": "[serious] Y aquí hay una discusión que los historiadores no han cerrado. ¿Buscaban devolver la monarquía? ¿O solo cambiar el Gobierno y corregir el rumbo de la República?",
    "url": "jobs/ej21/voces/v01.mp3",
    "shots": [
     {
@@ -520,10 +515,31 @@
      "at": "¿Buscaban devolver"
     }
    ],
-   "gap": 1.1,
+   "gap": 0.7,
    "clip": [
     56.085,
-    22.555
+    9.755
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Sanjurjo afirmó que su rebelión era contra el Gobierno, no contra el régimen. Otros ven en ella un intento de acabar con la República. Las dos lecturas existen, y conviene tenerlas presentes.",
+   "url": "jobs/ej21/voces/v01.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Sanjurjo, 1932",
+      "role": "Su rebelión era contra el Gobierno, no contra el régimen"
+     },
+     "at": "Sanjurjo afirmó"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    65.84,
+    12.8
    ]
   },
   {
@@ -751,7 +767,7 @@
   {
    "k": "N",
    "n": 3,
-   "text": "[serious] La una de la madrugada del once de agosto. Una comisión de oficiales de la guarnición sevillana entra a ver a Sanjurjo.\n\nLe dicen que no se enfrentarán a las tropas que vienen de Madrid.\n\nSe acabó. Sin Madrid, Sevilla no se sostiene.",
+   "text": "[serious] La una de la madrugada del once de agosto. Una comisión de oficiales de la guarnición sevillana entra a ver a Sanjurjo.\n\nLe dicen que no se enfrentarán a las tropas que vienen de Madrid.",
    "url": "jobs/ej21/voces/v03.mp3",
    "shots": [
     {
@@ -759,10 +775,31 @@
      "at": "La una de la madrugada"
     }
    ],
-   "gap": 1.6,
+   "gap": 0.7,
    "clip": [
     0.0,
-    15.061
+    12.048
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Se acabó. Sin Madrid, Sevilla no se sostiene.",
+   "url": "jobs/ej21/voces/v03.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Sevilla · 1 de la madrugada",
+      "role": "Los oficiales de la guarnición no se enfrentarán a las tropas que llegan de Madrid"
+     },
+     "at": "Se acabó"
+    }
+   ],
+   "gap": 1.6,
+   "clip": [
+    12.048,
+    3.013
    ]
   },
   {
@@ -814,7 +851,7 @@
   {
    "k": "N",
    "n": 3,
-   "text": "[serious] A primera hora del día siguiente, en Huelva, un coche se detiene para preguntar por el camino hacia la frontera. Dentro, el general. Delante, un policía llamado Joaquín Segovia.\n\nEl policía levantó el fusil. Y Sanjurjo bajó del coche y le estrechó la mano.",
+   "text": "[serious] A primera hora del día siguiente, en Huelva, un coche se detiene para preguntar por el camino hacia la frontera. Dentro, el general. Delante, un policía llamado Joaquín Segovia.",
    "url": "jobs/ej21/voces/v03.mp3",
    "shots": [
     {
@@ -822,32 +859,79 @@
      "at": "A primera hora"
     }
    ],
-   "gap": 1.1,
+   "gap": 0.7,
    "clip": [
     21.542,
-    17.668
+    12.048
    ]
   },
   {
    "k": "N",
    "n": 3,
-   "text": "[serious] Fue detenido junto a su hijo y otro general. La fuga había durado menos de un día.\n\nLa Sanjurjada había terminado. Pero lo que haría la República con ella, apenas empezaba.",
+   "text": "[serious] El policía levantó el fusil. Y Sanjurjo bajó del coche y le estrechó la mano.",
    "url": "jobs/ej21/voces/v03.mp3",
    "shots": [
     {
-     "image": "jobs/ej21/archivo/img/arrestation_du_general_sanjuijo_btv1b9035454m.jpg",
-     "at": "Fue detenido junto",
-     "lt": [
-      "Detención de Sanjurjo",
-      "Agencia Mondial · agosto de 1932"
-     ],
-     "lt_at": 0.6
+     "card": {
+      "type": "ficha",
+      "name": "Huelva · 11 de agosto de 1932",
+      "role": "Un policía, Joaquín Segovia, detiene al general Sanjurjo"
+     },
+     "at": "El policía levantó el fusil"
     }
    ],
    "gap": 1.1,
    "clip": [
+    33.591,
+    5.619
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Fue detenido junto a su hijo y otro general. La fuga había durado menos de un día.",
+   "url": "jobs/ej21/voces/v03.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/arrestation_du_general_sanjuijo_btv1b9035454m.jpg",
+     "at": "Fue detenido junto"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
     39.21,
-    12.31
+    5.66
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] La Sanjurjada había terminado. Pero lo que haría la República con ella, apenas empezaba.",
+   "url": "jobs/ej21/voces/v03.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "La Sanjurjada",
+      "events": [
+       [
+        "10 ago 1932",
+        "Golpe en Sevilla y Madrid"
+       ],
+       [
+        "11 ago 1932",
+        "Sanjurjo, detenido en Huelva"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "La Sanjurjada había terminado"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    44.87,
+    6.65
    ]
   },
   {
@@ -1003,12 +1087,7 @@
    "shots": [
     {
      "image": "jobs/ej21/archivo/img/a_dueso_espagne_les_deportes_dans_la_cour_de_la_prison_btv1b.jpg",
-     "at": "La República se defendía",
-     "lt": [
-      "Presos en el patio del Dueso",
-      "Agencia Mondial · 1932"
-     ],
-     "lt_at": 0.6
+     "at": "La República se defendía"
     }
    ],
    "gap": 0.7,
@@ -1106,6 +1185,14 @@
       }
      },
      "at": "Para algunos historiadores"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Septiembre de 1932",
+      "role": "Las Cortes aprueban el Estatuto de Cataluña y la ley de reforma agraria"
+     },
+     "at": "Pocas semanas después"
     }
    ],
    "gap": 0.7,
@@ -1368,6 +1455,23 @@
       }
      },
      "at": "En lo que era"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Dos formas de golpe",
+      "items": [
+       [
+        "1932",
+        "pronunciamiento de viejo estilo"
+       ],
+       [
+        "1936",
+        "conspiración que acabó en una guerra"
+       ]
+      ]
+     },
+     "at": "Y la Sanjurjada fue"
     }
    ],
    "gap": 0.7,
@@ -1419,6 +1523,14 @@
       "role": "Para algunos historiadores, la conspiración de 1936 empezó tras las elecciones de febrero"
      },
      "at": "Y hay un argumento contrario"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Su razonamiento",
+      "role": "Ver en la Sanjurjada un ensayo sería proyectar el final hacia atrás"
+     },
+     "at": "Ver en la Sanjurjada un ensayo"
     }
    ],
    "gap": 0.7,

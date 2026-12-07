@@ -78,9 +78,9 @@ for i, u in U:
         ai = lambda n: dict(ai=f'jobs/cortes/ai_free/u74_{n}.jpg')
         sh[:] = [dict(**ai(0)),
                  dict(photo='Catedral Metropolitana Ciudad de México', src=SRC, at='ciudades virreinales'),
-                 dict(photo='Catedral Metropolitana Ciudad de México', src=SRC, at='una lengua que hablan'),
+                 dict(**ai(6), at='una lengua que hablan'),
                  dict(photo='Codex Mendoza Tenochtitlan', src=SRC, at='la pérdida de un mundo'),
-                 dict(photo='Hernán Cortés portrait', src=SRC, at='a Cortés no se le puede'),
+                 dict(**ai(3), at='a Cortés no se le puede'),
                  dict(**ai(2), at='Volvamos a aquella noche'),
                  dict(**ai(4), at='trece meses después'),
                  dict(photo='Malintzin Lienzo de Tlaxcala', src=SRC, at='la de Malintzin'),
@@ -88,7 +88,7 @@ for i, u in U:
                  dict(**ai(6), at='Esa es la hazaña'),
                  dict(**ai(4), at='cuéntanos en los comentarios'),
                  dict(**ai(0), at='Y si quieres seguir viajando'),
-                 dict(**ai(6), at='suscríbete')]
+                 dict(**ai(3), at='suscríbete')]
         for x in sh: x.pop('ai_', None)
         log('u82: cierre rehecho con 9 planos anclados (sin racimos de anclas a <3 s) a la frase; fuera la imagen de niños en un aula (u74_5, ajena a 1519) y la consulta «Universidad de México siglo XVI»')
     if i == 82:      # cierre: el mapa del cerco no explica «ciudades virreinales, catedrales, universidades»

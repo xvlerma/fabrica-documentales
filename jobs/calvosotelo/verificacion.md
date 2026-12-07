@@ -50,3 +50,11 @@ Estado: ✔ cotejado en la fuente indicada · ◐ solo secundaria fiable, se atr
 ## Valoraciones editoriales (reconocibles como tales)
 - «Visto con los documentos, la conclusión de DocuVox es esta: el crimen no fue la causa de la guerra. Fue el momento en que dejó de parecer evitable.»
 - «Noventa años después, la camioneta diecisiete sigue siendo un espejo.»
+
+## EJ20-C · añadidos del guion v2 (7-12-2026)
+- Despedida familiar (P5): la frase «Mañana ya estarás buena» la recordó su hija Enriqueta y la ha contado su hijo, Pablo Campos Calvo-Sotelo (El Debate, 22-7-2026). Atribución corregida: recuerdo familiar transmitido, no testimonio directo de 1936.
+- Escoltas (P38): cambio de escoltas por la Dirección General de Seguridad el 3-7-1936 y confesión de un agente a un diputado. Fuentes: Causa General y memorias de Gil-Robles (El Debate, 11-7-2024). Se locuta expresamente «Son fuentes de un solo lado».
+- Investigación judicial (P67): el juez de guardia Ursicino Gómez Carbajo, apartado del caso; un juez especial ordena detenciones; el 25-7-1936 milicianos armados se llevan el sumario del Tribunal Supremo; el caso nunca llegó a juicio. Fuentes: Villa García (Aportes 121), El Debate 2024, Wikipedia EN (asesinato de Calvo Sotelo), concordantes.
+- Castillo (P64): «atribuido a pistoleros de extrema derecha» (autoría no establecida en juicio; consenso historiográfico mayoritario). El crimen de Calvo Sotelo: «cometido por un grupo que salió de un cuartel de la policía del Estado» (hecho documentado: Pontejos, camioneta 17).
+- «Millones de españoles»: retirado como cifra; queda como valoración sin número.
+- Actores nombrados con precisión: Gobierno de Casares Quiroga, Dirección General de Seguridad, diputados del Frente Popular, monárquicos y CEDA; se evitan colectivos genéricos.

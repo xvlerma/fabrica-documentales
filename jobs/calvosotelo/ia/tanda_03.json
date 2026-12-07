@@ -1,0 +1,30 @@
+{
+ "modelo": "GPT Image 2.6 (Weave, 1536x864, medium)",
+ "base": "Documentary still, Spain 1936, photorealistic period reconstruction, 35mm film look, natural muted colour, soft grain, 16:9. Strict period accuracy: clothing, vehicles, objects and architecture of Spain 1926-1936 only. No legible text, no signs with letters, no logos, no flags, no political symbols, no modern objects, no recognizable faces. Scene: ",
+ "nota": "EJ20-C. Base idéntica a tanda_02. El texto íntegro de la escena se envió en la llamada a Weave y no se conservó literal; aquí queda la descripción de la escena tal como se pidió.",
+ "escenas": [
+  [
+   "cs_juez_despacho",
+   "Scene: a Spanish duty judge of 1936 in dark suit at a wooden desk in a dim Madrid court office at night, case files and an inkwell, lamp light; face not recognizable."
+  ],
+  [
+   "cs_escoltas_portal",
+   "Scene: two plain-clothes police escorts of 1936 in hats and overcoats standing by the doorway of a Madrid apartment building at dusk, seen from behind or in profile, no recognizable faces."
+  ],
+  [
+   "cs_supremo_milicianos",
+   "Scene: July 1936, armed militiamen in overalls with rifles of the period inside the corridor of a Madrid courthouse carrying away bundles of case files; no flags, no symbols, no legible text."
+  ],
+  [
+   "cs_cortes_orador",
+   "Scene: a deputy speaking from the benches of the Spanish Congress chamber in 1936, period suits, warm lamp light, seen from behind the benches; no recognizable faces."
+  ]
+ ],
+ "auditoria": {
+  "cs_juez_despacho": 90,
+  "cs_escoltas_portal": 90,
+  "cs_supremo_milicianos": 88,
+  "cs_cortes_orador": 88
+ },
+ "creditos_weave": 8
+}

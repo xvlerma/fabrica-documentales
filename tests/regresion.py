@@ -282,6 +282,38 @@ def _():
     return r['planos'] == 54 and r['costes']['tokens_estimado'] and bien['tecnico'] == 'OK' and mal['tecnico'] == 'REVISAR', f'planos={r["planos"]}, audio correcto={bien["lufs"]} LUFS {bien["tecnico"]}, bajo={mal["lufs"]} LUFS {mal["tecnico"]}'
 
 
+@check('R24', 'BLOQUEANTE', 'EJ20-C: la ficha muestra nombre y cargo completos; la línea central del versus llega al borde inferior')
+def _():
+    import numpy as np, cards as C
+    fr = C.KIND['ficha']({'type': 'ficha', 'name': 'Ursicino Gómez Carbajo', 'role': 'Juez de guardia · apartado del caso por la Dirección General de Seguridad y el Gobierno'}, 3.0, 4.0)
+    a = np.asarray(fr.convert('RGB')).astype(int)
+    filas = np.where((np.abs(a - a[5, 5]).sum(axis=2) > 90).any(axis=1))[0]
+    nombre = ((filas > C.H / 2 - 110) & (filas < C.H / 2 + 20)).any(); cargo = ((filas > C.H / 2 + 80) & (filas < C.H - 40)).any()
+    dentro = filas.max() < C.H - 4
+    v = C.KIND['versus']({'type': 'versus', 'left': {'name': 'A', 'color': [176, 48, 48], 'lines': ['x']}, 'right': {'name': 'B', 'color': [48, 80, 176], 'lines': ['y']}}, 2.0, 4.0)
+    b = np.asarray(v.convert('RGB')).astype(int); x = C.W // 2
+    oro = lambda y: (abs(b[y, x - 1:x + 2] - np.array(C.GOLD[:3])).sum(axis=1) < 60).any()
+    llega = oro(C.H - 1) and oro(0); medio = oro(C.H // 2)
+    # dirección negativa: una línea recortada (como en EJ20-B) no pasa la misma comprobación
+    b2 = b.copy(); b2[C.H - 60:, x - 3:x + 4] = b2[C.H - 60:, x - 30:x - 23]
+    recortada = (abs(b2[C.H - 1, x - 1:x + 2] - np.array(C.GOLD[:3])).sum(axis=1) < 60).any()
+    ok = nombre and cargo and dentro and llega and medio and not recortada
+    return ok, f'ficha nombre={nombre} cargo={cargo} dentro={dentro}; versus línea arriba/medio/abajo={oro(0)}/{medio}/{oro(C.H - 1)}; recortada detectada={not recortada}'
+
+
+@check('R25', 'BLOQUEANTE', 'EJ20-C: control de lectura de citas (lecturas) bloquea una cita que se va antes de oírse y deja pasar la correcta')
+def _():
+    import revision as RV
+    q = {'type': 'card', 'card': {'type': 'quote', 'text': 'Condenamos todo atentado contra la vida de las personas.'}}
+    mal = [dict(t=0.0, d=1.0, spec=q, heard='el gobierno publica una nota', n=0, unit=1),
+           dict(t=1.0, d=4.0, spec={'type': 'archive'}, heard='condenamos todo atentado contra la vida de las personas', n=1, unit=1)]
+    bien = [dict(t=0.0, d=5.0, spec=q, heard='el gobierno publica una nota condenamos todo atentado contra la vida de las personas', n=0, unit=1),
+            dict(t=5.0, d=3.0, spec={'type': 'archive'}, heard='y sigue', n=1, unit=1)]
+    fm = RV.lecturas(mal)[1]; fb = RV.lecturas(bien)[1]
+    tm = RV.tarjetas(mal, 'guerra_moderna')[1]; tb = RV.tarjetas(bien, 'guerra_moderna')[1]
+    return bool(fm) and not fb and bool(tm) and not tb, f'defectuosa: lecturas {len(fm)} fallo(s), tarjetas {len(tm)}; correcta: lecturas {len(fb)}, tarjetas {len(tb)}'
+
+
 if __name__ == '__main__':
     inf = sys.argv[sys.argv.index('--informe') + 1] if '--informe' in sys.argv else None
     L = ['REGRESIÓN DE LA FÁBRICA · ' + time.strftime('%Y-%m-%d %H:%M'), '']

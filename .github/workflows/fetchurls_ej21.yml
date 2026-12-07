@@ -1,0 +1,27 @@
+name: fetchurls_ej21
+# Trae imágenes de Weave de EJ21 a la rama ej21 (ai_free + recursos.json). URLs por entrada, enmascaradas en el log, nunca en el repo. No lanza render.
+on:
+  workflow_dispatch:
+    inputs:
+      urls: {description: 'JSON {clave: url}', required: true}
+permissions: {contents: write}
+concurrency: {group: fetchurls-ej21, cancel-in-progress: false}
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: ej21}
+      - name: enmascarar
+        env: {URLS: '${{ inputs.urls }}'}
+        run: python3 -c "import json,os;[print('::add-mask::'+u) for u in json.loads(os.environ['URLS']).values()]"
+      - run: pip install -q pillow
+      - name: descargar
+        env: {URLS: '${{ inputs.urls }}'}
+        run: printf '%s' "$URLS" > jobs/ej21/weave_urls.json; python3 fabrica/fetchurls.py jobs/ej21; rm -f jobs/ej21/weave_urls.json
+      - name: guardar
+        run: |
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add jobs/ej21/ai_free jobs/ej21/recursos.json jobs/ej21/pendientes_ai.txt || true
+          git diff --cached --quiet || git commit -qm "fetchurls_ej21: imágenes Weave"
+          git pull -q --rebase origin ej21 && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:ej21

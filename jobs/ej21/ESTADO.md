@@ -54,3 +54,9 @@ Favorita provisional: **la Sanjurjada (10-ago-1932) como primer golpe contra la 
 - **En ejecución:** UN render (workflow fabrica, ref ej21).
 - **Pendiente:** revisión cruzada y hojas sincronia_NN; miniatura; subida privada y paso a público.
 - Reparto medido (perfil editorial, no bloqueante): tarjetas 33,4 %, archivo real 18,2 %, movimiento 45,2 %, metraje real 0 % (sin clips IA de pago por decisión de gasto 0 €).
+
+## Parte 7-12 15:50 · Publicado en YouTube
+- **Terminado:** UN render (9:31, HEVC, -16,1 LUFS, pico -1,8 dBFS; entrega válida sha256 fa644e6d…); 6 hojas sincronia + contadores/listas revisadas con ojos; revisión cruzada ronda 1 APROBADA (un único revisor hizo los tres roles; avisos blandos: 3 s de silencio en cola de música 9:13–9:16, e15 reutilizada no consecutiva en #6/#54; mezcla medida, NO escuchada por humano); subida privada única (ID zOY084nwlws, copiado del enlace de Studio); título, descripción con capítulos y créditos, etiquetas, IA=Sí, miniatura A, .srt, pantalla final, 3 listas; Studio: derechos y normas sin problemas; **Público a las 15:40 (Madrid)**; comentario fijado.
+- **No hecho / decisiones:** vidIQ NO consultado para el título (hipótesis propia, 75 car.); mid-rolls no activados (el canal no ofrece Monetización en el menú y la orden es no buscar monetización); la pantalla final usa plantilla 1 vídeo + suscribirse (los vídeos recientes no tienen pantalla final importable).
+- **Pendiente:** YouTube Podcast, 5 Shorts (shorts.py, 0 renders/voces), TikTok (etiqueta IA), iVoox (MP3 + portada 1400×1400), Spotify for Creators; mediciones a 48 h (9-12-2026 15:40), 7 d (14-12-2026) y 28 d (4-1-2027), manuales; archivar voces_ej21.yml/fetchurls_ej21.yml en main, reconciliar PRODUCCION.md y fusionar a main.
+- Reactivación: la espera anterior se debió a dar por bloqueado el acceso a GitHub sin comprobar la vía API de la sesión; aprendizaje: verificar accesos efectivos antes de declarar un bloqueo.

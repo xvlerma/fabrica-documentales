@@ -1,0 +1,19 @@
+name: ej21_archivo
+# Trae el archivo de Commons de jobs/ej21/archivo/lista.json. Se dispara al subir jobs/ej21/archivo/.traer a la rama ej21 (sin dispatch).
+on:
+  push:
+    branches: [ej21]
+    paths: ['jobs/ej21/archivo/.traer']
+permissions: {contents: write}
+concurrency: {group: ej21-archivo, cancel-in-progress: false}
+jobs:
+  traer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: python3 jobs/ej21/traer_archivo.py
+      - run: |
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add jobs/ej21/archivo; git commit -qm "EJ21: archivo de Commons con fichas" || true
+          git pull -q --rebase origin ej21 && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:ej21

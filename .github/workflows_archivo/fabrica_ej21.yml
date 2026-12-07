@@ -1,0 +1,126 @@
+name: fabrica_ej21
+# Copia de fabrica.yml para EJ21: se dispara solo al subir jobs/ej21/.lanzar a la rama ej21 (el Chrome externo no tiene permisos de dispatch).
+# Lanzamiento manual deliberado (nadie lo activa con un push cualquiera); las puertas siguen siendo las del motor (fabrica/puertas.py).
+on:
+  push:
+    branches: [ej21]
+    paths: ['jobs/ej21/.lanzar']
+permissions:
+  contents: write
+concurrency:
+  group: fabrica-ej21
+  cancel-in-progress: false
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    outputs:
+      id: ${{ steps.job.outputs.id }}
+      parts: ${{ steps.job.outputs.parts }}
+      list: ${{ steps.job.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: qué trabajo
+        id: job
+        run: |
+          J=ej21
+          if grep -q '"voz:' jobs/$J/job.json; then echo "::error::faltan voces: lanza el workflow voces (fabrica/voces.py)"; exit 1; fi
+          P=$(python3 -c "import json;j=json.load(open('jobs/$J/job.json'));print(j.get('parts',1) if j.get('stage')!='cast' else 1)")
+          L=$(python3 -c "print(list(range($P)))")
+          echo "id=$J" >> $GITHUB_OUTPUT; echo "parts=$P" >> $GITHUB_OUTPUT; echo "list=$L" >> $GITHUB_OUTPUT
+          echo "trabajo: $J · partes: $P"
+
+  render:
+    needs: setup
+    if: needs.setup.outputs.parts != '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.setup.outputs.list) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: caché de material
+        uses: actions/cache@v4
+        with:
+          path: |
+            /tmp/fabrica_cache
+            /tmp/fabrica_work/shots
+          key: fabrica-cache-${{ github.run_id }}-p${{ matrix.part }}
+          restore-keys: fabrica-cache-
+      - name: dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q librosa soundfile numpy pillow opencv-python-headless
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers faster-whisper
+      - name: fabricar parte
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+          EUROPEANA_API_KEY: ${{ secrets.EUROPEANA_API_KEY }}
+          SMITHSONIAN_API_KEY: ${{ secrets.SMITHSONIAN_API_KEY }}
+          FABRICA_THREADS: '2'
+          FABRICA_PART: ${{ matrix.part }}/${{ needs.setup.outputs.parts }}
+        run: python3 fabrica/engine.py jobs/${{ needs.setup.outputs.id }} 2>&1 | tee /tmp/run_p${{ matrix.part }}.log; exit ${PIPESTATUS[0]}
+      - name: subir planos
+        uses: actions/upload-artifact@v4
+        with:
+          name: shots-${{ matrix.part }}
+          path: |
+            /tmp/fabrica_work/shots/*.mp4
+            !/tmp/fabrica_work/shots/*.*.mp4
+          retention-days: 2
+          compression-level: 0
+
+  assemble:
+    needs: [setup, render]
+    if: ${{ !cancelled() && (needs.render.result == 'success' || needs.render.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: caché de material
+        uses: actions/cache@v4
+        with:
+          path: |
+            /tmp/fabrica_cache
+            /tmp/fabrica_work/shots
+          key: fabrica-cache-${{ github.run_id }}
+          restore-keys: fabrica-cache-
+      - name: planos de las partes
+        if: needs.setup.outputs.parts != '1'
+        uses: actions/download-artifact@v4
+        with:
+          pattern: shots-*
+          merge-multiple: true
+          path: /tmp/fabrica_work/shots
+      - name: dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q librosa soundfile numpy pillow opencv-python-headless
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers faster-whisper
+      - name: fabricar
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+          EUROPEANA_API_KEY: ${{ secrets.EUROPEANA_API_KEY }}
+          SMITHSONIAN_API_KEY: ${{ secrets.SMITHSONIAN_API_KEY }}
+          FABRICA_THREADS: '2'
+        run: ls /tmp/fabrica_work/shots 2>/dev/null | wc -l; python3 fabrica/engine.py jobs/${{ needs.setup.outputs.id }} 2>&1 | tee /tmp/run.log; exit ${PIPESTATUS[0]}
+      - name: entregar
+        if: always()
+        run: |
+          J=${{ needs.setup.outputs.id }}; O=jobs/$J/out; mkdir -p $O
+          git config --global user.name fabrica; git config --global user.email fabrica@users.noreply.github.com
+          mkdir /tmp/r && cd /tmp/r && git init -q && git checkout -q -b out-$J
+          cp /tmp/run.log /tmp/r/ 2>/dev/null || true
+          # Ejecución 10: comprobación del manifiesto de ESTA ejecución y del MP4 exacto (nombre, tamaño, SHA-256) ANTES de partirlo.
+          # Si falla: sin MP4 en la entrega, solo diagnóstico, y rama out-<id>-fallo (el último máster válido en out-<id> no se toca).
+          R=$(bash $GITHUB_WORKSPACE/fabrica/entregar.sh $J $GITHUB_WORKSPACE/$O /tmp/r "${{ github.run_id }}.${{ github.run_attempt }}")
+          git symbolic-ref HEAD refs/heads/$R
+          git add -A; git commit -qm "salida $J"
+          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} $R

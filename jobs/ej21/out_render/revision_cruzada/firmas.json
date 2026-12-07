@@ -1,0 +1,27 @@
+{
+ "ronda": 1,
+ "rol1": {
+  "estado": "APROBADO",
+  "cambios": []
+ },
+ "rol2": {
+  "estado": "APROBADO",
+  "cambios": []
+ },
+ "rol3": {
+  "estado": "APROBADO",
+  "cambios": []
+ },
+ "notas": {
+  "revisor": "una sola instancia de Claude hizo los tres roles (veracidad/editorial, imagen-voz, audio/ritmo); no hay segundo revisor independiente",
+  "blandos": [
+   "silencio de 3 s en la cola de música (9:13–9:16) antes del cierre",
+   "e15_mola_despacho reutilizada en #6 y #54 (no consecutiva, reuse max 1 permitido)",
+   "mezcla medida (-16,1 LUFS, pico -1,8 dBFS), no escuchada por humano"
+  ],
+  "hojas_revisadas": [
+   "sincronia_00..05",
+   "finales de contadores y listas"
+  ]
+ }
+}

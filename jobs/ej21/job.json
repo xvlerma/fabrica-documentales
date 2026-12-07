@@ -1,0 +1,1583 @@
+{
+ "id": "ej21",
+ "title": "La Sanjurjada: el golpe de 1932 que fracasó en un día",
+ "channel": "DocuVox",
+ "stage": "render",
+ "perfil": "editorial",
+ "align": true,
+ "align_model": "small",
+ "no_pad": true,
+ "reuse": {
+  "max": 1
+ },
+ "auto_sfx": {},
+ "sfx_max": 0,
+ "max_shot": 9.5,
+ "partir_largos": false,
+ "min_shot": 1.6,
+ "anchor_lead": 0.1,
+ "theme": {
+  "base": "guerra_moderna",
+  "grade": "neutro",
+  "dim": [
+   158,
+   158,
+   150
+  ]
+ },
+ "music": {
+  "tema": {
+   "url": "assets/musica/albeniz_leyenda_musopen.ogg",
+   "fuente": "wikimedia",
+   "title": "Asturias (Leyenda), Suite española op. 47 — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación de Musopen",
+   "license": "Dominio público",
+   "page": "https://commons.wikimedia.org/wiki/File:Isaac_Albeniz_-_suite_espanola_op._47_-_leyenda.ogg",
+   "revisado": true
+  },
+  "capitulo": {
+   "url": "assets/musica/granados_goyescas_intermezzo_usmb.ogg",
+   "fuente": "wikimedia",
+   "title": "Intermezzo de Goyescas — Enrique Granados",
+   "credit": "Enrique Granados (composición) · U.S. Marine Band",
+   "license": "Dominio público (obra del Gobierno de EE. UU.)",
+   "page": "https://commons.wikimedia.org/wiki/File:Intermezzo_from_Goyescas_-_U.S._Marine_Band.ogg",
+   "revisado": true
+  },
+  "tension": {
+   "url": "assets/musica/albeniz_rondena_iberia.ogg",
+   "fuente": "wikimedia",
+   "title": "Rondeña (Iberia) — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación CC0",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Albéniz_-_Rondeña_from_Iberia.ogg",
+   "revisado": true
+  },
+  "clima": {
+   "mixkit": "https://assets.mixkit.co/music/188/188.mp3",
+   "title": "Echoes",
+   "artist": "Andrew Ev",
+   "min_secs": 120
+  }
+ },
+ "audio": {
+  "voice_db": -20,
+  "bed_db": {},
+  "inter_db": -22,
+  "pause_stretch": 1.0,
+  "pause_cap": 1.0,
+  "gap_n": 1.1,
+  "gap_q": 1.0,
+  "duck": {
+   "up": -21,
+   "down": -29.5,
+   "attack": 0.3,
+   "release": 1.1,
+   "hold": 0.5,
+   "nivelar_k": 1.0,
+   "max_boost": 15,
+   "trim": {
+    "capitulo": 1.5,
+    "tension": 0.5
+   }
+  }
+ },
+ "tempo": 1.0,
+ "parts": 2,
+ "codec": "hevc",
+ "max_kbps": 750,
+ "audio_kbps": "112k",
+ "intro": [
+  "assets/intro/docuvox.mp4"
+ ],
+ "seed": 1932,
+ "seguro": true,
+ "chapters": [
+  {
+   "unit": 1,
+   "title": "Apertura"
+  },
+  {
+   "unit": 8,
+   "title": "Un general apartado"
+  },
+  {
+   "unit": 17,
+   "title": "La noche del diez de agosto"
+  },
+  {
+   "unit": 27,
+   "title": "Veinticuatro horas"
+  },
+  {
+   "unit": 36,
+   "title": "Lo que hizo la República"
+  },
+  {
+   "unit": 45,
+   "title": "Qué aprendió cada uno"
+  },
+  {
+   "unit": 53,
+   "title": "¿Ensayo o precedente?"
+  }
+ ],
+ "units": [
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Sevilla. Madrugada del diez de agosto de mil novecientos treinta y dos. Un coche entra en la ciudad con tres hombres dentro.",
+   "url": "jobs/ej21/voces/v00.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/e1_coche_sevilla.jpg",
+     "at": "Sevilla. Madrugada",
+     "kw": "SEVILLA · 10 DE AGOSTO DE 1932",
+     "kw_at": 0.4,
+     "kw_dur": 3.0
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    7.816
+   ]
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Uno es un general condecorado, el hombre que dirigió el desembarco de Alhucemas. Otro es su ayudante. El tercero es su hijo.",
+   "url": "jobs/ej21/voces/v00.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/jose_sanjurjo_sacanell.jpg",
+     "at": "Uno es un general condecorado"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    7.816,
+    8.754
+   ]
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] El general se llama José Sanjurjo. Hace un año y cuatro meses que España es una República. Y esta noche viene a derribar al Gobierno.",
+   "url": "jobs/ej21/voces/v00.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/general_sanjurjo.jpg",
+     "at": "El general se llama",
+     "lt": [
+      "José Sanjurjo",
+      "General · marqués del Rif"
+     ],
+     "lt_at": 0.6
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    16.57,
+    9.076
+   ]
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Un día después, ese mismo general huirá hacia Portugal, preguntando por la carretera a un policía.",
+   "url": "jobs/ej21/voces/v00.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "map",
+      "title": "Sevilla · Huelva · frontera de Portugal",
+      "bbox": [
+       -10.0,
+       35.6,
+       -3.0,
+       39.8
+      ],
+      "pulse": true,
+      "anim": "rapida",
+      "points": [
+       {
+        "name": "Sevilla",
+        "lon": -5.99,
+        "lat": 37.39
+       },
+       {
+        "name": "Huelva",
+        "lon": -6.95,
+        "lat": 37.26
+       },
+       {
+        "name": "Portugal",
+        "lon": -8.2,
+        "lat": 38.7
+       }
+      ],
+      "arrows": [],
+      "links": []
+     },
+     "at": "huirá hacia Portugal"
+    }
+   ],
+   "gap": 1.2,
+   "clip": [
+    25.646,
+    6.174
+   ]
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Lo que ocurrió entre una cosa y la otra tiene nombre: la Sanjurjada. Fue el primer golpe militar contra la Segunda República. Y fracasó en menos de un día.",
+   "url": "jobs/ej21/voces/v00.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/sanjurjada_10_de_agosto_de_1932.jpg",
+     "at": "tiene nombre"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "La Sanjurjada",
+      "role": "10 de agosto de 1932 · primer golpe militar contra la Segunda República"
+     },
+     "at": "Fue el primer golpe"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    31.82,
+    10.359
+   ]
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Pero la pregunta que importa no es por qué fracasó. Es qué aprendieron de aquel fracaso quienes, cuatro años después, volvieron a intentarlo. ¿Fue la Sanjurjada el ensayo del dieciocho de julio?",
+   "url": "jobs/ej21/voces/v00.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/e15_mola_despacho.jpg",
+     "at": "Es qué aprendieron"
+    },
+    {
+     "card": {
+      "type": "versus",
+      "title": "¿Un ensayo?",
+      "left": {
+       "name": "10 de agosto de 1932",
+       "lines": [
+        "La Sanjurjada"
+       ],
+       "color": [
+        214,
+        150,
+        60
+       ]
+      },
+      "right": {
+       "name": "18 de julio de 1936",
+       "lines": [
+        "El golpe de julio"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "¿Fue la Sanjurjada el ensayo"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    42.179,
+    12.461
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 30.0
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Para entender por qué Sanjurjo se sublevó, hay que mirar el Ejército que heredó la República.",
+   "url": "jobs/ej21/voces/v01.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/sanjurjo_neila_ciria.jpg",
+     "at": "hay que mirar el Ejército"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    5.445
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Era un Ejército con exceso de oficiales. Manuel Azaña, ministro de la Guerra, quiso reducirlo y ponerlo bajo el mando civil. Para muchos militares, aquello fue una humillación.",
+   "url": "jobs/ej21/voces/v01.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "El Ejército de 1931",
+      "items": [
+       [
+        "Exceso de oficiales",
+        "la reforma de Azaña quería reducirlos"
+       ],
+       [
+        "Mando civil",
+        "el ministro de la Guerra era un civil"
+       ]
+      ]
+     },
+     "at": "Era un Ejército con exceso"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    5.445,
+    11.424
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Sanjurjo mandaba la Guardia Civil. Chocó con el Gobierno. A comienzos de mil novecientos treinta y dos, Azaña lo apartó y lo destinó a Carabineros.",
+   "url": "jobs/ej21/voces/v01.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/general_sanjurjo_ortiz_btv1b53101248t.jpg",
+     "at": "Sanjurjo mandaba la Guardia Civil"
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Sanjurjo, 1932",
+      "events": [
+       [
+        "3 feb 1932",
+        "Azaña lo aparta de la Guardia Civil"
+       ],
+       [
+        "1932",
+        "Destino: Carabineros"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "Azaña lo apartó"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    16.869,
+    9.665
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] El Estatuto de Cataluña, la reforma agraria y la reforma militar acumulaban rechazo entre sectores conservadores, en el Ejército y en la Iglesia.",
+   "url": "jobs/ej21/voces/v01.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Rechazo entre conservadores, Ejército e Iglesia",
+      "items": [
+       [
+        "Estatuto de Cataluña",
+        "autonomía regional"
+       ],
+       [
+        "Reforma agraria",
+        "tierras y propietarios"
+       ],
+       [
+        "Reforma militar",
+        "oficiales y mandos"
+       ]
+      ]
+     },
+     "at": "El Estatuto de Cataluña"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    26.535,
+    9.355
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] En abril de mil novecientos treinta y dos, Sanjurjo dijo a un periódico francés que el Ejército debía intervenir para evitar que España se deslizara hacia la anarquía.",
+   "url": "jobs/ej21/voces/v01.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Entrevista · abril de 1932",
+      "role": "Sanjurjo, a un periódico francés: el Ejército debía intervenir contra la anarquía"
+     },
+     "at": "Sanjurjo dijo a un periódico"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    35.889,
+    10.054
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Alrededor de él se movían otros nombres: Barrera, Cavalcanti, Goded, Fernández Pérez. Algunos eran monárquicos. Otros no lo eran.",
+   "url": "jobs/ej21/voces/v01.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Alrededor de Sanjurjo",
+      "items": [
+       [
+        "Barrera",
+        "militar"
+       ],
+       [
+        "Cavalcanti",
+        "militar"
+       ],
+       [
+        "Goded",
+        "militar"
+       ],
+       [
+        "Fernández Pérez",
+        "militar"
+       ]
+      ]
+     },
+     "at": "Alrededor de él"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    45.944,
+    10.141
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Y aquí hay una discusión que los historiadores no han cerrado. ¿Buscaban devolver la monarquía? ¿O solo cambiar el Gobierno y corregir el rumbo de la República?",
+   "url": "jobs/ej21/voces/v01.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "¿Qué buscaban?",
+      "left": {
+       "name": "Devolver la monarquía",
+       "lines": [
+        "Una lectura"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Cambiar el Gobierno",
+       "lines": [
+        "Otra lectura"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "¿Buscaban devolver"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    56.085,
+    9.755
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Sanjurjo afirmó que su rebelión era contra el Gobierno, no contra el régimen. Otros ven en ella un intento de acabar con la República. Las dos lecturas existen, y conviene tenerlas presentes.",
+   "url": "jobs/ej21/voces/v01.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Sanjurjo, 1932",
+      "role": "Su rebelión era contra el Gobierno, no contra el régimen"
+     },
+     "at": "Sanjurjo afirmó"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    65.84,
+    12.8
+   ]
+  },
+  {
+   "k": "B",
+   "track": "clima"
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] El plan tenía dos mitades. Sevilla, con Sanjurjo. Y Madrid, para tomar los centros del poder.",
+   "url": "jobs/ej21/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "map",
+      "title": "El plan: dos mitades",
+      "bbox": [
+       -10.5,
+       34.6,
+       4.5,
+       44.2
+      ],
+      "pulse": true,
+      "anim": "rapida",
+      "points": [
+       {
+        "name": "Sevilla",
+        "lon": -5.99,
+        "lat": 37.39
+       },
+       {
+        "name": "Madrid",
+        "lon": -3.7,
+        "lat": 40.42
+       }
+      ],
+      "arrows": [],
+      "links": []
+     },
+     "at": "El plan tenía dos mitades"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    7.262
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Los conspiradores sabían que el plan era frágil. Temían que esperar significara ser detenidos. Así que fijaron la hora: las cuatro de la madrugada del diez de agosto.",
+   "url": "jobs/ej21/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "10 de agosto de 1932",
+      "events": [
+       [
+        "≈3:00",
+        "Sanjurjo llega a Sevilla"
+       ],
+       [
+        "3:30",
+        "Se alza la Remonta, en Madrid"
+       ],
+       [
+        "4:00",
+        "Hora fijada del golpe"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "fijaron la hora"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    7.262,
+    11.146
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Pero en Madrid el Gobierno ya sabía algo.",
+   "url": "jobs/ej21/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/e6_gobierno_sabe.jpg",
+     "at": "Pero en Madrid"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    18.408,
+    3.045
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] A las tres y media, un escuadrón de la Remonta de Caballería, en el barrio de Tetuán, se levantó contra el Gobierno. Setenta y dos hombres: sesenta y nueve soldados y tres oficiales, al mando del capitán Fernández Silvestre.",
+   "url": "jobs/ej21/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/e2_cuartel_tetuan.jpg",
+     "at": "A las tres y media"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 72,
+      "label": "hombres: 69 soldados y 3 oficiales · Remonta de Caballería, Tetuán"
+     },
+     "at": "Setenta y dos hombres"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    21.452,
+    14.257
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Iban a tomar el Ministerio de la Guerra y el Palacio de Comunicaciones. No lo consiguieron. En Madrid, el golpe fracasó casi desde el principio.",
+   "url": "jobs/ej21/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Objetivos en Madrid",
+      "role": "Ministerio de la Guerra y Palacio de Comunicaciones · no los consiguieron"
+     },
+     "at": "Iban a tomar"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    35.709,
+    9.317
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] El corresponsal de The Times contó diez muertos en la capital. Fueron detenidos varios generales, entre ellos Goded y Cavalcanti.",
+   "url": "jobs/ej21/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 10,
+      "label": "muertos en Madrid · según el corresponsal de The Times"
+     },
+     "at": "El corresponsal de The Times"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    45.026,
+    8.359
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Mientras tanto, en Sevilla, Sanjurjo declaraba el estado de guerra en toda Andalucía.",
+   "url": "jobs/ej21/voces/v02.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/sanjurjada_10_de_agosto_de_1932.jpg",
+     "at": "Mientras tanto"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    53.386,
+    5.492
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Durante unas horas, pareció que Sevilla caía de su lado. La guarnición se fue sumando. Solo el aeródromo de Tablada permaneció fiel al Gobierno.",
+   "url": "jobs/ej21/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/e9_guarnicion_sevilla.jpg",
+     "at": "Durante unas horas"
+    },
+    {
+     "ai": "jobs/ej21/ai_free/e8_tablada.jpg",
+     "at": "Solo el aeródromo"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    58.877,
+    9.433
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Pero los sindicatos de izquierda decretaron la huelga general. Y desde Madrid avanzaban fuerzas leales al Gobierno.",
+   "url": "jobs/ej21/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/e7_huelga_sevilla.jpg",
+     "at": "Pero los sindicatos"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    68.31,
+    7.29
+   ]
+  },
+  {
+   "k": "B"
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] La una de la madrugada del once de agosto. Una comisión de oficiales de la guarnición sevillana entra a ver a Sanjurjo.\n\nLe dicen que no se enfrentarán a las tropas que vienen de Madrid.",
+   "url": "jobs/ej21/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/e3_comision_oficiales.jpg",
+     "at": "La una de la madrugada"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    12.048
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Se acabó. Sin Madrid, Sevilla no se sostiene.",
+   "url": "jobs/ej21/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/g1_oficiales_sevilla.jpg",
+     "at": "Se acabó"
+    }
+   ],
+   "gap": 1.6,
+   "clip": [
+    12.048,
+    3.013
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Sanjurjo sale de Sevilla camino de Portugal. Sus propios seguidores lo acusaron de abandonarlos.",
+   "url": "jobs/ej21/voces/v03.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "map",
+      "title": "La huida",
+      "bbox": [
+       -10.0,
+       35.6,
+       -3.0,
+       39.8
+      ],
+      "pulse": true,
+      "anim": "rapida",
+      "points": [
+       {
+        "name": "Sevilla",
+        "lon": -5.99,
+        "lat": 37.39
+       },
+       {
+        "name": "Huelva",
+        "lon": -6.95,
+        "lat": 37.26
+       },
+       {
+        "name": "Portugal",
+        "lon": -8.2,
+        "lat": 38.7
+       }
+      ],
+      "arrows": [],
+      "links": []
+     },
+     "at": "Sanjurjo sale de Sevilla"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    15.061,
+    6.481
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] A primera hora del día siguiente, en Huelva, un coche se detiene para preguntar por el camino hacia la frontera. Dentro, el general. Delante, un policía llamado Joaquín Segovia.",
+   "url": "jobs/ej21/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/e4_policia_huelva.jpg",
+     "at": "A primera hora"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    21.542,
+    12.048
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] El policía levantó el fusil. Y Sanjurjo bajó del coche y le estrechó la mano.",
+   "url": "jobs/ej21/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/g2_camino_huelva.jpg",
+     "at": "El policía levantó el fusil"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    33.591,
+    5.619
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Fue detenido junto a su hijo y otro general. La fuga había durado menos de un día.",
+   "url": "jobs/ej21/voces/v03.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/arrestation_du_general_sanjuijo_btv1b9035454m.jpg",
+     "at": "Fue detenido junto"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    39.21,
+    5.66
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] La Sanjurjada había terminado. Pero lo que haría la República con ella, apenas empezaba.",
+   "url": "jobs/ej21/voces/v03.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "La Sanjurjada",
+      "events": [
+       [
+        "10 ago 1932",
+        "Golpe en Sevilla y Madrid"
+       ],
+       [
+        "11 ago 1932",
+        "Sanjurjo, detenido en Huelva"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "La Sanjurjada había terminado"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    44.87,
+    6.65
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Un día después del golpe, Azaña llevó a las Cortes un proyecto para apartar de sus puestos a los funcionarios implicados.",
+   "url": "jobs/ej21/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Cortes · 11 de agosto de 1932",
+      "role": "Azaña presenta un proyecto para apartar de sus puestos a los funcionarios implicados"
+     },
+     "at": "Un día después del golpe"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    7.213
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Fueron cerrados ciento nueve periódicos. Más de cinco mil personas fueron detenidas en toda España.",
+   "url": "jobs/ej21/voces/v04.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/e10_prensa_cerrada.jpg",
+     "at": "Fueron cerrados"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 5000,
+      "label": "detenidos en toda España (más de)"
+     },
+     "at": "Más de cinco mil"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    7.213,
+    7.073
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Sanjurjo fue juzgado en Madrid. El Tribunal lo condenó a muerte. García de la Herrán, a cadena perpetua. Esteban-Infantes, a doce años y un día.",
+   "url": "jobs/ej21/voces/v04.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/juicio_de_la_sanjurjada.jpg",
+     "at": "Sanjurjo fue juzgado"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/ej21/archivo/img/luz_diario_de_la_republica_25_de_agosto_de_1932_juicio_de_la.jpg",
+      "title": "Luz · 25 de agosto de 1932",
+      "lines": [],
+      "source": "Luz, diario de la República, 25-8-1932 · Hemeroteca Digital (BNE) · dominio público",
+      "focus": [
+       0.0,
+       0.05,
+       1.0,
+       0.3
+      ]
+     },
+     "at": "El Tribunal lo condenó"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    14.286,
+    10.469
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] El presidente de la República conmutó la pena de Sanjurjo por cadena perpetua. Fue trasladado en secreto al penal del Dueso, en Santoña. Allí fue el preso número cincuenta y dos.",
+   "url": "jobs/ej21/voces/v04.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/adueso_espagne_vue_exterieure_de_la_prison_ou_sanjuyo_purger.jpg",
+     "at": "Fue trasladado en secreto",
+     "lt": [
+      "Penal del Dueso, Santoña",
+      "Agencia Mondial · 1932"
+     ],
+     "lt_at": 0.6
+    },
+    {
+     "image": "jobs/ej21/archivo/img/a_dueso_espagne_la_cellule_52_ou_sera_sanjuyo_btv1b9035653w.jpg",
+     "at": "el preso número"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    24.755,
+    11.668
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Y hubo una segunda respuesta, mucho más discutida. El once de septiembre, ciento cuarenta y cinco jefes, oficiales y civiles implicados fueron deportados a Villa Cisneros, en el Sáhara. Sin juicio.",
+   "url": "jobs/ej21/voces/v04.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/e11_vapor_deportados.jpg",
+     "at": "segunda respuesta"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 145,
+      "label": "jefes, oficiales y civiles deportados · 11 de septiembre de 1932"
+     },
+     "at": "ciento cuarenta y cinco"
+    },
+    {
+     "image": "jobs/ej21/archivo/img/la_deportation_des_conspirateurs_espagnols_le_fort_et_l_aero.jpg",
+     "at": "Villa Cisneros",
+     "lt": [
+      "Villa Cisneros (Sáhara)",
+      "Agencia Mondial · septiembre de 1932"
+     ],
+     "lt_at": 0.6
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    36.423,
+    13.653
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] La República se defendía. Pero lo hacía con un instrumento que sus propios críticos, y no solo la derecha, consideraron excepcional.",
+   "url": "jobs/ej21/voces/v04.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/a_dueso_espagne_les_deportes_dans_la_cour_de_la_prison_btv1b.jpg",
+     "at": "La República se defendía"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    50.077,
+    8.33
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Aquel invierno, veintinueve deportados escaparon en un barco de pesca hasta Portugal.",
+   "url": "jobs/ej21/voces/v04.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/e12_barco_pesca.jpg",
+     "at": "Aquel invierno"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 29,
+      "label": "deportados escaparon a Portugal en un barco de pesca"
+     },
+     "at": "veintinueve"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    58.407,
+    5.335
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] En marzo de mil novecientos treinta y cuatro, el Gobierno de Lerroux amnistió a Sanjurjo. Se instaló en Estoril.",
+   "url": "jobs/ej21/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Marzo de 1934",
+      "role": "El Gobierno de Lerroux amnistía a Sanjurjo"
+     },
+     "at": "En marzo de"
+    },
+    {
+     "ai": "jobs/ej21/ai_free/e13_estoril.jpg",
+     "at": "Se instaló"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    63.742,
+    7.058
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 200.0
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Aquí empieza la parte que más importa.\n\nPara algunos historiadores, la Sanjurjada radicalizó a los partidos de izquierda. Pocas semanas después, las Cortes aprobaron el Estatuto de Cataluña y la ley de reforma agraria. Otros recuerdan que esos proyectos ya se tramitaban desde mil novecientos treinta y uno.",
+   "url": "jobs/ej21/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "¿Radicalizó a la izquierda?",
+      "left": {
+       "name": "Para algunos historiadores",
+       "lines": [
+        "Estatuto de Cataluña y reforma agraria, semanas después"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Para otros",
+       "lines": [
+        "Esos proyectos ya se tramitaban desde 1931"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Para algunos historiadores"
+    },
+    {
+     "ai": "jobs/ej21/ai_free/g3_cortes.jpg",
+     "at": "Pocas semanas después"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    19.983
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Para los conspiradores, la lección fue otra. Un golpe improvisado, con un general famoso a la cabeza y sin coordinación entre las guarniciones, no bastaba.",
+   "url": "jobs/ej21/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Por qué no bastó",
+      "items": [
+       [
+        "Improvisación",
+        "sin una preparación sólida"
+       ],
+       [
+        "Un general famoso",
+        "a la cabeza"
+       ],
+       [
+        "Sin coordinación",
+        "entre las guarniciones"
+       ]
+      ]
+     },
+     "at": "Para los conspiradores"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    19.984,
+    10.426
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] El historiador Stanley Payne calcula que solo un cinco por ciento de los oficiales apoyó la Sanjurjada.",
+   "url": "jobs/ej21/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 5,
+      "label": "% de los oficiales apoyó la Sanjurjada · estimación de Stanley Payne"
+     },
+     "at": "El historiador Stanley Payne"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    30.409,
+    6.586
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] En mil novecientos treinta y seis, Emilio Mola preparó otro golpe con mucho más cuidado. Paul Preston lo describe como una conspiración con preparativos más cuidadosos que ningún golpe anterior.",
+   "url": "jobs/ej21/voces/v05.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/e15_mola_despacho.jpg",
+     "at": "En mil novecientos treinta y seis"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    36.995,
+    12.884
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Una de las condiciones del plan de Mola era asaltar a la vez el mando de las guarniciones de las ciudades principales. Algo que en mil novecientos treinta y dos había fallado en Madrid.",
+   "url": "jobs/ej21/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "map",
+      "title": "Principales ciudades de España",
+      "bbox": [
+       -10.5,
+       34.6,
+       4.5,
+       44.2
+      ],
+      "pulse": true,
+      "anim": "rapida",
+      "points": [
+       {
+        "name": "Madrid",
+        "lon": -3.7,
+        "lat": 40.42
+       },
+       {
+        "name": "Sevilla",
+        "lon": -5.99,
+        "lat": 37.39
+       },
+       {
+        "name": "Barcelona",
+        "lon": 2.17,
+        "lat": 41.39
+       },
+       {
+        "name": "Valencia",
+        "lon": -0.38,
+        "lat": 39.47
+       },
+       {
+        "name": "Pamplona",
+        "lon": -1.64,
+        "lat": 42.82
+       }
+      ],
+      "arrows": [],
+      "links": []
+     },
+     "at": "Una de las condiciones"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    49.879,
+    10.681
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Y un nombre volvió a aparecer: Sanjurjo. Desde Portugal, fue durante años el jefe natural de la conspiración.",
+   "url": "jobs/ej21/voces/v05.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/general_sanjurjo.jpg",
+     "at": "Y un nombre volvió"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    60.561,
+    8.374
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Murió el veinte de julio de mil novecientos treinta y seis, en un accidente de avioneta en Cascais, cuando iba a ponerse al frente.",
+   "url": "jobs/ej21/voces/v05.mp3",
+   "shots": [
+    {
+     "ai": "jobs/ej21/ai_free/e14b_avioneta.jpg",
+     "at": "Murió el veinte"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    68.934,
+    7.786
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 114.0
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Entonces, ¿fue la Sanjurjada el ensayo del dieciocho de julio?",
+   "url": "jobs/ej21/voces/v06.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/josesanjurjo.jpg",
+     "at": "Entonces"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    4.412
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] En lo que enseñó, sí. Los conspiradores aprendieron de su fracaso. El mando de Mola tuvo muy presente esa lección.",
+   "url": "jobs/ej21/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Lo que enseñó",
+      "items": [
+       [
+        "Planificación",
+        "más cuidada"
+       ],
+       [
+        "Coordinación",
+        "entre guarniciones"
+       ],
+       [
+        "Mando",
+        "el de Mola"
+       ]
+      ]
+     },
+     "at": "En lo que enseñó"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    4.412,
+    8.702
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] En lo que era, no del todo. En mil novecientos treinta y dos, el objetivo declarado era derribar a un Gobierno. En mil novecientos treinta y seis, fue destruir un régimen. Y la Sanjurjada fue un pronunciamiento de viejo estilo; el golpe de julio fue una conspiración que acabó en una guerra.",
+   "url": "jobs/ej21/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Dos golpes",
+      "left": {
+       "name": "1932 · Sanjurjada",
+       "lines": [
+        "Derribar a un Gobierno",
+        "Pronunciamiento de viejo estilo"
+       ],
+       "color": [
+        214,
+        150,
+        60
+       ]
+      },
+      "right": {
+       "name": "1936 · 18 de julio",
+       "lines": [
+        "Destruir un régimen",
+        "Conspiración que acabó en guerra"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "En lo que era"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Dos formas de golpe",
+      "items": [
+       [
+        "1932",
+        "pronunciamiento de viejo estilo"
+       ],
+       [
+        "1936",
+        "conspiración que acabó en una guerra"
+       ]
+      ]
+     },
+     "at": "Y la Sanjurjada fue"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    13.113,
+    19.815
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Dos cosas son hechos. El Ejército se había levantado ya una vez contra un Gobierno legítimo. Y el jefe de aquel golpe salió de la cárcel diecinueve meses después, amnistiado.",
+   "url": "jobs/ej21/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Dos hechos",
+      "items": [
+       [
+        "1932",
+        "el Ejército ya se había levantado contra un Gobierno legítimo"
+       ],
+       [
+        "1934",
+        "su jefe sale de la cárcel, amnistiado, 19 meses después"
+       ]
+      ]
+     },
+     "at": "Dos cosas son hechos"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    32.929,
+    11.77
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Y hay un argumento contrario que merece oírse. Algunos historiadores sostienen que la conspiración de mil novecientos treinta y seis empezó a fraguarse tras las elecciones de febrero de aquel año. Ver en la Sanjurjada un ensayo es, para ellos, proyectar el final hacia atrás.",
+   "url": "jobs/ej21/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Argumento contrario",
+      "role": "Para algunos historiadores, la conspiración de 1936 empezó tras las elecciones de febrero"
+     },
+     "at": "Y hay un argumento contrario"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Su razonamiento",
+      "role": "Ver en la Sanjurjada un ensayo sería proyectar el final hacia atrás"
+     },
+     "at": "Ver en la Sanjurjada un ensayo"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    44.698,
+    17.389
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Cuatro años después, otra madrugada, hubo otro crimen. Se llamó Calvo Sotelo. Pero esa es otra historia.",
+   "url": "jobs/ej21/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Calvo Sotelo",
+      "role": "13 de julio de 1936 · documental ya publicado en DocuVox"
+     },
+     "at": "Se llamó Calvo Sotelo"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    62.087,
+    8.896
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Y tú, ¿qué piensas? ¿Fue la Sanjurjada el ensayo, o fue otro golpe más de los de siempre?",
+   "url": "jobs/ej21/voces/v06.mp3",
+   "shots": [
+    {
+     "image": "jobs/ej21/archivo/img/sanjurjotribunal.jpg",
+     "at": "Y tú"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    70.983,
+    6.537
+   ]
+  }
+ ]
+}

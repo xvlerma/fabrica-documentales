@@ -43,3 +43,8 @@ Favorita provisional: **la Sanjurjada (10-ago-1932) como primer golpe contra la 
 - **7 de 7 MP3 verificados** en `jobs/ej21/voces/v00–v06.mp3` (rama ej21): 8,1 min en total (14,5–15,6 car/s coherente con el texto de cada sección; decodifican con ffmpeg). Vía: `gh api` como xvlerma → `voces_ej21.yml` (runs 47824809095 y 47825144198). 0 regeneraciones. Corresponde a sección por construcción (generation_id ↔ prompt devuelto por ElevenLabs); la alineación palabra a palabra se comprobará en el ensayo/casting (whisper).
 - Duración 8,1 min < objetivo 9–11 (el rigor no aconsejó alargar sin fuente); ≥ 8 min → mid-rolls aplican.
 - Siguiente: cortes por párrafo, build.py/job.json, imágenes (Weave: ZIP aún requiere Descargas o tanda por API), música, ensayo, casting.
+
+## Parte 14:40 (7-12-2026)
+- **Terminado:** 7 voces verificadas; 16 imágenes IA generadas (32/150 créditos; e14 rechazada por mujer en escena y sustituida por e14b), 15 aprobadas ≥90; build.py/job.json (52 unidades de voz, 67 planos); ensayo local sin bloqueos.
+- **En ejecución:** casting en Actions (fabrica_ej21, run 47831344887, stage `cast`, 0 renders).
+- **Pendiente:** abrir TODAS las hojas cast_NN.jpg; revision/coherencia/identidad/licencias; prevuelo y regresión; UN render; revisión cruzada; miniatura; subida privada y paso a público.

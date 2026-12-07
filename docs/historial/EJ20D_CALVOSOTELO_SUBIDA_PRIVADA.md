@@ -24,3 +24,9 @@ Registro técnico de la entrega. El ID del vídeo está en `jobs/calvosotelo/pub
 
 ## Estado
 Máster EJ20-C aprobado por Joaquín. Paquete editorial aplicado y comprobado en YouTube. Vídeo privado, sin programar. Pendiente de aprobación de Joaquín del paquete tal como se ve en Studio.
+
+## Publicación (orden de Joaquín, 7-12-2026 11:55)
+- Joaquín aprobó título, miniatura, descripción, capítulos y subtítulos tal como estaban en Studio y ordenó publicar. Se localizó el único vídeo de Calvo Sotelo en Studio (ID del registro, privado) y se cambió **ese mismo vídeo** a Público, sin nueva subida ni cambios en el paquete.
+- Publicado: **7-12-2026, 10:56 UTC (11:56 Madrid)**. Verificación sin sesión: oEmbed anónimo devuelve título y canal (no responde con vídeos privados).
+- Mediciones Fase 1 (1.8): 48 h → 9-12-2026 11:56 · 7 días → 14-12-2026 11:56 · 28 días → 4-1-2027 11:56 (hora de Madrid).
+- No incluido en esta orden: pantalla final, listas, comentario fijado, Shorts, pódcast y otras plataformas.

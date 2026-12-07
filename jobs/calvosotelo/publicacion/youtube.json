@@ -7,8 +7,8 @@
  "canal": "UCKTktSCfWs-X8rpq-tjFV6A",
  "video_id": "EyPx38vy68o",
  "subida": "2026-12-07, Studio en Chrome externo, una sola transferencia (fetch por rangos de raw GitHub + DataTransfer); sha256 comprobado en el navegador antes de entregar al input",
- "visibilidad": "PRIVADO",
- "estado": "Máster EJ20-C aprobado por Joaquín. Paquete editorial aplicado y comprobado en YouTube. Vídeo privado, sin programar. Pendiente de aprobación de Joaquín del paquete tal como se ve en Studio.",
+ "visibilidad": "PÚBLICO",
+ "estado": "Publicado en YouTube (público) por orden de Joaquín, mismo vídeo de la subida privada. Pendiente: mediciones de Fase 1.",
  "titulo": "4 días antes de la Guerra Civil: el asesinato de Calvo Sotelo | Documental completo",
  "miniatura": "jobs/calvosotelo/miniaturas/D.jpg (aplicada; copia en publicacion/miniatura_final_D.jpg)",
  "descripcion": "jobs/calvosotelo/publicacion/descripcion_youtube.txt",
@@ -17,5 +17,14 @@
  "idioma": "es-ES",
  "contenido_alterado": "Sí",
  "para_ninos": "No",
- "programado": null
+ "programado": null,
+ "publicado": "2026-12-07T10:56Z (11:56 hora de Madrid)",
+ "orden": "Joaquín, 7-12-2026 11:55: publicar el mismo vídeo privado de EJ20-D",
+ "url_publica": "https://youtu.be/EyPx38vy68o",
+ "verificacion_anonima": "oEmbed sin sesión devuelve título y canal (solo responde con vídeos públicos)",
+ "mediciones": {
+  "48h": "2026-12-09 11:56",
+  "7d": "2026-12-14 11:56",
+  "28d": "2027-01-04 11:56"
+ }
 }

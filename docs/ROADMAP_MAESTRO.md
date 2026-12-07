@@ -241,7 +241,7 @@ Joaquín aprueba *Calvo Sotelo* EJ20-C como referencia editorial. El rótulo fue
 - **Producción nueva:** tema, investigación, guion, recursos, voces, montaje, revisión, entrega y medición. Permite evaluar autonomía de principio a fin.
 - **Reedición:** proteger el original, inventariar material recuperable, fijar qué se conserva y comparar el resultado. EJ19 siguió esta vía. La propuesta de Cortés permanece pendiente hasta que se ejecute.
 
-**Estado:** **aceptado por Joaquín** (7-12-2026): EJ20-C es el documental modelo (máster run 47728864065, sha256 `7b242abe…`, rama protegida `out-calvosotelo-ej20c-aprobado`). Paquete de YouTube de EJ20-C (EJ20-D, 7-12-2026): **aplicado y comprobado en Studio**, vídeo **privado** sin programar; **pendiente de aprobación de Joaquín** (antes solo existían piezas sueltas de EJ20-B: título de trabajo y miniaturas; no estaba preparado). Subida privada: **probada en producción por Studio** (una transferencia, huella verificada); recuperación por registro demostrada como localización manual; recuperación automática y reanudación de transferencia: **pendientes**. **Dónde:** `docs/historial/EJ20D_CALVOSOTELO_SUBIDA_PRIVADA.md`, `docs/historial/EJ20C_CALVOSOTELO_RENDER.md`, `docs/LECCIONES_PUBLICACION.md`, `fabrica/publish.py`.
+**Estado:** **aceptado por Joaquín** (7-12-2026): EJ20-C es el documental modelo (máster run 47728864065, sha256 `7b242abe…`, rama protegida `out-calvosotelo-ej20c-aprobado`). Paquete de YouTube de EJ20-C (EJ20-D, 7-12-2026): **aplicado y comprobado en Studio**, aprobado por Joaquín y **publicado** el 7-12-2026 11:56 (mismo vídeo de la subida privada) (antes solo existían piezas sueltas de EJ20-B: título de trabajo y miniaturas; no estaba preparado). Subida privada: **probada en producción por Studio** (una transferencia, huella verificada); recuperación por registro demostrada como localización manual; recuperación automática y reanudación de transferencia: **pendientes**. **Dónde:** `docs/historial/EJ20D_CALVOSOTELO_SUBIDA_PRIVADA.md`, `docs/historial/EJ20C_CALVOSOTELO_RENDER.md`, `docs/LECCIONES_PUBLICACION.md`, `fabrica/publish.py`.
 
 ---
 
@@ -393,8 +393,7 @@ Decidir qué líneas sostener, ampliar o cerrar según margen, repetibilidad y t
 
 ## 6. Siguiente paso y reglas para no repetir trabajo
 
-- **Siguiente paso:** aprobación de Joaquín del paquete de *Calvo Sotelo* tal como se ve en Studio (vídeo privado, EJ20-D); después,
-  su orden de estreno (Fase 1.3).
+- **Siguiente paso:** medición a 48 h de *Calvo Sotelo* (publicado el 7-12-2026 a las 11:56, https://youtu.be/EyPx38vy68o), Fase 1.8.
 - **No repetir:** el máster EJ20-C no se vuelve a renderizar; las pruebas ya acreditadas (regresión R01–R25, pilotos de 0.3) se
   reutilizan mientras sigan vigentes; no se generan voces ni imágenes para cerrar documentación.
 - **Discrepancias registradas al integrar este roadmap (7-12-2026):**

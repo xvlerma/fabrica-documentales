@@ -67,6 +67,10 @@ Son diez direcciones con responsabilidades concretas. Pueden compartir una ejecu
 | **9. Dirección de ingeniería, rendimiento y optimización** | Fiabilidad, tiempos, tokens, costes, cachés, reutilización, automatización, recuperación y prevención de errores. | El proceso más sencillo que consiga el resultado requerido. Identifica dónde se repiten tareas y qué errores podrían detectarse antes. |
 | **10. Dirección de calidad, analítica y aprendizaje** | Revisión previa, regresiones, comprobación del máster, verificación en destino, análisis de incidencias y lectura de resultados junto a Estrategia. | Evidencia verificable, alcance de cada prueba, incidencias pendientes y aprendizajes aplicables al siguiente documental. |
 
+### Procedimiento estándar al aceptar un máster
+
+Al aceptar el máster de un documental nuevo, Estrategia cierra el título, la miniatura, la descripción y el recorrido al siguiente vídeo. El equipo valida capítulos y subtítulos contra el archivo definitivo y realiza la entrega privada dentro del mismo encargo cuando esté autorizada. En una reedición se identifica el nuevo máster, se preserva el original y se planifica la transición de URLs y visibilidad. Una optimización de título o portada sobre el mismo montaje puede realizarse en la publicación existente. El estreno y los cambios de visibilidad pública corresponden a Joaquín.
+
 ### Decisiones que conserva Joaquín
 
 - Encargar un tema porque quiere hacerlo, aunque los datos favorezcan otra propuesta.

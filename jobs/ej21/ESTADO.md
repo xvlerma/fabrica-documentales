@@ -26,3 +26,7 @@
 
 ## Estado de la elección
 Favorita provisional: **la Sanjurjada (10-ago-1932) como primer golpe contra la República, capítulo previo de «El camino a 1936»**; alternativa: ampliar archivo de Casas Viejas/1932-33 con Gallica. **No bloqueada**: faltan 2-3 escenas imprescindibles comprobadas una a una (salida de Sanjurjo de Madrid/Sevilla, detención, traslado a Dueso) y el saldo de Weave.
+
+## Recursos · archivo (7-12 · tarde)
+- 23 imágenes de Commons/Gallica descargadas al repo con ficha (workflow `ej21_archivo`, push a rama ej21; 0 €, 0 créditos). Revisión de contenido sobre hojas de contacto: 20 revisadas; **excluidas/limitadas**: «Départ d'un régiment… pour Séville» (Gallica la indexa como fuerzas armadas italianas → no se presenta como tropas a Sevilla), Galapagar 1931 (Sanjurjo no identificado). Funeral y Cabanellas = solo 1936 rotulado; Neila/Franco = Rif 1921.
+- Faltan para escenas clave: noche del 10-8 en Madrid/Sevilla (solo hay la foto ABC con Justo Sanjurjo), Plaza de España/Tablada, huelga, Huelva. Resto lo cubrirán mapas/tarjetas/documento y imágenes IA (Weave ≤150 créditos).

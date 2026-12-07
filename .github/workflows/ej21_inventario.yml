@@ -1,0 +1,16 @@
+name: ej21_inventario
+on:
+  push:
+    branches: [ej21-seleccion]
+    paths: ['jobs/ej21/seleccion/consultas.json']
+permissions: {contents: write}
+jobs:
+  inventariar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 fabrica/inventario_commons.py jobs/ej21/seleccion/inventario.json jobs/ej21/seleccion/consultas.json
+      - run: |
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add jobs/ej21/seleccion/inventario.json; git commit -qm "EJ21: inventario de archivo (selección)" || true
+          git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:ej21-seleccion

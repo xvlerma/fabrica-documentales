@@ -55,10 +55,17 @@ for i, u in U:
         sh[:] = [s for s in sh if not (s.get('photo') == 'Cozumel Yucatán isla mapa')]
         sh[:] = [s for s in sh if s.get('photo') not in ('Florentine Codex conquest battle', 'Conquest of Mexico painting 17th century', 'Codex Mendoza')]
         sh.append(dict(photo='Florentine Codex conquest battle', src='commons,loc,europeana,smithsonian', at='Los indios le hablan'))
-        sh.append(dict(ai='jobs/cortes/ai_free/u10_0.jpg', at='Quedaron solo dos'))
-        sh.append(dict(ai='jobs/cortes/ai_free/u12_0.jpg', at='Gonzalo Guerrero'))
+        sh.append(dict(photo='carrack 16th century engraving', src='commons,loc,europeana,smithsonian', at='Un barco había naufragado'))
+        sh.append(dict(ai='jobs/cortes/ai_free/u12_0.jpg', at='Gonzalo Guerrero'))      # u12_0 = hombre barbudo tatuado, maya: es Guerrero
+        sh.append(dict(ai='jobs/cortes/ai_free/u10_0.jpg', at='convertido en esclavo'))  # u10_0 = español rezando con rosario entre mayas: es Aguilar
         log('u11: tres fotos genéricas sin ancla (11,5 s cada una) sustituidas por dos planos anclados («Los indios le hablan», «dos hombres barbudos» → imagen IA aprobada u10_0 sin usar en A)')
         log('u11: mapa de Cozumel anclado a la palabra; fuera el grabado de galeón con consulta «Cozumel Yucatán isla mapa»; fuera el dron moderno (sin evidencia de lugar)')
+    if i == 31:      # «Hacia Tenochtitlan»: cinco planos de 2,4 s dejaban el mapa 0,07 s legible; fuera dos fotos genéricas (armadura, piedra de Tízoc)
+        sh[:] = [x for x in sh if x.get('photo') not in ('Tizoc stone', 'Spanish armour 16th century')]
+        log('u31: fuera «Tizoc stone» y «Spanish armour 16th century» (relleno genérico bajo «la ciudad más poderosa»); el mapa sube de 2,4 s a ≈4 s')
+    if i == 53:      # mapa «noviembre de 1519» con 1,7 s (0,19 s legible): no se lee
+        k = card(sh, 'map', title='Tenochtitlan, noviembre de 1519')
+        if k is not None: del sh[k]; log('u53: fuera el mapa «Tenochtitlan, noviembre de 1519» (1,7 s en pantalla, 0,19 s legible)')
     if i == 40:      # H13: el contador decía Cholula, la voz dice Tlaxcala
         k = card(sh, 'counter', to=20)
         if k is not None: sh[k]['card']['label'] = 'Días en Tlaxcala'
@@ -71,14 +78,17 @@ for i, u in U:
         ai = lambda n: dict(ai=f'jobs/cortes/ai_free/u74_{n}.jpg')
         sh[:] = [dict(**ai(0)),
                  dict(photo='Catedral Metropolitana Ciudad de México', src=SRC, at='ciudades virreinales'),
+                 dict(photo='Catedral Metropolitana Ciudad de México', src=SRC, at='una lengua que hablan'),
                  dict(photo='Codex Mendoza Tenochtitlan', src=SRC, at='la pérdida de un mundo'),
+                 dict(photo='Hernán Cortés portrait', src=SRC, at='a Cortés no se le puede'),
                  dict(**ai(2), at='Volvamos a aquella noche'),
                  dict(**ai(4), at='trece meses después'),
                  dict(photo='Malintzin Lienzo de Tlaxcala', src=SRC, at='la de Malintzin'),
                  dict(**ai(3), at='Con trece barcos'),
                  dict(**ai(6), at='Esa es la hazaña'),
-                 dict(**ai(0), at='Esa es la historia de Hernán'),
-                 dict(**ai(4), at='cuéntanos en los comentarios')]
+                 dict(**ai(4), at='cuéntanos en los comentarios'),
+                 dict(**ai(0), at='Y si quieres seguir viajando'),
+                 dict(**ai(6), at='suscríbete')]
         for x in sh: x.pop('ai_', None)
         log('u82: cierre rehecho con 9 planos anclados (sin racimos de anclas a <3 s) a la frase; fuera la imagen de niños en un aula (u74_5, ajena a 1519) y la consulta «Universidad de México siglo XVI»')
     if i == 82:      # cierre: el mapa del cerco no explica «ciudades virreinales, catedrales, universidades»
@@ -142,7 +152,10 @@ job['audio'] = dict(voice_db=-20, bed_db={}, inter_db=-22, pause_stretch=1.0, pa
                     duck=dict(up=-21, down=-29.5, attack=0.3, release=1.1, hold=0.5, nivelar_k=1.0, max_boost=15))
 job['units'] = units
 job['permitir_rerender'] = ''
-job['qpicks'].update({'photo:Catedral Metropolitana Ciudad de México': [2, 0], 'photo:Codex Mendoza Tenochtitlan': [2]})
+job['qpicks'].update({'photo:Catedral Metropolitana Ciudad de México': [2, 0], 'photo:Codex Mendoza Tenochtitlan': [2],
+    # casting 3: candidatos curados por A que no son lo que dice la frase
+    'photo:Map of Mexico-Tenochtitlan 16th century': [2, 4],   # fuera migración de Aztlán 1704, Lienzo de Quauhquechollan, Culhuacán, mapa Sigüenza
+    'photo:Salamanca universidad siglo XVI': [0, 4, 5, 6]})     # fuera hornacina de Tordesillas y libro de literatura
 # align.json con los índices nuevos (las palabras son las mismas: misma locución)
 al2 = {}
 for old, new in NEWIDX.items():

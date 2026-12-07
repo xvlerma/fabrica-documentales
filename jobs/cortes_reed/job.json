@@ -298,8 +298,6 @@
   ],
   "photo:Salamanca universidad siglo XVI": [
    0,
-   1,
-   2,
    4,
    5,
    6
@@ -1547,12 +1545,8 @@
    }
   ],
   "photo:Map of Mexico-Tenochtitlan 16th century": [
-   0,
-   1,
    2,
-   3,
-   4,
-   5
+   4
   ],
   "photo:Lago de Texcoco mapa": [
    1,
@@ -2182,12 +2176,17 @@
      "at": "Los indios le hablan"
     },
     {
-     "ai": "jobs/cortes/ai_free/u10_0.jpg",
-     "at": "Quedaron solo dos"
+     "photo": "carrack 16th century engraving",
+     "src": "commons,loc,europeana,smithsonian",
+     "at": "Un barco había naufragado"
     },
     {
      "ai": "jobs/cortes/ai_free/u12_0.jpg",
      "at": "Gonzalo Guerrero"
+    },
+    {
+     "ai": "jobs/cortes/ai_free/u10_0.jpg",
+     "at": "convertido en esclavo"
     }
    ],
    "url": "jobs/cortes/voces/v09.mp3",
@@ -3081,14 +3080,6 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u28_1.jpg"
-    },
-    {
-     "photo": "Tizoc stone",
-     "src": "commons,loc,europeana,smithsonian"
-    },
-    {
-     "photo": "Spanish armour 16th century",
-     "src": "commons,loc,europeana,smithsonian"
     }
    ],
    "url": "jobs/cortes/voces/v28.mp3",
@@ -3970,35 +3961,6 @@
     },
     {
      "ai": "jobs/cortes/ai_free/u49_1.jpg"
-    },
-    {
-     "card": {
-      "type": "map",
-      "bbox": [
-       -99.4,
-       19.2,
-       -98.8,
-       19.6
-      ],
-      "title": "Tenochtitlan, noviembre de 1519",
-      "points": [
-       {
-        "name": "Tenochtitlan",
-        "lon": -99.13,
-        "lat": 19.43
-       },
-       {
-        "name": "Iztapalapa",
-        "lon": -99.06,
-        "lat": 19.36
-       },
-       {
-        "name": "Texcoco",
-        "lon": -98.88,
-        "lat": 19.51
-       }
-      ]
-     }
     },
     {
      "ai": "jobs/cortes/ai_free/u49_2.jpg"
@@ -5317,9 +5279,19 @@
      "at": "ciudades virreinales"
     },
     {
+     "photo": "Catedral Metropolitana Ciudad de México",
+     "src": "commons,loc,europeana,smithsonian",
+     "at": "una lengua que hablan"
+    },
+    {
      "photo": "Codex Mendoza Tenochtitlan",
      "src": "commons,loc,europeana,smithsonian",
      "at": "la pérdida de un mundo"
+    },
+    {
+     "photo": "Hernán Cortés portrait",
+     "src": "commons,loc,europeana,smithsonian",
+     "at": "a Cortés no se le puede"
     },
     {
      "ai": "jobs/cortes/ai_free/u74_2.jpg",
@@ -5343,12 +5315,16 @@
      "at": "Esa es la hazaña"
     },
     {
-     "ai": "jobs/cortes/ai_free/u74_0.jpg",
-     "at": "Esa es la historia de Hernán"
-    },
-    {
      "ai": "jobs/cortes/ai_free/u74_4.jpg",
      "at": "cuéntanos en los comentarios"
+    },
+    {
+     "ai": "jobs/cortes/ai_free/u74_0.jpg",
+     "at": "Y si quieres seguir viajando"
+    },
+    {
+     "ai": "jobs/cortes/ai_free/u74_6.jpg",
+     "at": "suscríbete"
     }
    ],
    "url": "jobs/cortes/voces/v74.mp3",

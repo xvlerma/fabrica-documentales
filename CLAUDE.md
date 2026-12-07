@@ -1,14 +1,15 @@
 # Fábrica de documentales DocuVox
 
 DocuVox es un canal documental **generalista** (historia, política, economía, ciencia…). La fábrica decide según narrativa, temática y experiencia del espectador.
-Equipo funcional (10 direcciones), clasificación de controles, audio, rendimiento y catálogo de tecnologías: `docs/PRODUCCION.md`; Design System: `docs/DESIGN_SYSTEM.md`.
+Roadmap maestro: `docs/ROADMAP_MAESTRO.md`. Equipo funcional (10 direcciones), clasificación de controles, audio, rendimiento y catálogo de tecnologías: `docs/PRODUCCION.md`; Design System: `docs/DESIGN_SYSTEM.md`.
 Jerarquía de instrucciones: **este archivo** > `docs/PRODUCCION.md` (flujo y puertas) > `docs/PROMPT_DOCUVOX_FUSIONADO.md` (prompt de arranque) > manuales de detalle
 (`docs/DOCUMENTO_MAESTRO.md` v20 es solo referencia de oficio). Lo obsoleto está en `docs/archivo/`; los historiales de episodios en `docs/historial/`.
 
 ## Arranque
-Joaquín dice solo el TÍTULO/idea (o «busca el mejor próximo vídeo»). Sin preguntas: lee este archivo, `docs/PRODUCCION.md`, `docs/PROMPT_DOCUVOX_FUSIONADO.md` y `docs/PENDIENTES.md` (pendientes y decisiones vigentes; documental modelo: EJ20-C), y ejecuta
-todo hasta publicar. Autorización permanente: crear/ejecutar código, workflows, commits y pushes, descargar/generar/procesar multimedia, usar sus cuentas y servicios,
-publicar en YouTube, Shorts, TikTok, iVoox y Spotify, y consumir créditos ya contratados sin gastos innecesarios. No se piden autorizaciones ya concedidas. Salvedades:
+Joaquín dice solo el TÍTULO/idea (o «busca el mejor próximo vídeo»). Sin preguntas: lee este archivo, `docs/PRODUCCION.md`, `docs/PROMPT_DOCUVOX_FUSIONADO.md`, `docs/PENDIENTES.md` (pendientes y decisiones vigentes; documental modelo: EJ20-C) y
+`docs/ROADMAP_MAESTRO.md` (fases 0–3, estado, responsables y siguiente paso), y ejecuta todo hasta el paquete de lanzamiento. **Subida privada, programación y publicación
+requieren la orden de Joaquín** (decisión vigente, roadmap §5). Autorización permanente: crear/ejecutar código, workflows, commits y pushes, descargar/generar/procesar multimedia, usar sus cuentas y servicios,
+publicar en YouTube, Shorts, TikTok, iVoox y Spotify una vez dada su orden, y consumir créditos ya contratados sin gastos innecesarios. No se piden autorizaciones ya concedidas. Salvedades:
 una orden expresa de «no publicar» o «sin gasto» manda; los bloqueos de seguridad del entorno no se eluden (se busca alternativa legítima); se interrumpe a Joaquín solo
 si es imprescindible, hay una decisión irreversible no autorizada o se agotaron las alternativas.
 

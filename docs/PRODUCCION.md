@@ -248,8 +248,10 @@ Histórica, Hemeroteca de la BNE, Memòria Digital de Catalunya), composición c
 recursos gratuitos, música y efectos. Se evalúa por utilidad real, calidad, coste e integración; la investigación de red se
 ejecuta en Actions con `pruebas/` y el workflow `pruebas-fuentes` (salida en la rama `out-pruebas`).
 
-## Roadmap de crecimiento (fases siguientes; solo ganchos, nada de esto se activa en EJ17)
-Inteligencia de mercado y selección de temas (vidIQ outliers/keywords) · títulos y miniaturas con test de Studio (`MINIATURAS.md`) · analítica de YouTube (medición a 48 h y 7 días → `metricas.py`) · Shorts y redes (`shorts.py`, `publish.py`) · audio para iVoox/Spotify (MP3 propio, `LECCIONES_PUBLICACION.md`) · monetización y expansión (a definir por el creador).
+## Roadmap maestro (fases 0–3)
+Referencia única: **`docs/ROADMAP_MAESTRO.md`** (misión, fases 0–3 con subfases 0.1–0.11, 1.1–1.8, 2.1–2.6 y 3.1–3.4, estado
+verificado de cada capacidad, organigrama de responsables, decisiones que conserva Joaquín y siguiente paso). Documental modelo:
+EJ20-C, *Calvo Sotelo*. Pendientes vigentes: `docs/PENDIENTES.md`.
 
 ## Voces (ElevenLabs): procedimiento validado
 Casting de la voz alterna: muestras de candidatas y confirmación de Joaquín antes de generar bloques completos (`docs/PENDIENTES.md`, decisión 3).
@@ -257,7 +259,7 @@ Casting de la voz alterna: muestras de candidatas y confirmación de Joaquín an
 3. `build.py` escribe en `job.json` la ruta `jobs/<id>/voces/vNN.mp3` si la voz ya está en el repo o el marcador `voz:NN`. 4. Workflow `voces` (`fabrica/voces.py`): descarga, valida (cabecera MP3, tamaño, ffprobe), versiona los MP3 y cambia marcadores por rutas.
 `fabrica.yml` se niega a arrancar con marcadores `voz:`. Nunca URLs firmadas en el repo.
 
-## Capacidades y madurez (EJ16)
+## Capacidades y madurez (EJ16; estado actualizado en `docs/ROADMAP_MAESTRO.md`)
 - **Probadas (regresión R01–R16 + cast real de ej15c):** anclas, revisión global con huella, protección del último máster, verificación de entrega, pre-vuelo de tarjetas y de audio, perfil editorial con suelo, puertas de orden, bloqueo de URLs temporales, licencias en modo seguro, `kw` con encabezado y `timeline` con `layout: plano`.
 - **Con un solo uso real (tratar como experimentales):** cuotas de pantalla del perfil editorial, suelos 60 % / 10 %, tarjeta `flow`, `locucion_fija` (solo Lehman), caché de planos entre renders distintos, pregunta de giros (criterio, no código).
 - **Sin probar de extremo a extremo con la versión candidata:** publicación (no se ejecutó en EJ16), Shorts, revisión cruzada, generación de voces e imágenes (no se gastó crédito).

@@ -30,22 +30,13 @@ Historial anterior: `docs/PENDIENTES_EJ18.md`. Detalle del cierre de EJ20-C: `do
    presencia, naturalidad, contraste y continuidad en el relevo. **No generar bloques completos de la voz alterna sin la
    confirmación de Joaquín.** No usar una subida general de volumen como sustituto del casting.
 
-## Estado del roadmap tras EJ20-C
-| Subfase | Estado | Pendiente |
-|---|---|---|
-| 0.1 Auditoría y diagnóstico | Demostrado en EJ20 | — |
-| 0.2 Reconstrucción técnica | Corregido en EJ20-C, pendiente de generalizar (lecturas, divisor, ficha) | Control de encuadre de rótulos (decisión 1) |
-| 0.3 Pilotos editoriales y audiovisuales | Parcial | Criterio de escucha de escenas decisivas (decisión 2) |
-| 0.4 Consolidación y simplificación | Demostrado previamente y vigente | — |
-| 0.5 Investigación e innovación | Sin ocasión de prueba en EJ20 | — |
-| 0.6 Rendimiento, tokens y coste | Parcial | Medir tokens; ensayo local con voz alineada (el proporcional no vio 3 fallos de lectura) |
-| 0.7 Dirección de arte y diseño | Corregido en EJ20-C, pendiente de generalizar | Prevención del rótulo fuera de pantalla (decisión 1) |
-| 0.8 Guion, narrativa, retención | Pendiente de audiencia | Medición a 48 h y 7 días cuando se publique |
-| 0.9 Modelo operativo y direcciones | Demostrado en EJ20 | Casting de voz alterna con aprobación (decisión 3) |
-| 0.10 Validación e integración | Demostrado previamente y vigente (cierre EJ17) | — |
-| 0.11 Documental completo de referencia | **Aprobada por Joaquín: EJ20-C es el documental modelo** | — |
+## Estado del roadmap
+Se mantiene en un único sitio: `docs/ROADMAP_MAESTRO.md` (línea **Estado** de cada subfase). Tras EJ20-C: 0.11 aceptada por
+Joaquín; encuadre de rótulos pendiente en 0.2/0.7; aprendizaje de escucha en 0.8 (sonido); elección de voz alterna pendiente
+de Joaquín en 0.8 (voces).
 
 ## Otros pendientes abiertos
 - Música «Echoes» (Mixkit) sin copia en el repositorio: depende de la URL de Mixkit y no se puede previsualizar en local.
 - El motor no renderiza fragmentos de vídeo sueltos para previsualizar antes del render completo.
+- Subida privada del máster EJ20-C a YouTube (0.11, último tramo): pendiente de una ejecución autorizada.
 - Los puntos aún vigentes de `docs/PENDIENTES_EJ18.md` (contraste de temas, jobs antiguos con URLs temporales, jitter de sincronía).

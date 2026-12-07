@@ -136,6 +136,7 @@ def _():
 def _():
     import puertas as PU
     T = tempfile.mkdtemp(); d = f'{T}/j'; os.makedirs(f'{d}/out'); r = []
+    json.dump({'jobs': {'j': {'tipo': 'historico', 'motivo': 'prueba del orden'}}}, open(f'{T}/_historicos.json', 'w'))   # EJ22: sin fase0.json solo pasa si está declarado
     def falla(fase, job=None):
         try: PU.exige(d, job or {}, fase); return False
         except SystemExit: return True
@@ -323,7 +324,7 @@ def _f0():
     d['autorizacion']['proveedores'] = {'weave': {'tope': 150, 'unidad': 'creditos'}}
     d['revision_cruzada'] = {'atribucion': 'misma_instancia', 'detalle': 'una instancia, tres perspectivas'}
     d['audio'] = {'escucha': 'solo_medido', 'alcance': 'LUFS y pico'}
-    d['titulo_definitivo'] = {'titulo': 'T', 'miniatura': 'A', 'evidencia': {'fuente': 'vidiq', 'fecha': '2026-12-07', 'resumen': 'volumen'}, 'vigencia': '7 días'}
+    d['titulo_definitivo'] = {'titulo': 'T', 'miniatura': 'A', 'evidencia': {'fuente': 'vidiq', 'fecha': '2026-12-07', 'resumen': 'volumen', 'titulo_validado': 'T'}, 'vigencia': '7 días'}
     return F0, d
 
 
@@ -377,10 +378,11 @@ def _():
     return not t, 'sin faltas' if not t else '; '.join(t[:3])
 
 
-@check('R32', 'BLOQUEANTE', 'Fase 0: una conversación nueva recupera el siguiente paso de un job interrumpido y el job sin fase0.json solo recibe aviso')
+@check('R32', 'BLOQUEANTE', 'Fase 0: una conversación nueva recupera el siguiente paso de un job interrumpido y el job histórico declarado sin fase0.json solo recibe aviso')
 def _():
     F0, d = _f0(); j = tempfile.mkdtemp(); d['estado'] = {'ultima_accion': 'casting 4 hecho', 'siguiente': 'revision.py', 'procesos': [{'id': 'run 1', 'recoger': 'gh run view 1'}], 'situacion': 'proceso_ejecutandose'}
-    json.dump(d, open(f'{j}/fase0.json', 'w')); a = run('fabrica/fase0.py', 'siguiente', j); b = run('fabrica/fase0.py', 'render', tempfile.mkdtemp())
+    json.dump(d, open(f'{j}/fase0.json', 'w')); a = run('fabrica/fase0.py', 'siguiente', j); T_ = tempfile.mkdtemp(); os.makedirs(f'{T_}/h'); json.dump({'jobs': {'h': {'tipo': 'historico', 'motivo': 'prueba'}}}, open(f'{T_}/_historicos.json', 'w'))
+    b = run('fabrica/fase0.py', 'render', f'{T_}/h'); shutil.rmtree(T_, True)
     shutil.rmtree(j); return a.returncode == 0 and 'revision.py' in a.stdout and b.returncode == 0 and 'AVISO' in b.stdout, f'siguiente→{a.stdout.splitlines()[1] if a.returncode == 0 else a.stderr[:60]}; sin fase0.json → aviso'
 
 
@@ -418,6 +420,107 @@ def _():
     falta = [a for a, b in tr if 'MINIATURAS.md' not in sec(a, b)]
     ok = not falta and 'MINIATURAS.md' in open('CLAUDE.md', encoding='utf-8').read() and 'DIRECCIÓN CREATIVA DE PORTADAS' in mi and 'sede principal' in sec('## 0.7', '## 0.8')
     return ok, 'enlazada desde CLAUDE.md y 0.7/0.9/0.11/1.4/1.6' if ok else f'faltan: {falta}'
+
+
+# ─────────────── EJ22: operativa autónoma (7 pruebas de aceptación; ver docs/PRODUCCION.md «Pruebas de aceptación») ───────────────
+def _job22(T, completo=True):
+    """Episodio de prueba con todo el expediente de publicación (sin tocar ninguna plataforma)."""
+    F0, d = _f0(); j = f'{T}/ep'; os.makedirs(f'{j}/out'); os.makedirs(f'{j}/publicacion'); os.makedirs(f'{j}/miniaturas'); os.makedirs(f'{j}/out_render/revision_cruzada')
+    d['autorizacion']['ordenes'] = [{'accion': 'publicar', 'fecha': '2026-12-08', 'texto': 'orden de Joaquín de prueba'}]
+    d['version_aprobada'] = {'master_sha256': 'a' * 64, 'ref': 'prueba'}; d['titulo_definitivo']['evidencia']['titulo_validado'] = 'T'
+    json.dump(d, open(f'{j}/fase0.json', 'w'))
+    open(f'{j}/out/licencias_estado.txt', 'w').write('PUBLICAR: SÍ\n'); open(f'{j}/out/creditos_publicos.txt', 'w').write('créditos\n')
+    open(f'{j}/publicacion/descripcion_youtube.txt', 'w').write('d\n'); open(f'{j}/publicacion/ep.srt', 'w').write('1\n')
+    open(f'{j}/miniaturas/A.jpg', 'w').write('x'); open(f'{j}/out/.render_hecho', 'w').write('ok\n')
+    json.dump({'ronda': 1, **{r: {'estado': 'APROBADO', 'cambios': []} for r in ('rol1', 'rol2', 'rol3')}, 'atribucion': 'misma_instancia'}, open(f'{j}/out_render/revision_cruzada/firmas.json', 'w'))
+    json.dump({'video_id': 'VID123', 'titulo': 'T', 'visibilidad': 'PRIVADO'}, open(f'{j}/publicacion/youtube.json', 'w'))
+    return F0, j, d
+
+
+@check('R36', 'BLOQUEANTE', 'EJ22 prueba 1: un episodio nuevo sin inicializar se detiene ANTES de gastar; `arranque` lo inicializa; un trabajo histórico declarado conserva su comportamiento')
+def _():
+    import puertas as PU, fase0 as F0
+    R_ = tempfile.mkdtemp(); os.makedirs(f'{R_}/nuevo/out'); os.makedirs(f'{R_}/viejo/out')
+    json.dump({'jobs': {'viejo': {'tipo': 'historico', 'motivo': 'prueba'}}}, open(f'{R_}/_historicos.json', 'w'))
+    def para(j):
+        try: PU.exige(f'{R_}/{j}', {}, 'casting'); return False
+        except SystemExit as e: return 'FASE 0' in str(e)
+    nuevo_para = para('nuevo'); viejo_pasa = not any(F0.chequea(f'{R_}/viejo', f) for f in ('voz', 'render'))
+    vz = run('fabrica/fase0.py', 'voz', f'{R_}/nuevo'); est, job = F0.arranque('Mi título de prueba', raiz=R_); est2, _ = F0.arranque('Mi título de prueba', raiz=R_)
+    reed = run('fabrica/fase0.py', 'iniciar', f'{R_}/reed', '--reedicion', 'segunda edición del 1934'); ok_reed = not F0.chequea(f'{R_}/reed', 'voz')
+    ref = [j for j in json.load(open('jobs/_historicos.json'))['jobs'] if F0.chequea(f'jobs/{j}', 'voz')]
+    shutil.rmtree(R_); return nuevo_para and viejo_pasa and vz.returncode == 1 and (est, est2) == ('NUEVO', 'EN_CURSO') and ok_reed and not ref, f'nuevo se detiene={nuevo_para}, histórico pasa={viejo_pasa}, voz→{vz.returncode}, arranque {est}/{est2}, reedición={ok_reed}, jobs históricos reales con faltas={ref}'
+
+
+@check('R37', 'BLOQUEANTE', 'EJ22 prueba 2: un presupuesto delegado permite seguir dentro del tope, detecta el exceso ANTES del gasto y no repite una operación; un tema de Joaquín tiene prioridad')
+def _():
+    F0, d = _f0(); T = tempfile.mkdtemp(); j = f'{T}/ep'; os.makedirs(j); json.dump(d, open(f'{j}/fase0.json', 'w')); json.dump({'gasto_creditos': 100}, open(f'{j}/PRESUPUESTO.json', 'w'))
+    a = F0.operacion(j, 'img-1', 'weave', 20)[0]; b = F0.operacion(j, 'img-1', 'weave', 20)[0]; c = F0.operacion(j, 'img-2', 'weave', 60)[0]; e = F0.operacion(j, 'x', 'kling', 5)[0]
+    gasto_reg = list((json.load(open(f'{j}/fase0.json')).get('operaciones') or {}))
+    d['tema'] = {'origen': 'delegado', 'comparacion': 'SELECCION.md', 'alternativa_otro_genero': ''}; json.dump(d, open(f'{j}/fase0.json', 'w')); t1 = F0.hitos(j)[0]['estado']
+    d['tema']['origen'] = 'Joaquín: título dado'; json.dump(d, open(f'{j}/fase0.json', 'w')); t2 = F0.hitos(j)[0]['estado']
+    shutil.rmtree(T); return (a, b, c, e) == ('CUBIERTA', 'YA_HECHA', 'EXCEDE', 'SIN_AUTORIZACION') and gasto_reg == ['img-1'] and (t1, t2) == ('pendiente', 'comprobado'), f'{a}/{b}/{c}/{e}; operaciones registradas={gasto_reg}; tema delegado sin alternativa={t1}, tema de Joaquín={t2}'
+
+
+@check('R38', 'BLOQUEANTE', 'EJ22 prueba 3: falta de justificación de duración antes de la voz y título cambiado tras su validación se detectan (el cambio de título no toca la voz)')
+def _():
+    F0, d = _f0(); sin = json.loads(json.dumps(d)); sin['duracion']['fundamento'] = ''; sin['duracion']['comparables'] = ''
+    cam = json.loads(json.dumps(d)); cam['titulo_definitivo']['titulo'] = 'T2'; ok_ = F0.faltan_publicar(d)
+    return not F0.faltan_voz(d) and len(F0.faltan_voz(sin)) >= 2 and not ok_ and any('título cambiado' in x for x in F0.faltan_publicar(cam)) and not F0.faltan_voz(cam), f'sin justificar={len(F0.faltan_voz(sin))} faltas; título cambiado→{[x[:40] for x in F0.faltan_publicar(cam)]}; voz sigue válida con el título cambiado'
+
+
+@check('R39', 'BLOQUEANTE', 'EJ22 prueba 4: el rótulo de mapa cortado por el borde (caso EJ20-C plano 95) se detecta en la salida real y la versión corregida pasa; sin falsos positivos en montajes de referencia')
+def _():
+    import cards, encuadre as ENC
+    caso = json.load(open('tests/casos/ej20c_rotulo_mapa_borde.json'))['plano']; edl = [dict(n=caso['n'], t=caso['t'], d=caso['d'], spec=caso['spec'])]
+    bien, _ne = ENC.revisa_edl(edl); put0 = cards.put
+    def put_viejo(*a, **k):
+        if k.get('anchor') in ('rm', 'rt'): k['anchor'] = 'lm'   # semántica anterior al arreglo: el texto anclado a la derecha se dibujaba a la derecha del punto
+        return put0(*a, **k)
+    cards.put = put_viejo
+    try: mal, _ne2 = ENC.revisa_edl(edl)
+    finally: cards.put = put0
+    falsos = ENC.revisa_edl(json.load(open(f'{FX}/ej15c_edl.json')))[0]
+    return not bien and len(mal) >= 1 and not falsos, f'corregido={len(bien)} defectos, motor anterior={len(mal)} defectos, falsos positivos en ej15c={len(falsos)}'
+
+
+@check('R40', 'BLOQUEANTE', 'EJ22 prueba 5: la puerta previa a Studio se detiene con paquete incompleto, revisión pendiente u orden insuficiente; con el expediente correcto identifica el vídeo y el siguiente paso sin ejecutar nada')
+def _():
+    T = tempfile.mkdtemp(); F0, j, d = _job22(T); ok0, L0 = F0.studio(j, 'publicar'); txt = '\n'.join(L0)
+    r = []
+    def rompe(fn, restaura):
+        fn(); o, L = F0.studio(j, 'publicar'); restaura(); return not o
+    r.append(rompe(lambda: os.remove(f'{j}/out/creditos_publicos.txt'), lambda: open(f'{j}/out/creditos_publicos.txt', 'w').write('c')))
+    f_ = f'{j}/out_render/revision_cruzada/firmas.json'; F = json.load(open(f_)); F2 = json.loads(json.dumps(F)); F2['rol2'] = {'estado': 'CAMBIOS', 'cambios': [{'t': '1:00', 'tipo': 'veracidad', 'problema': 'x'}]}
+    r.append(rompe(lambda: json.dump(F2, open(f_, 'w')), lambda: json.dump(F, open(f_, 'w'))))
+    dd = json.load(open(f'{j}/fase0.json')); dd2 = json.loads(json.dumps(dd)); dd2['autorizacion']['ordenes'] = [{'accion': 'privada', 'fecha': 'x', 'texto': 'solo privada'}]
+    r.append(rompe(lambda: json.dump(dd2, open(f'{j}/fase0.json', 'w')), lambda: json.dump(dd, open(f'{j}/fase0.json', 'w'))))
+    ok_final, _L = F0.studio(j, 'publicar'); antes = sorted(os.listdir(f'{j}/publicacion'))
+    shutil.rmtree(T); return ok0 and 'VID123' in txt and 'CONTROLA EL CÓDIGO' in txt and all(r) and ok_final, f'expediente correcto→{ok0} identifica VID123={"VID123" in txt}; se detiene con paquete incompleto/revisión con cambios/orden insuficiente={r}'
+
+
+@check('R41', 'BLOQUEANTE', 'EJ22 prueba 6: un proceso interrumpido se recupera (recoger verifica el artefacto y continúa), nada se repite, y la reactivación manual/automática queda distinguida')
+def _():
+    F0, d = _f0(); T = tempfile.mkdtemp(); j = f'{T}/ep'; os.makedirs(j); json.dump(d, open(f'{j}/fase0.json', 'w')); art = f'{T}/render.mp4'
+    F0.operacion(j, 'render-1', 'weave', 1); F0.lanzar(j, 'run-9', art, 'python3 fabrica/verifica_entrega.py ...')
+    a = F0.recoger(j)[0][0]; open(art, 'wb').write(b'mp4'); b = F0.recoger(j)[0][0]; c = F0.recoger(j)[0][0]; rep = F0.operacion(j, 'render-1', 'weave', 1)[0]
+    dd = json.load(open(f'{j}/fase0.json')); sig = dd['estado']['siguiente']; txt = F0.reactivar(j)
+    open(art, 'wb').write(b'otro'); F0.lanzar(j, 'run-10', art, 'x', hashlib.sha256(b'mp4').hexdigest()); cor = F0.recoger(j)
+    shutil.rmtree(T)
+    return (a, b, c, rep) == ('PENDIENTE', 'RECOGIDO', 'YA_RECOGIDO', 'YA_HECHA') and 'verifica_entrega' in sig and 'recoger' in txt and any(e == 'CORRUPTO' for e, _ in cor), f'{a}→{b}→{c}; operación repetida={rep}; artefacto alterado detectado; continuación: manual (`recoger`) o por tarea programada con el texto de `reactivar` (el código no se autoactiva)'
+
+
+@check('R42', 'BLOQUEANTE', 'EJ22 prueba 7: los episodios anteriores siguen compatibles (históricos, EJ21 con su registro, mediciones/hitos sin romper) y las mediciones distinguen fecha prevista, tarea programada y ejecución')
+def _():
+    import datetime, fase0 as F0
+    H = json.load(open('jobs/_historicos.json'))['jobs']; faltas = [j for j in H if F0.chequea(f'jobs/{j}', 'voz') or F0.chequea(f'jobs/{j}', 'render')]
+    ej21 = F0.hitos('jobs/ej21'); ms = F0.mediciones('jobs/calvosotelo', ahora=datetime.datetime(2026, 12, 10))
+    est = {m['ventana']: m['estado'] for m in ms}
+    T = tempfile.mkdtemp(); j = f'{T}/ep'; os.makedirs(f'{j}/publicacion'); os.makedirs(f'{j}/mediciones')
+    json.dump({'publicado': '2026-12-07 11:56', 'video_id': 'V', 'mediciones': {'48h': '2026-12-09 11:56', '7d': '2026-12-14 11:56', '28d': '2027-01-04 11:56'}}, open(f'{j}/publicacion/youtube.json', 'w'))
+    json.dump({'mediciones_programadas': {'7d': 'tarea-abc'}}, open(f'{j}/fase0.json', 'w')); json.dump({}, open(f'{j}/mediciones/48h.json', 'w'))
+    e2 = {m['ventana']: m['estado'] for m in F0.mediciones(j, ahora=datetime.datetime(2026, 12, 10))}; shutil.rmtree(T)
+    return not faltas and len(ej21) == len(F0.HITOS) and est['48h'] == 'vencida_sin_ejecutar' and est['28d'] == 'solo_fecha_prevista' and e2['48h'] == 'ejecutada' and e2['7d'] == 'programada', f'históricos con faltas={faltas}; {len(ej21)} hitos de ej21; calvosotelo a 10-12: {est}; con ejecución/programación: {e2}'
 
 
 if __name__ == '__main__':

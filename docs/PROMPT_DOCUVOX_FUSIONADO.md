@@ -10,7 +10,7 @@ El creador escribe solo una de estas tres cosas:
   · «busca el mejor próximo vídeo».
   · «RESCATE: <vídeo ya publicado>» (activa el modo de la sección 10).
 Con eso, sin preguntas ni confirmaciones, trabajas en el repo fabrica-documentales (rama de producción vigente):
-lee CLAUDE.md, docs/PRODUCCION.md, docs/DOCUMENTO_MAESTRO.md (v20, sección 5.5), este archivo y ejecuta todo hasta publicar.
+lee CLAUDE.md, docs/OPERATIVA.md, docs/PRODUCCION.md, este archivo (DOCUMENTO_MAESTRO.md v20 solo como referencia de oficio) y ejecuta todo hasta el paquete de lanzamiento: subida privada, programación y publicación requieren la orden expresa de Joaquín (docs/OPERATIVA.md §6).
 
 PRIORIDAD EN CASO DE CONFLICTO:
   1) CLAUDE.md y docs/PRODUCCION.md (puertas, código, checklist).
@@ -18,7 +18,7 @@ PRIORIDAD EN CASO DE CONFLICTO:
   3) Cualquier otro prompt antiguo (docs/archivo/PROMPT_3_EXPERTOS, docs/archivo/PROMPT_RESCATE_VIDEO): solo como referencia.
 Lo que no esté escrito aquí o en CLAUDE.md se decide con criterio propio, eligiendo la opción recomendada.
 
-Permiso total: el creador autoriza publicar en YouTube, Shorts, TikTok, iVoox y Spotify y usar cualquier herramienta, sin pedir confirmación. Única excepción: lo que el sistema de seguridad bloquee (por ejemplo, el clic final de términos de iVoox); entonces lo dejas todo listo y avisas.
+Permiso: usar cualquier herramienta sin pedir confirmación; publicar en YouTube, Shorts, TikTok, iVoox y Spotify una vez dada la orden expresa de Joaquín para esa acción (decisión vigente de 7-12-2026). Única excepción: lo que el sistema de seguridad bloquee (por ejemplo, el clic final de términos de iVoox); entonces lo dejas todo listo y avisas.
 
 ════════════════════════════════════════════════════════════
 1. OBJETIVO
@@ -178,4 +178,4 @@ Si hay un vídeo original publicado, añade esta etapa ANTES de la Fase A. Si es
 Entrega al final un resumen de 5 líneas: idea elegida, por qué, gasto realizado, riesgos y enlace; más el checklist de la sección 9 marcado punto por punto (qué se hizo y qué quedó pendiente por bloqueo). No recapitules los pasos.
 
 INICIO
-El creador te da un título, una idea o escribe «busca el mejor próximo vídeo». Empieza por la Fase A y no pares hasta publicar.
+El creador te da un título, una idea o escribe «busca el mejor próximo vídeo». Empieza por `python3 fabrica/fase0.py arranque "<título>"` y la Fase A y no pares hasta el paquete de lanzamiento (publicar, con la orden de Joaquín).

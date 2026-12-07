@@ -1,6 +1,6 @@
 # Fase 0 en la ruta real (EJ21, 7-12-2026)
 
-Principio: **cada decisión se comprueba cuando todavía puede cambiar el resultado.** Registro por episodio en `jobs/<id>/fase0.json` (`python3 fabrica/fase0.py iniciar jobs/<id>`). Un job sin ese archivo (anteriores a EJ21) solo recibe aviso.
+Principio: **cada decisión se comprueba cuando todavía puede cambiar el resultado.** Registro por episodio en `jobs/<id>/fase0.json` (`python3 fabrica/fase0.py iniciar jobs/<id>`). Un episodio NUEVO sin ese archivo se detiene antes de la voz y del casting (EJ22); solo los trabajos declarados en `jobs/_historicos.json` (`iniciar --historico|--reedicion "<motivo>"`) conservan el comportamiento anterior. Procedimiento maestro: `docs/OPERATIVA.md`.
 
 | Momento | Comando / puerta | Qué debe estar resuelto |
 |---|---|---|
@@ -9,7 +9,10 @@ Principio: **cada decisión se comprueba cuando todavía puede cambiar el result
 | Cada gasto | `fase0.py gasto jobs/<id> <proveedor> <coste>` | CUBIERTA → seguir sin preguntar; EXCEDE o SIN_AUTORIZACION → pedir solo ese alcance. Registrar si la intervención fue por alcance excedido o por consentimiento técnico del usuario. |
 | Antes del render | `fase0.py render` (lo exige `puertas.exige`) | Atribución real de la revisión (`misma_instancia`, `segunda_instancia`, `persona`) y alcance de la escucha (`escuchado_en_contexto` o `solo_medido`). Medir no es escuchar. |
 | Antes de publicar | `fase0.py publicar` (lo exige `publish.py`) | Título + miniatura FINALES con evidencia fechada de vidIQ o Studio. Investigar el tema no vale como contraste del título. |
-| Siempre | `fase0.py cobertura`, `fase0.py siguiente` | Subfases 0.1–0.11 y diez direcciones con responsable, decisión y evidencia; última acción, siguiente acción y situación (`proceso_ejecutandose`, `tarea_preparada`, `detenida_por_plataforma`, `accion_humana_imprescindible`). |
+| Antes de actuar en Studio (EJ22) | `fase0.py studio jobs/<id> privada\|programar\|publicar` | Orden de Joaquín para ESA acción, versión aprobada, paquete, título validado, revisión y vídeo identificado. No ejecuta nada. |
+| Procesos largos (EJ22) | `lanzar`, `recoger`, `reactivar`, `operacion`/`cerrar` | Operaciones idempotentes y recogida verificada; el código no se reactiva solo. |
+| Tras el estreno (EJ22) | `fase0.py mediciones` | Fecha prevista ≠ tarea programada ≠ medición ejecutada (base, 48 h, 7 d, 28 d). |
+| Siempre | `fase0.py hitos`, `fase0.py cobertura`, `fase0.py siguiente` | Subfases 0.1–0.11 y diez direcciones con responsable, decisión y evidencia; última acción, siguiente acción y situación (`proceso_ejecutandose`, `tarea_preparada`, `detenida_por_plataforma`, `accion_humana_imprescindible`). |
 
 Estados de subfase: `ejecutada_en_el_episodio`, `cubierta_por_evidencia_previa_vigente` (explicar por qué sigue vigente), `parcial`, `pendiente`. Las tareas históricas (reconstrucción, consolidación, pilotos) no se repiten por rutina: se revisa su aplicabilidad.
 

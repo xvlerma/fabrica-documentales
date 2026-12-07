@@ -263,6 +263,8 @@ Joaquín aprueba *Calvo Sotelo* EJ20-C como referencia editorial. El rótulo fue
 
 Actualizar Studio antes del lanzamiento. Comparar documentales de género y antigüedad pertinentes. Registrar periodo, fuentes de tráfico, impresiones, CTR por fuente, retención inicial, duración y porcentaje medio vistos, suscriptores por mil vistas y espectadores recurrentes cuando haya datos.
 
+**Orden (EJ22):** la línea de base (`mediciones/base.json`), la programación de las lecturas y el lanzamiento (1.3) se hacen ANTES de la primera lectura a 48 h; `fase0.py mediciones jobs/<id>` distingue fecha prevista, tarea programada y medición ejecutada (48 h / 7 d / 28 d).
+
 **Entrega:** línea de base breve con comparables y limitaciones. Los datos históricos del canal sirven para formular hipótesis; la decisión actual debe usar la consulta más reciente disponible.
 
 ## 1.2 · Estrategia de catálogo y programación

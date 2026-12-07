@@ -33,3 +33,8 @@ Favorita provisional: **la Sanjurjada (10-ago-1932) como primer golpe contra la 
 
 ## Voz (7-12)
 - 7 unidades ElevenLabs (Pepe García, eleven_v4, 1 toma cada una, 7.379 caracteres de ≤25.000; 0 € extra). IDs en `voz_plan.json` (flow Bi5AjBnklctenqPoUAcH). Pendiente: traer los MP3 a `jobs/ej21/voces/` (workflow `voces` es solo dispatch → plan: URLs por Chrome/ElevenLabs web → Descargas → stage → commit; si falla, única petición a Joaquín: sesión GitHub xvlerma), transcribir y comprobar pronunciación.
+
+## Parte 7-12 13:30 · Voces bloqueadas por acceso
+- MP3 verificados en repo: **0 de 7** (generadas las 7; sin regenerar). Descarga lanzada en Chrome de la sección 0, sin poder confirmarla (sin acceso a Descargas).
+- Evidencia de cómo llegaron las de Calvo Sotelo: workflow `voces`, ejecuciones #1–#6 «Manually run by xvlerma»; commits `fabrica` 71ad6b9 / 5a6d60c. Hoy: Chrome = `vergellermatube-debug` (verificado), sin token → sin dispatch. «Guardar como» imposible (gesto + diálogo nativo). Permiso a Descargas denegado una vez.
+- Desbloqueo: una sola acción de Joaquín (ver parte). Trabajo independiente continúa: Weave (también necesita ZIP → mismo acceso), build.py.

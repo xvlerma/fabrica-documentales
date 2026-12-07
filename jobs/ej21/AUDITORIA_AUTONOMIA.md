@@ -11,3 +11,5 @@
 - Clonado del repo, concesión de carpeta DocuVox, lectura de Studio/vidIQ/Weave en el Chrome externo.
 ## Puntos en los que necesité que Joaquín me impulsara
 - #1 (arriba): cerré un turno por una pregunta que no hacía falta.
+
+| 2 | 7-12 13:21 y 13:23 | Intervención de continuidad: transferir voces con la vía que funcionó | Puntos donde se necesitó su empuje: dispatch de `voces` (requiere xvlerma) o permiso a Descargas. Problemas de acceso resueltos por mí: localizar la evidencia (runs #1–#6 por xvlerma), descartar vías (picker, gist, sandbox). |

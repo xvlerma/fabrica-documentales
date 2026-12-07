@@ -69,23 +69,17 @@ for i, u in U:
     if i == 82:      # cierre: cada plano anclado a lo que dice la frase (archivo resuelto en Actions; se revisa en el casting)
         SRC = 'commons,loc,europeana,smithsonian'
         ai = lambda n: dict(ai=f'jobs/cortes/ai_free/u74_{n}.jpg')
-        sh[:] = [dict(ai_=1, **ai(0), at='Un país mestizo'),
+        sh[:] = [dict(**ai(0)),
                  dict(photo='Catedral Metropolitana Ciudad de México', src=SRC, at='ciudades virreinales'),
-                 dict(photo='Antigua Universidad de México Real y Pontificia', src=SRC, at='catedrales y universidades'),
                  dict(photo='Spanish language Mexico street', src=SRC, at='una lengua que hablan'),
                  dict(photo='Codex Mendoza Tenochtitlan', src=SRC, at='la pérdida de un mundo'),
                  dict(**ai(2), at='Volvamos a aquella noche'),
                  dict(**ai(4), at='trece meses después'),
                  dict(photo='Malintzin Lienzo de Tlaxcala', src=SRC, at='la de Malintzin'),
-                 dict(photo='Tlaxcala Lienzo conquista', src=SRC, at='Con un pueblo, Tlaxcala'),
-                 dict(photo='Bergantines Tenochtitlan sitio 1521 grabado', src=SRC, at='Con trece barcos'),
-                 dict(file='jobs/cortes/video_ia/u74_3.mp4', kenburns='u74_3', at='llevados a hombros'),
-                 dict(ai='jobs/cortes/ai_free/u65_0.jpg', at='una voluntad que se negó'),
-                 dict(**ai(6), at='Esa es la hazaña'),
-                 dict(photo='Zócalo Ciudad de México panorámica', src=SRC, at='el origen de un país'),
-                 dict(**ai(0), at='cuéntanos en los comentarios')]
+                 dict(**ai(3), at='Con trece barcos'),
+                 dict(**ai(6), at='Esa es la hazaña')]
         for x in sh: x.pop('ai_', None)
-        log('u82: cierre rehecho con 12 planos anclados a la frase; fuera la imagen de niños en un aula (u74_5, ajena a 1519) y la consulta «Universidad de México siglo XVI»')
+        log('u82: cierre rehecho con 9 planos anclados (sin racimos de anclas a <3 s) a la frase; fuera la imagen de niños en un aula (u74_5, ajena a 1519) y la consulta «Universidad de México siglo XVI»')
     if i == 82:      # cierre: el mapa del cerco no explica «ciudades virreinales, catedrales, universidades»
         k = card(sh, 'map', title='El cerco de 1521')
         if k is not None: del sh[k]; log('u82: fuera el mapa del cerco de 1521 bajo el balance histórico')

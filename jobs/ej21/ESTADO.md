@@ -48,3 +48,9 @@ Favorita provisional: **la Sanjurjada (10-ago-1932) como primer golpe contra la 
 - **Terminado:** 7 voces verificadas; 16 imágenes IA generadas (32/150 créditos; e14 rechazada por mujer en escena y sustituida por e14b), 15 aprobadas ≥90; build.py/job.json (52 unidades de voz, 67 planos); ensayo local sin bloqueos.
 - **En ejecución:** casting en Actions (fabrica_ej21, run 47831344887, stage `cast`, 0 renders).
 - **Pendiente:** abrir TODAS las hojas cast_NN.jpg; revision/coherencia/identidad/licencias; prevuelo y regresión; UN render; revisión cruzada; miniatura; subida privada y paso a público.
+
+## Parte 15:35 (7-12-2026)
+- **Terminado:** 19 imágenes IA generadas (38/150 créditos; 3 descartes/sustituciones registrados: e14 y ajustes de reparto), 18 aprobadas; 4 castings (1 detenido por la puerta de orden sin coste, 2 de ajuste de reparto, 1 final); 5/6 hojas cast abiertas y revisadas; mapas andaluces corregidos (etiquetas sin solape, Portugal rotulado); revision.py GLOBAL OK (huella 1270ee581a2e); regresión 24/25 (0 bloqueantes, 1 aviso R17 de jobs antiguos); workflows de EJ21 archivados (R22).
+- **En ejecución:** UN render (workflow fabrica, ref ej21).
+- **Pendiente:** revisión cruzada y hojas sincronia_NN; miniatura; subida privada y paso a público.
+- Reparto medido (perfil editorial, no bloqueante): tarjetas 33,4 %, archivo real 18,2 %, movimiento 45,2 %, metraje real 0 % (sin clips IA de pago por decisión de gasto 0 €).

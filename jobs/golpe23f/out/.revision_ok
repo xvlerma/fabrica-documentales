@@ -1,0 +1,25 @@
+{
+ "alcance": "global",
+ "desde": null,
+ "hasta": null,
+ "huella": "067d09e457d36e2f816098cf467e615849487085904c4f273109516bc3b725b4",
+ "planos_revisados": 427,
+ "recursos_con_archivo": 327,
+ "recursos_sin_archivo_local": 0,
+ "evidencias": {
+  "rotulos_evidencia.json": "",
+  "sincronia.txt": "08d629f58fa871c5ecfc93ef8e7702ac3361ca4ef08a940de8213fb713b4bec3"
+ },
+ "fecha": "2026-12-08T21:30:54",
+ "resultado": "OK",
+ "fallos": 0,
+ "avisos_provisionales": 4,
+ "no_evaluable": null,
+ "no_evaluado": [],
+ "indicadores": [
+  "archivo real 13 % (mínimo 55 %): sin metraje real no hay autoridad documental",
+  "material en movimiento 46 % (mínimo 50 %): todo quieto cansa",
+  "metraje de verdad 0 % (mínimo 15 %): parallax sobre foto fija no es movimiento real; hace falta vídeo de archivo o clip",
+  "grafismo de datos 2 % (mínimo 5 %): las cifras habladas se pierden"
+ ]
+}

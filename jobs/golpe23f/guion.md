@@ -138,7 +138,7 @@ Sabino insiste: «Pero tú has invocado el nombre de Su Majestad el Rey. ¿Por q
 
 Y Tejero cuelga. [D49]
 
-Fíjate en una cosa. Tejero, el hombre que ha entrado a tiros, no dice «actúo por el Rey». Dice «solo obedezco a Milans». Una frase que, en un consejo de guerra posterior, va a tener un peso enorme. Porque desde entonces, el teniente coronel puso a Milans, y no al Rey, en lo alto de la cadena. [V14: D49; sentencia CSJM 3-6-1982]
+Fíjate en una cosa. Tejero, el hombre que ha entrado a tiros, no dice «actúo por el Rey». Dice «solo obedezco a Milans». Según el relato, Tejero pone a Milans, y no al Rey, en lo alto de la cadena de mando. [V14: D49; sentencia CSJM 3-6-1982]
 
 ## 5 · Lo que sabía la Guardia Civil
 
@@ -148,7 +148,7 @@ El documento que sobrevive es un listado de cinco páginas. No hay valoraciones.
 
 Dieciocho veinte. Noticias por radio sobre las Cortes.
 
-Diecinueve diez. Según una emisora de la policía, la fuerza de la Guardia Civil que rodea el Parlamento se está retirando. Falso, como veremos. [D8]
+Diecinueve diez. Según una emisora de la policía, la fuerza de la Guardia Civil que rodea el Parlamento se está retirando. Los hechos lo desmentirán. [D8]
 
 Diecinueve veinte. Siete autobuses del Parque con personal. «Parece ser al mando del teniente coronel Tejero». [D8]
 
@@ -170,7 +170,7 @@ Y, a la misma hora, algo más. El teniente coronel Casinello, de la Guardia Civi
 
 Negando que haya ordenado nada. Esto es, a las ocho y cuarenta, Milans le dice al Rey, por teléfono, que no ha dado ninguna orden. Y, a la vez, las órdenes ya están en la calle.
 
-Quien miente aquí es Milans. O Milans y otro. O la Zarzuela, para cubrirse, cuando redacta su relato. La Guardia Civil, esa noche, solo anota lo que le dicen.
+Hay tres explicaciones posibles: que Milans mintiera al Rey, que la conversación no fuera exactamente así, o que el relato, escrito después, no sea del todo fiel. La Guardia Civil, esa noche, solo anota lo que le dicen.
 
 Y hay otra anotación que cuenta cómo funcionaba la desconfianza. A las ocho y cuarenta y cinco, «parece ser que el teniente Merlo, del Villaviciosa, está con una tanqueta en Televisión». Merlo dice que no acepta más órdenes que las de su coronel. «Posteriormente se sabe que está allí cumpliendo una "diana"». [D8]
 
@@ -182,9 +182,9 @@ Y, a las nueve y media, los militares se retiran de Prado del Rey, el centro de 
 
 A las diez y media de la noche, hora española, sale de la Zarzuela un télex. Es uno de los documentos más importantes de aquella noche. Y es corto. [D49: «21'35 Zulú, 22'35 hora oficial española»]
 
-Dice, en esencia, tres cosas. Que, ante la situación creada por los sucesos del Palacio del Congreso, y para evitar cualquier posible confusión, el Rey ha ordenado a las autoridades civiles y a la Junta de Jefes de Estado Mayor que tomen las medidas necesarias para mantener el orden constitucional dentro de la legalidad vigente. Que cualquier medida de carácter militar que tuviera que tomarse debe contar con la aprobación de la Junta. Y que lo firma el Rey. [D49: texto del télex, parafraseado]
+Dice, en esencia, tres cosas. Que, ante la situación creada por los sucesos del Palacio del Congreso, y para evitar cualquier posible confusión, el Rey ha ordenado a las autoridades civiles y a la Junta de Jefes de Estado Mayor que tomen las medidas necesarias para mantener el orden constitucional dentro de la legalidad vigente. Que cualquier medida de carácter militar que tuviera que tomarse debe contar con la aprobación de la Junta. Y lo emite la Zarzuela en nombre del Rey. [D49: texto del télex, parafraseado]
 
-La frase está pensada para impedir que un capitán general pueda decir «yo creía que el Rey quería esto». Ahora no podrá decirlo. Si quiere moverse, necesita el visto bueno de la Junta. Y la Junta, desde el primer momento, ha dicho que no.
+La frase está pensada para impedir que un capitán general pueda decir «yo creía que el Rey quería esto». Ahora no podrá decirlo. Si quiere moverse, necesita el visto bueno de la Junta. Y la Junta, según el relato, ya está dirigiendo la respuesta militar.
 
 Pero hay un detalle: ese télex sale a las diez y media. Cuatro horas después del asalto.
 
@@ -202,13 +202,13 @@ Armada insiste en su solución.
 
 ¿Y cuál es esa solución? La han contado durante años los testigos. Armada entra en el Congreso, habla con Tejero, ofrece un Gobierno de concentración, con él como presidente y figuras de casi todos los partidos, incluidos los socialistas, y consigue que los guardias salgan sin que se derrame sangre. [V17: relato recogido en la sentencia del CSJM y por la historiografía; no está en D49]
 
-Visto así, no es un golpe. Es una mediación. Y esa es exactamente la tesis con la que se defendió Armada en el juicio: «solo quise evitar un derramamiento de sangre». [V18: defensa de Armada ante el CSJM]
+Visto así, no es un golpe. Es una mediación. Y esa es, en esencia, la tesis con la que se defendió Armada en el juicio: que solo pretendía evitar un derramamiento de sangre. [V18: defensa de Armada ante el CSJM]
 
-Pero el problema de esa tesis es doble. Primero: ¿por qué tenía que ofrecer ministros para mediar? Segundo: ¿por qué un militar de alto rango, sin ninguna orden del Rey ni del Gobierno, se presenta a negociar con los golpistas en nombre de un plan que ya conocía Milans?
+Pero el problema de esa tesis es doble. Primero: ¿por qué tenía que ofrecer ministros para mediar? Segundo: ¿por qué un militar de alto rango, sin ninguna orden del Rey ni del Gobierno, se presenta a negociar con los golpistas con un plan que Milans conocía?
 
 El relato de la Zarzuela cuenta que Sabino le prohíbe expresamente hablar a los diputados en nombre del Rey. Y le arranca algo más: «su palabra de honor de que no lo hará». [D49: «SABINO le dice que de ninguna manera S.M. autoriza a dirigirse a los Diputados en su nombre. Le arranca su palabra de honor de que no lo hará»]
 
-Es una escena casi teatral. El hombre que lleva treinta años a la sombra del Rey, ahora a punto de entrar en el Congreso, y el secretario general del Rey, que no se fía, le obliga a prometer.
+Es una escena casi teatral. El hombre que fue durante años el consejero más cercano del Rey, ahora a punto de entrar en el Congreso, y el secretario general del Rey, que no se fía, le obliga a prometer.
 
 Y Armada entra.
 
@@ -224,7 +224,7 @@ Aquí encontramos la primera gran grieta en la versión oficial. ¿Un mediador o
 
 Y la defensa de Armada: un mediador, precisamente porque media, ofrece lo que sea.
 
-Los dos argumentos son compatibles con los hechos. Lo que no es compatible con ninguno es la versión que dieron, en tribunales, Milans y Tejero: que Armada era el cerebro. Y que el Rey lo sabía.
+Los dos argumentos son compatibles con los hechos. Lo que ninguno de los dos prueba es lo que sostuvieron en el juicio Milans y Tejero: que Armada era el cerebro.
 
 ## 8 · El mensaje
 
@@ -236,7 +236,7 @@ A las doce de la noche, el Rey entra en su despacho con uniforme de capitán gen
 
 A las doce y media, el vídeo sale hacia Televisión. A la una y doce, según el relato, el mensaje sale al aire. [D49: «01'12 del 24-2-81: Sale al aire el mensaje»]
 
-Es el mensaje que todo el mundo conoce. El Rey, serio, de uniforme, con las manos juntas. Dice que ha ordenado a las autoridades civiles y a la Junta de Jefes de Estado Mayor que tomen las medidas necesarias para mantener el orden constitucional. Y que la Corona no puede tolerar acciones o actitudes de quienes pretendan interrumpir por la fuerza el proceso democrático. [V19: texto del mensaje de S.M. el Rey, 24-2-1981; paráfrasis]
+Es el mensaje que todo el mundo conoce. El Rey, serio, de uniforme. Dice que ha ordenado a las autoridades civiles y a la Junta de Jefes de Estado Mayor que tomen las medidas necesarias para mantener el orden constitucional. Y que la Corona no puede tolerar acciones o actitudes de quienes pretendan interrumpir por la fuerza el proceso democrático. [V19: texto del mensaje de S.M. el Rey, 24-2-1981; paráfrasis]
 
 Pero lo importante no es el mensaje. Lo importante es lo que viene después.
 

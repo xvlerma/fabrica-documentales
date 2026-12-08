@@ -10,3 +10,9 @@ Hallazgos: búsqueda inicial no encuentra vídeo/foto del 23-F con licencia libr
 4. Imágenes IA Weave (6C; GPT Image 2.6 para personas/uniformes; tope 120 créditos): validar 5 escenas difíciles (guardias civiles 1981 con tricornio, sala del Congreso 1981, tanque Brunete/Valencia, despacho Zarzuela, teléfono/télex) antes de tandas; cero anacronismos; QC imagen a imagen.
 5. Música con ficha (Mixkit por defecto; Scott Buckley si cinematográfico).
 Después: job.json real (build.py estilo jobs/rumasa/build.py, anclas por frase de voz_textos.json), puertas.py recursos, casting, revision/coherencia/licencias, ensayo, prevuelo, UN render, revisión cruzada, miniatura/título en vidIQ (Chrome externo), subida privada→pública.
+
+## 8-12-2026 · Subida privada (Studio, Chrome externo)
+- Revisión cruzada: APROBADO (misma instancia, tres perspectivas; no independiente). Puerta fase0 `publicar`: OK (evidencia vidIQ 8-12-2026: «23-F» 9.008 búsquedas/mes, competencia media).
+- Subido en PRIVADO el MP4 verificado (SHA-256 724a53fc…ab4a, comprobado en el navegador antes de inyectar). Un primer intento con datos duplicados se canceló antes de terminar y no quedó vídeo.
+- Título: «23-F: ¿Quién sabía qué? Los papeles desclasificados del golpe» · Miniatura A · .srt publicado · pantalla final (suscripción + 2 vídeos) · «No creado para niños» · Uso de IA: Sí.
+- Pendiente: comprobaciones de Studio, pasar el MISMO vídeo a Público, comentario fijado, mid-rolls.

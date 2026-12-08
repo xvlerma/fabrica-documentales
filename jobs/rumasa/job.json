@@ -2027,11 +2027,11 @@
    "url": "jobs/rumasa/voces/v24.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/espana_enferma.jpg",
+     "ai": "jobs/rumasa/ai/rueda_juzgado.jpg",
      "at": "Allí, según la prensa, le pierden "
     },
     {
-     "ai": "jobs/rumasa/ai/rueda_juzgado.jpg",
+     "ai": "jobs/rumasa/ai/punetazo.jpg",
      "at": "Comienza a jugar al gato y al rató"
     }
    ],
@@ -2048,7 +2048,7 @@
    "url": "jobs/rumasa/voces/v24.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/punetazo.jpg",
+     "ai": "jobs/rumasa/ai/tv_salon.jpg",
      "at": "Desde ese momento, cuenta la prens"
     }
    ],
@@ -2223,7 +2223,7 @@
    "url": "jobs/rumasa/voces/v28.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/tv_salon.jpg",
+     "ai": "jobs/rumasa/ai/aeropuerto_carrera.jpg",
      "at": "El señor tenía tantos trajes que p"
     }
    ],
@@ -2244,7 +2244,10 @@
      "at": "Según el Independent, llegó a esta"
     },
     {
-     "ai": "jobs/rumasa/ai/aeropuerto_carrera.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Según el Independent, llegó a estar implicado en unos mil quinientos procesos judiciales a lo largo de su vida."
+     },
      "at": "Según el Independent, llegó a esta"
     }
    ],
@@ -2790,7 +2793,7 @@
      "at": "Una red de marcas muy conocidas: C"
     },
     {
-     "ai": "jobs/rumasa/ai/presidenta_familia.jpg",
+     "ai": "jobs/rumasa/ai/fabrica_vacia.jpg",
      "at": "Según la prensa, unas dieciséis mi"
     }
    ],
@@ -2849,7 +2852,7 @@
      "at": "El doce de enero de mil noveciento"
     },
     {
-     "ai": "jobs/rumasa/ai/fabrica_vacia.jpg",
+     "ai": "jobs/rumasa/ai/fans_estadio.jpg",
      "at": "Es la primera mujer que preside un"
     }
    ],
@@ -2927,7 +2930,7 @@
    "url": "jobs/rumasa/voces/v41.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/hijos_banquillo.jpg",
+     "ai": "jobs/rumasa/ai/molino_holandes.jpg",
      "at": "Pero en los años dos mil, la cosa "
     },
     {
@@ -2939,7 +2942,7 @@
      "at": "Para financiarse, Nueva Rumasa emp"
     },
     {
-     "ai": "jobs/rumasa/ai/molino_holandes.jpg",
+     "ai": "jobs/rumasa/ai/fabrica_vacia.jpg",
      "at": "Miles de ahorradores"
     }
    ],
@@ -2964,11 +2967,11 @@
      "at": "Todo se viene abajo en febrero de "
     },
     {
-     "ai": "jobs/rumasa/ai/fans_estadio.jpg",
+     "ai": "jobs/rumasa/ai/molino_holandes.jpg",
      "at": "El diecisiete, diez de las empresa"
     },
     {
-     "ai": "jobs/rumasa/ai/presidenta_familia.jpg",
+     "ai": "jobs/rumasa/ai/fans_estadio.jpg",
      "at": "Clesa, Garvey, Hotasa, Dhul, Elgor"
     }
    ],
@@ -3006,11 +3009,14 @@
      "at": "El Rayo se hunde con el grupo."
     },
     {
-     "ai": "jobs/rumasa/ai/hijos_banquillo.jpg",
+     "ai": "jobs/rumasa/ai/molino_holandes.jpg",
      "at": "Los jugadores llevan meses sin cob"
     },
     {
-     "ai": "jobs/rumasa/ai/fans_estadio.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Y los aficionados arrancan las letras del nombre de Teresa Rivero de la fachada del estadio."
+     },
      "at": "Y los aficionados arrancan las let"
     }
    ],
@@ -3027,7 +3033,10 @@
    "url": "jobs/rumasa/voces/v41.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/molino_holandes.jpg",
+     "card": {
+      "type": "quote",
+      "text": "La historia, además, no acaba ahí."
+     },
      "at": "La historia, además, no acaba ahí."
     },
     {
@@ -3035,7 +3044,10 @@
      "at": "En dos mil dieciocho, la Audiencia"
     },
     {
-     "ai": "jobs/rumasa/ai/presidenta_familia.jpg",
+     "card": {
+      "type": "quote",
+      "text": "En dos mil veinte, el Tribunal Supremo confirma esa pena."
+     },
      "at": "En dos mil veinte, el Tribunal Sup"
     }
    ],
@@ -3052,7 +3064,10 @@
    "url": "jobs/rumasa/voces/v42.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/fabrica_vacia.jpg",
+     "card": {
+      "type": "quote",
+      "text": "La justicia llegó tarde."
+     },
      "at": "La justicia llegó tarde."
     },
     {
@@ -3064,7 +3079,10 @@
      "at": "siete años y cuatro meses"
     },
     {
-     "ai": "jobs/rumasa/ai/molino_holandes.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Capitales y alzamiento de bienes en la captación de pagarés de Nueva Rumasa entre dos mil nueve y dos mil once."
+     },
      "at": "capitales y alzamiento de bienes e"
     },
     {
@@ -3117,10 +3135,7 @@
      "at": "Una sentencia del Tribunal Superio"
     },
     {
-     "card": {
-      "type": "quote",
-      "text": "El Supremo, defiende la Abogacía del Estado, lo había avalado."
-     },
+     "ai": "jobs/rumasa/ai/hijos_banquillo.jpg",
      "at": "El Supremo, defiende la Abogacía d"
     }
    ],
@@ -3137,10 +3152,7 @@
    "url": "jobs/rumasa/voces/v43.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "O sea, que el fantasma de Ruiz-Mateos sigue en los tribunales, casi cuarenta años después de la expropiación."
-     },
+     "ai": "jobs/rumasa/ai/presidenta_familia.jpg",
      "at": "O sea, que el fantasma de Ruiz-Mat"
     }
    ],
@@ -3189,10 +3201,7 @@
      "at": "Ruiz-Mateos, ya octogenario, se de"
     },
     {
-     "card": {
-      "type": "quote",
-      "text": "Los hijos, a su vez, acaban pagando la factura penal, como ya hemos visto."
-     },
+     "ai": "jobs/rumasa/ai/hijos_banquillo.jpg",
      "at": "Los hijos, a su vez, acaban pagand"
     }
    ],
@@ -3209,10 +3218,7 @@
    "url": "jobs/rumasa/voces/v44.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "Y hay, otra vez, un giro casi literario."
-     },
+     "ai": "jobs/rumasa/ai/presidenta_familia.jpg",
      "at": "Y hay, otra vez, un giro casi lite"
     },
     {

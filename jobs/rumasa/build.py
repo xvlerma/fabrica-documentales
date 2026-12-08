@@ -244,14 +244,16 @@ ARC = {g: [] for g in POOLS}
 _kf = lambda sh: sh.get('ai') or sh.get('image') or sh.get('url') or (('q:' + sh['card'].get('text', '')) if sh.get('card', {}).get('type') == 'quote' else None)
 _seq = [(n, i) for n in sorted(U) for i in range(len(U[n]))]
 _vistos = {}; _borrar = set()
+BAN = {24: {'espana_enferma'}, 37: {'presidenta_familia'}, 38: {'fabrica_vacia', 'presidenta_familia', 'hijos_banquillo', 'molino_holandes', 'montana_expedientes', 'obreros_abejas'}, 41: {'presidenta_familia', 'hijos_banquillo'}, 42: {'fabrica_vacia', 'presidenta_familia'}}
+_banned = lambda n, k: bool(k) and any(AI.get(b) == k for b in BAN.get(n, ()))
 for j, (n, i) in enumerate(_seq):
     p, s, sh = U[n][i]
     k = _kf(sh)
     if not k: continue
     prev3 = {_kf(U[a][b][2]) for a, b in _seq[max(0, j - 3):j] if (a, b) not in _borrar} - {None}
     nxt3 = {_kf(U[a][b][2]) for a, b in _seq[j + 1:j + 4]} - {None}
-    if k == '__POOL__' or (not k.startswith('q:') and _vistos.get(k, 0) >= 3) or k in prev3:
-        g = _grupo(n); ok = lambda key: key not in prev3 and key not in nxt3 and _vistos.get(key, 0) < 3
+    if k == '__POOL__' or _banned(n, k) or (not k.startswith('q:') and _vistos.get(k, 0) >= 3) or k in prev3:
+        g = _grupo(n); ok = lambda key: not _banned(n, key) and key not in prev3 and key not in nxt3 and _vistos.get(key, 0) < 3
         cand = [c for c in POOLS[g] if ok(AI[c])]
         new = None
         if cand:

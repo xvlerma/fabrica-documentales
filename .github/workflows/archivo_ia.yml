@@ -1,0 +1,22 @@
+name: archivo_ia
+on:
+  workflow_dispatch:
+    inputs:
+      job: {description: 'id del trabajo', required: true, default: 'rumasa'}
+      ident: {description: 'identificador de Internet Archive', required: true}
+      fichero: {description: 'nombre del mp4', required: true}
+permissions: {contents: write}
+jobs:
+  ia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q faster-whisper
+      - env: {J: '${{ inputs.job }}', I: '${{ inputs.ident }}', F: '${{ inputs.fichero }}'}
+        run: python3 fabrica/ia_transcribe.py jobs/"$J" "$I" "$F"
+      - if: always()
+        run: |
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add jobs/${{ inputs.job }}/archivo; git diff --cached --quiet || git commit -qm "archivo IA: ${{ inputs.ident }}"
+          git pull -q --rebase origin main && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:main

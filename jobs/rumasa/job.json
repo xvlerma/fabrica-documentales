@@ -2,6 +2,2879 @@
  "id": "rumasa",
  "title": "Rumasa: el día que el Estado expropió el mayor grupo empresarial (1983)",
  "channel": "DocuVox",
- "stage": "recursos",
- "rev": 1
+ "stage": "cast",
+ "perfil": "editorial",
+ "align": true,
+ "align_model": "small",
+ "no_pad": true,
+ "reuse": {
+  "max": 2,
+  "gap": 420
+ },
+ "auto_sfx": {},
+ "sfx_max": 0,
+ "max_shot": 9.5,
+ "partir_largos": false,
+ "min_shot": 1.6,
+ "anchor_lead": 0.1,
+ "theme": {
+  "base": "guerra_moderna",
+  "grade": "neutro",
+  "dim": [
+   158,
+   158,
+   150
+  ]
+ },
+ "music": {
+  "tema": {
+   "url": "assets/musica/albeniz_leyenda_musopen.ogg",
+   "fuente": "wikimedia",
+   "title": "Asturias (Leyenda), Suite española op. 47 — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación de Musopen",
+   "license": "Dominio público",
+   "page": "https://commons.wikimedia.org/wiki/File:Isaac_Albeniz_-_suite_espanola_op._47_-_leyenda.ogg",
+   "revisado": true
+  },
+  "capitulo": {
+   "url": "assets/musica/granados_goyescas_intermezzo_usmb.ogg",
+   "fuente": "wikimedia",
+   "title": "Intermezzo de Goyescas — Enrique Granados",
+   "credit": "Enrique Granados (composición) · U.S. Marine Band",
+   "license": "Dominio público (obra del Gobierno de EE. UU.)",
+   "page": "https://commons.wikimedia.org/wiki/File:Intermezzo_from_Goyescas_-_U.S._Marine_Band.ogg",
+   "revisado": true
+  },
+  "tension": {
+   "url": "assets/musica/albeniz_rondena_iberia.ogg",
+   "fuente": "wikimedia",
+   "title": "Rondeña (Iberia) — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación CC0",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Albéniz_-_Rondeña_from_Iberia.ogg",
+   "revisado": true
+  },
+  "clima": {
+   "mixkit": "https://assets.mixkit.co/music/188/188.mp3",
+   "title": "Echoes",
+   "artist": "Andrew Ev",
+   "min_secs": 120
+  }
+ },
+ "audio": {
+  "voice_db": -20,
+  "bed_db": {},
+  "inter_db": -22,
+  "pause_stretch": 1.0,
+  "pause_cap": 1.0,
+  "gap_n": 1.1,
+  "gap_q": 1.0,
+  "duck": {
+   "up": -21,
+   "down": -29.5,
+   "attack": 0.3,
+   "release": 1.1,
+   "hold": 0.5,
+   "nivelar_k": 1.0,
+   "max_boost": 15,
+   "trim": {
+    "capitulo": 1.5,
+    "tension": 0.5
+   }
+  }
+ },
+ "tempo": 1.0,
+ "parts": 2,
+ "codec": "hevc",
+ "max_kbps": 750,
+ "audio_kbps": "112k",
+ "intro": [
+  "assets/intro/docuvox.mp4"
+ ],
+ "seed": 1983,
+ "seguro": true,
+ "chapters": [
+  {
+   "unit": 1,
+   "title": "Apertura"
+  },
+  {
+   "unit": 8,
+   "title": "La colmena"
+  },
+  {
+   "unit": 19,
+   "title": "El imperio de las pesetas"
+  },
+  {
+   "unit": 28,
+   "title": "El cerco"
+  },
+  {
+   "unit": 34,
+   "title": "Las cuentas"
+  },
+  {
+   "unit": 43,
+   "title": "La noche del miércoles"
+  },
+  {
+   "unit": 51,
+   "title": "Dos versiones"
+  },
+  {
+   "unit": 60,
+   "title": "El Congreso"
+  },
+  {
+   "unit": 66,
+   "title": "La fuga"
+  },
+  {
+   "unit": 74,
+   "title": "El circo"
+  },
+  {
+   "unit": 82,
+   "title": "El escaño"
+  },
+  {
+   "unit": 88,
+   "title": "La factura"
+  },
+  {
+   "unit": 96,
+   "title": "El absuelto"
+  },
+  {
+   "unit": 100,
+   "title": "La marquesa y el Rayo"
+  },
+  {
+   "unit": 107,
+   "title": "La caída"
+  },
+  {
+   "unit": 112,
+   "title": "El veredicto"
+  },
+  {
+   "unit": 116,
+   "title": "El embargo"
+  },
+  {
+   "unit": 121,
+   "title": "Lo que queda"
+  }
+ ],
+ "units": [
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Madrid. Noche del miércoles veintitrés de febrero de mil novecientos ochenta y tres. Dos años exactos después del golpe del veintitrés de febrero, un Consejo de Ministros aprueba un decreto-ley que va a cambiar su historia.",
+   "url": "jobs/rumasa/voces/v00.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/consejo_noche.jpg",
+     "kw": "MADRID · 23 DE FEBRERO DE 1983",
+     "kw_at": 0.4,
+     "kw_dur": 3.0,
+     "at": "Madrid."
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Real Decreto-ley 2/1983",
+      "role": "23 de febrero de 1983 · expropiación de las empresas del grupo Rumasa"
+     },
+     "at": "Noche del miércoles veintitrés de "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    13.5
+   ]
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Esa noche, el Estado se queda con una veintena de bancos, grandes almacenes, bodegas, hoteles, una constructora, una firma de lujo… de golpe. Con todo.",
+   "url": "jobs/rumasa/voces/v00.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Lo que se quedó el Estado",
+      "items": [
+       [
+        "Bancos",
+        "una veintena"
+       ],
+       [
+        "Grandes almacenes",
+        "Galerías Preciados"
+       ],
+       [
+        "Bodegas y hoteles",
+        "Garvey, Hotasa…"
+       ],
+       [
+        "Constructora y lujo",
+        "Hispano Alemana, Loewe"
+       ]
+      ]
+     },
+     "at": "Esa noche, el Estado se queda con "
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/galerias_callao_1974.jpg",
+     "at": "de golpe."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    13.5,
+    10.963
+   ]
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Su dueño es uno de los empresarios más poderosos del país. Y a la mañana siguiente se entera de que ya no es el dueño de nada.",
+   "url": "jobs/rumasa/voces/v00.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "José María Ruiz-Mateos",
+      "role": "Presidente de Rumasa · Jerez, 1931"
+     },
+     "at": "Su dueño es uno de los empresarios"
+    },
+    {
+     "ai": "jobs/rumasa/ai/telefono_medianoche.jpg",
+     "at": "Y a la mañana siguiente se entera "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    24.462,
+    7.858
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Spoiler: durante los treinta y dos años siguientes se vestirá de Superman, intentará pegar a un exministro delante de las cámaras, se fugará a Londres, saldrá de un juzgado con gabardina y peluca y fundará su propio partido. Todo para recuperar una abeja.",
+   "url": "jobs/rumasa/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/tv_salon.jpg",
+     "at": "Spoiler"
+    },
+    {
+     "ai": "jobs/rumasa/ai/punetazo.jpg",
+     "at": "intentará pegar"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/londres_1983.jpg",
+     "lt": [
+      "City de Londres · 1983",
+      "Geograph · Ben Brooksbank · CC BY-SA 2.0"
+     ],
+     "lt_at": 0.4,
+     "at": "se fugará a Londres"
+    },
+    {
+     "ai": "jobs/rumasa/ai/urnas_1989.jpg",
+     "at": "fundará su propio partido"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Pero antes de reírnos conviene hacerse una pregunta seria. ¿Aquella noche el Gobierno de Felipe González rescató a miles de trabajadores y ahorradores de un gigante con los pies de barro? ¿O se quedó con un imperio privado a golpe de decreto, pagando cero pesetas por acción y con el aplauso, además, del Tribunal Constitucional?",
+   "url": "jobs/rumasa/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/balanza.jpg",
+     "at": "Pero antes de reírnos conviene hac"
+    },
+    {
+     "card": {
+      "type": "versus",
+      "title": "La pregunta",
+      "left": {
+       "name": "¿Un rescate?",
+       "lines": [
+        "miles de trabajadores y ahorradores"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      },
+      "right": {
+       "name": "¿Un despojo?",
+       "lines": [
+        "un imperio privado a golpe de decreto"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      }
+     },
+     "at": "¿Aquella noche el Gobierno de Feli"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    20.108
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Las dos versiones tienen pruebas. Y las dos tienen un problema. Lo vamos a contar entero: de una bodega de Jerez a la Audiencia Nacional.",
+   "url": "jobs/rumasa/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Las dos versiones tienen pruebas",
+      "role": "Y las dos tienen un problema"
+     },
+     "at": "Las dos versiones tienen pruebas."
+    },
+    {
+     "ai": "jobs/rumasa/ai/jerez_bodega.jpg",
+     "at": "Y las dos tienen un problema."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    20.108,
+    9.732
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 30.0
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Todo empieza con vino. Y con un apellido: Ruiz-Mateos.",
+   "url": "jobs/rumasa/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/jerez_bodega.jpg",
+     "at": "Todo empieza con vino."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    3.541
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] José María Ruiz-Mateos nace en mil novecientos treinta y uno. Su padre es un pequeño almacenista de vinos de Jerez, con negocio originario de Rota.",
+   "url": "jobs/rumasa/voces/v03.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/jerez_1981.jpg",
+     "lt": [
+      "Jerez de la Frontera · 1981",
+      "Foto: LBM1948 · CC BY-SA 4.0"
+     ],
+     "lt_at": 0.4,
+     "at": "José María Ruiz-Mateos nace en mil"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    3.541,
+    11.392
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Estudia con los salesianos de Ronda. Se hace profesor mercantil en la Escuela de Comercio de Jerez. Y tiene una idea muy sencilla. Si Jerez produce vino, él necesitará más vino. Y para tener más vino, tendrá que comprar más bodegas.",
+   "url": "jobs/rumasa/voces/v03.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/bodega_zoilo_2021.jpg",
+     "at": "Estudia con los salesianos de Rond"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    14.933,
+    15.92
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] En mil novecientos sesenta y uno funda Rumasa, Ruiz-Mateos Sociedad Anónima, con trescientas mil pesetas de capital.",
+   "url": "jobs/rumasa/voces/v03.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Rumasa",
+      "events": [
+       [
+        "1931",
+        "Nace Ruiz-Mateos"
+       ],
+       [
+        "1961",
+        "Funda Rumasa"
+       ],
+       [
+        "1964",
+        "Compra su primer banco"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "En mil novecientos sesenta y uno f"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    30.854,
+    7.946
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Trescientas mil pesetas. Hoy, eso no da ni para un piso de estudiantes en Jerez. Ni siquiera entonces daba para un imperio. Pero él tenía algo mejor que capital: una red de amigos.",
+   "url": "jobs/rumasa/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 300000,
+      "label": "pesetas de capital · fundación de Rumasa, 1961"
+     },
+     "at": "Trescientas mil pesetas."
+    },
+    {
+     "ai": "jobs/rumasa/ai/globo_contable.jpg",
+     "at": "Ni siquiera entonces daba para un "
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Los años sesenta son los del despegue de la economía española. El régimen de Franco abre la mano con el crédito y la exportación, y en los gobiernos entran tecnócratas, muchos vinculados al Opus Dei.",
+   "url": "jobs/rumasa/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Años sesenta",
+      "role": "Despegue económico de España · tecnócratas en el Gobierno"
+     },
+     "at": "Los años sesenta son los del despe"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    12.745
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Ruiz-Mateos es supernumerario del Opus desde mil novecientos sesenta y tres. Y el Opus, que conoce a empresarios y conoce a políticos, hace de puente. Es lo que cuentan varios estudios y la prensa de la época.",
+   "url": "jobs/rumasa/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Supernumerario del Opus",
+      "role": "Desde 1963 · puente entre empresarios y políticos"
+     },
+     "at": "Ruiz-Mateos es supernumerario del "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    12.745,
+    13.926
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] No hace falta creer en conspiraciones para entender que, en una España de pocos empresarios y mucho permiso administrativo, tener acceso a los despachos es medio negocio. El otro medio es tener el dinero. Y el dinero está en los bancos.",
+   "url": "jobs/rumasa/voces/v05.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/inspector_lupa.jpg",
+     "at": "No hace falta creer en conspiracio"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    26.671,
+    16.071
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] En mil novecientos sesenta y cuatro, Rumasa compra su primer banco: el Banco de Jerez.",
+   "url": "jobs/rumasa/voces/v05.mp3",
+   "shots": [
+    {
+     "url": "jobs/rumasa/archivo/ia/clips/td84_banco_de_jerez.mp4",
+     "title": "Telediario 1 · TVE 1 · 23-2-1984",
+     "lt": [
+      "Telediario de TVE · 23 de febrero de 1984",
+      "RTVE · Internet Archive · CC BY 4.0"
+     ],
+     "lt_at": 0.5,
+     "fuente": "archive",
+     "revisado": true,
+     "license": "CC BY 4.0",
+     "page": "https://archive.org/details/telediario-1-2321984-tve-1-rtve.es",
+     "credit": "RTVE · Telediario 1, TVE 1, 23 de febrero de 1984 (Internet Archive, CC BY 4.0)",
+     "at": "En mil novecientos sesenta y cuatr"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    42.742,
+    5.93
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Esa es la clave del modelo. Un grupo con bodegas, hoteles y almacenes… y con bancos propios que financian a las bodegas, a los hoteles y a los almacenes. Un círculo perfecto. Hasta que alguien mira dentro.",
+   "url": "jobs/rumasa/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "El círculo del modelo",
+      "items": [
+       [
+        "Bodegas",
+        "financiadas por los bancos del grupo"
+       ],
+       [
+        "Hoteles",
+        "financiados por los bancos del grupo"
+       ],
+       [
+        "Almacenes",
+        "financiados por los bancos del grupo"
+       ]
+      ]
+     },
+     "at": "Esa es la clave del modelo."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    48.672,
+    15.168
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Y la abeja. Que no se nos olvide la abeja: era el símbolo del grupo. Un imperio con una colmena por emblema. Y cuando todo acabó, hasta un magistrado titulaba su artículo con aquello de la abeja aguijoneada.",
+   "url": "jobs/rumasa/voces/v06.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/abeja_ruinas.jpg",
+     "at": "Y la abeja."
+    },
+    {
+     "ai": "jobs/rumasa/ai/colmena_monte.jpg",
+     "at": "un magistrado"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Entre mil novecientos setenta y uno y mil novecientos ochenta y dos, Rumasa crece de manera vertiginosa.\n\nLa crisis del petróleo de mil novecientos setenta y tres hunde a la banca, y Rumasa aprovecha: compra el Banco del Noroeste, que entonces era el segundo banco industrial español.",
+   "url": "jobs/rumasa/voces/v07.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/colmena_monte.jpg",
+     "at": "Entre mil novecientos setenta y un"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/banco_de_espana_cibeles.jpg",
+     "at": "La crisis del petróleo de mil nove"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    17.197
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Después vienen los grandes almacenes Galerías Preciados. La firma de lujo Loewe. Mantequerías Leonesas. Bodegas como Paternina, Garvey, Dry Sack, Segura Viudas. La cadena Hotasa. Constructoras como Hispano Alemana. Seguros Minerva. Y Banco Atlántico, uno de los diez primeros de España.",
+   "url": "jobs/rumasa/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "El imperio",
+      "items": [
+       [
+        "Galerías Preciados",
+        "grandes almacenes"
+       ],
+       [
+        "Loewe",
+        "lujo"
+       ],
+       [
+        "Bodegas",
+        "Paternina, Garvey, Dry Sack, Segura Viudas"
+       ],
+       [
+        "Hotasa",
+        "hoteles"
+       ],
+       [
+        "Banco Atlántico",
+        "banca"
+       ]
+      ]
+     },
+     "at": "Después vienen los grandes almacen"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    17.197,
+    19.766
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] En mil novecientos ochenta y dos, el grupo factura, según sus propias cifras, trescientos cincuenta mil millones de pesetas: el uno coma ocho por ciento del producto interior bruto.\n\nDa trabajo a unas sesenta mil personas. Otras fuentes hablan de sesenta y cinco mil. Y de empresas, las cifras bailan: unas cuatrocientas, unas setecientas, otras doscientas treinta. Depende de si se cuentan sociedades en activo o todas las inscritas.",
+   "url": "jobs/rumasa/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 350000,
+      "label": "millones de pesetas · facturación del grupo en 1982, según sus propias cifras"
+     },
+     "at": "En mil novecientos ochenta y dos, "
+    },
+    {
+     "ai": "jobs/rumasa/ai/obreros_abejas.jpg",
+     "at": "Da trabajo a unas sesenta mil pers"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 60000,
+      "label": "personas empleadas · otras fuentes hablan de 65.000"
+     },
+     "at": "Otras fuentes hablan de sesenta y "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    36.963,
+    25.997
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] O sea, que el imperio era tan grande que ni siquiera hay acuerdo sobre cuántas empresas tenía. Eso, en sí mismo, ya es un dato.",
+   "url": "jobs/rumasa/voces/v08.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "¿Cuántas empresas?",
+      "left": {
+       "name": "Unas 200-400",
+       "lines": [
+        "según cómo se cuenten"
+       ],
+       "color": [
+        214,
+        150,
+        60
+       ]
+      },
+      "right": {
+       "name": "Hasta unas 700",
+       "lines": [
+        "sociedades inscritas"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "O sea, que el imperio era tan gran"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Y ahí está la primera pista de lo que vendrá. Porque el Banco de España llevaba tiempo mirando a Rumasa con cara de preocupación.",
+   "url": "jobs/rumasa/voces/v09.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/banco_de_espana_cibeles.jpg",
+     "at": "Y ahí está la primera pista de lo "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    8.052
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Estas son las tres cosas que le inquietaban. Primera: los bancos del grupo prestaban sobre todo a otras empresas del propio grupo. Segunda: las cuentas que llegaban a la supervisión no cuadraban. Tercera: se negaban a hacer las auditorías externas que se les pedía.",
+   "url": "jobs/rumasa/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Lo que inquietaba al Banco de España",
+      "items": [
+       [
+        "1",
+        "Los bancos del grupo prestaban a empresas del propio grupo"
+       ],
+       [
+        "2",
+        "Las cuentas no cuadraban"
+       ],
+       [
+        "3",
+        "Se negaban a las auditorías externas"
+       ]
+      ]
+     },
+     "at": "Estas son las tres cosas que le in"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    8.052,
+    18.358
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] A finales de enero de mil novecientos ochenta y tres, Rumasa rescinde el contrato con su auditora, Arthur Andersen.",
+   "url": "jobs/rumasa/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Finales de enero de 1983",
+      "role": "Rumasa rescinde el contrato con su auditora, Arthur Andersen"
+     },
+     "at": "A finales de enero de mil novecien"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    26.41,
+    7.445
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] El momento no puede ser peor. Porque en España acaba de ganar las elecciones el Pesóe, con mayoría absoluta. Y su ministro de Economía se llama Miguel Boyer.",
+   "url": "jobs/rumasa/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Miguel Boyer",
+      "role": "Ministro de Economía y Hacienda · PSOE, mayoría absoluta"
+     },
+     "at": "El momento no puede ser peor."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    33.855,
+    11.585
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[serious] El nuevo Gobierno hereda una economía enferma. Y un equipo económico, con Miguel Boyer en Economía y Hacienda, Carlos Solchaga en Industria y Mariano Rubio en la cúpula del Banco de España.\n\nEs el equipo de los «pragmáticos»: socialistas con corbata y calculadora. Y entre sus primeros problemas hay un gigante con bancos propios al que el supervisor no consigue auditar.",
+   "url": "jobs/rumasa/voces/v10.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/espana_enferma.jpg",
+     "at": "El nuevo Gobierno hereda una econo"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/boyer_1983.jpg",
+     "lt": [
+      "Miguel Boyer · 1983",
+      "Pool Moncloa · Gobierno de España"
+     ],
+     "lt_at": 0.4,
+     "at": "Y un equipo económico, con Miguel "
+    },
+    {
+     "ai": "jobs/rumasa/ai/rueda_prensa.jpg",
+     "at": "Es el equipo de los «pragmáticos»:"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    23.226
+   ]
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[serious] El dieciocho de febrero de mil novecientos ochenta y tres suena la primera alarma, según una investigación de El Cierre Digital. En los días siguientes, el ambiente se calienta.\n\nHay, además, una reunión entre Boyer y Ruiz-Mateos. Según contó años después gente del entorno del empresario, hablaron una sola vez cara a cara. Y el propio Ruiz-Mateos cuenta que Boyer sudaba como si estuviera en pleno agosto andaluz.\n\nNo llegan a un acuerdo.",
+   "url": "jobs/rumasa/voces/v10.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/inspector_lupa.jpg",
+     "at": "El dieciocho de febrero de mil nov"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Boyer y Ruiz-Mateos",
+      "role": "Una sola reunión cara a cara · no llegan a un acuerdo"
+     },
+     "at": "Hay, además, una reunión entre Boy"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    23.226,
+    26.363
+   ]
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[serious] Dos días después, Boyer lo explicaría así. La decisión se basaba en tres datos: la alta concentración de riesgos con sus propias empresas; la presentación de cuentas falseadas al Banco de España junto a la negativa a hacer a tiempo las auditorías de sus dieciocho entidades financieras; y una deuda fiscal que, hasta mil novecientos ochenta, había dejado de pagar a Hacienda: veinte mil seiscientos ochenta y nueve millones de pesetas.",
+   "url": "jobs/rumasa/voces/v10.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Los tres datos del Gobierno",
+      "items": [
+       [
+        "Riesgos",
+        "concentrados en sus propias empresas"
+       ],
+       [
+        "Cuentas",
+        "falseadas ante el Banco de España"
+       ],
+       [
+        "Auditorías",
+        "negativa a hacerlas a tiempo"
+       ]
+      ]
+     },
+     "at": "Dos días después, Boyer lo explica"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    49.589,
+    25.771
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] Veinte mil seiscientos ochenta y nueve millones de pesetas. Aquí el que tenga hijos que le pregunte a su hijo cuánto es eso. Spoiler: es muchísimo.",
+   "url": "jobs/rumasa/voces/v11.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 20689,
+      "label": "millones de pesetas · según la versión del Gobierno"
+     },
+     "at": "Veinte mil seiscientos ochenta y n"
+    },
+    {
+     "ai": "jobs/rumasa/ai/contribuyente.jpg",
+     "at": "Aquí el que tenga hijos que le pre"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Esa es la versión del Gobierno. La de Ruiz-Mateos será otra: que no había quiebra, que había persecución política, que lo que querían era el imperio. Y también eso tendrá defensores. Pero vayamos primero a la noche.",
+   "url": "jobs/rumasa/voces/v12.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Dos versiones",
+      "left": {
+       "name": "El Gobierno",
+       "lines": [
+        "cuentas falseadas",
+        "riesgo para los depositantes"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      },
+      "right": {
+       "name": "Ruiz-Mateos",
+       "lines": [
+        "no había quiebra",
+        "persecución política"
+       ],
+       "color": [
+        214,
+        150,
+        60
+       ]
+      }
+     },
+     "at": "Esa es la versión del Gobierno."
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B"
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] Hay un detalle contable que explica por qué el Banco de España no dormía tranquilo. Y es un truco tan sencillo que cabe en una frase.",
+   "url": "jobs/rumasa/voces/v13.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/globo_contable.jpg",
+     "at": "Hay un detalle contable que explic"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    8.885
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] Cuando Rumasa compraba una empresa, la anotaba en su balance por más de lo que había pagado. Así, el grupo parecía más grande y más sólido de lo que era. Según la versión del Gobierno en febrero del ochenta y tres, es lo que pasó con Galerías Preciados: al día siguiente de comprarla, el balance del grupo subió en once mil quinientos setenta y seis millones de pesetas.",
+   "url": "jobs/rumasa/voces/v13.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "El truco contable",
+      "left": {
+       "name": "Lo que pagaba",
+       "lines": [
+        "10.000"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      },
+      "right": {
+       "name": "Lo que anotaba",
+       "lines": [
+        "15.000"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      }
+     },
+     "at": "Cuando Rumasa compraba una empresa"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    8.885,
+    22.955
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Es como comprar un coche usado por diez mil euros, apuntarlo en tu patrimonio por quince mil y presumir ante el banco de lo bien que te va la vida. Funciona hasta que alguien te pide la factura.",
+   "url": "jobs/rumasa/voces/v14.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/globo_contable.jpg",
+     "at": "Es como comprar un coche usado por"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Y alguien la pidió. Mariano Rubio, subgobernador del Banco de España, llevaba años presionando. Según la revista británica The Spectator, en julio de mil novecientos ochenta, tras repetidas peticiones de Rubio, Ruiz-Mateos aceptó que una auditoría independiente revisara los bancos del grupo. Una auditoría que, por cierto, la ley española no exigía.",
+   "url": "jobs/rumasa/voces/v15.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/banco_de_espana_cibeles.jpg",
+     "at": "Y alguien la pidió."
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Mariano Rubio",
+      "role": "Subgobernador del Banco de España · años de presión"
+     },
+     "at": "Mariano Rubio, subgobernador del B"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    22.387
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Pero aquí viene la parte que el Gobierno cuenta con énfasis. Según la exposición de motivos de la ley de expropiación, el Fondo de Garantía de Depósitos exigió auditorías externas a los bancos del grupo y los plazos se incumplieron en todos, salvo en uno.",
+   "url": "jobs/rumasa/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Fondo de Garantía de Depósitos",
+      "items": [
+       [
+        "Exigió",
+        "auditorías externas a los bancos del grupo"
+       ],
+       [
+        "Resultado",
+        "plazos incumplidos en casi todos"
+       ]
+      ]
+     },
+     "at": "Pero aquí viene la parte que el Go"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    22.387,
+    14.893
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Dicho de otra manera: el banco central pedía mirar los libros. El grupo aceptaba, aplazaba, rescindía contratos y volvía a aplazar.",
+   "url": "jobs/rumasa/voces/v15.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/inspector_lupa.jpg",
+     "at": "Dicho de otra manera: el banco cen"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    37.28,
+    9.038
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Y eso, en un grupo con una división bancaria de unos ochocientos mil millones de pesetas de activo y cincuenta y un mil de capital y reservas, no es un detalle administrativo.",
+   "url": "jobs/rumasa/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 51000,
+      "label": "millones de pesetas de capital y reservas · frente a unos 800.000 millones de activo"
+     },
+     "at": "Y eso, en un grupo con una divisió"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    46.318,
+    10.242
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Ochocientos mil millones de activo con cincuenta y uno de capital. En cristiano: si pierdes un seis por ciento, el banco se queda sin colchón. Y ya sabes quién lo pagaba entonces.",
+   "url": "jobs/rumasa/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/ahorradores.jpg",
+     "at": "Ochocientos mil millones de activo"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 200.0
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] El miércoles veintitrés de febrero, el Consejo de Ministros se reúne.",
+   "url": "jobs/rumasa/voces/v17.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/consejo_noche.jpg",
+     "at": "El miércoles veintitrés de febrero"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    4.287
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Un decreto-ley sirve para casos de «extraordinaria y urgente necesidad». Y el Gobierno considera que este caso lo es: aprueba el decreto y lo ejecuta de inmediato.",
+   "url": "jobs/rumasa/voces/v17.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Decreto-ley",
+      "role": "«Extraordinaria y urgente necesidad» · artículo 86 de la Constitución"
+     },
+     "at": "Un decreto-ley sirve para casos de"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    4.287,
+    11.566
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Boyer llama por teléfono al presidente de la Asociación Española de Banca, Rafael Termes, a las once y media de la noche. Según contó el propio Termes en una entrevista de la época, Boyer le dijo que la decisión estaba tomada. Y lo primero que Termes preguntó fue una cosa muy concreta: «¿Expropiáis el Atlántico también?» Esa era su preocupación.",
+   "url": "jobs/rumasa/voces/v17.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/telefono_medianoche.jpg",
+     "at": "Boyer llama por teléfono al presid"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    15.853,
+    21.907
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] Tomemos nota. Cuando a medianoche te llaman para decirte que el Estado acaba de expropiar el mayor grupo privado de España, tu primera pregunta no es «¿cómo?». Es «¿incluís el mío?». Eso es la banca española en una frase.",
+   "url": "jobs/rumasa/voces/v18.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/telefono_medianoche.jpg",
+     "at": "Tomemos nota."
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] Mientras tanto, el decreto va saliendo. Al día siguiente, el jueves veinticuatro, el portavoz del Gobierno anuncia por la noche la expropiación de los bancos y otras sociedades del grupo «con objeto de garantizar los derechos de los depositantes».",
+   "url": "jobs/rumasa/voces/v19.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/rueda_prensa_boyer_sotillos_1983.jpg",
+     "lt": [
+      "Rueda de prensa del Gobierno · 24 de febrero de 1983",
+      "Pool Moncloa · Gobierno de España"
+     ],
+     "lt_at": 0.4,
+     "at": "Mientras tanto, el decreto va sali"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    14.814
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] Pero entre los nombres del decreto hay detalles que parecen salidos de una comedia. Aparece una empresa llamada Roca Radiadores, que no tenía ninguna relación con Rumasa. Y un banco, el Atlántico de Comercio… que, según un análisis de Economist & Jurist, no existía.",
+   "url": "jobs/rumasa/voces/v19.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Roca Radiadores",
+      "role": "Una empresa sin relación con Rumasa, incluida en el decreto"
+     },
+     "at": "Pero entre los nombres del decreto"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/sede_boe.jpg",
+     "at": "Aparece una empresa llamada Roca R"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    14.814,
+    17.186
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Un decreto-ley que expropia un banco inexistente. Mira, si quieres que el Estado no se quede con tu empresa, no hace falta abogado. Basta con llamarla «Atlántico de Comercio».",
+   "url": "jobs/rumasa/voces/v20.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/rueda_prensa.jpg",
+     "at": "Un decreto-ley que expropia un ban"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Los hechos, ya establecidos: el veintitrés de febrero de mil novecientos ochenta y tres, un decreto-ley expropia las acciones de Rumasa y su grupo. Después se convalidará en el Congreso y se convertirá en la Ley siete de mil novecientos ochenta y tres, del veintinueve de junio.",
+   "url": "jobs/rumasa/voces/v21.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/sede_boe.jpg",
+     "at": "Los hechos, ya establecidos: el ve"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    16.475
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] El Gobierno dice: no teníamos otra salida. Si esperábamos, los bancos de Rumasa quebraban y pagaban los ahorradores.",
+   "url": "jobs/rumasa/voces/v21.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Dos versiones",
+      "left": {
+       "name": "El Gobierno dice",
+       "lines": [
+        "no había otra salida",
+        "los bancos quebraban"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      },
+      "right": {
+       "name": "Los críticos dicen",
+       "lines": [
+        "expropiación sin pagar",
+        "precio: cero pesetas por acción"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      }
+     },
+     "at": "El Gobierno dice: no teníamos otra"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    16.475,
+    7.831
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Los críticos dicen: el Estado se quedó con un grupo privado sin pagar. Y de hecho, fija el precio en cero pesetas por acción.",
+   "url": "jobs/rumasa/voces/v21.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/subasta.jpg",
+     "at": "Los críticos dicen: el Estado se q"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    24.305,
+    7.784
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Aquí hay que parar, porque esta es la pregunta de fondo. ¿Puede un Gobierno expropiar acciones de una empresa privada por decreto, con efectos inmediatos, y fijar el precio en cero? ¿Es eso «utilidad pública»? ¿O es una nacionalización a la carta?",
+   "url": "jobs/rumasa/voces/v21.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/balanza.jpg",
+     "at": "Aquí hay que parar, porque esta es"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    32.09,
+    15.943
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Ese debate llegó al Congreso. José María Ruiz Gallardón, de Alianza Popular, y otros cincuenta y cuatro diputados presentaron un recurso de inconstitucionalidad contra el decreto-ley.",
+   "url": "jobs/rumasa/voces/v21.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/congreso_fachada.jpg",
+     "at": "Ese debate llegó al Congreso."
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 55,
+      "label": "diputados firmaron el recurso de inconstitucionalidad · encabezados por Ruiz Gallardón"
+     },
+     "at": "otros cincuenta y cuatro"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    48.033,
+    10.919
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Y el Tribunal Constitucional respondió: el recurso se desestima. Lo dijo en la sentencia ciento once de mil novecientos ochenta y tres, del dos de diciembre. La propia ley invocaba como causa de utilidad pública la estabilidad del sistema financiero y los intereses de depositantes y trabajadores.",
+   "url": "jobs/rumasa/voces/v21.mp3",
+   "shots": [
+    {
+     "url": "jobs/rumasa/archivo/ia/clips/td84_tarta_aniversario.mp4",
+     "title": "Telediario 1 · TVE 1 · 23-2-1984",
+     "lt": [
+      "Telediario de TVE · 23 de febrero de 1984",
+      "RTVE · Internet Archive · CC BY 4.0"
+     ],
+     "lt_at": 0.5,
+     "fuente": "archive",
+     "revisado": true,
+     "license": "CC BY 4.0",
+     "page": "https://archive.org/details/telediario-1-2321984-tve-1-rtve.es",
+     "credit": "RTVE · Telediario 1, TVE 1, 23 de febrero de 1984 (Internet Archive, CC BY 4.0)",
+     "at": "Y el Tribunal Constitucional respo"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/tribunal_constitucional.jpg",
+     "at": "Constitucional"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    58.953,
+    18.074
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Es decir: sobre el papel, ganó el Gobierno.",
+   "url": "jobs/rumasa/voces/v21.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Sentencia 111/1983",
+      "role": "2 de diciembre de 1983 · el Constitucional desestima el recurso"
+     },
+     "at": "Es decir: sobre el papel, ganó el "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    77.026,
+    3.193
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Pero conviene distinguir. Lo que se resolvía era si el Estado podía hacerlo, no si Ruiz-Mateos era un santo ni si sus cuentas estaban limpias. Y eso es otra cosa.",
+   "url": "jobs/rumasa/voces/v21.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/juicio_hijos.jpg",
+     "at": "Pero conviene distinguir."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    80.219,
+    10.421
+   ]
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] O sea, que el Constitucional le dio la razón al Gobierno en que podía hacerlo. Lo de si había que hacerlo así, eso ya es otra conversación.",
+   "url": "jobs/rumasa/voces/v22.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/balanza.jpg",
+     "at": "O sea, que el Constitucional le di"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] El decreto tenía que convalidarse en el Congreso. Y el debate fue un combate de los de verdad.",
+   "url": "jobs/rumasa/voces/v23.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/rueda_prensa.jpg",
+     "at": "El decreto tenía que convalidarse "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    6.031
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] La coalición de Manuel Fraga, Alianza Popular y el PDP, plantó cara. El diputado por Badajoz Luis Ramallo presentó una avalancha de iniciativas parlamentarias contra la expropiación.",
+   "url": "jobs/rumasa/voces/v23.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/congreso_fachada.jpg",
+     "at": "La coalición de Manuel Fraga, Alia"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    6.031,
+    11.897
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Una crónica de la época lo resumía con una palabra: «patata caliente». El Gobierno tenía una razón, la oposición otra, y la confrontación, decía el cronista, se diluía en tracas verbales.",
+   "url": "jobs/rumasa/voces/v23.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "«La patata caliente»",
+      "role": "Así resumió una crónica de la época el debate del Congreso"
+     },
+     "at": "Una crónica de la época lo resumía"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    17.929,
+    13.363
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Boyer anunció en el Congreso que la inspección había detectado una lista de ochenta y ocho empresas participadas por Rumasa, hasta entonces desconocidas y por tanto no expropiadas. Y reconoció una brillante intervención de Herrero de Miñón, portavoz del Grupo Popular, aunque en su réplica se limitó a rechazar acusaciones concretas.",
+   "url": "jobs/rumasa/voces/v23.mp3",
+   "shots": [
+    {
+     "url": "jobs/rumasa/archivo/ia/clips/td84_torres_banco.mp4",
+     "title": "Telediario 1 · TVE 1 · 23-2-1984",
+     "lt": [
+      "Telediario de TVE · 23 de febrero de 1984",
+      "RTVE · Internet Archive · CC BY 4.0"
+     ],
+     "lt_at": 0.5,
+     "fuente": "archive",
+     "revisado": true,
+     "license": "CC BY 4.0",
+     "page": "https://archive.org/details/telediario-1-2321984-tve-1-rtve.es",
+     "credit": "RTVE · Telediario 1, TVE 1, 23 de febrero de 1984 (Internet Archive, CC BY 4.0)",
+     "at": "Boyer anunció en el Congreso que l"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 88,
+      "label": "empresas participadas por Rumasa, hasta entonces desconocidas"
+     },
+     "at": "una lista"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    31.292,
+    20.384
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Y en la rueda de prensa posterior al Consejo de Ministros dijo algo que conviene recordar para ser justos con los dos lados: «No me consta que haya responsabilidades criminales». Es decir: el Gobierno justificaba la expropiación por el riesgo para los depositantes, no por un delito probado.",
+   "url": "jobs/rumasa/voces/v23.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/rueda_prensa_boyer_sotillos_1983.jpg",
+     "lt": [
+      "Rueda de prensa del Gobierno · 24 de febrero de 1983",
+      "Pool Moncloa · Gobierno de España"
+     ],
+     "lt_at": 0.4,
+     "at": "Y en la rueda de prensa posterior "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    51.676,
+    18.016
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Ese matiz es la clave jurídica de todo. Un Estado de derecho puede expropiar por interés público. Lo que no puede es castigar sin juicio. Y la pregunta que nunca se acabó de cerrar es si aquello fue lo primero… o se pareció demasiado a lo segundo.",
+   "url": "jobs/rumasa/voces/v23.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/balanza.jpg",
+     "at": "Ese matiz es la clave jurídica de "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    69.692,
+    16.468
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Unas semanas después de la expropiación, en marzo de mil novecientos ochenta y tres, Ruiz-Mateos se marcha a Londres.",
+   "url": "jobs/rumasa/voces/v24.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/londres_1983.jpg",
+     "at": "Unas semanas después de la expropi"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Marzo de 1983",
+      "role": "Ruiz-Mateos se marcha a Londres"
+     },
+     "at": "Unas semanas después de la expropi"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    7.12
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Allí, según la prensa, le pierden la pista. Comienza a jugar al gato y al ratón con el Ejecutivo.",
+   "url": "jobs/rumasa/voces/v24.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/espana_enferma.jpg",
+     "at": "Allí, según la prensa, le pierden "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    7.12,
+    6.812
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Desde ese momento, cuenta la prensa, le echa un pulso al Gobierno socialista y a los jueces que querían verlo entre rejas.",
+   "url": "jobs/rumasa/voces/v24.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/rueda_prensa.jpg",
+     "at": "Desde ese momento, cuenta la prens"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    13.932,
+    7.529
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] En mil novecientos ochenta y cinco, ya en medio de los procesos judiciales, las autoridades lo localizan en Alemania Occidental, lo detienen en el aeropuerto de Fráncfort y lo extraditan a Madrid.",
+   "url": "jobs/rumasa/voces/v24.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/frankfurt_1983.jpg",
+     "lt": [
+      "Fráncfort del Meno · 1983",
+      "Foto: Robert Hösle · CC BY-SA 4.0"
+     ],
+     "lt_at": 0.4,
+     "at": "En mil novecientos ochenta y cinco"
+    },
+    {
+     "ai": "jobs/rumasa/ai/celda_frankfurt.jpg",
+     "at": "lo detienen"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    21.461,
+    11.339
+   ]
+  },
+  {
+   "k": "N",
+   "n": 25,
+   "text": "[serious] Resumen de su viaje: Jerez, Londres, Fráncfort, Madrid. Con tanta escala, por lo menos habría acumulado puntos.",
+   "url": "jobs/rumasa/voces/v25.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "map",
+      "title": "Jerez · Londres · Fráncfort · Madrid",
+      "bbox": [
+       -12.0,
+       34.0,
+       12.0,
+       53.0
+      ],
+      "pulse": true,
+      "anim": "rapida",
+      "points": [
+       {
+        "name": "Jerez",
+        "lon": -6.14,
+        "lat": 36.69
+       },
+       {
+        "name": "Londres",
+        "lon": -0.13,
+        "lat": 51.51
+       },
+       {
+        "name": "Fráncfort",
+        "lon": 8.68,
+        "lat": 50.11
+       },
+       {
+        "name": "Madrid",
+        "lon": -3.7,
+        "lat": 40.42
+       }
+      ],
+      "arrows": [],
+      "links": []
+     },
+     "at": "Resumen de su viaje: Jerez, Londre"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 26,
+   "text": "[serious] En mil novecientos ochenta y seis, el Opus Dei lo expulsa de la Obra tras un ultimátum por unas declaraciones suyas.",
+   "url": "jobs/rumasa/voces/v26.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "1986",
+      "role": "El Opus Dei lo expulsa de la Obra tras un ultimátum"
+     },
+     "at": "En mil novecientos ochenta y seis,"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    7.111
+   ]
+  },
+  {
+   "k": "N",
+   "n": 26,
+   "text": "[serious] Entre medias, sus abogados pelean con el Estado. Su discurso es siempre el mismo: no era un empresario arruinado, era una víctima. Y el Estado, el verdugo.",
+   "url": "jobs/rumasa/voces/v26.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/juicio_hijos.jpg",
+     "at": "Entre medias, sus abogados pelean "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    7.111,
+    11.369
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 114.0
+  },
+  {
+   "k": "N",
+   "n": 27,
+   "text": "[serious] Y entonces ocurre algo bastante insólito en la historia empresarial española. El empresario caído se convierte en personaje.",
+   "url": "jobs/rumasa/voces/v27.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/tv_salon.jpg",
+     "at": "Y entonces ocurre algo bastante in"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    8.774
+   ]
+  },
+  {
+   "k": "N",
+   "n": 27,
+   "text": "[serious] Un día aparece vestido de Superman a las puertas de los juzgados. Otro, con traje de presidiario. Otro, con la camiseta del Rayo Vallecano.",
+   "url": "jobs/rumasa/voces/v27.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/punetazo.jpg",
+     "at": "Un día aparece vestido de Superman"
+    },
+    {
+     "ai": "jobs/rumasa/ai/celda_frankfurt.jpg",
+     "at": "Otro, con traje"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    8.774,
+    9.386
+   ]
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] El señor tenía tantos trajes que podría haber montado su propio Corte Inglés.",
+   "url": "jobs/rumasa/voces/v28.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/abeja_ruinas.jpg",
+     "at": "El señor tenía tantos trajes que p"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 29,
+   "text": "[serious] Según el Independent, llegó a estar implicado en unos mil quinientos procesos judiciales a lo largo de su vida.",
+   "url": "jobs/rumasa/voces/v29.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 1500,
+      "label": "procesos judiciales · cifra estimada, según The Independent"
+     },
+     "at": "Según el Independent, llegó a esta"
+    },
+    {
+     "ai": "jobs/rumasa/ai/montana_expedientes.jpg",
+     "at": "Según el Independent, llegó a esta"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    6.609
+   ]
+  },
+  {
+   "k": "N",
+   "n": 29,
+   "text": "[serious] Y hay un momento que lo cambia todo. Miguel Boyer, ya fuera del Gobierno, es citado a declarar por una querella de injurias que el propio Ruiz-Mateos le había puesto. El juez expulsa de la sala al empresario. Y a la salida, delante de los periodistas, Ruiz-Mateos promete darle un puñetazo.",
+   "url": "jobs/rumasa/voces/v29.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/juicio_hijos.jpg",
+     "at": "Y hay un momento que lo cambia tod"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    6.609,
+    18.027
+   ]
+  },
+  {
+   "k": "N",
+   "n": 29,
+   "text": "[serious] Cuando Boyer sale, Ruiz-Mateos va a por él al grito de «¡Que te pego, leche!». Las gafas del exministro acaban en el suelo.",
+   "url": "jobs/rumasa/voces/v29.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/punetazo.jpg",
+     "at": "Cuando Boyer sale, Ruiz-Mateos va "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    24.636,
+    7.593
+   ]
+  },
+  {
+   "k": "N",
+   "n": 29,
+   "text": "[serious] La escena da la vuelta al país. Y a mucha gente, según la prensa, le cae bien el que se atreve a plantarle cara al ministro. Y él, listo como pocos, entiende una cosa que no entienden sus enemigos: el esperpento es una forma de poder.",
+   "url": "jobs/rumasa/voces/v29.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/tv_salon.jpg",
+     "at": "La escena da la vuelta al país."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    32.229,
+    15.451
+   ]
+  },
+  {
+   "k": "N",
+   "n": 30,
+   "text": "[serious] Un hombre que gana millones con vino y bancos descubre que su mejor producto es él mismo. Hoy se llamaría influencer. Entonces se le conocía simplemente como «el de Rumasa».",
+   "url": "jobs/rumasa/voces/v30.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/globo_contable.jpg",
+     "at": "Un hombre que gana millones con vi"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 31,
+   "text": "[serious] Y entonces el esperpento da un resultado que ninguna encuesta había previsto.",
+   "url": "jobs/rumasa/voces/v31.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/urnas_1989.jpg",
+     "at": "Y entonces el esperpento da un res"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    5.105
+   ]
+  },
+  {
+   "k": "N",
+   "n": 31,
+   "text": "[serious] Junio de mil novecientos ochenta y nueve. Elecciones europeas. Una agrupación creada por un empresario que había salido huyendo de España se presenta con su propio nombre: Agrupación Ruiz-Mateos.\n\nResultado: seiscientos nueve mil ciento veintiocho votos. Justo por detrás de Convergència i Unió, y por delante de partidos con décadas de historia como el Partido Andalucista o Herri Batasuna.\n\nDos escaños en el Parlamento Europeo. Y uno de ellos, para él.",
+   "url": "jobs/rumasa/voces/v31.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/papeleta_europeas_1989.jpg",
+     "lt": [
+      "Papeleta · Elecciones europeas de 1989",
+      "Junta Electoral Central · dominio público"
+     ],
+     "lt_at": 0.4,
+     "at": "Junio de mil novecientos ochenta y"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 609128,
+      "label": "votos · Agrupación Ruiz-Mateos, junio de 1989"
+     },
+     "at": "Resultado: seiscientos nueve mil c"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/parlamento_europeo.jpg",
+     "at": "Dos escaños en el Parlamento Europ"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    5.105,
+    29.263
+   ]
+  },
+  {
+   "k": "N",
+   "n": 31,
+   "text": "[serious] Con el escaño llega la inmunidad. Según la revista Reason, un juez le concedió inmunidad y archivó los cargos personales contra él el veinte de junio. Un hombre perseguido por la justicia española acababa de ganarse un salvoconducto… votado por el pueblo.",
+   "url": "jobs/rumasa/voces/v31.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/eurocamara.jpg",
+     "at": "Con el escaño llega la inmunidad."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    34.368,
+    16.112
+   ]
+  },
+  {
+   "k": "N",
+   "n": 32,
+   "text": "[serious] Hay que reconocérselo. Perseguido por la justicia, decide presentarse a unas elecciones. Y gana. Eso no es política. Eso es hacerse un abrigo de inmunidad con papeletas.",
+   "url": "jobs/rumasa/voces/v32.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/eurocamara.jpg",
+     "at": "Hay que reconocérselo."
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 33,
+   "text": "[serious] El partido duró poco. Se disolvió en mil novecientos noventa y cinco.",
+   "url": "jobs/rumasa/voces/v33.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Agrupación Ruiz-Mateos",
+      "role": "Fundada en 1989 · disuelta en 1995"
+     },
+     "at": "El partido duró poco."
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B",
+   "track": "clima"
+  },
+  {
+   "k": "N",
+   "n": 34,
+   "text": "[serious] Mientras él hacía de Superman, el Estado intentaba arreglar los destrozos.",
+   "url": "jobs/rumasa/voces/v34.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/contribuyente.jpg",
+     "at": "Mientras él hacía de Superman, el "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    4.583
+   ]
+  },
+  {
+   "k": "N",
+   "n": 34,
+   "text": "[serious] El Gobierno había expropiado una colmena enorme, con bodegas, hoteles, bancos y almacenes. Ahora había que sanearla y volver a venderla. La privatización de Rumasa se prolongó durante años, hasta mil novecientos noventa, con la venta del Banco de Expansión Industrial.",
+   "url": "jobs/rumasa/voces/v34.mp3",
+   "shots": [
+    {
+     "url": "jobs/rumasa/archivo/ia/clips/td84_delmoral_inicio.mp4",
+     "title": "Telediario 1 · TVE 1 · 23-2-1984",
+     "lt": [
+      "Telediario de TVE · 23 de febrero de 1984",
+      "RTVE · Internet Archive · CC BY 4.0"
+     ],
+     "lt_at": 0.5,
+     "fuente": "archive",
+     "revisado": true,
+     "license": "CC BY 4.0",
+     "page": "https://archive.org/details/telediario-1-2321984-tve-1-rtve.es",
+     "credit": "RTVE · Telediario 1, TVE 1, 23 de febrero de 1984 (Internet Archive, CC BY 4.0)",
+     "at": "El Gobierno había expropiado una c"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    4.583,
+    17.969
+   ]
+  },
+  {
+   "k": "N",
+   "n": 34,
+   "text": "[serious] El Estado vendió Galerías Preciados a la familia Cisneros. Hotasa, a Gabriel Escarrer. Los bancos, a otros bancos. Y en muchas de esas ventas, las críticas no vinieron solo de Ruiz-Mateos. También, según algunos análisis, desde la izquierda, por no mantener la titularidad pública de lo que acababa de nacionalizar.",
+   "url": "jobs/rumasa/voces/v34.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/subasta.jpg",
+     "at": "El Estado vendió Galerías Preciado"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/galerias_callao_1974.jpg",
+     "at": "El Estado vendió"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    22.552,
+    20.201
+   ]
+  },
+  {
+   "k": "N",
+   "n": 34,
+   "text": "[serious] ¿Cuánto costó todo? Según un trabajo académico de la Universidad de Zaragoza, el saneamiento y la reprivatización supuso un coste de unos seiscientos setenta y siete mil millones de pesetas.",
+   "url": "jobs/rumasa/voces/v34.mp3",
+   "shots": [
+    {
+     "url": "jobs/rumasa/archivo/ia/clips/td84_delmoral_pasivo.mp4",
+     "title": "Telediario 1 · TVE 1 · 23-2-1984",
+     "lt": [
+      "Telediario de TVE · 23 de febrero de 1984",
+      "RTVE · Internet Archive · CC BY 4.0"
+     ],
+     "lt_at": 0.5,
+     "fuente": "archive",
+     "revisado": true,
+     "license": "CC BY 4.0",
+     "page": "https://archive.org/details/telediario-1-2321984-tve-1-rtve.es",
+     "credit": "RTVE · Telediario 1, TVE 1, 23 de febrero de 1984 (Internet Archive, CC BY 4.0)",
+     "at": "¿Cuánto costó todo?"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 677000,
+      "label": "millones de pesetas · coste del saneamiento y la reprivatización, según la Universidad de Zaragoza"
+     },
+     "at": "Según un trabajo"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    42.754,
+    11.906
+   ]
+  },
+  {
+   "k": "N",
+   "n": 34,
+   "text": "[serious] Otra fuente, Economist & Jurist, habla de tres mil seiscientos millones de euros desde la nacionalización hasta la liquidación del grupo en dos mil quince.",
+   "url": "jobs/rumasa/voces/v34.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 3600,
+      "label": "millones de euros · desde la nacionalización hasta la liquidación en 2015, según Economist & Jurist"
+     },
+     "at": "Otra fuente, Economist & Jurist, h"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    54.66,
+    9.271
+   ]
+  },
+  {
+   "k": "N",
+   "n": 34,
+   "text": "[serious] Y un informe del Tribunal de Cuentas, publicado en el BOE, cifraba en más de seiscientos cincuenta mil millones de pesetas el coste estimado a finales de mil novecientos ochenta y siete.",
+   "url": "jobs/rumasa/voces/v34.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/sede_boe.jpg",
+     "at": "Y un informe del Tribunal de Cuent"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 650000,
+      "label": "millones de pesetas · coste estimado a finales de 1987, según el Tribunal de Cuentas"
+     },
+     "at": "cifraba"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    63.93,
+    10.47
+   ]
+  },
+  {
+   "k": "N",
+   "n": 35,
+   "text": "[serious] Moraleja: no hay expropiación barata. Si el Estado se queda con tu empresa y luego se la vende a otros, siempre sale alguien pagando. Y rara vez es el que la expropió.",
+   "url": "jobs/rumasa/voces/v35.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/contribuyente.jpg",
+     "at": "Moraleja: no hay expropiación bara"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 36,
+   "text": "[serious] Es la parte que menos se recuerda: el «rescate» tuvo una factura enorme, y la pagó el contribuyente.",
+   "url": "jobs/rumasa/voces/v36.mp3",
+   "shots": [
+    {
+     "url": "jobs/rumasa/archivo/ia/clips/td84_gente_calle.mp4",
+     "title": "Telediario 1 · TVE 1 · 23-2-1984",
+     "lt": [
+      "Telediario de TVE · 23 de febrero de 1984",
+      "RTVE · Internet Archive · CC BY 4.0"
+     ],
+     "lt_at": 0.5,
+     "fuente": "archive",
+     "revisado": true,
+     "license": "CC BY 4.0",
+     "page": "https://archive.org/details/telediario-1-2321984-tve-1-rtve.es",
+     "credit": "RTVE · Telediario 1, TVE 1, 23 de febrero de 1984 (Internet Archive, CC BY 4.0)",
+     "at": "Es la parte que menos se recuerda:"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 37,
+   "text": "[serious] Mientras tanto, Ruiz-Mateos pasaba por los tribunales. A finales de los noventa, la justicia termina absolviéndolo: las fuentes sitúan la absolución en mil novecientos noventa y siete, en la Audiencia Nacional, o en mil novecientos noventa y nueve, en el Tribunal Supremo.",
+   "url": "jobs/rumasa/voces/v37.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/audiencia_nacional.jpg",
+     "at": "Mientras tanto, Ruiz-Mateos pasaba"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "1997",
+      "role": "Ruiz-Mateos, absuelto"
+     },
+     "at": "A finales de los noventa, la justi"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    16.001
+   ]
+  },
+  {
+   "k": "N",
+   "n": 37,
+   "text": "[serious] Un hombre que había pasado por Fráncfort y por media docena de juzgados acababa absuelto.",
+   "url": "jobs/rumasa/voces/v37.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/montana_expedientes.jpg",
+     "at": "Un hombre que había pasado por Frá"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    16.001,
+    9.189
+   ]
+  },
+  {
+   "k": "N",
+   "n": 37,
+   "text": "[serious] Y mientras tanto, ya tenía otro imperio. A comienzos de los noventa había puesto en marcha Nueva Rumasa.",
+   "url": "jobs/rumasa/voces/v37.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Nueva Rumasa",
+      "role": "Desde comienzos de los noventa"
+     },
+     "at": "Y mientras tanto, ya tenía otro im"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    25.191,
+    4.043
+   ]
+  },
+  {
+   "k": "N",
+   "n": 37,
+   "text": "[serious] Una red de marcas muy conocidas: Clesa, Trapa, Dhul, Hotasa, Garvey, y hasta un equipo de fútbol, el Rayo Vallecano. Según la prensa, unas dieciséis mil personas empleadas.",
+   "url": "jobs/rumasa/voces/v37.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Las marcas",
+      "items": [
+       [
+        "Clesa",
+        "lácteos"
+       ],
+       [
+        "Trapa",
+        "chocolates"
+       ],
+       [
+        "Dhul",
+        "bebidas"
+       ],
+       [
+        "Hotasa",
+        "hoteles"
+       ],
+       [
+        "Garvey",
+        "bodegas"
+       ],
+       [
+        "Rayo Vallecano",
+        "fútbol"
+       ]
+      ]
+     },
+     "at": "Una red de marcas muy conocidas: C"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    29.234,
+    12.606
+   ]
+  },
+  {
+   "k": "N",
+   "n": 38,
+   "text": "[serious] Y hay un capítulo aparte, que ni el mejor guionista habría escrito: la familia compra un equipo de fútbol.",
+   "url": "jobs/rumasa/voces/v38.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/rayo_barrio.jpg",
+     "at": "Y hay un capítulo aparte, que ni e"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    7.416
+   ]
+  },
+  {
+   "k": "N",
+   "n": 38,
+   "text": "[serious] El Rayo Vallecano, el club del barrio madrileño de Vallecas, pasa a manos de un empresario con fama de millonario.",
+   "url": "jobs/rumasa/voces/v38.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/estadio_teresa_rivero_2011.jpg",
+     "at": "El Rayo Vallecano, el club del bar"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    7.416,
+    7.248
+   ]
+  },
+  {
+   "k": "N",
+   "n": 38,
+   "text": "[serious] El doce de enero de mil novecientos noventa y cuatro, Ruiz-Mateos nombra presidenta a su mujer, Teresa Rivero. Es la primera mujer que preside un club de Primera División en España.",
+   "url": "jobs/rumasa/voces/v38.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Teresa Rivero",
+      "role": "12 de enero de 1994 · primera mujer que preside un club de Primera División"
+     },
+     "at": "El doce de enero de mil noveciento"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    14.663,
+    11.386
+   ]
+  },
+  {
+   "k": "N",
+   "n": 38,
+   "text": "[serious] Teresa Rivero es, además, madre de trece hijos y abuela de cincuenta y siete nietos, según ella misma contó años después.",
+   "url": "jobs/rumasa/voces/v38.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 13,
+      "label": "hijos · y cincuenta y siete nietos"
+     },
+     "at": "Teresa Rivero es, además, madre de"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    26.05,
+    8.43
+   ]
+  },
+  {
+   "k": "N",
+   "n": 39,
+   "text": "[serious] Trece hijos, cincuenta y siete nietos, un equipo de fútbol y un marido vestido de Superman. Y todavía había quien decía que en esa casa se aburrían.",
+   "url": "jobs/rumasa/voces/v39.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/rayo_barrio.jpg",
+     "at": "Trece hijos, cincuenta y siete nie"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 40,
+   "text": "[serious] Presidió el club de mil novecientos noventa y cuatro a dos mil once, y el estadio de Vallecas llegó a llevar su nombre: Estadio Teresa Rivero.",
+   "url": "jobs/rumasa/voces/v40.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/campo_vallecas_teresa_rivero.jpg",
+     "at": "Presidió el club de mil noveciento"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 60.0
+  },
+  {
+   "k": "N",
+   "n": 41,
+   "text": "[serious] Pero en los años dos mil, la cosa se tuerce. Para financiarse, Nueva Rumasa empieza a emitir pagarés con un interés garantizado del ocho por ciento anual, a partir de dos mil ocho. Miles de ahorradores invierten.",
+   "url": "jobs/rumasa/voces/v41.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/ahorradores.jpg",
+     "at": "Pero en los años dos mil, la cosa "
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 8,
+      "label": "% anual de interés garantizado · pagarés de Nueva Rumasa desde 2008"
+     },
+     "at": "Para financiarse, Nueva Rumasa emp"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    13.488
+   ]
+  },
+  {
+   "k": "N",
+   "n": 41,
+   "text": "[serious] Todo se viene abajo en febrero de dos mil once. El diecisiete, diez de las empresas más importantes de Nueva Rumasa se acogen al preconcurso de acreedores. Clesa, Garvey, Hotasa, Dhul, Elgorriaga, Hibramer, Trapa, Quesería Menorquina, Carcesa y Rayo Vallecano.",
+   "url": "jobs/rumasa/voces/v41.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "17 de febrero de 2011",
+      "role": "Diez empresas de Nueva Rumasa, al preconcurso de acreedores"
+     },
+     "at": "Todo se viene abajo en febrero de "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    13.488,
+    18.724
+   ]
+  },
+  {
+   "k": "N",
+   "n": 41,
+   "text": "[serious] Los trabajadores llevaban meses cobrando las nóminas a plazos. Los inversores en pagarés, sin sus ahorros.",
+   "url": "jobs/rumasa/voces/v41.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/obreros_abejas.jpg",
+     "at": "Los trabajadores llevaban meses co"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    32.212,
+    6.638
+   ]
+  },
+  {
+   "k": "N",
+   "n": 41,
+   "text": "[serious] El Rayo se hunde con el grupo. Los jugadores llevan meses sin cobrar. Y los aficionados arrancan las letras del nombre de Teresa Rivero de la fachada del estadio.",
+   "url": "jobs/rumasa/voces/v41.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/campo_vallecas_teresa_rivero.jpg",
+     "at": "El Rayo se hunde con el grupo."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    38.85,
+    9.987
+   ]
+  },
+  {
+   "k": "N",
+   "n": 41,
+   "text": "[serious] La historia, además, no acaba ahí. En dos mil dieciocho, la Audiencia de Madrid condena a Teresa Rivero a siete años de cárcel por defraudar a Hacienda cuando presidía el Rayo. En dos mil veinte, el Tribunal Supremo confirma esa pena. Ella dijo en el juicio que de los asuntos de la empresa se encargaba su marido.",
+   "url": "jobs/rumasa/voces/v41.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/juicio_hijos.jpg",
+     "at": "La historia, además, no acaba ahí."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    48.837,
+    18.843
+   ]
+  },
+  {
+   "k": "N",
+   "n": 42,
+   "text": "[serious] La justicia llegó tarde. En mayo de dos mil veinticinco, la Audiencia Nacional condena a siete años y cuatro meses de cárcel a los seis hijos varones de Ruiz-Mateos por estafa, blanqueo de capitales y alzamiento de bienes en la captación de pagarés de Nueva Rumasa entre dos mil nueve y dos mil once. La sentencia habla de cuatro mil ciento diez inversores.",
+   "url": "jobs/rumasa/voces/v42.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/juicio_hijos.jpg",
+     "at": "La justicia llegó tarde."
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 7,
+      "label": "años y cuatro meses de cárcel · para cada uno de los seis hijos varones"
+     },
+     "at": "siete años y cuatro meses"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    22.349
+   ]
+  },
+  {
+   "k": "N",
+   "n": 42,
+   "text": "[serious] Ruiz-Mateos ya no estaba. Había muerto el siete de septiembre de dos mil quince, en El Puerto de Santa María, a los ochenta y cuatro años.",
+   "url": "jobs/rumasa/voces/v42.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "7 de septiembre de 2015",
+      "role": "Muere Ruiz-Mateos en El Puerto de Santa María, a los 84 años"
+     },
+     "at": "Ruiz-Mateos ya no estaba."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    22.349,
+    8.62
+   ]
+  },
+  {
+   "k": "N",
+   "n": 42,
+   "text": "[serious] Y hay un último giro, casi cómico. Una sentencia del Tribunal Superior de Justicia de Madrid ordena recalcular el valor de las acciones de Rumasa, expropiadas por cero pesetas. El Supremo, defiende la Abogacía del Estado, lo había avalado. Pero el tribunal madrileño dice que hay que mirar el balance consolidado.",
+   "url": "jobs/rumasa/voces/v42.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/tribunal_supremo.jpg",
+     "at": "Y hay un último giro, casi cómico."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    30.97,
+    19.43
+   ]
+  },
+  {
+   "k": "N",
+   "n": 43,
+   "text": "[serious] O sea, que el fantasma de Ruiz-Mateos sigue en los tribunales, casi cuarenta años después de la expropiación. Eso sí que es persistencia.",
+   "url": "jobs/rumasa/voces/v43.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/balanza.jpg",
+     "at": "O sea, que el fantasma de Ruiz-Mat"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 44,
+   "text": "[serious] Cuando el imperio de la segunda época se desmorona, la Justicia actúa. El juez de la Audiencia Nacional Pablo Ruz decreta el embargo de todo el patrimonio de la familia: unos doscientos veinte inmuebles, fincas rústicas, cerca de un centenar de obras de arte y vehículos de alta gama, para cubrir deudas de doscientos ochenta y nueve millones de euros.",
+   "url": "jobs/rumasa/voces/v44.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/embargo_mudanza.jpg",
+     "at": "Cuando el imperio de la segunda ép"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 220,
+      "label": "inmuebles embargados · por el juez Pablo Ruz"
+     },
+     "at": "unos doscientos veinte"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    21.899
+   ]
+  },
+  {
+   "k": "N",
+   "n": 44,
+   "text": "[serious] Ruiz-Mateos, ya octogenario, se declara responsable de todo y exime a sus hijos de las decisiones. Los hijos, a su vez, acaban pagando la factura penal, como ya hemos visto.",
+   "url": "jobs/rumasa/voces/v44.mp3",
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/ruiz_mateos_2013.jpg",
+     "lt": [
+      "José María Ruiz-Mateos · 2013",
+      "Foto: Ignacio Fernández Candela · CC BY-SA 3.0"
+     ],
+     "lt_at": 0.4,
+     "at": "Ruiz-Mateos, ya octogenario, se de"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    21.899,
+    11.706
+   ]
+  },
+  {
+   "k": "N",
+   "n": 44,
+   "text": "[serious] Y hay, otra vez, un giro casi literario. En dos mil nueve, según la causa, los Ruiz-Mateos traspasaron participaciones de empresas como Clesa a una sociedad holandesa, con el propósito, dice la acusación, de evitar una nueva expropiación.",
+   "url": "jobs/rumasa/voces/v44.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/molino_holandes.jpg",
+     "at": "Y hay, otra vez, un giro casi lite"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    33.605,
+    16.715
+   ]
+  },
+  {
+   "k": "N",
+   "n": 45,
+   "text": "[serious] Expropiaron al abuelo en el ochenta y tres… y la familia, veintiséis años después, monta una sociedad holandesa para que no vuelva a pasar. Eso es aprender de la historia. Aunque no del todo, porque la factura llegó igual.",
+   "url": "jobs/rumasa/voces/v45.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/molino_holandes.jpg",
+     "at": "Expropiaron al abuelo en el ochent"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 114.0
+  },
+  {
+   "k": "N",
+   "n": 46,
+   "text": "[serious] ¿Qué queda entonces de aquel veintitrés de febrero?",
+   "url": "jobs/rumasa/voces/v46.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/balanza.jpg",
+     "at": "¿Qué queda entonces de aquel veint"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    3.019
+   ]
+  },
+  {
+   "k": "N",
+   "n": 46,
+   "text": "[serious] Queda, primero, un precedente: el Estado puede expropiar un grupo entero por decreto-ley si el Constitucional entiende que lo justifica la protección de los depositantes.",
+   "url": "jobs/rumasa/voces/v46.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Primero: un precedente",
+      "role": "El Estado puede expropiar un grupo entero por decreto-ley"
+     },
+     "at": "Queda, primero, un precedente: el "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    3.019,
+    10.62
+   ]
+  },
+  {
+   "k": "N",
+   "n": 46,
+   "text": "[serious] Queda, segundo, una duda: si Rumasa estaba tan podrida como decía el Gobierno, ¿por qué las empresas saneadas se vendieron y la factura final la pagó el contribuyente?",
+   "url": "jobs/rumasa/voces/v46.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Segundo: una duda",
+      "role": "¿Por qué las empresas saneadas se vendieron y pagó el contribuyente?"
+     },
+     "at": "Queda, segundo, una duda: si Rumas"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    13.639,
+    10.971
+   ]
+  },
+  {
+   "k": "N",
+   "n": 46,
+   "text": "[serious] Y queda, tercero, una lección que vale para los dos lados. Para el Estado: un decreto-ley no sustituye a un proceso transparente. Para el empresario: no hay imperio sin auditorías ni bancos propios que se financien a sí mismos.",
+   "url": "jobs/rumasa/voces/v46.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Tercero: una lección",
+      "left": {
+       "name": "Para el Estado",
+       "lines": [
+        "un decreto-ley no sustituye a un proceso transparente"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      },
+      "right": {
+       "name": "Para el empresario",
+       "lines": [
+        "no hay imperio sin auditorías ni bancos propios"
+       ],
+       "color": [
+        214,
+        150,
+        60
+       ]
+      }
+     },
+     "at": "Y queda, tercero, una lección que "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    24.61,
+    15.058
+   ]
+  },
+  {
+   "k": "N",
+   "n": 46,
+   "text": "[serious] Ruiz-Mateos se creyó un héroe. El Gobierno se creyó un salvador. Ninguno de los dos pagó el precio completo. Lo pagaron los ahorradores de Nueva Rumasa. Lo pagó el contribuyente.",
+   "url": "jobs/rumasa/voces/v46.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/contribuyente.jpg",
+     "at": "Ruiz-Mateos se creyó un héroe."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    39.668,
+    12.092
+   ]
+  },
+  {
+   "k": "N",
+   "n": 47,
+   "text": "[serious] Y la abeja, al final, picó a todos.",
+   "url": "jobs/rumasa/voces/v47.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/abeja_ruinas.jpg",
+     "at": "Y la abeja, al final, picó a todos"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 48,
+   "text": "[serious] Si te ha gustado esta historia, suscríbete a DocuVox. Y dinos en los comentarios: ¿fue Rumasa un despojo político o un rescate chapucero?",
+   "url": "jobs/rumasa/voces/v48.mp3",
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/colmena_monte.jpg",
+     "at": "Si te ha gustado esta historia, su"
+    }
+   ],
+   "gap": 1.1
+  }
+ ]
 }

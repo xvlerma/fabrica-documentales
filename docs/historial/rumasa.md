@@ -23,3 +23,8 @@ Sustituye a la v1 (poco legible: velo oscuro sobre la colmena; etiqueta «DOCUME
 - YouTube Podcast: Rumasa, Calvo Sotelo y Octubre de 1934 añadidos a la lista «DocuVox | Documentales sonoros».
 - Spotify for Creators: publicados Rumasa, Calvo Sotelo, Octubre de 1934 y La Sanjurjada (MP3 propios en ramas `pub-rumasa` y `pub-resto`).
 - iVoox: Rumasa preparado hasta Compartir (audio, portada, descripción, IA «Sí»); falta marcar la casilla de términos y Publicar (lo hace el creador).
+
+## Facebook e iVoox (8-12-2026)
+- Facebook (página DocuVox): 5 Reels de Rumasa (abeja, banco, puñetazo, escaño, factura) con etiqueta IA y enlace al documental; post de página con el enlace https://youtu.be/jlrPeikvoIM.
+- iVoox publicado (términos aceptados por orden expresa de Joaquín, "Uso de IA: Sí"): Rumasa (id 185013330), Calvo Sotelo (185013540), Octubre 1934 (185013844), La Sanjurjada (185013911).
+- Pendiente: comentarios fijados de los Shorts, TikTok, Shorts de Calvo Sotelo/Octubre 1934/Sanjurjada, República ganadora v2 (máster no localizado).

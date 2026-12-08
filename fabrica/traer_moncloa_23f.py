@@ -2,6 +2,8 @@
 """Descarga los PDF desclasificados del 23-F de la web oficial de La Moncloa (acuerdo CM 24-2-2026, BOE-A-2026-4351).
 Uso (en el runner): python3 fabrica/traer_moncloa_23f.py <carpeta_destino> [ocr=true|false]
 Escribe: indice.json (título, URL, sha256, bytes, páginas, texto?) y texto/<n>.txt. Los PDF NO se versionan (solo los que se usen, con ficha)."""
+import os
+os.environ['OMP_THREAD_LIMIT']='1'
 import hashlib, html, json, os, re, subprocess, sys, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 

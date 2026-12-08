@@ -15,8 +15,8 @@ Las marcas [V#] del guion se resuelven aquí. Estado: BORRADOR; ningún dato pas
 | Defraudado por Rivero | 8,4 M€ (sentencia, Supremo 2020) vs 10,8 M€ (acusación) | 8,4 M€ |
 
 ## Pendientes antes de voz (bloquean `fase0.py voz`)
-1. V66 (88 empresas): releer crónica Fundación March R-56458 completa.
-2. V26 (Termes: cargo exacto y cita).
+1. V66 RESUELTO (March R-56458): 88 empresas participadas desconocidas, no expropiadas; Herrero de Miñón, portavoz del Grupo Popular.
+2. V26 RESUELTO (March R-56447, entrevista de Pilar Urbano): presidente de la AEB; Boyer llamó el miércoles 23 a las 23:30; pregunta «¿expropiáis el Atlántico también?».
 3. V40/V41 RESUELTO (ver tabla).
 4. V57 PARCIAL: TSJ Madrid, Sala Contencioso, Sección Cuarta; valoración nueva según balance consolidado; la familia estima 13.712 M€; fecha exacta y firmeza sin confirmar (≈2023, «40 años después»). Se locuta sin fecha y como no firme.
 5. V55 RESUELTO: Audiencia Nacional, 7 años y 4 meses, estafa, blanqueo y alzamiento de bienes, 2009-2011, 4.110 inversores (Poder Judicial, The Objective); cuantía defraudada discrepa (≈300 M€ Legálitas, >337 M€ OKDiario): no se locuta.

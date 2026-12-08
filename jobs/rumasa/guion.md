@@ -107,7 +107,7 @@ El miércoles veintitrés de febrero, el Consejo de Ministros se reúne con una 
 
 Un decreto-ley sirve para casos de «extraordinaria y urgente necesidad». Y este caso era, a todas luces, urgente: el Gobierno lo aprueba y quiere ejecutarlo antes de que nadie pueda moverse. [V25: art. 86 CE; lenguaje interpretativo del narrador]
 
-Boyer llama por teléfono al presidente de la banca privada, Rafael Termes, a las once y media de la noche. Según el propio Termes, no hubo consulta alguna con el sector: le dijeron que la decisión estaba tomada. Y lo primero que preguntó fue una cosa muy concreta: «¿Expropiáis el Atlántico también?» Esa era su preocupación. [V26: entrevista a Rafael Termes, hemeroteca Fundación March (digital.march.es R-56447); presidente de la Asociación Española de Banca Privada: comprobar cargo exacto antes de locutar]
+Boyer llama por teléfono al presidente de la Asociación Española de Banca, Rafael Termes, a las once y media de la noche. Según contó el propio Termes en una entrevista de la época, Boyer le dijo que la decisión estaba tomada. Y lo primero que Termes preguntó fue una cosa muy concreta: «¿Expropiáis el Atlántico también?» Esa era su preocupación. [V26: entrevista a Rafael Termes, hemeroteca Fundación March (digital.march.es R-56447); presidente de la Asociación Española de Banca Privada: comprobar cargo exacto antes de locutar]
 
 O: Tomemos nota. Cuando a medianoche te llaman para decirte que el Estado acaba de expropiar el mayor grupo privado de España, tu primera pregunta no es «¿cómo?». Es «¿incluís el mío?». Eso es la banca española en una frase.
 
@@ -147,7 +147,7 @@ La coalición de Manuel Fraga, Alianza Popular y el PDP, plantó cara. El diputa
 
 Una crónica de la época lo resumía con una palabra: «patata caliente». El Gobierno tenía una razón, la oposición otra, y la confrontación, decía el cronista, se diluía en tracas verbales. [V65: crónica Fundación March R-56475: «LA PATATA CALIENTE… dos razones contrapuestas»; atribuir al medio, comprobar nombre del medio antes de citarlo en pantalla]
 
-Boyer, en su comparecencia, anunció que la inspección había detectado una lista de ochenta y ocho empresas participadas por el grupo. Y reconoció una brillante intervención del diputado Miñón, aunque pidió que el debate no se quedara en lo jurídico-formal. [V66: crónica Fundación March R-56458; texto truncado: «88 empresas participadas por Ru[masa]»; releer la crónica completa antes de locutar la cifra]
+Boyer anunció en el Congreso que la inspección había detectado una lista de ochenta y ocho empresas participadas por Rumasa, hasta entonces desconocidas y por tanto no expropiadas. Y reconoció una brillante intervención de Herrero de Miñón, portavoz del Grupo Popular, aunque en su réplica se limitó a rechazar acusaciones concretas. [V66: crónica Fundación March R-56458; texto truncado: «88 empresas participadas por Ru[masa]»; releer la crónica completa antes de locutar la cifra]
 
 Y en la rueda de prensa de aquel viernes dijo algo que conviene recordar para ser justos con los dos lados: «No me consta que haya responsabilidades criminales». Es decir: el Gobierno justificaba la expropiación por el riesgo para los depositantes, no por un delito probado. [V67: Diario 16, 25-2-1983, titular de la rueda de prensa de Boyer; cita de cinco palabras: «No me consta que haya responsabilidades criminales»; usar como cita corta atribuida]
 

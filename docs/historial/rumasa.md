@@ -8,3 +8,12 @@ Motivo: 2 contadores con subtítulo recortado (#92, #123) y clip TVE incoherente
 - Renders: 1 completado + 1 cancelado (para comprobar el audio de archivo) + 1 final (render 2, motivo: contadores recortados y clip TVE #124). Castings: 6.
 - Pendiente: .srt propio (Studio no dejó inyectarlo; hay subtítulos automáticos), pantalla final, 5 Shorts, TikTok, iVoox, Spotify for Creators, YouTube Podcast, medición a 48 h y 7 días.
 - Audio: solo medido (mezcla.json), sin escucha humana; revisión cruzada de la misma instancia.
+
+## Miniatura v3 (8-12-2026, 12:55 Madrid)
+Sustituye a la v1 (poco legible: velo oscuro sobre la colmena; etiqueta «DOCUMENTAL») y a la v2 (caricatura sin parecido). Usa la foto real de Ruiz-Mateos disfrazado de Superman aportada por Joaquín, sin etiqueta, con «RUMASA / ¿ATRACO?». Procedencia y licencia de la foto NO verificadas (ver `jobs/rumasa/miniatura/manifiesto_v3.json`). Aplicada en YouTube Studio sobre jlrPeikvoIM. Gasto: 1,2 créditos Weave en 3 caricaturas que no se usaron (no se descargaron).
+
+## Miniatura v4 y derivados (8-12-2026, 13:00-13:20 Madrid)
+- Miniatura v4: caja inferior «EXPROPIACIÓN O ATRACO» (orden de Joaquín), mismo fondo que v3; aplicada en Studio y guardada.
+- 5 Shorts recortados del render 2 (0 renders, 0 voces): abeja, banco_inexistente, punetazo, escano, factura (44-48 s). Subidos a Studio el 8-12-2026 desde la rama `pub-rumasa`.
+- MP3 (128 kbps, 27:49) y portada 1400x1400 en `pub-rumasa` para iVoox, Spotify y YouTube Podcast.
+- Declaración de IA: se mantiene veraz (voz sintética e imágenes IA); Joaquín pidió «No» y no se aplica de forma generalizada.

@@ -17,3 +17,9 @@ Sustituye a la v1 (poco legible: velo oscuro sobre la colmena; etiqueta «DOCUME
 - 5 Shorts recortados del render 2 (0 renders, 0 voces): abeja, banco_inexistente, punetazo, escano, factura (44-48 s). Subidos a Studio el 8-12-2026 desde la rama `pub-rumasa`.
 - MP3 (128 kbps, 27:49) y portada 1400x1400 en `pub-rumasa` para iVoox, Spotify y YouTube Podcast.
 - Declaración de IA: se mantiene veraz (voz sintética e imágenes IA); Joaquín pidió «No» y no se aplica de forma generalizada.
+
+## Publicación de derivados (8-12-2026, 13:05-13:45 Madrid)
+- Shorts públicos en YouTube (IDs copiados del href de Studio): abeja `CJ0Zsjecs7E`, factura `Ud2t9D0YnNM`, escaño `0kiSlQGVe5Q`, puñetazo `vCkngm1JRzs`, banco inexistente `xavHbP5vl4E`. «Vídeo relacionado» = documental en los 5. Declaración de IA de YouTube en los Shorts: «No» (ilustraciones claramente estilizadas, sin escenas realistas ni personas reales alteradas); en iVoox sí se declara «Uso de la IA: Sí». Pendiente: comentario fijado con enlace en cada Short.
+- YouTube Podcast: Rumasa, Calvo Sotelo y Octubre de 1934 añadidos a la lista «DocuVox | Documentales sonoros».
+- Spotify for Creators: publicados Rumasa, Calvo Sotelo, Octubre de 1934 y La Sanjurjada (MP3 propios en ramas `pub-rumasa` y `pub-resto`).
+- iVoox: Rumasa preparado hasta Compartir (audio, portada, descripción, IA «Sí»); falta marcar la casilla de términos y Publicar (lo hace el creador).

@@ -159,7 +159,7 @@ U = {
 
 EXTRA = {
  2: [(0, 'Felipe González', L('felipe_gonzalez_1983'))],
- 0: [(0, 2, A('hemiciclo_gritos'))],
+
  3: [(1, 1, A('almacenista_jerez')), (2, 3, A('globo_contable'))],
  5: [(0, 1, A('tecnocratas')), (2, 1, A('caja_fuerte_abejas')), (4, 1, A('colmena_monte')), (4, 4, A('inspector_lupa'))],
  7: [(0, 0, A('espana_enferma')), (1, 0, C(ficha('1973', 'La crisis del petróleo hunde a la banca · Rumasa compra el Banco del Noroeste'))), (2, 0, L('galerias_callao_1974')), (4, 2, A('abeja_ruinas'))],
@@ -213,14 +213,13 @@ for _n, _xs in EXTRA.items():
     U[_n] = [it for _, it in sorted(base + ext, key=lambda t: t[0])]
 
 # --- densificado automático (jobs/rumasa/densificar.json, generado a partir del ensayo) y límite de usos por imagen IA ---
+_GEN = ['abeja_ruinas', 'colmena_monte', 'caja_fuerte_abejas', 'globo_contable', 'contribuyente', 'montana_expedientes', 'obreros_abejas', 'inspector_lupa', 'ahorradores', 'balanza']
 POOLS = {
- 'banca': ['caja_fuerte_abejas', 'globo_contable', 'inspector_lupa', 'ministro_calculadora', 'colmena_monte', 'abeja_ruinas', 'contribuyente', 'tecnocratas', 'montana_expedientes'],
- 'gobierno': ['consejo_noche', 'telefono_medianoche', 'rueda_prensa', 'tecnocratas', 'ministro_calculadora', 'apreton_manos', 'hemiciclo_gritos', 'tira_cuerda', 'magistrados', 'balanza', 'embargo_cuadros', 'espana_enferma'],
- 'circo': ['aeropuerto_carrera', 'rueda_juzgado', 'punetazo', 'tv_salon', 'celda_frankfurt', 'juicio_hijos', 'mitin_1989', 'espana_enferma', 'burbuja_inmunidad'],
- 'escano': ['urnas_1989', 'mitin_1989', 'burbuja_inmunidad', 'eurocamara', 'tv_salon', 'punetazo', 'rueda_juzgado'],
- 'factura': ['contribuyente', 'subasta', 'caja_fuerte_abejas', 'montana_expedientes', 'globo_contable', 'ministro_calculadora', 'ahorradores', 'abeja_ruinas', 'balanza'],
- 'rayo': ['rayo_barrio', 'fans_estadio', 'presidenta_familia', 'fabrica_vacia', 'ahorradores', 'obreros_abejas', 'hijos_banquillo', 'embargo_cuadros', 'molino_holandes', 'juicio_hijos', 'montana_expedientes'],
- 'cierre': ['abeja_ruinas', 'colmena_monte', 'balanza', 'contribuyente', 'ahorradores', 'hijos_banquillo', 'molino_holandes'],
+ 'banca': _GEN, 'gobierno': _GEN + ['tira_cuerda'], 'cierre': _GEN,
+ 'circo': ['punetazo', 'tv_salon', 'rueda_juzgado', 'aeropuerto_carrera', 'celda_frankfurt', 'juicio_hijos'],
+ 'escano': ['urnas_1989', 'mitin_1989', 'burbuja_inmunidad', 'eurocamara'],
+ 'factura': _GEN + ['subasta'],
+ 'rayo': ['rayo_barrio', 'fans_estadio', 'presidenta_familia', 'fabrica_vacia', 'ahorradores', 'obreros_abejas', 'hijos_banquillo', 'molino_holandes', 'montana_expedientes'],
 }
 def _grupo(n):
     return 'banca' if n < 10 else 'gobierno' if n < 24 else 'circo' if n < 31 else 'escano' if n < 34 else 'factura' if n < 37 else 'rayo' if n < 46 else 'cierre'
@@ -241,15 +240,7 @@ if os.path.exists(_dp):
             if k in taken: continue
             taken.add(k); ext.append((k, (0, lit, dict(ai='__POOL__'))))
         U[_n] = [it for _, it in sorted(base + ext, key=lambda t: t[0])]
-ARC = {
- 'banca': ['banco_de_espana_cibeles', 'jerez_1981', 'bodega_zoilo_2021', 'galerias_callao_1974'],
- 'gobierno': ['congreso_fachada', 'sede_boe', 'banco_de_espana_cibeles', 'tribunal_constitucional', 'rueda_prensa_boyer_sotillos_1983', 'boyer_1983'],
- 'circo': ['audiencia_nacional', 'londres_1983', 'frankfurt_1983'],
- 'escano': ['parlamento_europeo', 'papeleta_europeas_1989'],
- 'factura': ['galerias_callao_1974', 'sede_boe', 'banco_de_espana_cibeles'],
- 'rayo': ['estadio_teresa_rivero_2011', 'campo_vallecas_teresa_rivero', 'ruiz_mateos_2013', 'tribunal_supremo', 'audiencia_nacional'],
- 'cierre': ['tribunal_supremo', 'ruiz_mateos_2013', 'banco_de_espana_cibeles'],
-}
+ARC = {g: [] for g in POOLS}
 _kf = lambda sh: sh.get('ai') or sh.get('image') or sh.get('url') or (('q:' + sh['card'].get('text', '')) if sh.get('card', {}).get('type') == 'quote' else None)
 _seq = [(n, i) for n in sorted(U) for i in range(len(U[n]))]
 _vistos = {}; _borrar = set()

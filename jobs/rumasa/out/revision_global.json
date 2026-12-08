@@ -2,25 +2,25 @@
  "alcance": "global",
  "desde": null,
  "hasta": null,
- "huella": "07ee4d3a91ca94bfe9ae349dce1e0e719d179acd16ed7b3fa4d1fc9d7eff2a20",
- "planos_revisados": 264,
+ "huella": "3eb368d159e3637797a1e57ffd02aae3e1981bbbf28b935f275ed7fdf7753d40",
+ "planos_revisados": 253,
  "recursos_con_archivo": 106,
  "recursos_sin_archivo_local": 0,
  "evidencias": {
   "rotulos_evidencia.json": "",
-  "sincronia.txt": ""
+  "sincronia.txt": "c1c2d25a818a7f8d787212f7824f5c0ef9347463dfe5a56cedc0d9ee1ad933eb"
  },
- "fecha": "2026-12-08T04:04:19",
- "resultado": "FALLA",
- "fallos": 11,
- "avisos_provisionales": 24,
- "no_evaluable": "falta out/sincronia.txt (el motor no dejó registro de qué rótulos retiró)",
+ "fecha": "2026-12-08T04:09:59",
+ "resultado": "OK",
+ "fallos": 0,
+ "avisos_provisionales": 22,
+ "no_evaluable": null,
  "no_evaluado": [],
  "indicadores": [
   "texto sobre fondo 35 % (máximo 30 %): el montaje parece barato",
-  "tarjetas de cita 23 % (máximo 10 %): se están usando como relleno",
+  "tarjetas de cita 22 % (máximo 10 %): se están usando como relleno",
   "archivo real 11 % (mínimo 55 %): sin metraje real no hay autoridad documental",
-  "material en movimiento 37 % (mínimo 50 %): todo quieto cansa",
+  "material en movimiento 38 % (mínimo 50 %): todo quieto cansa",
   "metraje de verdad 0 % (mínimo 15 %): parallax sobre foto fija no es movimiento real; hace falta vídeo de archivo o clip"
  ]
 }

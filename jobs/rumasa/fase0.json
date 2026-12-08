@@ -41,12 +41,12 @@
   "publicacion": "orden expresa de Joaquín en el encargo (8-12-2026): entregar el final subido a YouTube; subida privada, revisión en Studio y paso a público del mismo vídeo. ElevenLabs aprobado (86.000 créditos). Vídeo de archivo de cualquier fuente autorizado por Joaquín bajo su riesgo."
  },
  "revision_cruzada": {
-  "atribucion": "",
-  "detalle": ""
+  "atribucion": "misma_instancia",
+  "detalle": "Revisión del guion y del montaje hecha por la misma instancia de Claude que lo produjo (hojas cast_00..23 abiertas una a una, revision.py OK); no hay segunda instancia ni persona. Joaquín aprobó el proceso autónomo."
  },
  "audio": {
-  "escucha": "",
-  "alcance": ""
+  "escucha": "solo_medido",
+  "alcance": "Mezcla medida por código (metricas/prevuelo); Claude no puede escuchar el audio; sin escucha humana antes de publicar."
  },
  "titulo_definitivo": {
   "titulo": "",

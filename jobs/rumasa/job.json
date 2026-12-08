@@ -1182,17 +1182,11 @@
    "url": "jobs/rumasa/voces/v14.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "Es como comprar un coche usado por diez mil euros, apuntarlo en tu patrimonio por quince mil y presumir ante el…"
-     },
+     "ai": "jobs/rumasa/ai/subasta.jpg",
      "at": "Es como comprar un coche usado por"
     },
     {
-     "card": {
-      "type": "quote",
-      "text": "Funciona hasta que alguien te pide la factura."
-     },
+     "ai": "jobs/rumasa/ai/rueda_juzgado.jpg",
      "at": "Funciona hasta que alguien te pide"
     }
    ],
@@ -1217,24 +1211,15 @@
      "at": "Mariano Rubio, subgobernador del B"
     },
     {
-     "card": {
-      "type": "quote",
-      "text": "Según la revista británica The Spectator, en julio de mil novecientos ochenta, tras repetidas peticiones de Rubio,…"
-     },
+     "ai": "jobs/rumasa/ai/hemiciclo_gritos.jpg",
      "at": "Según la revista británica The Spe"
     },
     {
-     "card": {
-      "type": "quote",
-      "text": "Peticiones de Rubio, Ruiz-Mateos aceptó que una auditoría independiente revisara los bancos del grupo."
-     },
+     "ai": "jobs/rumasa/ai/espana_enferma.jpg",
      "at": "peticiones de Rubio, Ruiz-Mateos a"
     },
     {
-     "card": {
-      "type": "quote",
-      "text": "Una auditoría que, por cierto, la ley española no exigía."
-     },
+     "ai": "jobs/rumasa/ai/subasta.jpg",
      "at": "Una auditoría que, por cierto, la "
     }
    ],
@@ -1272,10 +1257,7 @@
      "at": "Según la exposición de motivos de "
     },
     {
-     "card": {
-      "type": "quote",
-      "text": "Exigió auditorías externas a los bancos del grupo y los plazos se incumplieron en todos, salvo en uno."
-     },
+     "ai": "jobs/rumasa/ai/rueda_juzgado.jpg",
      "at": "exigió auditorías externas a los b"
     }
    ],
@@ -1292,17 +1274,11 @@
    "url": "jobs/rumasa/voces/v15.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "Dicho de otra manera: el banco central pedía mirar los libros."
-     },
+     "ai": "jobs/rumasa/ai/hemiciclo_gritos.jpg",
      "at": "Dicho de otra manera: el banco cen"
     },
     {
-     "card": {
-      "type": "quote",
-      "text": "El grupo aceptaba, aplazaba, rescindía contratos y volvía a aplazar."
-     },
+     "ai": "jobs/rumasa/ai/espana_enferma.jpg",
      "at": "El grupo aceptaba, aplazaba, resci"
     }
    ],
@@ -1340,17 +1316,11 @@
    "url": "jobs/rumasa/voces/v16.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "Ochocientos mil millones de activo con cincuenta y uno de capital."
-     },
+     "ai": "jobs/rumasa/ai/subasta.jpg",
      "at": "Ochocientos mil millones de activo"
     },
     {
-     "card": {
-      "type": "quote",
-      "text": "Y ya sabes quién lo pagaba entonces."
-     },
+     "ai": "jobs/rumasa/ai/rueda_juzgado.jpg",
      "at": "Y ya sabes quién lo pagaba entonce"
     }
    ],
@@ -1427,10 +1397,7 @@
      "at": "Según contó el propio Termes en un"
     },
     {
-     "card": {
-      "type": "quote",
-      "text": "Y lo primero que Termes preguntó fue una cosa muy concreta: «¿Expropiáis el Atlántico también?"
-     },
+     "ai": "jobs/rumasa/ai/hemiciclo_gritos.jpg",
      "at": "Y lo primero que Termes preguntó f"
     }
    ],
@@ -1449,14 +1416,14 @@
     {
      "card": {
       "type": "quote",
-      "text": "Tomemos nota. Cuando a medianoche te llaman para decirte que el Estado acaba de expropiar el mayor grupo privado de…"
+      "text": "Tomemos nota. Cuando a medianoche te llaman para…"
      },
      "at": "Tomemos nota."
     },
     {
      "card": {
       "type": "quote",
-      "text": "De expropiar el mayor grupo privado de España, tu primera pregunta no es «¿cómo?"
+      "text": "De expropiar el mayor grupo privado de España, tu…"
      },
      "at": "de expropiar el mayor grupo privad"
     },
@@ -1487,7 +1454,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Expropiación de los bancos y otras sociedades del grupo «con objeto de garantizar los derechos de los depositantes»"
+      "text": "Expropiación de los bancos y otras sociedades del…"
      },
      "at": "expropiación de los bancos y otras"
     }
@@ -1564,7 +1531,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Los hechos, ya establecidos: el veintitrés de febrero de mil novecientos ochenta y tres, un decreto-ley expropia las…"
+      "text": "Los hechos, ya establecidos: el veintitrés de febrero…"
      },
      "at": "Los hechos, ya establecidos: el ve"
     },
@@ -1619,7 +1586,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Si esperábamos, los bancos de Rumasa quebraban y pagaban los ahorradores."
+      "text": "Si esperábamos, los bancos de Rumasa quebraban y…"
      },
      "at": "Si esperábamos, los bancos de Ruma"
     }
@@ -1637,7 +1604,10 @@
    "url": "jobs/rumasa/voces/v21.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/subasta.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Los críticos dicen: el Estado se quedó con un grupo…"
+     },
      "at": "Los críticos dicen: el Estado se q"
     },
     {
@@ -1664,7 +1634,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Aquí hay que parar, porque esta es la pregunta de fondo."
+      "text": "Aquí hay que parar, porque esta es la pregunta de…"
      },
      "at": "Aquí hay que parar, porque esta es"
     },
@@ -1697,7 +1667,10 @@
      "at": "Ese debate llegó al Congreso."
     },
     {
-     "ai": "jobs/rumasa/ai/hemiciclo_gritos.jpg",
+     "card": {
+      "type": "quote",
+      "text": "José María Ruiz Gallardón, de Alianza Popular, y…"
+     },
      "at": "José María Ruiz Gallardón"
     },
     {
@@ -1746,7 +1719,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "La propia ley invocaba como causa de utilidad pública la estabilidad del sistema financiero y los intereses de…"
+      "text": "La propia ley invocaba como causa de utilidad pública…"
      },
      "at": "La propia ley invocaba como causa"
     }
@@ -1787,7 +1760,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Lo que se resolvía era si el Estado podía hacerlo, no si Ruiz-Mateos era un santo ni si sus cuentas estaban limpias."
+      "text": "Lo que se resolvía era si el Estado podía hacerlo, no…"
      },
      "at": "Lo que se resolvía era si el Estad"
     }
@@ -1807,7 +1780,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "O sea, que el Constitucional le dio la razón al Gobierno en que podía hacerlo."
+      "text": "O sea, que el Constitucional le dio la razón al…"
      },
      "at": "O sea, que el Constitucional le di"
     }
@@ -1828,7 +1801,10 @@
      "at": "El decreto tenía que convalidarse "
     },
     {
-     "ai": "jobs/rumasa/ai/hemiciclo_gritos.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Y el debate fue un combate de los de verdad."
+     },
      "at": "Y el debate fue un combate de los "
     }
    ],
@@ -1851,7 +1827,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "El diputado por Badajoz Luis Ramallo presentó una avalancha de iniciativas parlamentarias contra la expropiación."
+      "text": "El diputado por Badajoz Luis Ramallo presentó una…"
      },
      "at": "El diputado por Badajoz Luis Ramal"
     }
@@ -1879,7 +1855,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "El Gobierno tenía una razón, la oposición otra, y la confrontación, decía el cronista, se diluía en tracas verbales."
+      "text": "El Gobierno tenía una razón, la oposición otra, y la…"
      },
      "at": "El Gobierno tenía una razón, la op"
     }
@@ -1915,7 +1891,10 @@
      "at": "una lista"
     },
     {
-     "ai": "jobs/rumasa/ai/hemiciclo_gritos.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Y reconoció una brillante intervención de Herrero de…"
+     },
      "at": "Y reconoció una brillante interven"
     }
    ],
@@ -1938,14 +1917,14 @@
     {
      "card": {
       "type": "quote",
-      "text": "Recordar para ser justos con los dos lados: «No me consta que haya responsabilidades criminales»"
+      "text": "Recordar para ser justos con los dos lados: «No me…"
      },
      "at": "recordar para ser justos con los d"
     },
     {
      "card": {
       "type": "quote",
-      "text": "Es decir: el Gobierno justificaba la expropiación por el riesgo para los depositantes, no por un delito probado."
+      "text": "Es decir: el Gobierno justificaba la expropiación por…"
      },
      "at": "Es decir: el Gobierno justificaba "
     }
@@ -2027,7 +2006,7 @@
    "url": "jobs/rumasa/voces/v24.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/rueda_juzgado.jpg",
+     "ai": "jobs/rumasa/ai/celda_frankfurt.jpg",
      "at": "Allí, según la prensa, le pierden "
     },
     {
@@ -2185,7 +2164,10 @@
      "at": "Y entonces ocurre algo bastante in"
     },
     {
-     "ai": "jobs/rumasa/ai/rueda_juzgado.jpg",
+     "card": {
+      "type": "quote",
+      "text": "El empresario caído se convierte en personaje."
+     },
      "at": "El empresario caído se convierte e"
     }
    ],
@@ -2246,7 +2228,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Según el Independent, llegó a estar implicado en unos mil quinientos procesos judiciales a lo largo de su vida."
+      "text": "Según el Independent, llegó a estar implicado en unos…"
      },
      "at": "Según el Independent, llegó a esta"
     }
@@ -2268,7 +2250,10 @@
      "at": "Y hay un momento que lo cambia tod"
     },
     {
-     "ai": "jobs/rumasa/ai/rueda_juzgado.jpg",
+     "card": {
+      "type": "quote",
+      "text": "El juez expulsa de la sala al empresario."
+     },
      "at": "El juez expulsa"
     }
    ],
@@ -2285,7 +2270,10 @@
    "url": "jobs/rumasa/voces/v29.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/celda_frankfurt.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Cuando Boyer sale, Ruiz-Mateos va a por él al grito…"
+     },
      "at": "Cuando Boyer sale, Ruiz-Mateos va "
     }
    ],
@@ -2311,14 +2299,14 @@
     {
      "card": {
       "type": "quote",
-      "text": "Y a mucha gente, según la prensa, le cae bien el que se atreve a plantarle cara al ministro."
+      "text": "Y a mucha gente, según la prensa, le cae bien el que…"
      },
      "at": "Y a mucha gente, según la prensa, "
     },
     {
      "card": {
       "type": "quote",
-      "text": "Y él, listo como pocos, entiende una cosa que no entienden sus enemigos: el esperpento es una forma de poder."
+      "text": "Y él, listo como pocos, entiende una cosa que no…"
      },
      "at": "Y él, listo como pocos, entiende u"
     }
@@ -2338,7 +2326,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Un hombre que gana millones con vino y bancos descubre que su mejor producto es él mismo."
+      "text": "Un hombre que gana millones con vino y bancos…"
      },
      "at": "Un hombre que gana millones con vi"
     },
@@ -2482,7 +2470,10 @@
    "url": "jobs/rumasa/voces/v34.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/subasta.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Mientras él hacía de Superman, el Estado intentaba…"
+     },
      "at": "Mientras él hacía de Superman, el "
     }
    ],
@@ -2518,7 +2509,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Durante años, hasta mil novecientos noventa, con la venta del Banco de Expansión Industrial."
+      "text": "Durante años, hasta mil novecientos noventa, con la…"
      },
      "at": "durante años, hasta mil noveciento"
     }
@@ -2536,7 +2527,10 @@
    "url": "jobs/rumasa/voces/v34.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/subasta.jpg",
+     "card": {
+      "type": "quote",
+      "text": "El Estado vendió Galerías Preciados a la familia…"
+     },
      "at": "El Estado vendió Galerías Preciado"
     },
     {
@@ -2546,14 +2540,14 @@
     {
      "card": {
       "type": "quote",
-      "text": "Y en muchas de esas ventas, las críticas no vinieron solo de Ruiz-Mateos."
+      "text": "Y en muchas de esas ventas, las críticas no vinieron…"
      },
      "at": "Y en muchas de esas ventas, las cr"
     },
     {
      "card": {
       "type": "quote",
-      "text": "También, según algunos análisis, desde la izquierda, por no mantener la titularidad pública de lo que acababa de…"
+      "text": "También, según algunos análisis, desde la izquierda…"
      },
      "at": "También, según algunos análisis, d"
     }
@@ -2625,7 +2619,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Y un informe del Tribunal de Cuentas, publicado en el BOE, cifraba en más de seiscientos cincuenta mil millones de…"
+      "text": "Y un informe del Tribunal de Cuentas, publicado en el…"
      },
      "at": "Y un informe del Tribunal de Cuent"
     },
@@ -3015,7 +3009,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Y los aficionados arrancan las letras del nombre de Teresa Rivero de la fachada del estadio."
+      "text": "Y los aficionados arrancan las letras del nombre de…"
      },
      "at": "Y los aficionados arrancan las let"
     }
@@ -3046,7 +3040,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "En dos mil veinte, el Tribunal Supremo confirma esa pena."
+      "text": "En dos mil veinte, el Tribunal Supremo confirma esa…"
      },
      "at": "En dos mil veinte, el Tribunal Sup"
     }
@@ -3081,7 +3075,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Capitales y alzamiento de bienes en la captación de pagarés de Nueva Rumasa entre dos mil nueve y dos mil once."
+      "text": "Capitales y alzamiento de bienes en la captación de…"
      },
      "at": "capitales y alzamiento de bienes e"
     },
@@ -3130,7 +3124,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Una sentencia del Tribunal Superior de Justicia de Madrid ordena recalcular el valor de las acciones de Rumasa,…"
+      "text": "Una sentencia del Tribunal Superior de Justicia de…"
      },
      "at": "Una sentencia del Tribunal Superio"
     },
@@ -3179,7 +3173,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Vehículos de alta gama, para cubrir deudas de doscientos ochenta y nueve millones de euros."
+      "text": "Vehículos de alta gama, para cubrir deudas de…"
      },
      "at": "vehículos de alta gama, para cubri"
     }
@@ -3224,7 +3218,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "De empresas como Clesa a una sociedad holandesa, con el propósito, dice la acusación, de evitar una nueva expropiación."
+      "text": "De empresas como Clesa a una sociedad holandesa, con…"
      },
      "at": "de empresas como Clesa a una socie"
     }
@@ -3330,7 +3324,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "¿por qué las empresas saneadas se vendieron y la factura final la pagó el contribuyente?"
+      "text": "¿por qué las empresas saneadas se vendieron y la…"
      },
      "at": "¿por qué las empresas saneadas se"
     }
@@ -3379,7 +3373,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Para el empresario: no hay imperio sin auditorías ni bancos propios que se financien a sí mismos."
+      "text": "Para el empresario: no hay imperio sin auditorías ni…"
      },
      "at": "Para el empresario: no hay imperio"
     }

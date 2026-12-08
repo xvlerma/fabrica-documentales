@@ -1,0 +1,26 @@
+{
+ "alcance": "global",
+ "desde": null,
+ "hasta": null,
+ "huella": "ed6301bfdcadc56e542a3cac4e73f847b1b38792517965dd0308f46df13d915c",
+ "planos_revisados": 264,
+ "recursos_con_archivo": 104,
+ "recursos_sin_archivo_local": 0,
+ "evidencias": {
+  "rotulos_evidencia.json": "",
+  "sincronia.txt": ""
+ },
+ "fecha": "2026-12-08T03:58:47",
+ "resultado": "FALLA",
+ "fallos": 23,
+ "avisos_provisionales": 37,
+ "no_evaluable": "falta out/sincronia.txt (el motor no dejó registro de qué rótulos retiró)",
+ "no_evaluado": [],
+ "indicadores": [
+  "texto sobre fondo 36 % (máximo 30 %): el montaje parece barato",
+  "tarjetas de cita 24 % (máximo 10 %): se están usando como relleno",
+  "archivo real 11 % (mínimo 55 %): sin metraje real no hay autoridad documental",
+  "material en movimiento 37 % (mínimo 50 %): todo quieto cansa",
+  "metraje de verdad 0 % (mínimo 15 %): parallax sobre foto fija no es movimiento real; hace falta vídeo de archivo o clip"
+ ]
+}

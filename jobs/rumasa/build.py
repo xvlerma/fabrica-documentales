@@ -241,6 +241,7 @@ if os.path.exists(_dp):
             taken.add(k); ext.append((k, (0, lit, dict(ai='__POOL__'))))
         U[_n] = [it for _, it in sorted(base + ext, key=lambda t: t[0])]
 ARC = {g: [] for g in POOLS}
+EXT_OK = {'abeja_ruinas','colmena_monte','caja_fuerte_abejas','globo_contable','contribuyente','montana_expedientes','obreros_abejas','inspector_lupa','ahorradores','balanza','tira_cuerda','subasta','espana_enferma','rueda_juzgado','hemiciclo_gritos','tribunal_fondo'}
 _kf = lambda sh: sh.get('ai') or sh.get('image') or sh.get('url') or (('q:' + sh['card'].get('text', '')) if sh.get('card', {}).get('type') == 'quote' else None)
 _seq = [(n, i) for n in sorted(U) for i in range(len(U[n]))]
 _vistos = {}; _borrar = set()
@@ -259,10 +260,15 @@ for j, (n, i) in enumerate(_seq):
         if cand:
             c = min(cand, key=lambda c: (_vistos.get(AI[c], 0), POOLS[g].index(c))); new = dict(ai=AI[c])
         else:
+            _ext = [c for c in AI if c not in POOLS[g] and ok(AI[c]) and c in EXT_OK]
             arc = [c for c in ARC[g] if ok(IMG + c + '.jpg')]
-            if arc: c = min(arc, key=lambda c: (_vistos.get(IMG + c + '.jpg', 0), ARC[g].index(c))); new = L(c)
+            if _ext:
+                c = min(_ext, key=lambda c: (_vistos.get(AI[c], 0), list(AI).index(c))); new = dict(ai=AI[c])
+            elif arc: c = min(arc, key=lambda c: (_vistos.get(IMG + c + '.jpg', 0), ARC[g].index(c))); new = L(c)
             else:
                 q = dict(card=dict(type='quote', text=_frase(n, p, s)))
+                _t = q['card']['text']
+                if len(_t) > 55: q['card']['text'] = _t[:54].rsplit(' ', 1)[0].rstrip(',;:') + '…'
                 if _kf(q) not in prev3 and _kf(q) not in nxt3: new = q
         if new is None: _borrar.add((n, i)); continue
         U[n][i] = (p, s, new); k = _kf(new)

@@ -23,3 +23,11 @@ Fuentes primarias: documentos desclasificados de La Moncloa (acuerdo CM 24-2-202
 
 Interpretaciones propias etiquetadas: V11 (dos lecturas de «esto cambia la situación»). Mejor argumento contrario expuesto en cada hipótesis (sección 15). Opinión del autor: ninguna; veredicto limitado a «qué prueban los papeles».
 Pendiente antes de voz: confirmar V21, ficha NYT/Haig, y revisar con el texto OCR completo los pasajes citados entre comillas (D34, D35, D112, D30) frente al facsímil.
+
+## Cierre de verificación (8-12-2026, antes del render)
+- Citas entre «» de la locución contrastadas por código contra el texto OCR de los 153 documentos Moncloa (coincidencia difusa por fragmentos): D49 (Sucinto relato: «Esto cambia totalmente la situación», seis puntos del Rey, «su palabra de honor», télex/bando de anulación), D8 (Guardia Civil: «No saben entidad», Casinello–Zarzuela, Merlo/«diana»), D34 (CESID: «cortada bruscamente»), D35 (AOME: párrafo inicial, «no está comprobado que lo supiera», Operación Míster), D30 (carta de Sabino; tarjeta «El Corte Español»), D112 (nota interior 5-2-82). Los fallos de coincidencia son ruido de OCR (cortes de palabra, números en cifra) y se revisaron a mano.
+- D18 «Operación Ariete»: comprobado a simple vista en el facsímil (ASUNTO: «EL 23-F, BASADO EN LA "OPERACION ARIETE"»).
+- Matiz literal D8: el registro dice «No obedecen a Director General»; la locución y la tarjeta lo normalizan a «No obedecen al director general» (misma frase, sin cambio de sentido).
+- Haig (D138): la frase «asunto interno» no está en el dossier; la locución la presenta como «se cita a menudo» y limita la afirmación a la primera reacción de Washington. Sin ficha NYT adicional: no se añade nada más.
+- Contexto C (ETA 1980, ruido de sables): sin cifras ni cita; no determina conclusiones.
+- Opinión del autor: ninguna. Revisor: misma instancia (declarado en fase0.json); no hay segunda instancia ni persona.

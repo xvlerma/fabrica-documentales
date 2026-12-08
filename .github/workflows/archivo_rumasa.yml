@@ -1,0 +1,22 @@
+name: archivo_rumasa
+on:
+  workflow_dispatch:
+    inputs:
+      modo: {description: 'commons | ytlist | ytget', required: true}
+      job: {description: 'id del trabajo', required: true, default: 'rumasa'}
+      arg: {description: 'consultas separadas por | (ytget: id:ini:dur:nombre|...)', required: true}
+permissions: {contents: write}
+concurrency: {group: archivo_rumasa, cancel-in-progress: false}
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q -U yt-dlp
+      - env: {MODO: '${{ inputs.modo }}', JOB: '${{ inputs.job }}', ARG: '${{ inputs.arg }}'}
+        run: python3 fabrica/archivo_busca.py "$MODO" jobs/"$JOB" "$ARG"
+      - if: always()
+        run: |
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add jobs/${{ inputs.job }}/archivo; git diff --cached --quiet || git commit -qm "archivo ${{ inputs.modo }}: ${{ inputs.job }}"
+          git pull -q --rebase origin main && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:main

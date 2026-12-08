@@ -274,6 +274,14 @@ for j, (n, i) in enumerate(_seq):
         U[n][i] = (p, s, new); k = _kf(new)
     _vistos[k] = _vistos.get(k, 0) + 1
 for n, i in sorted(_borrar, reverse=True): del U[n][i]
+# tarjetas que el casting midió demasiado cortas para leerse (revision.py): se retiran y el plano vecino las absorbe
+_CORTAS = ('Las dos versiones tienen', 'José María Ruiz Gallardón', 'El decreto tenía que convalid', 'Ese matiz es la clave', 'procesos judiciales', 'La escena da la vuelta',
+           'El Estado vendió Galerías', 'Y un informe del Tribunal', 'La historia, además, no acaba', 'Ruiz-Mateos se creyó un héroe', 'Si te ha gustado esta historia')
+def _txt(sh):
+    c = sh.get('card') or {}
+    return ' '.join(str(v) for v in c.values() if isinstance(v, (str, int)))
+for n in list(U):
+    U[n] = [it for it in U[n] if not any(_txt(it[2]).startswith(t) or t in _txt(it[2])[:60] for t in _CORTAS)]
 TIT = {0: 'Apertura', 3: 'La colmena', 7: 'El imperio de las pesetas', 10: 'El cerco', 13: 'Las cuentas', 17: 'La noche del miércoles', 21: 'Dos versiones',
        23: 'El Congreso', 24: 'La fuga', 27: 'El circo', 31: 'El escaño', 34: 'La factura', 37: 'El absuelto', 38: 'La marquesa y el Rayo', 41: 'La caída',
        42: 'El veredicto', 44: 'El embargo', 46: 'Lo que queda'}

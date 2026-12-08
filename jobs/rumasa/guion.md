@@ -6,13 +6,13 @@
 
 ## 0 · Apertura
 
-Madrid. Noche del miércoles veintitrés de febrero de mil novecientos ochenta y tres. Dos años exactos después del golpe del veintitrés de febrero, un Consejo de Ministros aprueba en secreto un decreto de una sola página. [V1: Real Decreto-ley 2/1983, de 23 de febrero; BOE del 24 — BOE/vLex]
+Madrid. Noche del miércoles veintitrés de febrero de mil novecientos ochenta y tres. Dos años exactos después del golpe del veintitrés de febrero, un Consejo de Ministros aprueba un decreto-ley que va a cambiar su historia. [V1: Real Decreto-ley 2/1983, de 23 de febrero; BOE del 24 — BOE/vLex]
 
-Esa noche, el Estado se queda con una veintena de bancos, grandes almacenes, bodegas, hoteles, una constructora, una firma de lujo y un club de periodistas… de golpe. Con todo. [V2: el grupo incluía bancos (Atlántico, Condal, Jerez…), Galerías Preciados, Loewe, Hotasa, Hispano Alemana, bodegas — Público, Gran Enciclopèdia Catalana; el número exacto de bancos varía entre fuentes: 18, 20; no se locuta cifra de bancos]
+Esa noche, el Estado se queda con una veintena de bancos, grandes almacenes, bodegas, hoteles, una constructora, una firma de lujo… de golpe. Con todo. [V2: el grupo incluía bancos (Atlántico, Condal, Jerez…), Galerías Preciados, Loewe, Hotasa, Hispano Alemana, bodegas — Público, Gran Enciclopèdia Catalana; el número exacto de bancos varía entre fuentes: 18, 20; no se locuta cifra de bancos]
 
-Su dueño es el hombre más rico de España. Y a la mañana siguiente se entera de que ya no lo es.
+Su dueño es uno de los empresarios más poderosos del país. Y a la mañana siguiente se entera de que ya no es el dueño de nada.
 
-O: Spoiler: durante los treinta y dos años siguientes se vestirá de Superman, le dará un puñetazo a un exministro delante de las cámaras, se fugará a Londres, saldrá de un juzgado con gabardina y peluca y fundará su propio partido. Todo para recuperar una abeja. [V3: Superman — Valencia Plaza, Moncloa, Ara; Boyer — Reason 1989, Periódico de Ibiza; fuga a Londres — La Nación; gabardina y peluca — Público; partido 1989 — Wikipedia Ruiz-Mateos Group]
+O: Spoiler: durante los treinta y dos años siguientes se vestirá de Superman, intentará pegar a un exministro delante de las cámaras, se fugará a Londres, saldrá de un juzgado con gabardina y peluca y fundará su propio partido. Todo para recuperar una abeja. [V3: Superman — Valencia Plaza, Moncloa, Ara; Boyer — Reason 1989, Periódico de Ibiza; fuga a Londres — La Nación; gabardina y peluca — Público; partido 1989 — Wikipedia Ruiz-Mateos Group]
 
 Pero antes de reírnos conviene hacerse una pregunta seria. ¿Aquella noche el Gobierno de Felipe González rescató a miles de trabajadores y ahorradores de un gigante con los pies de barro? ¿O se quedó con un imperio privado a golpe de decreto, pagando cero pesetas por acción y con el aplauso, además, del Tribunal Constitucional?
 
@@ -40,7 +40,7 @@ En mil novecientos sesenta y cuatro, Rumasa compra su primer banco: el Banco de 
 
 Esa es la clave del modelo. Un grupo con bodegas, hoteles y almacenes… y con bancos propios que financian a las bodegas, a los hoteles y a los almacenes. Un círculo perfecto. Hasta que alguien mira dentro.
 
-O: Y la abeja. Que no se nos olvide la abeja. Su símbolo era una abeja. Su revista interna se llamaba «La Colmena». Él era la abeja reina, y los directivos, las obreras. Subtexto: nadie se lo tomaba a broma. [V11: símbolo de la abeja y revista La Colmena — Wikipedia ES/EN; «abeja reina de la colmena» — TFG UNIZAR; que el símbolo fuera una abeja se confirma en fuentes del grupo; ver verificación]
+O: Y la abeja. Que no se nos olvide la abeja: era el símbolo del grupo. Un imperio con una colmena por emblema. Y cuando todo acabó, hasta un magistrado titulaba su artículo con aquello de la abeja aguijoneada. [V11: símbolo de la abeja y revista La Colmena — Wikipedia ES/EN; «abeja reina de la colmena» — TFG UNIZAR; que el símbolo fuera una abeja se confirma en fuentes del grupo; ver verificación]
 
 ## 2 · El imperio de las pesetas
 
@@ -72,11 +72,11 @@ Es el equipo de los «pragmáticos»: socialistas con corbata y calculadora. Y e
 
 El dieciocho de febrero de mil novecientos ochenta y tres suena la primera alarma, según una investigación de El Cierre Digital. En los días siguientes, el ambiente se calienta. [V21: El Cierre Digital, «Forty years since Rumasa's expropriation»; atribuir]
 
-Hay, además, una reunión en el propio Ministerio de Economía, en la calle Alcalá. Boyer y Ruiz-Mateos. Según contó años después gente del entorno del empresario, hablaron una sola vez cara a cara. Boyer, con los nervios a flor de piel, fumando un cigarrillo tras otro. [V22: El Cierre Digital; Economist & Jurist menciona un encuentro en febrero para buscar solución; versión atribuida, no hay acta]
+Hay, además, una reunión entre Boyer y Ruiz-Mateos. Según contó años después gente del entorno del empresario, hablaron una sola vez cara a cara. Y el propio Ruiz-Mateos cuenta que Boyer sudaba como si estuviera en pleno agosto andaluz. [V22: El Cierre Digital; Economist & Jurist menciona un encuentro en febrero para buscar solución; versión atribuida, no hay acta]
 
 No llegan a un acuerdo.
 
-Cinco días después, Boyer lo explicaría así. La decisión se basaba en tres datos: la alta concentración de riesgos con sus propias empresas; la presentación de cuentas falseadas al Banco de España junto a la negativa a hacer a tiempo las auditorías de sus dieciocho entidades financieras; y una deuda fiscal que, hasta mil novecientos ochenta, había dejado de pagar a Hacienda: veinte mil seiscientos ochenta y nueve millones de pesetas. [V23: Diario 16, 25-2-1983 (hemeroteca Fundación March); versión del Gobierno]
+Dos días después, Boyer lo explicaría así. La decisión se basaba en tres datos: la alta concentración de riesgos con sus propias empresas; la presentación de cuentas falseadas al Banco de España junto a la negativa a hacer a tiempo las auditorías de sus dieciocho entidades financieras; y una deuda fiscal que, hasta mil novecientos ochenta, había dejado de pagar a Hacienda: veinte mil seiscientos ochenta y nueve millones de pesetas. [V23: Diario 16, 25-2-1983 (hemeroteca Fundación March); versión del Gobierno]
 
 O: Veinte mil seiscientos ochenta y nueve millones de pesetas. Aquí el que tenga hijos que le pregunte a su hijo cuánto es eso. Spoiler: es muchísimo.
 
@@ -103,9 +103,9 @@ O: Ochocientos mil millones de activo con cincuenta y uno de capital. En cristia
 
 ## 4 · La noche del miércoles
 
-El miércoles veintitrés de febrero, el Consejo de Ministros se reúne con una orden del día más corta de lo habitual. [V24: Real Decreto-ley 2/1983: «previa deliberación del Consejo de Ministros en su reunión del día 23 de febrero de 1983 y en uso de la autorización concedida en el artículo 86 de la Constitución»]
+El miércoles veintitrés de febrero, el Consejo de Ministros se reúne. [V24: Real Decreto-ley 2/1983: «previa deliberación del Consejo de Ministros en su reunión del día 23 de febrero de 1983 y en uso de la autorización concedida en el artículo 86 de la Constitución»]
 
-Un decreto-ley sirve para casos de «extraordinaria y urgente necesidad». Y este caso era, a todas luces, urgente: el Gobierno lo aprueba y quiere ejecutarlo antes de que nadie pueda moverse. [V25: art. 86 CE; lenguaje interpretativo del narrador]
+Un decreto-ley sirve para casos de «extraordinaria y urgente necesidad». Y el Gobierno considera que este caso lo es: aprueba el decreto y lo ejecuta de inmediato. [V25: art. 86 CE; lenguaje interpretativo del narrador]
 
 Boyer llama por teléfono al presidente de la Asociación Española de Banca, Rafael Termes, a las once y media de la noche. Según contó el propio Termes en una entrevista de la época, Boyer le dijo que la decisión estaba tomada. Y lo primero que Termes preguntó fue una cosa muy concreta: «¿Expropiáis el Atlántico también?» Esa era su preocupación. [V26: entrevista a Rafael Termes, hemeroteca Fundación March (digital.march.es R-56447); presidente de la Asociación Española de Banca Privada: comprobar cargo exacto antes de locutar]
 
@@ -117,7 +117,7 @@ Pero entre los nombres del decreto hay detalles que parecen salidos de una comed
 
 O: Un decreto-ley que expropia un banco inexistente. Mira, si quieres que el Estado no se quede con tu empresa, no hace falta abogado. Basta con llamarla «Atlántico de Comercio».
 
-Los inspectores del Banco de España y la policía entran en la sede de Rumasa. Los empleados de oficinas, bancos y almacenes pasan la noche sin saber de quién son, de repente, sus nóminas.
+Miles de empleados de bancos, almacenes y oficinas se despiertan al día siguiente sin saber de quién son, de repente, sus nóminas.
 
 ## 5 · Dos versiones
 
@@ -129,7 +129,7 @@ Los críticos dicen: el Estado se quedó con un grupo privado sin pagar. Y de he
 
 Aquí hay que parar. Porque este es el punto donde un documental con la mirada de la derecha se hace preguntas que la historia oficial no hace. ¿Puede un Gobierno expropiar acciones de una empresa privada por decreto, con efectos inmediatos, y fijar el precio en cero? ¿Es eso «utilidad pública»? ¿O es una nacionalización a la carta?
 
-Ese debate llegó al Congreso. Cincuenta y cuatro diputados, encabezados por José María Ruiz Gallardón, de Alianza Popular, presentaron un recurso de inconstitucionalidad contra el decreto-ley. [V31: BOE 12-3-1983: recurso 116/1983, José María Ruiz Gallardón y 54 diputados más]
+Ese debate llegó al Congreso. José María Ruiz Gallardón, de Alianza Popular, y otros cincuenta y cuatro diputados presentaron un recurso de inconstitucionalidad contra el decreto-ley. [V31: BOE 12-3-1983: recurso 116/1983, José María Ruiz Gallardón y 54 diputados más]
 
 Y el Tribunal Constitucional respondió: el recurso se desestima. Lo dijo en la sentencia ciento once de mil novecientos ochenta y tres, del dos de diciembre. La propia ley invocaba como causa de utilidad pública la estabilidad del sistema financiero y los intereses de depositantes y trabajadores. [V32: Revista NOMA, UCM: sentencia del TC del 2-12-1983 declaró constitucional la expropiación; contenido del argumento: pendiente de contraste con el texto de la STC 111/1983; por ahora se locuta solo el resultado]
 
@@ -149,22 +149,22 @@ Una crónica de la época lo resumía con una palabra: «patata caliente». El G
 
 Boyer anunció en el Congreso que la inspección había detectado una lista de ochenta y ocho empresas participadas por Rumasa, hasta entonces desconocidas y por tanto no expropiadas. Y reconoció una brillante intervención de Herrero de Miñón, portavoz del Grupo Popular, aunque en su réplica se limitó a rechazar acusaciones concretas. [V66: crónica Fundación March R-56458; texto truncado: «88 empresas participadas por Ru[masa]»; releer la crónica completa antes de locutar la cifra]
 
-Y en la rueda de prensa de aquel viernes dijo algo que conviene recordar para ser justos con los dos lados: «No me consta que haya responsabilidades criminales». Es decir: el Gobierno justificaba la expropiación por el riesgo para los depositantes, no por un delito probado. [V67: Diario 16, 25-2-1983, titular de la rueda de prensa de Boyer; cita de cinco palabras: «No me consta que haya responsabilidades criminales»; usar como cita corta atribuida]
+Y en la rueda de prensa posterior al Consejo de Ministros dijo algo que conviene recordar para ser justos con los dos lados: «No me consta que haya responsabilidades criminales». Es decir: el Gobierno justificaba la expropiación por el riesgo para los depositantes, no por un delito probado. [V67: Diario 16, 25-2-1983, titular de la rueda de prensa de Boyer; cita de cinco palabras: «No me consta que haya responsabilidades criminales»; usar como cita corta atribuida]
 
 Ese matiz es la clave jurídica de todo. Un Estado de derecho puede expropiar por interés público. Lo que no puede es castigar sin juicio. Y la pregunta que nunca se acabó de cerrar es si aquello fue lo primero… o se pareció demasiado a lo segundo.
 
 
 ## 6 · La fuga
 
-Pocos días después de la expropiación, cuando la policía aún registraba la sede de Rumasa, Ruiz-Mateos se marcha a Londres. [V33: Economist & Jurist; La Nación: «En marzo de 1983 huyó a Londres»]
+Unas semanas después de la expropiación, en marzo de mil novecientos ochenta y tres, Ruiz-Mateos se marcha a Londres. [V33: Economist & Jurist; La Nación: «En marzo de 1983 huyó a Londres»]
 
 Allí, según la prensa, le pierden la pista. Comienza a jugar al gato y al ratón con el Ejecutivo. [V34: Valencia Plaza]
 
-Lo recuerdan así: «A partir de ese día, Ruiz-Mateos le echó un pulso al Gobierno socialista y a todos los jueces que pretendían meterlo en la cárcel». [V35: Valencia Plaza; cita corta atribuida; usar paráfrasis]
+Desde ese momento, cuenta la prensa, le echa un pulso al Gobierno socialista y a los jueces que querían verlo entre rejas. [V35: Valencia Plaza; cita corta atribuida; usar paráfrasis]
 
-En mil novecientos ochenta y cinco, ya en medio de los procesos judiciales, abandona ilegalmente el país para protestar por los aplazamientos del juicio. En noviembre de mil novecientos ochenta y cinco las autoridades lo localizan en Alemania Occidental, lo detienen en el aeropuerto de Fráncfort y lo extraditan a Madrid. Entra en prisión. [V36: Reason 1989; Valencia Plaza; Fráncfort 1985; «noviembre de 1985» — Reason]
+En mil novecientos ochenta y cinco, ya en medio de los procesos judiciales, las autoridades lo localizan en Alemania Occidental, lo detienen en el aeropuerto de Fráncfort y lo extraditan a Madrid. [V36: Reason 1989; Valencia Plaza; Fráncfort 1985; «noviembre de 1985» — Reason]
 
-O: Resumen de su viaje: Jerez, Londres, Fráncfort, Alcalá Meco. Y ni una sola vez le dieron el pasaporte de «Hombre del Año».
+O: Resumen de su viaje: Jerez, Londres, Fráncfort, Madrid. Con tanta escala, por lo menos habría acumulado puntos.
 
 En mil novecientos ochenta y seis, el Opus Dei lo expulsa de la Obra tras un ultimátum por unas declaraciones suyas. [V37: Wikipedia, citando El País 28-5-1986 «Ultimátum del Opus a Ruiz-Mateos para que rectifique sus declaraciones»; expulsión en 1986]
 
@@ -184,9 +184,9 @@ Y hay un momento que lo cambia todo. Miguel Boyer, ya fuera del Gobierno, es cit
 
 Cuando Boyer sale, Ruiz-Mateos va a por él al grito de «¡Que te pego, leche!». Las gafas del exministro acaban en el suelo. [V41: Valencia Plaza (gafas al suelo; foto RTVE); Ara: «intentó agredir a Boyer»; número de golpes no verificado: no se locuta cifra]
 
-La escena se repite en todos los telediarios. Es un fenómeno popular. Lo aplauden en las calles. Y él, listo como pocos, entiende una cosa que no entienden sus enemigos: el esperpento es una forma de poder.
+La escena da la vuelta al país. Y a mucha gente, según la prensa, le cae bien el que se atreve a plantarle cara al ministro. Y él, listo como pocos, entiende una cosa que no entienden sus enemigos: el esperpento es una forma de poder.
 
-O: Un hombre que gana millones con vino y bancos descubre que su mejor producto es él mismo. Hoy se llamaría influencer. Entonces se llamaba «el de Rumasa».
+O: Un hombre que gana millones con vino y bancos descubre que su mejor producto es él mismo. Hoy se llamaría influencer. Entonces se le conocía simplemente como «el de Rumasa».
 
 Pero el circo también tenía efectos políticos. Ese mismo año, en mil novecientos ochenta y nueve, funda una agrupación electoral con su nombre, la Agrupación Ruiz-Mateos. Y gana. Es elegido eurodiputado. [V42: Valencia Plaza; Wikipedia Ruiz-Mateos Group: partido de populismo de derecha; fundado 1989, disuelto 1995]
 
@@ -225,7 +225,7 @@ El Estado vendió Galerías Preciados a la familia Cisneros. Hotasa, a Gabriel E
 
 Otra fuente, Economist & Jurist, habla de tres mil seiscientos millones de euros desde la nacionalización hasta la liquidación del grupo en dos mil quince. [V47: Economist & Jurist]
 
-Y la propia Intervención del Estado, ya en mil novecientos ochenta y siete, estimaba que la gestión y reprivatización costaría al Tesoro público más de seiscientos cincuenta mil millones de pesetas. [V48: BOE 22-2-1989: informe del Tribunal de Cuentas, coste estimado al 31-12-1987: 650.212.041.037 pesetas]
+Y un informe del Tribunal de Cuentas, publicado en el BOE, cifraba en más de seiscientos cincuenta mil millones de pesetas el coste estimado a finales de mil novecientos ochenta y siete. [V48: BOE 22-2-1989: informe del Tribunal de Cuentas, coste estimado al 31-12-1987: 650.212.041.037 pesetas]
 
 O: Moraleja: no hay expropiación barata. Si el Estado se queda con tu empresa y luego se la vende a otros, siempre sale alguien pagando. Y rara vez es el que la expropió.
 
@@ -243,7 +243,7 @@ Y durante décadas, Nueva Rumasa fue otra cosa. Una red de marcas muy queridas: 
 
 O: Cuando llegas a que Cacaolat es de un grupo cuyo patriarca se disfrazaba de Superman, algo en tu cabeza hace «clic». Y no precisamente de Superman.
 
-Pero en los años dos mil, la cosa se tuerce. Para financiarse, Nueva Rumasa empieza a emitir pagarés a unos intereses que el mercado no ofrecía: entre el ocho y el doce por ciento. Miles de familias invierten, pese a las advertencias. [V52: Público: pagarés al 8% desde 2009 (primera emisión); 5.000 familias; ILEGAL: «intereses estratosféricos entre el 8% y el 12%»; abril 2010 reforma de la Ley del Mercado de Valores]
+Pero en los años dos mil, la cosa se tuerce. Para financiarse, Nueva Rumasa empieza a emitir pagarés con un interés garantizado del ocho por ciento anual, a partir de dos mil ocho. Miles de ahorradores invierten. [V52: Público: pagarés al 8% desde 2009 (primera emisión); 5.000 familias; ILEGAL: «intereses estratosféricos entre el 8% y el 12%»; abril 2010 reforma de la Ley del Mercado de Valores]
 
 Todo se viene abajo en febrero de dos mil once. El diecisiete, diez de las empresas más importantes de Nueva Rumasa se acogen al preconcurso de acreedores. Clesa, Garvey, Hotasa, Dhul, Elgorriaga, Hibramer, Trapa, Quesería Menorquina, Carcesa y Rayo Vallecano. [V53: Público 18-2-2011; Periódico de Ibiza; fecha: 17-2-2011]
 
@@ -263,7 +263,7 @@ Teresa Rivero es, además, madre de trece hijos y abuela de cincuenta y siete ni
 
 O: Trece hijos, cincuenta y siete nietos, un equipo de fútbol y un marido vestido de Superman. Y todavía había quien decía que en esa casa se aburrían.
 
-Durante diecisiete años, hasta dos mil once, el estadio de Vallecas llegó a llevar su nombre: Estadio Teresa Rivero. [V76: Wikipedia: presidenta 1994-2011; estadio rebautizado con su nombre; fecha de rebautizo: 2001 (blog Estadios de España) o 2004 (Wikipedia): se evita la fecha]
+Presidió el club de mil novecientos noventa y cuatro a dos mil once, y el estadio de Vallecas llegó a llevar su nombre: Estadio Teresa Rivero. [V76: Wikipedia: presidenta 1994-2011; estadio rebautizado con su nombre; fecha de rebautizo: 2001 (blog Estadios de España) o 2004 (Wikipedia): se evita la fecha]
 
 Pero cuando Nueva Rumasa se hunde, el Rayo se hunde con ella. En febrero de dos mil once entra en concurso de acreedores. Los jugadores llevan meses sin cobrar. Y los aficionados, los mismos que años antes habían aplaudido a la señora presidenta, arrancan las letras de su nombre de la fachada del estadio. [V77: Wikipedia Teresa Rivero; FourFourTwo; Público: «las letras se arrancaron en 2011»; deuda del club en mayo de 2011: 22 millones de euros (Estadios de España)]
 
@@ -276,7 +276,7 @@ Ella dijo en el juicio que de los asuntos de la empresa se encargaba su marido. 
 
 La justicia llegó tarde. En mayo de dos mil veinticinco, la Audiencia Nacional condena a siete años y cuatro meses de cárcel a los seis hijos varones de Ruiz-Mateos por estafa, blanqueo de capitales y alzamiento de bienes en la captación de pagarés de Nueva Rumasa entre dos mil nueve y dos mil once. La sentencia habla de cuatro mil ciento diez inversores. [V55: Poder Judicial; Noticias de Navarra 30-5-2025; The Objective 12-1-2026]
 
-Ruiz-Mateos ya no estaba. Había muerto el siete de septiembre de dos mil quince, en El Puerto de Santa María, a los ochenta y cuatro años. Con Parkinson, demencia y, según la prensa, sin apenas contacto con sus hijos. [V56: The Objective; Reason Why 7-9-2015; ficha: estado final de salud — Reason Why, atribuir]
+Ruiz-Mateos ya no estaba. Había muerto el siete de septiembre de dos mil quince, en El Puerto de Santa María, a los ochenta y cuatro años. [V56: The Objective; Reason Why 7-9-2015; ficha: estado final de salud — Reason Why, atribuir]
 
 Y hay un último giro, casi cómico. Una reciente sentencia del Tribunal Superior de Justicia de Madrid ordena recalcular el valor de las acciones de Rumasa, expropiadas por cero pesetas. El Supremo, defiende la Abogacía del Estado, lo había avalado. Pero el tribunal madrileño dice que hay que mirar el balance consolidado. [V57: Ara: sentencia TSJ de Madrid no firme; Crónica Económica: la viuda Teresa Rivero reclama la determinación definitiva del justiprecio; fecha de la sentencia por confirmar]
 

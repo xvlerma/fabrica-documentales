@@ -13,6 +13,9 @@ import json, re, datetime
 # multi: vale para YouTube + iVoox. solo_yt: solo YouTube (prohibido en el audio del máster).
 FUENTES = {
     # 1-2 · lugar o hecho real y archivo español
+    'moncloa':      dict(nombre='La Moncloa · documentos desclasificados del 23-F', dominios=('lamoncloa.gob.es', 'boe.es'),
+                         licencia='Reutilización de información del sector público (Acuerdo del Consejo de Ministros de 24-2-2026; BOE-A-2026-4351)',
+                         credito='Documentos desclasificados del 23-F: © Gobierno de España · La Moncloa (reutilización de información del sector público)', fijo=True),
     'wikimedia':    dict(nombre='Wikimedia Commons', dominios=('wikimedia.org', 'wikipedia.org'), licencia='', credito='por_licencia'),
     'bne':          dict(nombre='Biblioteca Nacional de España', dominios=('bne.es',), licencia='CC BY 4.0',
                          credito='Imágenes procedentes de los fondos de la Biblioteca Nacional de España', fijo=True),

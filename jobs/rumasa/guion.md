@@ -180,9 +180,9 @@ O: El señor tenía tantos trajes que podría haber montado su propio Corte Ingl
 
 Según el Independent, llegó a estar implicado en unos mil quinientos procesos judiciales a lo largo de su vida. [V39: inkl.com (The Independent): «estimated 1,500 court cases»; cifra estimada]
 
-Y hay un momento que lo cambia todo. Mayo de mil novecientos ochenta y nueve. Miguel Boyer, ya exministro, sale de un juicio, rodeado de cámaras. Y Ruiz-Mateos aparece de la nada. [V40: Periódico de Ibiza: «famoso puñetazo a Miguel Boyer en mayo de…»; Reason 1989; mes y día pendientes de confirmar con segunda fuente; Valencia Plaza: la querella de injurias]
+Y hay un momento que lo cambia todo. Miguel Boyer, ya fuera del Gobierno, es citado a declarar por una querella de injurias que el propio Ruiz-Mateos le había puesto. El juez expulsa de la sala al empresario. Y a la salida, delante de los periodistas, Ruiz-Mateos promete darle un puñetazo. [V40: Valencia Plaza: Boyer citado por querella de injurias; juez Eladio Galán expulsa a Ruiz-Mateos; promete el puñetazo; FECHA NO VERIFICADA: no se locuta]
 
-Y le grita: «¡Que te pego, leche!». Y le pega. Tres puñetazos, según un relato de la revista Reason, uno de ellos bastante fuerte, a la cara. Las gafas de Boyer salen por los aires. [V41: Valencia Plaza (gafas), Reason (tres puñetazos), TheTVDB: frase; fecha: mayo de 1989 — contraste pendiente]
+Cuando Boyer sale, Ruiz-Mateos va a por él al grito de «¡Que te pego, leche!». Las gafas del exministro acaban en el suelo. [V41: Valencia Plaza (gafas al suelo; foto RTVE); Ara: «intentó agredir a Boyer»; número de golpes no verificado: no se locuta cifra]
 
 La escena se repite en todos los telediarios. Es un fenómeno popular. Lo aplauden en las calles. Y él, listo como pocos, entiende una cosa que no entienden sus enemigos: el esperpento es una forma de poder.
 
@@ -274,13 +274,13 @@ Ella dijo en el juicio que de los asuntos de la empresa se encargaba su marido. 
 
 ## 10 · El veredicto
 
-La justicia llegó tarde. En mayo de dos mil veinticinco, la Audiencia Nacional condena a siete años y cuatro meses de cárcel a los seis hijos varones de Ruiz-Mateos por la estafa de los pagarés de Nueva Rumasa. [V55: Poder Judicial; Noticias de Navarra 30-5-2025; The Objective 12-1-2026]
+La justicia llegó tarde. En mayo de dos mil veinticinco, la Audiencia Nacional condena a siete años y cuatro meses de cárcel a los seis hijos varones de Ruiz-Mateos por estafa, blanqueo de capitales y alzamiento de bienes en la captación de pagarés de Nueva Rumasa entre dos mil nueve y dos mil once. La sentencia habla de cuatro mil ciento diez inversores. [V55: Poder Judicial; Noticias de Navarra 30-5-2025; The Objective 12-1-2026]
 
 Ruiz-Mateos ya no estaba. Había muerto el siete de septiembre de dos mil quince, en El Puerto de Santa María, a los ochenta y cuatro años. Con Parkinson, demencia y, según la prensa, sin apenas contacto con sus hijos. [V56: The Objective; Reason Why 7-9-2015; ficha: estado final de salud — Reason Why, atribuir]
 
 Y hay un último giro, casi cómico. Una reciente sentencia del Tribunal Superior de Justicia de Madrid ordena recalcular el valor de las acciones de Rumasa, expropiadas por cero pesetas. El Supremo, defiende la Abogacía del Estado, lo había avalado. Pero el tribunal madrileño dice que hay que mirar el balance consolidado. [V57: Ara: sentencia TSJ de Madrid no firme; Crónica Económica: la viuda Teresa Rivero reclama la determinación definitiva del justiprecio; fecha de la sentencia por confirmar]
 
-O: O sea, que el fantasma de Ruiz-Mateos sigue en los tribunales, doce años después. Y con posibilidades. Eso sí que es persistencia.
+O: O sea, que el fantasma de Ruiz-Mateos sigue en los tribunales, casi cuarenta años después de la expropiación. Eso sí que es persistencia.
 
 ## 10b · El embargo
 

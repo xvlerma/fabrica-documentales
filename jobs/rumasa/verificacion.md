@@ -11,15 +11,15 @@ Las marcas [V#] del guion se resuelven aquí. Estado: BORRADOR; ningún dato pas
 | Absolución de Ruiz-Mateos | 1997 Audiencia Nacional (UCM-NOMA) / 1999 Supremo (Público, Wikipedia) | se locutan ambas |
 | Compra del Rayo | «principios de los 90» / presidenta de su mujer desde 12-1-1994 | solo 1994 verificado |
 | Estadio Teresa Rivero | rebautizo 2001 (blog) / 2004 (Wikipedia) | sin fecha |
-| Fecha del puñetazo a Boyer | mayo de 1989 (Periódico de Ibiza), otras | PENDIENTE: no locutar fecha hasta segunda fuente; la frase «¡Que te pego, leche!» sí consta (Valencia Plaza) |
+| Fecha del puñetazo a Boyer | no consta en las fuentes localizadas (Valencia Plaza, Ara) | RESUELTO: no se locuta fecha ni número de golpes; sí consta la querella de injurias, la expulsión de sala y las gafas por el suelo |
 | Defraudado por Rivero | 8,4 M€ (sentencia, Supremo 2020) vs 10,8 M€ (acusación) | 8,4 M€ |
 
 ## Pendientes antes de voz (bloquean `fase0.py voz`)
 1. V66 (88 empresas): releer crónica Fundación March R-56458 completa.
 2. V26 (Termes: cargo exacto y cita).
-3. V40/V41 (fecha y número de golpes del incidente con Boyer).
-4. V57 (sentencia del TSJ de Madrid sobre justiprecio: fecha y firmeza).
-5. V55 (condena de los hijos: pena, fecha y órgano) contrastar con Poder Judicial.
+3. V40/V41 RESUELTO (ver tabla).
+4. V57 PARCIAL: TSJ Madrid, Sala Contencioso, Sección Cuarta; valoración nueva según balance consolidado; la familia estima 13.712 M€; fecha exacta y firmeza sin confirmar (≈2023, «40 años después»). Se locuta sin fecha y como no firme.
+5. V55 RESUELTO: Audiencia Nacional, 7 años y 4 meses, estafa, blanqueo y alzamiento de bienes, 2009-2011, 4.110 inversores (Poder Judicial, The Objective); cuantía defraudada discrepa (≈300 M€ Legálitas, >337 M€ OKDiario): no se locuta.
 6. Carta editorial: Rumasa no tiene reto doctrinal; ángulo = pregunta del episodio (despojo político o rescate chapucero) con el mejor argumento de ambos lados.
 
 ## Fuentes principales

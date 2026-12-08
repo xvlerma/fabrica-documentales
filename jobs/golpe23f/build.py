@@ -47,7 +47,7 @@ TAGS = dict(
  salida_diputados='congreso final diputados', sastreria='sastreria', telex_vacio='telex zarzuela valencia', tipex_manos='encubrimiento informe cesid papeles',
  tv_mensaje='mensaje rey pueblo tv', uniforme_espaldas='rey zarzuela despacho', v_amanecer='amanecer final', v_congreso='congreso exterior',
  valencia_plaza='valencia tanques milans', valencia_tanques='valencia tanques milans', votacion_hemiciclo='congreso votacion apertura',
- washington_1981='washington haig exterior', zarzuela_noche='zarzuela rey noche',
+ washington_1981='washington haig', zarzuela_noche='zarzuela rey noche',
  milans_despacho='valencia milans despacho noche', tanques_madrid='tanques madrid noche brunete convoy', guardia_pasillo='guardias congreso noche golpe',
  sabino_telefono='zarzuela llamada despacho rey', radio_estudio='radio noticia pueblo', funeral_clima='clima ejercito prensa', junta_mandos='junta mandos reunion rey ejercito',
  congreso_galeria='congreso diputados golpe guardias', tve_estudio='tve mensaje grabacion prado', cabina_noche='llamada telefono noche misterio', firma_documento='papeles informe nota rey')
@@ -62,6 +62,8 @@ def crops(doc, pages=None):
     fs = sorted((f[:-4] for f in os.listdir(d) if f.startswith(doc + '_p') and re.search(r'_c\d\.jpg$', f)),
                 key=lambda s: (int(re.search(r'_p(\d+)_', s).group(1)), s))
     if pages: fs = [f for f in fs if int(re.search(r'_p(\d+)_', f).group(1)) in pages]
+    from PIL import Image as _I; import numpy as _np
+    fs = [f for f in fs if (_np.array(_I.open(os.path.join(d, f + '.jpg')).convert('L')) < 140).mean() >= 0.012]  # fuera recortes en blanco
     return fs
 DOC = {'d008': crops('d008'), 'd034': crops('d034', [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]), 'd035': crops('d035', [1, 2, 3, 4]),
        'd112': crops('d112'), 'd138': crops('d138'), 'd018': crops('d018'),
@@ -91,6 +93,8 @@ DOCS = {22: ('d008', .5), 23: ('d008', .5), 24: ('d008', .5), 25: ('d008', .4), 
         58: ('d112', .35), 60: ('d030a', .6), 61: ('d030s', .8), 62: ('d030g', .5), 63: ('d030g', .5), 64: ('d030g', .5), 65: ('d030g', .3), 75: ('d138', .6)}
 # tarjetas y planos fijados: (unidad) -> [(ancla, plano)]; ancla = (párrafo, frase) | texto literal presente en la unidad
 PIN = {
+ 61: [('Una tarjeta de una sastrería', 'sastreria')],
+ 34: [((0, 0), 'avion_pista')],
  0: [((0, 0), ficha('23 de febrero de 1981', '18:22 · Congreso de los Diputados · votación de investidura'))],
  1: [('En febrero de dos mil veintiséis', counter(156, 'documentos oficiales desclasificados · febrero de 2026'))],
  6: [('El veintinueve de enero', ficha('29 de enero de 1981', 'Suárez dimite · Calvo-Sotelo, candidato a la investidura'))],
@@ -131,7 +135,7 @@ PIN = {
  72: [((0, 0), ficha('Segunda hipótesis', 'Armada era el cerebro'))],
  73: [((0, 0), ficha('Tercera hipótesis', 'El CESID participó en el golpe'))],
  74: [((0, 0), ficha('Cuarta hipótesis', 'Un doble plan: golpe «duro» y golpe «blando»'))],
- 75: [((0, 0), ficha('Quinta hipótesis', 'Influencias exteriores'))],
+ 75: [((0, 0), ficha('Quinta hipótesis', 'Influencias exteriores')), ('Dice, como mucho', 'washington_1981')],
  76: [('En lo publicado', lista('Lo que falta', [['Llamadas del Rey', 'sin grabaciones'], ['Zarzuela · Moncloa · mandos', 'sin conversaciones completas'], ['Sumario judicial', 'no publicado completo'], ['Los «otros»', 'ningún documento los identifica']]))],
  78: [((0, 0), lista('Tres preguntas abiertas', [['1', 'Quiénes eran esos «otros»'], ['2', 'Qué le dijo Armada al Rey esa tarde'], ['3', 'Qué sabía la dirección del CESID']]))],
  81: [('Los puedes leer', ficha('Léelos tú mismo', 'lamoncloa.gob.es · documentos desclasificados del 23-F'))],
@@ -192,6 +196,7 @@ def elegir_ai(tags, t, prev):
         b = BASE(k)
         if b in RECI[-2:]: continue
         sc = sum(len(tags) - tags.index(x) for x in set(tg.split()) & set(tags))
+        if b in ('sastreria', 'washington_1981') and sc == 0: continue  # solo donde su tema sale en la locución
         u = USOS.get(k, []); ub = sum(len(USOS.get(x, [])) for x in (b, b + '__l', b + '__r'))
         pen = (300 if u and t - u[-1] < 430 else 0) + (50000 if len(u) >= 3 else 0) + len(u) * 6 + ub * 2 - sc + (5000 if sc == 0 else 0)
         cand.append((pen, k))

@@ -30,6 +30,24 @@ if mode == 'commons':
                             date=f('DateTimeOriginal') or f('DateTime'), desc=f('ImageDescription')[:200], w=ii.get('width'), h=ii.get('height')))
         out[q] = lst; print(q, len(lst))
     json.dump(out, open(os.path.join(base, 'cands.json'), 'w'), ensure_ascii=False, indent=1)
+elif mode == 'vidsearch':
+    out = {}
+    for q in arg.split('|'):
+        r = {}
+        try:
+            u = ('https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=10&gsrsearch='
+                 + urllib.parse.quote(q + ' filetype:video') + '&prop=imageinfo&iiprop=url|extmetadata|mime|size')
+            d = json.loads(get(u)); r['commons'] = [dict(t=p['title'], mime=(p.get('imageinfo') or [{}])[0].get('mime'), url=(p.get('imageinfo') or [{}])[0].get('descriptionurl')) for p in d.get('query', {}).get('pages', {}).values()]
+        except Exception as e: r['commons'] = str(e)
+        try:
+            u = 'https://archive.org/advancedsearch.php?q=' + urllib.parse.quote(q + ' AND mediatype:movies') + '&fl[]=identifier&fl[]=title&fl[]=licenseurl&rows=10&output=json'
+            r['ia'] = [dict(id=x['identifier'], t=x.get('title'), lic=x.get('licenseurl')) for x in json.loads(get(u))['response']['docs']]
+        except Exception as e: r['ia'] = str(e)
+        try:
+            r['rtve'] = json.loads(get('https://www.rtve.es/api/buscador?q=' + urllib.parse.quote(q) + '&type=video&size=10'))
+        except Exception as e: r['rtve'] = str(e)[:200]
+        out[q] = r; print(q, {k: (len(v) if isinstance(v, list) else str(v)[:80]) for k, v in r.items()})
+    json.dump(out, open(os.path.join(base, 'vid_lista.json'), 'w'), ensure_ascii=False, indent=1)
 elif mode == 'ytlist':
     out = {}
     for q in arg.split('|'):

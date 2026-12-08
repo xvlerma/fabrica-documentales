@@ -1,0 +1,18 @@
+name: facsimiles_23f
+on:
+  workflow_dispatch:
+    inputs:
+      docs: {description: 'documentos separados por comas', required: true}
+permissions: {contents: write}
+jobs:
+  traer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: python3 fabrica/facsimiles_23f.py jobs/golpe23f/archivo/img "${{ inputs.docs }}"
+      - run: |
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add jobs/golpe23f/archivo; git commit -qm "23-F: facsímiles Moncloa (${{ inputs.docs }})" || true
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:main && break; sleep $((RANDOM % 15 + 3)); done

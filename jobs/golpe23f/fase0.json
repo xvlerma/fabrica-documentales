@@ -41,12 +41,12 @@
   "publicacion": "orden expresa de Joaquín en el encargo maestro (Fase 0): subida privada, verificación en Studio y paso a público del mismo vídeo. Vídeo de archivo de fuentes externas bajo su riesgo y con crédito en fuentes."
  },
  "revision_cruzada": {
-  "atribucion": "",
-  "detalle": ""
+  "atribucion": "misma_instancia",
+  "detalle": "Revisión hecha por la misma instancia de Claude que produjo el episodio, con perspectivas separadas (guion/rigor, audiovisual, derechos); no hay segunda instancia ni persona. Cotejo de citas contra OCR de los documentos de Moncloa por código."
  },
  "audio": {
-  "escucha": "",
-  "alcance": ""
+  "escucha": "solo_medido",
+  "alcance": "Niveles y mezcla medidos por código (pico, LUFS, ducking); ningún humano ni modelo ha escuchado el audio completo. La escucha humana de out/mezcla.json queda para Joaquín tras la entrega privada."
  },
  "titulo_definitivo": {
   "titulo": "",

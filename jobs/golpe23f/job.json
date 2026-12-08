@@ -3455,7 +3455,7 @@
   {
    "k": "N",
    "n": 53,
-   "text": "[serious] Y luego, lo del encubrimiento. «Fracasado el golpe de Estado, en la unidad se dio la orden de activar la Operación Míster. Se corrigieron fechas, con lo que se justificaban los movimientos del personal de la unidad el día veintitrés de febrero».\n\nOperación Míster. Una operación que existía en papeles y que, retocada, servía de coartada.",
+   "text": "[serious] Y luego, lo del encubrimiento. «Fracasado el golpe de Estado, en la unidad se dio la orden de activar la Operación Míster. Se corrigieron fechas, con lo que se justificaban los movimientos del personal de la unidad el día veintitrés de febrero».",
    "url": "jobs/golpe23f/voces/v53.mp3",
    "shots": [
     {
@@ -3463,43 +3463,35 @@
      "at": "Y luego, lo del encubrimiento."
     },
     {
-     "card": {
-      "type": "ficha",
-      "name": "Operación Míster",
-      "role": "Se corrigieron fechas para justificar los movimientos del 23-F"
-     },
-     "at": "Operación Míster."
-    },
-    {
      "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
      "at": "Se corrigieron fechas, con lo"
-    },
-    {
-     "ai": "jobs/golpe23f/ai/firma_documento__r.jpg",
-     "at": "Operación Míster."
     }
    ],
    "gap": 0.7,
    "clip": [
     5.55,
-    22.743
+    15.186
    ]
   },
   {
    "k": "N",
    "n": 53,
-   "text": "[serious] Y el día veinticuatro, el comandante Cortina reunió a esos cuatro hombres para activarla.",
+   "text": "[serious] Operación Míster. Una operación que existía en papeles y que, retocada, servía de coartada.\n\nY el día veinticuatro, el comandante Cortina reunió a esos cuatro hombres para activarla.",
    "url": "jobs/golpe23f/voces/v53.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/mesa_papeles__r.jpg",
-     "at": "Y el día veinticuatro, el comandan"
+     "card": {
+      "type": "ficha",
+      "name": "Operación Míster",
+      "role": "Se corrigieron fechas para justificar los movimientos del 23-F"
+     },
+     "at": "Una operación que existía en papel"
     }
    ],
    "gap": 1.1,
    "clip": [
-    28.294,
-    5.466
+    20.735,
+    13.025
    ]
   },
   {
@@ -3509,11 +3501,11 @@
    "url": "jobs/golpe23f/voces/v54.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/archivo_cajas__l.jpg",
+     "ai": "jobs/golpe23f/ai/firma_documento__r.jpg",
      "at": "Después, por orden de la Superiori"
     },
     {
-     "ai": "jobs/golpe23f/ai/firma_documento.jpg",
+     "ai": "jobs/golpe23f/ai/mesa_papeles__r.jpg",
      "at": "Todos."
     }
    ],
@@ -3530,11 +3522,11 @@
    "url": "jobs/golpe23f/voces/v54.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "ai": "jobs/golpe23f/ai/archivo_cajas__l.jpg",
      "at": "Dice lo contrario: que lo investig"
     },
     {
-     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
+     "ai": "jobs/golpe23f/ai/firma_documento.jpg",
      "at": "«algunos otros miembros de la unid"
     }
    ],
@@ -3551,7 +3543,7 @@
    "url": "jobs/golpe23f/voces/v54.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/firma_documento__l.jpg",
+     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
      "at": "Es decir."
     }
    ],
@@ -3568,7 +3560,7 @@
    "url": "jobs/golpe23f/voces/v55.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/mesa_papeles__l.jpg",
+     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
      "at": "¿Sabía el director del CESID?"
     }
    ],
@@ -3593,7 +3585,7 @@
      "at": "Los papeles no lo dicen."
     },
     {
-     "ai": "jobs/golpe23f/ai/cesid_sala__l.jpg",
+     "ai": "jobs/golpe23f/ai/firma_documento__l.jpg",
      "at": "una prueba documental, desde dentr"
     }
    ],
@@ -3610,7 +3602,7 @@
    "url": "jobs/golpe23f/voces/v55.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/carpetas_sellos__r.jpg",
+     "ai": "jobs/golpe23f/ai/mesa_papeles__l.jpg",
      "at": "Y, en esa lectura, el título de es"
     }
    ],
@@ -3682,7 +3674,7 @@
      "at": "e incluso en ambientes militares d"
     },
     {
-     "ai": "jobs/golpe23f/ai/cesid_sala__r.jpg",
+     "ai": "jobs/golpe23f/ai/carpetas_sellos__r.jpg",
      "at": "y discretas del Rey con algunas de"
     }
    ],
@@ -3707,7 +3699,7 @@
      "at": "con el general Armada para matizar"
     },
     {
-     "ai": "jobs/golpe23f/ai/tipex_manos__r.jpg",
+     "ai": "jobs/golpe23f/ai/cesid_sala__l.jpg",
      "at": "Y que, cuando se quiso hacer lo mi"
     }
    ],
@@ -3724,7 +3716,7 @@
    "url": "jobs/golpe23f/voces/v57.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "ai": "jobs/golpe23f/ai/tipex_manos__r.jpg",
      "at": "Y la nota añade que, en esos círcu"
     },
     {
@@ -3762,7 +3754,7 @@
    "url": "jobs/golpe23f/voces/v58.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/nota_interior__l.jpg",
+     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
      "at": "que no es una opinión popular, sin"
     },
     {
@@ -3787,7 +3779,7 @@
      "at": "La segunda."
     },
     {
-     "ai": "jobs/golpe23f/ai/nota_interior__r.jpg",
+     "ai": "jobs/golpe23f/ai/nota_interior__l.jpg",
      "at": "con los procesados antes del juici"
     },
     {
@@ -4519,7 +4511,7 @@
    "url": "jobs/golpe23f/voces/v73.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
+     "ai": "jobs/golpe23f/ai/cesid_sala__r.jpg",
      "at": "Seis personas."
     }
    ],
@@ -4540,7 +4532,7 @@
      "at": "Lo que la limita: que el propio CE"
     },
     {
-     "ai": "jobs/golpe23f/ai/tipex_manos__r.jpg",
+     "ai": "jobs/golpe23f/ai/nota_interior__r.jpg",
      "at": "Y que el informe dice que no se co"
     }
    ],
@@ -4557,7 +4549,7 @@
    "url": "jobs/golpe23f/voces/v73.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/cesid_sala__l.jpg",
+     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
      "at": "El veredicto de los papeles: el go"
     },
     {
@@ -4736,7 +4728,7 @@
      "at": "No está el sumario completo."
     },
     {
-     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "ai": "jobs/golpe23f/ai/tipex_manos__r.jpg",
      "at": "de los que se habló."
     }
    ],
@@ -4753,11 +4745,11 @@
    "url": "jobs/golpe23f/voces/v77.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/bar_tv__l.jpg",
+     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
      "at": "Y hay un dato más, que no se deber"
     },
     {
-     "ai": "jobs/golpe23f/ai/diputados_suelo__l.jpg",
+     "ai": "jobs/golpe23f/ai/bar_tv__l.jpg",
      "at": "No siempre se sabe quién lo redact"
     }
    ],
@@ -4774,11 +4766,11 @@
    "url": "jobs/golpe23f/voces/v77.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/general_en_pie__l.jpg",
+     "ai": "jobs/golpe23f/ai/diputados_suelo__l.jpg",
      "at": "Es decir."
     },
     {
-     "ai": "jobs/golpe23f/ai/guardia_pasillo__l.jpg",
+     "ai": "jobs/golpe23f/ai/general_en_pie__l.jpg",
      "at": "Que la matiza en algunos puntos."
     }
    ],
@@ -4986,7 +4978,7 @@
    "url": "jobs/golpe23f/voces/v80.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/prado_del_rey__l.jpg",
+     "ai": "jobs/golpe23f/ai/guardia_pasillo__l.jpg",
      "at": "sigue siendo la misma."
     }
    ],
@@ -5045,7 +5037,7 @@
    "url": "jobs/golpe23f/voces/v81.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/radio_estudio__l.jpg",
+     "ai": "jobs/golpe23f/ai/prado_del_rey__l.jpg",
      "at": "Te queda una pregunta."
     }
    ],
@@ -5062,11 +5054,11 @@
    "url": "jobs/golpe23f/voces/v81.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/radio_salon__l.jpg",
+     "ai": "jobs/golpe23f/ai/radio_estudio__l.jpg",
      "at": "De todo lo que has visto, ¿qué par"
     },
     {
-     "ai": "jobs/golpe23f/ai/radios_jeep__l.jpg",
+     "ai": "jobs/golpe23f/ai/radio_salon__l.jpg",
      "at": "Te leemos en los comentarios."
     }
    ],
@@ -5083,7 +5075,7 @@
    "url": "jobs/golpe23f/voces/v81.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/tve_estudio__l.jpg",
+     "ai": "jobs/golpe23f/ai/radios_jeep__l.jpg",
      "at": "Solo documentos, testimonios y la "
     }
    ],

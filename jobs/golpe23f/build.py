@@ -123,7 +123,7 @@ PIN = {
  49: [((0, 0), ficha('Informe sobre la participación de miembros de la AOME (CESID)', '8 páginas · Moncloa, documentos desclasificados'))],
  51: [('El informe da nombres', lista('Según el informe de la AOME', [['Capitán García Almenta', 'conocía los hechos'], ['Capitán Gómez Iglesias', 'conocía los hechos'], ['Sargento Miguel Sales', 'conocía los hechos'], ['Cabo Monge Segura', 'conocía los hechos'], ['Comandante Cortina', '«no está comprobado»']]))],
  52: [((0, 0), counter(4, 'hombres del CESID que sabían de antemano lo que iba a ocurrir'))],
- 53: [('Y luego, lo del encubrimiento', 'tipex_manos'), ('Operación Míster', ficha('Operación Míster', 'Se corrigieron fechas para justificar los movimientos del 23-F'))],
+ 53: [('Y luego, lo del encubrimiento', 'tipex_manos'), ('Una operación que existía', ficha('Operación Míster', 'Se corrigieron fechas para justificar los movimientos del 23-F'))],
  55: [('Los papeles no lo dicen', ficha('Los papeles no lo dicen', '¿Sabía el director del CESID? ¿El Gobierno? ¿El Rey?'))],
  56: [('Es de mil novecientos', ficha('5 de febrero de 1982', 'Nota interior · 14 días antes del juicio'))],
  60: [((0, 0), ficha('14 de diciembre de 1981', 'Carta de Sabino Fernández Campo al director del CESID'))],

@@ -224,64 +224,59 @@ Es la parte que menos se recuerda: el «rescate» tuvo una factura enorme, y la 
 
 ## 9 · El absuelto
 
-Mientras tanto, Ruiz-Mateos pasaba por los tribunales. A finales de los noventa, la justicia termina absolviéndolo: las fuentes sitúan la absolución en mil novecientos noventa y siete, en la Audiencia Nacional, o en mil novecientos noventa y nueve, en el Tribunal Supremo. [V49: Público: «sorprendente absolución por el Supremo en marzo de 1999»; Wikipedia: «acquitted in 1999 by the Spanish Supreme Court»]
+Mientras tanto, Ruiz-Mateos pasaba por los tribunales. A finales de los noventa, la justicia termina absolviéndolo: las fuentes sitúan la absolución en mil novecientos noventa y siete, en la Audiencia Nacional, o en mil novecientos noventa y nueve, en el Tribunal Supremo. [V49]
 
 Un hombre que había pasado por Fráncfort y por media docena de juzgados acababa absuelto.
 
-Y mientras tanto, ya tenía otro imperio. A comienzos de los noventa había puesto en marcha Nueva Rumasa. [V50: Público: «1990. Nace Nueva Rumasa»; UCM-NOMA: «A principios de los años 90… puso en funcionamiento un nuevo holding denominado Nueva Rumasa»; contradicción con fecha 2008-2009 de pagarés: son etapas distintas]
+Y mientras tanto, ya tenía otro imperio. A comienzos de los noventa había puesto en marcha Nueva Rumasa. [V50]
 
-Una red de marcas muy conocidas: Clesa, Trapa, Dhul, Hotasa, Garvey, y hasta un equipo de fútbol, el Rayo Vallecano. Según la prensa, unas dieciséis mil personas empleadas. [V51: Periódico de Ibiza: 16.000 trabajadores; LegalToday: marcas]
-
-
-Pero en los años dos mil, la cosa se tuerce. Para financiarse, Nueva Rumasa empieza a emitir pagarés con un interés garantizado del ocho por ciento anual, a partir de dos mil ocho. Miles de ahorradores invierten. [V52: Público: pagarés al 8% desde 2009 (primera emisión); 5.000 familias; ILEGAL: «intereses estratosféricos entre el 8% y el 12%»; abril 2010 reforma de la Ley del Mercado de Valores]
-
-Todo se viene abajo en febrero de dos mil once. El diecisiete, diez de las empresas más importantes de Nueva Rumasa se acogen al preconcurso de acreedores. Clesa, Garvey, Hotasa, Dhul, Elgorriaga, Hibramer, Trapa, Quesería Menorquina, Carcesa y Rayo Vallecano. [V53: Público 18-2-2011; Periódico de Ibiza; fecha: 17-2-2011]
-
-Los trabajadores llevaban meses cobrando las nóminas a plazos. [V54: Público]
-
-Los inversores en pagarés, sin sus ahorros.
+Una red de marcas muy conocidas: Clesa, Trapa, Dhul, Hotasa, Garvey, y hasta un equipo de fútbol, el Rayo Vallecano. Según la prensa, unas dieciséis mil personas empleadas. [V51]
 
 ## 9b · La marquesa y el Rayo
 
-Y hay un capítulo aparte, que ni el mejor guionista habría escrito: la familia compra un equipo de fútbol.
+Y hay un capítulo aparte, que ni el mejor guionista habría escrito: la familia compra un equipo de fútbol. [V73]
 
-El Rayo Vallecano, el club de uno de los barrios más obreros y combativos de Madrid, pasa a manos de un empresario con fama de millonario. [V73: Valencia Plaza; Wikipedia Teresa Rivero: Ruiz-Mateos, accionista mayoritario del Rayo]
+El Rayo Vallecano, el club del barrio madrileño de Vallecas, pasa a manos de un empresario con fama de millonario.
 
-El doce de enero de mil novecientos noventa y cuatro, Ruiz-Mateos nombra presidenta a su mujer, Teresa Rivero. Es la primera mujer que preside un club de Primera División en España. [V74: Wikipedia ES/EN Teresa Rivero: «On 12 January 1994, Ruiz-Mateos… named Rivero as his successor as club president. She became the first woman to preside over a La Liga club»]
+El doce de enero de mil novecientos noventa y cuatro, Ruiz-Mateos nombra presidenta a su mujer, Teresa Rivero. Es la primera mujer que preside un club de Primera División en España. [V74]
 
-Teresa Rivero es, además, madre de trece hijos y abuela de cincuenta y siete nietos, según ella misma contó años después. [V75: Última Hora, 5-3-2018: «Yo tenía trece hijos y 57 nietos»; ojo: el número exacto de hijos propios vs. con hijos previos varía: Wikipedia: «children, as she already had one»; se locuta atribuido a la propia Rivero]
+Teresa Rivero es, además, madre de trece hijos y abuela de cincuenta y siete nietos, según ella misma contó años después. [V75]
 
 O: Trece hijos, cincuenta y siete nietos, un equipo de fútbol y un marido vestido de Superman. Y todavía había quien decía que en esa casa se aburrían.
 
-Presidió el club de mil novecientos noventa y cuatro a dos mil once, y el estadio de Vallecas llegó a llevar su nombre: Estadio Teresa Rivero. [V76: Wikipedia: presidenta 1994-2011; estadio rebautizado con su nombre; fecha de rebautizo: 2001 (blog Estadios de España) o 2004 (Wikipedia): se evita la fecha]
+Presidió el club de mil novecientos noventa y cuatro a dos mil once, y el estadio de Vallecas llegó a llevar su nombre: Estadio Teresa Rivero. [V76]
 
-Pero cuando Nueva Rumasa se hunde, el Rayo se hunde con ella. En febrero de dos mil once entra en concurso de acreedores. Los jugadores llevan meses sin cobrar. Y los aficionados, los mismos que años antes habían aplaudido a la señora presidenta, arrancan las letras de su nombre de la fachada del estadio. [V77: Wikipedia Teresa Rivero; FourFourTwo; Público: «las letras se arrancaron en 2011»; deuda del club en mayo de 2011: 22 millones de euros (Estadios de España)]
+## 9c · La caída
 
-La historia, además, no acaba ahí. En dos mil dieciocho, la Audiencia de Madrid condena a Teresa Rivero a siete años de cárcel por defraudar a Hacienda cuando presidía el Rayo. En dos mil veinte, el Tribunal Supremo confirma esa pena. [V78: Wikipedia (sept. 2018); Periódico de Ibiza 22-10-2020: Supremo confirma 7 años por defraudar 8,4 M€ a Hacienda; ojo: cifra defraudada 8,4 M€ (sentencia) vs 10,8 M€ (acusación inicial): usar la de la sentencia]
+Pero en los años dos mil, la cosa se tuerce. Para financiarse, Nueva Rumasa empieza a emitir pagarés con un interés garantizado del ocho por ciento anual, a partir de dos mil ocho. Miles de ahorradores invierten. [V52]
 
-Ella dijo en el juicio que de los asuntos de la empresa se encargaba su marido. [V79: Última Hora, 5-3-2018]
+Todo se viene abajo en febrero de dos mil once. El diecisiete, diez de las empresas más importantes de Nueva Rumasa se acogen al preconcurso de acreedores. Clesa, Garvey, Hotasa, Dhul, Elgorriaga, Hibramer, Trapa, Quesería Menorquina, Carcesa y Rayo Vallecano. [V53]
 
+Los trabajadores llevaban meses cobrando las nóminas a plazos. Los inversores en pagarés, sin sus ahorros. [V54]
+
+El Rayo se hunde con el grupo. Los jugadores llevan meses sin cobrar. Y los aficionados arrancan las letras del nombre de Teresa Rivero de la fachada del estadio. [V77]
+
+La historia, además, no acaba ahí. En dos mil dieciocho, la Audiencia de Madrid condena a Teresa Rivero a siete años de cárcel por defraudar a Hacienda cuando presidía el Rayo. En dos mil veinte, el Tribunal Supremo confirma esa pena. Ella dijo en el juicio que de los asuntos de la empresa se encargaba su marido. [V78, V79]
 
 ## 10 · El veredicto
 
-La justicia llegó tarde. En mayo de dos mil veinticinco, la Audiencia Nacional condena a siete años y cuatro meses de cárcel a los seis hijos varones de Ruiz-Mateos por estafa, blanqueo de capitales y alzamiento de bienes en la captación de pagarés de Nueva Rumasa entre dos mil nueve y dos mil once. La sentencia habla de cuatro mil ciento diez inversores. [V55: Poder Judicial; Noticias de Navarra 30-5-2025; The Objective 12-1-2026]
+La justicia llegó tarde. En mayo de dos mil veinticinco, la Audiencia Nacional condena a siete años y cuatro meses de cárcel a los seis hijos varones de Ruiz-Mateos por estafa, blanqueo de capitales y alzamiento de bienes en la captación de pagarés de Nueva Rumasa entre dos mil nueve y dos mil once. La sentencia habla de cuatro mil ciento diez inversores. [V55]
 
-Ruiz-Mateos ya no estaba. Había muerto el siete de septiembre de dos mil quince, en El Puerto de Santa María, a los ochenta y cuatro años. [V56: The Objective; Reason Why 7-9-2015; ficha: estado final de salud — Reason Why, atribuir]
+Ruiz-Mateos ya no estaba. Había muerto el siete de septiembre de dos mil quince, en El Puerto de Santa María, a los ochenta y cuatro años. [V56]
 
-Y hay un último giro, casi cómico. Una reciente sentencia del Tribunal Superior de Justicia de Madrid ordena recalcular el valor de las acciones de Rumasa, expropiadas por cero pesetas. El Supremo, defiende la Abogacía del Estado, lo había avalado. Pero el tribunal madrileño dice que hay que mirar el balance consolidado. [V57: Ara: sentencia TSJ de Madrid no firme; Crónica Económica: la viuda Teresa Rivero reclama la determinación definitiva del justiprecio; fecha de la sentencia por confirmar]
+Y hay un último giro, casi cómico. Una sentencia del Tribunal Superior de Justicia de Madrid ordena recalcular el valor de las acciones de Rumasa, expropiadas por cero pesetas. El Supremo, defiende la Abogacía del Estado, lo había avalado. Pero el tribunal madrileño dice que hay que mirar el balance consolidado. [V57]
 
 O: O sea, que el fantasma de Ruiz-Mateos sigue en los tribunales, casi cuarenta años después de la expropiación. Eso sí que es persistencia.
 
 ## 10b · El embargo
 
-Cuando el imperio de la segunda época se desmorona, la Justicia actúa. El juez de la Audiencia Nacional Pablo Ruz decreta el embargo de todo el patrimonio de la familia: unos doscientos veinte inmuebles, fincas rústicas, cerca de un centenar de obras de arte y vehículos de alta gama, para cubrir deudas de doscientos ochenta y nueve millones de euros. [V80: laadministracionaldia.inap.es: «embargo… unos 220 inmuebles… cerca de un centenar de obras de arte… para cubrir las deudas de 289,1 millones»; fecha del embargo no consta en el fragmento: se locuta sin fecha]
+Cuando el imperio de la segunda época se desmorona, la Justicia actúa. El juez de la Audiencia Nacional Pablo Ruz decreta el embargo de todo el patrimonio de la familia: unos doscientos veinte inmuebles, fincas rústicas, cerca de un centenar de obras de arte y vehículos de alta gama, para cubrir deudas de doscientos ochenta y nueve millones de euros. [V80]
 
-Ruiz-Mateos, ya octogenario, se declara responsable de todo y exime a sus hijos de las decisiones. Los hijos, a su vez, acaban pagando la factura penal, como ya hemos visto. [V81: INAP: «se atribuyó toda la responsabilidad de la gestión de Nueva Rumasa y eximió a sus hijos»; condena de 2025 ya recogida en V55]
+Ruiz-Mateos, ya octogenario, se declara responsable de todo y exime a sus hijos de las decisiones. Los hijos, a su vez, acaban pagando la factura penal, como ya hemos visto. [V81]
 
-Y hay, otra vez, un giro casi literario. En dos mil nueve, según la causa, los Ruiz-Mateos traspasaron participaciones de empresas como Clesa a una sociedad holandesa, con el propósito, dice la acusación, de evitar una nueva expropiación. [V82: INAP «Para evitar una nueva expropiación»: Alinda Finance BV (Países Bajos); versión de la acusación/auto judicial, atribuir]
+Y hay, otra vez, un giro casi literario. En dos mil nueve, según la causa, los Ruiz-Mateos traspasaron participaciones de empresas como Clesa a una sociedad holandesa, con el propósito, dice la acusación, de evitar una nueva expropiación. [V82]
 
 O: Expropiaron al abuelo en el ochenta y tres… y la familia, veintiséis años después, monta una sociedad holandesa para que no vuelva a pasar. Eso es aprender de la historia. Aunque no del todo, porque la factura llegó igual.
-
 
 ## 11 · Lo que queda
 
@@ -293,8 +288,8 @@ Queda, segundo, una duda: si Rumasa estaba tan podrida como decía el Gobierno, 
 
 Y queda, tercero, una lección que vale para los dos lados. Para el Estado: un decreto-ley no sustituye a un proceso transparente. Para el empresario: no hay imperio sin auditorías ni bancos propios que se financien a sí mismos.
 
-Ruiz-Mateos se creyó un héroe. El Gobierno se creyó un salvador. Ninguno de los dos pagó el precio completo. Lo pagaron los ahorradores de Nueva Rumasa. Lo pagó el contribuyente. Y lo pagaron, sobre todo, los trabajadores que aquella noche no sabían a quién iban a cobrar.
+Ruiz-Mateos se creyó un héroe. El Gobierno se creyó un salvador. Ninguno de los dos pagó el precio completo. Lo pagaron los ahorradores de Nueva Rumasa. Lo pagó el contribuyente.
 
-O: Y la abeja, al final, picó a todos. [V58: cierre editorial; cualquier atribución del dato «picó a todos» es figurativa]
+O: Y la abeja, al final, picó a todos.
 
-Si te ha gustado esta historia, suscríbete a DocuVox: hay muchas más como esta, de las que no te cuentan en el colegio. [V59: gancho para suscripción y continuidad: 23-F; ver estrategia, no prometer fecha]
+Si te ha gustado esta historia, suscríbete a DocuVox. Y dinos en los comentarios: ¿fue Rumasa un despojo político o un rescate chapucero?

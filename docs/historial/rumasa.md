@@ -28,3 +28,8 @@ Sustituye a la v1 (poco legible: velo oscuro sobre la colmena; etiqueta «DOCUME
 - Facebook (página DocuVox): 5 Reels de Rumasa (abeja, banco, puñetazo, escaño, factura) con etiqueta IA y enlace al documental; post de página con el enlace https://youtu.be/jlrPeikvoIM.
 - iVoox publicado (términos aceptados por orden expresa de Joaquín, "Uso de IA: Sí"): Rumasa (id 185013330), Calvo Sotelo (185013540), Octubre 1934 (185013844), La Sanjurjada (185013911).
 - Pendiente: comentarios fijados de los Shorts, TikTok, Shorts de Calvo Sotelo/Octubre 1934/Sanjurjada, República ganadora v2 (máster no localizado).
+
+### Comentarios fijados y TikTok (8-12-2026)
+- Comentario fijado con enlace al documental en los 5 Shorts de YouTube (abeja, banco, puñetazo, escaño, factura), verificado.
+- TikTok: 5 Shorts publicados desde TikTok Studio con etiqueta de contenido IA activada (el contador de publicaciones pasó de 47 a 51 al terminar; comprobar que el quinto termina de procesarse).
+- Pendiente: Shorts de Calvo Sotelo, Octubre 1934 y La Sanjurjada; localizar el máster de República ganadora v2; revisión de la declaración de IA por vídeo.

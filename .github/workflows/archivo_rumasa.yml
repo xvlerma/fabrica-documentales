@@ -2,7 +2,7 @@ name: archivo_rumasa
 on:
   workflow_dispatch:
     inputs:
-      modo: {description: "commons | vidsearch | ytlist | ytget", required: true}
+      modo: {description: "commons | vidsearch | iameta | ytlist | ytget", required: true}
       job: {description: 'id del trabajo', required: true, default: 'rumasa'}
       arg: {description: 'consultas separadas por | (ytget: id:ini:dur:nombre|...)', required: true}
 permissions: {contents: write}

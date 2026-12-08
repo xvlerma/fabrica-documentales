@@ -48,6 +48,16 @@ elif mode == 'vidsearch':
         except Exception as e: r['rtve'] = str(e)[:200]
         out[q] = r; print(q, {k: (len(v) if isinstance(v, list) else str(v)[:80]) for k, v in r.items()})
     json.dump(out, open(os.path.join(base, 'vid_lista.json'), 'w'), ensure_ascii=False, indent=1)
+elif mode == 'iameta':
+    out = {}
+    for i in arg.split('|'):
+        try:
+            m = json.loads(get('https://archive.org/metadata/' + i))
+            out[i] = dict(titulo=m.get('metadata', {}).get('title'), lic=m.get('metadata', {}).get('licenseurl'), desc=(m.get('metadata', {}).get('description') or '')[:600],
+                          files=[(f['name'], f.get('size'), f.get('length')) for f in m.get('files', []) if f['name'].lower().endswith(('.mp4', '.mpg', '.ogv', '.webm', '.mp3', '.srt', '.vtt'))][:8])
+        except Exception as e: out[i] = str(e)[:100]
+        print(i, str(out[i])[:150])
+    json.dump(out, open(os.path.join(base, 'ia_meta.json'), 'w'), ensure_ascii=False, indent=1)
 elif mode == 'ytlist':
     out = {}
     for q in arg.split('|'):

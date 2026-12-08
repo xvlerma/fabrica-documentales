@@ -1,22 +1,25 @@
 {
  "tema": {
-  "origen": "",
-  "comparacion": "",
-  "alternativa_otro_genero": ""
+  "origen": "Joaquín delega el tema (prompt maestro Fase 0, 8-12-2026 12:31 Madrid). Tres propuestas presentadas 12:46; Joaquín confirma el 23-F con el título de trabajo «23-F: ¿quién sabía qué? El golpe de 1981 minuto a minuto, con las hipótesis en disputa».",
+  "comparacion": "23-F vs Casas Viejas vs Miguel Ángel Blanco. vidIQ (Chrome externo, 8-12-2026): «golpe de estado 23f» 18.399/mes (comp. media 60), «antonio tejero» 15.644, «23-f» 9.008, «golpe de estado» 133.610; Casas Viejas 12.051 (comp. baja, ambigüedad Michoacán); M. Á. Blanco 12.556 (comp. alta 63,5). Studio: mejores largos = política/historia de España con gancho (pucherazo 45,7 mil; crisis 2008 15,4 mil). Novedad decisiva hallada después: el Gobierno desclasificó ~153 documentos del 23-F el 24-2-2026 (Moncloa, BOE-A-2026-4351), con 156 PDF en lamoncloa.gob.es: material primario público y reciente que sostiene la promesa «¿quién sabía qué?».",
+  "alternativa_otro_genero": "Miguel Ángel Blanco (otra colección: España democrática/terrorismo) y Chernóbil (ciencia/desastre, 2,03 M búsquedas/mes, comp. alta) descartados por competencia (Netflix; NatGeo/RTVE 2,6–4,2 M) y por encaje de audiencia (99 % nueva, sin recurrencia)."
  },
  "duracion": {
-  "objetivo_min": [],
-  "fundamento": "",
-  "material": "",
-  "formato": "",
-  "comparables": "",
-  "voz_estimada_min": null,
+  "objetivo_min": [
+   38,
+   55
+  ],
+  "fundamento": "Central 45 min. Comparables reales en YouTube (8-12-2026): 23-F «Radiografía del golpe» 53:50 (344 K), El País 1:15:33 (734 K), «Los pinchazos del golpe» 46:00 (709 K), «23 F desde dentro» 54:54 (20 K): todos antiguos; datos de visualización media de ESOS vídeos no obtenidos. Canal propio: mejores largos ≈50 min con gancho de actualidad; duración media de visualización por vídeo NO obtenida (tabla avanzada de Studio no renderiza). Parte apoyada en datos: tolerancia de la audiencia a 45–75 min en el tema. Parte criterio editorial: 45 min, porque los papeles de 2026 + la cronología hora a hora + 3 hipótesis sostienen ese metraje sin relleno.",
+  "material": "~153 documentos desclasificados (Moncloa; Interior/Guardia Civil: transcripciones telefónicas; CESID/CNI: cronología de 10 pp., informes AOME; Defensa; Exteriores), BOE-A-2026-4351; sumario judicial; prensa de la época.",
+  "formato": "Cronología hora a hora (arranque 18:23 del 23-F) intercalada con «el papel» (documento desclasificado) y con tres hipótesis en disputa; contraste final: qué resuelven y qué NO resuelven los papeles.",
+  "comparables": "Ver fundamento. Retención: sin datos propios por vídeo.",
+  "voz_estimada_min": 45,
   "final_estimado_min": null,
   "monetizacion": {
    "disponible": null,
-   "nota": ""
+   "nota": "Pucherazo con «posible limitación de ingresos» en Studio; disponibilidad real no comprobada. Sin relleno para alcanzar umbral."
   },
-  "fecha": "",
+  "fecha": "2026-12-08",
   "responsables": [
    "Guion",
    "Estrategia"
@@ -125,16 +128,16 @@
  },
  "direcciones": {
   "1": {
-   "decision": "",
-   "evidencia": "",
-   "fecha": "",
-   "revisor_real": ""
+   "decision": "Producir el 23-F (elegido por Joaquín entre 3). Saldo ElevenLabs: 63.917 car. restantes (consulta 8-12-2026): cabe un 45 min (~41 mil car.) sin gasto extra, sin margen para regenerar entero; cualquier compra de créditos se agrupa en una decisión.",
+   "evidencia": "account_get_usage 8-12-2026; docs/FASE0.md",
+   "fecha": "2026-12-08",
+   "revisor_real": "misma_instancia"
   },
   "2": {
-   "decision": "",
-   "evidencia": "",
-   "fecha": "",
-   "revisor_real": ""
+   "decision": "Tema 23-F con título de trabajo; hipótesis de portada: acusación documentada/ambigüedad sobre «los papeles»; contraste de título definitivo pendiente en vidIQ/Studio.",
+   "evidencia": "vidIQ research/search (23f, paracuellos, casas viejas, miguel angel blanco, chernobyl) + YouTube comparables, 8-12-2026",
+   "fecha": "2026-12-08",
+   "revisor_real": "misma_instancia"
   },
   "3": {
    "decision": "",
@@ -143,10 +146,10 @@
    "revisor_real": ""
   },
   "4": {
-   "decision": "",
-   "evidencia": "",
-   "fecha": "",
-   "revisor_real": ""
+   "decision": "Fuente primaria: página oficial Moncloa + BOE-A-2026-4351 (acuerdo CM 24-2-2026). Derechos del archivo audiovisual (RTVE) sin resolver: Commons solo tiene 1 fichero (retrato de Tejero); Internet Archive tiene material RTVE con licencia heterogénea (p. ej. «23-F: Emisión original de TV» y «Golpe de Estado Tejero al Congreso… Archivo de RTVE» sin licencia declarada). Documentos desclasificados en IA con marca PDM 1.0 (subida de usuario): verificar contra Moncloa.",
+   "evidencia": "archive.org advancedsearch/metadata; lamoncloa.gob.es; prensa 25-26-2-2026",
+   "fecha": "2026-12-08",
+   "revisor_real": "misma_instancia"
   },
   "5": {
    "decision": "",
@@ -186,9 +189,9 @@
   }
  },
  "estado": {
-  "ultima_accion": "",
-  "siguiente": "",
+  "ultima_accion": "Tema y duración preliminar registrados; accesos GitHub OK (gh api, cuenta xvlerma, push); ElevenLabs saldo comprobado.",
+  "siguiente": "Traer a la fábrica los PDF oficiales (la shell no alcanza lamoncloa.gob.es: vía workflow/Chrome), investigar y verificar cronología y hechos, escribir guion, recalcular duración con el texto final ANTES de la voz.",
   "procesos": [],
-  "situacion": ""
+  "situacion": "proceso_ejecutandose"
  }
 }

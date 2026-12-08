@@ -85,8 +85,8 @@ T = {
  46: 'cesid inteligencia', 47: 'cesid inteligencia informe', 48: 'cesid inteligencia informe', 49: 'cesid informe', 50: 'cesid informe papeles', 51: 'cesid informe',
  52: 'cesid informe papeles', 53: 'encubrimiento informe cesid papeles', 54: 'cesid informe papeles', 55: 'cesid papeles', 56: 'nota cesid papeles rumor',
  57: 'nota cesid rumor', 58: 'nota rumor papeles', 59: 'ausencia rumor', 60: 'zarzuela papeles rey', 61: 'sastreria papeles', 62: 'papeles reunion mandos',
- 63: 'mandos ejercito reunion', 64: 'mandos ejercito reunion', 65: 'mandos rey reunion', 66: 'juicio', 67: 'juicio sentencia', 68: 'prision sentencia indulto',
- 69: 'juicio ausencia', 70: 'hipotesis papeles', 71: 'hipotesis papeles zarzuela', 72: 'hipotesis armada avion', 73: 'hipotesis cesid papeles', 74: 'hipotesis misterio',
+ 63: 'mandos ejercito reunion', 64: 'mandos ejercito reunion', 65: 'mandos rey reunion', 66: 'juicio', 67: 'juicio sentencia', 68: 'prision sentencia indulto juicio',
+ 69: 'juicio ausencia sentencia', 70: 'hipotesis papeles', 71: 'hipotesis papeles zarzuela', 72: 'hipotesis armada avion', 73: 'hipotesis cesid papeles', 74: 'hipotesis misterio',
  75: 'washington haig exterior', 76: 'ausencia archivo papeles', 77: 'archivo papeles ausencia', 78: 'ausencia misterio', 79: 'rey hipotesis final', 80: 'hipotesis final ausencia', 81: 'final hemiciclo amanecer'}
 DOCS = {22: ('d008', .5), 23: ('d008', .5), 24: ('d008', .5), 25: ('d008', .4), 26: ('d008', .3), 6: ('d018', .4), 46: ('d034', .4), 47: ('d034', .55), 48: ('d034', .5),
         49: ('d035', .5), 50: ('d035', .6), 51: ('d035', .5), 52: ('d035', .5), 53: ('d035', .5), 54: ('d035', .4), 55: ('d035', .3), 56: ('d112', .35), 57: ('d112', .35),
@@ -197,7 +197,7 @@ def elegir_ai(tags, t, prev):
         if b in RECI[-2:]: continue
         sc = sum(len(tags) - tags.index(x) for x in set(tg.split()) & set(tags))
         if b in ('sastreria', 'washington_1981') and sc == 0: continue  # solo donde su tema sale en la locución
-        u = USOS.get(k, []); ub = sum(len(USOS.get(x, [])) for x in (b, b + '__l', b + '__r'))
+        u = USOS.get(k, []); ub = sum(len(USOS.get(x, [])) for x in (b, b + '__l', b + '__r', b + '__c', b + '__t'))
         pen = (300 if u and t - u[-1] < 430 else 0) + (50000 if len(u) >= 3 else 0) + len(u) * 6 + ub * 2 - sc + (5000 if sc == 0 else 0)
         cand.append((pen, k))
     cand.sort(); return cand[0][1]

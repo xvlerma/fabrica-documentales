@@ -66,7 +66,7 @@ El momento no puede ser peor. Porque en España acaba de ganar las elecciones el
 
 ## 3 · El cerco
 
-El nuevo Gobierno hereda una economía enferma. Y un equipo económico, con Miguel Boyer en Economía y Hacienda, Carlos Solchaga en Industria y Mariano Rubio al frente del Banco de España. [V20: Economist & Jurist]
+El nuevo Gobierno hereda una economía enferma. Y un equipo económico, con Miguel Boyer en Economía y Hacienda, Carlos Solchaga en Industria y Mariano Rubio en la cúpula del Banco de España. [V20: Economist & Jurist]
 
 Es el equipo de los «pragmáticos»: socialistas con corbata y calculadora. Y entre sus primeros problemas hay un gigante con bancos propios al que el supervisor no consigue auditar.
 
@@ -80,7 +80,7 @@ Dos días después, Boyer lo explicaría así. La decisión se basaba en tres da
 
 O: Veinte mil seiscientos ochenta y nueve millones de pesetas. Aquí el que tenga hijos que le pregunte a su hijo cuánto es eso. Spoiler: es muchísimo.
 
-Esa es la versión del Gobierno. La de Ruiz-Mateos será otra: que no había quiebra, que había persecución política, que lo que querían era el imperio. Y también eso tendrá defensores, entre ellos algunos nada sospechosos de simpatizar con él. Pero vayamos primero a la noche.
+Esa es la versión del Gobierno. La de Ruiz-Mateos será otra: que no había quiebra, que había persecución política, que lo que querían era el imperio. Y también eso tendrá defensores. Pero vayamos primero a la noche.
 
 ## 3b · Las cuentas
 
@@ -113,11 +113,9 @@ O: Tomemos nota. Cuando a medianoche te llaman para decirte que el Estado acaba 
 
 Mientras tanto, el decreto va saliendo. Al día siguiente, el jueves veinticuatro, el portavoz del Gobierno anuncia por la noche la expropiación de los bancos y otras sociedades del grupo «con objeto de garantizar los derechos de los depositantes». [V27: Economist & Jurist (Pedro Tuset)]
 
-Pero entre los nombres del decreto hay detalles que parecen salidos de una comedia. Aparece una empresa llamada Roca Radiadores, que no tenía ninguna relación con Rumasa. Y un banco, el Atlántico de Comercio… que no existía. [V28: Economist & Jurist, El Cierre Digital]
+Pero entre los nombres del decreto hay detalles que parecen salidos de una comedia. Aparece una empresa llamada Roca Radiadores, que no tenía ninguna relación con Rumasa. Y un banco, el Atlántico de Comercio… que, según un análisis de Economist & Jurist, no existía. [V28: Economist & Jurist, El Cierre Digital]
 
 O: Un decreto-ley que expropia un banco inexistente. Mira, si quieres que el Estado no se quede con tu empresa, no hace falta abogado. Basta con llamarla «Atlántico de Comercio».
-
-Miles de empleados de bancos, almacenes y oficinas se despiertan al día siguiente sin saber de quién son, de repente, sus nóminas.
 
 ## 5 · Dos versiones
 
@@ -125,9 +123,9 @@ Los hechos, ya establecidos: el veintitrés de febrero de mil novecientos ochent
 
 El Gobierno dice: no teníamos otra salida. Si esperábamos, los bancos de Rumasa quebraban y pagaban los ahorradores.
 
-Los críticos dicen: el Estado se quedó con un grupo privado sin pagar. Y de hecho, pone cero pesetas por acción. [V30: Ara, 2025: «el precio a pagar por la expropiación era de cero pesetas por acción»; Supremo lo avaló en varias causas, según la Abogacía del Estado]
+Los críticos dicen: el Estado se quedó con un grupo privado sin pagar. Y de hecho, fija el precio en cero pesetas por acción. [V30: Ara, 2025: «el precio a pagar por la expropiación era de cero pesetas por acción»; Supremo lo avaló en varias causas, según la Abogacía del Estado]
 
-Aquí hay que parar. Porque este es el punto donde un documental con la mirada de la derecha se hace preguntas que la historia oficial no hace. ¿Puede un Gobierno expropiar acciones de una empresa privada por decreto, con efectos inmediatos, y fijar el precio en cero? ¿Es eso «utilidad pública»? ¿O es una nacionalización a la carta?
+Aquí hay que parar, porque esta es la pregunta de fondo. ¿Puede un Gobierno expropiar acciones de una empresa privada por decreto, con efectos inmediatos, y fijar el precio en cero? ¿Es eso «utilidad pública»? ¿O es una nacionalización a la carta?
 
 Ese debate llegó al Congreso. José María Ruiz Gallardón, de Alianza Popular, y otros cincuenta y cuatro diputados presentaron un recurso de inconstitucionalidad contra el decreto-ley. [V31: BOE 12-3-1983: recurso 116/1983, José María Ruiz Gallardón y 54 diputados más]
 
@@ -135,7 +133,7 @@ Y el Tribunal Constitucional respondió: el recurso se desestima. Lo dijo en la 
 
 Es decir: sobre el papel, ganó el Gobierno.
 
-Pero fíjate en lo que no dice la sentencia. No dice que Ruiz-Mateos fuera un santo. Tampoco que sus cuentas fueran limpias. Dice que el Estado podía hacer lo que hizo. Y eso es otra cosa.
+Pero conviene distinguir. Lo que se resolvía era si el Estado podía hacerlo, no si Ruiz-Mateos era un santo ni si sus cuentas estaban limpias. Y eso es otra cosa.
 
 O: O sea, que el Constitucional le dio la razón al Gobierno en que podía hacerlo. Lo de si había que hacerlo así, eso ya es otra conversación.
 
@@ -147,7 +145,7 @@ La coalición de Manuel Fraga, Alianza Popular y el PDP, plantó cara. El diputa
 
 Una crónica de la época lo resumía con una palabra: «patata caliente». El Gobierno tenía una razón, la oposición otra, y la confrontación, decía el cronista, se diluía en tracas verbales. [V65: crónica Fundación March R-56475: «LA PATATA CALIENTE… dos razones contrapuestas»; atribuir al medio, comprobar nombre del medio antes de citarlo en pantalla]
 
-Boyer anunció en el Congreso que la inspección había detectado una lista de ochenta y ocho empresas participadas por Rumasa, hasta entonces desconocidas y por tanto no expropiadas. Y reconoció una brillante intervención de Herrero de Miñón, portavoz del Grupo Popular, aunque en su réplica se limitó a rechazar acusaciones concretas. [V66: crónica Fundación March R-56458; texto truncado: «88 empresas participadas por Ru[masa]»; releer la crónica completa antes de locutar la cifra]
+Boyer anunció en el Congreso que la inspección había detectado una lista de ochenta y ocho empresas participadas por Rumasa, hasta entonces desconocidas y por tanto no expropiadas. Y reconoció una brillante intervención de Herrero de Miñón, portavoz del Grupo Popular, aunque en su réplica se limitó a rechazar acusaciones concretas. [V66: crónica Fundación March R-56458; texto truncado: «88 empresas participadas por Ru[masa]
 
 Y en la rueda de prensa posterior al Consejo de Ministros dijo algo que conviene recordar para ser justos con los dos lados: «No me consta que haya responsabilidades criminales». Es decir: el Gobierno justificaba la expropiación por el riesgo para los depositantes, no por un delito probado. [V67: Diario 16, 25-2-1983, titular de la rueda de prensa de Boyer; cita de cinco palabras: «No me consta que haya responsabilidades criminales»; usar como cita corta atribuida]
 

@@ -28,6 +28,7 @@ def A(k, **kw):
     return dict(ai=AI[k], **kw)
 IMG = f'jobs/{JID}/archivo/img/'
 def L(name, **kw):
+    kw.pop('lt', None); kw.pop('lt_at', None)
     assert os.path.exists(os.path.join(HERE, 'archivo', 'img', name + '.jpg')), name
     f = json.load(open(os.path.join(HERE, 'archivo', 'img', name + '.json')))
     assert f.get('revisado') and f.get('uso') in ('OK', 'RETRATO'), f'ficha no revisada: {name}'
@@ -36,7 +37,7 @@ TVE = dict(fuente='archive', revisado=True, license='CC BY 4.0', page='https://a
            credit='RTVE · Telediario 1, TVE 1, 23 de febrero de 1984 (Internet Archive, CC BY 4.0)')
 def V(name, **kw):
     f = f'jobs/{JID}/archivo/ia/clips/{name}.mp4'; assert os.path.exists(os.path.join(HERE, '..', '..', f)), name
-    return dict(url=f, title='Telediario 1 · TVE 1 · 23-2-1984', lt=['Telediario de TVE · 23 de febrero de 1984', 'RTVE · Internet Archive · CC BY 4.0'], lt_at=0.5, **TVE, **kw)
+    return dict(url=f, title='Telediario 1 · TVE 1 · 23-2-1984', **TVE, **kw)
 def C(card, **kw): return dict(card=card, **kw)
 def ficha(name, role): return dict(type='ficha', name=name, role=role)
 def lista(header, items): return dict(type='list', header=header, items=items)
@@ -71,7 +72,7 @@ U = {
      (4, 0, C(lista('El círculo del modelo', [['Bodegas', 'financiadas por los bancos del grupo'], ['Hoteles', 'financiados por los bancos del grupo'], ['Almacenes', 'financiados por los bancos del grupo']])))],
  6: [(0, 0, A('abeja_ruinas')), (0, 'un magistrado', A('colmena_monte'))],
  7: [(0, 0, A('colmena_monte')), (1, 0, L('banco_de_espana_cibeles')),
-     (2, 0, C(lista('El imperio', [['Galerías Preciados', 'grandes almacenes'], ['Loewe', 'lujo'], ['Bodegas', 'Paternina, Garvey, Dry Sack, Segura Viudas'], ['Hotasa', 'hoteles'], ['Banco Atlántico', 'banca']]))),
+     (2, 1, C(lista('El imperio', [['Galerías Preciados', 'grandes almacenes'], ['Loewe', 'lujo'], ['Bodegas', 'Paternina, Garvey, Dry Sack, Segura Viudas'], ['Hotasa', 'hoteles'], ['Banco Atlántico', 'banca']]))),
      (3, 0, C(counter(350000, 'millones de pesetas · facturación del grupo en 1982, según sus propias cifras'))),
      (4, 0, A('obreros_abejas')), (4, 1, C(counter(60000, 'personas empleadas · otras fuentes hablan de 65.000')))],
  8: [(0, 0, C(versus('¿Cuántas empresas?', 'Unas 200-400', 'Hasta unas 700', cl=AMB_C, cr=AZUL, ll=['según cómo se cuenten'], lr=['sociedades inscritas'])))],
@@ -102,7 +103,7 @@ U = {
       (2, 0, A('subasta')), (3, 0, A('balanza')),
       (4, 0, L('congreso_fachada')), (4, 'otros cincuenta y cuatro', C(counter(55, 'diputados firmaron el recurso de inconstitucionalidad · encabezados por Ruiz Gallardón'))),
       (5, 0, V('td84_tarta_aniversario')), (5, 'Constitucional', L('tribunal_constitucional')),
-      (6, 0, C(ficha('Sentencia 111/1983', '2 de diciembre de 1983 · el Constitucional desestima el recurso'))),
+      (5, 1, C(ficha('Sentencia 111/1983', '2 de diciembre de 1983 · el Constitucional desestima el recurso'))),
       (7, 0, A('juicio_hijos'))],
  22: [(0, 0, A('balanza'))],
  23: [(0, 0, A('rueda_prensa')), (1, 0, L('congreso_fachada')), (2, 0, C(ficha('«La patata caliente»', 'Así resumió una crónica de la época el debate del Congreso'))),
@@ -153,13 +154,134 @@ U = {
       (3, 0, C(versus('Tercero: una lección', 'Para el Estado', 'Para el empresario', cl=AZUL, cr=AMB_C, ll=['un decreto-ley no sustituye a un proceso transparente'], lr=['no hay imperio sin auditorías ni bancos propios']))),
       (4, 0, A('contribuyente'))],
  47: [(0, 0, A('abeja_ruinas'))],
- 48: [(0, 0, A('colmena_monte'))],
+ 48: [(0, 0, A('colmena_monte')), (0, 2, C(lista('Imágenes de este documental', [['Vídeo de archivo', 'RTVE · Telediario 1 · 23-2-1984 · Internet Archive (CC BY 4.0)'], ['Fotografías', 'Wikimedia Commons y Pool Moncloa · créditos en la descripción'], ['Caricaturas', 'Generadas con IA']])))],
 }
+
+EXTRA = {
+ 2: [(0, 'Felipe González', L('felipe_gonzalez_1983'))],
+ 0: [(0, 2, A('hemiciclo_gritos'))],
+ 3: [(1, 1, A('almacenista_jerez')), (2, 3, A('globo_contable'))],
+ 5: [(0, 1, A('tecnocratas')), (2, 1, A('caja_fuerte_abejas')), (4, 1, A('colmena_monte')), (4, 4, A('inspector_lupa'))],
+ 7: [(0, 0, A('espana_enferma')), (1, 0, C(ficha('1973', 'La crisis del petróleo hunde a la banca · Rumasa compra el Banco del Noroeste'))), (2, 0, L('galerias_callao_1974')), (4, 2, A('abeja_ruinas'))],
+ 9: [(0, 1, A('caja_fuerte_abejas')), (3, 2, A('ministro_calculadora'))],
+ 10: [(1, 0, A('tecnocratas')), (1, 1, A('colmena_monte')), (2, 1, A('caja_fuerte_abejas')), (3, 1, A('apreton_manos')), (3, 2, A('ministro_calculadora'))],
+ 12: [(0, 1, A('tira_cuerda')), (0, 3, A('consejo_noche'))],
+ 13: [(0, 1, A('caja_fuerte_abejas')), (1, 1, A('colmena_monte')), (1, 2, A('ministro_calculadora'))],
+ 14: [(0, 1, A('inspector_lupa'))],
+ 15: [(0, 2, A('caja_fuerte_abejas')), (0, 3, A('balanza')), (1, 1, L('sede_boe')), (2, 1, A('abeja_ruinas'))],
+ 16: [(0, 2, A('contribuyente'))],
+ 17: [(1, 1, L('sede_boe')), (2, 1, A('tecnocratas'))],
+ 18: [(0, 2, A('abeja_ruinas'))],
+ 19: [(0, 1, A('rueda_prensa')), (1, 2, A('inspector_lupa'))],
+ 20: [(0, 2, A('colmena_monte'))],
+ 21: [(0, 1, L('congreso_fachada')), (1, 1, A('ahorradores')), (2, 1, C(ficha('Precio fijado', '0 pesetas por acción'))), (3, 1, A('embargo_cuadros')), (3, 3, A('tira_cuerda')),
+      (4, 'José María Ruiz Gallardón', A('hemiciclo_gritos')), (6, 0, A('magistrados')), (7, 1, A('balanza'))],
+ 23: [(0, 1, A('hemiciclo_gritos')), (1, 1, A('montana_expedientes')), (2, 1, A('tira_cuerda')), (3, 1, A('hemiciclo_gritos')), (4, 1, A('ahorradores')),
+      (5, 1, A('magistrados')), (5, 2, L('tribunal_constitucional'))],
+ 24: [(0, 'se marcha a Londres', A('aeropuerto_carrera')), (1, 1, A('rueda_prensa')), (2, 0, A('tira_cuerda'))],
+ 26: [(1, 1, A('juicio_hijos'))],
+ 27: [(0, 1, A('rueda_juzgado'))],
+ 29: [(1, 0, A('tecnocratas')), (1, 'El juez expulsa', A('rueda_juzgado')), (2, 0, A('punetazo')), (3, 1, A('tv_salon'))],
+ 31: [(1, 0, A('mitin_1989')), (4, 0, A('burbuja_inmunidad')), (4, 2, A('juicio_hijos'))],
+ 34: [(1, 0, A('colmena_monte')), (1, 1, A('tira_cuerda')), (2, 0, A('subasta')), (3, 0, A('contribuyente'))],
+ 37: [(0, 1, L('audiencia_nacional')), (1, 0, A('celda_frankfurt')), (3, 1, A('obreros_abejas'))],
+ 38: [(1, 0, A('fans_estadio')), (3, 0, A('presidenta_familia'))],
+ 41: [(0, 'Miles de ahorradores', A('ahorradores')), (2, 0, A('fabrica_vacia')), (3, 1, A('rayo_barrio')), (3, 2, A('fans_estadio')), (4, 1, L('tribunal_supremo'))],
+ 42: [(0, 'La sentencia habla', A('hijos_banquillo')), (2, 1, A('balanza'))],
+ 44: [(0, 'unos doscientos veinte', A('embargo_cuadros')), (1, 1, A('hijos_banquillo')), (2, 0, A('molino_holandes'))],
+ 46: [(4, 1, A('balanza')), (4, 3, A('ahorradores'))],
+}
+def _pos(n, p, s):
+    if isinstance(s, str):
+        for i, par in enumerate(PS[n]):
+            if s in par: return (i, par.index(s))
+        return (p, 0)
+    par = PS[n][min(p, len(PS[n]) - 1)]; off = 0
+    for _ in range(s):
+        m = re.search(r'[.!?…»]\s+', par[off:])
+        if not m: break
+        off += m.end()
+    return (min(p, len(PS[n]) - 1), off)
+for _n, _xs in EXTRA.items():
+    base = [(_pos(_n, p, s), (p, s, sh)) for p, s, sh in U.get(_n, [])]
+    taken = {k for k, _ in base}
+    ext = []
+    for p, s, sh in _xs:
+        k = _pos(_n, p, s)
+        if k in taken: continue
+        taken.add(k); ext.append((k, (p, s, sh)))
+    U[_n] = [it for _, it in sorted(base + ext, key=lambda t: t[0])]
+
+# --- densificado automático (jobs/rumasa/densificar.json, generado a partir del ensayo) y límite de usos por imagen IA ---
+POOLS = {
+ 'banca': ['caja_fuerte_abejas', 'globo_contable', 'inspector_lupa', 'ministro_calculadora', 'colmena_monte', 'abeja_ruinas', 'contribuyente', 'tecnocratas', 'montana_expedientes'],
+ 'gobierno': ['consejo_noche', 'telefono_medianoche', 'rueda_prensa', 'tecnocratas', 'ministro_calculadora', 'apreton_manos', 'hemiciclo_gritos', 'tira_cuerda', 'magistrados', 'balanza', 'embargo_cuadros', 'espana_enferma'],
+ 'circo': ['aeropuerto_carrera', 'rueda_juzgado', 'punetazo', 'tv_salon', 'celda_frankfurt', 'juicio_hijos', 'mitin_1989', 'espana_enferma', 'burbuja_inmunidad'],
+ 'escano': ['urnas_1989', 'mitin_1989', 'burbuja_inmunidad', 'eurocamara', 'tv_salon', 'punetazo', 'rueda_juzgado'],
+ 'factura': ['contribuyente', 'subasta', 'caja_fuerte_abejas', 'montana_expedientes', 'globo_contable', 'ministro_calculadora', 'ahorradores', 'abeja_ruinas', 'balanza'],
+ 'rayo': ['rayo_barrio', 'fans_estadio', 'presidenta_familia', 'fabrica_vacia', 'ahorradores', 'obreros_abejas', 'hijos_banquillo', 'embargo_cuadros', 'molino_holandes', 'juicio_hijos', 'montana_expedientes'],
+ 'cierre': ['abeja_ruinas', 'colmena_monte', 'balanza', 'contribuyente', 'ahorradores', 'hijos_banquillo', 'molino_holandes'],
+}
+def _grupo(n):
+    return 'banca' if n < 10 else 'gobierno' if n < 24 else 'circo' if n < 31 else 'escano' if n < 34 else 'factura' if n < 37 else 'rayo' if n < 46 else 'cierre'
+def _frase(n, p, s):
+    txt = ' '.join(PS[n]); at = s if isinstance(s, str) else anc(n, p, s)
+    a = txt.find(at); a = 0 if a < 0 else a
+    m = re.search(r'[.!?…»]', txt[a + 20:]); b = a + 20 + (m.end() if m else 120)
+    fr = txt[a:b].strip()
+    if len(fr) > 120: fr = fr[:117].rsplit(' ', 1)[0] + '…'
+    return fr[0].upper() + fr[1:]
+_dp = os.path.join(HERE, 'densificar.json')
+if os.path.exists(_dp):
+    for _n, _lst in json.load(open(_dp, encoding='utf-8')).items():
+        _n = int(_n); base = [(_pos(_n, p, s), (p, s, sh)) for p, s, sh in U.get(_n, [])]
+        taken = {k for k, _ in base}; ext = []
+        for lit in _lst:
+            k = _pos(_n, 0, lit)
+            if k in taken: continue
+            taken.add(k); ext.append((k, (0, lit, dict(ai='__POOL__'))))
+        U[_n] = [it for _, it in sorted(base + ext, key=lambda t: t[0])]
+ARC = {
+ 'banca': ['banco_de_espana_cibeles', 'jerez_1981', 'bodega_zoilo_2021', 'galerias_callao_1974'],
+ 'gobierno': ['congreso_fachada', 'sede_boe', 'banco_de_espana_cibeles', 'tribunal_constitucional', 'rueda_prensa_boyer_sotillos_1983', 'boyer_1983'],
+ 'circo': ['audiencia_nacional', 'londres_1983', 'frankfurt_1983'],
+ 'escano': ['parlamento_europeo', 'papeleta_europeas_1989'],
+ 'factura': ['galerias_callao_1974', 'sede_boe', 'banco_de_espana_cibeles'],
+ 'rayo': ['estadio_teresa_rivero_2011', 'campo_vallecas_teresa_rivero', 'ruiz_mateos_2013', 'tribunal_supremo', 'audiencia_nacional'],
+ 'cierre': ['tribunal_supremo', 'ruiz_mateos_2013', 'banco_de_espana_cibeles'],
+}
+_kf = lambda sh: sh.get('ai') or sh.get('image') or sh.get('url') or (('q:' + sh['card'].get('text', '')) if sh.get('card', {}).get('type') == 'quote' else None)
+_seq = [(n, i) for n in sorted(U) for i in range(len(U[n]))]
+_vistos = {}; _borrar = set()
+for j, (n, i) in enumerate(_seq):
+    p, s, sh = U[n][i]
+    k = _kf(sh)
+    if not k: continue
+    prev3 = {_kf(U[a][b][2]) for a, b in _seq[max(0, j - 3):j] if (a, b) not in _borrar} - {None}
+    nxt3 = {_kf(U[a][b][2]) for a, b in _seq[j + 1:j + 4]} - {None}
+    if k == '__POOL__' or (not k.startswith('q:') and _vistos.get(k, 0) >= 3) or k in prev3:
+        g = _grupo(n); ok = lambda key: key not in prev3 and key not in nxt3 and _vistos.get(key, 0) < 3
+        cand = [c for c in POOLS[g] if ok(AI[c])]
+        new = None
+        if cand:
+            c = min(cand, key=lambda c: (_vistos.get(AI[c], 0), POOLS[g].index(c))); new = dict(ai=AI[c])
+        else:
+            arc = [c for c in ARC[g] if ok(IMG + c + '.jpg')]
+            if arc: c = min(arc, key=lambda c: (_vistos.get(IMG + c + '.jpg', 0), ARC[g].index(c))); new = L(c)
+            else:
+                q = dict(card=dict(type='quote', text=_frase(n, p, s)))
+                if _kf(q) not in prev3 and _kf(q) not in nxt3: new = q
+        if new is None: _borrar.add((n, i)); continue
+        U[n][i] = (p, s, new); k = _kf(new)
+    _vistos[k] = _vistos.get(k, 0) + 1
+for n, i in sorted(_borrar, reverse=True): del U[n][i]
 TIT = {0: 'Apertura', 3: 'La colmena', 7: 'El imperio de las pesetas', 10: 'El cerco', 13: 'Las cuentas', 17: 'La noche del miércoles', 21: 'Dos versiones',
        23: 'El Congreso', 24: 'La fuga', 27: 'El circo', 31: 'El escaño', 34: 'La factura', 37: 'El absuelto', 38: 'La marquesa y el Rayo', 41: 'La caída',
        42: 'El veredicto', 44: 'El embargo', 46: 'Lo que queda'}
 GAP = {}
-MUS = {0: ('tema', 0.0), 3: ('capitulo', 30.0), 10: ('tension', 120.0), 13: (None, None), 17: ('tension', 200.0), 21: ('capitulo', 120.0), 27: ('tema', 114.0), 34: ('clima', None),
+RESP = {3: dict(secs=3.2, shots=[L('bodega_zoilo_2021')]), 17: dict(secs=3.0, shots=[L('felipe_gonzalez_1983')]), 31: dict(secs=3.0, shots=[L('parlamento_europeo')]),
+        41: dict(secs=3.0, shots=[A('embargo_mudanza')]), 46: dict(secs=3.4, shots=[L('audiencia_nacional')])}
+MUS = {0: ('tema', 0.0), 3: ('capitulo', 30.0), 10: ('tension', 120.0), 13: (None, None), 17: ('tension', 200.0), 21: ('capitulo', 120.0), 27: ('tema', 114.0), 34: ('capitulo', 100.0),
        41: ('tension', 60.0), 46: ('tema', 114.0)}
 
 def limpia(d): return {k: v for k, v in d.items() if v is not None}
@@ -186,6 +308,7 @@ for n in range(49):
             tramos[lo:hi + 1] = [[tramos[lo][0], round(tramos[hi][0] + tramos[hi][1] - tramos[lo][0], 3)]]
             texts[lo:hi + 1] = ['\n\n'.join(ps[x] for x in grupos[lo])]; k = 0; continue
         k += 1
+    if n in RESP: units.append(dict(k='M', **RESP[n]))
     if n in MUS: tr, off = MUS[n]; units.append(dict(k='B', **({'track': tr} if tr else {}), **({'offset': off} if off is not None else {})))
     if n in TIT: chapters.append(dict(unit=len(units), title=TIT[n]))
     for g, (ta, td), txt, sh in zip(grupos, tramos, texts, asign):
@@ -199,7 +322,7 @@ job = dict(id=JID, title='Rumasa: el día que el Estado expropió el mayor grupo
            align=True, align_model='small', no_pad=True, reuse={'max': 2, 'gap': 420}, auto_sfx={}, sfx_max=0,
            max_shot=9.5, partir_largos=False, min_shot=1.6, anchor_lead=0.1,
            theme={'base': 'guerra_moderna', 'grade': 'neutro', 'dim': [158, 158, 150]},
-           music=cs['music'], audio=cs['audio'], tempo=1.0, parts=2, codec='hevc', max_kbps=750, audio_kbps='112k',
+           music={k: v for k, v in cs['music'].items() if k != 'clima'}, audio=cs['audio'], tempo=1.0, parts=2, codec='hevc', max_kbps=750, audio_kbps='112k',
            intro=['assets/intro/docuvox.mp4'], seed=1983, seguro=True, chapters=chapters, units=units)
 if os.environ.get('RERENDER'): job['permitir_rerender'] = os.environ['RERENDER']
 json.dump(job, open(os.path.join(HERE, 'job.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

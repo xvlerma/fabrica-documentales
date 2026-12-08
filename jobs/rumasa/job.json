@@ -53,12 +53,6 @@
    "license": "CC0",
    "page": "https://commons.wikimedia.org/wiki/File:Albéniz_-_Rondeña_from_Iberia.ogg",
    "revisado": true
-  },
-  "clima": {
-   "mixkit": "https://assets.mixkit.co/music/188/188.mp3",
-   "title": "Echoes",
-   "artist": "Andrew Ev",
-   "min_secs": 120
   }
  },
  "audio": {
@@ -99,71 +93,71 @@
    "title": "Apertura"
   },
   {
-   "unit": 8,
+   "unit": 9,
    "title": "La colmena"
   },
   {
-   "unit": 19,
+   "unit": 20,
    "title": "El imperio de las pesetas"
   },
   {
-   "unit": 28,
+   "unit": 29,
    "title": "El cerco"
   },
   {
-   "unit": 34,
+   "unit": 35,
    "title": "Las cuentas"
   },
   {
-   "unit": 43,
+   "unit": 45,
    "title": "La noche del miércoles"
   },
   {
-   "unit": 51,
+   "unit": 53,
    "title": "Dos versiones"
   },
   {
-   "unit": 60,
+   "unit": 62,
    "title": "El Congreso"
   },
   {
-   "unit": 66,
+   "unit": 68,
    "title": "La fuga"
   },
   {
-   "unit": 74,
+   "unit": 76,
    "title": "El circo"
   },
   {
-   "unit": 82,
+   "unit": 85,
    "title": "El escaño"
   },
   {
-   "unit": 88,
+   "unit": 91,
    "title": "La factura"
   },
   {
-   "unit": 96,
+   "unit": 99,
    "title": "El absuelto"
   },
   {
-   "unit": 100,
+   "unit": 103,
    "title": "La marquesa y el Rayo"
   },
   {
-   "unit": 107,
+   "unit": 111,
    "title": "La caída"
   },
   {
-   "unit": 112,
+   "unit": 116,
    "title": "El veredicto"
   },
   {
-   "unit": 116,
+   "unit": 120,
    "title": "El embargo"
   },
   {
-   "unit": 121,
+   "unit": 126,
    "title": "Lo que queda"
   }
  ],
@@ -193,6 +187,10 @@
       "role": "23 de febrero de 1983 · expropiación de las empresas del grupo Rumasa"
      },
      "at": "Noche del miércoles veintitrés de "
+    },
+    {
+     "ai": "jobs/rumasa/ai/hemiciclo_gritos.jpg",
+     "at": "Dos años exactos después del golpe"
     }
    ],
    "gap": 0.7,
@@ -284,11 +282,6 @@
     },
     {
      "image": "jobs/rumasa/archivo/img/londres_1983.jpg",
-     "lt": [
-      "City de Londres · 1983",
-      "Geograph · Ben Brooksbank · CC BY-SA 2.0"
-     ],
-     "lt_at": 0.4,
      "at": "se fugará a Londres"
     },
     {
@@ -336,6 +329,14 @@
       }
      },
      "at": "¿Aquella noche el Gobierno de Feli"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/felipe_gonzalez_1983.jpg",
+     "at": "Felipe González"
+    },
+    {
+     "ai": "jobs/rumasa/ai/caja_fuerte_abejas.jpg",
+     "at": "¿O se quedó con un imperio privado"
     }
    ],
    "gap": 0.7,
@@ -370,6 +371,15 @@
    ]
   },
   {
+   "k": "M",
+   "secs": 3.2,
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/bodega_zoilo_2021.jpg"
+    }
+   ]
+  },
+  {
    "k": "B",
    "track": "capitulo",
    "offset": 30.0
@@ -381,7 +391,7 @@
    "url": "jobs/rumasa/voces/v03.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/jerez_bodega.jpg",
+     "ai": "jobs/rumasa/ai/globo_contable.jpg",
      "at": "Todo empieza con vino."
     }
    ],
@@ -399,12 +409,11 @@
    "shots": [
     {
      "image": "jobs/rumasa/archivo/img/jerez_1981.jpg",
-     "lt": [
-      "Jerez de la Frontera · 1981",
-      "Foto: LBM1948 · CC BY-SA 4.0"
-     ],
-     "lt_at": 0.4,
      "at": "José María Ruiz-Mateos nace en mil"
+    },
+    {
+     "ai": "jobs/rumasa/ai/almacenista_jerez.jpg",
+     "at": "Su padre es un pequeño almacenista"
     }
    ],
    "gap": 0.7,
@@ -422,6 +431,10 @@
     {
      "image": "jobs/rumasa/archivo/img/bodega_zoilo_2021.jpg",
      "at": "Estudia con los salesianos de Rond"
+    },
+    {
+     "ai": "jobs/rumasa/ai/globo_contable.jpg",
+     "at": "Si Jerez produce vino, él necesita"
     }
    ],
    "gap": 0.7,
@@ -480,7 +493,7 @@
      "at": "Trescientas mil pesetas."
     },
     {
-     "ai": "jobs/rumasa/ai/globo_contable.jpg",
+     "ai": "jobs/rumasa/ai/inspector_lupa.jpg",
      "at": "Ni siquiera entonces daba para un "
     }
    ],
@@ -499,6 +512,10 @@
       "role": "Despegue económico de España · tecnócratas en el Gobierno"
      },
      "at": "Los años sesenta son los del despe"
+    },
+    {
+     "ai": "jobs/rumasa/ai/tecnocratas.jpg",
+     "at": "El régimen de Franco abre la mano "
     }
    ],
    "gap": 0.7,
@@ -520,6 +537,10 @@
       "role": "Desde 1963 · puente entre empresarios y políticos"
      },
      "at": "Ruiz-Mateos es supernumerario del "
+    },
+    {
+     "ai": "jobs/rumasa/ai/ministro_calculadora.jpg",
+     "at": "Y el Opus, que conoce a empresario"
     }
    ],
    "gap": 0.7,
@@ -537,6 +558,14 @@
     {
      "ai": "jobs/rumasa/ai/inspector_lupa.jpg",
      "at": "No hace falta creer en conspiracio"
+    },
+    {
+     "ai": "jobs/rumasa/ai/colmena_monte.jpg",
+     "at": "empresarios y mucho permiso admini"
+    },
+    {
+     "ai": "jobs/rumasa/ai/caja_fuerte_abejas.jpg",
+     "at": "El otro medio es tener el dinero."
     }
    ],
    "gap": 0.7,
@@ -554,11 +583,6 @@
     {
      "url": "jobs/rumasa/archivo/ia/clips/td84_banco_de_jerez.mp4",
      "title": "Telediario 1 · TVE 1 · 23-2-1984",
-     "lt": [
-      "Telediario de TVE · 23 de febrero de 1984",
-      "RTVE · Internet Archive · CC BY 4.0"
-     ],
-     "lt_at": 0.5,
      "fuente": "archive",
      "revisado": true,
      "license": "CC BY 4.0",
@@ -599,6 +623,18 @@
       ]
      },
      "at": "Esa es la clave del modelo."
+    },
+    {
+     "ai": "jobs/rumasa/ai/colmena_monte.jpg",
+     "at": "Un grupo con bodegas, hoteles y al"
+    },
+    {
+     "ai": "jobs/rumasa/ai/contribuyente.jpg",
+     "at": "y con bancos propios que financian"
+    },
+    {
+     "ai": "jobs/rumasa/ai/inspector_lupa.jpg",
+     "at": "Hasta que alguien mira dentro."
     }
    ],
    "gap": 1.1,
@@ -631,12 +667,16 @@
    "url": "jobs/rumasa/voces/v07.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/colmena_monte.jpg",
+     "ai": "jobs/rumasa/ai/montana_expedientes.jpg",
      "at": "Entre mil novecientos setenta y un"
     },
     {
      "image": "jobs/rumasa/archivo/img/banco_de_espana_cibeles.jpg",
      "at": "La crisis del petróleo de mil nove"
+    },
+    {
+     "ai": "jobs/rumasa/ai/ministro_calculadora.jpg",
+     "at": "aprovecha: compra el Banco del Nor"
     }
    ],
    "gap": 0.7,
@@ -651,6 +691,10 @@
    "text": "[serious] Después vienen los grandes almacenes Galerías Preciados. La firma de lujo Loewe. Mantequerías Leonesas. Bodegas como Paternina, Garvey, Dry Sack, Segura Viudas. La cadena Hotasa. Constructoras como Hispano Alemana. Seguros Minerva. Y Banco Atlántico, uno de los diez primeros de España.",
    "url": "jobs/rumasa/voces/v07.mp3",
    "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/galerias_callao_1974.jpg",
+     "at": "Después vienen los grandes almacen"
+    },
     {
      "card": {
       "type": "list",
@@ -678,7 +722,11 @@
        ]
       ]
      },
-     "at": "Después vienen los grandes almacen"
+     "at": "La firma de lujo Loewe."
+    },
+    {
+     "ai": "jobs/rumasa/ai/abeja_ruinas.jpg",
+     "at": "Constructoras como Hispano Alemana"
     }
    ],
    "gap": 0.7,
@@ -712,6 +760,10 @@
       "label": "personas empleadas · otras fuentes hablan de 65.000"
      },
      "at": "Otras fuentes hablan de sesenta y "
+    },
+    {
+     "ai": "jobs/rumasa/ai/abeja_ruinas.jpg",
+     "at": "Y de empresas, las cifras bailan: "
     }
    ],
    "gap": 1.1,
@@ -767,6 +819,10 @@
     {
      "image": "jobs/rumasa/archivo/img/banco_de_espana_cibeles.jpg",
      "at": "Y ahí está la primera pista de lo "
+    },
+    {
+     "ai": "jobs/rumasa/ai/caja_fuerte_abejas.jpg",
+     "at": "Porque el Banco de España llevaba "
     }
    ],
    "gap": 0.7,
@@ -801,6 +857,14 @@
       ]
      },
      "at": "Estas son las tres cosas que le in"
+    },
+    {
+     "ai": "jobs/rumasa/ai/contribuyente.jpg",
+     "at": "Primera: los bancos del grupo pres"
+    },
+    {
+     "ai": "jobs/rumasa/ai/tecnocratas.jpg",
+     "at": "Tercera: se negaban a hacer las au"
     }
    ],
    "gap": 0.7,
@@ -843,6 +907,10 @@
       "role": "Ministro de Economía y Hacienda · PSOE, mayoría absoluta"
      },
      "at": "El momento no puede ser peor."
+    },
+    {
+     "ai": "jobs/rumasa/ai/ministro_calculadora.jpg",
+     "at": "Y su ministro de Economía se llama"
     }
    ],
    "gap": 1.1,
@@ -868,16 +936,15 @@
     },
     {
      "image": "jobs/rumasa/archivo/img/boyer_1983.jpg",
-     "lt": [
-      "Miguel Boyer · 1983",
-      "Pool Moncloa · Gobierno de España"
-     ],
-     "lt_at": 0.4,
      "at": "Y un equipo económico, con Miguel "
     },
     {
      "ai": "jobs/rumasa/ai/rueda_prensa.jpg",
      "at": "Es el equipo de los «pragmáticos»:"
+    },
+    {
+     "ai": "jobs/rumasa/ai/apreton_manos.jpg",
+     "at": "Y entre sus primeros problemas hay"
     }
    ],
    "gap": 0.7,
@@ -893,8 +960,12 @@
    "url": "jobs/rumasa/voces/v10.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/inspector_lupa.jpg",
+     "ai": "jobs/rumasa/ai/tira_cuerda.jpg",
      "at": "El dieciocho de febrero de mil nov"
+    },
+    {
+     "ai": "jobs/rumasa/ai/magistrados.jpg",
+     "at": "En los días siguientes, el ambient"
     },
     {
      "card": {
@@ -903,6 +974,14 @@
       "role": "Una sola reunión cara a cara · no llegan a un acuerdo"
      },
      "at": "Hay, además, una reunión entre Boy"
+    },
+    {
+     "ai": "jobs/rumasa/ai/apreton_manos.jpg",
+     "at": "Según contó años después gente del"
+    },
+    {
+     "ai": "jobs/rumasa/ai/embargo_cuadros.jpg",
+     "at": "Y el propio Ruiz-Mateos cuenta que"
     }
    ],
    "gap": 0.7,
@@ -937,6 +1016,14 @@
       ]
      },
      "at": "Dos días después, Boyer lo explica"
+    },
+    {
+     "ai": "jobs/rumasa/ai/consejo_noche.jpg",
+     "at": "presentación de cuentas falseadas"
+    },
+    {
+     "ai": "jobs/rumasa/ai/telefono_medianoche.jpg",
+     "at": "una deuda fiscal que, hasta mil no"
     }
    ],
    "gap": 1.1,
@@ -1002,6 +1089,14 @@
       }
      },
      "at": "Esa es la versión del Gobierno."
+    },
+    {
+     "ai": "jobs/rumasa/ai/tira_cuerda.jpg",
+     "at": "La de Ruiz-Mateos será otra: que n"
+    },
+    {
+     "ai": "jobs/rumasa/ai/consejo_noche.jpg",
+     "at": "Pero vayamos primero a la noche."
     }
    ],
    "gap": 1.1
@@ -1018,6 +1113,10 @@
     {
      "ai": "jobs/rumasa/ai/globo_contable.jpg",
      "at": "Hay un detalle contable que explic"
+    },
+    {
+     "ai": "jobs/rumasa/ai/rueda_prensa.jpg",
+     "at": "Y es un truco tan sencillo que cab"
     }
    ],
    "gap": 0.7,
@@ -1060,6 +1159,18 @@
       }
      },
      "at": "Cuando Rumasa compraba una empresa"
+    },
+    {
+     "ai": "jobs/rumasa/ai/hemiciclo_gritos.jpg",
+     "at": "Así, el grupo parecía más grande y"
+    },
+    {
+     "ai": "jobs/rumasa/ai/magistrados.jpg",
+     "at": "Según la versión del Gobierno en f"
+    },
+    {
+     "ai": "jobs/rumasa/ai/balanza.jpg",
+     "at": "siguiente de comprarla, el balance"
     }
    ],
    "gap": 1.1,
@@ -1075,8 +1186,12 @@
    "url": "jobs/rumasa/voces/v14.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/globo_contable.jpg",
+     "ai": "jobs/rumasa/ai/embargo_cuadros.jpg",
      "at": "Es como comprar un coche usado por"
+    },
+    {
+     "ai": "jobs/rumasa/ai/espana_enferma.jpg",
+     "at": "Funciona hasta que alguien te pide"
     }
    ],
    "gap": 1.1
@@ -1098,6 +1213,18 @@
       "role": "Subgobernador del Banco de España · años de presión"
      },
      "at": "Mariano Rubio, subgobernador del B"
+    },
+    {
+     "ai": "jobs/rumasa/ai/telefono_medianoche.jpg",
+     "at": "Según la revista británica The Spe"
+    },
+    {
+     "ai": "jobs/rumasa/ai/rueda_prensa.jpg",
+     "at": "peticiones de Rubio, Ruiz-Mateos a"
+    },
+    {
+     "ai": "jobs/rumasa/ai/balanza.jpg",
+     "at": "Una auditoría que, por cierto, la "
     }
    ],
    "gap": 0.7,
@@ -1128,6 +1255,14 @@
       ]
      },
      "at": "Pero aquí viene la parte que el Go"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/sede_boe.jpg",
+     "at": "Según la exposición de motivos de "
+    },
+    {
+     "ai": "jobs/rumasa/ai/tecnocratas.jpg",
+     "at": "exigió auditorías externas a los b"
     }
    ],
    "gap": 0.7,
@@ -1143,8 +1278,12 @@
    "url": "jobs/rumasa/voces/v15.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/inspector_lupa.jpg",
+     "ai": "jobs/rumasa/ai/apreton_manos.jpg",
      "at": "Dicho de otra manera: el banco cen"
+    },
+    {
+     "ai": "jobs/rumasa/ai/hemiciclo_gritos.jpg",
+     "at": "El grupo aceptaba, aplazaba, resci"
     }
    ],
    "gap": 0.7,
@@ -1183,9 +1322,22 @@
     {
      "ai": "jobs/rumasa/ai/ahorradores.jpg",
      "at": "Ochocientos mil millones de activo"
+    },
+    {
+     "ai": "jobs/rumasa/ai/tira_cuerda.jpg",
+     "at": "Y ya sabes quién lo pagaba entonce"
     }
    ],
    "gap": 1.1
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/felipe_gonzalez_1983.jpg"
+    }
+   ]
   },
   {
    "k": "B",
@@ -1199,7 +1351,7 @@
    "url": "jobs/rumasa/voces/v17.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/consejo_noche.jpg",
+     "ai": "jobs/rumasa/ai/magistrados.jpg",
      "at": "El miércoles veintitrés de febrero"
     }
    ],
@@ -1222,6 +1374,10 @@
       "role": "«Extraordinaria y urgente necesidad» · artículo 86 de la Constitución"
      },
      "at": "Un decreto-ley sirve para casos de"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/sede_boe.jpg",
+     "at": "Y el Gobierno considera que este c"
     }
    ],
    "gap": 0.7,
@@ -1237,8 +1393,16 @@
    "url": "jobs/rumasa/voces/v17.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/telefono_medianoche.jpg",
+     "ai": "jobs/rumasa/ai/embargo_cuadros.jpg",
      "at": "Boyer llama por teléfono al presid"
+    },
+    {
+     "ai": "jobs/rumasa/ai/espana_enferma.jpg",
+     "at": "Según contó el propio Termes en un"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/congreso_fachada.jpg",
+     "at": "Y lo primero que Termes preguntó f"
     }
    ],
    "gap": 1.1,
@@ -1254,8 +1418,16 @@
    "url": "jobs/rumasa/voces/v18.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/telefono_medianoche.jpg",
+     "image": "jobs/rumasa/archivo/img/tribunal_constitucional.jpg",
      "at": "Tomemos nota."
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/boyer_1983.jpg",
+     "at": "de expropiar el mayor grupo privad"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/sede_boe.jpg",
+     "at": "Es «¿incluís el mío?»."
     }
    ],
    "gap": 1.1
@@ -1268,12 +1440,15 @@
    "shots": [
     {
      "image": "jobs/rumasa/archivo/img/rueda_prensa_boyer_sotillos_1983.jpg",
-     "lt": [
-      "Rueda de prensa del Gobierno · 24 de febrero de 1983",
-      "Pool Moncloa · Gobierno de España"
-     ],
-     "lt_at": 0.4,
      "at": "Mientras tanto, el decreto va sali"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/congreso_fachada.jpg",
+     "at": "Al día siguiente, el jueves veinti"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/tribunal_constitucional.jpg",
+     "at": "expropiación de los bancos y otras"
     }
    ],
    "gap": 0.7,
@@ -1297,8 +1472,12 @@
      "at": "Pero entre los nombres del decreto"
     },
     {
-     "image": "jobs/rumasa/archivo/img/sede_boe.jpg",
+     "image": "jobs/rumasa/archivo/img/rueda_prensa_boyer_sotillos_1983.jpg",
      "at": "Aparece una empresa llamada Roca R"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/congreso_fachada.jpg",
+     "at": "Y un banco, el Atlántico de Comerc"
     }
    ],
    "gap": 1.1,
@@ -1314,8 +1493,12 @@
    "url": "jobs/rumasa/voces/v20.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/rueda_prensa.jpg",
+     "image": "jobs/rumasa/archivo/img/tribunal_constitucional.jpg",
      "at": "Un decreto-ley que expropia un ban"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/boyer_1983.jpg",
+     "at": "Basta con llamarla «Atlántico de C"
     }
    ],
    "gap": 1.1
@@ -1332,8 +1515,15 @@
    "url": "jobs/rumasa/voces/v21.mp3",
    "shots": [
     {
-     "image": "jobs/rumasa/archivo/img/sede_boe.jpg",
+     "image": "jobs/rumasa/archivo/img/rueda_prensa_boyer_sotillos_1983.jpg",
      "at": "Los hechos, ya establecidos: el ve"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Después se convalidará en el Congreso y se convertirá en la Ley siete de mil novecientos ochenta y tres, del…"
+     },
+     "at": "Después se convalidará en el Congr"
     }
    ],
    "gap": 0.7,
@@ -1378,6 +1568,10 @@
       }
      },
      "at": "El Gobierno dice: no teníamos otra"
+    },
+    {
+     "ai": "jobs/rumasa/ai/ahorradores.jpg",
+     "at": "Si esperábamos, los bancos de Ruma"
     }
    ],
    "gap": 0.7,
@@ -1395,6 +1589,14 @@
     {
      "ai": "jobs/rumasa/ai/subasta.jpg",
      "at": "Los críticos dicen: el Estado se q"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Precio fijado",
+      "role": "0 pesetas por acción"
+     },
+     "at": "Y de hecho, fija el precio en cero"
     }
    ],
    "gap": 0.7,
@@ -1410,8 +1612,25 @@
    "url": "jobs/rumasa/voces/v21.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/balanza.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Aquí hay que parar, porque esta es la pregunta de fondo."
+     },
      "at": "Aquí hay que parar, porque esta es"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "¿Puede un Gobierno expropiar acciones de una empresa privada por decreto, con efectos inmediatos, y fijar el precio…"
+     },
+     "at": "¿Puede un Gobierno expropiar accio"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "¿O es una nacionalización a la carta?"
+     },
+     "at": "¿O es una nacionalización a la car"
     }
    ],
    "gap": 0.7,
@@ -1427,8 +1646,18 @@
    "url": "jobs/rumasa/voces/v21.mp3",
    "shots": [
     {
-     "image": "jobs/rumasa/archivo/img/congreso_fachada.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Ese debate llegó al Congreso."
+     },
      "at": "Ese debate llegó al Congreso."
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "José María Ruiz Gallardón, de Alianza Popular, y otros cincuenta y cuatro diputados presentaron un recurso de…"
+     },
+     "at": "José María Ruiz Gallardón"
     },
     {
      "card": {
@@ -1454,11 +1683,6 @@
     {
      "url": "jobs/rumasa/archivo/ia/clips/td84_tarta_aniversario.mp4",
      "title": "Telediario 1 · TVE 1 · 23-2-1984",
-     "lt": [
-      "Telediario de TVE · 23 de febrero de 1984",
-      "RTVE · Internet Archive · CC BY 4.0"
-     ],
-     "lt_at": 0.5,
      "fuente": "archive",
      "revisado": true,
      "license": "CC BY 4.0",
@@ -1467,8 +1691,26 @@
      "at": "Y el Tribunal Constitucional respo"
     },
     {
-     "image": "jobs/rumasa/archivo/img/tribunal_constitucional.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Constitucional respondió: el recurso se desestima."
+     },
      "at": "Constitucional"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Sentencia 111/1983",
+      "role": "2 de diciembre de 1983 · el Constitucional desestima el recurso"
+     },
+     "at": "Lo dijo en la sentencia ciento onc"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "La propia ley invocaba como causa de utilidad pública la estabilidad del sistema financiero y los intereses de…"
+     },
+     "at": "La propia ley invocaba como causa"
     }
    ],
    "gap": 0.7,
@@ -1485,9 +1727,8 @@
    "shots": [
     {
      "card": {
-      "type": "ficha",
-      "name": "Sentencia 111/1983",
-      "role": "2 de diciembre de 1983 · el Constitucional desestima el recurso"
+      "type": "quote",
+      "text": "Es decir: sobre el papel, ganó el Gobierno."
      },
      "at": "Es decir: sobre el papel, ganó el "
     }
@@ -1507,6 +1748,13 @@
     {
      "ai": "jobs/rumasa/ai/juicio_hijos.jpg",
      "at": "Pero conviene distinguir."
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Lo que se resolvía era si el Estado podía hacerlo, no si Ruiz-Mateos era un santo ni si sus cuentas estaban limpias."
+     },
+     "at": "Lo que se resolvía era si el Estad"
     }
    ],
    "gap": 1.1,
@@ -1522,7 +1770,10 @@
    "url": "jobs/rumasa/voces/v22.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/balanza.jpg",
+     "card": {
+      "type": "quote",
+      "text": "O sea, que el Constitucional le dio la razón al Gobierno en que podía hacerlo."
+     },
      "at": "O sea, que el Constitucional le di"
     }
    ],
@@ -1535,8 +1786,18 @@
    "url": "jobs/rumasa/voces/v23.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/rueda_prensa.jpg",
+     "card": {
+      "type": "quote",
+      "text": "El decreto tenía que convalidarse en el Congreso."
+     },
      "at": "El decreto tenía que convalidarse "
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Y el debate fue un combate de los de verdad."
+     },
+     "at": "Y el debate fue un combate de los "
     }
    ],
    "gap": 0.7,
@@ -1552,8 +1813,15 @@
    "url": "jobs/rumasa/voces/v23.mp3",
    "shots": [
     {
-     "image": "jobs/rumasa/archivo/img/congreso_fachada.jpg",
+     "card": {
+      "type": "quote",
+      "text": "La coalición de Manuel Fraga, Alianza Popular y el PDP, plantó cara."
+     },
      "at": "La coalición de Manuel Fraga, Alia"
+    },
+    {
+     "ai": "jobs/rumasa/ai/montana_expedientes.jpg",
+     "at": "El diputado por Badajoz Luis Ramal"
     }
    ],
    "gap": 0.7,
@@ -1575,6 +1843,13 @@
       "role": "Así resumió una crónica de la época el debate del Congreso"
      },
      "at": "Una crónica de la época lo resumía"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "El Gobierno tenía una razón, la oposición otra, y la confrontación, decía el cronista, se diluía en tracas verbales."
+     },
+     "at": "El Gobierno tenía una razón, la op"
     }
    ],
    "gap": 0.7,
@@ -1592,11 +1867,6 @@
     {
      "url": "jobs/rumasa/archivo/ia/clips/td84_torres_banco.mp4",
      "title": "Telediario 1 · TVE 1 · 23-2-1984",
-     "lt": [
-      "Telediario de TVE · 23 de febrero de 1984",
-      "RTVE · Internet Archive · CC BY 4.0"
-     ],
-     "lt_at": 0.5,
      "fuente": "archive",
      "revisado": true,
      "license": "CC BY 4.0",
@@ -1611,6 +1881,13 @@
       "label": "empresas participadas por Rumasa, hasta entonces desconocidas"
      },
      "at": "una lista"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Y reconoció una brillante intervención de Herrero de Miñón, portavoz del Grupo Popular, aunque en su réplica se…"
+     },
+     "at": "Y reconoció una brillante interven"
     }
    ],
    "gap": 0.7,
@@ -1626,13 +1903,22 @@
    "url": "jobs/rumasa/voces/v23.mp3",
    "shots": [
     {
-     "image": "jobs/rumasa/archivo/img/rueda_prensa_boyer_sotillos_1983.jpg",
-     "lt": [
-      "Rueda de prensa del Gobierno · 24 de febrero de 1983",
-      "Pool Moncloa · Gobierno de España"
-     ],
-     "lt_at": 0.4,
+     "card": {
+      "type": "quote",
+      "text": "Y en la rueda de prensa posterior al Consejo de Ministros dijo algo que conviene recordar para ser justos con los…"
+     },
      "at": "Y en la rueda de prensa posterior "
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Recordar para ser justos con los dos lados: «No me consta que haya responsabilidades criminales»"
+     },
+     "at": "recordar para ser justos con los d"
+    },
+    {
+     "ai": "jobs/rumasa/ai/ahorradores.jpg",
+     "at": "Es decir: el Gobierno justificaba "
     }
    ],
    "gap": 0.7,
@@ -1648,8 +1934,32 @@
    "url": "jobs/rumasa/voces/v23.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/balanza.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Ese matiz es la clave jurídica de todo."
+     },
      "at": "Ese matiz es la clave jurídica de "
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Un Estado de derecho puede expropiar por interés público."
+     },
+     "at": "Un Estado de derecho puede expropi"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Lo que no puede es castigar sin juicio."
+     },
+     "at": "Lo que no puede es castigar sin ju"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "De cerrar es si aquello fue lo primero…"
+     },
+     "at": "de cerrar es si aquello fue lo pri"
     }
    ],
    "gap": 1.1,
@@ -1675,6 +1985,10 @@
       "role": "Ruiz-Mateos se marcha a Londres"
      },
      "at": "Unas semanas después de la expropi"
+    },
+    {
+     "ai": "jobs/rumasa/ai/aeropuerto_carrera.jpg",
+     "at": "se marcha a Londres"
     }
    ],
    "gap": 0.7,
@@ -1690,8 +2004,12 @@
    "url": "jobs/rumasa/voces/v24.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/espana_enferma.jpg",
+     "ai": "jobs/rumasa/ai/rueda_juzgado.jpg",
      "at": "Allí, según la prensa, le pierden "
+    },
+    {
+     "ai": "jobs/rumasa/ai/mitin_1989.jpg",
+     "at": "Comienza a jugar al gato y al rató"
     }
    ],
    "gap": 0.7,
@@ -1707,7 +2025,7 @@
    "url": "jobs/rumasa/voces/v24.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/rueda_prensa.jpg",
+     "ai": "jobs/rumasa/ai/burbuja_inmunidad.jpg",
      "at": "Desde ese momento, cuenta la prens"
     }
    ],
@@ -1725,11 +2043,6 @@
    "shots": [
     {
      "image": "jobs/rumasa/archivo/img/frankfurt_1983.jpg",
-     "lt": [
-      "Fráncfort del Meno · 1983",
-      "Foto: Robert Hösle · CC BY-SA 4.0"
-     ],
-     "lt_at": 0.4,
      "at": "En mil novecientos ochenta y cinco"
     },
     {
@@ -1821,6 +2134,10 @@
     {
      "ai": "jobs/rumasa/ai/juicio_hijos.jpg",
      "at": "Entre medias, sus abogados pelean "
+    },
+    {
+     "ai": "jobs/rumasa/ai/aeropuerto_carrera.jpg",
+     "at": "Su discurso es siempre el mismo: n"
     }
    ],
    "gap": 1.1,
@@ -1843,6 +2160,10 @@
     {
      "ai": "jobs/rumasa/ai/tv_salon.jpg",
      "at": "Y entonces ocurre algo bastante in"
+    },
+    {
+     "ai": "jobs/rumasa/ai/rueda_juzgado.jpg",
+     "at": "El empresario caído se convierte e"
     }
    ],
    "gap": 0.7,
@@ -1879,7 +2200,7 @@
    "url": "jobs/rumasa/voces/v28.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/abeja_ruinas.jpg",
+     "ai": "jobs/rumasa/ai/mitin_1989.jpg",
      "at": "El señor tenía tantos trajes que p"
     }
    ],
@@ -1919,6 +2240,10 @@
     {
      "ai": "jobs/rumasa/ai/juicio_hijos.jpg",
      "at": "Y hay un momento que lo cambia tod"
+    },
+    {
+     "ai": "jobs/rumasa/ai/rueda_juzgado.jpg",
+     "at": "El juez expulsa"
     }
    ],
    "gap": 0.7,
@@ -1953,6 +2278,14 @@
     {
      "ai": "jobs/rumasa/ai/tv_salon.jpg",
      "at": "La escena da la vuelta al país."
+    },
+    {
+     "ai": "jobs/rumasa/ai/burbuja_inmunidad.jpg",
+     "at": "Y a mucha gente, según la prensa, "
+    },
+    {
+     "ai": "jobs/rumasa/ai/aeropuerto_carrera.jpg",
+     "at": "Y él, listo como pocos, entiende u"
     }
    ],
    "gap": 1.1,
@@ -1968,11 +2301,24 @@
    "url": "jobs/rumasa/voces/v30.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/globo_contable.jpg",
+     "ai": "jobs/rumasa/ai/celda_frankfurt.jpg",
      "at": "Un hombre que gana millones con vi"
+    },
+    {
+     "ai": "jobs/rumasa/ai/mitin_1989.jpg",
+     "at": "Hoy se llamaría influencer. Entonc"
     }
    ],
    "gap": 1.1
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/parlamento_europeo.jpg"
+    }
+   ]
   },
   {
    "k": "N",
@@ -1999,12 +2345,11 @@
    "shots": [
     {
      "image": "jobs/rumasa/archivo/img/papeleta_europeas_1989.jpg",
-     "lt": [
-      "Papeleta · Elecciones europeas de 1989",
-      "Junta Electoral Central · dominio público"
-     ],
-     "lt_at": 0.4,
      "at": "Junio de mil novecientos ochenta y"
+    },
+    {
+     "ai": "jobs/rumasa/ai/eurocamara.jpg",
+     "at": "Una agrupación creada por un empre"
     },
     {
      "card": {
@@ -2013,6 +2358,10 @@
       "label": "votos · Agrupación Ruiz-Mateos, junio de 1989"
      },
      "at": "Resultado: seiscientos nueve mil c"
+    },
+    {
+     "ai": "jobs/rumasa/ai/urnas_1989.jpg",
+     "at": "Justo por detrás de Convergència i"
     },
     {
      "image": "jobs/rumasa/archivo/img/parlamento_europeo.jpg",
@@ -2034,6 +2383,10 @@
     {
      "ai": "jobs/rumasa/ai/eurocamara.jpg",
      "at": "Con el escaño llega la inmunidad."
+    },
+    {
+     "ai": "jobs/rumasa/ai/burbuja_inmunidad.jpg",
+     "at": "Un hombre perseguido por la justic"
     }
    ],
    "gap": 1.1,
@@ -2049,8 +2402,12 @@
    "url": "jobs/rumasa/voces/v32.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/eurocamara.jpg",
+     "image": "jobs/rumasa/archivo/img/papeleta_europeas_1989.jpg",
      "at": "Hay que reconocérselo."
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/parlamento_europeo.jpg",
+     "at": "Y gana. Eso no es política. Eso es"
     }
    ],
    "gap": 1.1
@@ -2074,7 +2431,8 @@
   },
   {
    "k": "B",
-   "track": "clima"
+   "track": "capitulo",
+   "offset": 100.0
   },
   {
    "k": "N",
@@ -2083,7 +2441,7 @@
    "url": "jobs/rumasa/voces/v34.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/contribuyente.jpg",
+     "ai": "jobs/rumasa/ai/subasta.jpg",
      "at": "Mientras él hacía de Superman, el "
     }
    ],
@@ -2102,17 +2460,26 @@
     {
      "url": "jobs/rumasa/archivo/ia/clips/td84_delmoral_inicio.mp4",
      "title": "Telediario 1 · TVE 1 · 23-2-1984",
-     "lt": [
-      "Telediario de TVE · 23 de febrero de 1984",
-      "RTVE · Internet Archive · CC BY 4.0"
-     ],
-     "lt_at": 0.5,
      "fuente": "archive",
      "revisado": true,
      "license": "CC BY 4.0",
      "page": "https://archive.org/details/telediario-1-2321984-tve-1-rtve.es",
      "credit": "RTVE · Telediario 1, TVE 1, 23 de febrero de 1984 (Internet Archive, CC BY 4.0)",
      "at": "El Gobierno había expropiado una c"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Ahora había que sanearla y volver a venderla."
+     },
+     "at": "Ahora había que sanearla y volver "
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Durante años, hasta mil novecientos noventa, con la venta del Banco de Expansión Industrial."
+     },
+     "at": "durante años, hasta mil noveciento"
     }
    ],
    "gap": 0.7,
@@ -2134,6 +2501,20 @@
     {
      "image": "jobs/rumasa/archivo/img/galerias_callao_1974.jpg",
      "at": "El Estado vendió"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Y en muchas de esas ventas, las críticas no vinieron solo de Ruiz-Mateos."
+     },
+     "at": "Y en muchas de esas ventas, las cr"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "También, según algunos análisis, desde la izquierda, por no mantener la titularidad pública de lo que acababa de…"
+     },
+     "at": "También, según algunos análisis, d"
     }
    ],
    "gap": 0.7,
@@ -2151,11 +2532,6 @@
     {
      "url": "jobs/rumasa/archivo/ia/clips/td84_delmoral_pasivo.mp4",
      "title": "Telediario 1 · TVE 1 · 23-2-1984",
-     "lt": [
-      "Telediario de TVE · 23 de febrero de 1984",
-      "RTVE · Internet Archive · CC BY 4.0"
-     ],
-     "lt_at": 0.5,
      "fuente": "archive",
      "revisado": true,
      "license": "CC BY 4.0",
@@ -2206,7 +2582,10 @@
    "url": "jobs/rumasa/voces/v34.mp3",
    "shots": [
     {
-     "image": "jobs/rumasa/archivo/img/sede_boe.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Y un informe del Tribunal de Cuentas, publicado en el BOE, cifraba en más de seiscientos cincuenta mil millones de…"
+     },
      "at": "Y un informe del Tribunal de Cuent"
     },
     {
@@ -2231,8 +2610,18 @@
    "url": "jobs/rumasa/voces/v35.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/contribuyente.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Moraleja: no hay expropiación barata."
+     },
      "at": "Moraleja: no hay expropiación bara"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Se la vende a otros, siempre sale alguien pagando."
+     },
+     "at": "se la vende a otros, siempre sale"
     }
    ],
    "gap": 1.1
@@ -2246,11 +2635,6 @@
     {
      "url": "jobs/rumasa/archivo/ia/clips/td84_gente_calle.mp4",
      "title": "Telediario 1 · TVE 1 · 23-2-1984",
-     "lt": [
-      "Telediario de TVE · 23 de febrero de 1984",
-      "RTVE · Internet Archive · CC BY 4.0"
-     ],
-     "lt_at": 0.5,
      "fuente": "archive",
      "revisado": true,
      "license": "CC BY 4.0",
@@ -2278,6 +2662,10 @@
       "role": "Ruiz-Mateos, absuelto"
      },
      "at": "A finales de los noventa, la justi"
+    },
+    {
+     "ai": "jobs/rumasa/ai/rayo_barrio.jpg",
+     "at": "novecientos noventa y siete, en la"
     }
    ],
    "gap": 0.7,
@@ -2293,7 +2681,7 @@
    "url": "jobs/rumasa/voces/v37.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/montana_expedientes.jpg",
+     "ai": "jobs/rumasa/ai/fans_estadio.jpg",
      "at": "Un hombre que había pasado por Frá"
     }
    ],
@@ -2362,6 +2750,10 @@
       ]
      },
      "at": "Una red de marcas muy conocidas: C"
+    },
+    {
+     "ai": "jobs/rumasa/ai/obreros_abejas.jpg",
+     "at": "Según la prensa, unas dieciséis mi"
     }
    ],
    "gap": 1.1,
@@ -2417,6 +2809,10 @@
       "role": "12 de enero de 1994 · primera mujer que preside un club de Primera División"
      },
      "at": "El doce de enero de mil noveciento"
+    },
+    {
+     "ai": "jobs/rumasa/ai/presidenta_familia.jpg",
+     "at": "Es la primera mujer que preside un"
     }
    ],
    "gap": 0.7,
@@ -2473,6 +2869,15 @@
    "gap": 1.1
   },
   {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/rumasa/ai/embargo_mudanza.jpg"
+    }
+   ]
+  },
+  {
    "k": "B",
    "track": "tension",
    "offset": 60.0
@@ -2484,7 +2889,7 @@
    "url": "jobs/rumasa/voces/v41.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/ahorradores.jpg",
+     "ai": "jobs/rumasa/ai/fabrica_vacia.jpg",
      "at": "Pero en los años dos mil, la cosa "
     },
     {
@@ -2494,6 +2899,10 @@
       "label": "% anual de interés garantizado · pagarés de Nueva Rumasa desde 2008"
      },
      "at": "Para financiarse, Nueva Rumasa emp"
+    },
+    {
+     "ai": "jobs/rumasa/ai/hijos_banquillo.jpg",
+     "at": "Miles de ahorradores"
     }
    ],
    "gap": 0.7,
@@ -2515,6 +2924,14 @@
       "role": "Diez empresas de Nueva Rumasa, al preconcurso de acreedores"
      },
      "at": "Todo se viene abajo en febrero de "
+    },
+    {
+     "ai": "jobs/rumasa/ai/molino_holandes.jpg",
+     "at": "El diecisiete, diez de las empresa"
+    },
+    {
+     "ai": "jobs/rumasa/ai/fans_estadio.jpg",
+     "at": "Clesa, Garvey, Hotasa, Dhul, Elgor"
     }
    ],
    "gap": 0.7,
@@ -2549,6 +2966,14 @@
     {
      "image": "jobs/rumasa/archivo/img/campo_vallecas_teresa_rivero.jpg",
      "at": "El Rayo se hunde con el grupo."
+    },
+    {
+     "ai": "jobs/rumasa/ai/presidenta_familia.jpg",
+     "at": "Los jugadores llevan meses sin cob"
+    },
+    {
+     "ai": "jobs/rumasa/ai/fans_estadio.jpg",
+     "at": "Y los aficionados arrancan las let"
     }
    ],
    "gap": 0.7,
@@ -2564,8 +2989,16 @@
    "url": "jobs/rumasa/voces/v41.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/juicio_hijos.jpg",
+     "ai": "jobs/rumasa/ai/fabrica_vacia.jpg",
      "at": "La historia, además, no acaba ahí."
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/tribunal_supremo.jpg",
+     "at": "En dos mil dieciocho, la Audiencia"
+    },
+    {
+     "ai": "jobs/rumasa/ai/hijos_banquillo.jpg",
+     "at": "En dos mil veinte, el Tribunal Sup"
     }
    ],
    "gap": 1.1,
@@ -2581,7 +3014,7 @@
    "url": "jobs/rumasa/voces/v42.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/juicio_hijos.jpg",
+     "ai": "jobs/rumasa/ai/molino_holandes.jpg",
      "at": "La justicia llegó tarde."
     },
     {
@@ -2591,6 +3024,14 @@
       "label": "años y cuatro meses de cárcel · para cada uno de los seis hijos varones"
      },
      "at": "siete años y cuatro meses"
+    },
+    {
+     "ai": "jobs/rumasa/ai/presidenta_familia.jpg",
+     "at": "capitales y alzamiento de bienes e"
+    },
+    {
+     "ai": "jobs/rumasa/ai/hijos_banquillo.jpg",
+     "at": "La sentencia habla"
     }
    ],
    "gap": 0.7,
@@ -2629,6 +3070,14 @@
     {
      "image": "jobs/rumasa/archivo/img/tribunal_supremo.jpg",
      "at": "Y hay un último giro, casi cómico."
+    },
+    {
+     "ai": "jobs/rumasa/ai/fabrica_vacia.jpg",
+     "at": "Una sentencia del Tribunal Superio"
+    },
+    {
+     "ai": "jobs/rumasa/ai/molino_holandes.jpg",
+     "at": "El Supremo, defiende la Abogacía d"
     }
    ],
    "gap": 1.1,
@@ -2644,7 +3093,7 @@
    "url": "jobs/rumasa/voces/v43.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/balanza.jpg",
+     "image": "jobs/rumasa/archivo/img/ruiz_mateos_2013.jpg",
      "at": "O sea, que el fantasma de Ruiz-Mat"
     }
    ],
@@ -2667,6 +3116,10 @@
       "label": "inmuebles embargados · por el juez Pablo Ruz"
      },
      "at": "unos doscientos veinte"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/estadio_teresa_rivero_2011.jpg",
+     "at": "vehículos de alta gama, para cubri"
     }
    ],
    "gap": 0.7,
@@ -2683,12 +3136,11 @@
    "shots": [
     {
      "image": "jobs/rumasa/archivo/img/ruiz_mateos_2013.jpg",
-     "lt": [
-      "José María Ruiz-Mateos · 2013",
-      "Foto: Ignacio Fernández Candela · CC BY-SA 3.0"
-     ],
-     "lt_at": 0.4,
      "at": "Ruiz-Mateos, ya octogenario, se de"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/audiencia_nacional.jpg",
+     "at": "Los hijos, a su vez, acaban pagand"
     }
    ],
    "gap": 0.7,
@@ -2704,8 +3156,12 @@
    "url": "jobs/rumasa/voces/v44.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/molino_holandes.jpg",
+     "image": "jobs/rumasa/archivo/img/campo_vallecas_teresa_rivero.jpg",
      "at": "Y hay, otra vez, un giro casi lite"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/estadio_teresa_rivero_2011.jpg",
+     "at": "de empresas como Clesa a una socie"
     }
    ],
    "gap": 1.1,
@@ -2721,11 +3177,24 @@
    "url": "jobs/rumasa/voces/v45.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/molino_holandes.jpg",
+     "image": "jobs/rumasa/archivo/img/ruiz_mateos_2013.jpg",
      "at": "Expropiaron al abuelo en el ochent"
+    },
+    {
+     "image": "jobs/rumasa/archivo/img/tribunal_supremo.jpg",
+     "at": "Eso es aprender de la historia. Au"
     }
    ],
    "gap": 1.1
+  },
+  {
+   "k": "M",
+   "secs": 3.4,
+   "shots": [
+    {
+     "image": "jobs/rumasa/archivo/img/audiencia_nacional.jpg"
+    }
+   ]
   },
   {
    "k": "B",
@@ -2739,7 +3208,10 @@
    "url": "jobs/rumasa/voces/v46.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/balanza.jpg",
+     "card": {
+      "type": "quote",
+      "text": "¿Qué queda entonces de aquel veintitrés de febrero?"
+     },
      "at": "¿Qué queda entonces de aquel veint"
     }
    ],
@@ -2783,6 +3255,13 @@
       "role": "¿Por qué las empresas saneadas se vendieron y pagó el contribuyente?"
      },
      "at": "Queda, segundo, una duda: si Rumas"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "¿por qué las empresas saneadas se vendieron y la factura final la pagó el contribuyente?"
+     },
+     "at": "¿por qué las empresas saneadas se"
     }
    ],
    "gap": 0.7,
@@ -2825,6 +3304,13 @@
       }
      },
      "at": "Y queda, tercero, una lección que "
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Para el empresario: no hay imperio sin auditorías ni bancos propios que se financien a sí mismos."
+     },
+     "at": "Para el empresario: no hay imperio"
     }
    ],
    "gap": 0.7,
@@ -2840,8 +3326,25 @@
    "url": "jobs/rumasa/voces/v46.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/contribuyente.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Ruiz-Mateos se creyó un héroe."
+     },
      "at": "Ruiz-Mateos se creyó un héroe."
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "El Gobierno se creyó un salvador."
+     },
+     "at": "El Gobierno se creyó un salvador."
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Lo pagaron los ahorradores de Nueva Rumasa."
+     },
+     "at": "Lo pagaron los ahorradores de Nuev"
     }
    ],
    "gap": 1.1,
@@ -2857,7 +3360,10 @@
    "url": "jobs/rumasa/voces/v47.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/abeja_ruinas.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Y la abeja, al final, picó a todos."
+     },
      "at": "Y la abeja, al final, picó a todos"
     }
    ],
@@ -2870,8 +3376,32 @@
    "url": "jobs/rumasa/voces/v48.mp3",
    "shots": [
     {
-     "ai": "jobs/rumasa/ai/colmena_monte.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Si te ha gustado esta historia, suscríbete a DocuVox."
+     },
      "at": "Si te ha gustado esta historia, su"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Imágenes de este documental",
+      "items": [
+       [
+        "Vídeo de archivo",
+        "RTVE · Telediario 1 · 23-2-1984 · Internet Archive (CC BY 4.0)"
+       ],
+       [
+        "Fotografías",
+        "Wikimedia Commons y Pool Moncloa · créditos en la descripción"
+       ],
+       [
+        "Caricaturas",
+        "Generadas con IA"
+       ]
+      ]
+     },
+     "at": "Y dinos en los comentarios: ¿fue R"
     }
    ],
    "gap": 1.1

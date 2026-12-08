@@ -17,7 +17,7 @@ Fuentes primarias: documentos desclasificados de La Moncloa (acuerdo CM 24-2-202
 | V12 | Milans: tte. gral., 65 años (n. 1915), CG 3ª RM | H | EFE | OK |
 | V17 | Oferta de Armada: Gobierno de concentración; avión (D49 solo recoge el avión) | T/sentencia | sentencia CSJM/TS; D49 | Sin lista de nombres (no verificada) |
 | V22–V25 | Juicio: 33 procesados (32 militares); CSJM 3-6-1982 (Milans y Tejero 30; Armada 6); TS 1983 sube a 30; indultos Armada 1988, Milans 24-12-1988; Tejero 15 años y 9 meses | H | Ara, EFE, Público, elDiario | OK; fechas del TS «1983» sin día |
-| V21 | Dirección del CESID en 1981 (Calderón/Manglano) | H | — | PENDIENTE: se retira de la locución si no se confirma |
+| V21 | (retirada del guion: dirección del CESID en 1981) | — | — | RETIRADA |
 | V4/V5/V7 | Contexto (ETA 1980, ruido de sables, dimisión Suárez 29-1-81) | C | bibliografía | Ficha pendiente; no determinan conclusión |
 | V15/V16 | Argumento a favor y ausencia de transcripciones | I / H | Ara, Maldita, El Independiente | OK |
 

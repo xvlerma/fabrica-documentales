@@ -36,7 +36,7 @@ Y encima, el terrorismo. ETA mata ese año sin descanso. Casi cada semana cae un
 
 Escuchan a una parte de la prensa que habla, abiertamente, de la necesidad de «un golpe de timón». De un militar al frente de un Gobierno de unidad que ponga orden. En los meses previos, un nombre empieza a circular en las tertulias y en los pasillos: el general Alfonso Armada. [V5: prensa de 1980; ver bibliografía, no es dato de documento]
 
-El hombre es un caso extraño. Armada ha sido preceptor del Rey. Y secretario general de la Casa Real, hasta mil novecientos setenta y siete. Conoce a Juan Carlos de toda la vida. Lo trata de tú. Y el Rey, que es un hombre leal con quien le es leal, no ha dejado de apreciarle. [V6: Armada, preceptor y secretario general de la Casa del Rey hasta 1977]
+El hombre es un caso extraño. Armada ha sido preceptor del Rey. Y secretario general de la Casa Real, hasta mil novecientos setenta y siete. Conoce a Juan Carlos desde que era joven. [V6: Armada, preceptor y secretario general de la Casa del Rey hasta 1977]
 
 El veintinueve de enero de mil novecientos ochenta y uno, Adolfo Suárez dimite. Sin explicar del todo por qué. Y pone en marcha una sesión de investidura para elegir a su sucesor: Leopoldo Calvo-Sotelo. El veintitrés de febrero se vota. [V7]
 
@@ -119,8 +119,6 @@ Lee eso otra vez.
 Milans, que ya ha sacado a la calle los tanques en Valencia, que ha proclamado el estado de excepción y ha publicado un bando militar, le dice al Rey que está a sus órdenes. Y le pide que hable con Armada.
 
 El sentido político de esa petición es un enigma que ha ocupado a historiadores durante décadas. Para unos, es la prueba de que Milans y Armada actuaban coordinados. Para otros, la de que Milans intentaba empujar al Rey hacia la salida que ya tenía pactada con Armada. Y para los defensores del Rey, la de que Milans intentó cubrirse invocándole.
-
-El bando de Milans es público. Y es, en su forma, un documento extraño. Habla del peligro de los «acontecimientos», ordena toques de queda, prohíbe reuniones. Y, en las primeras líneas, justifica su decisión como una medida de orden «hasta conocer las órdenes de S.M.». [V13: bando de Milans del Bosch, 23-2-1981; citas no verbatim]
 
 A las ocho y diez de la tarde llega un dato más. El relato dice que el secretario general conoce, a través de Milans, que Armada puede entrar en el Congreso porque conoce la contraseña que le facilitará la entrada. [D49: «20'10 horas: El General Fernández Campo conoce a través del Teniente General Milans del Bosch que el General Armada puede entrar en el Congreso porque conoce la contraseña»]
 
@@ -298,7 +296,7 @@ El golpe termina como empezó: invocando al Rey.
 
 Hasta aquí, hemos seguido la versión de la Zarzuela y las notas de la Guardia Civil. Ahora vamos a mirar el otro lado. El servicio de inteligencia. El CESID.
 
-El CESID es, en mil novecientos ochenta y uno, el servicio de información de la democracia. Joven. Mal dotado. Y con una estructura heredada, en gran medida, de los servicios del régimen anterior. Lo dirige Javier Calderón, hasta enero de mil novecientos ochenta y uno; después, su director en funciones es el coronel Emilio Alonso Manglano. [V21: Calderón dirige el CESID hasta 1981; Manglano lo asume; confirmar fechas]
+El CESID es, en mil novecientos ochenta y uno, el servicio de información de la democracia. Joven. Mal dotado. Y con una estructura heredada, en gran medida, de los servicios del régimen anterior.
 
 En los documentos desclasificados hay dos informes que merece la pena leer despacio.
 

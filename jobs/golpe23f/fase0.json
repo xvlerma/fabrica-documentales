@@ -9,25 +9,36 @@
    38,
    55
   ],
-  "fundamento": "Central 45 min. Comparables reales en YouTube (8-12-2026): 23-F «Radiografía del golpe» 53:50 (344 K), El País 1:15:33 (734 K), «Los pinchazos del golpe» 46:00 (709 K), «23 F desde dentro» 54:54 (20 K): todos antiguos; datos de visualización media de ESOS vídeos no obtenidos. Canal propio: mejores largos ≈50 min con gancho de actualidad; duración media de visualización por vídeo NO obtenida (tabla avanzada de Studio no renderiza). Parte apoyada en datos: tolerancia de la audiencia a 45–75 min en el tema. Parte criterio editorial: 45 min, porque los papeles de 2026 + la cronología hora a hora + 3 hipótesis sostienen ese metraje sin relleno.",
+  "fundamento": "Central 45 min. Comparables reales en YouTube (8-12-2026): 23-F «Radiografía del golpe» 53:50 (344 K), El País 1:15:33 (734 K), «Los pinchazos del golpe» 46:00 (709 K), «23 F desde dentro» 54:54 (20 K): todos antiguos; datos de visualización media de ESOS vídeos no obtenidos. Canal propio: mejores largos ≈50 min con gancho de actualidad; duración media de visualización por vídeo NO obtenida (tabla avanzada de Studio no renderiza). Parte apoyada en datos: tolerancia de la audiencia a 45–75 min en el tema. Parte criterio editorial: 45 min, porque los papeles de 2026 + la cronología hora a hora + 3 hipótesis sostienen ese metraje sin relleno. Guion v1: 43.800 caracteres de voz ≈ 46 min a ~950 car/min.",
   "material": "~153 documentos desclasificados (Moncloa; Interior/Guardia Civil: transcripciones telefónicas; CESID/CNI: cronología de 10 pp., informes AOME; Defensa; Exteriores), BOE-A-2026-4351; sumario judicial; prensa de la época.",
   "formato": "Cronología hora a hora (arranque 18:23 del 23-F) intercalada con «el papel» (documento desclasificado) y con tres hipótesis en disputa; contraste final: qué resuelven y qué NO resuelven los papeles.",
   "comparables": "Ver fundamento. Retención: sin datos propios por vídeo.",
-  "voz_estimada_min": 45,
-  "final_estimado_min": null,
+  "voz_estimada_min": 46,
+  "final_estimado_min": 47,
   "monetizacion": {
-   "disponible": null,
-   "nota": "Pucherazo con «posible limitación de ingresos» en Studio; disponibilidad real no comprobada. Sin relleno para alcanzar umbral."
+   "disponible": false,
+   "nota": "canal con <1000 suscriptores a 7-12-2026 (577 según Studio); sin monetización disponible; no se añade relleno"
   },
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-08 Madrid (guion v1 verificado contra documentos Moncloa; voz aún no generada)",
   "responsables": [
    "Guion",
    "Estrategia"
   ]
  },
  "autorizacion": {
-  "proveedores": {},
-  "publicacion": ""
+  "proveedores": {
+   "elevenlabs": {
+    "tope": 50000,
+    "unidad": "caracteres",
+    "campo_gasto": "elevenlabs_caracteres"
+   },
+   "weave": {
+    "tope": 120,
+    "unidad": "creditos",
+    "campo_gasto": "gasto_creditos"
+   }
+  },
+  "publicacion": "orden expresa de Joaquín en el encargo maestro (Fase 0): subida privada, verificación en Studio y paso a público del mismo vídeo. Vídeo de archivo de fuentes externas bajo su riesgo y con crédito en fuentes."
  },
  "revision_cruzada": {
   "atribucion": "",

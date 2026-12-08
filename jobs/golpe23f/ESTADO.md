@@ -1,3 +1,12 @@
 # Estado golpe23f (8-12-2026)
 - Guion y locución cerradas: 82 unidades (voz_textos.json), 82 MP3 versionados en voces/ (44,7 min). ElevenLabs gastado ≈40.435 caracteres (tope 50.000). Sin URLs firmadas en el repo.
 - Pendiente: recursos (archivo foto/vídeo con derechos y medio citado, facsímiles Moncloa, mapas, música, imágenes Weave 6C con 5 escenas de validación), casting, revisión, UN render, revisión cruzada, miniatura+título en vidIQ/Studio (Chrome externo), subida privada→pública.
+
+## Plan de recursos (8-12-2026, tras locución)
+Hallazgos: búsqueda inicial no encuentra vídeo/foto del 23-F con licencia libre (TVE, EFE, El País: derechos reservados). Opciones por orden:
+1. Facsímiles de los documentos Moncloa (jobs/golpe23f/fuentes/moncloa; PDF vía workflow moncloa_23f) como visual principal: recortes del texto citado, resaltado, sellos, télex. Información pública desclasificada; ficha: fuente La Moncloa, acuerdo CM 24-2-2026 (BOE-A-2026-4351).
+2. Vídeo/foto real: preferencia de Joaquín = extraer de YouTube y citar medio (asalto TVE, mensaje del Rey 1:12). Riesgo de derechos RTVE/EFE SIN resolver: decidir con licencias.py (no «PUBLICAR: SÍ» si la ficha no lo respalda); alternativa legítima = Wikimedia Commons / dominio público / recreación IA marcada.
+3. Mapas propios (Natural Earth: Madrid, Valencia, Zarzuela-Congreso) y tarjetas de línea de tiempo/télex.
+4. Imágenes IA Weave (6C; GPT Image 2.6 para personas/uniformes; tope 120 créditos): validar 5 escenas difíciles (guardias civiles 1981 con tricornio, sala del Congreso 1981, tanque Brunete/Valencia, despacho Zarzuela, teléfono/télex) antes de tandas; cero anacronismos; QC imagen a imagen.
+5. Música con ficha (Mixkit por defecto; Scott Buckley si cinematográfico).
+Después: job.json real (build.py estilo jobs/rumasa/build.py, anclas por frase de voz_textos.json), puertas.py recursos, casting, revision/coherencia/licencias, ensayo, prevuelo, UN render, revisión cruzada, miniatura/título en vidIQ (Chrome externo), subida privada→pública.

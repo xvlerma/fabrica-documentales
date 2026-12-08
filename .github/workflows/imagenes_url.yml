@@ -1,0 +1,24 @@
+name: imagenes_url
+on:
+  workflow_dispatch:
+    inputs:
+      job: {description: 'id del trabajo', required: true}
+      imgs: {description: 'líneas "<nombre> <url firmada>" (no se guardan en el repo)', required: true}
+permissions: {contents: write}
+concurrency: {group: imagenes_url, cancel-in-progress: false}
+jobs:
+  imgs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - name: enmascarar URLs
+        env: {IMGS: '${{ inputs.imgs }}'}
+        run: printf '%s\n' "$IMGS" | while read -r n u; do [ -n "$u" ] && echo "::add-mask::$u"; done; true
+      - env: {IMGS: '${{ inputs.imgs }}'}
+        run: python3 fabrica/imagenes_url.py jobs/${{ inputs.job }}
+      - if: always()
+        run: |
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add jobs/${{ inputs.job }}/ai; git diff --cached --quiet || git commit -qm "imágenes IA: ${{ inputs.job }}"
+          git pull -q --rebase origin main && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:main

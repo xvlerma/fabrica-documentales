@@ -16,3 +16,8 @@ Después: job.json real (build.py estilo jobs/rumasa/build.py, anclas por frase 
 - Subido en PRIVADO el MP4 verificado (SHA-256 724a53fc…ab4a, comprobado en el navegador antes de inyectar). Un primer intento con datos duplicados se canceló antes de terminar y no quedó vídeo.
 - Título: «23-F: ¿Quién sabía qué? Los papeles desclasificados del golpe» · Miniatura A · .srt publicado · pantalla final (suscripción + 2 vídeos) · «No creado para niños» · Uso de IA: Sí.
 - Pendiente: comprobaciones de Studio, pasar el MISMO vídeo a Público, comentario fijado, mid-rolls.
+
+## 8-12-2026 · PUBLICADO
+- Mismo vídeo (ID 8LNZxIwl9Tg, copiado de la URL de Studio) pasado de Privado a Público tras verificar: sin avisos, HD, miniatura A, .srt, pantalla final, Uso de IA = Sí (se detectó que el primer guardado lo dejó en «No» y se corrigió y comprobó tras recargar).
+- Comentario fijado publicado. Mid-rolls: la pestaña de monetización del vídeo no carga opciones (canal sin monetización activa): no aplicable.
+- URL: https://www.youtube.com/watch?v=8LNZxIwl9Tg

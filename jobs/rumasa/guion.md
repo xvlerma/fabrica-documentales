@@ -170,11 +170,11 @@ Entre medias, sus abogados pelean con el Estado. Su discurso es siempre el mismo
 
 ## 7 · El circo
 
-Y entonces ocurre algo que no ha ocurrido nunca en la historia empresarial española. El empresario caído se convierte en personaje.
+Y entonces ocurre algo bastante insólito en la historia empresarial española. El empresario caído se convierte en personaje.
 
 Un día aparece vestido de Superman a las puertas de los juzgados. Otro, con traje de presidiario. Otro, con la camiseta del Rayo Vallecano. [V38: Valencia Plaza/EFE; Moncloa; Independent vía inkl: Superman, prison uniform, Rayo kit]
 
-O: El señor tenía tantos trajes que podría haber montado su propio Corte Inglés. Que, por cierto, acabó comprando Galerías Preciados. Pero eso viene después.
+O: El señor tenía tantos trajes que podría haber montado su propio Corte Inglés.
 
 Según el Independent, llegó a estar implicado en unos mil quinientos procesos judiciales a lo largo de su vida. [V39: inkl.com (The Independent): «estimated 1,500 court cases»; cifra estimada]
 
@@ -186,11 +186,6 @@ La escena da la vuelta al país. Y a mucha gente, según la prensa, le cae bien 
 
 O: Un hombre que gana millones con vino y bancos descubre que su mejor producto es él mismo. Hoy se llamaría influencer. Entonces se le conocía simplemente como «el de Rumasa».
 
-Pero el circo también tenía efectos políticos. Ese mismo año, en mil novecientos ochenta y nueve, funda una agrupación electoral con su nombre, la Agrupación Ruiz-Mateos. Y gana. Es elegido eurodiputado. [V42: Valencia Plaza; Wikipedia Ruiz-Mateos Group: partido de populismo de derecha; fundado 1989, disuelto 1995]
-
-Lo que había empezado como una batalla judicial se había convertido en un partido, con escaño en Estrasburgo.
-
-A principios de los noventa se hace con el Rayo Vallecano. Pero eso, y la historia de su mujer, lo contamos un poco más adelante. [V43: La Nación; inkl/Independent: 1991; La Nación: «en 1994 al frente del Rayo… primera mujer en presidir un club de primera»: contradice el año de compra; se locuta «a principios de los noventa»]
 
 ## 7b · El escaño
 
@@ -204,11 +199,9 @@ Dos escaños en el Parlamento Europeo. Y uno de ellos, para él. [V70: Wikipedia
 
 Con el escaño llega la inmunidad. Según la revista Reason, un juez le concedió inmunidad y archivó los cargos personales contra él el veinte de junio. Un hombre perseguido por la justicia española acababa de ganarse un salvoconducto… votado por el pueblo. [V71: Reason, 1-12-1989: «On June 20, a judge granted Ruiz Mateos congressional immunity and dropped all personal charges»; Wikipedia: inmunidad por ser eurodiputado]
 
-O: Hay que reconocérselo. Perseguido por Hacienda y por la Audiencia Nacional, decide presentarse a unas elecciones. Y gana. Eso no es política. Eso es hacerse un abrigo de inmunidad con papeletas.
+O: Hay que reconocérselo. Perseguido por la justicia, decide presentarse a unas elecciones. Y gana. Eso no es política. Eso es hacerse un abrigo de inmunidad con papeletas.
 
-La gente le votó por motivos distintos. Los hay que le creían víctima. Los hay que querían castigar al Gobierno socialista. Y los hay que simplemente se lo pasaban bien.
-
-Pero el partido duró poco. Se disolvió en mil novecientos noventa y cinco. [V72: Wikipedia: fundado 1989, disuelto 1995]
+El partido duró poco. Se disolvió en mil novecientos noventa y cinco. [V72: Wikipedia: fundado 1989, disuelto 1995]
 
 
 ## 8 · La factura
@@ -217,7 +210,7 @@ Mientras él hacía de Superman, el Estado intentaba arreglar los destrozos.
 
 El Gobierno había expropiado una colmena enorme, con bodegas, hoteles, bancos y almacenes. Ahora había que sanearla y volver a venderla. La privatización de Rumasa se prolongó durante años, hasta mil novecientos noventa, con la venta del Banco de Expansión Industrial. [V44: Crónica Económica: «proceso que culminó en 1990 con la venta del Banco de Expansión Industrial»]
 
-El Estado vendió Galerías Preciados a la familia Cisneros. Hotasa, a Gabriel Escarrer. Los bancos, a otros bancos. Y en muchas de esas ventas, las críticas no vinieron solo de Ruiz-Mateos. También de la izquierda más progresista, por no mantener la titularidad pública de lo que acababa de nacionalizar. [V45: El Cierre Digital (EN); Revista NOMA: críticas desde la izquierda a la reprivatización]
+El Estado vendió Galerías Preciados a la familia Cisneros. Hotasa, a Gabriel Escarrer. Los bancos, a otros bancos. Y en muchas de esas ventas, las críticas no vinieron solo de Ruiz-Mateos. También, según algunos análisis, desde la izquierda, por no mantener la titularidad pública de lo que acababa de nacionalizar. [V45: El Cierre Digital (EN); Revista NOMA: críticas desde la izquierda a la reprivatización]
 
 ¿Cuánto costó todo? Según un trabajo académico de la Universidad de Zaragoza, el saneamiento y la reprivatización supuso un coste de unos seiscientos setenta y siete mil millones de pesetas. [V46: TFG UNIZAR (Facultad); cifra no oficial]
 
@@ -227,19 +220,18 @@ Y un informe del Tribunal de Cuentas, publicado en el BOE, cifraba en más de se
 
 O: Moraleja: no hay expropiación barata. Si el Estado se queda con tu empresa y luego se la vende a otros, siempre sale alguien pagando. Y rara vez es el que la expropió.
 
-Esto es lo que la historia oficial suele omitir: que el «rescate» salió carísimo. Y que, años después, ni siquiera quedó claro si el Estado había ganado dinero o lo había perdido.
+Es la parte que menos se recuerda: el «rescate» tuvo una factura enorme, y la pagó el contribuyente.
 
 ## 9 · El absuelto
 
 Mientras tanto, Ruiz-Mateos pasaba por los tribunales. A finales de los noventa, la justicia termina absolviéndolo: las fuentes sitúan la absolución en mil novecientos noventa y siete, en la Audiencia Nacional, o en mil novecientos noventa y nueve, en el Tribunal Supremo. [V49: Público: «sorprendente absolución por el Supremo en marzo de 1999»; Wikipedia: «acquitted in 1999 by the Spanish Supreme Court»]
 
-Un hombre que había pasado por Fráncfort, por Alcalá Meco y por varios juzgados acababa absuelto.
+Un hombre que había pasado por Fráncfort y por media docena de juzgados acababa absuelto.
 
-El problema: ya tenía otro imperio. En mil novecientos noventa había nacido Nueva Rumasa. Con ella, el patriarca quería demostrar que podía levantar lo que el Estado le había quitado. [V50: Público: «1990. Nace Nueva Rumasa»; UCM-NOMA: «A principios de los años 90… puso en funcionamiento un nuevo holding denominado Nueva Rumasa»; contradicción con fecha 2008-2009 de pagarés: son etapas distintas]
+Y mientras tanto, ya tenía otro imperio. A comienzos de los noventa había puesto en marcha Nueva Rumasa. [V50: Público: «1990. Nace Nueva Rumasa»; UCM-NOMA: «A principios de los años 90… puso en funcionamiento un nuevo holding denominado Nueva Rumasa»; contradicción con fecha 2008-2009 de pagarés: son etapas distintas]
 
-Y durante décadas, Nueva Rumasa fue otra cosa. Una red de marcas muy queridas: Clesa, Cacaolat, Trapa, Dhul, Hotasa, Fruco, Apis, el Rayo Vallecano. Unas dieciséis mil personas empleadas. [V51: Periódico de Ibiza: 16.000 trabajadores; LegalToday: marcas]
+Una red de marcas muy conocidas: Clesa, Trapa, Dhul, Hotasa, Garvey, y hasta un equipo de fútbol, el Rayo Vallecano. Según la prensa, unas dieciséis mil personas empleadas. [V51: Periódico de Ibiza: 16.000 trabajadores; LegalToday: marcas]
 
-O: Cuando llegas a que Cacaolat es de un grupo cuyo patriarca se disfrazaba de Superman, algo en tu cabeza hace «clic». Y no precisamente de Superman.
 
 Pero en los años dos mil, la cosa se tuerce. Para financiarse, Nueva Rumasa empieza a emitir pagarés con un interés garantizado del ocho por ciento anual, a partir de dos mil ocho. Miles de ahorradores invierten. [V52: Público: pagarés al 8% desde 2009 (primera emisión); 5.000 familias; ILEGAL: «intereses estratosféricos entre el 8% y el 12%»; abril 2010 reforma de la Ley del Mercado de Valores]
 
@@ -251,9 +243,9 @@ Los inversores en pagarés, sin sus ahorros.
 
 ## 9b · La marquesa y el Rayo
 
-Y entonces ocurre algo que ni el mejor guionista habría escrito. La familia compra un equipo de fútbol.
+Y hay un capítulo aparte, que ni el mejor guionista habría escrito: la familia compra un equipo de fútbol.
 
-El Rayo Vallecano, el club de uno de los barrios más obreros y combativos de Madrid, pasa a manos del empresario que había sido el símbolo del gran capital. [V73: Valencia Plaza; Wikipedia Teresa Rivero: Ruiz-Mateos, accionista mayoritario del Rayo]
+El Rayo Vallecano, el club de uno de los barrios más obreros y combativos de Madrid, pasa a manos de un empresario con fama de millonario. [V73: Valencia Plaza; Wikipedia Teresa Rivero: Ruiz-Mateos, accionista mayoritario del Rayo]
 
 El doce de enero de mil novecientos noventa y cuatro, Ruiz-Mateos nombra presidenta a su mujer, Teresa Rivero. Es la primera mujer que preside un club de Primera División en España. [V74: Wikipedia ES/EN Teresa Rivero: «On 12 January 1994, Ruiz-Mateos… named Rivero as his successor as club president. She became the first woman to preside over a La Liga club»]
 

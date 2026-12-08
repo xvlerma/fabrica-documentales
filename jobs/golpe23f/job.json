@@ -1,5 +1,4266 @@
 {
  "id": "golpe23f",
- "titulo": "23-F: ¿quién sabía qué? El golpe de 1981 minuto a minuto, con las hipótesis en disputa",
- "rev": 1
+ "title": "23-F: ¿quién sabía qué? El golpe de 1981 minuto a minuto, con las hipótesis en disputa",
+ "channel": "DocuVox",
+ "stage": "cast",
+ "perfil": "editorial",
+ "align": true,
+ "align_model": "small",
+ "no_pad": true,
+ "reuse": {
+  "max": 3,
+  "gap": 420
+ },
+ "auto_sfx": {},
+ "sfx_max": 0,
+ "max_shot": 9.5,
+ "partir_largos": false,
+ "min_shot": 1.6,
+ "anchor_lead": 0.1,
+ "theme": {
+  "base": "guerra_moderna",
+  "grade": "neutro",
+  "dim": [
+   158,
+   158,
+   150
+  ]
+ },
+ "music": {
+  "tema": {
+   "url": "assets/musica/albeniz_leyenda_musopen.ogg",
+   "fuente": "wikimedia",
+   "title": "Asturias (Leyenda), Suite española op. 47 — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación de Musopen",
+   "license": "Dominio público",
+   "page": "https://commons.wikimedia.org/wiki/File:Isaac_Albeniz_-_suite_espanola_op._47_-_leyenda.ogg",
+   "revisado": true
+  },
+  "capitulo": {
+   "url": "assets/musica/granados_goyescas_intermezzo_usmb.ogg",
+   "fuente": "wikimedia",
+   "title": "Intermezzo de Goyescas — Enrique Granados",
+   "credit": "Enrique Granados (composición) · U.S. Marine Band",
+   "license": "Dominio público (obra del Gobierno de EE. UU.)",
+   "page": "https://commons.wikimedia.org/wiki/File:Intermezzo_from_Goyescas_-_U.S._Marine_Band.ogg",
+   "revisado": true
+  },
+  "tension": {
+   "url": "assets/musica/albeniz_rondena_iberia.ogg",
+   "fuente": "wikimedia",
+   "title": "Rondeña (Iberia) — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación CC0",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Albéniz_-_Rondeña_from_Iberia.ogg",
+   "revisado": true
+  }
+ },
+ "audio": {
+  "voice_db": -20,
+  "bed_db": {},
+  "inter_db": -22,
+  "pause_stretch": 1.0,
+  "pause_cap": 1.0,
+  "gap_n": 1.1,
+  "gap_q": 1.0,
+  "duck": {
+   "up": -21,
+   "down": -29.5,
+   "attack": 0.3,
+   "release": 1.1,
+   "hold": 0.5,
+   "nivelar_k": 1.0,
+   "max_boost": 15,
+   "trim": {
+    "capitulo": 1.5,
+    "tension": 0.5
+   }
+  }
+ },
+ "tempo": 1.0,
+ "parts": 3,
+ "codec": "hevc",
+ "max_kbps": 750,
+ "audio_kbps": "112k",
+ "intro": [
+  "assets/intro/docuvox.mp4"
+ ],
+ "seed": 1981,
+ "seguro": true,
+ "chapters": [
+  {
+   "unit": 1,
+   "title": "El 23-F: ¿quién sabía qué?"
+  },
+  {
+   "unit": 9,
+   "title": "El clima"
+  },
+  {
+   "unit": 21,
+   "title": "El asalto"
+  },
+  {
+   "unit": 29,
+   "title": "El relato de la Zarzuela"
+  },
+  {
+   "unit": 43,
+   "title": "Valencia"
+  },
+  {
+   "unit": 56,
+   "title": "Hora a hora"
+  },
+  {
+   "unit": 73,
+   "title": "El télex de las 22:30"
+  },
+  {
+   "unit": 80,
+   "title": "La solución Armada"
+  },
+  {
+   "unit": 93,
+   "title": "El mensaje del Rey"
+  },
+  {
+   "unit": 98,
+   "title": "Los seis puntos"
+  },
+  {
+   "unit": 111,
+   "title": "La madrugada"
+  },
+  {
+   "unit": 123,
+   "title": "El CESID"
+  },
+  {
+   "unit": 130,
+   "title": "El informe de la AOME"
+  },
+  {
+   "unit": 146,
+   "title": "La nota de 1982"
+  },
+  {
+   "unit": 156,
+   "title": "La carta de la Zarzuela"
+  },
+  {
+   "unit": 170,
+   "title": "El juicio"
+  },
+  {
+   "unit": 178,
+   "title": "Las hipótesis"
+  },
+  {
+   "unit": 195,
+   "title": "Lo que falta"
+  },
+  {
+   "unit": 202,
+   "title": "Lo que dicen los papeles"
+  }
+ ],
+ "units": [
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Madrid. Lunes, veintitrés de febrero de mil novecientos ochenta y uno. Las seis y veintidós de la tarde.",
+   "url": "jobs/golpe23f/voces/v00.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "23 de febrero de 1981",
+      "role": "18:22 · Congreso de los Diputados · votación de investidura"
+     },
+     "at": "Madrid."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/diputados_suelo.jpg",
+     "at": "Madrid."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    6.978
+   ]
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] En el Congreso de los Diputados se está votando al nuevo presidente del Gobierno. Y entonces entran doscientos guardias civiles con metralletas. Un teniente coronel sube a la tribuna y grita una sola frase.",
+   "url": "jobs/golpe23f/voces/v00.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/general_en_pie.jpg",
+     "at": "Y entonces entran doscientos guard"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    6.978,
+    13.163
+   ]
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Tres hombres, durante las horas siguientes, dirán que actúan en nombre del Rey. El Rey dirá, a las tantas de la madrugada, que no.\n\nY desde entonces, durante cuarenta y cinco años, una pregunta que no ha dejado de repetirse. No es quién disparó. Es otra. ¿Quién sabía qué?",
+   "url": "jobs/golpe23f/voces/v00.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/votacion_hemiciclo.jpg",
+     "at": "El Rey dirá, a las tantas de la ma"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    20.14,
+    19.06
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] ¿Quién sabía lo que iba a ocurrir antes de que ocurriera? ¿Quién lo supo cuando ya estaba ocurriendo? ¿Y quién, después, supo callarse?",
+   "url": "jobs/golpe23f/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "at": "¿Quién sabía lo que iba a ocurrir "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    10.437
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] En febrero de dos mil veintiséis, el Gobierno de España abrió los archivos. Ciento cincuenta y seis documentos oficiales, escaneados, con sus sellos de «secreto» y «reservado». Telegramas. Actas. Informes del servicio de inteligencia. Notas de la Guardia Civil escritas hora a hora, mientras el golpe todavía estaba vivo.\n\nLos hemos leído. Todos. Y lo que dicen es más interesante, y más incómodo, que cualquier titular de aquellos días.",
+   "url": "jobs/golpe23f/voces/v01.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 156,
+      "label": "documentos oficiales desclasificados · febrero de 2026"
+     },
+     "at": "En febrero de dos mil veintiséis, "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
+     "at": "Ciento cincuenta y seis documentos"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "at": "Notas de la Guardia Civil escritas"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    10.437,
+    31.643
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Porque confirman muchas cosas que ya sabíamos. Y dejan sin responder, a propósito o no, justo las que importan.",
+   "url": "jobs/golpe23f/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/armada_escalinata.jpg",
+     "at": "Porque confirman muchas cosas que "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    8.092
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Esta es la noche del veintitrés de febrero, minuto a minuto. Con lo que se sabe, con lo que se dice, y con lo que nadie ha podido probar.",
+   "url": "jobs/golpe23f/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/autobuses_cortes.jpg",
+     "at": "Esta es la noche del veintitrés de"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    8.092,
+    9.188
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 30.0
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Para entender quién sabía qué, hay que empezar por qué clima se respiraba.",
+   "url": "jobs/golpe23f/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
+     "at": "Para entender quién sabía qué, hay"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    5.19
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] España tiene entonces cinco años de democracia. Cinco. Y una transición que ha salido bien por una razón que casi nadie recuerda con exactitud: porque casi todos cedieron un poco. Los políticos. La Iglesia. Los sindicatos. Y el Ejército, que cedió más que ninguno.",
+   "url": "jobs/golpe23f/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/prensa_quiosco.jpg",
+     "at": "Y una transición que ha salido bie"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    5.19,
+    20.17
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] El Ejército que despide a Franco no es un Ejército cualquiera. Es el de la guerra civil. Sus mandos han ganado una guerra, han servido cuarenta años a un régimen, y ahora se les pide que acepten legalizar al Partido Comunista, que acepten autonomías, que acepten una prensa que habla de ellos sin respeto. Lo cuenta con más claridad que nadie el propio Rey, meses después, en un documento que hoy es público. Lo veremos.",
+   "url": "jobs/golpe23f/voces/v04.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "at": "El Ejército que despide a Franco n"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/radio_salon.jpg",
+     "at": "Sus mandos han ganado una guerra, "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/bar_tv.jpg",
+     "at": "Lo cuenta con más claridad que nad"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/radios_jeep.jpg",
+     "at": "Lo veremos."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    28.758
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Y encima, el terrorismo. ETA mata ese año sin descanso. Casi cada semana cae un militar, un guardia civil o un policía. Y los cuarteles no se limitan a llorar a sus muertos. También escuchan.",
+   "url": "jobs/golpe23f/voces/v04.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/avion_pista.jpg",
+     "at": "Casi cada semana cae un militar, u"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    28.758,
+    11.642
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Escuchan a una parte de la prensa que habla, abiertamente, de la necesidad de «un golpe de timón». De un militar al frente de un Gobierno de unidad que ponga orden. En los meses previos, un nombre empieza a circular en las tertulias y en los pasillos: el general Alfonso Armada.",
+   "url": "jobs/golpe23f/voces/v05.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/brunete_cuartel.jpg",
+     "at": "Escuchan a una parte de la prensa "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
+     "at": "De un militar al frente de un Gobi"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    19.174
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] El hombre es un caso extraño. Armada ha sido preceptor del Rey. Y secretario general de la Casa Real, hasta mil novecientos setenta y siete. Conoce a Juan Carlos desde que era joven.",
+   "url": "jobs/golpe23f/voces/v05.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/convoy_carretera.jpg",
+     "at": "El hombre es un caso extraño."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
+     "at": "Y secretario general de la Casa Re"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    19.174,
+    12.186
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] El veintinueve de enero de mil novecientos ochenta y uno, Adolfo Suárez dimite. Sin explicar del todo por qué. Y pone en marcha una sesión de investidura para elegir a su sucesor: Leopoldo Calvo-Sotelo. El veintitrés de febrero se vota.\n\nFíjate en la fecha. Fíjate en cuántas personas necesitan que ese día salga mal.",
+   "url": "jobs/golpe23f/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "29 de enero de 1981",
+      "role": "Suárez dimite · Calvo-Sotelo, candidato a la investidura"
+     },
+     "at": "El veintinueve de enero de mil nov"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "at": "El veintinueve de enero de mil nov"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d018_p1_c0.jpg",
+     "at": "El veintitrés de febrero se vota."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    21.275
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Hay una nota de la policía, escrita unas semanas después, el dieciocho de marzo de mil novecientos ochenta y uno. Dice que un periodista prepara un libro sobre el golpe en el que contará que se valoró la entrada del GEO, los grupos especiales de la policía, en el Congreso. Y que el veintitrés de febrero se basó, dice la nota, en un plan anterior que se llamaba «Operación Ariete».",
+   "url": "jobs/golpe23f/voces/v06.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "at": "Hay una nota de la policía, escrit"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d018_p1_c1.jpg",
+     "at": "Y que el veintitrés de febrero se "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    21.275,
+    23.045
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Lo anota un policía. No lo prueba. Pero deja una pista: muchos sabían que algo se cocinaba. Y casi nadie sabía exactamente qué.",
+   "url": "jobs/golpe23f/voces/v07.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "at": "Lo anota un policía."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    9.906
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Esa es la clave para todo lo que sigue. En esta historia no hay una sola conspiración. Hay varias, que se cruzan. Y que no tienen por qué querer lo mismo.",
+   "url": "jobs/golpe23f/voces/v07.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
+     "at": "Esa es la clave para todo lo que s"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    9.906,
+    10.334
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg"
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Ahora sí. Vamos al hemiciclo.",
+   "url": "jobs/golpe23f/voces/v08.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/v_congreso.jpg",
+     "at": "Ahora sí."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    2.296
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] El presidente del Congreso, Landelino Lavilla, ha terminado de llamar a los diputados por orden alfabético. Han votado ya unos cuantos. Y por la puerta, de golpe, entran guardias civiles armados. Con tricornio. Con subfusiles.",
+   "url": "jobs/golpe23f/voces/v08.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/equipo_tve.jpg",
+     "at": "Y por la puerta, de golpe, entran "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    2.296,
+    14.312
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] El hombre que los manda se llama Antonio Tejero Molina. Teniente coronel. Cuarenta y ocho años. Un currículum que ya tenía una mancha: en mil novecientos setenta y ocho, la llamada Operación Galaxia, un plan para asaltar el Gobierno, que le costó apenas unos meses de condena.",
+   "url": "jobs/golpe23f/voces/v08.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Antonio Tejero Molina",
+      "role": "Teniente coronel de la Guardia Civil · 48 años"
+     },
+     "at": "El hombre que los manda se llama A"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/juicio_militar.jpg",
+     "at": "Un currículum que ya tenía una man"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    16.608,
+    16.752
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Sube a la tribuna. Dispara al aire. Los diputados se tiran al suelo.",
+   "url": "jobs/golpe23f/voces/v09.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/manos_marcando.jpg",
+     "at": "Sube a la tribuna."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    5.047
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Tres no lo hacen. El presidente en funciones, Adolfo Suárez, permanece sentado. El jefe del Partido Comunista, Santiago Carrillo, también. Y el vicepresidente, el general Manuel Gutiérrez Mellado, se levanta y se enfrenta a los guardias. Le zarandean. Le apuntan. No se mueve.",
+   "url": "jobs/golpe23f/voces/v09.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/prado_del_rey.jpg",
+     "at": "El jefe del Partido Comunista, San"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prision_puerta.jpg",
+     "at": "Le zarandean."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    5.047,
+    18.448
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Una escena que se ha repetido mil veces. Y que, para lo que nos ocupa, solo aporta una cosa. Cuando la radio da la noticia, y la da en directo porque la Cadena SER estaba retransmitiendo la votación, el país entero se entera a la vez. Los políticos. Los militares. La Casa del Rey.",
+   "url": "jobs/golpe23f/voces/v09.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
+     "at": "Y que, para lo que nos ocupa, solo"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/sastreria.jpg",
+     "at": "Cuando la radio da la noticia, y l"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    23.496,
+    19.544
+   ]
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[serious] Y en esa fracción de segundo, cada uno de ellos empieza a hacerse la pregunta que da título a este documental. ¿Qué sé yo? ¿Qué sabía el otro?",
+   "url": "jobs/golpe23f/voces/v10.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/telex_vacio.jpg",
+     "at": "Y en esa fracción de segundo, cada"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B"
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] Existe un documento en los archivos desclasificados que no está firmado, ni fechado, ni lleva membrete. Se titula, sin más, «Sucinto relato de los sucesos de los días veintitrés de febrero y veinticuatro, a raíz del asalto al Congreso, según fueron conocidos en el Palacio de la Zarzuela».",
+   "url": "jobs/golpe23f/voces/v11.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "«Sucinto relato de los sucesos…»",
+      "role": "34 páginas · versión de la Zarzuela, sin firma ni fecha"
+     },
+     "at": "Existe un documento en los archivo"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/uniforme_espaldas.jpg",
+     "at": "Existe un documento en los archivo"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/zarzuela_noche.jpg",
+     "at": "Se titula, sin más, «Sucinto relat"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    18.495
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] Treinta y cuatro páginas. Es, probablemente, la mejor pista que tenemos de lo que ocurrió dentro del despacho del Rey esa noche. Pero hay que leerlo con una advertencia: es la versión de la Zarzuela. Escrita desde la Zarzuela. Sobre la Zarzuela.",
+   "url": "jobs/golpe23f/voces/v11.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/tv_mensaje.jpg",
+     "at": "Es, probablemente, la mejor pista "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    18.495,
+    16.465
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Con esa advertencia, vamos a seguirlo.\n\nA las seis y veintidós, dice, la noticia llega al Palacio. El Rey la oye por radio. El secretario general de la Casa, Sabino Fernández Campo, comprueba enseguida que el Rey está al tanto.",
+   "url": "jobs/golpe23f/voces/v12.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "at": "Con esa advertencia, vamos a segui"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    15.101
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Empiezan las llamadas. Y la primera que aparece, entre las seis y media y las siete, es de Alfonso Armada.",
+   "url": "jobs/golpe23f/voces/v12.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/valencia_plaza.jpg",
+     "at": "Empiezan las llamadas."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    15.102,
+    6.647
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Armada es entonces segundo jefe del Estado Mayor del Ejército. Está en el edificio del Estado Mayor, no en la Zarzuela. Y llama para pedir permiso para ir a Palacio.\n\nSegún el relato, el Rey le contesta que no. Que se quede en su puesto.",
+   "url": "jobs/golpe23f/voces/v12.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Alfonso Armada",
+      "role": "Segundo jefe del Estado Mayor del Ejército · exsecretario general de la Casa del Rey"
+     },
+     "at": "Armada es entonces segundo jefe de"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/valencia_tanques.jpg",
+     "at": "Está en el edificio del Estado May"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    21.748,
+    14.892
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] Guárdate esa respuesta. Porque la historia entera va a girar alrededor de ella.",
+   "url": "jobs/golpe23f/voces/v13.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/washington_1981.jpg",
+     "at": "Guárdate esa respuesta."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    5.361
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] Hacia las siete, otra llamada, esta vez al secretario general. Es del general Juste, jefe de la División Acorazada Brunete, la gran unidad blindada de Madrid. Pregunta «insistentemente», dice el relato, si el general Armada está en la Zarzuela. Tenía, dicen, más interés por saber eso que por informar de lo que hacía su división.\n\nSabino le responde que no, que en absoluto. Y entonces Juste dice una frase que el relato recoge entre comillas:",
+   "url": "jobs/golpe23f/voces/v13.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "General Juste",
+      "role": "Jefe de la División Acorazada Brunete"
+     },
+     "at": "Hacia las siete, otra llamada, est"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/brunete_cuartel.jpg",
+     "at": "Es del general Juste, jefe de la D"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
+     "at": "Tenía, dicen, más interés por sabe"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    5.361,
+    28.559
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] «Esto cambia totalmente la situación».\n\nDetente en esa frase.\n\nUn general al mando de los tanques de Madrid, con el Congreso secuestrado, lo que pregunta es si Armada está o no en Palacio. Y al oír que no, concluye que todo cambia.\n\n¿Por qué podía cambiar todo? Hay dos lecturas posibles. Y las dos son graves.",
+   "url": "jobs/golpe23f/voces/v14.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Esto cambia totalmente la situación",
+      "attrib": "General Juste · según el relato de la Zarzuela"
+     },
+     "at": "«Esto cambia totalmente la situaci"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/diputados_suelo.jpg",
+     "at": "«Esto cambia totalmente la situaci"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    21.6
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Una: Juste esperaba que Armada estuviera en la Zarzuela porque creía que Armada actuaba con el respaldo del Rey. Y descubrir que no estaba allí le obligaba a replantearse de qué lado estaba.\n\nDos: Juste no sabía nada de ningún plan, y solo reaccionaba a un rumor. Y esa sorpresa era sincera.",
+   "url": "jobs/golpe23f/voces/v14.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Dos lecturas",
+      "left": {
+       "name": "Juste esperaba a Armada",
+       "lines": [
+        "creía que Armada actuaba con el respaldo del Rey"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Juste no sabía nada",
+       "lines": [
+        "solo reaccionaba a un rumor"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Una: Juste esperaba que Armada est"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/general_en_pie.jpg",
+     "at": "Una: Juste esperaba que Armada est"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    21.6,
+    19.76
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] El documento no resuelve cuál es la buena. Lo que sí hace es dejar escrito que Juste hizo esa pregunta, y esa frase. Y que se la hizo al hombre que hablaba por el Rey.",
+   "url": "jobs/golpe23f/voces/v15.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
+     "at": "El documento no resuelve cuál es l"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "at": "Y que se la hizo al hombre que hab"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    11.05
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Sabino sube al despacho del Rey. Y el Rey, según este relato, toma cuatro decisiones. De ninguna forma autorizar a Armada a ir a la Zarzuela. Que la Junta de Jefes de Estado Mayor dirija militarmente la situación. Hablar con todas las capitanías generales. Y que Sabino contacte con el director de la Seguridad del Estado, Francisco Laina, para que los secretarios de Estado y subsecretarios asuman las funciones del Gobierno, que está secuestrado.",
+   "url": "jobs/golpe23f/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Las cuatro decisiones del Rey (según el relato)",
+      "items": [
+       [
+        "1",
+        "No autorizar a Armada a ir a la Zarzuela"
+       ],
+       [
+        "2",
+        "La Junta de Jefes de Estado Mayor dirige lo militar"
+       ],
+       [
+        "3",
+        "Hablar con todas las capitanías generales"
+       ],
+       [
+        "4",
+        "Secretarios de Estado asumen las funciones del Gobierno"
+       ]
+      ]
+     },
+     "at": "Y el Rey, según este relato, toma "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "at": "De ninguna forma autorizar a Armad"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/armada_escalinata.jpg",
+     "at": "Y que Sabino contacte con el direc"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    11.05,
+    29.83
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Es una decisión inteligente. Y es, también, de una enorme importancia jurídica. Si el Gobierno está encerrado en el Congreso, alguien tiene que seguir mandando. Y el Rey elige a los funcionarios del Estado, no a los militares, para hacerlo. Dicho de otro modo: elige la legalidad.",
+   "url": "jobs/golpe23f/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
+     "at": "Es una decisión inteligente."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/autobuses_cortes.jpg",
+     "at": "Y el Rey elige a los funcionarios "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    19.792
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Las llamadas a las capitanías: el Rey las hace personalmente. Lo dice el relato. Y de todas, una resulta difícil. La de la Tercera Región Militar. La de Valencia.",
+   "url": "jobs/golpe23f/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/prensa_quiosco.jpg",
+     "at": "Las llamadas a las capitanías: el "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    19.792,
+    12.208
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 200.0
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Valencia es, en esa noche, el verdadero frente.",
+   "url": "jobs/golpe23f/voces/v17.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "map",
+      "title": "Madrid · Valencia",
+      "bbox": [
+       -10.5,
+       35.3,
+       5.0,
+       44.3
+      ],
+      "pulse": true,
+      "anim": "rapida",
+      "points": [
+       {
+        "name": "Madrid",
+        "lon": -3.7,
+        "lat": 40.42
+       },
+       {
+        "name": "Valencia",
+        "lon": -0.38,
+        "lat": 39.47
+       }
+      ],
+      "arrows": [],
+      "links": []
+     },
+     "at": "Valencia es, en esa noche, el verd"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/radio_salon.jpg",
+     "at": "Valencia es, en esa noche, el verd"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    3.814
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] El capitán general de la Tercera Región Militar es Jaime Milans del Bosch. Teniente general. Sesenta y cinco años. Monárquico declarado. Un hombre que se sabe leal a la Corona. Y que, según se demostrará, va a poner a la Corona en el mayor aprieto de su historia.",
+   "url": "jobs/golpe23f/voces/v17.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Jaime Milans del Bosch",
+      "role": "Capitán general de la Tercera Región Militar · Valencia · 65 años"
+     },
+     "at": "El capitán general de la Tercera R"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/bar_tv.jpg",
+     "at": "Y que, según se demostrará, va a p"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    3.814,
+    17.731
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] A las siete y cuarto, aproximadamente, el Rey logra hablar con él. El relato recoge tres frases de Milans. Que «está a las órdenes del Rey». Que ha tomado medidas de seguridad para preservar el orden. Y que pregunta si el Rey ha hablado con el general Armada, y le pide que lo haga.",
+   "url": "jobs/golpe23f/voces/v17.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/avion_pista.jpg",
+     "at": "Que «está a las órdenes del Rey»."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    21.545,
+    18.055
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] Lee eso otra vez.",
+   "url": "jobs/golpe23f/voces/v18.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/radios_jeep.jpg",
+     "at": "Lee eso otra vez."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    1.541
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] Milans, que ya ha sacado a la calle los tanques en Valencia, que ha proclamado el estado de excepción y ha publicado un bando militar, le dice al Rey que está a sus órdenes. Y le pide que hable con Armada.",
+   "url": "jobs/golpe23f/voces/v18.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/convoy_carretera.jpg",
+     "at": "Y le pide que hable con Armada."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    1.541,
+    12.742
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] El sentido político de esa petición es un enigma que ha ocupado a historiadores durante décadas. Para unos, es la prueba de que Milans y Armada actuaban coordinados. Para otros, la de que Milans intentaba empujar al Rey hacia la salida que ya tenía pactada con Armada. Y para los defensores del Rey, la de que Milans intentó cubrirse invocándole.",
+   "url": "jobs/golpe23f/voces/v18.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
+     "at": "El sentido político de esa petició"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "at": "Para otros, la de que Milans inten"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    14.283,
+    21.957
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] A las ocho y diez de la tarde llega un dato más, según el relato. El relato dice que el secretario general conoce, a través de Milans, que Armada puede entrar en el Congreso porque conoce la contraseña que le facilitará la entrada.\n\nUna contraseña. Para entrar en un edificio ocupado por golpistas.",
+   "url": "jobs/golpe23f/voces/v19.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "20:10 · «la contraseña»",
+      "role": "Según el relato, Armada conoce la contraseña para entrar en el Congreso"
+     },
+     "at": "A las ocho y diez de la tarde lleg"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/votacion_hemiciclo.jpg",
+     "at": "A las ocho y diez de la tarde lleg"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Quien lo cuenta es la Zarzuela. El hombre que lo dijo es Milans. Y lo que implica, si es verdad, es que alguien había preparado que Armada entrase.",
+   "url": "jobs/golpe23f/voces/v20.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "at": "Quien lo cuenta es la Zarzuela."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    9.741
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Diez minutos después hay otra llamada que sirve para medir cuánto sabía cada uno. A las ocho y veinte, Sabino consigue hablar con Tejero.\n\nEs una conversación corta. El relato la reproduce:",
+   "url": "jobs/golpe23f/voces/v20.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "at": "Diez minutos después hay otra llam"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "at": "A las ocho y veinte, Sabino consig"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    9.741,
+    12.356
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Sabino: «Soy el secretario general de Su Majestad. ¿Qué es lo que pretendes? Depón tu actitud inmediatamente».\n\nTejero responde que no recibe más órdenes que las de Milans del Bosch.",
+   "url": "jobs/golpe23f/voces/v20.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
+     "at": "¿Qué es lo que pretendes?"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    22.097,
+    11.663
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Sabino insiste: «Pero tú has invocado el nombre de Su Majestad el Rey. ¿Por qué? ¿Por qué?». Varias veces.\n\nY Tejero cuelga.",
+   "url": "jobs/golpe23f/voces/v21.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/v_congreso.jpg",
+     "at": "Sabino insiste: «Pero tú has invoc"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    9.816
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Fíjate en una cosa. Tejero, el hombre que ha entrado a tiros, no dice «actúo por el Rey». Dice «solo obedezco a Milans». Según el relato, Tejero pone a Milans, y no al Rey, en lo alto de la cadena de mando.",
+   "url": "jobs/golpe23f/voces/v21.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/equipo_tve.jpg",
+     "at": "Tejero, el hombre que ha entrado a"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "solo obedezco a Milans",
+      "attrib": "Tejero · según el relato de la Zarzuela"
+     },
+     "at": "Dice «solo obedezco a Milans»."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    9.816,
+    14.904
+   ]
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] Mientras eso ocurre en el despacho del Rey, en otro edificio de Madrid alguien escribe. Es la segunda sección del Estado Mayor de la Guardia Civil. Su trabajo: reunir todo lo que llega, hora a hora, de sus unidades, de la radio de la policía, de los confidentes, de los periodistas. Y apuntarlo.",
+   "url": "jobs/golpe23f/voces/v22.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d008_p1_c0.jpg",
+     "at": "Mientras eso ocurre en el despacho"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/juicio_militar.jpg",
+     "at": "Su trabajo: reunir todo lo que lle"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d008_p1_c1.jpg",
+     "at": "Y apuntarlo."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    19.981
+   ]
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] El documento que sobrevive es un listado de cinco páginas. No hay valoraciones. Solo entradas. Y sirve para algo que ningún libro de historia puede dar: ver cómo era el desconcierto.\n\nDieciocho veinte. Noticias por radio sobre las Cortes.",
+   "url": "jobs/golpe23f/voces/v22.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/manos_marcando.jpg",
+     "at": "Y sirve para algo que ningún libro"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    19.981,
+    16.659
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Diecinueve diez. Según una emisora de la policía, la fuerza de la Guardia Civil que rodea el Parlamento se está retirando. Los hechos lo desmentirán.\n\nDiecinueve veinte. Siete autobuses del Parque con personal. «Parece ser al mando del teniente coronel Tejero».",
+   "url": "jobs/golpe23f/voces/v23.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Registro de la Guardia Civil · 23-F",
+      "events": [
+       [
+        "18:20",
+        "Noticias por radio sobre las Cortes"
+       ],
+       [
+        "19:10",
+        "Rumor: la fuerza que rodea el Congreso se retira"
+       ],
+       [
+        "19:20",
+        "Siete autobuses del Parque"
+       ],
+       [
+        "20:00",
+        "Convoy militar por la carretera de Irún"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "Diecinueve diez."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prado_del_rey.jpg",
+     "at": "Diecinueve diez."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    16.756
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Diecinueve cincuenta. Fuerzas de la Guardia Civil y policía, al mando de un teniente coronel del Ejército, en Neptuno, se dirigen hacia las Cortes.\n\nVeinte horas. Por la carretera de Irún, entra un convoy militar. Muy grande. «No saben entidad». Veintidós camiones.",
+   "url": "jobs/golpe23f/voces/v23.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d008_p1_c2.jpg",
+     "at": "Diecinueve cincuenta."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    16.756,
+    17.484
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Veinte diez. Una información «particular»: parece que por Radio Valencia se ha declarado estado de sitio.",
+   "url": "jobs/golpe23f/voces/v24.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Registro de la Guardia Civil · 23-F",
+      "events": [
+       [
+        "20:10",
+        "«Radio Valencia»: estado de sitio"
+       ],
+       [
+        "20:15",
+        "«No obedecen al director general»"
+       ],
+       [
+        "20:35",
+        "Radio Nacional «ocupada»"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "Veinte diez."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/telex_vacio.jpg",
+     "at": "Veinte diez."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    7.262
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Veinte quince. Un grupo de servicios especiales informa de que en el interior de las Cortes hay un teniente coronel y varios oficiales. Todos los diputados están sentados. Esperan a que llegue el general Milans del Bosch. Nadie retira los autobuses. «No obedecen al director general».",
+   "url": "jobs/golpe23f/voces/v24.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d008_p2_c0.jpg",
+     "at": "Todos los diputados están sentados"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    7.262,
+    17.804
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Es decir: a las ocho y cuarto de la tarde, la propia Guardia Civil sabe que los guardias de Tejero no obedecen al director general del Cuerpo. Y que esperan a un general, no a una orden del Rey.",
+   "url": "jobs/golpe23f/voces/v24.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/prision_puerta.jpg",
+     "at": "Es decir: a las ocho y cuarto de l"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    25.066,
+    11.734
+   ]
+  },
+  {
+   "k": "N",
+   "n": 25,
+   "text": "[serious] Veinte treinta y cinco. Un diario, «Pueblo», informa de que han ocupado Radio Nacional. Y de que hay carros de combate en la Ciudad de los Periodistas.",
+   "url": "jobs/golpe23f/voces/v25.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d008_p2_c1.jpg",
+     "at": "Veinte treinta y cinco."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    9.3
+   ]
+  },
+  {
+   "k": "N",
+   "n": 25,
+   "text": "[serious] Veinte cuarenta. «CESID: la Junta de Jefes de Estado Mayor ha ordenado que el Ejército proteja Radio Nacional y Televisión para que nadie dé proclamas».",
+   "url": "jobs/golpe23f/voces/v25.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "20:40 · CESID",
+      "role": "La Junta ordena proteger Radio Nacional y Televisión"
+     },
+     "at": "Veinte cuarenta."
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d008_p2_c2.jpg",
+     "at": "«CESID: la Junta de Jefes de Estad"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    9.3,
+    10.109
+   ]
+  },
+  {
+   "k": "N",
+   "n": 25,
+   "text": "[serious] Y, a la misma hora, algo más. El teniente coronel Casinello, de la Guardia Civil, habla con la Zarzuela. Y la nota registra una frase: «El Rey ha hablado con todos los capitanes generales y con el general Milans del Bosch, negando este que haya ordenado nada».",
+   "url": "jobs/golpe23f/voces/v25.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/valencia_plaza.jpg",
+     "at": "Y la nota registra una frase: «El "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    19.409,
+    16.191
+   ]
+  },
+  {
+   "k": "N",
+   "n": 26,
+   "text": "[serious] Negando que haya ordenado nada. Esto es, a las ocho y cuarenta, Milans le dice al Rey, por teléfono, que no ha dado ninguna orden. Y, a la vez, las órdenes ya están en la calle.",
+   "url": "jobs/golpe23f/voces/v26.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d008_p3_c0.jpg",
+     "at": "Negando que haya ordenado nada."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
+     "at": "Y, a la vez, las órdenes ya están "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    12.144
+   ]
+  },
+  {
+   "k": "N",
+   "n": 26,
+   "text": "[serious] Hay tres explicaciones posibles: que Milans mintiera al Rey, que la conversación no fuera exactamente así, o que el relato, escrito después, no sea del todo fiel. La Guardia Civil, esa noche, solo anota lo que le dicen.",
+   "url": "jobs/golpe23f/voces/v26.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/valencia_tanques.jpg",
+     "at": "La Guardia Civil, esa noche, solo "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    12.144,
+    14.788
+   ]
+  },
+  {
+   "k": "N",
+   "n": 26,
+   "text": "[serious] Y hay otra anotación que cuenta cómo funcionaba la desconfianza. A las ocho y cuarenta y cinco, «parece ser que el teniente Merlo, del Villaviciosa, está con una tanqueta en Televisión». Merlo dice que no acepta más órdenes que las de su coronel. «Posteriormente se sabe que está allí cumpliendo una \"diana\"».",
+   "url": "jobs/golpe23f/voces/v26.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d008_p3_c1.jpg",
+     "at": "Y hay otra anotación que cuenta có"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/brunete_cuartel.jpg",
+     "at": "Merlo dice que no acepta más órden"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    26.932,
+    18.988
+   ]
+  },
+  {
+   "k": "N",
+   "n": 27,
+   "text": "[serious] Una «diana». Lo cuenta el relato de la Zarzuela con más detalle: la unidad de Televisión pertenece al Regimiento de Caballería Villaviciosa, mandado por el coronel Valencia Remón. Después de varias gestiones, el coronel asegura que retirará a su gente.",
+   "url": "jobs/golpe23f/voces/v27.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
+     "at": "Una «diana»."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    15.813
+   ]
+  },
+  {
+   "k": "N",
+   "n": 27,
+   "text": "[serious] Y, a las nueve y media, los militares se retiran de Prado del Rey, el centro de Televisión Española. Un hecho decisivo. Porque sin televisión, el golpe nunca llegó al país.",
+   "url": "jobs/golpe23f/voces/v27.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "21:30 · Prado del Rey",
+      "role": "Los militares se retiran del centro de Televisión Española"
+     },
+     "at": "Y, a las nueve y media, los milita"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/sastreria.jpg",
+     "at": "Y, a las nueve y media, los milita"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    15.813,
+    11.947
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/telex_vacio.jpg"
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 114.0
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] A las diez y media de la noche, hora española, sale de la Zarzuela un télex. Es uno de los documentos más importantes de aquella noche. Y es corto.",
+   "url": "jobs/golpe23f/voces/v28.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "22:30 · Télex de la Zarzuela",
+      "role": "«Orden constitucional dentro de la legalidad vigente»"
+     },
+     "at": "A las diez y media de la noche, ho"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/uniforme_espaldas.jpg",
+     "at": "A las diez y media de la noche, ho"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    8.754
+   ]
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] Dice, en esencia, tres cosas. Que, ante la situación creada por los sucesos del Palacio del Congreso, y para evitar cualquier posible confusión, el Rey ha ordenado a las autoridades civiles y a la Junta de Jefes de Estado Mayor que tomen las medidas necesarias para mantener el orden constitucional dentro de la legalidad vigente. Que cualquier medida de carácter militar que tuviera que tomarse debe contar con la aprobación de la Junta. Y lo emite la Zarzuela en nombre del Rey.",
+   "url": "jobs/golpe23f/voces/v28.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/zarzuela_noche.jpg",
+     "at": "Dice, en esencia, tres cosas."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/tv_mensaje.jpg",
+     "at": "Que, ante la situación creada por "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "at": "Que cualquier medida de carácter m"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    8.754,
+    30.766
+   ]
+  },
+  {
+   "k": "N",
+   "n": 29,
+   "text": "[serious] La frase está pensada para impedir que un capitán general pueda decir «yo creía que el Rey quería esto». Ahora no podrá decirlo. Si quiere moverse, necesita el visto bueno de la Junta. Y la Junta, según el relato, ya está dirigiendo la respuesta militar.",
+   "url": "jobs/golpe23f/voces/v29.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
+     "at": "La frase está pensada para impedir"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/washington_1981.jpg",
+     "at": "Y la Junta, según el relato, ya es"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    16.991
+   ]
+  },
+  {
+   "k": "N",
+   "n": 29,
+   "text": "[serious] Pero hay un detalle: ese télex sale a las diez y media. Cuatro horas después del asalto.",
+   "url": "jobs/golpe23f/voces/v29.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
+     "at": "Cuatro horas después del asalto."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    16.991,
+    3.959
+   ]
+  },
+  {
+   "k": "N",
+   "n": 29,
+   "text": "[serious] Es la mayor crítica que los detractores del Rey han hecho siempre a su actuación. No que no actuase, sino que tardase. Cuatro horas en las que Valencia siguió con los tanques en la calle y el Congreso en manos de Tejero. Y la respuesta de los defensores del Rey, que es sólida: durante esas cuatro horas, el Rey llamó a todos los capitanes generales, uno por uno, y cada llamada era, en la práctica, un télex en voz alta.",
+   "url": "jobs/golpe23f/voces/v29.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "¿Tardó?",
+      "left": {
+       "name": "Los críticos",
+       "lines": [
+        "cuatro horas con el Congreso en manos de Tejero"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Los defensores",
+       "lines": [
+        "llamó a todos los capitanes generales"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Es la mayor crítica que los detrac"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/armada_escalinata.jpg",
+     "at": "Cuatro horas en las que Valencia s"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/autobuses_cortes.jpg",
+     "at": "Y la respuesta de los defensores d"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    20.95,
+    27.69
+   ]
+  },
+  {
+   "k": "N",
+   "n": 30,
+   "text": "[serious] Los dos argumentos son verdad. Lo que no tenemos son las grabaciones de esas llamadas. Y esa es la primera gran ausencia de los papeles desclasificados: no hay ninguna transcripción de las conversaciones entre el Rey y los capitanes generales. Ni de las que mantuvo con Milans. Ni de las que mantuvo con Armada.",
+   "url": "jobs/golpe23f/voces/v30.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/avion_pista.jpg",
+     "at": "Los dos argumentos son verdad."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/bar_tv.jpg",
+     "at": "Y esa es la primera gran ausencia "
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 60.0
+  },
+  {
+   "k": "N",
+   "n": 31,
+   "text": "[serious] Hay que hablar de Armada. Porque, a partir de las diez de la noche, él es el centro de todo.",
+   "url": "jobs/golpe23f/voces/v31.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "at": "Hay que hablar de Armada."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    6.098
+   ]
+  },
+  {
+   "k": "N",
+   "n": 31,
+   "text": "[serious] Según el relato de la Zarzuela, hacia las diez y media, Milans del Bosch llama otra vez. Insiste en lo que él llama «la solución Armada». Y a continuación hay una conversación entre Sabino y Armada, y posiblemente con el general Gabeiras, jefe del Estado Mayor del Ejército.\n\nArmada insiste en su solución.",
+   "url": "jobs/golpe23f/voces/v31.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
+     "at": "Según el relato de la Zarzuela, ha"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/convoy_carretera.jpg",
+     "at": "Y a continuación hay una conversac"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    6.098,
+    19.938
+   ]
+  },
+  {
+   "k": "N",
+   "n": 31,
+   "text": "[serious] ¿Y cuál es esa solución? La han contado durante años los testigos. Armada entra en el Congreso, habla con Tejero, ofrece un Gobierno de concentración, con él como presidente y figuras de casi todos los partidos, incluidos los socialistas, y consigue que los guardias salgan sin que se derrame sangre.",
+   "url": "jobs/golpe23f/voces/v31.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/diputados_suelo.jpg",
+     "at": "¿Y cuál es esa solución?"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/general_en_pie.jpg",
+     "at": "Armada entra en el Congreso, habla"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    26.035,
+    19.245
+   ]
+  },
+  {
+   "k": "N",
+   "n": 32,
+   "text": "[serious] Visto así, no es un golpe. Es una mediación. Y esa es, en esencia, la tesis con la que se defendió Armada en el juicio: que solo pretendía evitar un derramamiento de sangre.",
+   "url": "jobs/golpe23f/voces/v32.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "at": "Visto así, no es un golpe."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    12.368
+   ]
+  },
+  {
+   "k": "N",
+   "n": 32,
+   "text": "[serious] Pero el problema de esa tesis es doble. Primero: ¿por qué tenía que ofrecer ministros para mediar? Segundo: ¿por qué un militar de alto rango, sin ninguna orden del Rey ni del Gobierno, se presenta a negociar con los golpistas con un plan que Milans conocía?",
+   "url": "jobs/golpe23f/voces/v32.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/votacion_hemiciclo.jpg",
+     "at": "Pero el problema de esa tesis es d"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "at": "Primero: ¿por qué tenía que ofrece"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    12.368,
+    16.698
+   ]
+  },
+  {
+   "k": "N",
+   "n": 32,
+   "text": "[serious] El relato de la Zarzuela cuenta que Sabino le prohíbe expresamente hablar a los diputados en nombre del Rey. Y le arranca algo más: «su palabra de honor de que no lo hará».",
+   "url": "jobs/golpe23f/voces/v32.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "at": "El relato de la Zarzuela cuenta qu"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/v_congreso.jpg",
+     "at": "Y le arranca algo más: «su palabra"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    29.066,
+    10.534
+   ]
+  },
+  {
+   "k": "N",
+   "n": 33,
+   "text": "[serious] Es una escena casi teatral. El hombre que fue durante años el consejero más cercano del Rey, ahora a punto de entrar en el Congreso, y el secretario general del Rey, que no se fía, le obliga a prometer.",
+   "url": "jobs/golpe23f/voces/v33.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/radios_jeep.jpg",
+     "at": "Es una escena casi teatral."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    13.906
+   ]
+  },
+  {
+   "k": "N",
+   "n": 33,
+   "text": "[serious] Y Armada entra.",
+   "url": "jobs/golpe23f/voces/v33.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/equipo_tve.jpg",
+     "at": "Y Armada entra."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    13.906,
+    1.599
+   ]
+  },
+  {
+   "k": "N",
+   "n": 33,
+   "text": "[serious] Sale entre la una y media y las dos de la madrugada. Y cuenta, según la Zarzuela, que se ha entrevistado con Tejero. Que Tejero no le ha dejado pasar al interior. Que está obstinado. Que no recibe más órdenes que las de Milans.\n\nY que rechaza, además, el ofrecimiento que Armada le hace de un avión.",
+   "url": "jobs/golpe23f/voces/v33.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "at": "Y cuenta, según la Zarzuela, que s"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/juicio_militar.jpg",
+     "at": "Que está obstinado."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    15.505,
+    19.215
+   ]
+  },
+  {
+   "k": "N",
+   "n": 34,
+   "text": "[serious] Un avión.\n\nPara llevarse a Tejero y a su gente a otro lugar, según el relato.",
+   "url": "jobs/golpe23f/voces/v34.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/prensa_quiosco.jpg",
+     "at": "Un avión."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    5.428
+   ]
+  },
+  {
+   "k": "N",
+   "n": 34,
+   "text": "[serious] Aquí aparece la primera tensión en la tesis de la mediación. ¿Un mediador ofrece un avión? ¿Un mediador conoce una contraseña para entrar? ¿Un mediador viene con una lista de ministros?\n\nY la defensa de Armada: un mediador, precisamente porque media, ofrece lo que sea.",
+   "url": "jobs/golpe23f/voces/v34.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/manos_marcando.jpg",
+     "at": "Aquí aparece la primera tensión en"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prado_del_rey.jpg",
+     "at": "¿Un mediador viene con una lista d"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    5.428,
+    17.932
+   ]
+  },
+  {
+   "k": "N",
+   "n": 35,
+   "text": "[serious] Los dos argumentos son compatibles con los hechos. Lo que ninguno de los dos prueba es lo que sostuvieron en el juicio Milans y Tejero: que Armada era el cerebro.",
+   "url": "jobs/golpe23f/voces/v35.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/radio_salon.jpg",
+     "at": "Los dos argumentos son compatibles"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 100.0
+  },
+  {
+   "k": "N",
+   "n": 36,
+   "text": "[serious] Mientras Armada negocia en el Congreso, la Zarzuela prepara otra cosa. El Rey va a hablar al país.",
+   "url": "jobs/golpe23f/voces/v36.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "at": "Mientras Armada negocia en el Cong"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    7.16
+   ]
+  },
+  {
+   "k": "N",
+   "n": 36,
+   "text": "[serious] Hacia las siete y media de la tarde, según el relato, ya se había decidido emitir un mensaje. Pero Televisión Española estaba ocupada por una unidad al mando de un capitán de caballería. Hasta después de las nueve y media no se retiran. Y el equipo de grabación llega a la Zarzuela a las once y media.",
+   "url": "jobs/golpe23f/voces/v36.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/telex_vacio.jpg",
+     "at": "Pero Televisión Española estaba oc"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
+     "at": "Y el equipo de grabación llega a l"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    7.16,
+    18.396
+   ]
+  },
+  {
+   "k": "N",
+   "n": 36,
+   "text": "[serious] A las doce de la noche, el Rey entra en su despacho con uniforme de capitán general. Se inicia la grabación.",
+   "url": "jobs/golpe23f/voces/v36.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "00:00 · El Rey graba el mensaje",
+      "role": "Uniforme de capitán general · Palacio de la Zarzuela"
+     },
+     "at": "A las doce de la noche, el Rey ent"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    25.556,
+    6.924
+   ]
+  },
+  {
+   "k": "N",
+   "n": 37,
+   "text": "[serious] A las doce y media, el vídeo sale hacia Televisión. A la una y doce, según el relato, el mensaje sale al aire.\n\nEs el mensaje que todo el mundo conoce. El Rey, serio, de uniforme. Dice que ha ordenado a las autoridades civiles y a la Junta de Jefes de Estado Mayor que tomen las medidas necesarias para mantener el orden constitucional. Y que la Corona no puede tolerar acciones o actitudes de quienes pretendan interrumpir por la fuerza el proceso democrático.\n\nPero lo importante no es el mensaje. Lo importante es lo que viene después.",
+   "url": "jobs/golpe23f/voces/v37.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "01:12 · El mensaje sale al aire",
+      "role": "Televisión Española"
+     },
+     "at": "A las doce y media, el vídeo sale "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prision_puerta.jpg",
+     "at": "A las doce y media, el vídeo sale "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/tv_mensaje.jpg",
+     "at": "El Rey, serio, de uniforme."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/equipo_tve.jpg",
+     "at": "Y que la Corona no puede tolerar a"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B"
+  },
+  {
+   "k": "N",
+   "n": 38,
+   "text": "[serious] A la una y veinte de la madrugada, según el relato, el Rey llama a Milans del Bosch. Y le dicta, dice el relato, seis puntos.\n\nLos voy a leer tal cual figuran en el documento:",
+   "url": "jobs/golpe23f/voces/v38.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/valencia_plaza.jpg",
+     "at": "A la una y veinte de la madrugada,"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    12.066
+   ]
+  },
+  {
+   "k": "N",
+   "n": 38,
+   "text": "[serious] Uno. «Afirmo mi rotunda decisión de mantener el orden constitucional dentro de la legalidad vigente. Después de este mensaje ya no puedo volverme atrás».",
+   "url": "jobs/golpe23f/voces/v38.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
+     "at": "Uno."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    12.066,
+    10.974
+   ]
+  },
+  {
+   "k": "N",
+   "n": 38,
+   "text": "[serious] Dos. «Cualquier golpe de Estado no podrá escudarse en el Rey, es contra el Rey».",
+   "url": "jobs/golpe23f/voces/v38.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Cualquier golpe de Estado no podrá escudarse en el Rey, es contra el Rey",
+      "attrib": "Las seis frases · según el relato de la Zarzuela"
+     },
+     "at": "«Cualquier golpe de Estado no podr"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    23.04,
+    6.658
+   ]
+  },
+  {
+   "k": "N",
+   "n": 38,
+   "text": "[serious] Tres. «Hoy más que nunca, estoy dispuesto a cumplir el juramento a la Bandera. Por ello, muy conscientemente y pensando únicamente en España, te ordeno que retires todas las unidades que hayas movido».",
+   "url": "jobs/golpe23f/voces/v38.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/uniforme_espaldas.jpg",
+     "at": "Tres."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    29.698,
+    13.262
+   ]
+  },
+  {
+   "k": "N",
+   "n": 39,
+   "text": "[serious] Cuatro. «Te ordeno que digas a Tejero que deponga inmediatamente su actitud».",
+   "url": "jobs/golpe23f/voces/v39.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/valencia_tanques.jpg",
+     "at": "Cuatro."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    5.14
+   ]
+  },
+  {
+   "k": "N",
+   "n": 39,
+   "text": "[serious] Cinco. «Juro que ni abdicaré la Corona ni abandonaré España. Quien se subleve está dispuesto a provocar, y será responsable de ello, una nueva guerra civil».",
+   "url": "jobs/golpe23f/voces/v39.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Juro que ni abdicaré la Corona ni abandonaré España",
+      "attrib": "Quinto punto · según el relato de la Zarzuela"
+     },
+     "at": "«Juro que ni abdicaré la Corona ni"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    5.14,
+    10.983
+   ]
+  },
+  {
+   "k": "N",
+   "n": 39,
+   "text": "[serious] Y seis. «No dudo del amor a España de mis generales. Por España primero, y por la Corona después, te ordeno que cumplas cuanto te he dicho».",
+   "url": "jobs/golpe23f/voces/v39.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
+     "at": "Y seis."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    16.123,
+    10.028
+   ]
+  },
+  {
+   "k": "N",
+   "n": 39,
+   "text": "[serious] Esto es lo que, según la Zarzuela, el Rey dijo por teléfono a las una y veinte de la madrugada.\n\nDos cosas conviene decir ahora, con toda la frialdad que exige este oficio.",
+   "url": "jobs/golpe23f/voces/v39.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
+     "at": "Esto es lo que, según la Zarzuela,"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    26.151,
+    11.689
+   ]
+  },
+  {
+   "k": "N",
+   "n": 40,
+   "text": "[serious] La primera: es un texto extraordinario. Si lo dijo, lo dijo bien. Es un acto de autoridad, de claridad y de riesgo personal. Un Rey que se compromete a no huir y a no abdicar, que amenaza con la guerra civil, y que ordena a su capitán general que obedezca. Es, en el sentido más literal, una orden de rey.",
+   "url": "jobs/golpe23f/voces/v40.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/sastreria.jpg",
+     "at": "La primera: es un texto extraordin"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/zarzuela_noche.jpg",
+     "at": "Un Rey que se compromete a no huir"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "at": "Es, en el sentido más literal, una"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    22.245
+   ]
+  },
+  {
+   "k": "N",
+   "n": 40,
+   "text": "[serious] La segunda: es un texto de parte. Está en un documento anónimo, escrito por la Zarzuela, que no incluye la grabación. Y que se recoge, en aquel mismo momento, en un télex enviado a Valencia, del que la Zarzuela conserva fotocopia.",
+   "url": "jobs/golpe23f/voces/v40.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/telex_vacio.jpg",
+     "at": "Y que se recoge, en aquel mismo mo"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    22.245,
+    15.275
+   ]
+  },
+  {
+   "k": "N",
+   "n": 41,
+   "text": "[serious] Un télex es un documento. Y esa es la prueba más sólida de que algo así se dijo. Pero un télex no es una grabación. Y la Zarzuela no ha publicado nunca, que se sepa, ninguna grabación de esa conversación.",
+   "url": "jobs/golpe23f/voces/v41.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "at": "Un télex es un documento."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "at": "Y la Zarzuela no ha publicado nunc"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    13.851
+   ]
+  },
+  {
+   "k": "N",
+   "n": 41,
+   "text": "[serious] ¿Habría que fiarse de la versión del Rey? La respuesta prudente es: probablemente sí, porque coincide con lo que Milans hace después. Pero el motivo por el que coincide también cabe en la versión contraria: cuando un golpe se hunde, quien lo ha apoyado también ordena retirar los tanques.",
+   "url": "jobs/golpe23f/voces/v41.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "at": "La respuesta prudente es: probable"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
+     "at": "Pero el motivo por el que coincide"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    13.851,
+    17.669
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 42,
+   "text": "[serious] Es la madrugada del veinticuatro. Y Milans sigue sin retirar su bando.",
+   "url": "jobs/golpe23f/voces/v42.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/washington_1981.jpg",
+     "at": "Es la madrugada del veinticuatro."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    4.955
+   ]
+  },
+  {
+   "k": "N",
+   "n": 42,
+   "text": "[serious] A las dos y media, según el relato, Sabino llama a la Junta de Jefes de Estado Mayor para explicar la conversación. Milans le ha dicho que Tejero ya no le obedece.",
+   "url": "jobs/golpe23f/voces/v42.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/brunete_cuartel.jpg",
+     "at": "Milans le ha dicho que Tejero ya n"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    4.955,
+    10.077
+   ]
+  },
+  {
+   "k": "N",
+   "n": 42,
+   "text": "[serious] A las cuatro, hablan con Juste, el de la Brunete. Le dice a Sabino que no está seguro de tener la División con él.",
+   "url": "jobs/golpe23f/voces/v42.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/convoy_carretera.jpg",
+     "at": "A las cuatro, hablan con Juste, el"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    15.032,
+    8.217
+   ]
+  },
+  {
+   "k": "N",
+   "n": 42,
+   "text": "[serious] Piénsalo bien. A las cuatro de la madrugada, un general que manda la mayor unidad blindada de España reconoce que no sabe si sus propias tropas le obedecen.",
+   "url": "jobs/golpe23f/voces/v42.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/brunete_cuartel.jpg",
+     "at": "A las cuatro de la madrugada, un g"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    23.249,
+    8.831
+   ]
+  },
+  {
+   "k": "N",
+   "n": 43,
+   "text": "[serious] Y cuenta algo más. Horas antes, a las doce y media, ya le había dicho a Sabino que una unidad, la de la Policía Militar, «se le ha escapado». Y que al frente de ella va el comandante Pardo Zancada.",
+   "url": "jobs/golpe23f/voces/v43.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/manos_marcando.jpg",
+     "at": "Y cuenta algo más."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
+     "at": "Y que al frente de ella va el coma"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    13.201
+   ]
+  },
+  {
+   "k": "N",
+   "n": 43,
+   "text": "[serious] Pardo Zancada. Un nombre que se queda grabado. Porque ese comandante, con sus soldados, acabará entrando en el Congreso, y por eso habrá dos grupos de golpistas dentro, no uno.",
+   "url": "jobs/golpe23f/voces/v43.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/radios_jeep.jpg",
+     "at": "Porque ese comandante, con sus sol"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    13.201,
+    12.263
+   ]
+  },
+  {
+   "k": "N",
+   "n": 43,
+   "text": "[serious] De nuevo, el Rey vuelve a llamar a Milans. Le dice, según el relato, «que esto tiene que acabar de una vez». Y le sugiere que difunda un comunicado.",
+   "url": "jobs/golpe23f/voces/v43.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/manos_marcando.jpg",
+     "at": "De nuevo, el Rey vuelve a llamar a"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    25.464,
+    9.896
+   ]
+  },
+  {
+   "k": "N",
+   "n": 44,
+   "text": "[serious] Milans dice que va a dar un bando anulando el anterior. Se lo lee a Sabino por teléfono. Y vuelve a insistir en la «solución Armada».",
+   "url": "jobs/golpe23f/voces/v44.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/valencia_plaza.jpg",
+     "at": "Milans dice que va a dar un bando "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    8.96
+   ]
+  },
+  {
+   "k": "N",
+   "n": 44,
+   "text": "[serious] A las seis y diez de la mañana, hora española, llega un télex desde Valencia. Es el bando de anulación. Lo firma Milans. Dice que, «recibidas instrucciones dictadas por S.M. el Rey» y garantizado el orden, deja sin efecto el bando del día anterior. Agradece la colaboración. Y termina con dos vivas: «Viva el Rey. Viva siempre España».",
+   "url": "jobs/golpe23f/voces/v44.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "06:10 · Télex desde Valencia",
+      "role": "Bando de anulación firmado por Milans del Bosch"
+     },
+     "at": "A las seis y diez de la mañana, ho"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/valencia_tanques.jpg",
+     "at": "A las seis y diez de la mañana, ho"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/telex_vacio.jpg",
+     "at": "y garantizado el orden, deja sin e"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    8.96,
+    23.835
+   ]
+  },
+  {
+   "k": "N",
+   "n": 44,
+   "text": "[serious] Es difícil imaginar un final más expresivo de la ambigüedad. Milans, el hombre que ha sacado los tanques, retira su bando agradeciendo a todos «la comprensión de los motivos que produjeron la decisión». Y cierra con un viva al Rey.",
+   "url": "jobs/golpe23f/voces/v44.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "at": "Milans, el hombre que ha sacado lo"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    32.795,
+    14.805
+   ]
+  },
+  {
+   "k": "N",
+   "n": 45,
+   "text": "[serious] El golpe termina como empezó: invocando al Rey.",
+   "url": "jobs/golpe23f/voces/v45.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "at": "El golpe termina como empezó: invo"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 114.0
+  },
+  {
+   "k": "N",
+   "n": 46,
+   "text": "[serious] Hasta aquí, hemos seguido la versión de la Zarzuela y las notas de la Guardia Civil. Ahora vamos a mirar el otro lado. El servicio de inteligencia. El CESID.",
+   "url": "jobs/golpe23f/voces/v46.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d034_p1_c0.jpg",
+     "at": "Hasta aquí, hemos seguido la versi"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
+     "at": "El CESID."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    11.221
+   ]
+  },
+  {
+   "k": "N",
+   "n": 46,
+   "text": "[serious] El CESID es, en mil novecientos ochenta y uno, el servicio de información de la democracia. Joven, creado en mil novecientos setenta y siete, y heredero en parte de los servicios del régimen anterior.\n\nEn los documentos desclasificados hay dos informes que merece la pena leer despacio.",
+   "url": "jobs/golpe23f/voces/v46.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d034_p1_c1.jpg",
+     "at": "Joven, creado en mil novecientos s"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    11.221,
+    18.779
+   ]
+  },
+  {
+   "k": "N",
+   "n": 47,
+   "text": "[serious] El primero es un resumen de cómo actuó el CESID esa noche, escrito desde dentro. Y lo que cuenta es lo siguiente. El centro quedó «cortado bruscamente» de su mando natural, que era el Gobierno, secuestrado. Montó un centro de operaciones. Pasó a alerta «verde». Desplegó vehículos en los accesos a Madrid. Y envió a dos directivos a entrar en el Congreso para hablar con los ocupantes e intentar disuadirles.",
+   "url": "jobs/golpe23f/voces/v47.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d034_p1_c2.jpg",
+     "at": "El primero es un resumen de cómo a"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "at": "El centro quedó «cortado bruscamen"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d034_p2_c0.jpg",
+     "at": "Desplegó vehículos en los accesos "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    27.318
+   ]
+  },
+  {
+   "k": "N",
+   "n": 47,
+   "text": "[serious] Entre las recomendaciones que el CESID hizo a la Autoridad Militar figuran estas: que se asumiera el control y se diera un comunicado por los medios. Que se realizase una acción psicológica con megáfonos sobre los ocupantes del Congreso. Que se aislase la zona. Y que se previera la rendición.",
+   "url": "jobs/golpe23f/voces/v47.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "at": "Entre las recomendaciones que el C"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d034_p2_c1.jpg",
+     "at": "Que se realizase una acción psicol"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    27.318,
+    17.562
+   ]
+  },
+  {
+   "k": "N",
+   "n": 48,
+   "text": "[serious] Un servicio de inteligencia que, en teoría, actuó con eficacia y rapidez. Que a las seis y media preguntó a la policía, a la Guardia Civil, al Estado Mayor si sabían algo. Y todos le respondieron lo mismo: que no.\n\nNadie sabía nada.",
+   "url": "jobs/golpe23f/voces/v48.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d034_p2_c2.jpg",
+     "at": "Un servicio de inteligencia que, e"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
+     "at": "Y todos le respondieron lo mismo: "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    15.972
+   ]
+  },
+  {
+   "k": "N",
+   "n": 48,
+   "text": "[serious] Eso es lo que cuenta ese informe. Y es verosímil. Y es también exactamente lo que diría cualquier servicio que quiere quedar bien.\n\nPor suerte, existe un segundo informe. Y ese lo escribe el CESID, pero sobre sí mismo.",
+   "url": "jobs/golpe23f/voces/v48.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d034_p3_c0.jpg",
+     "at": "Y es también exactamente lo que di"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    15.972,
+    14.588
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 200.0
+  },
+  {
+   "k": "N",
+   "n": 49,
+   "text": "[serious] Se titula: «Informe sobre la participación de miembros de la AOME (CESID) en los hechos del veintitrés de febrero de mil novecientos ochenta y uno».\n\nLa AOME es la Agrupación Operativa de Misiones Especiales. La unidad de operaciones del CESID.\n\nEl documento es de ocho páginas. Y lo que dice, en su primer párrafo, es esto:",
+   "url": "jobs/golpe23f/voces/v49.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Informe sobre la participación de miembros de la AOME (CESID)",
+      "role": "8 páginas · Moncloa, documentos desclasificados"
+     },
+     "at": "Se titula: «Informe sobre la parti"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "at": "Se titula: «Informe sobre la parti"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 50,
+   "text": "[serious] «De las investigaciones realizadas se ha podido comprobar que algunos miembros de esta unidad participaron activamente en los hechos del veintitrés de febrero. Esta participación se concreta en número de seis personas que o bien conocían los hechos antes del veintitrés, o que planificaron un apoyo operativo que lo llevaron a efecto, y que posteriormente trataron de encubrir su participación activando una operación que justificara sus movimientos del día veintitrés».",
+   "url": "jobs/golpe23f/voces/v50.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p1_c0.jpg",
+     "at": "«De las investigaciones realizadas"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p1_c1.jpg",
+     "at": "Esta participación se concreta en "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    27.571
+   ]
+  },
+  {
+   "k": "N",
+   "n": 50,
+   "text": "[serious] Seis personas. Del servicio de inteligencia. Que conocían los hechos antes de que ocurrieran. O que ayudaron, con sus medios, a que ocurriesen. Y que después trataron de ocultarlo.",
+   "url": "jobs/golpe23f/voces/v50.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p1_c2.jpg",
+     "at": "Seis personas."
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p2_c0.jpg",
+     "at": "Que conocían los hechos antes de q"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    27.571,
+    12.669
+   ]
+  },
+  {
+   "k": "N",
+   "n": 51,
+   "text": "[serious] El informe da nombres. El capitán García Almenta. El capitán Gómez Iglesias. El sargento Miguel Sales. El cabo Monge Segura. Los cuatro, según el texto, «conocían los hechos concretos del veintitrés de febrero antes de que ocurrieran».",
+   "url": "jobs/golpe23f/voces/v51.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Según el informe de la AOME",
+      "items": [
+       [
+        "Capitán García Almenta",
+        "conocía los hechos"
+       ],
+       [
+        "Capitán Gómez Iglesias",
+        "conocía los hechos"
+       ],
+       [
+        "Sargento Miguel Sales",
+        "conocía los hechos"
+       ],
+       [
+        "Cabo Monge Segura",
+        "conocía los hechos"
+       ],
+       [
+        "Comandante Cortina",
+        "«no está comprobado»"
+       ]
+      ]
+     },
+     "at": "El informe da nombres."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
+     "at": "El informe da nombres."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    17.078
+   ]
+  },
+  {
+   "k": "N",
+   "n": 51,
+   "text": "[serious] Y el jefe de la unidad. El comandante José Luis Cortina.",
+   "url": "jobs/golpe23f/voces/v51.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p2_c1.jpg",
+     "at": "Y el jefe de la unidad."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    17.078,
+    4.156
+   ]
+  },
+  {
+   "k": "N",
+   "n": 51,
+   "text": "[serious] Sobre él, el informe es mucho más cuidadoso. Dice que «no está comprobado que lo supiera», pero que hay «indicios de que así fuera». Y añade que no se conoce ninguna actividad directa de Cortina en relación con los hechos del veintitrés.",
+   "url": "jobs/golpe23f/voces/v51.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "at": "Dice que «no está comprobado que l"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    21.235,
+    15.325
+   ]
+  },
+  {
+   "k": "N",
+   "n": 52,
+   "text": "[serious] Es decir. El propio CESID, en un informe interno, escribe que cuatro de sus hombres sabían de antemano lo que iba a ocurrir. Y que su jefe, quizá, también. Pero que no está comprobado.",
+   "url": "jobs/golpe23f/voces/v52.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 4,
+      "label": "hombres del CESID que sabían de antemano lo que iba a ocurrir"
+     },
+     "at": "Es decir."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
+     "at": "Es decir."
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p2_c2.jpg",
+     "at": "Pero que no está comprobado."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    13.264
+   ]
+  },
+  {
+   "k": "N",
+   "n": 52,
+   "text": "[serious] ¿Qué hicieron esos cuatro el veintitrés de febrero? El informe lo detalla. El capitán García Almenta dispuso de emisores, receptores y vehículos y los distribuyó al sargento Sales y a los cabos Monge y Moya, «para el apoyo de la columna que se dirigió a las Cortes». El capitán Gómez Iglesias se mantuvo en contacto con él y dirigió al cabo Monge «en la marcha hacia el Congreso». El sargento Sales y el cabo Moya hicieron «misiones de control en la zona del Congreso».",
+   "url": "jobs/golpe23f/voces/v52.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
+     "at": "El capitán García Almenta dispuso "
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p3_c0.jpg",
+     "at": "El capitán Gómez Iglesias se mantu"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    13.264,
+    30.816
+   ]
+  },
+  {
+   "k": "N",
+   "n": 53,
+   "text": "[serious] Una columna, hacia las Cortes. Con apoyo de transmisiones del servicio de inteligencia.",
+   "url": "jobs/golpe23f/voces/v53.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p3_c1.jpg",
+     "at": "Una columna, hacia las Cortes."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    5.55
+   ]
+  },
+  {
+   "k": "N",
+   "n": 53,
+   "text": "[serious] Y luego, lo del encubrimiento. «Fracasado el golpe de Estado, en la unidad se dio la orden de activar la Operación Míster. Se corrigieron fechas, con lo que se justificaban los movimientos del personal de la unidad el día veintitrés de febrero».\n\nOperación Míster. Una operación que existía en papeles y que, retocada, servía de coartada.\n\nY el día veinticuatro, el comandante Cortina reunió a esos cuatro hombres para activarla.",
+   "url": "jobs/golpe23f/voces/v53.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Operación Míster",
+      "role": "Se corrigieron fechas para justificar los movimientos del 23-F"
+     },
+     "at": "Operación Míster."
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p3_c2.jpg",
+     "at": "Se corrigieron fechas, con lo que "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    5.55,
+    28.21
+   ]
+  },
+  {
+   "k": "N",
+   "n": 54,
+   "text": "[serious] Después, por orden de la Superioridad, el jefe de la unidad, los dos capitanes, el sargento y el cabo causan baja en la unidad. Todos.",
+   "url": "jobs/golpe23f/voces/v54.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p4_c0.jpg",
+     "at": "Después, por orden de la Superiori"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "at": "Todos."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    10.173
+   ]
+  },
+  {
+   "k": "N",
+   "n": 54,
+   "text": "[serious] Dos cosas más. La primera: el informe nunca dice que el CESID, como institución, organizase o conociese el golpe. Dice lo contrario: que lo investigó y apartó a los responsables. La segunda: también dice que, aparte de ellos, «algunos otros miembros de la unidad adoptaron posturas de solidaridad con los que participaron el veintitrés de febrero».",
+   "url": "jobs/golpe23f/voces/v54.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p4_c1.jpg",
+     "at": "Dice lo contrario: que lo investig"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    10.173,
+    24.471
+   ]
+  },
+  {
+   "k": "N",
+   "n": 54,
+   "text": "[serious] Es decir. Hubo una corriente dentro del servicio que no se escandalizó con el golpe.",
+   "url": "jobs/golpe23f/voces/v54.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "at": "Es decir."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    34.644,
+    5.596
+   ]
+  },
+  {
+   "k": "N",
+   "n": 55,
+   "text": "[serious] ¿Sabía el director del CESID? ¿Sabía el Gobierno? ¿Sabía el Rey?",
+   "url": "jobs/golpe23f/voces/v55.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p4_c2.jpg",
+     "at": "¿Sabía el director del CESID?"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    4.725
+   ]
+  },
+  {
+   "k": "N",
+   "n": 55,
+   "text": "[serious] Los papeles no lo dicen. El informe de la AOME tiene el valor de lo que es: una prueba documental, desde dentro, de que el golpe no nació solo en un cuartel.\n\nY, en esa lectura, el título de este documental ya no es una pregunta retórica.",
+   "url": "jobs/golpe23f/voces/v55.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Los papeles no lo dicen",
+      "role": "¿Sabía el director del CESID? ¿El Gobierno? ¿El Rey?"
+     },
+     "at": "Los papeles no lo dicen."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    4.725,
+    15.755
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 30.0
+  },
+  {
+   "k": "N",
+   "n": 56,
+   "text": "[serious] Hay una nota más. Y es la que más ruido hizo en la prensa cuando se publicó.",
+   "url": "jobs/golpe23f/voces/v56.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d112_p1_c0.jpg",
+     "at": "Hay una nota más."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    5.024
+   ]
+  },
+  {
+   "k": "N",
+   "n": 56,
+   "text": "[serious] Es de mil novecientos ochenta y dos. El cinco de febrero. Catorce días antes de que empiece el juicio. Es una «nota interior» de las que circulan dentro del servicio. Se titula «Sobre entrevistas de Su Majestad el Rey con militares implicados en el veintitrés efe».",
+   "url": "jobs/golpe23f/voces/v56.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "5 de febrero de 1982",
+      "role": "Nota interior · 14 días antes del juicio"
+     },
+     "at": "Es de mil novecientos ochenta y do"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prensa_quiosco.jpg",
+     "at": "Es una «nota interior»"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    5.024,
+    18.28
+   ]
+  },
+  {
+   "k": "N",
+   "n": 56,
+   "text": "[serious] Lo que dice, en esencia, es que en algunos núcleos cualificados de opinión castrense, e incluso en ambientes militares de la capital, se da por seguro que ha habido entrevistas confidenciales y discretas del Rey con algunas de las principales figuras del intento de golpe.",
+   "url": "jobs/golpe23f/voces/v56.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d112_p1_c1.jpg",
+     "at": "Lo que dice, en esencia, es que en"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    23.304,
+    16.296
+   ]
+  },
+  {
+   "k": "N",
+   "n": 57,
+   "text": "[serious] Concretamente, dice la nota, se asegura que alguien muy importante de la Casa Real se ha entrevistado con el general Armada para matizar comportamientos relativos a la vista oral del proceso. Y que, cuando se quiso hacer lo mismo con Milans del Bosch, este exigió que fuera el propio Rey en persona, sin intermediarios.",
+   "url": "jobs/golpe23f/voces/v57.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d112_p1_c2.jpg",
+     "at": "Concretamente, dice la nota, se as"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "at": "Y que, cuando se quiso hacer lo mi"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    19.981
+   ]
+  },
+  {
+   "k": "N",
+   "n": 57,
+   "text": "[serious] Y la nota añade que, en esos círculos, se asegura que lo que se pretende, por encima de todo, es que la Corona no salga lesionada del proceso.",
+   "url": "jobs/golpe23f/voces/v57.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/prensa_quiosco.jpg",
+     "at": "Y la nota añade que, en esos círcu"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    19.981,
+    8.979
+   ]
+  },
+  {
+   "k": "N",
+   "n": 58,
+   "text": "[serious] Dos cosas.",
+   "url": "jobs/golpe23f/voces/v58.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
+     "at": "Dos cosas."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    1.149
+   ]
+  },
+  {
+   "k": "N",
+   "n": 58,
+   "text": "[serious] La primera. Es un rumor. La propia nota habla de rumor, y aclara que no es una opinión popular, sino de círculos cualificados y restringidos. El autor no dice que sea cierto. Dice que lo cree la gente que importa. Y que, aunque no fuera cierto, el rumor es grave.",
+   "url": "jobs/golpe23f/voces/v58.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "at": "El autor no dice que sea cierto."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    1.149,
+    19.093
+   ]
+  },
+  {
+   "k": "N",
+   "n": 58,
+   "text": "[serious] La segunda. Es el documento que más directamente habla de esos contactos de la Casa Real con los procesados antes del juicio. Y no prueba nada. Solo dice que alguien que escribe para el servicio de inteligencia lo considera lo bastante serio como para elevarlo a un nivel superior.",
+   "url": "jobs/golpe23f/voces/v58.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/prensa_quiosco.jpg",
+     "at": "La segunda."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
+     "at": "Y no prueba nada."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    20.242,
+    17.678
+   ]
+  },
+  {
+   "k": "N",
+   "n": 59,
+   "text": "[serious] ¿Hubo entrevistas del Rey con Milans y Armada antes del juicio? No lo sabemos. No hay ningún documento que lo pruebe. Lo único que se puede afirmar es que, en febrero de mil novecientos ochenta y dos, dentro del servicio de inteligencia, se creía que sí. Y se consideraba lo bastante serio como para elevarlo.",
+   "url": "jobs/golpe23f/voces/v59.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "at": "¿Hubo entrevistas del Rey con Mila"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
+     "at": "Lo único que se puede afirmar es q"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 60,
+   "text": "[serious] Hay un último documento de la Zarzuela. Mucho más extraño que todos los anteriores.",
+   "url": "jobs/golpe23f/voces/v60.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "14 de diciembre de 1981",
+      "role": "Carta de Sabino Fernández Campo al director del CESID"
+     },
+     "at": "Hay un último documento de la Zarz"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p1_c0.jpg",
+     "at": "Hay un último documento de la Zarz"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    5.518
+   ]
+  },
+  {
+   "k": "N",
+   "n": 60,
+   "text": "[serious] Es una carta del catorce de diciembre de mil novecientos ochenta y uno, firmada por Sabino Fernández Campo. Va dirigida al director del CESID, Emilio Alonso Manglano. Dice, en esencia, que le envía, para su conocimiento, el guion que sirvió de base para la reunión que el Rey tuvo el sábado anterior con el presidente del Gobierno, el ministro de Defensa y la Junta de Jefes de Estado Mayor.",
+   "url": "jobs/golpe23f/voces/v60.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p1_c1.jpg",
+     "at": "Dice, en esencia, que le envía, pa"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    5.518,
+    25.682
+   ]
+  },
+  {
+   "k": "N",
+   "n": 61,
+   "text": "[serious] Y a continuación, que también le envía fotocopia de dos tarjetas de una sastrería, «El Corte Español», donde se ve que, leídas verticalmente las letras iniciales de las frases de la primera, aparece el nombre de Tejero. Y añade que lo envía por indicación del Rey.",
+   "url": "jobs/golpe23f/voces/v61.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p7_c0.jpg",
+     "at": "Y a continuación, que también le e"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p7_c1.jpg",
+     "at": "Y añade que lo envía por indicació"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    16.225
+   ]
+  },
+  {
+   "k": "N",
+   "n": 61,
+   "text": "[serious] Una tarjeta de una sastrería. En la que las primeras letras de cada línea forman, de arriba abajo, un nombre.",
+   "url": "jobs/golpe23f/voces/v61.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p7_c2.jpg",
+     "at": "Una tarjeta de una sastrería."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    16.225,
+    7.436
+   ]
+  },
+  {
+   "k": "N",
+   "n": 61,
+   "text": "[serious] Es la clase de cosa que parece un chiste. Y que, enviada por el secretario general del Rey al director del servicio de inteligencia, indica una cosa: que en la Zarzuela, diez meses después del golpe, se tomaban en serio la posibilidad de un mensaje oculto.",
+   "url": "jobs/golpe23f/voces/v61.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/sastreria.jpg",
+     "at": "Es la clase de cosa que parece un "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "at": "Y que, enviada por el secretario g"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    23.661,
+    15.619
+   ]
+  },
+  {
+   "k": "N",
+   "n": 62,
+   "text": "[serious] Pero la carta tiene más valor por su segunda parte. El guion de la reunión. Varias páginas preparadas para que el Rey hablase con el Gobierno y con los jefes del Ejército.",
+   "url": "jobs/golpe23f/voces/v62.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p2_c0.jpg",
+     "at": "Pero la carta tiene más valor por "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "at": "Varias páginas preparadas para que"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    10.469
+   ]
+  },
+  {
+   "k": "N",
+   "n": 62,
+   "text": "[serious] Está redactado en primera persona, en boca del Rey. Y hay que leerlo con cuidado, porque muestra el tono con el que la Corona se dirigía a los mandos, diez meses después.",
+   "url": "jobs/golpe23f/voces/v62.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p2_c1.jpg",
+     "at": "Y hay que leerlo con cuidado, porq"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    10.469,
+    10.811
+   ]
+  },
+  {
+   "k": "N",
+   "n": 63,
+   "text": "[serious] Dice, en esencia, que las Fuerzas Armadas vencedoras en una triste guerra civil, que no obtuvieron beneficios destacados después de su victoria, y que durante cuarenta años sirvieron a España con espíritu de sacrificio, estaban acostumbradas al mayor respeto, a la más destacada consideración. Y que la libertad de expresión de los medios de comunicación, el revanchismo de las opiniones y los cambios en el tratamiento de los temas militares han tenido que causar sorpresa y conmoción en los militares.",
+   "url": "jobs/golpe23f/voces/v63.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p2_c2.jpg",
+     "at": "Dice, en esencia, que las Fuerzas "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
+     "at": "Y que la libertad de expresión de "
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 64,
+   "text": "[serious] Y más adelante, dice que el rigor y la rapidez con que se enjuician las desviaciones de los miembros de las Fuerzas Armadas o de las de Orden Público no se corresponden con el juicio que merecen las conductas censurables de otros sectores de la sociedad española.",
+   "url": "jobs/golpe23f/voces/v64.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p3_c0.jpg",
+     "at": "Y más adelante, dice que el rigor "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    15.357
+   ]
+  },
+  {
+   "k": "N",
+   "n": 64,
+   "text": "[serious] Léelo otra vez. Es un guion para que el Rey, diez meses después de un golpe de Estado, diga a los jefes militares que entiende su malestar. Y que a los militares, a veces, se les juzga con más rigor que a otros.",
+   "url": "jobs/golpe23f/voces/v64.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "at": "Léelo otra vez."
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p3_c1.jpg",
+     "at": "Es un guion para que el Rey, diez "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
+     "at": "Y que a los militares, a veces, se"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    15.357,
+    13.683
+   ]
+  },
+  {
+   "k": "N",
+   "n": 65,
+   "text": "[serious] Sería injusto concluir de ahí que el Rey simpatizaba con los golpistas. El mismo guion recuerda que quien más debe estar sujeto a la disciplina, más responsable debe ser de sus actos. Y apuesta por la comunicación con los mandos.",
+   "url": "jobs/golpe23f/voces/v65.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p3_c2.jpg",
+     "at": "Sería injusto concluir de ahí que "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/tv_mensaje.jpg",
+     "at": "Y apuesta por la comunicación con "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    14.707
+   ]
+  },
+  {
+   "k": "N",
+   "n": 65,
+   "text": "[serious] Pero sería igualmente injusto decir que es un documento neutro. Es el de un Rey que, en diciembre de mil novecientos ochenta y uno, cuida mucho cómo habla al Ejército.",
+   "url": "jobs/golpe23f/voces/v65.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/uniforme_espaldas.jpg",
+     "at": "Es el de un Rey que, en diciembre "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    14.707,
+    10.653
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.2,
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/juicio_militar.jpg"
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 66,
+   "text": "[serious] El diecinueve de febrero de mil novecientos ochenta y dos comienza el juicio. Ante el Consejo Supremo de Justicia Militar. Treinta y tres procesados, casi todos militares.",
+   "url": "jobs/golpe23f/voces/v66.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "19 de febrero de 1982",
+      "role": "Comienza el juicio · 33 procesados · Consejo Supremo de Justicia Militar"
+     },
+     "at": "El diecinueve de febrero de mil no"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/juicio_militar.jpg",
+     "at": "El diecinueve de febrero de mil no"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    11.488
+   ]
+  },
+  {
+   "k": "N",
+   "n": 66,
+   "text": "[serious] Los documentos desclasificados incluyen notas informativas que resumían, jornada a jornada, cómo iba la vista oral.",
+   "url": "jobs/golpe23f/voces/v66.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/armada_escalinata.jpg",
+     "at": "Los documentos desclasificados inc"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    11.488,
+    7.837
+   ]
+  },
+  {
+   "k": "N",
+   "n": 66,
+   "text": "[serious] Una de ellas, de primeros de marzo, cuenta un incidente. El presidente del Tribunal deniega la lectura de un artículo de prensa que el defensor de uno de los procesados quería incorporar. Y, ante las protestas de los letrados, el presidente ordena que las protestas consten en acta y no admite discusión sobre sus facultades.",
+   "url": "jobs/golpe23f/voces/v66.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/juicio_militar.jpg",
+     "at": "Y, ante las protestas de los letra"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    19.325,
+    20.195
+   ]
+  },
+  {
+   "k": "N",
+   "n": 67,
+   "text": "[serious] El tribunal condena el tres de junio de mil novecientos ochenta y dos. Milans del Bosch y Tejero, a treinta años. Armada, según la prensa de la época y según la historiografía, a seis. La sentencia provoca una fuerte polémica. Y se recurre.",
+   "url": "jobs/golpe23f/voces/v67.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Sentencia · 3 de junio de 1982",
+      "items": [
+       [
+        "Milans del Bosch",
+        "30 años"
+       ],
+       [
+        "Tejero",
+        "30 años"
+       ],
+       [
+        "Armada",
+        "6 años (según la prensa de la época)"
+       ]
+      ]
+     },
+     "at": "El tribunal condena el tres de jun"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prision_puerta.jpg",
+     "at": "El tribunal condena el tres de jun"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 68,
+   "text": "[serious] Y el Tribunal Supremo, en mil novecientos ochenta y tres, eleva las penas. Armada, Milans y Tejero, treinta años cada uno. Es la sentencia que sitúa al antiguo secretario general de la Casa del Rey entre los tres cabecillas.",
+   "url": "jobs/golpe23f/voces/v68.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Tribunal Supremo · 1983",
+      "items": [
+       [
+        "Armada",
+        "30 años"
+       ],
+       [
+        "Milans del Bosch",
+        "30 años"
+       ],
+       [
+        "Tejero",
+        "30 años"
+       ]
+      ]
+     },
+     "at": "Y el Tribunal Supremo, en mil nove"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/juicio_militar.jpg",
+     "at": "Y el Tribunal Supremo, en mil nove"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    15.009
+   ]
+  },
+  {
+   "k": "N",
+   "n": 68,
+   "text": "[serious] Después, los indultos. Armada sale de prisión en mil novecientos ochenta y ocho, por indulto. Milans del Bosch, por razones de salud, poco después. Y Tejero, el último, en mil novecientos noventa y seis, tras quince años de condena.",
+   "url": "jobs/golpe23f/voces/v68.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/prision_puerta.jpg",
+     "at": "Después, los indultos."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    15.009,
+    16.111
+   ]
+  },
+  {
+   "k": "N",
+   "n": 69,
+   "text": "[serious] Treinta y tres procesados. Una sola tesis oficial: tres cabecillas, un puñado de ejecutores. Y una pregunta que nunca se contestó en sede judicial: quién más lo sabía.",
+   "url": "jobs/golpe23f/voces/v69.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 33,
+      "label": "procesados · tres cabecillas y un puñado de ejecutores"
+     },
+     "at": "Treinta y tres procesados."
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 114.0
+  },
+  {
+   "k": "N",
+   "n": 70,
+   "text": "[serious] Con lo que tenemos, podemos ahora ordenar las grandes hipótesis. Una por una. Con lo que las apoya y con lo que las desmiente.",
+   "url": "jobs/golpe23f/voces/v70.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "at": "Con lo que tenemos, podemos ahora "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    8.295
+   ]
+  },
+  {
+   "k": "N",
+   "n": 70,
+   "text": "[serious] Primera hipótesis: el Rey fue el instigador, o al menos lo supo y lo consintió.",
+   "url": "jobs/golpe23f/voces/v70.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Primera hipótesis",
+      "role": "El Rey fue el instigador, o lo supo y lo consintió"
+     },
+     "at": "Primera hipótesis: el Rey fue el i"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
+     "at": "Primera hipótesis: el Rey fue el i"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    8.295,
+    6.15
+   ]
+  },
+  {
+   "k": "N",
+   "n": 70,
+   "text": "[serious] Lo que la apoya: que Armada fue su preceptor y su secretario general. Que varios golpistas dijeron actuar en su nombre. Y que la nota del CESID de mil novecientos ochenta y dos recoge el rumor de entrevistas confidenciales antes del juicio, y de un empeño por que la Corona saliera indemne.",
+   "url": "jobs/golpe23f/voces/v70.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
+     "at": "Y que la nota del CESID de mil nov"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    14.446,
+    17.554
+   ]
+  },
+  {
+   "k": "N",
+   "n": 71,
+   "text": "[serious] Lo que la desmiente: el relato de la Zarzuela. Las llamadas a las capitanías. El télex de las diez y media. La orden a Milans. Y que, entre los papeles, no consta ninguna prueba aportada por Milans ni por Tejero de que el Rey lo supiera.",
+   "url": "jobs/golpe23f/voces/v71.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/zarzuela_noche.jpg",
+     "at": "Lo que la desmiente: el relato de "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/uniforme_espaldas.jpg",
+     "at": "Y que, entre los papeles, no const"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    16.216
+   ]
+  },
+  {
+   "k": "N",
+   "n": 71,
+   "text": "[serious] El veredicto de los papeles: no hay ninguna prueba documental de que el Rey instigase el golpe. Y hay varias, parciales, y en buena parte procedentes de la propia Zarzuela, de que lo combatió. Pero no hay ninguna grabación de sus llamadas. Y esa ausencia deja abierta, para quien quiera, la puerta.",
+   "url": "jobs/golpe23f/voces/v71.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Veredicto de los papeles",
+      "role": "Ninguna prueba documental de que el Rey instigase el golpe"
+     },
+     "at": "El veredicto de los papeles: no ha"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/zarzuela_noche.jpg",
+     "at": "Y hay varias, parciales, y en buen"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    16.216,
+    18.744
+   ]
+  },
+  {
+   "k": "N",
+   "n": 72,
+   "text": "[serious] Segunda hipótesis: Armada era el cerebro.",
+   "url": "jobs/golpe23f/voces/v72.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Segunda hipótesis",
+      "role": "Armada era el cerebro"
+     },
+     "at": "Segunda hipótesis: Armada era el c"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/avion_pista.jpg",
+     "at": "Segunda hipótesis: Armada era el c"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    3.596
+   ]
+  },
+  {
+   "k": "N",
+   "n": 72,
+   "text": "[serious] Lo que la apoya: la contraseña. El avión. Que Milans, en las llamadas de aquella noche, insiste una y otra vez en la «solución Armada». Y que el Tribunal Supremo acabó condenándole a treinta años por rebelión militar.",
+   "url": "jobs/golpe23f/voces/v72.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/armada_escalinata.jpg",
+     "at": "Y que el Tribunal Supremo acabó co"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    3.596,
+    15.003
+   ]
+  },
+  {
+   "k": "N",
+   "n": 72,
+   "text": "[serious] Lo que la limita: la defensa de Armada sostuvo siempre que solo quiso mediar, y no logró convencer a los jueces. Y, según la Zarzuela, el Rey le negó el acceso a Palacio. Eso es compatible con dos cosas: con que Armada no tuviese el aval del Rey, y con que el Rey sospechase de él.",
+   "url": "jobs/golpe23f/voces/v72.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/avion_pista.jpg",
+     "at": "Y, según la Zarzuela, el Rey le ne"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    18.599,
+    18.601
+   ]
+  },
+  {
+   "k": "N",
+   "n": 73,
+   "text": "[serious] Tercera hipótesis: el CESID participó en el golpe.\n\nLo que la apoya: el informe de la AOME. Seis personas. Cuatro con conocimiento previo. Un jefe con indicios. Una operación para encubrir.",
+   "url": "jobs/golpe23f/voces/v73.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Tercera hipótesis",
+      "role": "El CESID participó en el golpe"
+     },
+     "at": "Tercera hipótesis: el CESID partic"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
+     "at": "Tercera hipótesis: el CESID partic"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    12.318
+   ]
+  },
+  {
+   "k": "N",
+   "n": 73,
+   "text": "[serious] Lo que la limita: que el propio CESID lo investigó, lo documentó y apartó a los responsables. Y que el informe dice que no se conoce actividad directa de Cortina el día veintitrés.",
+   "url": "jobs/golpe23f/voces/v73.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "at": "Lo que la limita: que el propio CE"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    12.318,
+    13.63
+   ]
+  },
+  {
+   "k": "N",
+   "n": 73,
+   "text": "[serious] El veredicto de los papeles: el golpe tuvo ayudas dentro del servicio de inteligencia. Eso lo reconoce el propio servicio. Lo que no está probado es que esas ayudas fueran una política de la institución.",
+   "url": "jobs/golpe23f/voces/v73.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "at": "El veredicto de los papeles: el go"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    25.948,
+    12.452
+   ]
+  },
+  {
+   "k": "N",
+   "n": 74,
+   "text": "[serious] Cuarta hipótesis: había un doble plan. Un golpe «duro», el de Tejero y Milans, y un golpe «blando», el de Armada. Y cada uno creía que servía al otro.",
+   "url": "jobs/golpe23f/voces/v74.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Cuarta hipótesis",
+      "role": "Un doble plan: golpe «duro» y golpe «blando»"
+     },
+     "at": "Cuarta hipótesis: había un doble p"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
+     "at": "Cuarta hipótesis: había un doble p"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    12.339
+   ]
+  },
+  {
+   "k": "N",
+   "n": 74,
+   "text": "[serious] Lo que la apoya: la confusión de las primeras horas. La insistencia de Milans en la «solución Armada». Y que Tejero rechazara lo que Armada le ofreció, porque no era lo que esperaba.",
+   "url": "jobs/golpe23f/voces/v74.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "at": "La insistencia de Milans en la «so"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    12.339,
+    12.249
+   ]
+  },
+  {
+   "k": "N",
+   "n": 74,
+   "text": "[serious] Lo que la limita: que ningún documento prueba un plan coordinado así. Es, eso sí, una hipótesis con la que encajan muchas de las piezas. No es una prueba. Pero ayuda a entender por qué Milans vacila y por qué Armada insiste.",
+   "url": "jobs/golpe23f/voces/v74.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
+     "at": "Es, eso sí, una hipótesis con la q"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    24.587,
+    15.493
+   ]
+  },
+  {
+   "k": "N",
+   "n": 75,
+   "text": "[serious] Y una quinta. La de las influencias exteriores. Se cita a menudo que Alexander Haig, entonces secretario de Estado norteamericano, habría dicho que lo del Congreso era un asunto interno de España.",
+   "url": "jobs/golpe23f/voces/v75.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Quinta hipótesis",
+      "role": "Influencias exteriores"
+     },
+     "at": "Y una quinta."
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d138_p1_c0.jpg",
+     "at": "Y una quinta."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    13.357
+   ]
+  },
+  {
+   "k": "N",
+   "n": 75,
+   "text": "[serious] Es una frase muy repetida. Pero aunque fuera cierta, no dice quién sabía qué dentro de España. Dice, como mucho, cuál fue la primera reacción de Washington. Y que Washington rectificó pronto.",
+   "url": "jobs/golpe23f/voces/v75.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d138_p1_c1.jpg",
+     "at": "Es una frase muy repetida."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    13.357,
+    14.003
+   ]
+  },
+  {
+   "k": "B"
+  },
+  {
+   "k": "N",
+   "n": 76,
+   "text": "[serious] Y ahora, lo que falta.\n\nFíjate en esta lista. Porque el valor de un archivo desclasificado no está solo en lo que enseña. También en lo que no.",
+   "url": "jobs/golpe23f/voces/v76.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
+     "at": "Y ahora, lo que falta."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    9.656
+   ]
+  },
+  {
+   "k": "N",
+   "n": 76,
+   "text": "[serious] En lo publicado no hay grabaciones de las llamadas del Rey. Ni las conversaciones completas entre la Zarzuela, la Moncloa y los mandos militares. No está el sumario completo. Y no hemos encontrado ningún documento que identifique a esos «otros» de los que se habló.",
+   "url": "jobs/golpe23f/voces/v76.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Lo que falta",
+      "items": [
+       [
+        "Llamadas del Rey",
+        "sin grabaciones"
+       ],
+       [
+        "Zarzuela · Moncloa · mandos",
+        "sin conversaciones completas"
+       ],
+       [
+        "Sumario judicial",
+        "no publicado completo"
+       ],
+       [
+        "Los «otros»",
+        "ningún documento los identifica"
+       ]
+      ]
+     },
+     "at": "En lo publicado no hay grabaciones"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "at": "Ni las conversaciones completas en"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    9.657,
+    16.343
+   ]
+  },
+  {
+   "k": "N",
+   "n": 77,
+   "text": "[serious] Y hay un dato más, que no se debería ignorar. Una parte de lo publicado es anónimo, o no lleva fecha ni membrete. No siempre se sabe quién lo redactó, ni por qué. El único contexto es quién lo custodiaba.",
+   "url": "jobs/golpe23f/voces/v77.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
+     "at": "Y hay un dato más, que no se deber"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "at": "No siempre se sabe quién lo redact"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    14.153
+   ]
+  },
+  {
+   "k": "N",
+   "n": 77,
+   "text": "[serious] Es decir. Estamos ante un archivo que confirma buena parte de la narrativa que ya tenía la historiografía. Que la matiza en algunos puntos. Y que deja intactas las tres preguntas que de verdad importan.",
+   "url": "jobs/golpe23f/voces/v77.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
+     "at": "Estamos ante un archivo que confir"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    14.153,
+    12.727
+   ]
+  },
+  {
+   "k": "N",
+   "n": 78,
+   "text": "[serious] Una. Quiénes eran esos «otros».\n\nDos. Qué le dijo exactamente Armada al Rey esa tarde.\n\nY tres. Qué sabía el CESID, no cuatro de sus hombres, sino su dirección.",
+   "url": "jobs/golpe23f/voces/v78.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Tres preguntas abiertas",
+      "items": [
+       [
+        "1",
+        "Quiénes eran esos «otros»"
+       ],
+       [
+        "2",
+        "Qué le dijo Armada al Rey esa tarde"
+       ],
+       [
+        "3",
+        "Qué sabía la dirección del CESID"
+       ]
+      ]
+     },
+     "at": "Una."
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "M",
+   "secs": 3.4,
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg"
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 100.0
+  },
+  {
+   "k": "N",
+   "n": 79,
+   "text": "[serious] Hay una forma cómoda de acabar este documental. Decir que el Rey salvó la democracia. O decir que el Rey fue el cerebro del golpe. Cada una de las dos frases tiene muchos seguidores. Y las dos son más fáciles de decir que lo que dicen los papeles.",
+   "url": "jobs/golpe23f/voces/v79.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/equipo_tve.jpg",
+     "at": "Hay una forma cómoda de acabar est"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/tv_mensaje.jpg",
+     "at": "Cada una de las dos frases tiene m"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    17.488
+   ]
+  },
+  {
+   "k": "N",
+   "n": 79,
+   "text": "[serious] Porque lo que dicen los papeles es esto.",
+   "url": "jobs/golpe23f/voces/v79.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "at": "Porque lo que dicen los papeles es"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    17.488,
+    3.167
+   ]
+  },
+  {
+   "k": "N",
+   "n": 79,
+   "text": "[serious] Que el Rey, según el relato de la Zarzuela, tomó pronto decisiones que cerraban el paso a la solución Armada: le negó el acceso a Palacio, puso por delante a la Junta de Jefes de Estado Mayor, ordenó mantener la legalidad. Y que, a la una y veinte de la madrugada, dio a Milans una orden que, si se cumplió, acabó con el golpe.",
+   "url": "jobs/golpe23f/voces/v79.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "at": "Que el Rey, según el relato de la "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
+     "at": "Y que, a la una y veinte de la mad"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    20.654,
+    21.346
+   ]
+  },
+  {
+   "k": "N",
+   "n": 80,
+   "text": "[serious] Que a pesar de eso, tardó casi siete horas en dirigirse a los españoles. Y que, después, entre el golpe y el juicio, circuló el rumor de contactos que nadie ha podido probar ni desmentir.",
+   "url": "jobs/golpe23f/voces/v80.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "at": "Que a pesar de eso, tardó casi sie"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "at": "Y que, después, entre el golpe y e"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    12.521
+   ]
+  },
+  {
+   "k": "N",
+   "n": 80,
+   "text": "[serious] Que Armada, su antiguo preceptor, no fue un mediador inocente, según el tribunal que lo condenó por rebelión militar. Y que, sin embargo, salió de prisión cinco años después.",
+   "url": "jobs/golpe23f/voces/v80.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "at": "Y que, sin embargo, salió de prisi"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    12.521,
+    11.688
+   ]
+  },
+  {
+   "k": "N",
+   "n": 80,
+   "text": "[serious] Que el servicio de inteligencia tuvo seis hombres implicados y lo reconoció en un informe interno. Y que no se sabe del todo hasta dónde llegaba la cadena.",
+   "url": "jobs/golpe23f/voces/v80.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "at": "Y que no se sabe del todo hasta dó"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    24.21,
+    9.392
+   ]
+  },
+  {
+   "k": "N",
+   "n": 80,
+   "text": "[serious] Y que cuarenta y cinco años después, la respuesta a «¿quién sabía qué?» sigue siendo la misma. Más de lo que se dice. Menos de lo que se teme.",
+   "url": "jobs/golpe23f/voces/v80.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "at": "Y que cuarenta y cinco años despué"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    33.602,
+    10.078
+   ]
+  },
+  {
+   "k": "N",
+   "n": 81,
+   "text": "[serious] Esto es lo que se puede afirmar: hubo un golpe, tuvo ayudas, y el Rey acabó oponiéndose a él. Todo lo demás es todavía discusión.",
+   "url": "jobs/golpe23f/voces/v81.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "at": "Esto es lo que se puede afirmar: h"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    9.358
+   ]
+  },
+  {
+   "k": "N",
+   "n": 81,
+   "text": "[serious] Si has llegado hasta aquí, tienes en las manos, igual que nosotros, los mismos documentos. Los puedes leer en la web de La Moncloa. Tienes sus números. Tienes sus páginas.",
+   "url": "jobs/golpe23f/voces/v81.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "at": "Si has llegado hasta aquí, tienes "
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Léelos tú mismo",
+      "role": "lamoncloa.gob.es · documentos desclasificados del 23-F"
+     },
+     "at": "Los puedes leer en la web de La Mo"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    9.358,
+    11.166
+   ]
+  },
+  {
+   "k": "N",
+   "n": 81,
+   "text": "[serious] Te queda una pregunta. La que hacemos al final de cada documental, y esta vez con más motivo.",
+   "url": "jobs/golpe23f/voces/v81.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "at": "Te queda una pregunta."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    20.524,
+    6.351
+   ]
+  },
+  {
+   "k": "N",
+   "n": 81,
+   "text": "[serious] De todo lo que has visto, ¿qué parte de la historia crees que se sigue sin contar? Te leemos en los comentarios.\n\nY si quieres seguir con nosotros, suscríbete. Aquí no hay consignas. Solo documentos, testimonios y la obligación de distinguirlos.",
+   "url": "jobs/golpe23f/voces/v81.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "at": "Te leemos en los comentarios."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    26.874,
+    15.846
+   ]
+  }
+ ]
 }

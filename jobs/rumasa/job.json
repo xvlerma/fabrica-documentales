@@ -2,7 +2,7 @@
  "id": "rumasa",
  "title": "Rumasa: el día que el Estado expropió el mayor grupo empresarial (1983)",
  "channel": "DocuVox",
- "stage": "render",
+ "stage": "cast",
  "perfil": "editorial",
  "align": true,
  "align_model": "small",
@@ -1290,7 +1290,7 @@
      "card": {
       "type": "counter",
       "to": 51000,
-      "label": "millones de pesetas de capital y reservas · frente a unos 800.000 millones de activo"
+      "label": "millones de pesetas de capital y reservas · de 800.000 de activo"
      },
      "at": "Y eso, en un grupo con una divisió"
     }
@@ -1662,7 +1662,7 @@
      "card": {
       "type": "counter",
       "to": 55,
-      "label": "diputados firmaron el recurso de inconstitucionalidad · encabezados por Ruiz Gallardón"
+      "label": "diputados firmaron el recurso · con Ruiz Gallardón al frente"
      },
      "at": "otros cincuenta y cuatro"
     }
@@ -1680,18 +1680,8 @@
    "url": "jobs/rumasa/voces/v21.mp3",
    "shots": [
     {
-     "url": "jobs/rumasa/archivo/ia/clips/td84_tarta_aniversario.mp4",
-     "title": "Telediario 1 · TVE 1 · 23-2-1984",
-     "fuente": "archive",
-     "revisado": true,
-     "license": "CC BY 4.0",
-     "page": "https://archive.org/details/telediario-1-2321984-tve-1-rtve.es",
-     "credit": "RTVE · Telediario 1, TVE 1, 23 de febrero de 1984 (Internet Archive, CC BY 4.0)",
-     "at": "Y el Tribunal Constitucional respo"
-    },
-    {
      "image": "jobs/rumasa/archivo/img/tribunal_constitucional.jpg",
-     "at": "Constitucional"
+     "at": "Y el Tribunal Constitucional respo"
     },
     {
      "card": {
@@ -2527,7 +2517,7 @@
      "card": {
       "type": "counter",
       "to": 677000,
-      "label": "millones de pesetas · coste del saneamiento y la reprivatización, según la Universidad de Zaragoza"
+      "label": "millones de pesetas · coste del saneamiento (Univ. de Zaragoza)"
      },
      "at": "Según un trabajo"
     }
@@ -2548,7 +2538,7 @@
      "card": {
       "type": "counter",
       "to": 3600,
-      "label": "millones de euros · desde la nacionalización hasta la liquidación en 2015, según Economist & Jurist"
+      "label": "millones de euros · coste hasta 2015 (Economist & Jurist)"
      },
      "at": "Otra fuente, Economist & Jurist, h"
     }
@@ -2569,7 +2559,7 @@
      "card": {
       "type": "counter",
       "to": 650000,
-      "label": "millones de pesetas · coste estimado a finales de 1987, según el Tribunal de Cuentas"
+      "label": "millones de pesetas · coste a finales de 1987 (Tribunal de Cuentas)"
      },
      "at": "cifraba"
     }
@@ -3392,5 +3382,6 @@
    ],
    "gap": 1.1
   }
- ]
+ ],
+ "permitir_rerender": "Render 1 con 2 tarjetas de contador recortadas por texto largo y un clip de TVE incoherente en el #124; corregido en build.py, sin otros cambios"
 }

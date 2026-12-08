@@ -93,6 +93,7 @@ DOCS = {22: ('d008', .5), 23: ('d008', .5), 24: ('d008', .5), 25: ('d008', .4), 
         58: ('d112', .35), 60: ('d030a', .6), 61: ('d030s', .8), 62: ('d030g', .5), 63: ('d030g', .5), 64: ('d030g', .5), 65: ('d030g', .3), 75: ('d138', .6)}
 # tarjetas y planos fijados: (unidad) -> [(ancla, plano)]; ancla = (párrafo, frase) | texto literal presente en la unidad
 PIN = {
+ 80: [('Que Armada, su antiguo preceptor', 'juicio_militar__t')],
  61: [('Una tarjeta de una sastrería', 'sastreria')],
  34: [((0, 0), 'avion_pista')],
  0: [((0, 0), ficha('23 de febrero de 1981', '18:22 · Congreso de los Diputados · votación de investidura'))],
@@ -126,9 +127,9 @@ PIN = {
  55: [('Los papeles no lo dicen', ficha('Los papeles no lo dicen', '¿Sabía el director del CESID? ¿El Gobierno? ¿El Rey?'))],
  56: [('Es de mil novecientos', ficha('5 de febrero de 1982', 'Nota interior · 14 días antes del juicio'))],
  60: [((0, 0), ficha('14 de diciembre de 1981', 'Carta de Sabino Fernández Campo al director del CESID'))],
- 66: [((0, 0), ficha('19 de febrero de 1982', 'Comienza el juicio · 33 procesados · Consejo Supremo de Justicia Militar'))],
+ 66: [('el presidente ordena', 'juicio_militar__c'), ((0, 0), ficha('19 de febrero de 1982', 'Comienza el juicio · 33 procesados · Consejo Supremo de Justicia Militar'))],
  67: [((0, 0), lista('Sentencia · 3 de junio de 1982', [['Milans del Bosch', '30 años'], ['Tejero', '30 años'], ['Armada', '6 años (según la prensa de la época)']]))],
- 68: [((0, 0), lista('Tribunal Supremo · 1983', [['Armada', '30 años'], ['Milans del Bosch', '30 años'], ['Tejero', '30 años']]))],
+ 68: [('Armada, Milans y Tejero', 'prision_puerta__c'), ((0, 0), lista('Tribunal Supremo · 1983', [['Armada', '30 años'], ['Milans del Bosch', '30 años'], ['Tejero', '30 años']]))],
  69: [((0, 0), counter(33, 'procesados · tres cabecillas y un puñado de ejecutores'))],
  70: [('Primera hipótesis', ficha('Primera hipótesis', 'El Rey fue el instigador, o lo supo y lo consintió'))],
  71: [('El veredicto de los papeles', ficha('Veredicto de los papeles', 'Ninguna prueba documental de que el Rey instigase el golpe'))],

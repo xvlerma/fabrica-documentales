@@ -7,9 +7,10 @@ from concurrent.futures import ThreadPoolExecutor
 
 PAGE = 'https://www.lamoncloa.gob.es/consejodeministros/paginas/desclasificacion-documentos-23f.aspx'
 dest = sys.argv[1]; ocr = (sys.argv[2] if len(sys.argv) > 2 else 'true') == 'true'
+DESDE = int(sys.argv[3]) if len(sys.argv) > 3 else 1; HASTA = int(sys.argv[4]) if len(sys.argv) > 4 else 10**6
 os.makedirs(dest + '/texto', exist_ok=True); os.makedirs('/tmp/pdf23f', exist_ok=True)
 UA = {'User-Agent': 'Mozilla/5.0 (DocuVox fabrica; investigacion historica)'}
-def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()
+def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()
 
 page = get(PAGE).decode('utf-8', 'replace')
 items, seen = [], set()
@@ -18,7 +19,8 @@ for m in re.finditer(r'<a[^>]+href="([^"]+\.pdf)"[^>]*>(.*?)</a>', page, re.S | 
     t = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', m.group(2)))).strip()
     if u in seen: continue
     seen.add(u); items.append({'n': len(items) + 1, 'titulo': t, 'url': u})
-print('PDF en la página:', len(items))
+print('PDF en la página:', len(items), flush=True)
+items = [i for i in items if DESDE <= i['n'] <= HASTA]
 
 def proc(it):
     n = it['n']; f = f'/tmp/pdf23f/{n:03d}.pdf'
@@ -43,9 +45,10 @@ def proc(it):
         it['error'] = str(e)[:200]
     finally:
         if os.path.exists(f): os.remove(f)
+    print(n, it.get('texto'), it.get('paginas'), it.get('bytes'), it.get('error',''), flush=True)
     return it
 
 with ThreadPoolExecutor(4) as ex: res = list(ex.map(proc, items))
 json.dump({'fuente': PAGE, 'acuerdo': 'Consejo de Ministros 24-2-2026; BOE-A-2026-4351', 'documentos': res},
-          open(dest + '/indice.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          open(f'{dest}/indice_{DESDE:03d}_{min(HASTA,len(res)+DESDE-1):03d}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('OK', sum(1 for r in res if 'error' not in r), 'errores', sum(1 for r in res if 'error' in r))

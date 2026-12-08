@@ -47,8 +47,14 @@ TAGS = dict(
  salida_diputados='congreso final diputados', sastreria='sastreria', telex_vacio='telex zarzuela valencia', tipex_manos='encubrimiento informe cesid papeles',
  tv_mensaje='mensaje rey pueblo tv', uniforme_espaldas='rey zarzuela despacho', v_amanecer='amanecer final', v_congreso='congreso exterior',
  valencia_plaza='valencia tanques milans', valencia_tanques='valencia tanques milans', votacion_hemiciclo='congreso votacion apertura',
- washington_1981='washington haig exterior', zarzuela_noche='zarzuela rey noche')
-assert set(TAGS) == set(AI) - set(), (set(AI) ^ set(TAGS))
+ washington_1981='washington haig exterior', zarzuela_noche='zarzuela rey noche',
+ milans_despacho='valencia milans despacho noche', tanques_madrid='tanques madrid noche brunete convoy', guardia_pasillo='guardias congreso noche golpe',
+ sabino_telefono='zarzuela llamada despacho rey', radio_estudio='radio noticia pueblo', funeral_clima='clima ejercito prensa', junta_mandos='junta mandos reunion rey ejercito',
+ congreso_galeria='congreso diputados golpe guardias', tve_estudio='tve mensaje grabacion prado', cabina_noche='llamada telefono noche misterio', firma_documento='papeles informe nota rey')
+for _k in list(AI):
+    if '__' in _k: TAGS[_k] = TAGS[_k.split('__')[0]]
+assert set(TAGS) == set(AI), (set(AI) ^ set(TAGS))
+BASE = lambda k: k.split('__')[0]
 
 # ---- recortes de facsímiles por documento (orden de páginas) ----
 def crops(doc, pages=None):
@@ -94,7 +100,7 @@ PIN = {
  13: [('Hacia las siete', ficha('General Juste', 'Jefe de la División Acorazada Brunete'))],
  14: [((0, 0), quote('Esto cambia totalmente la situación', 'General Juste · según el relato de la Zarzuela')),
       ('Una: Juste esperaba', versus('Dos lecturas', 'Juste esperaba a Armada', 'Juste no sabía nada', ['creía que Armada actuaba con el respaldo del Rey'], ['solo reaccionaba a un rumor']))],
- 15: [('Y el Rey, según este relato', lista('Las cuatro decisiones del Rey (según el relato)', [['1', 'No autorizar a Armada a ir a la Zarzuela'], ['2', 'La Junta de Jefes de Estado Mayor dirige lo militar'], ['3', 'Hablar con todas las capitanías generales'], ['4', 'Secretarios de Estado asumen las funciones del Gobierno']]))],
+ 15: [('para que los secretarios', 'sabino_telefono__l'), ('Y el Rey, según este relato', lista('Las cuatro decisiones del Rey (según el relato)', [['1', 'No autorizar a Armada a ir a la Zarzuela'], ['2', 'La Junta de Jefes de Estado Mayor dirige lo militar'], ['3', 'Hablar con todas las capitanías generales'], ['4', 'Secretarios de Estado asumen las funciones del Gobierno']]))],
  17: [((0, 0), mapa('Madrid · Valencia', ESP, [MAD, VAL])), ('El capitán general', ficha('Jaime Milans del Bosch', 'Capitán general de la Tercera Región Militar · Valencia · 65 años'))],
  19: [((0, 0), ficha('20:10 · «la contraseña»', 'Según el relato, Armada conoce la contraseña para entrar en el Congreso'))],
  21: [('Dice «solo obedezco', quote('solo obedezco a Milans', 'Tejero · según el relato de la Zarzuela'))],
@@ -112,7 +118,7 @@ PIN = {
  49: [((0, 0), ficha('Informe sobre la participación de miembros de la AOME (CESID)', '8 páginas · Moncloa, documentos desclasificados'))],
  51: [('El informe da nombres', lista('Según el informe de la AOME', [['Capitán García Almenta', 'conocía los hechos'], ['Capitán Gómez Iglesias', 'conocía los hechos'], ['Sargento Miguel Sales', 'conocía los hechos'], ['Cabo Monge Segura', 'conocía los hechos'], ['Comandante Cortina', '«no está comprobado»']]))],
  52: [((0, 0), counter(4, 'hombres del CESID que sabían de antemano lo que iba a ocurrir'))],
- 53: [('Operación Míster', ficha('Operación Míster', 'Se corrigieron fechas para justificar los movimientos del 23-F'))],
+ 53: [('Y luego, lo del encubrimiento', 'tipex_manos'), ('Operación Míster', ficha('Operación Míster', 'Se corrigieron fechas para justificar los movimientos del 23-F'))],
  55: [('Los papeles no lo dicen', ficha('Los papeles no lo dicen', '¿Sabía el director del CESID? ¿El Gobierno? ¿El Rey?'))],
  56: [('Es de mil novecientos', ficha('5 de febrero de 1982', 'Nota interior · 14 días antes del juicio'))],
  60: [((0, 0), ficha('14 de diciembre de 1981', 'Carta de Sabino Fernández Campo al director del CESID'))],
@@ -133,7 +139,7 @@ PIN = {
 TIT = {0: 'El 23-F: ¿quién sabía qué?', 3: 'El clima', 8: 'El asalto', 11: 'El relato de la Zarzuela', 17: 'Valencia', 22: 'Hora a hora', 28: 'El télex de las 22:30',
        31: 'La solución Armada', 36: 'El mensaje del Rey', 38: 'Los seis puntos', 42: 'La madrugada', 46: 'El CESID', 49: 'El informe de la AOME', 56: 'La nota de 1982',
        60: 'La carta de la Zarzuela', 66: 'El juicio', 70: 'Las hipótesis', 76: 'Lo que falta', 79: 'Lo que dicen los papeles'}
-RESP = {8: dict(secs=3.0, shots=[A('hemiciclo_vacio')]), 28: dict(secs=3.0, shots=[A('telex_vacio')]), 66: dict(secs=3.2, shots=[A('juicio_militar')]), 79: dict(secs=3.4, shots=[A('puerta_entreabierta')])}
+RESP = {8: dict(secs=3.0, shots=[A('hemiciclo_vacio__l')]), 28: dict(secs=3.0, shots=[A('telex_vacio')]), 66: dict(secs=3.2, shots=[A('juicio_militar__r')]), 79: dict(secs=3.4, shots=[A('v_amanecer__r')])}
 MUS = {0: ('tema', 0.0), 3: ('capitulo', 30.0), 8: ('tension', 120.0), 11: (None, None), 17: ('tension', 200.0), 21: ('capitulo', 120.0), 28: ('tema', 114.0),
        31: ('tension', 60.0), 36: ('capitulo', 100.0), 38: (None, None), 42: ('tension', 120.0), 46: ('tema', 114.0), 49: ('tension', 200.0), 56: ('capitulo', 30.0),
        60: ('tema', 0.0), 66: ('capitulo', 120.0), 70: ('tema', 114.0), 76: (None, None), 79: ('capitulo', 100.0)}
@@ -141,73 +147,97 @@ MUS = {0: ('tema', 0.0), 3: ('capitulo', 30.0), 8: ('tension', 120.0), 11: (None
 # ---- asignador ----
 ERR = []
 def frases(n):
+    """Fragmentos de ancla: frases; las de más de 22 palabras se parten en comas/dos puntos para no dejar planos largos."""
     out = []
     for p, par in enumerate(PS[n]):
-        for s, f in enumerate([f for f in re.split(r'(?<=[.!?…»])\s+', par) if f.strip()]):
-            out.append((p, s, f))
-    return out
+        for s_, f in enumerate([f for f in re.split(r'(?<=[.!?…»])\s+', par) if f.strip()]):
+            if len(f.split()) <= 22: out.append((p, s_, f)); continue
+            partes = re.split(r'(?<=[,;:])\s+', f); acc = ''
+            for q in partes:
+                acc = (acc + ' ' + q).strip() if acc else q
+                if len(acc.split()) >= 7: out.append((p, s_, acc)); acc = ''
+            if acc:
+                if out and out[-1][1] == s_ and out[-1][0] == p and len(acc.split()) < 6: out[-1] = (p, s_, out[-1][2] + ' ' + acc)
+                else: out.append((p, s_, acc))
+    fin = []
+    def parte(p, s_, f):
+        w = f.split()
+        if len(w) <= 19: fin.append((p, s_, f)); return
+        mid = len(w) // 2; best = None
+        for j in range(5, len(w) - 5):
+            if w[j].lower() in ('que', 'y', 'pero', 'porque', 'con', 'cuando', 'donde', 'como', 'mientras', 'si', 'sin', 'para'):
+                if best is None or abs(j - mid) < abs(best - mid): best = j
+        j = best if best is not None else mid
+        parte(p, s_, ' '.join(w[:j])); parte(p, s_, ' '.join(w[j:]))
+    for p, s_, f in out: parte(p, s_, f)
+    return fin
 def posicion(n, fr, a):
     if isinstance(a, tuple):
-        for i, (p, s, f) in enumerate(fr):
-            if (p, s) == a: return (i, 0), f[:34]
+        for i, (p, s_, f) in enumerate(fr):
+            if (p, s_) == a: return (i, 0), f[:34]
         ERR.append(f'U{n}: ancla {a}'); return (0, 0), fr[0][2][:34]
-    for i, (p, s, f) in enumerate(fr):
+    for i, (p, s_, f) in enumerate(fr):
         k = f.find(a)
         if k >= 0: return (i, k), f[k:k + 34]
+    for i in range(len(fr) - 1):                     # la ancla cruza dos fragmentos
+        j = (fr[i][2] + ' ' + fr[i + 1][2]).find(a)
+        if j >= 0: return (i, j), a[:34]
     ERR.append(f'U{n}: «{a}» no está'); return (0, 0), fr[0][2][:34]
 
 USOS = {}                       # recurso -> [t...]
-RUTA = lambda s: s.get('ai') or s.get('image') or str(s.get('card'))
-def libre(k, t, hueco=430, tope=3):
-    u = USOS.get(k, [])
-    return len(u) < tope and (not u or t - u[-1] >= hueco)
+RECI = []                      # últimos recursos IA (base) usados
 def elegir_ai(tags, t, prev):
     cand = []
     for k, tg in TAGS.items():
-        if k == prev: continue
+        b = BASE(k)
+        if b in RECI[-2:]: continue
         sc = sum(len(tags) - tags.index(x) for x in set(tg.split()) & set(tags))
-        u = USOS.get(k, [])
-        pen = (0 if libre(k, t) else 1000) + len(u) * 3 - sc + (500 if sc == 0 else 0)
+        u = USOS.get(k, []); ub = sum(len(USOS.get(x, [])) for x in (b, b + '__l', b + '__r'))
+        pen = (300 if u and t - u[-1] < 430 else 0) + (50000 if len(u) >= 3 else 0) + len(u) * 6 + ub * 2 - sc + (5000 if sc == 0 else 0)
         cand.append((pen, k))
     cand.sort(); return cand[0][1]
 
-tcur = 0.0; shots_por_unidad = {}; prev_ai = None
+tcur = 0.0; prev_ai = None
 PLAN = {}
 for n in range(NU):
+    for _sh in RESP.get(n, {}).get('shots', []):
+        _k = next((k for k in AI if AI[k] == _sh.get('ai')), None); USOS.setdefault(_k, []).append(tcur); RECI.append(BASE(_k))
     fr = frases(n); words = sum(len(f.split()) for _, _, f in fr); tags = T[n].split()
-    nt = max(1, round(words / 24))
-    pins = [(posicion(n, fr, a), s) for a, s in PIN.get(n, [])]
-    ocup = {p[0][0] for p in pins}
     cum = []; c = 0
     for _, _, f in fr: cum.append(c); c += len(f.split())
-    autos = []
-    for k in range(max(0, nt - len(pins))):
-        tgt = words * k / max(1, nt - len(pins)) if k else 0
-        i = min(range(len(fr)), key=lambda j: abs(cum[j] - tgt))
-        while (i in ocup or i in {a for a in autos}) and i < len(fr) - 1: i += 1
-        if i in ocup or i in autos:
-            continue
-        autos.append(i)
-    if not pins and 0 not in autos: autos.insert(0, 0)
-    anchors = sorted([(p, s) for p, s in pins] + [(((i, 0), fr[i][2][:34]), None) for i in autos], key=lambda x: x[0][0])
-    # primera ancla en el inicio de la unidad
-    if anchors[0][0][0][0] != 0: anchors.insert(0, ((((0, 0)), fr[0][2][:34]), None))
+    pins = [(posicion(n, fr, a), s_) for a, s_ in PIN.get(n, [])]
+    ocup = {p[0][0][0] for p in pins}
+    objetivo = max(1, round(words / 20))
+    anchors = {i: s_ for (pos, at), s_ in [((pp[0], pp[1]), x) for pp, x in pins] for i in [pos[0]]}
+    anchors = {}
+    for (pos, at), s_ in pins: anchors[pos[0]] = ((pos, at), s_)
+    # autos: huecos por palabras acumuladas; se coloca un ancla cuando la distancia a la anterior supera ~20 palabras
+    last = None
+    for i in range(len(fr)):
+        if i in anchors: last = cum[i]; continue
+        if last is None or cum[i] - last >= 13:
+            # no pegado a un ancla fijada
+            if i + 1 in anchors and cum[i + 1] - cum[i] < 6: continue
+            if i - 1 in anchors and cum[i] - cum[i - 1] < 6 and last is not None: continue
+            anchors[i] = (((i, 0), fr[i][2][:34]), None); last = cum[i]
+    if 0 not in anchors: anchors[0] = (((0, 0), fr[0][2][:34]), None)
     out = []
-    for (pos, at), s in anchors:
-        tt = tcur + (cum[pos[0]] / 2.8)
-        if s is None:
+    for i in sorted(anchors):
+        (pos, at), s_ = anchors[i]
+        if isinstance(s_, str): s_ = A(s_)
+        tt = tcur + cum[i] / 2.7
+        if s_ is None:
             docn = DOCS.get(n)
             if docn and DOC[docn[0]] and PTR[docn[0]] < len(DOC[docn[0]]) and (len(out) % max(1, round(1 / docn[1])) == 0 or docn[1] >= .6):
-                nm = DOC[docn[0]][PTR[docn[0]]]; PTR[docn[0]] += 1; s = L(nm)
+                nm = DOC[docn[0]][PTR[docn[0]]]; PTR[docn[0]] += 1; s_ = L(nm)
             else:
-                k = elegir_ai(tags, tt, prev_ai); s = A(k)
-        sh = dict(s); sh['at'] = at; out.append(sh)
-        r = RUTA(s)
-        key = next((k for k in AI if AI[k] == s.get('ai')), None) if s.get('ai') else r
+                s_ = A(elegir_ai(tags, tt, prev_ai))
+        sh = dict(s_); sh['at'] = at; out.append(sh)
+        key = next((k for k in AI if AI[k] == s_.get('ai')), None) if s_.get('ai') else (s_.get('image') or str(s_.get('card')))
         USOS.setdefault(key, []).append(tt)
-        prev_ai = key if s.get('ai') else prev_ai
+        if s_.get('ai'): prev_ai = key; RECI.append(BASE(key))
     PLAN[n] = out
-    tcur += words / 2.8 + 1.5
+    tcur += words / 2.7 + 1.5
 
 # ---- construcción ----
 def limpia(d): return {k: v for k, v in d.items() if v is not None}

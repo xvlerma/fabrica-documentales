@@ -93,75 +93,75 @@
    "title": "El 23-F: ¿quién sabía qué?"
   },
   {
-   "unit": 9,
+   "unit": 11,
    "title": "El clima"
   },
   {
-   "unit": 21,
+   "unit": 23,
    "title": "El asalto"
   },
   {
-   "unit": 29,
+   "unit": 31,
    "title": "El relato de la Zarzuela"
   },
   {
-   "unit": 43,
+   "unit": 51,
    "title": "Valencia"
   },
   {
-   "unit": 56,
+   "unit": 65,
    "title": "Hora a hora"
   },
   {
-   "unit": 73,
+   "unit": 84,
    "title": "El télex de las 22:30"
   },
   {
-   "unit": 80,
+   "unit": 90,
    "title": "La solución Armada"
   },
   {
-   "unit": 93,
+   "unit": 104,
    "title": "El mensaje del Rey"
   },
   {
-   "unit": 98,
+   "unit": 110,
    "title": "Los seis puntos"
   },
   {
-   "unit": 111,
+   "unit": 124,
    "title": "La madrugada"
   },
   {
-   "unit": 123,
+   "unit": 136,
    "title": "El CESID"
   },
   {
-   "unit": 130,
+   "unit": 146,
    "title": "El informe de la AOME"
   },
   {
-   "unit": 146,
+   "unit": 166,
    "title": "La nota de 1982"
   },
   {
-   "unit": 156,
+   "unit": 176,
    "title": "La carta de la Zarzuela"
   },
   {
-   "unit": 170,
+   "unit": 190,
    "title": "El juicio"
   },
   {
-   "unit": 178,
+   "unit": 198,
    "title": "Las hipótesis"
   },
   {
-   "unit": 195,
+   "unit": 216,
    "title": "Lo que falta"
   },
   {
-   "unit": 202,
+   "unit": 224,
    "title": "Lo que dicen los papeles"
   }
  ],
@@ -184,10 +184,6 @@
       "role": "18:22 · Congreso de los Diputados · votación de investidura"
      },
      "at": "Madrid."
-    },
-    {
-     "ai": "jobs/golpe23f/ai/diputados_suelo.jpg",
-     "at": "Madrid."
     }
    ],
    "gap": 0.7,
@@ -203,7 +199,11 @@
    "url": "jobs/golpe23f/voces/v00.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/general_en_pie.jpg",
+     "ai": "jobs/golpe23f/ai/congreso_galeria.jpg",
+     "at": "En el Congreso de los Diputados se"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/diputados_suelo.jpg",
      "at": "Y entonces entran doscientos guard"
     }
    ],
@@ -216,18 +216,39 @@
   {
    "k": "N",
    "n": 0,
-   "text": "[serious] Tres hombres, durante las horas siguientes, dirán que actúan en nombre del Rey. El Rey dirá, a las tantas de la madrugada, que no.\n\nY desde entonces, durante cuarenta y cinco años, una pregunta que no ha dejado de repetirse. No es quién disparó. Es otra. ¿Quién sabía qué?",
+   "text": "[serious] Tres hombres, durante las horas siguientes, dirán que actúan en nombre del Rey. El Rey dirá, a las tantas de la madrugada, que no.",
+   "url": "jobs/golpe23f/voces/v00.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/general_en_pie.jpg",
+     "at": "Tres hombres, durante las horas si"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/guardia_pasillo.jpg",
+     "at": "El Rey dirá, a las tantas de la ma"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    20.14,
+    8.333
+   ]
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Y desde entonces, durante cuarenta y cinco años, una pregunta que no ha dejado de repetirse. No es quién disparó. Es otra. ¿Quién sabía qué?",
    "url": "jobs/golpe23f/voces/v00.mp3",
    "shots": [
     {
      "ai": "jobs/golpe23f/ai/votacion_hemiciclo.jpg",
-     "at": "El Rey dirá, a las tantas de la ma"
+     "at": "No es quién disparó."
     }
    ],
    "gap": 1.1,
    "clip": [
-    20.14,
-    19.06
+    28.473,
+    10.727
    ]
   },
   {
@@ -250,7 +271,7 @@
   {
    "k": "N",
    "n": 1,
-   "text": "[serious] En febrero de dos mil veintiséis, el Gobierno de España abrió los archivos. Ciento cincuenta y seis documentos oficiales, escaneados, con sus sellos de «secreto» y «reservado». Telegramas. Actas. Informes del servicio de inteligencia. Notas de la Guardia Civil escritas hora a hora, mientras el golpe todavía estaba vivo.\n\nLos hemos leído. Todos. Y lo que dicen es más interesante, y más incómodo, que cualquier titular de aquellos días.",
+   "text": "[serious] En febrero de dos mil veintiséis, el Gobierno de España abrió los archivos. Ciento cincuenta y seis documentos oficiales, escaneados, con sus sellos de «secreto» y «reservado». Telegramas. Actas. Informes del servicio de inteligencia. Notas de la Guardia Civil escritas hora a hora, mientras el golpe todavía estaba vivo.",
    "url": "jobs/golpe23f/voces/v01.mp3",
    "shots": [
     {
@@ -266,14 +287,31 @@
      "at": "Ciento cincuenta y seis documentos"
     },
     {
-     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
-     "at": "Notas de la Guardia Civil escritas"
+     "ai": "jobs/golpe23f/ai/firma_documento.jpg",
+     "at": "Telegramas."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    10.437,
+    22.953
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Los hemos leído. Todos. Y lo que dicen es más interesante, y más incómodo, que cualquier titular de aquellos días.",
+   "url": "jobs/golpe23f/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/carpetas_sellos__l.jpg",
+     "at": "Los hemos leído."
     }
    ],
    "gap": 1.1,
    "clip": [
-    10.437,
-    31.643
+    33.39,
+    8.69
    ]
   },
   {
@@ -322,7 +360,7 @@
    "url": "jobs/golpe23f/voces/v03.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
+     "ai": "jobs/golpe23f/ai/funeral_clima.jpg",
      "at": "Para entender quién sabía qué, hay"
     }
    ],
@@ -339,8 +377,16 @@
    "url": "jobs/golpe23f/voces/v03.mp3",
    "shots": [
     {
+     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
+     "at": "España tiene entonces cinco años d"
+    },
+    {
      "ai": "jobs/golpe23f/ai/prensa_quiosco.jpg",
-     "at": "Y una transición que ha salido bie"
+     "at": "que casi nadie recuerda con exacti"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/funeral_clima__l.jpg",
+     "at": "La Iglesia."
     }
    ],
    "gap": 1.1,
@@ -356,19 +402,23 @@
    "url": "jobs/golpe23f/voces/v04.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "ai": "jobs/golpe23f/ai/cuartel_1980__l.jpg",
      "at": "El Ejército que despide a Franco n"
     },
     {
-     "ai": "jobs/golpe23f/ai/radio_salon.jpg",
+     "ai": "jobs/golpe23f/ai/junta_mandos.jpg",
      "at": "Sus mandos han ganado una guerra, "
     },
     {
-     "ai": "jobs/golpe23f/ai/bar_tv.jpg",
+     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "at": "y ahora se les pide que acepten le"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cuartel_1980__r.jpg",
      "at": "Lo cuenta con más claridad que nad"
     },
     {
-     "ai": "jobs/golpe23f/ai/radios_jeep.jpg",
+     "ai": "jobs/golpe23f/ai/junta_mandos__l.jpg",
      "at": "Lo veremos."
     }
    ],
@@ -385,8 +435,8 @@
    "url": "jobs/golpe23f/voces/v04.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/avion_pista.jpg",
-     "at": "Casi cada semana cae un militar, u"
+     "ai": "jobs/golpe23f/ai/radio_salon.jpg",
+     "at": "Y los cuarteles no se limitan a ll"
     }
    ],
    "gap": 1.1,
@@ -402,12 +452,16 @@
    "url": "jobs/golpe23f/voces/v05.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/brunete_cuartel.jpg",
+     "ai": "jobs/golpe23f/ai/prensa_quiosco__l.jpg",
      "at": "Escuchan a una parte de la prensa "
     },
     {
-     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
+     "ai": "jobs/golpe23f/ai/reunion_mandos__l.jpg",
      "at": "De un militar al frente de un Gobi"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/funeral_clima__r.jpg",
+     "at": "En los meses previos, un nombre em"
     }
    ],
    "gap": 0.7,
@@ -423,12 +477,12 @@
    "url": "jobs/golpe23f/voces/v05.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/convoy_carretera.jpg",
+     "ai": "jobs/golpe23f/ai/junta_mandos__r.jpg",
      "at": "El hombre es un caso extraño."
     },
     {
-     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
-     "at": "Y secretario general de la Casa Re"
+     "ai": "jobs/golpe23f/ai/prensa_quiosco__r.jpg",
+     "at": "Conoce a Juan Carlos desde que era"
     }
    ],
    "gap": 1.1,
@@ -453,7 +507,7 @@
     },
     {
      "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
-     "at": "El veintinueve de enero de mil nov"
+     "at": "Sin explicar del todo por qué."
     },
     {
      "image": "jobs/golpe23f/archivo/img/d018_p1_c0.jpg",
@@ -478,7 +532,15 @@
     },
     {
      "image": "jobs/golpe23f/archivo/img/d018_p1_c1.jpg",
-     "at": "Y que el veintitrés de febrero se "
+     "at": "Dice que un periodista prepara un "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/v_congreso.jpg",
+     "at": "los grupos especiales de la policí"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d018_p1_c2.jpg",
+     "at": "nota, en un plan anterior que se l"
     }
    ],
    "gap": 1.1,
@@ -496,6 +558,10 @@
     {
      "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
      "at": "Lo anota un policía."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "at": "Y casi nadie sabía exactamente qué"
     }
    ],
    "gap": 0.7,
@@ -512,7 +578,11 @@
    "shots": [
     {
      "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
-     "at": "Esa es la clave para todo lo que s"
+     "at": "En esta historia no hay una sola c"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/mesa_papeles__l.jpg",
+     "at": "Y que no tienen por qué querer lo "
     }
    ],
    "gap": 1.1,
@@ -526,7 +596,7 @@
    "secs": 3.0,
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg"
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio__l.jpg"
     }
    ]
   },
@@ -542,7 +612,7 @@
    "url": "jobs/golpe23f/voces/v08.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/v_congreso.jpg",
+     "ai": "jobs/golpe23f/ai/autobuses_cortes__l.jpg",
      "at": "Ahora sí."
     }
    ],
@@ -559,8 +629,12 @@
    "url": "jobs/golpe23f/voces/v08.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/equipo_tve.jpg",
-     "at": "Y por la puerta, de golpe, entran "
+     "ai": "jobs/golpe23f/ai/votacion_hemiciclo__l.jpg",
+     "at": "Han votado ya unos cuantos."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/congreso_galeria__l.jpg",
+     "at": "Con tricornio."
     }
    ],
    "gap": 0.7,
@@ -584,8 +658,12 @@
      "at": "El hombre que los manda se llama A"
     },
     {
-     "ai": "jobs/golpe23f/ai/juicio_militar.jpg",
+     "ai": "jobs/golpe23f/ai/diputados_suelo__l.jpg",
      "at": "Un currículum que ya tenía una man"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/general_en_pie__l.jpg",
+     "at": "un plan para asaltar el Gobierno, "
     }
    ],
    "gap": 1.1,
@@ -601,7 +679,7 @@
    "url": "jobs/golpe23f/voces/v09.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/manos_marcando.jpg",
+     "ai": "jobs/golpe23f/ai/congreso_galeria__r.jpg",
      "at": "Sube a la tribuna."
     }
    ],
@@ -618,11 +696,15 @@
    "url": "jobs/golpe23f/voces/v09.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/prado_del_rey.jpg",
-     "at": "El jefe del Partido Comunista, San"
+     "ai": "jobs/golpe23f/ai/diputados_suelo__r.jpg",
+     "at": "Tres no lo hacen."
     },
     {
-     "ai": "jobs/golpe23f/ai/prision_puerta.jpg",
+     "ai": "jobs/golpe23f/ai/general_en_pie__r.jpg",
+     "at": "Y el vicepresidente, el general Ma"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/salida_diputados__l.jpg",
      "at": "Le zarandean."
     }
    ],
@@ -639,12 +721,12 @@
    "url": "jobs/golpe23f/voces/v09.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
+     "ai": "jobs/golpe23f/ai/guardia_pasillo__l.jpg",
      "at": "Y que, para lo que nos ocupa, solo"
     },
     {
-     "ai": "jobs/golpe23f/ai/sastreria.jpg",
-     "at": "Cuando la radio da la noticia, y l"
+     "ai": "jobs/golpe23f/ai/armada_escalinata__l.jpg",
+     "at": "el país entero se entera a la vez."
     }
    ],
    "gap": 1.1,
@@ -660,8 +742,12 @@
    "url": "jobs/golpe23f/voces/v10.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/telex_vacio.jpg",
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
      "at": "Y en esa fracción de segundo, cada"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cabina_noche.jpg",
+     "at": "que da título a este documental."
     }
    ],
    "gap": 1.1
@@ -684,12 +770,12 @@
      "at": "Existe un documento en los archivo"
     },
     {
-     "ai": "jobs/golpe23f/ai/uniforme_espaldas.jpg",
-     "at": "Existe un documento en los archivo"
+     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
+     "at": "Se titula, sin más, «Sucinto relat"
     },
     {
-     "ai": "jobs/golpe23f/ai/zarzuela_noche.jpg",
-     "at": "Se titula, sin más, «Sucinto relat"
+     "ai": "jobs/golpe23f/ai/sabino_telefono.jpg",
+     "at": "a raíz del asalto al Congreso, seg"
     }
    ],
    "gap": 0.7,
@@ -705,8 +791,16 @@
    "url": "jobs/golpe23f/voces/v11.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/tv_mensaje.jpg",
-     "at": "Es, probablemente, la mejor pista "
+     "ai": "jobs/golpe23f/ai/uniforme_espaldas.jpg",
+     "at": "Treinta y cuatro páginas."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/zarzuela_noche.jpg",
+     "at": "Pero hay que leerlo con una advert"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/telex_vacio.jpg",
+     "at": "Escrita desde la Zarzuela."
     }
    ],
    "gap": 1.1,
@@ -718,18 +812,35 @@
   {
    "k": "N",
    "n": 12,
-   "text": "[serious] Con esa advertencia, vamos a seguirlo.\n\nA las seis y veintidós, dice, la noticia llega al Palacio. El Rey la oye por radio. El secretario general de la Casa, Sabino Fernández Campo, comprueba enseguida que el Rey está al tanto.",
+   "text": "[serious] Con esa advertencia, vamos a seguirlo.",
    "url": "jobs/golpe23f/voces/v12.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "ai": "jobs/golpe23f/ai/despacho_telefono__l.jpg",
      "at": "Con esa advertencia, vamos a segui"
     }
    ],
    "gap": 0.7,
    "clip": [
     0.0,
-    15.101
+    2.664
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] A las seis y veintidós, dice, la noticia llega al Palacio. El Rey la oye por radio. El secretario general de la Casa, Sabino Fernández Campo, comprueba enseguida que el Rey está al tanto.",
+   "url": "jobs/golpe23f/voces/v12.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/sabino_telefono__l.jpg",
+     "at": "El Rey la oye por radio."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    2.664,
+    12.437
    ]
   },
   {
@@ -739,7 +850,7 @@
    "url": "jobs/golpe23f/voces/v12.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/valencia_plaza.jpg",
+     "ai": "jobs/golpe23f/ai/uniforme_espaldas__l.jpg",
      "at": "Empiezan las llamadas."
     }
    ],
@@ -752,7 +863,7 @@
   {
    "k": "N",
    "n": 12,
-   "text": "[serious] Armada es entonces segundo jefe del Estado Mayor del Ejército. Está en el edificio del Estado Mayor, no en la Zarzuela. Y llama para pedir permiso para ir a Palacio.\n\nSegún el relato, el Rey le contesta que no. Que se quede en su puesto.",
+   "text": "[serious] Armada es entonces segundo jefe del Estado Mayor del Ejército. Está en el edificio del Estado Mayor, no en la Zarzuela. Y llama para pedir permiso para ir a Palacio.",
    "url": "jobs/golpe23f/voces/v12.mp3",
    "shots": [
     {
@@ -764,14 +875,31 @@
      "at": "Armada es entonces segundo jefe de"
     },
     {
-     "ai": "jobs/golpe23f/ai/valencia_tanques.jpg",
-     "at": "Está en el edificio del Estado May"
+     "ai": "jobs/golpe23f/ai/despacho_telefono__r.jpg",
+     "at": "Y llama para pedir permiso para ir"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    21.748,
+    10.263
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Según el relato, el Rey le contesta que no. Que se quede en su puesto.",
+   "url": "jobs/golpe23f/voces/v12.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/sabino_telefono__r.jpg",
+     "at": "Que se quede en su puesto."
     }
    ],
    "gap": 1.1,
    "clip": [
-    21.748,
-    14.892
+    32.012,
+    4.628
    ]
   },
   {
@@ -781,7 +909,7 @@
    "url": "jobs/golpe23f/voces/v13.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/washington_1981.jpg",
+     "ai": "jobs/golpe23f/ai/brunete_cuartel.jpg",
      "at": "Guárdate esa respuesta."
     }
    ],
@@ -794,7 +922,7 @@
   {
    "k": "N",
    "n": 13,
-   "text": "[serious] Hacia las siete, otra llamada, esta vez al secretario general. Es del general Juste, jefe de la División Acorazada Brunete, la gran unidad blindada de Madrid. Pregunta «insistentemente», dice el relato, si el general Armada está en la Zarzuela. Tenía, dicen, más interés por saber eso que por informar de lo que hacía su división.\n\nSabino le responde que no, que en absoluto. Y entonces Juste dice una frase que el relato recoge entre comillas:",
+   "text": "[serious] Hacia las siete, otra llamada, esta vez al secretario general. Es del general Juste, jefe de la División Acorazada Brunete, la gran unidad blindada de Madrid. Pregunta «insistentemente», dice el relato, si el general Armada está en la Zarzuela. Tenía, dicen, más interés por saber eso que por informar de lo que hacía su división.",
    "url": "jobs/golpe23f/voces/v13.mp3",
    "shots": [
     {
@@ -806,24 +934,41 @@
      "at": "Hacia las siete, otra llamada, est"
     },
     {
-     "ai": "jobs/golpe23f/ai/brunete_cuartel.jpg",
-     "at": "Es del general Juste, jefe de la D"
+     "ai": "jobs/golpe23f/ai/tanques_madrid.jpg",
+     "at": "Pregunta «insistentemente», dice e"
     },
     {
-     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
+     "ai": "jobs/golpe23f/ai/manos_marcando.jpg",
      "at": "Tenía, dicen, más interés por sabe"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    5.361,
+    21.415
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] Sabino le responde que no, que en absoluto. Y entonces Juste dice una frase que el relato recoge entre comillas:",
+   "url": "jobs/golpe23f/voces/v13.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/brunete_cuartel__l.jpg",
+     "at": "Sabino le responde que no, que en "
     }
    ],
    "gap": 1.1,
    "clip": [
-    5.361,
-    28.559
+    26.776,
+    7.144
    ]
   },
   {
    "k": "N",
    "n": 14,
-   "text": "[serious] «Esto cambia totalmente la situación».\n\nDetente en esa frase.\n\nUn general al mando de los tanques de Madrid, con el Congreso secuestrado, lo que pregunta es si Armada está o no en Palacio. Y al oír que no, concluye que todo cambia.\n\n¿Por qué podía cambiar todo? Hay dos lecturas posibles. Y las dos son graves.",
+   "text": "[serious] «Esto cambia totalmente la situación».\n\nDetente en esa frase.",
    "url": "jobs/golpe23f/voces/v14.mp3",
    "shots": [
     {
@@ -833,22 +978,56 @@
       "attrib": "General Juste · según el relato de la Zarzuela"
      },
      "at": "«Esto cambia totalmente la situaci"
-    },
-    {
-     "ai": "jobs/golpe23f/ai/diputados_suelo.jpg",
-     "at": "«Esto cambia totalmente la situaci"
     }
    ],
    "gap": 0.7,
    "clip": [
     0.0,
-    21.6
+    4.719
    ]
   },
   {
    "k": "N",
    "n": 14,
-   "text": "[serious] Una: Juste esperaba que Armada estuviera en la Zarzuela porque creía que Armada actuaba con el respaldo del Rey. Y descubrir que no estaba allí le obligaba a replantearse de qué lado estaba.\n\nDos: Juste no sabía nada de ningún plan, y solo reaccionaba a un rumor. Y esa sorpresa era sincera.",
+   "text": "[serious] Un general al mando de los tanques de Madrid, con el Congreso secuestrado, lo que pregunta es si Armada está o no en Palacio. Y al oír que no, concluye que todo cambia.",
+   "url": "jobs/golpe23f/voces/v14.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/tanques_madrid__l.jpg",
+     "at": "con el Congreso secuestrado, lo qu"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/convoy_carretera.jpg",
+     "at": "Y al oír que no, concluye que todo"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    4.719,
+    10.867
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] ¿Por qué podía cambiar todo? Hay dos lecturas posibles. Y las dos son graves.",
+   "url": "jobs/golpe23f/voces/v14.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/brunete_cuartel__r.jpg",
+     "at": "Hay dos lecturas posibles."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    15.586,
+    6.014
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Una: Juste esperaba que Armada estuviera en la Zarzuela porque creía que Armada actuaba con el respaldo del Rey. Y descubrir que no estaba allí le obligaba a replantearse de qué lado estaba.",
    "url": "jobs/golpe23f/voces/v14.mp3",
    "shots": [
     {
@@ -881,14 +1060,35 @@
      "at": "Una: Juste esperaba que Armada est"
     },
     {
-     "ai": "jobs/golpe23f/ai/general_en_pie.jpg",
-     "at": "Una: Juste esperaba que Armada est"
+     "ai": "jobs/golpe23f/ai/tanques_madrid__r.jpg",
+     "at": "Y descubrir que no estaba allí le "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    21.6,
+    13.058
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Dos: Juste no sabía nada de ningún plan, y solo reaccionaba a un rumor. Y esa sorpresa era sincera.",
+   "url": "jobs/golpe23f/voces/v14.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/convoy_carretera__l.jpg",
+     "at": "Dos: Juste no sabía nada de ningún"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prado_del_rey.jpg",
+     "at": "Y esa sorpresa era sincera."
     }
    ],
    "gap": 1.1,
    "clip": [
-    21.6,
-    19.76
+    34.659,
+    6.701
    ]
   },
   {
@@ -898,11 +1098,11 @@
    "url": "jobs/golpe23f/voces/v15.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
+     "ai": "jobs/golpe23f/ai/zarzuela_noche__l.jpg",
      "at": "El documento no resuelve cuál es l"
     },
     {
-     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "ai": "jobs/golpe23f/ai/reunion_mandos__r.jpg",
      "at": "Y que se la hizo al hombre que hab"
     }
    ],
@@ -944,12 +1144,16 @@
      "at": "Y el Rey, según este relato, toma "
     },
     {
-     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
-     "at": "De ninguna forma autorizar a Armad"
+     "ai": "jobs/golpe23f/ai/uniforme_espaldas__r.jpg",
+     "at": "Que la Junta de Jefes de Estado Ma"
     },
     {
-     "ai": "jobs/golpe23f/ai/armada_escalinata.jpg",
+     "ai": "jobs/golpe23f/ai/zarzuela_noche__r.jpg",
      "at": "Y que Sabino contacte con el direc"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/sabino_telefono__l.jpg",
+     "at": "para que los secretarios de Estado"
     }
    ],
    "gap": 1.1,
@@ -965,12 +1169,16 @@
    "url": "jobs/golpe23f/voces/v16.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
+     "ai": "jobs/golpe23f/ai/equipo_tve.jpg",
      "at": "Es una decisión inteligente."
     },
     {
-     "ai": "jobs/golpe23f/ai/autobuses_cortes.jpg",
+     "ai": "jobs/golpe23f/ai/tv_mensaje.jpg",
      "at": "Y el Rey elige a los funcionarios "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/telex_vacio__l.jpg",
+     "at": "Dicho de otro modo: elige la legal"
     }
    ],
    "gap": 0.7,
@@ -986,8 +1194,12 @@
    "url": "jobs/golpe23f/voces/v16.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/prensa_quiosco.jpg",
-     "at": "Las llamadas a las capitanías: el "
+     "ai": "jobs/golpe23f/ai/equipo_tve__l.jpg",
+     "at": "Lo dice el relato."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/firma_documento__l.jpg",
+     "at": "La de Valencia."
     }
    ],
    "gap": 1.1,
@@ -1035,10 +1247,6 @@
       "links": []
      },
      "at": "Valencia es, en esa noche, el verd"
-    },
-    {
-     "ai": "jobs/golpe23f/ai/radio_salon.jpg",
-     "at": "Valencia es, en esa noche, el verd"
     }
    ],
    "gap": 0.7,
@@ -1062,7 +1270,11 @@
      "at": "El capitán general de la Tercera R"
     },
     {
-     "ai": "jobs/golpe23f/ai/bar_tv.jpg",
+     "ai": "jobs/golpe23f/ai/valencia_plaza.jpg",
+     "at": "Teniente general."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/valencia_tanques.jpg",
      "at": "Y que, según se demostrará, va a p"
     }
    ],
@@ -1079,8 +1291,16 @@
    "url": "jobs/golpe23f/voces/v17.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/avion_pista.jpg",
+     "ai": "jobs/golpe23f/ai/milans_despacho.jpg",
+     "at": "A las siete y cuarto, aproximadame"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/valencia_plaza__l.jpg",
      "at": "Que «está a las órdenes del Rey»."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/valencia_tanques__l.jpg",
+     "at": "Y que pregunta si el Rey ha hablad"
     }
    ],
    "gap": 1.1,
@@ -1096,7 +1316,7 @@
    "url": "jobs/golpe23f/voces/v18.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/radios_jeep.jpg",
+     "ai": "jobs/golpe23f/ai/milans_despacho__l.jpg",
      "at": "Lee eso otra vez."
     }
    ],
@@ -1113,8 +1333,12 @@
    "url": "jobs/golpe23f/voces/v18.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/convoy_carretera.jpg",
-     "at": "Y le pide que hable con Armada."
+     "ai": "jobs/golpe23f/ai/valencia_plaza__r.jpg",
+     "at": "que ha proclamado el estado de exc"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/valencia_tanques__r.jpg",
+     "at": "le dice al Rey que está a sus órde"
     }
    ],
    "gap": 0.7,
@@ -1130,12 +1354,16 @@
    "url": "jobs/golpe23f/voces/v18.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
+     "ai": "jobs/golpe23f/ai/milans_despacho__r.jpg",
      "at": "El sentido político de esa petició"
     },
     {
-     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
-     "at": "Para otros, la de que Milans inten"
+     "ai": "jobs/golpe23f/ai/avion_pista.jpg",
+     "at": "Para unos, es la prueba de que Mil"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/radios_jeep.jpg",
+     "at": "Y para los defensores del Rey, la "
     }
    ],
    "gap": 1.1,
@@ -1159,8 +1387,12 @@
      "at": "A las ocho y diez de la tarde lleg"
     },
     {
-     "ai": "jobs/golpe23f/ai/votacion_hemiciclo.jpg",
-     "at": "A las ocho y diez de la tarde lleg"
+     "ai": "jobs/golpe23f/ai/armada_escalinata__r.jpg",
+     "at": "El relato dice que el secretario g"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/avion_pista__l.jpg",
+     "at": "porque conoce la contraseña que le"
     }
    ],
    "gap": 1.1
@@ -1172,8 +1404,12 @@
    "url": "jobs/golpe23f/voces/v20.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "ai": "jobs/golpe23f/ai/cabina_noche__l.jpg",
      "at": "Quien lo cuenta es la Zarzuela."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/manos_marcando__l.jpg",
+     "at": "Y lo que implica, si es verdad, es"
     }
    ],
    "gap": 0.7,
@@ -1185,22 +1421,39 @@
   {
    "k": "N",
    "n": 20,
-   "text": "[serious] Diez minutos después hay otra llamada que sirve para medir cuánto sabía cada uno. A las ocho y veinte, Sabino consigue hablar con Tejero.\n\nEs una conversación corta. El relato la reproduce:",
+   "text": "[serious] Diez minutos después hay otra llamada que sirve para medir cuánto sabía cada uno. A las ocho y veinte, Sabino consigue hablar con Tejero.",
    "url": "jobs/golpe23f/voces/v20.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "ai": "jobs/golpe23f/ai/telex_vacio__r.jpg",
      "at": "Diez minutos después hay otra llam"
     },
     {
-     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "ai": "jobs/golpe23f/ai/cabina_noche__r.jpg",
      "at": "A las ocho y veinte, Sabino consig"
     }
    ],
    "gap": 0.7,
    "clip": [
     9.741,
-    12.356
+    8.716
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Es una conversación corta. El relato la reproduce:",
+   "url": "jobs/golpe23f/voces/v20.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/manos_marcando__r.jpg",
+     "at": "El relato la reproduce:"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    18.457,
+    3.64
    ]
   },
   {
@@ -1210,8 +1463,8 @@
    "url": "jobs/golpe23f/voces/v20.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
-     "at": "¿Qué es lo que pretendes?"
+     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
+     "at": "Depón tu actitud inmediatamente»."
     }
    ],
    "gap": 1.1,
@@ -1232,8 +1485,12 @@
    "url": "jobs/golpe23f/voces/v21.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/v_congreso.jpg",
+     "ai": "jobs/golpe23f/ai/autobuses_cortes__r.jpg",
      "at": "Sabino insiste: «Pero tú has invoc"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/guardia_pasillo__r.jpg",
+     "at": "¿Por qué?"
     }
    ],
    "gap": 0.7,
@@ -1249,7 +1506,7 @@
    "url": "jobs/golpe23f/voces/v21.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/equipo_tve.jpg",
+     "ai": "jobs/golpe23f/ai/v_congreso__l.jpg",
      "at": "Tejero, el hombre que ha entrado a"
     },
     {
@@ -1278,11 +1535,15 @@
      "at": "Mientras eso ocurre en el despacho"
     },
     {
-     "ai": "jobs/golpe23f/ai/juicio_militar.jpg",
-     "at": "Su trabajo: reunir todo lo que lle"
+     "ai": "jobs/golpe23f/ai/nota_interior__l.jpg",
+     "at": "Es la segunda sección del Estado M"
     },
     {
      "image": "jobs/golpe23f/archivo/img/d008_p1_c1.jpg",
+     "at": "hora a hora, de sus unidades, de l"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/tipex_manos__l.jpg",
      "at": "Y apuntarlo."
     }
    ],
@@ -1295,18 +1556,35 @@
   {
    "k": "N",
    "n": 22,
-   "text": "[serious] El documento que sobrevive es un listado de cinco páginas. No hay valoraciones. Solo entradas. Y sirve para algo que ningún libro de historia puede dar: ver cómo era el desconcierto.\n\nDieciocho veinte. Noticias por radio sobre las Cortes.",
+   "text": "[serious] El documento que sobrevive es un listado de cinco páginas. No hay valoraciones. Solo entradas. Y sirve para algo que ningún libro de historia puede dar: ver cómo era el desconcierto.",
    "url": "jobs/golpe23f/voces/v22.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/manos_marcando.jpg",
-     "at": "Y sirve para algo que ningún libro"
+     "image": "jobs/golpe23f/archivo/img/d008_p1_c2.jpg",
+     "at": "Solo entradas."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    19.981,
+    12.629
+   ]
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] Dieciocho veinte. Noticias por radio sobre las Cortes.",
+   "url": "jobs/golpe23f/voces/v22.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/archivo_cajas__l.jpg",
+     "at": "Dieciocho veinte."
     }
    ],
    "gap": 1.1,
    "clip": [
-    19.981,
-    16.659
+    32.61,
+    4.03
    ]
   },
   {
@@ -1342,8 +1620,8 @@
      "at": "Diecinueve diez."
     },
     {
-     "ai": "jobs/golpe23f/ai/prado_del_rey.jpg",
-     "at": "Diecinueve diez."
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio__r.jpg",
+     "at": "Los hechos lo desmentirán."
     }
    ],
    "gap": 0.7,
@@ -1355,18 +1633,39 @@
   {
    "k": "N",
    "n": 23,
-   "text": "[serious] Diecinueve cincuenta. Fuerzas de la Guardia Civil y policía, al mando de un teniente coronel del Ejército, en Neptuno, se dirigen hacia las Cortes.\n\nVeinte horas. Por la carretera de Irún, entra un convoy militar. Muy grande. «No saben entidad». Veintidós camiones.",
+   "text": "[serious] Diecinueve cincuenta. Fuerzas de la Guardia Civil y policía, al mando de un teniente coronel del Ejército, en Neptuno, se dirigen hacia las Cortes.",
    "url": "jobs/golpe23f/voces/v23.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d008_p1_c2.jpg",
+     "image": "jobs/golpe23f/archivo/img/d008_p2_c0.jpg",
      "at": "Diecinueve cincuenta."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    16.756,
+    9.004
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Veinte horas. Por la carretera de Irún, entra un convoy militar. Muy grande. «No saben entidad». Veintidós camiones.",
+   "url": "jobs/golpe23f/voces/v23.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/salida_diputados__r.jpg",
+     "at": "Veinte horas."
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d008_p2_c1.jpg",
+     "at": "«No saben entidad»."
     }
    ],
    "gap": 1.1,
    "clip": [
-    16.756,
-    17.484
+    25.76,
+    8.48
    ]
   },
   {
@@ -1396,10 +1695,6 @@
       "anim": "rapida"
      },
      "at": "Veinte diez."
-    },
-    {
-     "ai": "jobs/golpe23f/ai/telex_vacio.jpg",
-     "at": "Veinte diez."
     }
    ],
    "gap": 0.7,
@@ -1415,8 +1710,16 @@
    "url": "jobs/golpe23f/voces/v24.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d008_p2_c0.jpg",
+     "ai": "jobs/golpe23f/ai/bar_tv.jpg",
+     "at": "Veinte quince."
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d008_p2_c2.jpg",
      "at": "Todos los diputados están sentados"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/radio_estudio.jpg",
+     "at": "Nadie retira los autobuses."
     }
    ],
    "gap": 0.7,
@@ -1432,8 +1735,12 @@
    "url": "jobs/golpe23f/voces/v24.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/prision_puerta.jpg",
-     "at": "Es decir: a las ocho y cuarto de l"
+     "image": "jobs/golpe23f/archivo/img/d008_p3_c0.jpg",
+     "at": "la propia Guardia Civil sabe que l"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/radio_salon__l.jpg",
+     "at": "Y que esperan a un general, no a u"
     }
    ],
    "gap": 1.1,
@@ -1449,8 +1756,12 @@
    "url": "jobs/golpe23f/voces/v25.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d008_p2_c1.jpg",
+     "image": "jobs/golpe23f/archivo/img/d008_p3_c1.jpg",
      "at": "Veinte treinta y cinco."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prado_del_rey__l.jpg",
+     "at": "Y de que hay carros de combate en "
     }
    ],
    "gap": 0.7,
@@ -1472,10 +1783,6 @@
       "role": "La Junta ordena proteger Radio Nacional y Televisión"
      },
      "at": "Veinte cuarenta."
-    },
-    {
-     "image": "jobs/golpe23f/archivo/img/d008_p2_c2.jpg",
-     "at": "«CESID: la Junta de Jefes de Estad"
     }
    ],
    "gap": 0.7,
@@ -1491,8 +1798,16 @@
    "url": "jobs/golpe23f/voces/v25.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/valencia_plaza.jpg",
+     "ai": "jobs/golpe23f/ai/tve_estudio.jpg",
+     "at": "Y, a la misma hora, algo más."
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d008_p3_c2.jpg",
      "at": "Y la nota registra una frase: «El "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/bar_tv__l.jpg",
+     "at": "negando este que haya ordenado nad"
     }
    ],
    "gap": 1.1,
@@ -1508,12 +1823,12 @@
    "url": "jobs/golpe23f/voces/v26.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d008_p3_c0.jpg",
+     "image": "jobs/golpe23f/archivo/img/d008_p4_c0.jpg",
      "at": "Negando que haya ordenado nada."
     },
     {
-     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
-     "at": "Y, a la vez, las órdenes ya están "
+     "ai": "jobs/golpe23f/ai/prado_del_rey__r.jpg",
+     "at": "que no ha dado ninguna orden."
     }
    ],
    "gap": 0.7,
@@ -1529,8 +1844,12 @@
    "url": "jobs/golpe23f/voces/v26.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/valencia_tanques.jpg",
-     "at": "La Guardia Civil, esa noche, solo "
+     "ai": "jobs/golpe23f/ai/tve_estudio__l.jpg",
+     "at": "Hay tres explicaciones posibles: q"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d008_p4_c1.jpg",
+     "at": "o que el relato, escrito después, "
     }
    ],
    "gap": 0.7,
@@ -1546,12 +1865,16 @@
    "url": "jobs/golpe23f/voces/v26.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d008_p3_c1.jpg",
+     "ai": "jobs/golpe23f/ai/equipo_tve__r.jpg",
      "at": "Y hay otra anotación que cuenta có"
     },
     {
-     "ai": "jobs/golpe23f/ai/brunete_cuartel.jpg",
-     "at": "Merlo dice que no acepta más órden"
+     "ai": "jobs/golpe23f/ai/convoy_carretera__r.jpg",
+     "at": "que el teniente Merlo, del Villavi"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d008_p4_c2.jpg",
+     "at": "«Posteriormente se sabe que está a"
     }
    ],
    "gap": 1.1,
@@ -1567,8 +1890,12 @@
    "url": "jobs/golpe23f/voces/v27.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
+     "ai": "jobs/golpe23f/ai/tve_estudio__r.jpg",
      "at": "Una «diana»."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prado_del_rey.jpg",
+     "at": "mandado por el coronel Valencia Re"
     }
    ],
    "gap": 0.7,
@@ -1592,8 +1919,8 @@
      "at": "Y, a las nueve y media, los milita"
     },
     {
-     "ai": "jobs/golpe23f/ai/sastreria.jpg",
-     "at": "Y, a las nueve y media, los milita"
+     "ai": "jobs/golpe23f/ai/brunete_cuartel.jpg",
+     "at": "Un hecho decisivo."
     }
    ],
    "gap": 1.1,
@@ -1632,7 +1959,7 @@
     },
     {
      "ai": "jobs/golpe23f/ai/uniforme_espaldas.jpg",
-     "at": "A las diez y media de la noche, ho"
+     "at": "Es uno de los documentos más impor"
     }
    ],
    "gap": 0.7,
@@ -1652,12 +1979,20 @@
      "at": "Dice, en esencia, tres cosas."
     },
     {
-     "ai": "jobs/golpe23f/ai/tv_mensaje.jpg",
-     "at": "Que, ante la situación creada por "
+     "ai": "jobs/golpe23f/ai/despacho_telefono__l.jpg",
+     "at": "y para evitar cualquier posible co"
     },
     {
-     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "ai": "jobs/golpe23f/ai/sabino_telefono.jpg",
+     "at": "y a la Junta de Jefes de Estado Ma"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/telex_vacio__l.jpg",
      "at": "Que cualquier medida de carácter m"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/uniforme_espaldas__l.jpg",
+     "at": "Y lo emite la Zarzuela en nombre d"
     }
    ],
    "gap": 1.1,
@@ -1669,39 +2004,26 @@
   {
    "k": "N",
    "n": 29,
-   "text": "[serious] La frase está pensada para impedir que un capitán general pueda decir «yo creía que el Rey quería esto». Ahora no podrá decirlo. Si quiere moverse, necesita el visto bueno de la Junta. Y la Junta, según el relato, ya está dirigiendo la respuesta militar.",
+   "text": "[serious] La frase está pensada para impedir que un capitán general pueda decir «yo creía que el Rey quería esto». Ahora no podrá decirlo. Si quiere moverse, necesita el visto bueno de la Junta. Y la Junta, según el relato, ya está dirigiendo la respuesta militar.\n\nPero hay un detalle: ese télex sale a las diez y media. Cuatro horas después del asalto.",
    "url": "jobs/golpe23f/voces/v29.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
+     "ai": "jobs/golpe23f/ai/tv_mensaje__l.jpg",
      "at": "La frase está pensada para impedir"
     },
     {
-     "ai": "jobs/golpe23f/ai/washington_1981.jpg",
+     "ai": "jobs/golpe23f/ai/firma_documento__r.jpg",
+     "at": "Ahora no podrá decirlo."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/junta_mandos.jpg",
      "at": "Y la Junta, según el relato, ya es"
     }
    ],
    "gap": 0.7,
    "clip": [
     0.0,
-    16.991
-   ]
-  },
-  {
-   "k": "N",
-   "n": 29,
-   "text": "[serious] Pero hay un detalle: ese télex sale a las diez y media. Cuatro horas después del asalto.",
-   "url": "jobs/golpe23f/voces/v29.mp3",
-   "shots": [
-    {
-     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
-     "at": "Cuatro horas después del asalto."
-    }
-   ],
-   "gap": 0.7,
-   "clip": [
-    16.991,
-    3.959
+    20.95
    ]
   },
   {
@@ -1740,12 +2062,24 @@
      "at": "Es la mayor crítica que los detrac"
     },
     {
-     "ai": "jobs/golpe23f/ai/armada_escalinata.jpg",
-     "at": "Cuatro horas en las que Valencia s"
+     "ai": "jobs/golpe23f/ai/tv_mensaje__r.jpg",
+     "at": "No que no actuase, sino que tardas"
     },
     {
-     "ai": "jobs/golpe23f/ai/autobuses_cortes.jpg",
+     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "at": "con los tanques en la calle y el C"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/zarzuela_noche__l.jpg",
      "at": "Y la respuesta de los defensores d"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
+     "at": "el Rey llamó a todos los capitanes"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/despacho_telefono__r.jpg",
+     "at": "en la práctica, un télex en voz al"
     }
    ],
    "gap": 1.1,
@@ -1761,12 +2095,16 @@
    "url": "jobs/golpe23f/voces/v30.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/avion_pista.jpg",
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta__l.jpg",
      "at": "Los dos argumentos son verdad."
     },
     {
-     "ai": "jobs/golpe23f/ai/bar_tv.jpg",
+     "ai": "jobs/golpe23f/ai/mesa_papeles__r.jpg",
      "at": "Y esa es la primera gran ausencia "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cabina_noche.jpg",
+     "at": "Ni de las que mantuvo con Milans."
     }
    ],
    "gap": 1.1
@@ -1783,7 +2121,7 @@
    "url": "jobs/golpe23f/voces/v31.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "ai": "jobs/golpe23f/ai/avion_pista__r.jpg",
      "at": "Hay que hablar de Armada."
     }
    ],
@@ -1800,12 +2138,16 @@
    "url": "jobs/golpe23f/voces/v31.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
+     "ai": "jobs/golpe23f/ai/armada_escalinata.jpg",
      "at": "Según el relato de la Zarzuela, ha"
     },
     {
-     "ai": "jobs/golpe23f/ai/convoy_carretera.jpg",
-     "at": "Y a continuación hay una conversac"
+     "ai": "jobs/golpe23f/ai/junta_mandos__l.jpg",
+     "at": "Insiste en lo que él llama «la sol"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/avion_pista.jpg",
+     "at": "y posiblemente con el general Gabe"
     }
    ],
    "gap": 0.7,
@@ -1821,12 +2163,16 @@
    "url": "jobs/golpe23f/voces/v31.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/diputados_suelo.jpg",
+     "ai": "jobs/golpe23f/ai/reunion_mandos__l.jpg",
      "at": "¿Y cuál es esa solución?"
     },
     {
-     "ai": "jobs/golpe23f/ai/general_en_pie.jpg",
-     "at": "Armada entra en el Congreso, habla"
+     "ai": "jobs/golpe23f/ai/armada_escalinata__l.jpg",
+     "at": "ofrece un Gobierno de concentració"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/avion_pista__l.jpg",
+     "at": "incluidos los socialistas, y consi"
     }
    ],
    "gap": 1.1,
@@ -1842,8 +2188,12 @@
    "url": "jobs/golpe23f/voces/v32.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "ai": "jobs/golpe23f/ai/v_congreso__r.jpg",
      "at": "Visto así, no es un golpe."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/votacion_hemiciclo__r.jpg",
+     "at": "que solo pretendía evitar un derra"
     }
    ],
    "gap": 0.7,
@@ -1859,12 +2209,12 @@
    "url": "jobs/golpe23f/voces/v32.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/votacion_hemiciclo.jpg",
-     "at": "Pero el problema de esa tesis es d"
+     "ai": "jobs/golpe23f/ai/autobuses_cortes.jpg",
+     "at": "Primero: ¿por qué tenía que ofrece"
     },
     {
-     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
-     "at": "Primero: ¿por qué tenía que ofrece"
+     "ai": "jobs/golpe23f/ai/congreso_galeria.jpg",
+     "at": "sin ninguna orden del Rey ni del G"
     }
    ],
    "gap": 0.7,
@@ -1880,11 +2230,11 @@
    "url": "jobs/golpe23f/voces/v32.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "ai": "jobs/golpe23f/ai/diputados_suelo.jpg",
      "at": "El relato de la Zarzuela cuenta qu"
     },
     {
-     "ai": "jobs/golpe23f/ai/v_congreso.jpg",
+     "ai": "jobs/golpe23f/ai/general_en_pie.jpg",
      "at": "Y le arranca algo más: «su palabra"
     }
    ],
@@ -1901,8 +2251,12 @@
    "url": "jobs/golpe23f/voces/v33.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/radios_jeep.jpg",
+     "ai": "jobs/golpe23f/ai/radios_jeep__l.jpg",
      "at": "Es una escena casi teatral."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/armada_escalinata__r.jpg",
+     "at": "ahora a punto de entrar en el Cong"
     }
    ],
    "gap": 0.7,
@@ -1918,7 +2272,7 @@
    "url": "jobs/golpe23f/voces/v33.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/equipo_tve.jpg",
+     "ai": "jobs/golpe23f/ai/guardia_pasillo.jpg",
      "at": "Y Armada entra."
     }
    ],
@@ -1935,11 +2289,11 @@
    "url": "jobs/golpe23f/voces/v33.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "ai": "jobs/golpe23f/ai/radios_jeep__r.jpg",
      "at": "Y cuenta, según la Zarzuela, que s"
     },
     {
-     "ai": "jobs/golpe23f/ai/juicio_militar.jpg",
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
      "at": "Que está obstinado."
     }
    ],
@@ -1956,7 +2310,7 @@
    "url": "jobs/golpe23f/voces/v34.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/prensa_quiosco.jpg",
+     "ai": "jobs/golpe23f/ai/convoy_carretera.jpg",
      "at": "Un avión."
     }
    ],
@@ -1969,22 +2323,39 @@
   {
    "k": "N",
    "n": 34,
-   "text": "[serious] Aquí aparece la primera tensión en la tesis de la mediación. ¿Un mediador ofrece un avión? ¿Un mediador conoce una contraseña para entrar? ¿Un mediador viene con una lista de ministros?\n\nY la defensa de Armada: un mediador, precisamente porque media, ofrece lo que sea.",
+   "text": "[serious] Aquí aparece la primera tensión en la tesis de la mediación. ¿Un mediador ofrece un avión? ¿Un mediador conoce una contraseña para entrar? ¿Un mediador viene con una lista de ministros?",
    "url": "jobs/golpe23f/voces/v34.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/manos_marcando.jpg",
+     "ai": "jobs/golpe23f/ai/milans_despacho.jpg",
      "at": "Aquí aparece la primera tensión en"
     },
     {
-     "ai": "jobs/golpe23f/ai/prado_del_rey.jpg",
-     "at": "¿Un mediador viene con una lista d"
+     "ai": "jobs/golpe23f/ai/radios_jeep.jpg",
+     "at": "¿Un mediador conoce una contraseña"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    5.428,
+    11.903
+   ]
+  },
+  {
+   "k": "N",
+   "n": 34,
+   "text": "[serious] Y la defensa de Armada: un mediador, precisamente porque media, ofrece lo que sea.",
+   "url": "jobs/golpe23f/voces/v34.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/tanques_madrid.jpg",
+     "at": "Y la defensa de Armada: un mediado"
     }
    ],
    "gap": 1.1,
    "clip": [
-    5.428,
-    17.932
+    17.331,
+    6.029
    ]
   },
   {
@@ -1994,8 +2365,12 @@
    "url": "jobs/golpe23f/voces/v35.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/radio_salon.jpg",
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta__r.jpg",
      "at": "Los dos argumentos son compatibles"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "at": "que sostuvieron en el juicio Milan"
     }
    ],
    "gap": 1.1
@@ -2012,7 +2387,7 @@
    "url": "jobs/golpe23f/voces/v36.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "ai": "jobs/golpe23f/ai/equipo_tve.jpg",
      "at": "Mientras Armada negocia en el Cong"
     }
    ],
@@ -2029,12 +2404,16 @@
    "url": "jobs/golpe23f/voces/v36.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/telex_vacio.jpg",
+     "ai": "jobs/golpe23f/ai/tv_mensaje.jpg",
+     "at": "Hacia las siete y media de la tard"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/firma_documento.jpg",
      "at": "Pero Televisión Española estaba oc"
     },
     {
-     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
-     "at": "Y el equipo de grabación llega a l"
+     "ai": "jobs/golpe23f/ai/equipo_tve__l.jpg",
+     "at": "Hasta después de las nueve y media"
     }
    ],
    "gap": 0.7,
@@ -2056,6 +2435,10 @@
       "role": "Uniforme de capitán general · Palacio de la Zarzuela"
      },
      "at": "A las doce de la noche, el Rey ent"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/junta_mandos__r.jpg",
+     "at": "Se inicia la grabación."
     }
    ],
    "gap": 1.1,
@@ -2067,7 +2450,7 @@
   {
    "k": "N",
    "n": 37,
-   "text": "[serious] A las doce y media, el vídeo sale hacia Televisión. A la una y doce, según el relato, el mensaje sale al aire.\n\nEs el mensaje que todo el mundo conoce. El Rey, serio, de uniforme. Dice que ha ordenado a las autoridades civiles y a la Junta de Jefes de Estado Mayor que tomen las medidas necesarias para mantener el orden constitucional. Y que la Corona no puede tolerar acciones o actitudes de quienes pretendan interrumpir por la fuerza el proceso democrático.\n\nPero lo importante no es el mensaje. Lo importante es lo que viene después.",
+   "text": "[serious] A las doce y media, el vídeo sale hacia Televisión. A la una y doce, según el relato, el mensaje sale al aire.\n\nEs el mensaje que todo el mundo conoce. El Rey, serio, de uniforme. Dice que ha ordenado a las autoridades civiles y a la Junta de Jefes de Estado Mayor que tomen las medidas necesarias para mantener el orden constitucional. Y que la Corona no puede tolerar acciones o actitudes de quienes pretendan interrumpir por la fuerza el proceso democrático.",
    "url": "jobs/golpe23f/voces/v37.mp3",
    "shots": [
     {
@@ -2079,19 +2462,44 @@
      "at": "A las doce y media, el vídeo sale "
     },
     {
-     "ai": "jobs/golpe23f/ai/prision_puerta.jpg",
-     "at": "A las doce y media, el vídeo sale "
+     "ai": "jobs/golpe23f/ai/bar_tv__r.jpg",
+     "at": "Es el mensaje que todo el mundo co"
     },
     {
-     "ai": "jobs/golpe23f/ai/tv_mensaje.jpg",
-     "at": "El Rey, serio, de uniforme."
+     "ai": "jobs/golpe23f/ai/radio_estudio__l.jpg",
+     "at": "Dice que ha ordenado a las autorid"
     },
     {
-     "ai": "jobs/golpe23f/ai/equipo_tve.jpg",
-     "at": "Y que la Corona no puede tolerar a"
+     "ai": "jobs/golpe23f/ai/radio_salon__r.jpg",
+     "at": "que tomen las medidas necesarias p"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/tve_estudio.jpg",
+     "at": "de quienes pretendan interrumpir p"
     }
    ],
-   "gap": 1.1
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    28.247
+   ]
+  },
+  {
+   "k": "N",
+   "n": 37,
+   "text": "[serious] Pero lo importante no es el mensaje. Lo importante es lo que viene después.",
+   "url": "jobs/golpe23f/voces/v37.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/radio_estudio__r.jpg",
+     "at": "Lo importante es lo que viene desp"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    28.247,
+    5.033
+   ]
   },
   {
    "k": "B"
@@ -2103,8 +2511,12 @@
    "url": "jobs/golpe23f/voces/v38.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/valencia_plaza.jpg",
+     "ai": "jobs/golpe23f/ai/manos_marcando.jpg",
      "at": "A la una y veinte de la madrugada,"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/sabino_telefono__r.jpg",
+     "at": "Y le dicta, dice el relato, seis p"
     }
    ],
    "gap": 0.7,
@@ -2120,8 +2532,12 @@
    "url": "jobs/golpe23f/voces/v38.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
+     "ai": "jobs/golpe23f/ai/cabina_noche__l.jpg",
      "at": "Uno."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/manos_marcando__l.jpg",
+     "at": "Después de este mensaje ya no pued"
     }
    ],
    "gap": 0.7,
@@ -2158,8 +2574,12 @@
    "url": "jobs/golpe23f/voces/v38.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/uniforme_espaldas.jpg",
+     "ai": "jobs/golpe23f/ai/firma_documento__l.jpg",
      "at": "Tres."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cabina_noche__r.jpg",
+     "at": "Por ello, muy conscientemente y pe"
     }
    ],
    "gap": 1.1,
@@ -2175,7 +2595,7 @@
    "url": "jobs/golpe23f/voces/v39.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/valencia_tanques.jpg",
+     "ai": "jobs/golpe23f/ai/manos_marcando__r.jpg",
      "at": "Cuatro."
     }
    ],
@@ -2213,7 +2633,7 @@
    "url": "jobs/golpe23f/voces/v39.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
+     "ai": "jobs/golpe23f/ai/uniforme_espaldas__r.jpg",
      "at": "Y seis."
     }
    ],
@@ -2226,18 +2646,35 @@
   {
    "k": "N",
    "n": 39,
-   "text": "[serious] Esto es lo que, según la Zarzuela, el Rey dijo por teléfono a las una y veinte de la madrugada.\n\nDos cosas conviene decir ahora, con toda la frialdad que exige este oficio.",
+   "text": "[serious] Esto es lo que, según la Zarzuela, el Rey dijo por teléfono a las una y veinte de la madrugada.",
    "url": "jobs/golpe23f/voces/v39.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
+     "ai": "jobs/golpe23f/ai/equipo_tve__r.jpg",
      "at": "Esto es lo que, según la Zarzuela,"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    26.151,
+    6.374
+   ]
+  },
+  {
+   "k": "N",
+   "n": 39,
+   "text": "[serious] Dos cosas conviene decir ahora, con toda la frialdad que exige este oficio.",
+   "url": "jobs/golpe23f/voces/v39.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/reunion_mandos__r.jpg",
+     "at": "Dos cosas conviene decir ahora, co"
     }
    ],
    "gap": 1.1,
    "clip": [
-    26.151,
-    11.689
+    32.525,
+    5.315
    ]
   },
   {
@@ -2247,15 +2684,15 @@
    "url": "jobs/golpe23f/voces/v40.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/sastreria.jpg",
+     "ai": "jobs/golpe23f/ai/valencia_plaza.jpg",
      "at": "La primera: es un texto extraordin"
     },
     {
-     "ai": "jobs/golpe23f/ai/zarzuela_noche.jpg",
+     "ai": "jobs/golpe23f/ai/valencia_tanques.jpg",
      "at": "Un Rey que se compromete a no huir"
     },
     {
-     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "ai": "jobs/golpe23f/ai/milans_despacho__l.jpg",
      "at": "Es, en el sentido más literal, una"
     }
    ],
@@ -2272,7 +2709,11 @@
    "url": "jobs/golpe23f/voces/v40.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/telex_vacio.jpg",
+     "ai": "jobs/golpe23f/ai/valencia_plaza__l.jpg",
+     "at": "Está en un documento anónimo, escr"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/valencia_tanques__l.jpg",
      "at": "Y que se recoge, en aquel mismo mo"
     }
    ],
@@ -2289,12 +2730,12 @@
    "url": "jobs/golpe23f/voces/v41.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
      "at": "Un télex es un documento."
     },
     {
-     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
-     "at": "Y la Zarzuela no ha publicado nunc"
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio__l.jpg",
+     "at": "Pero un télex no es una grabación."
     }
    ],
    "gap": 0.7,
@@ -2310,12 +2751,16 @@
    "url": "jobs/golpe23f/voces/v41.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
-     "at": "La respuesta prudente es: probable"
+     "ai": "jobs/golpe23f/ai/mesa_papeles__l.jpg",
+     "at": "¿Habría que fiarse de la versión d"
     },
     {
-     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
+     "ai": "jobs/golpe23f/ai/telex_vacio__r.jpg",
      "at": "Pero el motivo por el que coincide"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio__r.jpg",
+     "at": "cuando un golpe se hunde, quien lo"
     }
    ],
    "gap": 1.1,
@@ -2336,7 +2781,7 @@
    "url": "jobs/golpe23f/voces/v42.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/washington_1981.jpg",
+     "ai": "jobs/golpe23f/ai/brunete_cuartel__l.jpg",
      "at": "Es la madrugada del veinticuatro."
     }
    ],
@@ -2353,8 +2798,8 @@
    "url": "jobs/golpe23f/voces/v42.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/brunete_cuartel.jpg",
-     "at": "Milans le ha dicho que Tejero ya n"
+     "ai": "jobs/golpe23f/ai/tanques_madrid__l.jpg",
+     "at": "la Junta de Jefes de Estado Mayor "
     }
    ],
    "gap": 0.7,
@@ -2370,7 +2815,7 @@
    "url": "jobs/golpe23f/voces/v42.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/convoy_carretera.jpg",
+     "ai": "jobs/golpe23f/ai/convoy_carretera__l.jpg",
      "at": "A las cuatro, hablan con Juste, el"
     }
    ],
@@ -2387,8 +2832,12 @@
    "url": "jobs/golpe23f/voces/v42.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/brunete_cuartel.jpg",
-     "at": "A las cuatro de la madrugada, un g"
+     "ai": "jobs/golpe23f/ai/brunete_cuartel__r.jpg",
+     "at": "Piénsalo bien."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/tanques_madrid__r.jpg",
+     "at": "que no sabe si sus propias tropas "
     }
    ],
    "gap": 1.1,
@@ -2404,12 +2853,16 @@
    "url": "jobs/golpe23f/voces/v43.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/manos_marcando.jpg",
+     "ai": "jobs/golpe23f/ai/cuartel_1980__l.jpg",
      "at": "Y cuenta algo más."
     },
     {
-     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
-     "at": "Y que al frente de ella va el coma"
+     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "at": "la de la Policía Militar, «se le h"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/v_congreso.jpg",
+     "at": "Pardo Zancada."
     }
    ],
    "gap": 0.7,
@@ -2425,8 +2878,8 @@
    "url": "jobs/golpe23f/voces/v43.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/radios_jeep.jpg",
-     "at": "Porque ese comandante, con sus sol"
+     "ai": "jobs/golpe23f/ai/votacion_hemiciclo.jpg",
+     "at": "y por eso habrá dos grupos de golp"
     }
    ],
    "gap": 0.7,
@@ -2442,8 +2895,12 @@
    "url": "jobs/golpe23f/voces/v43.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/manos_marcando.jpg",
-     "at": "De nuevo, el Rey vuelve a llamar a"
+     "ai": "jobs/golpe23f/ai/autobuses_cortes__l.jpg",
+     "at": "Le dice, según el relato, «que est"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/congreso_galeria__l.jpg",
+     "at": "Y le sugiere que difunda un comuni"
     }
    ],
    "gap": 1.1,
@@ -2459,8 +2916,12 @@
    "url": "jobs/golpe23f/voces/v44.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/valencia_plaza.jpg",
+     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
      "at": "Milans dice que va a dar un bando "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/milans_despacho__r.jpg",
+     "at": "Y vuelve a insistir en la «solució"
     }
    ],
    "gap": 0.7,
@@ -2484,12 +2945,16 @@
      "at": "A las seis y diez de la mañana, ho"
     },
     {
-     "ai": "jobs/golpe23f/ai/valencia_tanques.jpg",
-     "at": "A las seis y diez de la mañana, ho"
+     "ai": "jobs/golpe23f/ai/valencia_plaza__r.jpg",
+     "at": "Es el bando de anulación."
     },
     {
-     "ai": "jobs/golpe23f/ai/telex_vacio.jpg",
-     "at": "y garantizado el orden, deja sin e"
+     "ai": "jobs/golpe23f/ai/v_amanecer__l.jpg",
+     "at": "el Rey»"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/valencia_tanques__r.jpg",
+     "at": "Agradece la colaboración."
     }
    ],
    "gap": 0.7,
@@ -2505,8 +2970,16 @@
    "url": "jobs/golpe23f/voces/v44.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
-     "at": "Milans, el hombre que ha sacado lo"
+     "ai": "jobs/golpe23f/ai/telex_vacio.jpg",
+     "at": "Es difícil imaginar un final más e"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/v_amanecer__r.jpg",
+     "at": "retira su bando agradeciendo a tod"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/milans_despacho.jpg",
+     "at": "Y cierra con un viva al Rey."
     }
    ],
    "gap": 1.1,
@@ -2522,7 +2995,7 @@
    "url": "jobs/golpe23f/voces/v45.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "ai": "jobs/golpe23f/ai/salida_diputados__l.jpg",
      "at": "El golpe termina como empezó: invo"
     }
    ],
@@ -2545,7 +3018,7 @@
     },
     {
      "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
-     "at": "El CESID."
+     "at": "Ahora vamos a mirar el otro lado."
     }
    ],
    "gap": 0.7,
@@ -2557,18 +3030,39 @@
   {
    "k": "N",
    "n": 46,
-   "text": "[serious] El CESID es, en mil novecientos ochenta y uno, el servicio de información de la democracia. Joven, creado en mil novecientos setenta y siete, y heredero en parte de los servicios del régimen anterior.\n\nEn los documentos desclasificados hay dos informes que merece la pena leer despacio.",
+   "text": "[serious] El CESID es, en mil novecientos ochenta y uno, el servicio de información de la democracia. Joven, creado en mil novecientos setenta y siete, y heredero en parte de los servicios del régimen anterior.",
    "url": "jobs/golpe23f/voces/v46.mp3",
    "shots": [
     {
      "image": "jobs/golpe23f/archivo/img/d034_p1_c1.jpg",
+     "at": "El CESID es, en mil novecientos oc"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/carpetas_sellos__r.jpg",
      "at": "Joven, creado en mil novecientos s"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    11.221,
+    13.302
+   ]
+  },
+  {
+   "k": "N",
+   "n": 46,
+   "text": "[serious] En los documentos desclasificados hay dos informes que merece la pena leer despacio.",
+   "url": "jobs/golpe23f/voces/v46.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d034_p1_c2.jpg",
+     "at": "En los documentos desclasificados "
     }
    ],
    "gap": 1.1,
    "clip": [
-    11.221,
-    18.779
+    24.523,
+    5.477
    ]
   },
   {
@@ -2578,16 +3072,20 @@
    "url": "jobs/golpe23f/voces/v47.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d034_p1_c2.jpg",
+     "image": "jobs/golpe23f/archivo/img/d034_p2_c0.jpg",
      "at": "El primero es un resumen de cómo a"
     },
     {
-     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
-     "at": "El centro quedó «cortado bruscamen"
+     "ai": "jobs/golpe23f/ai/nota_interior__r.jpg",
+     "at": "Y lo que cuenta es lo siguiente."
     },
     {
-     "image": "jobs/golpe23f/archivo/img/d034_p2_c0.jpg",
-     "at": "Desplegó vehículos en los accesos "
+     "image": "jobs/golpe23f/archivo/img/d034_p2_c1.jpg",
+     "at": "Montó un centro de operaciones."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cesid_sala__l.jpg",
+     "at": "Y envió a dos directivos a entrar "
     }
    ],
    "gap": 0.7,
@@ -2603,12 +3101,20 @@
    "url": "jobs/golpe23f/voces/v47.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "image": "jobs/golpe23f/archivo/img/d034_p2_c2.jpg",
      "at": "Entre las recomendaciones que el C"
     },
     {
-     "image": "jobs/golpe23f/archivo/img/d034_p2_c1.jpg",
+     "ai": "jobs/golpe23f/ai/tipex_manos__r.jpg",
+     "at": "que se asumiera el control y se di"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d034_p3_c0.jpg",
      "at": "Que se realizase una acción psicol"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "at": "Que se aislase la zona."
     }
    ],
    "gap": 1.1,
@@ -2620,39 +3126,73 @@
   {
    "k": "N",
    "n": 48,
-   "text": "[serious] Un servicio de inteligencia que, en teoría, actuó con eficacia y rapidez. Que a las seis y media preguntó a la policía, a la Guardia Civil, al Estado Mayor si sabían algo. Y todos le respondieron lo mismo: que no.\n\nNadie sabía nada.",
+   "text": "[serious] Un servicio de inteligencia que, en teoría, actuó con eficacia y rapidez. Que a las seis y media preguntó a la policía, a la Guardia Civil, al Estado Mayor si sabían algo. Y todos le respondieron lo mismo: que no.",
    "url": "jobs/golpe23f/voces/v48.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d034_p2_c2.jpg",
+     "image": "jobs/golpe23f/archivo/img/d034_p3_c1.jpg",
      "at": "Un servicio de inteligencia que, e"
     },
     {
-     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
-     "at": "Y todos le respondieron lo mismo: "
+     "ai": "jobs/golpe23f/ai/cesid_sala__r.jpg",
+     "at": "a la Guardia Civil, al Estado Mayo"
     }
    ],
    "gap": 0.7,
    "clip": [
     0.0,
-    15.972
+    14.155
    ]
   },
   {
    "k": "N",
    "n": 48,
-   "text": "[serious] Eso es lo que cuenta ese informe. Y es verosímil. Y es también exactamente lo que diría cualquier servicio que quiere quedar bien.\n\nPor suerte, existe un segundo informe. Y ese lo escribe el CESID, pero sobre sí mismo.",
+   "text": "[serious] Nadie sabía nada.",
    "url": "jobs/golpe23f/voces/v48.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d034_p3_c0.jpg",
+     "image": "jobs/golpe23f/archivo/img/d034_p3_c2.jpg",
+     "at": "Nadie sabía nada."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    14.155,
+    1.817
+   ]
+  },
+  {
+   "k": "N",
+   "n": 48,
+   "text": "[serious] Eso es lo que cuenta ese informe. Y es verosímil. Y es también exactamente lo que diría cualquier servicio que quiere quedar bien.",
+   "url": "jobs/golpe23f/voces/v48.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
      "at": "Y es también exactamente lo que di"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    15.972,
+    8.115
+   ]
+  },
+  {
+   "k": "N",
+   "n": 48,
+   "text": "[serious] Por suerte, existe un segundo informe. Y ese lo escribe el CESID, pero sobre sí mismo.",
+   "url": "jobs/golpe23f/voces/v48.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d034_p4_c0.jpg",
+     "at": "Por suerte, existe un segundo info"
     }
    ],
    "gap": 1.1,
    "clip": [
-    15.972,
-    14.588
+    24.088,
+    6.472
    ]
   },
   {
@@ -2663,7 +3203,7 @@
   {
    "k": "N",
    "n": 49,
-   "text": "[serious] Se titula: «Informe sobre la participación de miembros de la AOME (CESID) en los hechos del veintitrés de febrero de mil novecientos ochenta y uno».\n\nLa AOME es la Agrupación Operativa de Misiones Especiales. La unidad de operaciones del CESID.\n\nEl documento es de ocho páginas. Y lo que dice, en su primer párrafo, es esto:",
+   "text": "[serious] Se titula: «Informe sobre la participación de miembros de la AOME (CESID) en los hechos del veintitrés de febrero de mil novecientos ochenta y uno».",
    "url": "jobs/golpe23f/voces/v49.mp3",
    "shots": [
     {
@@ -2673,13 +3213,47 @@
       "role": "8 páginas · Moncloa, documentos desclasificados"
      },
      "at": "Se titula: «Informe sobre la parti"
-    },
-    {
-     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
-     "at": "Se titula: «Informe sobre la parti"
     }
    ],
-   "gap": 1.1
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    9.366
+   ]
+  },
+  {
+   "k": "N",
+   "n": 49,
+   "text": "[serious] La AOME es la Agrupación Operativa de Misiones Especiales. La unidad de operaciones del CESID.",
+   "url": "jobs/golpe23f/voces/v49.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
+     "at": "La AOME es la Agrupación Operativa"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    9.366,
+    6.371
+   ]
+  },
+  {
+   "k": "N",
+   "n": 49,
+   "text": "[serious] El documento es de ocho páginas. Y lo que dice, en su primer párrafo, es esto:",
+   "url": "jobs/golpe23f/voces/v49.mp3",
+   "shots": [
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p1_c0.jpg",
+     "at": "El documento es de ocho páginas."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    15.737,
+    5.463
+   ]
   },
   {
    "k": "N",
@@ -2688,12 +3262,16 @@
    "url": "jobs/golpe23f/voces/v50.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d035_p1_c0.jpg",
+     "image": "jobs/golpe23f/archivo/img/d035_p1_c1.jpg",
      "at": "«De las investigaciones realizadas"
     },
     {
-     "image": "jobs/golpe23f/archivo/img/d035_p1_c1.jpg",
+     "image": "jobs/golpe23f/archivo/img/d035_p1_c2.jpg",
      "at": "Esta participación se concreta en "
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p2_c0.jpg",
+     "at": "o que planificaron un apoyo operat"
     }
    ],
    "gap": 0.7,
@@ -2709,12 +3287,12 @@
    "url": "jobs/golpe23f/voces/v50.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d035_p1_c2.jpg",
+     "image": "jobs/golpe23f/archivo/img/d035_p2_c1.jpg",
      "at": "Seis personas."
     },
     {
-     "image": "jobs/golpe23f/archivo/img/d035_p2_c0.jpg",
-     "at": "Que conocían los hechos antes de q"
+     "image": "jobs/golpe23f/archivo/img/d035_p2_c2.jpg",
+     "at": "O que ayudaron, con sus medios, a "
     }
    ],
    "gap": 1.1,
@@ -2759,8 +3337,8 @@
      "at": "El informe da nombres."
     },
     {
-     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
-     "at": "El informe da nombres."
+     "ai": "jobs/golpe23f/ai/carpetas_sellos__l.jpg",
+     "at": "El cabo Monge Segura."
     }
    ],
    "gap": 0.7,
@@ -2776,7 +3354,7 @@
    "url": "jobs/golpe23f/voces/v51.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d035_p2_c1.jpg",
+     "image": "jobs/golpe23f/archivo/img/d035_p3_c0.jpg",
      "at": "Y el jefe de la unidad."
     }
    ],
@@ -2793,8 +3371,12 @@
    "url": "jobs/golpe23f/voces/v51.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "ai": "jobs/golpe23f/ai/nota_interior__l.jpg",
      "at": "Dice que «no está comprobado que l"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p3_c1.jpg",
+     "at": "Y añade que no se conoce ninguna a"
     }
    ],
    "gap": 1.1,
@@ -2818,12 +3400,8 @@
      "at": "Es decir."
     },
     {
-     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
-     "at": "Es decir."
-    },
-    {
-     "image": "jobs/golpe23f/archivo/img/d035_p2_c2.jpg",
-     "at": "Pero que no está comprobado."
+     "ai": "jobs/golpe23f/ai/archivo_cajas__r.jpg",
+     "at": "Y que su jefe, quizá, también."
     }
    ],
    "gap": 0.7,
@@ -2839,12 +3417,16 @@
    "url": "jobs/golpe23f/voces/v52.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
-     "at": "El capitán García Almenta dispuso "
+     "image": "jobs/golpe23f/archivo/img/d035_p3_c2.jpg",
+     "at": "El informe lo detalla."
     },
     {
-     "image": "jobs/golpe23f/archivo/img/d035_p3_c0.jpg",
-     "at": "El capitán Gómez Iglesias se mantu"
+     "ai": "jobs/golpe23f/ai/tipex_manos__l.jpg",
+     "at": "«para el apoyo de la columna que s"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p4_c0.jpg",
+     "at": "y dirigió al cabo Monge «en la mar"
     }
    ],
    "gap": 1.1,
@@ -2860,7 +3442,7 @@
    "url": "jobs/golpe23f/voces/v53.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d035_p3_c1.jpg",
+     "image": "jobs/golpe23f/archivo/img/d035_p4_c1.jpg",
      "at": "Una columna, hacia las Cortes."
     }
    ],
@@ -2873,9 +3455,13 @@
   {
    "k": "N",
    "n": 53,
-   "text": "[serious] Y luego, lo del encubrimiento. «Fracasado el golpe de Estado, en la unidad se dio la orden de activar la Operación Míster. Se corrigieron fechas, con lo que se justificaban los movimientos del personal de la unidad el día veintitrés de febrero».\n\nOperación Míster. Una operación que existía en papeles y que, retocada, servía de coartada.\n\nY el día veinticuatro, el comandante Cortina reunió a esos cuatro hombres para activarla.",
+   "text": "[serious] Y luego, lo del encubrimiento. «Fracasado el golpe de Estado, en la unidad se dio la orden de activar la Operación Míster. Se corrigieron fechas, con lo que se justificaban los movimientos del personal de la unidad el día veintitrés de febrero».\n\nOperación Míster. Una operación que existía en papeles y que, retocada, servía de coartada.",
    "url": "jobs/golpe23f/voces/v53.mp3",
    "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
+     "at": "Y luego, lo del encubrimiento."
+    },
     {
      "card": {
       "type": "ficha",
@@ -2885,14 +3471,35 @@
      "at": "Operación Míster."
     },
     {
-     "image": "jobs/golpe23f/archivo/img/d035_p3_c2.jpg",
-     "at": "Se corrigieron fechas, con lo que "
+     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
+     "at": "Se corrigieron fechas, con lo"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d035_p4_c2.jpg",
+     "at": "Operación Míster."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    5.55,
+    22.743
+   ]
+  },
+  {
+   "k": "N",
+   "n": 53,
+   "text": "[serious] Y el día veinticuatro, el comandante Cortina reunió a esos cuatro hombres para activarla.",
+   "url": "jobs/golpe23f/voces/v53.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/firma_documento__r.jpg",
+     "at": "Y el día veinticuatro, el comandan"
     }
    ],
    "gap": 1.1,
    "clip": [
-    5.55,
-    28.21
+    28.294,
+    5.466
    ]
   },
   {
@@ -2902,11 +3509,11 @@
    "url": "jobs/golpe23f/voces/v54.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d035_p4_c0.jpg",
+     "ai": "jobs/golpe23f/ai/mesa_papeles__r.jpg",
      "at": "Después, por orden de la Superiori"
     },
     {
-     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "ai": "jobs/golpe23f/ai/archivo_cajas__l.jpg",
      "at": "Todos."
     }
    ],
@@ -2923,8 +3530,12 @@
    "url": "jobs/golpe23f/voces/v54.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d035_p4_c1.jpg",
+     "ai": "jobs/golpe23f/ai/firma_documento.jpg",
      "at": "Dice lo contrario: que lo investig"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "at": "«algunos otros miembros de la unid"
     }
    ],
    "gap": 0.7,
@@ -2940,7 +3551,7 @@
    "url": "jobs/golpe23f/voces/v54.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
      "at": "Es decir."
     }
    ],
@@ -2957,7 +3568,7 @@
    "url": "jobs/golpe23f/voces/v55.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d035_p4_c2.jpg",
+     "ai": "jobs/golpe23f/ai/firma_documento__l.jpg",
      "at": "¿Sabía el director del CESID?"
     }
    ],
@@ -2970,7 +3581,7 @@
   {
    "k": "N",
    "n": 55,
-   "text": "[serious] Los papeles no lo dicen. El informe de la AOME tiene el valor de lo que es: una prueba documental, desde dentro, de que el golpe no nació solo en un cuartel.\n\nY, en esa lectura, el título de este documental ya no es una pregunta retórica.",
+   "text": "[serious] Los papeles no lo dicen. El informe de la AOME tiene el valor de lo que es: una prueba documental, desde dentro, de que el golpe no nació solo en un cuartel.",
    "url": "jobs/golpe23f/voces/v55.mp3",
    "shots": [
     {
@@ -2980,12 +3591,33 @@
       "role": "¿Sabía el director del CESID? ¿El Gobierno? ¿El Rey?"
      },
      "at": "Los papeles no lo dicen."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/mesa_papeles__l.jpg",
+     "at": "una prueba documental, desde dentr"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    4.725,
+    10.307
+   ]
+  },
+  {
+   "k": "N",
+   "n": 55,
+   "text": "[serious] Y, en esa lectura, el título de este documental ya no es una pregunta retórica.",
+   "url": "jobs/golpe23f/voces/v55.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/cesid_sala__l.jpg",
+     "at": "Y, en esa lectura, el título de es"
     }
    ],
    "gap": 1.1,
    "clip": [
-    4.725,
-    15.755
+    15.032,
+    5.448
    ]
   },
   {
@@ -3044,6 +3676,14 @@
     {
      "image": "jobs/golpe23f/archivo/img/d112_p1_c1.jpg",
      "at": "Lo que dice, en esencia, es que en"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/nota_interior__r.jpg",
+     "at": "e incluso en ambientes militares d"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/carpetas_sellos__r.jpg",
+     "at": "y discretas del Rey con algunas de"
     }
    ],
    "gap": 1.1,
@@ -3063,7 +3703,11 @@
      "at": "Concretamente, dice la nota, se as"
     },
     {
-     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "ai": "jobs/golpe23f/ai/prensa_quiosco__l.jpg",
+     "at": "con el general Armada para matizar"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cesid_sala__r.jpg",
      "at": "Y que, cuando se quiso hacer lo mi"
     }
    ],
@@ -3080,8 +3724,12 @@
    "url": "jobs/golpe23f/voces/v57.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/prensa_quiosco.jpg",
+     "ai": "jobs/golpe23f/ai/tipex_manos__r.jpg",
      "at": "Y la nota añade que, en esos círcu"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prensa_quiosco__r.jpg",
+     "at": "por encima de todo, es que la Coro"
     }
    ],
    "gap": 1.1,
@@ -3097,7 +3745,7 @@
    "url": "jobs/golpe23f/voces/v58.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
+     "ai": "jobs/golpe23f/ai/archivo_cajas__r.jpg",
      "at": "Dos cosas."
     }
    ],
@@ -3114,8 +3762,12 @@
    "url": "jobs/golpe23f/voces/v58.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
-     "at": "El autor no dice que sea cierto."
+     "ai": "jobs/golpe23f/ai/nota_interior.jpg",
+     "at": "que no es una opinión popular, sin"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prensa_quiosco.jpg",
+     "at": "Dice que lo cree la gente que impo"
     }
    ],
    "gap": 0.7,
@@ -3131,12 +3783,16 @@
    "url": "jobs/golpe23f/voces/v58.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/prensa_quiosco.jpg",
+     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
      "at": "La segunda."
     },
     {
-     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
-     "at": "Y no prueba nada."
+     "ai": "jobs/golpe23f/ai/nota_interior__l.jpg",
+     "at": "con los procesados antes del juici"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "at": "para el servicio de inteligencia l"
     }
    ],
    "gap": 1.1,
@@ -3152,12 +3808,20 @@
    "url": "jobs/golpe23f/voces/v59.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta__l.jpg",
      "at": "¿Hubo entrevistas del Rey con Mila"
     },
     {
-     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
-     "at": "Lo único que se puede afirmar es q"
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "at": "No hay ningún documento que lo pru"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prensa_quiosco__l.jpg",
+     "at": "en febrero de mil novecientos oche"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta__r.jpg",
+     "at": "Y se consideraba lo bastante serio"
     }
    ],
    "gap": 1.1
@@ -3180,10 +3844,6 @@
       "role": "Carta de Sabino Fernández Campo al director del CESID"
      },
      "at": "Hay un último documento de la Zarz"
-    },
-    {
-     "image": "jobs/golpe23f/archivo/img/d030_p1_c0.jpg",
-     "at": "Hay un último documento de la Zarz"
     }
    ],
    "gap": 0.7,
@@ -3199,8 +3859,20 @@
    "url": "jobs/golpe23f/voces/v60.mp3",
    "shots": [
     {
+     "image": "jobs/golpe23f/archivo/img/d030_p1_c0.jpg",
+     "at": "Es una carta del catorce de diciem"
+    },
+    {
      "image": "jobs/golpe23f/archivo/img/d030_p1_c1.jpg",
-     "at": "Dice, en esencia, que le envía, pa"
+     "at": "Va dirigida al director del CESID,"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p1_c2.jpg",
+     "at": "el guion que sirvió de base para l"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/zarzuela_noche__r.jpg",
+     "at": "el ministro de Defensa y la Junta "
     }
    ],
    "gap": 1.1,
@@ -3221,6 +3893,10 @@
     },
     {
      "image": "jobs/golpe23f/archivo/img/d030_p7_c1.jpg",
+     "at": "«El Corte Español», donde se ve qu"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p7_c2.jpg",
      "at": "Y añade que lo envía por indicació"
     }
    ],
@@ -3237,8 +3913,8 @@
    "url": "jobs/golpe23f/voces/v61.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d030_p7_c2.jpg",
-     "at": "Una tarjeta de una sastrería."
+     "ai": "jobs/golpe23f/ai/sastreria.jpg",
+     "at": "En la que las primeras letras de c"
     }
    ],
    "gap": 0.7,
@@ -3254,12 +3930,12 @@
    "url": "jobs/golpe23f/voces/v61.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/sastreria.jpg",
+     "ai": "jobs/golpe23f/ai/archivo_cajas__l.jpg",
      "at": "Es la clase de cosa que parece un "
     },
     {
-     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
-     "at": "Y que, enviada por el secretario g"
+     "ai": "jobs/golpe23f/ai/carpetas_sellos__l.jpg",
+     "at": "indica una cosa: que en la Zarzuel"
     }
    ],
    "gap": 1.1,
@@ -3279,7 +3955,7 @@
      "at": "Pero la carta tiene más valor por "
     },
     {
-     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "ai": "jobs/golpe23f/ai/cuartel_1980__r.jpg",
      "at": "Varias páginas preparadas para que"
     }
    ],
@@ -3297,7 +3973,11 @@
    "shots": [
     {
      "image": "jobs/golpe23f/archivo/img/d030_p2_c1.jpg",
-     "at": "Y hay que leerlo con cuidado, porq"
+     "at": "Está redactado en primera persona,"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/junta_mandos.jpg",
+     "at": "con el que la Corona se dirigía a "
     }
    ],
    "gap": 1.1,
@@ -3317,8 +3997,20 @@
      "at": "Dice, en esencia, que las Fuerzas "
     },
     {
-     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
-     "at": "Y que la libertad de expresión de "
+     "ai": "jobs/golpe23f/ai/funeral_clima.jpg",
+     "at": "que no obtuvieron beneficios desta"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p3_c0.jpg",
+     "at": "estaban acostumbradas al mayor res"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "at": "el revanchismo de las opiniones y "
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p3_c1.jpg",
+     "at": "que causar sorpresa y conmoción en"
     }
    ],
    "gap": 1.1
@@ -3330,8 +4022,12 @@
    "url": "jobs/golpe23f/voces/v64.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d030_p3_c0.jpg",
+     "image": "jobs/golpe23f/archivo/img/d030_p3_c2.jpg",
      "at": "Y más adelante, dice que el rigor "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
+     "at": "Fuerzas Armadas o de las de Orden "
     }
    ],
    "gap": 0.7,
@@ -3347,16 +4043,12 @@
    "url": "jobs/golpe23f/voces/v64.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/reunion_mandos.jpg",
+     "image": "jobs/golpe23f/archivo/img/d030_p4_c0.jpg",
      "at": "Léelo otra vez."
     },
     {
-     "image": "jobs/golpe23f/archivo/img/d030_p3_c1.jpg",
-     "at": "Es un guion para que el Rey, diez "
-    },
-    {
-     "ai": "jobs/golpe23f/ai/cuartel_1980.jpg",
-     "at": "Y que a los militares, a veces, se"
+     "ai": "jobs/golpe23f/ai/funeral_clima__l.jpg",
+     "at": "diga a los jefes militares que ent"
     }
    ],
    "gap": 1.1,
@@ -3372,12 +4064,12 @@
    "url": "jobs/golpe23f/voces/v65.mp3",
    "shots": [
     {
-     "image": "jobs/golpe23f/archivo/img/d030_p3_c2.jpg",
+     "image": "jobs/golpe23f/archivo/img/d030_p4_c1.jpg",
      "at": "Sería injusto concluir de ahí que "
     },
     {
-     "ai": "jobs/golpe23f/ai/tv_mensaje.jpg",
-     "at": "Y apuesta por la comunicación con "
+     "ai": "jobs/golpe23f/ai/tv_mensaje__l.jpg",
+     "at": "a la disciplina, más responsable d"
     }
    ],
    "gap": 0.7,
@@ -3393,8 +4085,12 @@
    "url": "jobs/golpe23f/voces/v65.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/uniforme_espaldas.jpg",
-     "at": "Es el de un Rey que, en diciembre "
+     "ai": "jobs/golpe23f/ai/junta_mandos__l.jpg",
+     "at": "Pero sería igualmente injusto deci"
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d030_p4_c2.jpg",
+     "at": "y uno, cuida mucho cómo habla al E"
     }
    ],
    "gap": 1.1,
@@ -3408,7 +4104,7 @@
    "secs": 3.2,
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/juicio_militar.jpg"
+     "ai": "jobs/golpe23f/ai/juicio_militar__r.jpg"
     }
    ]
   },
@@ -3432,8 +4128,8 @@
      "at": "El diecinueve de febrero de mil no"
     },
     {
-     "ai": "jobs/golpe23f/ai/juicio_militar.jpg",
-     "at": "El diecinueve de febrero de mil no"
+     "ai": "jobs/golpe23f/ai/prision_puerta.jpg",
+     "at": "Ante el Consejo Supremo de Justici"
     }
    ],
    "gap": 0.7,
@@ -3449,7 +4145,7 @@
    "url": "jobs/golpe23f/voces/v66.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/armada_escalinata.jpg",
+     "ai": "jobs/golpe23f/ai/washington_1981.jpg",
      "at": "Los documentos desclasificados inc"
     }
    ],
@@ -3467,7 +4163,15 @@
    "shots": [
     {
      "ai": "jobs/golpe23f/ai/juicio_militar.jpg",
-     "at": "Y, ante las protestas de los letra"
+     "at": "Una de ellas, de primeros de marzo"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prision_puerta__l.jpg",
+     "at": "que el defensor de uno de los proc"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/sastreria__l.jpg",
+     "at": "el presidente ordena que las prote"
     }
    ],
    "gap": 1.1,
@@ -3504,8 +4208,12 @@
      "at": "El tribunal condena el tres de jun"
     },
     {
-     "ai": "jobs/golpe23f/ai/prision_puerta.jpg",
-     "at": "El tribunal condena el tres de jun"
+     "ai": "jobs/golpe23f/ai/juicio_militar__l.jpg",
+     "at": "Milans del Bosch y Tejero, a trein"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prision_puerta__r.jpg",
+     "at": "La sentencia provoca una fuerte po"
     }
    ],
    "gap": 1.1
@@ -3538,8 +4246,8 @@
      "at": "Y el Tribunal Supremo, en mil nove"
     },
     {
-     "ai": "jobs/golpe23f/ai/juicio_militar.jpg",
-     "at": "Y el Tribunal Supremo, en mil nove"
+     "ai": "jobs/golpe23f/ai/washington_1981__l.jpg",
+     "at": "Armada, Milans y Tejero, treinta a"
     }
    ],
    "gap": 0.7,
@@ -3555,8 +4263,12 @@
    "url": "jobs/golpe23f/voces/v68.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/prision_puerta.jpg",
+     "ai": "jobs/golpe23f/ai/juicio_militar.jpg",
      "at": "Después, los indultos."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/prision_puerta.jpg",
+     "at": "Milans del Bosch, por razones de s"
     }
    ],
    "gap": 1.1,
@@ -3578,6 +4290,10 @@
       "label": "procesados · tres cabecillas y un puñado de ejecutores"
      },
      "at": "Treinta y tres procesados."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
+     "at": "Y una pregunta que nunca se contes"
     }
    ],
    "gap": 1.1
@@ -3594,8 +4310,12 @@
    "url": "jobs/golpe23f/voces/v70.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio__l.jpg",
      "at": "Con lo que tenemos, podemos ahora "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/mesa_papeles__r.jpg",
+     "at": "Con lo que las apoya y con lo que "
     }
    ],
    "gap": 0.7,
@@ -3617,10 +4337,6 @@
       "role": "El Rey fue el instigador, o lo supo y lo consintió"
      },
      "at": "Primera hipótesis: el Rey fue el i"
-    },
-    {
-     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
-     "at": "Primera hipótesis: el Rey fue el i"
     }
    ],
    "gap": 0.7,
@@ -3636,8 +4352,16 @@
    "url": "jobs/golpe23f/voces/v70.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
-     "at": "Y que la nota del CESID de mil nov"
+     "ai": "jobs/golpe23f/ai/tipex_manos__l.jpg",
+     "at": "Lo que la apoya: que Armada fue su"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/hemiciclo_vacio__r.jpg",
+     "at": "Que varios golpistas dijeron actua"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/firma_documento__r.jpg",
+     "at": "y dos recoge el rumor de entrevist"
     }
    ],
    "gap": 1.1,
@@ -3653,12 +4377,16 @@
    "url": "jobs/golpe23f/voces/v71.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/zarzuela_noche.jpg",
+     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
      "at": "Lo que la desmiente: el relato de "
     },
     {
+     "ai": "jobs/golpe23f/ai/sabino_telefono.jpg",
+     "at": "El télex de las diez y media."
+    },
+    {
      "ai": "jobs/golpe23f/ai/uniforme_espaldas.jpg",
-     "at": "Y que, entre los papeles, no const"
+     "at": "por Milans ni por Tejero de que el"
     }
    ],
    "gap": 0.7,
@@ -3684,6 +4412,10 @@
     {
      "ai": "jobs/golpe23f/ai/zarzuela_noche.jpg",
      "at": "Y hay varias, parciales, y en buen"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/despacho_telefono__l.jpg",
+     "at": "Pero no hay ninguna grabación de s"
     }
    ],
    "gap": 1.1,
@@ -3705,10 +4437,6 @@
       "role": "Armada era el cerebro"
      },
      "at": "Segunda hipótesis: Armada era el c"
-    },
-    {
-     "ai": "jobs/golpe23f/ai/avion_pista.jpg",
-     "at": "Segunda hipótesis: Armada era el c"
     }
    ],
    "gap": 0.7,
@@ -3723,6 +4451,10 @@
    "text": "[serious] Lo que la apoya: la contraseña. El avión. Que Milans, en las llamadas de aquella noche, insiste una y otra vez en la «solución Armada». Y que el Tribunal Supremo acabó condenándole a treinta años por rebelión militar.",
    "url": "jobs/golpe23f/voces/v72.mp3",
    "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/avion_pista__r.jpg",
+     "at": "Que Milans, en las llamadas de aqu"
+    },
     {
      "ai": "jobs/golpe23f/ai/armada_escalinata.jpg",
      "at": "Y que el Tribunal Supremo acabó co"
@@ -3741,8 +4473,16 @@
    "url": "jobs/golpe23f/voces/v72.mp3",
    "shots": [
     {
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta__l.jpg",
+     "at": "Lo que la limita: la defensa de Ar"
+    },
+    {
      "ai": "jobs/golpe23f/ai/avion_pista.jpg",
      "at": "Y, según la Zarzuela, el Rey le ne"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/armada_escalinata__l.jpg",
+     "at": "y con que el Rey sospechase de él."
     }
    ],
    "gap": 1.1,
@@ -3754,7 +4494,7 @@
   {
    "k": "N",
    "n": 73,
-   "text": "[serious] Tercera hipótesis: el CESID participó en el golpe.\n\nLo que la apoya: el informe de la AOME. Seis personas. Cuatro con conocimiento previo. Un jefe con indicios. Una operación para encubrir.",
+   "text": "[serious] Tercera hipótesis: el CESID participó en el golpe.",
    "url": "jobs/golpe23f/voces/v73.mp3",
    "shots": [
     {
@@ -3764,16 +4504,29 @@
       "role": "El CESID participó en el golpe"
      },
      "at": "Tercera hipótesis: el CESID partic"
-    },
-    {
-     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
-     "at": "Tercera hipótesis: el CESID partic"
     }
    ],
    "gap": 0.7,
    "clip": [
     0.0,
-    12.318
+    3.988
+   ]
+  },
+  {
+   "k": "N",
+   "n": 73,
+   "text": "[serious] Lo que la apoya: el informe de la AOME. Seis personas. Cuatro con conocimiento previo. Un jefe con indicios. Una operación para encubrir.",
+   "url": "jobs/golpe23f/voces/v73.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/cesid_sala.jpg",
+     "at": "Seis personas."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    3.988,
+    8.33
    ]
   },
   {
@@ -3783,8 +4536,12 @@
    "url": "jobs/golpe23f/voces/v73.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
+     "ai": "jobs/golpe23f/ai/carpetas_sellos__r.jpg",
      "at": "Lo que la limita: que el propio CE"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/nota_interior__r.jpg",
+     "at": "Y que el informe dice que no se co"
     }
    ],
    "gap": 0.7,
@@ -3800,8 +4557,12 @@
    "url": "jobs/golpe23f/voces/v73.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "ai": "jobs/golpe23f/ai/cesid_sala__l.jpg",
      "at": "El veredicto de los papeles: el go"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/puerta_entreabierta__r.jpg",
+     "at": "Eso lo reconoce el propio servicio"
     }
    ],
    "gap": 1.1,
@@ -3825,8 +4586,8 @@
      "at": "Cuarta hipótesis: había un doble p"
     },
     {
-     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
-     "at": "Cuarta hipótesis: había un doble p"
+     "ai": "jobs/golpe23f/ai/cabina_noche.jpg",
+     "at": "Y cada uno creía que servía al otr"
     }
    ],
    "gap": 0.7,
@@ -3842,7 +4603,7 @@
    "url": "jobs/golpe23f/voces/v74.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "ai": "jobs/golpe23f/ai/sastreria__r.jpg",
      "at": "La insistencia de Milans en la «so"
     }
    ],
@@ -3859,8 +4620,12 @@
    "url": "jobs/golpe23f/voces/v74.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg",
-     "at": "Es, eso sí, una hipótesis con la q"
+     "ai": "jobs/golpe23f/ai/washington_1981__r.jpg",
+     "at": "Lo que la limita: que ningún docum"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/cabina_noche__l.jpg",
+     "at": "No es una prueba."
     }
    ],
    "gap": 1.1,
@@ -3885,7 +4650,7 @@
     },
     {
      "image": "jobs/golpe23f/archivo/img/d138_p1_c0.jpg",
-     "at": "Y una quinta."
+     "at": "entonces secretario de Estado nort"
     }
    ],
    "gap": 0.7,
@@ -3903,6 +4668,10 @@
     {
      "image": "jobs/golpe23f/archivo/img/d138_p1_c1.jpg",
      "at": "Es una frase muy repetida."
+    },
+    {
+     "image": "jobs/golpe23f/archivo/img/d138_p1_c2.jpg",
+     "at": "Dice, como mucho, cuál fue la prim"
     }
    ],
    "gap": 1.1,
@@ -3921,7 +4690,7 @@
    "url": "jobs/golpe23f/voces/v76.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
+     "ai": "jobs/golpe23f/ai/archivo_cajas__r.jpg",
      "at": "Y ahora, lo que falta."
     }
    ],
@@ -3963,8 +4732,12 @@
      "at": "En lo publicado no hay grabaciones"
     },
     {
-     "ai": "jobs/golpe23f/ai/mesa_papeles.jpg",
-     "at": "Ni las conversaciones completas en"
+     "ai": "jobs/golpe23f/ai/tipex_manos__r.jpg",
+     "at": "No está el sumario completo."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/bar_tv.jpg",
+     "at": "de los que se habló."
     }
    ],
    "gap": 1.1,
@@ -3980,11 +4753,11 @@
    "url": "jobs/golpe23f/voces/v77.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/archivo_cajas.jpg",
+     "ai": "jobs/golpe23f/ai/radio_estudio.jpg",
      "at": "Y hay un dato más, que no se deber"
     },
     {
-     "ai": "jobs/golpe23f/ai/carpetas_sellos.jpg",
+     "ai": "jobs/golpe23f/ai/radio_salon.jpg",
      "at": "No siempre se sabe quién lo redact"
     }
    ],
@@ -4001,8 +4774,12 @@
    "url": "jobs/golpe23f/voces/v77.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/tipex_manos.jpg",
-     "at": "Estamos ante un archivo que confir"
+     "ai": "jobs/golpe23f/ai/sastreria.jpg",
+     "at": "Es decir."
+    },
+    {
+     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "at": "Que la matiza en algunos puntos."
     }
    ],
    "gap": 1.1,
@@ -4014,7 +4791,7 @@
   {
    "k": "N",
    "n": 78,
-   "text": "[serious] Una. Quiénes eran esos «otros».\n\nDos. Qué le dijo exactamente Armada al Rey esa tarde.\n\nY tres. Qué sabía el CESID, no cuatro de sus hombres, sino su dirección.",
+   "text": "[serious] Una. Quiénes eran esos «otros».\n\nDos. Qué le dijo exactamente Armada al Rey esa tarde.",
    "url": "jobs/golpe23f/voces/v78.mp3",
    "shots": [
     {
@@ -4039,14 +4816,35 @@
      "at": "Una."
     }
    ],
-   "gap": 1.1
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    7.796
+   ]
+  },
+  {
+   "k": "N",
+   "n": 78,
+   "text": "[serious] Y tres. Qué sabía el CESID, no cuatro de sus hombres, sino su dirección.",
+   "url": "jobs/golpe23f/voces/v78.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/cabina_noche__r.jpg",
+     "at": "Y tres."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    7.796,
+    5.884
+   ]
   },
   {
    "k": "M",
    "secs": 3.4,
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/puerta_entreabierta.jpg"
+     "ai": "jobs/golpe23f/ai/v_amanecer__r.jpg"
     }
    ]
   },
@@ -4062,12 +4860,16 @@
    "url": "jobs/golpe23f/voces/v79.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/equipo_tve.jpg",
+     "ai": "jobs/golpe23f/ai/tv_mensaje__r.jpg",
      "at": "Hay una forma cómoda de acabar est"
     },
     {
-     "ai": "jobs/golpe23f/ai/tv_mensaje.jpg",
-     "at": "Cada una de las dos frases tiene m"
+     "ai": "jobs/golpe23f/ai/salida_diputados__r.jpg",
+     "at": "O decir que el Rey fue el cerebro "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/v_amanecer__l.jpg",
+     "at": "Y las dos son más fáciles de decir"
     }
    ],
    "gap": 0.7,
@@ -4083,7 +4885,7 @@
    "url": "jobs/golpe23f/voces/v79.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "ai": "jobs/golpe23f/ai/equipo_tve.jpg",
      "at": "Porque lo que dicen los papeles es"
     }
    ],
@@ -4100,12 +4902,16 @@
    "url": "jobs/golpe23f/voces/v79.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
-     "at": "Que el Rey, según el relato de la "
+     "ai": "jobs/golpe23f/ai/tv_mensaje.jpg",
+     "at": "tomó pronto decisiones que cerraba"
     },
     {
-     "ai": "jobs/golpe23f/ai/despacho_telefono.jpg",
-     "at": "Y que, a la una y veinte de la mad"
+     "ai": "jobs/golpe23f/ai/reunion_mandos__l.jpg",
+     "at": "la Junta de Jefes de Estado Mayor,"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/equipo_tve__l.jpg",
+     "at": "dio a Milans una orden que, si se "
     }
    ],
    "gap": 1.1,
@@ -4126,7 +4932,7 @@
     },
     {
      "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
-     "at": "Y que, después, entre el golpe y e"
+     "at": "Y que, después, entre el golpe"
     }
    ],
    "gap": 0.7,
@@ -4142,7 +4948,11 @@
    "url": "jobs/golpe23f/voces/v80.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "ai": "jobs/golpe23f/ai/washington_1981.jpg",
+     "at": "Que Armada, su antiguo preceptor, "
+    },
+    {
+     "ai": "jobs/golpe23f/ai/salida_diputados__l.jpg",
      "at": "Y que, sin embargo, salió de prisi"
     }
    ],
@@ -4159,7 +4969,7 @@
    "url": "jobs/golpe23f/voces/v80.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "ai": "jobs/golpe23f/ai/v_amanecer__l.jpg",
      "at": "Y que no se sabe del todo hasta dó"
     }
    ],
@@ -4176,8 +4986,8 @@
    "url": "jobs/golpe23f/voces/v80.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
-     "at": "Y que cuarenta y cinco años despué"
+     "ai": "jobs/golpe23f/ai/bar_tv__l.jpg",
+     "at": "sigue siendo la misma."
     }
    ],
    "gap": 1.1,
@@ -4193,8 +5003,12 @@
    "url": "jobs/golpe23f/voces/v81.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/salida_diputados.jpg",
+     "ai": "jobs/golpe23f/ai/salida_diputados__r.jpg",
      "at": "Esto es lo que se puede afirmar: h"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/v_amanecer__r.jpg",
+     "at": "Todo lo demás es todavía discusión"
     }
    ],
    "gap": 0.7,
@@ -4209,10 +5023,6 @@
    "text": "[serious] Si has llegado hasta aquí, tienes en las manos, igual que nosotros, los mismos documentos. Los puedes leer en la web de La Moncloa. Tienes sus números. Tienes sus páginas.",
    "url": "jobs/golpe23f/voces/v81.mp3",
    "shots": [
-    {
-     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
-     "at": "Si has llegado hasta aquí, tienes "
-    },
     {
      "card": {
       "type": "ficha",
@@ -4235,7 +5045,7 @@
    "url": "jobs/golpe23f/voces/v81.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/hemiciclo_vacio.jpg",
+     "ai": "jobs/golpe23f/ai/diputados_suelo__l.jpg",
      "at": "Te queda una pregunta."
     }
    ],
@@ -4248,18 +5058,39 @@
   {
    "k": "N",
    "n": 81,
-   "text": "[serious] De todo lo que has visto, ¿qué parte de la historia crees que se sigue sin contar? Te leemos en los comentarios.\n\nY si quieres seguir con nosotros, suscríbete. Aquí no hay consignas. Solo documentos, testimonios y la obligación de distinguirlos.",
+   "text": "[serious] De todo lo que has visto, ¿qué parte de la historia crees que se sigue sin contar? Te leemos en los comentarios.",
    "url": "jobs/golpe23f/voces/v81.mp3",
    "shots": [
     {
-     "ai": "jobs/golpe23f/ai/v_amanecer.jpg",
+     "ai": "jobs/golpe23f/ai/general_en_pie__l.jpg",
+     "at": "De todo lo que has visto, ¿qué par"
+    },
+    {
+     "ai": "jobs/golpe23f/ai/guardia_pasillo__l.jpg",
      "at": "Te leemos en los comentarios."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    26.874,
+    5.033
+   ]
+  },
+  {
+   "k": "N",
+   "n": 81,
+   "text": "[serious] Y si quieres seguir con nosotros, suscríbete. Aquí no hay consignas. Solo documentos, testimonios y la obligación de distinguirlos.",
+   "url": "jobs/golpe23f/voces/v81.mp3",
+   "shots": [
+    {
+     "ai": "jobs/golpe23f/ai/juicio_militar__l.jpg",
+     "at": "Solo documentos, testimonios y la "
     }
    ],
    "gap": 1.1,
    "clip": [
-    26.874,
-    15.846
+    31.907,
+    10.813
    ]
   }
  ]

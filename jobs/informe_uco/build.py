@@ -85,7 +85,7 @@ S = {
  (7, 3): [folio('ep15', 'Episodio quince'), folio('ep16', 'Episodio dieciséis'), folio('ep17', 'Episodio diecisiete')],
  (7, 4): [folio('ep18', 'Episodio dieciocho'), quote('Estoy haciendo un trabajo enorme', 'Según un mensaje de Leire Díez', 'estoy haciendo un trabajo')],
  (7, 5): [folio('ep19a', 'Episodio diecinueve'), ret('ret_abalos', 'Ábalos declara', 'José Luis Ábalos', 'Exministro de Transportes'), rec('restaurante_mesa', 'en el postre'), folio('ep19b', 'La UCO se pregunta')],
- (7, 6): [rec('agenda', 'anotación en una agenda'), folio('ep19c', 'Indicaciones'), kw('INTERPRETACIÓN DE LA UCO', 'la propia UCO reconoce que no puede situarla en el tiempo', 'Es una interpretación'), quote('Lo hago por el Pesóe y el Gobierno.', 'Según otro mensaje de Leire Díez', 'Lo hago por')],
+ (7, 6): [rec('agenda', 'anotación en una agenda'), folio('ep19c', 'Indicaciones'), kw('INTERPRETACIÓN DE LA UCO', 'la propia UCO reconoce que no puede situarla en el tiempo', 'Es una interpretación'), quote('Lo hago por el PSOE y el Gobierno.', 'Según otro mensaje de Leire Díez', 'Lo hago por')],
  (9, 0): [folio('ep20a', 'Episodio veinte'), ficha('Daniel Mateo', 'Testigo', 'Daniel Mateo')],
  (10, 0): [quote('Me dice que no, que es el presidente… se vuelve a reír y me dice que no, que es Pedro.', f'{SIN} · declaración de Daniel Mateo', None)],
  (9, 1): [folio('ep20b', 'comandante Villalba')],

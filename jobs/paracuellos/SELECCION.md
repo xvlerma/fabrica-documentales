@@ -31,5 +31,5 @@ Palancas del paquete (hipótesis a contrastar):
 2. Título híbrido gancho + método («El TERROR ROJO en Paracuellos: lo que dicen los documentos»); contraste final en vidIQ/Studio antes de publicar.
 3. Retención: ~20 min (17-24), giros cada 45-60 s, apertura que entrega pronto la promesa (quién, cuándo, qué documento), bucles abiertos; 30 s ≥ 80 % como referencia del canal.
 4. Conversión: motivo explícito para suscribirse = continuidad de «El camino a 1936» (siguiente capítulo anunciado), invitación en el pico de interés, pantalla final y lista, comentario fijado con pregunta abierta.
-5. Fuera del alcance de esta orden (Fase 0 excluye Shorts, campañas y otras plataformas) pero con mayor palanca para llegar a 1.000: Shorts recortados del máster y Facebook. Pendiente de orden expresa.
+5. Fuera del alcance de esta orden (Fase 0 excluye Shorts, campañas y otras plataformas) pero con mayor palanca para llegar a 1.000: Shorts recortados del máster y Facebook. AUTORIZADOS por Joaquín (9-12-2026 01:17) como trabajo APARTE: no se incluyen en la fábrica (ni código ni docs); se ejecutan tras el máster, sin renders ni voces nuevas.
 Tripwires: si el título final no mejora la hipótesis en vidIQ/Studio, o la portada no pasa el test móvil, se rehace antes de publicar.

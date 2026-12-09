@@ -83,7 +83,7 @@ S = {
  (7, 1): [folio('ep13', 'Episodio trece'), ret('ret_abalos', 'Ábalos', 'José Luis Ábalos', 'Exministro de Transportes'), rec('impresora', 'se imprime')],
  (7, 2): [folio('ep14', 'Episodio catorce'), quote('Dile al presidente y al jefe que espabilen', 'Mensaje de Ismael Oliver a Leire Díez, según la UCO', 'Oliver contesta')],
  (7, 3): [folio('ep15', 'Episodio quince'), folio('ep16', 'Episodio dieciséis'), folio('ep17', 'Episodio diecisiete')],
- (7, 4): [folio('ep18', 'Episodio dieciocho'), quote('Estoy haciendo un trabajo enorme', 'Según un mensaje de Leire Díez', 'ayer le dijo')],
+ (7, 4): [folio('ep18', 'Episodio dieciocho'), quote('Estoy haciendo un trabajo enorme', 'Según un mensaje de Leire Díez', 'estoy haciendo un trabajo')],
  (7, 5): [folio('ep19a', 'Episodio diecinueve'), ret('ret_abalos', 'Ábalos declara', 'José Luis Ábalos', 'Exministro de Transportes'), rec('restaurante_mesa', 'en el postre'), folio('ep19b', 'La UCO se pregunta')],
  (7, 6): [rec('agenda', 'anotación en una agenda'), folio('ep19c', 'Indicaciones'), kw('INTERPRETACIÓN DE LA UCO', 'la propia UCO reconoce que no puede situarla en el tiempo', 'Es una interpretación'), quote('Lo hago por el Pesóe y el Gobierno.', 'Según otro mensaje de Leire Díez', 'Lo hago por')],
  (9, 0): [folio('ep20a', 'Episodio veinte'), ficha('Daniel Mateo', 'Testigo', 'Daniel Mateo')],
@@ -133,7 +133,7 @@ MUS = {(0, 0): ('tension', 0.0), (2, 0): ('tema', 0.0), (6, 0): ('clima', 0.0), 
        (14, 0): ('tema', 60.0), (16, 0): ('clima', 80.0), (17, 2): ('cierre', 0.0)}
 CAP = {(2, 0): 'El informe', (4, 0): 'Episodio 1: la carta y las reuniones', (6, 0): 'Episodios 2 a 11', (7, 0): 'Episodios 12 a 19', (9, 0): 'Los testigos y la grabación',
        (12, 0): 'La captura borrada', (14, 0): 'La conclusión', (16, 0): 'Los que hablan', (17, 0): 'Cierre'}
-GAP = {(1, 0): 2.8, (5, 1): 2.4, (6, 6): 2.3, (6, 7): 2.5, (7, 4): 2.4, (7, 6): 2.2, (9, 4): 2.6, (0, 2): 1.6, (2, 3): 1.4, (14, 2): 1.6, (15, 2): 0.9, (13, 0): 1.2}
+GAP = {(1, 0): 2.8, (5, 1): 2.4, (6, 6): 3.4, (6, 7): 2.5, (7, 4): 2.4, (7, 6): 2.2, (9, 4): 2.6, (0, 2): 1.6, (2, 3): 1.4, (14, 2): 1.6, (15, 2): 0.9, (13, 0): 1.2}
 RESP = {'M:juzgado_pasillo': dict(secs=3.0, shots=[dict(ai=AID + 'juzgado_pasillo.jpg', rec='Recreación')])}
 
 # ---------- piezas de voz (cortes por silencio) ----------

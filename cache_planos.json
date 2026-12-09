@@ -1,0 +1,1366 @@
+{
+ "reutilizados": [
+  5,
+  8,
+  11,
+  14,
+  17,
+  20,
+  23,
+  26,
+  29,
+  32,
+  35,
+  38,
+  44,
+  47,
+  50,
+  53,
+  56,
+  59,
+  62,
+  65,
+  68,
+  71,
+  74,
+  77,
+  80,
+  83,
+  86,
+  89,
+  92,
+  95,
+  98,
+  101,
+  104,
+  107,
+  110,
+  113,
+  116,
+  119,
+  122,
+  125,
+  128,
+  131,
+  134,
+  137,
+  140,
+  143,
+  146,
+  149,
+  152,
+  155,
+  158,
+  161,
+  164,
+  167,
+  170,
+  173,
+  176,
+  179,
+  182,
+  185,
+  188,
+  191
+ ],
+ "regenerados": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  6,
+  7,
+  9,
+  10,
+  12,
+  13,
+  15,
+  16,
+  18,
+  19,
+  21,
+  22,
+  24,
+  25,
+  27,
+  28,
+  30,
+  31,
+  33,
+  34,
+  36,
+  37,
+  39,
+  40,
+  41,
+  42,
+  43,
+  45,
+  46,
+  48,
+  49,
+  51,
+  52,
+  54,
+  55,
+  57,
+  58,
+  60,
+  61,
+  63,
+  64,
+  66,
+  67,
+  69,
+  70,
+  72,
+  73,
+  75,
+  76,
+  78,
+  79,
+  81,
+  82,
+  84,
+  85,
+  87,
+  88,
+  90,
+  91,
+  93,
+  94,
+  96,
+  97,
+  99,
+  100,
+  102,
+  103,
+  105,
+  106,
+  108,
+  109,
+  111,
+  112,
+  114,
+  115,
+  117,
+  118,
+  120,
+  121,
+  123,
+  124,
+  126,
+  127,
+  129,
+  130,
+  132,
+  133,
+  135,
+  136,
+  138,
+  139,
+  141,
+  142,
+  144,
+  145,
+  147,
+  148,
+  150,
+  151,
+  153,
+  154,
+  156,
+  157,
+  159,
+  160,
+  162,
+  163,
+  165,
+  166,
+  168,
+  169,
+  171,
+  172,
+  174,
+  175,
+  177,
+  178,
+  180,
+  181,
+  183,
+  184,
+  186,
+  187,
+  189,
+  190,
+  192,
+  193
+ ],
+ "detalle": [
+  {
+   "plano": 0,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "da003d4f71e481a4"
+  },
+  {
+   "plano": 1,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "a93bb3266f845a1e"
+  },
+  {
+   "plano": 2,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "b0222278de9bd714"
+  },
+  {
+   "plano": 3,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "6427e838fc3be145"
+  },
+  {
+   "plano": 4,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "1431d5673df2d99b"
+  },
+  {
+   "plano": 5,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "377cd123418c13cf"
+  },
+  {
+   "plano": 6,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "4374d807ec31bf2e"
+  },
+  {
+   "plano": 7,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "9a80cdefe760a61b"
+  },
+  {
+   "plano": 8,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "c8a32d4b719c7dab"
+  },
+  {
+   "plano": 9,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "b7a41ddc4d9eda41"
+  },
+  {
+   "plano": 10,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "997d0becb116e63c"
+  },
+  {
+   "plano": 11,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "8f7e7cc61a93a897"
+  },
+  {
+   "plano": 12,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "8f09693d451a7ed5"
+  },
+  {
+   "plano": 13,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "a4948cc04456e3b1"
+  },
+  {
+   "plano": 14,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "a6a47b4bb5f6252d"
+  },
+  {
+   "plano": 15,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "c00c9d57f6805a1d"
+  },
+  {
+   "plano": 16,
+   "estado": "regenerado",
+   "motivo": "el plano existente no trae clave (versión antigua o ajena)",
+   "clave": "665638536c6187e1"
+  },
+  {
+   "plano": 17,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "b129a4865f69ce88"
+  },
+  {
+   "plano": 18,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "ca488be4b66b8fda"
+  },
+  {
+   "plano": 19,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "ea94ad0c35c90899"
+  },
+  {
+   "plano": 20,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "aa82f4eb67c88fd0"
+  },
+  {
+   "plano": 21,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "86b3e6ddcf1ed711"
+  },
+  {
+   "plano": 22,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "c2fe5b22bd7eb6ca"
+  },
+  {
+   "plano": 23,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "422c1e36e067d421"
+  },
+  {
+   "plano": 24,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "9261331d913eca0a"
+  },
+  {
+   "plano": 25,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "627120d8e8b26f1a"
+  },
+  {
+   "plano": 26,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "e471326ff2f6cb31"
+  },
+  {
+   "plano": 27,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "a502250d743bcef5"
+  },
+  {
+   "plano": 28,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "5e9fab5142dc4135"
+  },
+  {
+   "plano": 29,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "32f759741059994e"
+  },
+  {
+   "plano": 30,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "85615693de694836"
+  },
+  {
+   "plano": 31,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "4b32cffe14eb3a8d"
+  },
+  {
+   "plano": 32,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "ead2ff1c8b01943e"
+  },
+  {
+   "plano": 33,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "bca16d1324431128"
+  },
+  {
+   "plano": 34,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "c2bce75cd7268bbe"
+  },
+  {
+   "plano": 35,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "826a399fe65eb261"
+  },
+  {
+   "plano": 36,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "30a6fc4283d02c50"
+  },
+  {
+   "plano": 37,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "79febc8078f2d168"
+  },
+  {
+   "plano": 38,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "fae3fe42a5beb583"
+  },
+  {
+   "plano": 39,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "eded2a1d2310efcc"
+  },
+  {
+   "plano": 40,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "408a7b0f8e4e6c51"
+  },
+  {
+   "plano": 41,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "751ef03778b5c629"
+  },
+  {
+   "plano": 42,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "83c290f38a9a982d"
+  },
+  {
+   "plano": 43,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "b5f50ce9d5e887ed"
+  },
+  {
+   "plano": 44,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "48277c36f8dd4100"
+  },
+  {
+   "plano": 45,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "9fb8ea307ec337ad"
+  },
+  {
+   "plano": 46,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "9780a996de323dac"
+  },
+  {
+   "plano": 47,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "a75eec2b3b2fce41"
+  },
+  {
+   "plano": 48,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "4b61bff62c5d9022"
+  },
+  {
+   "plano": 49,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "e94a7db87b8bc304"
+  },
+  {
+   "plano": 50,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "a22fecfd9a3e14cd"
+  },
+  {
+   "plano": 51,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "78c8a6b6b34ac928"
+  },
+  {
+   "plano": 52,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "cc06b35819265142"
+  },
+  {
+   "plano": 53,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "98e4c8f6594ec403"
+  },
+  {
+   "plano": 54,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "e1213253aee27802"
+  },
+  {
+   "plano": 55,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "f901ec34642d44f3"
+  },
+  {
+   "plano": 56,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "c368184d3f0b47bc"
+  },
+  {
+   "plano": 57,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "b5c661f86dec8c35"
+  },
+  {
+   "plano": 58,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "74754e8e5a58634f"
+  },
+  {
+   "plano": 59,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "dee91c4fa53b10e2"
+  },
+  {
+   "plano": 60,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "bab02a606c9ec30c"
+  },
+  {
+   "plano": 61,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "251f9854275bfd2e"
+  },
+  {
+   "plano": 62,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "9b7c3bf819e72835"
+  },
+  {
+   "plano": 63,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "87b6b4c189d77199"
+  },
+  {
+   "plano": 64,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "f203752363c36541"
+  },
+  {
+   "plano": 65,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "addb56b5b618616b"
+  },
+  {
+   "plano": 66,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "6c8742fa97239044"
+  },
+  {
+   "plano": 67,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "58c6b802328ba719"
+  },
+  {
+   "plano": 68,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "5f1bef559170f816"
+  },
+  {
+   "plano": 69,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "7c7c55973d9b1986"
+  },
+  {
+   "plano": 70,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "bb93538aa23cffa8"
+  },
+  {
+   "plano": 71,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "b44df0ac3d3b3734"
+  },
+  {
+   "plano": 72,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "a3475f61c003a539"
+  },
+  {
+   "plano": 73,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "a8d5aae622b85373"
+  },
+  {
+   "plano": 74,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "fd4a90ace6496858"
+  },
+  {
+   "plano": 75,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "7d531cca2036a130"
+  },
+  {
+   "plano": 76,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "d5ca5cd190fe1c43"
+  },
+  {
+   "plano": 77,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "63a9cd7e4217c331"
+  },
+  {
+   "plano": 78,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "2d8fa87922978a52"
+  },
+  {
+   "plano": 79,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "349547609b3a6b16"
+  },
+  {
+   "plano": 80,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "47635c95bea04fba"
+  },
+  {
+   "plano": 81,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "31b713ddf3069370"
+  },
+  {
+   "plano": 82,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "4bb2737467e0c9ae"
+  },
+  {
+   "plano": 83,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "68327b799142be5c"
+  },
+  {
+   "plano": 84,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "4010a9d5658f8ca4"
+  },
+  {
+   "plano": 85,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "c61727190a4144eb"
+  },
+  {
+   "plano": 86,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "c295572dfc169b43"
+  },
+  {
+   "plano": 87,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "e460c0f4998712d7"
+  },
+  {
+   "plano": 88,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "f7830285d7671b43"
+  },
+  {
+   "plano": 89,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "c6cb372604b269f3"
+  },
+  {
+   "plano": 90,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "52d1519f83e49bfe"
+  },
+  {
+   "plano": 91,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "3afb981f2c5c81db"
+  },
+  {
+   "plano": 92,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "d1152a537ee6aac1"
+  },
+  {
+   "plano": 93,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "a1c8e856ffc5c67d"
+  },
+  {
+   "plano": 94,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "aa52cf16026cab7c"
+  },
+  {
+   "plano": 95,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "79cac83e3d7dacd7"
+  },
+  {
+   "plano": 96,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "8ec8a4b872cb6cba"
+  },
+  {
+   "plano": 97,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "f58c16a4e47cd174"
+  },
+  {
+   "plano": 98,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "0c132bdd9123cca7"
+  },
+  {
+   "plano": 99,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "1d910a4ec81d063a"
+  },
+  {
+   "plano": 100,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "9682899bf6bb22ce"
+  },
+  {
+   "plano": 101,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "4476798501a3562a"
+  },
+  {
+   "plano": 102,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "bde1743565aeb5a9"
+  },
+  {
+   "plano": 103,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "0c26127d919b1a15"
+  },
+  {
+   "plano": 104,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "27e5b49a3c0fecb6"
+  },
+  {
+   "plano": 105,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "a4c4daac37502c7e"
+  },
+  {
+   "plano": 106,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "5b196bbd5702a6d4"
+  },
+  {
+   "plano": 107,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "0ca97ff944d02b99"
+  },
+  {
+   "plano": 108,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "29d697b9a33efac6"
+  },
+  {
+   "plano": 109,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "0af834c51e62f403"
+  },
+  {
+   "plano": 110,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "c38bde1fd26ae9f0"
+  },
+  {
+   "plano": 111,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "fd967c85c1f9074f"
+  },
+  {
+   "plano": 112,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "02709d5a950f8f9a"
+  },
+  {
+   "plano": 113,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "8ad72fab25f38466"
+  },
+  {
+   "plano": 114,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "bdc46100475f2181"
+  },
+  {
+   "plano": 115,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "f2d393b01ed1c165"
+  },
+  {
+   "plano": 116,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "6664573af18d610d"
+  },
+  {
+   "plano": 117,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "79b8c8b43485ef4e"
+  },
+  {
+   "plano": 118,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "fa46dbf3ccbc63e6"
+  },
+  {
+   "plano": 119,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "7bd1b96b0f16698d"
+  },
+  {
+   "plano": 120,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "cc52358bb5a4fffa"
+  },
+  {
+   "plano": 121,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "628bbc5fe49d4527"
+  },
+  {
+   "plano": 122,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "ad4fe48af5faaec3"
+  },
+  {
+   "plano": 123,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "3bf6659fd33ffbed"
+  },
+  {
+   "plano": 124,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "edfcf11f0510c177"
+  },
+  {
+   "plano": 125,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "167f16be5c1ee0a2"
+  },
+  {
+   "plano": 126,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "d31cd9c5ec81001b"
+  },
+  {
+   "plano": 127,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "313bac391f5b176c"
+  },
+  {
+   "plano": 128,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "6a348f72dcd20669"
+  },
+  {
+   "plano": 129,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "6a11a6a1eda23c3d"
+  },
+  {
+   "plano": 130,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "52ce0a2f5f87e9d8"
+  },
+  {
+   "plano": 131,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "31a1db909f39d37e"
+  },
+  {
+   "plano": 132,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "6d1b49e350fdd733"
+  },
+  {
+   "plano": 133,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "aef396e767290f2a"
+  },
+  {
+   "plano": 134,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "11ba79012add7db9"
+  },
+  {
+   "plano": 135,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "ceb0439b706dc149"
+  },
+  {
+   "plano": 136,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "cb77797463b3498b"
+  },
+  {
+   "plano": 137,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "adfeb3b8ea5e3d83"
+  },
+  {
+   "plano": 138,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "c4fdf6dec74fd1ca"
+  },
+  {
+   "plano": 139,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "c92f5e59d0851a82"
+  },
+  {
+   "plano": 140,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "cdd38a330d7f25fa"
+  },
+  {
+   "plano": 141,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "04b46fd79f56e207"
+  },
+  {
+   "plano": 142,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "4ebc3e57bedcb00d"
+  },
+  {
+   "plano": 143,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "14bcad8bf5f3ebde"
+  },
+  {
+   "plano": 144,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "05856a46fdfa0efe"
+  },
+  {
+   "plano": 145,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "aef309179ebe8b6f"
+  },
+  {
+   "plano": 146,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "5a809be0bcb0f603"
+  },
+  {
+   "plano": 147,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "6a8699637f7b7ccf"
+  },
+  {
+   "plano": 148,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "8278eb7c209a11ad"
+  },
+  {
+   "plano": 149,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "7f203d084beddb0b"
+  },
+  {
+   "plano": 150,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "c6d4651398210451"
+  },
+  {
+   "plano": 151,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "9fde835627abe2ca"
+  },
+  {
+   "plano": 152,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "4d0ac77d43065a89"
+  },
+  {
+   "plano": 153,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "3c8cbdbe626cf396"
+  },
+  {
+   "plano": 154,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "97327f278b46d6e4"
+  },
+  {
+   "plano": 155,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "78e8204dd1179911"
+  },
+  {
+   "plano": 156,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "ec140c90b02db7cd"
+  },
+  {
+   "plano": 157,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "8a66f75a1606535b"
+  },
+  {
+   "plano": 158,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "195f5fa123e3b299"
+  },
+  {
+   "plano": 159,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "607922a20b0f79d2"
+  },
+  {
+   "plano": 160,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "b22cbc3ae4d5f4fa"
+  },
+  {
+   "plano": 161,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "14ab69bce790cc19"
+  },
+  {
+   "plano": 162,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "324507166ae64bce"
+  },
+  {
+   "plano": 163,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "6da7505b28922da6"
+  },
+  {
+   "plano": 164,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "813f50be36ba1187"
+  },
+  {
+   "plano": 165,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "c1c11bfc89b57e43"
+  },
+  {
+   "plano": 166,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "54afd68a1792f8f1"
+  },
+  {
+   "plano": 167,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "156435a918960722"
+  },
+  {
+   "plano": 168,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "9d4e476d6b2e41df"
+  },
+  {
+   "plano": 169,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "db494adc4e4df9ee"
+  },
+  {
+   "plano": 170,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "ebc48431d171bb97"
+  },
+  {
+   "plano": 171,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "42188cd17681d317"
+  },
+  {
+   "plano": 172,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "ad30cc198da36f9f"
+  },
+  {
+   "plano": 173,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "90c145d73a75fe6f"
+  },
+  {
+   "plano": 174,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "8b2a7cddf5979c0e"
+  },
+  {
+   "plano": 175,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "a0a3acb5c9b2fbf1"
+  },
+  {
+   "plano": 176,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "aa256d7043a9e6cf"
+  },
+  {
+   "plano": 177,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "372884fdbcaec1ce"
+  },
+  {
+   "plano": 178,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "e95a2c271dd81c20"
+  },
+  {
+   "plano": 179,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "04e33ff9db61cf4e"
+  },
+  {
+   "plano": 180,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "68116c5f88ed4980"
+  },
+  {
+   "plano": 181,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "88f53fa6ee92a59f"
+  },
+  {
+   "plano": 182,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "6c878f9d53dc264a"
+  },
+  {
+   "plano": 183,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "ac1c12e9cf6aff37"
+  },
+  {
+   "plano": 184,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "4b110986f7f81064"
+  },
+  {
+   "plano": 185,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "30c3cfcffa945f19"
+  },
+  {
+   "plano": 186,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "9ddb622f2c735d67"
+  },
+  {
+   "plano": 187,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "13059b8c32cd3fc2"
+  },
+  {
+   "plano": 188,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "5c8524bfafe30d6e"
+  },
+  {
+   "plano": 189,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "0a72194624f5e47c"
+  },
+  {
+   "plano": 190,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "42de37f0ceca3ba4"
+  },
+  {
+   "plano": 191,
+   "estado": "reutilizado",
+   "motivo": "clave idéntica",
+   "clave": "067a65eadc49a6f8"
+  },
+  {
+   "plano": 192,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "c6f51d376564d0b0"
+  },
+  {
+   "plano": 193,
+   "estado": "regenerado",
+   "motivo": "la clave del plano existente es de otro contenido o parámetros",
+   "clave": "519ff3a47bf0617e"
+  }
+ ]
+}

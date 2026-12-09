@@ -1,0 +1,65 @@
+== piel: Siglos XIX y XX, guerras mundiales, revoluciones, Guerra Fría · etalonaje neutro
+== 1/5 audio: colocando voces, música y efectos
+voz: 17.2 min, 2464 palabras narrador, total 17.8 min · respiros sin voz: 4 (12.0 s) · ambientes: 0
+   alineación: 21 unidades (21 con whisper, resto en caché o proporcional)
+== 2/5 guion visual
+  aviso anclas muy juntas en t=100.7s: se retrasa "La Consejería de Orden Público que"
+  sincronía: plano 17 t=87.9s: dura 11.5 s; añade un plano o una tarjeta
+  sincronía: plano 21 t=109.8s: dura 9.9 s; añade un plano o una tarjeta
+  sincronía: plano 117 t=646.7s: dura 9.8 s; añade un plano o una tarjeta
+  sincronía: plano 130 t=717.9s: dura 9.8 s; añade un plano o una tarjeta
+  sincronía: plano 175 t=950.0s: dura 9.6 s; añade un plano o una tarjeta
+   194 planos
+REVISIÓN GLOBAL · perfil: editorial
+REPARTO DE PANTALLA
+  archivo       10.2 %
+  movimiento    48.2 %
+  metraje        0.0 %
+  grafismo       0.3 %
+  tarjetas       3.9 %
+  citas          1.1 %
+  rótulos de marca: 0
+INDICADORES EDITORIALES (se miden y se registran; no bloquean en este perfil):
+  ~ archivo real 10 % (mínimo 55 %): sin metraje real no hay autoridad documental
+  ~ material en movimiento 48 % (mínimo 50 %): todo quieto cansa
+  ~ metraje de verdad 0 % (mínimo 15 %): parallax sobre foto fija no es movimiento real; hace falta vídeo de archivo o clip
+  ~ grafismo de datos 0 % (mínimo 5 %): las cifras habladas se pierden
+
+TARJETAS revisadas: 5 · insuficientes (mínimo probado): 0 · avisos provisionales: 0
+  plano 0 ficha    7 de noviembre de 1936       dura 4.92 completa a 1.33 legible 3.59 (mín 2.6) OK
+  plano 111 counter  ejecutados desde el 7 de novie dura 3.18 completa a 1.74 legible 1.44 (mín 1.0) OK
+  plano 172 quote    Designar para dicha Delegación dura 11.83 completa a 4.72 legible 7.11 (mín 5.6) OK
+  plano 188 list     Lo que sabemos con certeza   dura 11.72 completa a 5.38 legible 6.34 (mín 3.2) OK
+  plano 189 list     Lo que seguimos sin saber    dura 13.63 completa a 3.97 legible 9.66 (mín 2.4) OK
+  · AVISO: cita «designar para dicha delegación especial de…» (plano 172, t=929.5s) entra 5.5 s antes de que se oigan sus palabras
+RÓTULOS: mostrados 9 (identidad verificada 0, descripción sostenida por ficha 9) · retirados por el motor 0
+
+REVISIÓN GLOBAL: OK, se puede renderizar. Aprobación ligada a 194 planos, huella 6395e608d675…
+== 3/5 buscando y descargando material
+== 4/5 mezcla final de audio
+   mezcla: {'segundos': 1069, 'musica_presente_pct': 90.5, 'musica_bajo_voz_db': -11.5, 'musica_en_pausas_db': -29.8, 'respiros': 4, 'respiros_s': 12.0, 'ducking': True}
+== 4/5 renderizando planos
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/287 [00:00<?, ?it/s]Loading weights: 100%|██████████| 287/287 [00:00<00:00, 11489.27it/s]
+   plano 0/194
+   plano 20/194
+   plano 40/194
+   plano 60/194
+   plano 80/194
+   plano 100/194
+   plano 120/194
+   plano 140/194
+   plano 160/194
+   plano 180/194
+== 5/5 montaje final
+== licencias: PUBLICAR NO · 8 bloqueos · 0 avisos (licencias_estado.txt)
+  ! bloqueo: [archivo] Retrato: Francisco Largo Caballero (fuente desconocida): fuente desconocida y licencia no reconocida (Creative Commons (según Joaquín; variante sin verificar))
+  ! bloqueo: [archivo] Retrato: José Miaja (fuente desconocida): fuente desconocida y licencia no reconocida (Creative Commons (según Joaquín; variante sin verificar))
+  ! bloqueo: [archivo] Retrato: Félix Schlayer (fuente desconocida): fuente desconocida y licencia no reconocida (Creative Commons (según Joaquín; variante sin verificar))
+  ! bloqueo: [archivo] Retrato: Georges Henny (fuente desconocida): fuente desconocida y licencia no reconocida (Creative Commons (según Joaquín; variante sin verificar))
+  ! bloqueo: [archivo] Retrato: Segundo Serrano Poncela (fuente desconocida): fuente desconocida y licencia no reconocida (Creative Commons (según Joaquín; variante sin verificar))
+  ! bloqueo: [archivo] Retrato: Santiago Carrillo (fuente desconocida): fuente desconocida y licencia no reconocida (Creative Commons (según Joaquín; variante sin verificar))
+  ! bloqueo: [archivo] Retrato: Melchor Rodríguez García (fuente desconocida): fuente desconocida y licencia no reconocida (Creative Commons (según Joaquín; variante sin verificar))
+  ! bloqueo: [archivo] Retrato: Juan García Oliver (fuente desconocida): fuente desconocida y licencia no reconocida (Creative Commons (según Joaquín; variante sin verificar))
+   hojas de sincronía: 16
+FIN: jobs/paracuellos/out/paracuellos.mp4 · 18.2 min · 102 MB

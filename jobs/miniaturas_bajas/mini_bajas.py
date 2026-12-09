@@ -106,13 +106,19 @@ def componer(cfg):
     d.text((M, yp), cfg['palabra'], font=f, fill=BLANCO, anchor='ls')
     # caja del gancho: proporcional al texto (alto y ancho según el tamaño de letra) y texto centrado en tinta al 100 %
     bx0, by0 = 52, 401
-    szb = cfg.get('caja_sz', 116); fb = barlow('Black', szb)
-    while d.textlength(cfg['caja'], font=fb) > 730 - 2 * int(.38 * szb) and szb > 56: szb -= 2; fb = barlow('Black', szb)
-    tb = d.textbbox((0, 0), cfg['caja'], font=fb, anchor='ls')          # tinta real: x0,y0,x1,y1 respecto a la línea base
-    pad = int(.38 * szb); inkw = tb[2] - tb[0]; inkh = tb[3] - tb[1]
-    bw = inkw + 2 * pad; bh = int(inkh + 2 * .30 * szb)
-    d.rectangle([bx0, by0, bx0 + bw, by0 + bh], fill=AMARILLO)
-    d.text((bx0 + pad - tb[0], by0 + (bh - inkh) / 2 - tb[1]), cfg['caja'], font=fb, fill=NEGRO, anchor='ls')
+    if cfg.get('sin_caja'):                       # gancho como texto amarillo grande, sin cuadro
+        fb = barlow('Black', cfg['sin_caja']); tb = d.textbbox((0, 0), cfg['caja'], font=fb, anchor='ls'); yb = by0 + 141
+        sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).text((M - tb[0] + 4, yb + 6), cfg['caja'], font=fb, fill=(0, 0, 0, 210), anchor='ls')
+        sh = sh.filter(ImageFilter.GaussianBlur(5)); im.paste(sh, (0, 0), sh); d = ImageDraw.Draw(im)
+        d.text((M - tb[0], yb), cfg['caja'], font=fb, fill=AMARILLO, anchor='ls')
+    else:
+        szb = cfg.get('caja_sz', 116); fb = barlow('Black', szb)
+        while d.textlength(cfg['caja'], font=fb) > 730 - 2 * int(.38 * szb) and szb > 56: szb -= 2; fb = barlow('Black', szb)
+        tb = d.textbbox((0, 0), cfg['caja'], font=fb, anchor='ls')          # tinta real: x0,y0,x1,y1 respecto a la línea base
+        pad = int(.38 * szb); inkw = tb[2] - tb[0]; inkh = tb[3] - tb[1]
+        bw = inkw + 2 * pad; bh = int(inkh + 2 * .30 * szb)
+        d.rectangle([bx0, by0, bx0 + bw, by0 + bh], fill=AMARILLO)
+        d.text((bx0 + pad - tb[0], by0 + (bh - inkh) / 2 - tb[1]), cfg['caja'], font=fb, fill=NEGRO, anchor='ls')
     # subtítulo
     fs, _ = ajusta(d, cfg['sub'], lambda s: barlow('SemiBold', s), AN + 30, 38, 26)
     d.text((M, 639), cfg['sub'], font=fs, fill=GRIS, anchor='ls')
@@ -133,7 +139,7 @@ CFG = {
              sub='DOCUMENTAL COMPLETO · CÓMO NACIÓ', foto='jobs/miniaturas_bajas/ai_free/mb_leyenda2.jpg', foco=(0.5, 0.4), x_foto=600, fundido=200, contraste=1.0, sat=1.05),
  'republica': dict(video='jfAJul_lcGQ', linea='Guerra Civil · Historia alternativa', palabra='REPÚBLICA', caja='LA ESPAÑA QUE NO FUE',
              sub='DOCUMENTAL COMPLETO · ESPAÑA 1939', foto=E + 'azana_c3.jpg', foco=(0.5, 0.4)),
- 'sanchez': dict(video='PW0rMONMoIs', linea='Pedro', palabra='SÁNCHEZ', caja='OPERACIÓN AK-47',
+ 'sanchez': dict(video='PW0rMONMoIs', linea='Pedro', palabra='SÁNCHEZ', caja='AK-47', sin_caja=230,
              sub='DOCUMENTAL COMPLETO · SIN SEGURO PUESTO', foto=E + 'sanchez_usuario.jpg', foco=(0.54, 0.45), x_foto=620, fundido=150, contraste=1.05),
  'espana': dict(color=True, video='5zUvfx2b09c', linea='Cómo funciona realmente', palabra='ESPAÑA', caja='GANAR NO BASTA',
              sub='DOCUMENTAL COMPLETO · LAS REGLAS DEL PODER', foto=E + 'congreso_c0.jpg', foco=(0.45, 0.6), zoom=1.05, x_foto=700, fundido=200),

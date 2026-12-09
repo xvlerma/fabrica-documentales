@@ -64,7 +64,7 @@ Regla: toda afirmación va atribuida («la UCO escribe», «según Aldama», «s
 
 **NARRADOR** · Episodio tres, cuatro de junio. Begoña Gómez es citada como investigada. Dolset escribe: «Antes estaban preocupados, ahora ya están asustados.» Y pide un resumen de dos hojas «para el Presidente: no va a leer más». [F 78]
 
-**NARRADOR** · Episodio cuatro, trece de junio. En un audio, Dolset dice que él es una de las personas a las que han encargado «acabar con la máquina del fango», expresión que, según el propio Dolset, ahora «ha decidido llamarla así el Presidente». [F 83]
+**NARRADOR** · Episodio cuatro, trece de junio. Según la UCO, un audio en un dispositivo de Dolset recoge una llamada con quien podría ser el abogado de Miriam Serrano. En él, Dolset dice: «Yo soy una de las personas a las que han encargado acabar con lo que se llama la máquina del fango… que ahora ha decidido llamarla así el Presidente.» [F 83]
 
 **NARRADOR** · Episodio cinco, veintisiete de junio. Leire cuenta que Cerdán le ha dicho que «Pedro S. sabe que soy yo la que está haciendo todo». La UCO le atribuye «excepcional valor probatorio». [F 84]
 
@@ -92,7 +92,9 @@ Regla: toda afirmación va atribuida («la UCO escribe», «según Aldama», «s
 
 **NARRADOR** · Episodio dieciocho, catorce de febrero. Tras una noticia sobre ella, Leire cuenta que «ayer le dijo el one a S que me dijera que estoy haciendo un trabajo enorme y que no me venga abajo». [F 135]
 
-**NARRADOR** · Episodio diecinueve, veinte de febrero. Ábalos declara en el Supremo. Y Leire anota: «Indicaciones de J.L.A. por orden del Presidente.» Dolset: «Hemos hablado con los jefes.» [F 137]
+**NARRADOR** · Episodio diecinueve, veinte de febrero. Ábalos declara en el Supremo. Tras la declaración, Dolset escribe a un conocido: «Os tengo que ver en el postre a los dos… hemos hablado con los jefes.» La UCO se pregunta quiénes son esos «jefes». [F 137-143]
+
+**NARRADOR** · Y recurre a una anotación en una agenda de Leire, sin fecha: «Indicaciones de J.L.A. por orden del Presidente.» La propia UCO reconoce que no puede situarla en el tiempo. Pero la interpreta como una referencia a Pedro Sánchez. Es una interpretación de la UCO. Leire, en otro mensaje, había escrito: «Lo hago por el Pesóe y el Gobierno.»
 
 [M 3]
 
@@ -106,13 +108,11 @@ Regla: toda afirmación va atribuida («la UCO escribe», «según Aldama», «s
 
 **NARRADOR** · Episodio veintiuno, veintiocho de marzo. Leire, sobre una reunión en la Fiscalía General: «Puede hacer que el presidente directamente me adore.» [F 146]
 
-**NARRADOR** · Y episodio veintidós, siete de mayo de dos mil veinticinco. Una grabación. En la sala, el fiscal Stampa. Esto es lo que, según la UCO, se oye. [F 149]
+**NARRADOR** · Y episodio veintidós, siete de mayo de dos mil veinticinco. Una grabación hecha, aparentemente, por Dolset, en una reunión con el fiscal Ignacio Stampa. Dolset cuenta que, cuando imputaron a Begoña Gómez, Leire le llamó por los audios de los espionajes. Y esto es lo que dice a continuación, según la transcripción de la UCO. [F 149-150]
 
-**DOLSET** (según la grabación) · «El Presidente ya dijo, que se limpie todo.»
+**LECTOR UCO** · «Entonces el Presidente ya dijo, que se limpie todo.» Leire: «Límpiese.» Dolset: «Límpiese, sin límite.»
 
-**LEIRE** (según la grabación) · «Límpiese.»
-
-**NARRADOR** · Según la UCO, «lo sabrá». [M 4]
+**NARRADOR** · La UCO subraya que ambos atribuyen a Pedro Sánchez esa decisión. Es lo que dicen ellos, en una conversación con un fiscal. En esa misma grabación, cuando Stampa pregunta si el ministro de Justicia sabe que se han reunido con él, Leire responde: «Lo sabrá.» [M 4]
 
 ## ACTO 4 · LA CAPTURA BORRADA (8:45–9:45)
 
@@ -185,8 +185,7 @@ Regla: toda afirmación va atribuida («la UCO escribe», «según Aldama», «s
 ---
 ## NOTAS DE REVISIÓN (para la puerta de rigor)
 1. Cifras y fechas de cada episodio proceden del dossier «los 22 episodios y actualidad» (OCR); se contrastan con la imagen de página antes de rotular. Folios 33, 152 y 153 ya verificados en imagen.
-2. Episodio 4: la frase de la «máquina del fango» está en tercera persona en el dossier; verificar el audio/tabla de la UCO antes de locutarla.
-3. Episodio 19 y 22: citas de Dolset y Leire atribuidas a su mensaje/grabación («según la UCO»); no se presentan como hechos probados.
+3. Episodios 4, 19 y 22 verificados contra imagen/OCR de página (f.83, f.137-143, f.149-150) el 9-12-2026. La anotación de agenda del ep. 19 no tiene fecha; «lo sabrá» (ep. 22) se refiere al ministro de Justicia, no a Sánchez; «límpiese» es lo que Dolset y Leire atribuyen a Sánchez, no una grabación de él.
 4. Acto 6: C4 queda entero, sin «lo imagino» (no se dice). C5/C5g no se repiten.
 5. Cierre: la línea de Anticorrupción/juez es un dato procesal, no un contrapeso editorial; Joaquín decidió «sin contrapesos» en el cuerpo, esta línea se puede quitar con una sola edición.
 6. Voces sintéticas (LEIRE, DOLSET, LECTOR UCO, TESTIGO): son LECTURA de un texto del informe, nunca una voz auténtica; rótulo fijo «Lectura dramatizada» en pantalla, sin procesado de época. En los episodios 19 y 22 se lee la transcripción de la UCO, no se «interpreta» la grabación. Los cortes C1–C9 sí son audio real (medio y fecha en rótulo).

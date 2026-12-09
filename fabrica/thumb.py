@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); KIT = os.path.join(os.path.di
 W, H, Y = 1280, 720, (242, 255, 0)
 TXT_CAJA = (10, 10, 10)   # letra de la caja (blanca si el acento es rojo)
 
-def make(out, foto, grande, caja, sub='', fondo=None, recorte=None, fondo_recorte=None, color=True, voltear=False):
+def make(out, foto, grande, caja, sub='', fondo=None, recorte=None, fondo_recorte=None, color=True, voltear=False, dx=0):
     if fondo:
         bg = Image.open(fondo).convert('RGB' if color else 'L')
         if fondo_recorte: bg = bg.crop(fondo_recorte)
@@ -29,7 +29,7 @@ def make(out, foto, grande, caja, sub='', fondo=None, recorte=None, fondo_recort
     ph = 760; p = p.resize((int(p.width * ph / p.height), ph), Image.LANCZOS)
     m = Image.new('L', p.size, 255); md = ImageDraw.Draw(m)
     for x in range(260): md.line([(x, 0), (x, p.height)], fill=int(255 * x / 260))
-    im.paste(p if color else Image.merge('RGB', [p] * 3), (W - p.width + 60, -10), m)
+    im.paste(p if color else Image.merge('RGB', [p] * 3), (W - p.width + 60 + dx, -10), m)
     v = Image.new('L', (W, H), 0); ImageDraw.Draw(v).ellipse([-300, -250, W + 300, H + 250], fill=255)
     im = Image.composite(im, Image.new('RGB', (W, H)), v.filter(ImageFilter.GaussianBlur(160)))
     g = Image.new('L', (W, H)); gd = ImageDraw.Draw(g)
@@ -149,7 +149,7 @@ def make2(out, foto, gancho, caja, plantilla='B', etiqueta=None, recorte=None, c
 if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('out'); a.add_argument('--foto', required=True); a.add_argument('--grande', required=True)
     a.add_argument('--caja', default=''); a.add_argument('--sub', default=''); a.add_argument('--fondo'); a.add_argument('--recorte'); a.add_argument('--fondo_recorte')
-    a.add_argument('--plantilla'); a.add_argument('--etiqueta'); a.add_argument('--centrado'); a.add_argument('--acento'); a.add_argument('--voltear', action='store_true')
+    a.add_argument('--plantilla'); a.add_argument('--etiqueta'); a.add_argument('--centrado'); a.add_argument('--acento'); a.add_argument('--voltear', action='store_true'); a.add_argument('--dx', type=int, default=0)
     r = a.parse_args()
     if r.acento: Y = tuple(int(v) for v in r.acento.split(',')); TXT_CAJA = (255, 255, 255)
     tup = lambda s: tuple(int(v) for v in s.split(',')) if s else None
@@ -157,4 +157,4 @@ if __name__ == '__main__':
         c = tuple(float(v) for v in r.centrado.split(',')) if r.centrado else (0.5, 0.5)
         print(make2(r.out, r.foto, r.grande, r.caja, r.plantilla, r.etiqueta, tup(r.recorte), c))
     else:
-        print(make(r.out, r.foto, r.grande, r.caja, r.sub, r.fondo, tup(r.recorte), tup(r.fondo_recorte), True, r.voltear))
+        print(make(r.out, r.foto, r.grande, r.caja, r.sub, r.fondo, tup(r.recorte), tup(r.fondo_recorte), True, r.voltear, r.dx))

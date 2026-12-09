@@ -18,3 +18,8 @@ Principal: «Paracuellos 1936: qué dicen los documentos | Documental completo»
 ## Directrices de Joaquín (9-12-2026)
 - Personajes famosos: retrato + rótulo con su nombre/cargo cuando aparecen (ficha con foto de archivo licenciado; el agente no descarga retratos de la web: entran por el workflow `archivo`/Commons).
 - Más recreaciones; no repetir imágenes IA (reuse máx. 1, sin repetición consecutiva; variedad de planos por escena).
+
+## Contraste del ángulo «El terror rojo» (9-12-2026 ~01:10, Chrome externo)
+- vidIQ «terror rojo»: <750 búsquedas/mes, competencia media (47), puntuación 21. No es palabra de búsqueda: funciona como gancho de portada/título (Inicio y Sugeridos), no por SEO.
+- YouTube: Los Enigmas del Tiempo, «…TERROR en PARACUELLOS» 29:31 · 1,3 M (1 a) y «…El TERROR ROJO» 16:09 · 511 K (1 a). Otros con «terror rojo»: 78 K (3 min), 69 K (54 min), 20 K. Lo sensacionalista ya está probado y saturado por un competidor fuerte.
+- Decisión propuesta (hipótesis): paquete híbrido «gancho + método». Gancho de portada/título con «terror rojo»; promesa «qué dicen los documentos» como diferenciador. La película mantiene la Carta editorial (atribución, cifras discutidas, sin gore ni imágenes de víctimas atribuidas a personas concretas).

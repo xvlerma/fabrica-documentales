@@ -1,6 +1,6 @@
 # ESCALETA ANCLADA v2 · «Pedro Sánchez - El informe de la UCO»
 
-Título: **Pedro Sánchez - El informe de la UCO** · miniatura: «LOS 22 EPISODIOS» + folio 34 real («SUS MARIACHIS» subrayado) + etiqueta pequeña DOCUMENTAL.
+Título: **Pedro Sánchez - El informe de la UCO** · miniatura: «LOS 22 EPISODIOS» + folio 33 real («SUS MARIACHIS» subrayado; PDF p.34) + etiqueta pequeña DOCUMENTAL.
 Rótulo fijo de recreaciones: **«Recreación»** (toda la escena). Todo lo importante se OYE y se VE a la vez. Subtítulos grandes siempre.
 Texto de pantalla de los 22 episodios (fecha, folio, frase): «Los 22 episodios UCO - los 22 episodios y actualidad.md».
 
@@ -28,7 +28,7 @@ Notas: la frase «En Soto del Real te dan un kit» NO está en el audio del X qu
 ## ESCALETA (oye · ve · rótulo)
 | # | Min | Oye | Ve | Rótulo |
 |---|---|---|---|---|
-| 1 | 0:00–0:08 | Latido grave. NARRADOR: «Dos de diciembre. La Guardia Civil entrega al juez un informe. Lo hemos leído entero.» | Folio 34 a pantalla completa, zoom a «sus mariachis» | «Informe UCO 180/2026 · folio 34» |
+| 1 | 0:00–0:08 | Latido grave. NARRADOR: «Dos de diciembre. La Guardia Civil entrega al juez un informe. Lo hemos leído entero.» | Folio 33 a pantalla completa, zoom a «sus mariachis» | «Informe UCO 180/2026 · folio 33 · Dolset a su hermana» |
 | 2 | 0:08–0:20 | C5 completo | Clip a ancho + subtítulos | «TRECE · 2-12-2026 · Víctor de Aldama» |
 | 3 | 0:20–0:35 | NARRADOR: «Veintidós episodios. Un presidente. Y una pregunta.» | Números 1–22 cayendo sobre folios | Título: Pedro Sánchez - El informe de la UCO |
 | 4 | 0:35–2:30 | Acto 1: portada, conclusión f.153 (LECTOR UCO) | Portada, sello, folio 153 con «papel relevante… presunción» resaltado | «UCO · 154 folios · 22 secuencias» |
@@ -50,3 +50,10 @@ Notas: la frase «En Soto del Real te dan un kit» NO está en el audio del X qu
 4. Cada folio contra la imagen de página (el texto viene de OCR); escuchar cada corte entero una vez.
 5. Fuentes en descripción y comentario fijado; sin «voces sintéticas» ni nada que identifique a Joaquín.
 6. Subida, programación y publicación solo con su orden.
+
+## VERIFICADO EN IMAGEN DE PÁGINA (9-12-2026) — correcciones
+- «Sus mariachis» está en el **folio 33** (PDF p.34), no en el 34. Es un WhatsApp de **Dolset a su hermana** («me he pasado la tarde con Pedro Sánchez y sus mariachis»); la UCO lo presenta como comentario personal entre hermanos y como «segunda referencia a una reunión en Moncloa esa tarde». El narrador debe decir «según el mensaje de Dolset», nunca como valoración de la UCO. Ojo: el guion sitúa la reunión del episodio 1 en Ferraz el 26-4; comprobar con los folios 31-33 que la reunión del mensaje (Moncloa, tarde del 25-26-4) es la misma antes de unirlas.
+- **Folio 152** (PDF p.153): captura del chat SANTOS (Cerdán)–Pedro SÁNCHEZ, 13:18: «Leído el documento de "La democracia es esto y funciona". Tiene algunas buenas ideas… ¿Con quién lo has escrito?» / «Con mi equipo y revisado con Antonio Rodicio». Y la frase de las 22 secuencias, con su condicional: «habría sido al menos uno de los destinatarios y beneficiarios últimos… aparente papel desempeñado por el Presidente del Gobierno». Leer con los condicionales («habría», «aparente»).
+- **Folio 153** (PDF p.154): son DOS pasajes distintos; no empalmarlos. (a) «Todo lo expuesto… ha de entenderse en términos de presunción… quedan sometidas a la valoración judicial.» (b) «…adquiere un papel relevante y de responsabilidad en su relación directa con la organización criminal que se investiga… se requeriría iniciar una investigación sobre esta persona, actualmente aforada.» El guion antiguo los unía en una sola cita: leer y resaltar por separado.
+- Todas las páginas llevan la marca de agua «EL ESPAÑOL»: es su copia publicada. Rotular «Fuente: El Español» y decidir si la miniatura la conserva.
+- Capturas listas: `jobs/informe_uco/archivo/folios/` (portada, f.33, f.152, f.153) con FICHA.md.

@@ -53,6 +53,9 @@ for it in items:
                 j = n
             i1 = j
         if not (i0 and i1):
+            import os; os.makedirs(f'{job}/archivo/habla', exist_ok=True) if 'job' in globals() else None
+            open(f'/tmp/{name}_full.txt','w').write('\n'.join(f"{w['s']-a:6.1f} {w['w']}" for w in W))
+            print('FULL', name, ' '.join(f"[{w['s']-a:.1f}]{w['w']}" for w in W))
             print('ERR frase no encontrada', name, 'ini' if not i0 else 'fin', '| oído:', ' '.join(w['w'] for w in W)[:400]); mal.append(name); continue
         s = max(0, W[i0[0]]['s'] - 0.35); e = W[i1[1]]['e'] + float(it.get('cola', 0.5))
         oido = ' '.join(w['w'] for w in W[i0[0]:i1[1] + 1])

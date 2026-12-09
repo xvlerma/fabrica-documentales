@@ -922,11 +922,7 @@
    "url": "jobs/paracuellos/voces/v13.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "Así es como yo imagino lo que sucedió.",
-      "attrib": "Santiago Carrillo · memorias póstumas"
-     },
+     "ai": "jobs/paracuellos/ai/ia_22__r.jpg",
      "at": "«Así es como yo imagino lo que suc"
     }
    ],
@@ -1075,18 +1071,10 @@
     {
      "card": {
       "type": "quote",
-      "text": "Que se cree el cargo de Delegado especial de la Dirección general de Prisiones.",
-      "attrib": "Gaceta de la República · 3-12-1936, p. 859"
-     },
-     "at": "«Que se cree el cargo de Delegado "
-    },
-    {
-     "card": {
-      "type": "quote",
       "text": "Designar para dicha Delegación especial de la Dirección general de Prisiones a don Melchor Rodríguez García.",
       "attrib": "Gaceta de la República · 3-12-1936, p. 859"
      },
-     "at": "«Designar para dicha Delegación es"
+     "at": "«Que se cree el cargo de Delegado "
     }
    ],
    "gap": 1.1
@@ -1098,11 +1086,11 @@
    "url": "jobs/paracuellos/voces/v17.mp3",
    "shots": [
     {
-     "ai": "jobs/paracuellos/ai/ia_19__l.jpg",
+     "ai": "jobs/paracuellos/ai/ia_20__r.jpg",
      "at": "El tercer punto de esa misma orden"
     },
     {
-     "ai": "jobs/paracuellos/ai/ia_20__r.jpg",
+     "ai": "jobs/paracuellos/ai/ia_19__l.jpg",
      "at": "y a los directores de las prisione"
     },
     {
@@ -1211,14 +1199,6 @@
      "at": "Esto es lo que sabemos con certeza"
     },
     {
-     "ai": "jobs/paracuellos/ai/ia_31__r.jpg",
-     "at": "Que hubo listas."
-    },
-    {
-     "ai": "jobs/paracuellos/ai/ia_01__l.jpg",
-     "at": "Que las sacas terminaron el cuatro"
-    },
-    {
      "card": {
       "type": "list",
       "header": "Lo que seguimos sin saber",
@@ -1238,14 +1218,6 @@
       ]
      },
      "at": "que la Gaceta publicara el nombram"
-    },
-    {
-     "ai": "jobs/paracuellos/ai/ia_12__l.jpg",
-     "at": "Y esto es lo que seguimos sin sabe"
-    },
-    {
-     "ai": "jobs/paracuellos/ai/ia_29__l.jpg",
-     "at": "Quién la conoció."
     }
    ],
    "gap": 1.1
@@ -1260,19 +1232,19 @@
    "url": "jobs/paracuellos/voces/v20.mp3",
    "shots": [
     {
-     "ai": "jobs/paracuellos/ai/ia_01__r.jpg",
+     "ai": "jobs/paracuellos/ai/ia_31__r.jpg",
      "at": "Si quieres entender cómo se llegó "
     },
     {
-     "ai": "jobs/paracuellos/ai/ia_02.jpg",
+     "ai": "jobs/paracuellos/ai/ia_01__r.jpg",
      "at": "se asesinó a Calvo Sotelo pocos dí"
     },
     {
-     "ai": "jobs/paracuellos/ai/ia_11__l.jpg",
+     "ai": "jobs/paracuellos/ai/ia_02.jpg",
      "at": "Y qué pasó con el escrutinio de la"
     },
     {
-     "ai": "jobs/paracuellos/ai/ia_02__l.jpg",
+     "ai": "jobs/paracuellos/ai/ia_11__l.jpg",
      "at": "La pregunta final es la misma de s"
     }
    ],

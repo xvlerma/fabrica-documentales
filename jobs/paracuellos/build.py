@@ -41,15 +41,13 @@ POOL = {
  10: ['ia_16', 'ia_30__l', 'ia_18__r'],
  11: ['cementerio_c5', 'ia_10__r', 'paracuellos_cementerio_c1', 'paracuellos_cementerio_c2', 'ia_16__l'],
  12: ['ia_05', 'ia_30', 'ia_22__l', 'ia_04', 'ia_23', 'ia_03__r', 'ia_25__l', 'ia_05__r', 'ia_04__r', 'ia_23__l', 'ia_30__r'],
- 13: [], 14: ['ia_30__r', 'ia_05__l', 'ia_12', 'ia_11', 'ia_29', 'ia_28', 'ia_03'],
+ 13: ['ia_22__r'], 14: ['ia_30__r', 'ia_05__l', 'ia_12', 'ia_11', 'ia_29', 'ia_28', 'ia_03'],
  15: ['ia_21', 'ia_20', 'ia_24__l', 'ia_19', 'ia_23__r', 'ia_21__l', 'ia_20__l', 'ia_19__r'],
  16: [], 17: ['ia_19__l', 'ia_20__r', 'ia_20', 'ia_21__r', 'ia_19'],
- 18: ['ia_31__l', 'ia_28__l', 'paracuellos_cementerio_c0', 'ia_29', 'ia_25', 'ia_12__l'], 19: ['ia_31__r', 'ia_12__l', 'ia_01__l', 'ia_29__l', 'ia_25__r'], 20: ['ia_01__r', 'ia_12__r', 'ia_31__r', 'ia_29__r', 'ia_25__l', 'ia_11', 'ia_02']}
+ 18: ['ia_31__l', 'ia_28__l', 'paracuellos_cementerio_c0', 'ia_29', 'ia_25', 'ia_12__l'], 19: [], 20: ['ia_01__r', 'ia_12__r', 'ia_31__r', 'ia_29__r', 'ia_25__l', 'ia_11', 'ia_02']}
 POOL[11][0] = 'paracuellos_cementerio_c5'; POOL[11] += ['ia_09', 'ia_10', 'ia_13']
 CARDS = {
- 13: [card(type='quote', text='Así es como yo imagino lo que sucedió.', attrib='Santiago Carrillo · memorias póstumas')],
- 16: [card(type='quote', text='Que se cree el cargo de Delegado especial de la Dirección general de Prisiones.', attrib='Gaceta de la República · 3-12-1936, p. 859'),
-      card(type='quote', text='Designar para dicha Delegación especial de la Dirección general de Prisiones a don Melchor Rodríguez García.', attrib='Gaceta de la República · 3-12-1936, p. 859')],
+ 16: [card(type='quote', text='Designar para dicha Delegación especial de la Dirección general de Prisiones a don Melchor Rodríguez García.', attrib='Gaceta de la República · 3-12-1936, p. 859')],
  19: [card(type='list', header='Lo que sabemos con certeza', items=[['1', 'Hubo listas'], ['2', 'Hubo autobuses'], ['3', 'Hubo más de dos mil muertos'], ['4', 'Las sacas terminaron el 4 de diciembre']]),
       card(type='list', header='Lo que seguimos sin saber', items=[['1', 'Quién dio la primera orden'], ['2', 'Quién la conoció'], ['3', 'Quién pudo haberla frenado antes']])]}
 FICHAS = {0: card(type='ficha', name='7 de noviembre de 1936', role='Madrid · cárcel Modelo · antes del amanecer'),

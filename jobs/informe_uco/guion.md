@@ -189,4 +189,5 @@ Regla: toda afirmación va atribuida («la UCO escribe», «según Aldama», «s
 3. Episodio 19 y 22: citas de Dolset y Leire atribuidas a su mensaje/grabación («según la UCO»); no se presentan como hechos probados.
 4. Acto 6: C4 queda entero, sin «lo imagino» (no se dice). C5/C5g no se repiten.
 5. Cierre: la línea de Anticorrupción/juez es un dato procesal, no un contrapeso editorial; Joaquín decidió «sin contrapesos» en el cuerpo, esta línea se puede quitar con una sola edición.
-6. Pronunciación: «Pesóe». Duración estimada ≈ 13 min; Fase 0 pide justificarla antes de la voz.
+6. Voces sintéticas (LEIRE, DOLSET, LECTOR UCO, TESTIGO): son LECTURA de un texto del informe, nunca una voz auténtica; rótulo fijo «Lectura dramatizada» en pantalla, sin procesado de época. En los episodios 19 y 22 se lee la transcripción de la UCO, no se «interpreta» la grabación. Los cortes C1–C9 sí son audio real (medio y fecha en rótulo).
+7. Pronunciación: «Pesóe». Duración estimada ≈ 13 min; Fase 0 pide justificarla antes de la voz.

@@ -638,10 +638,14 @@ def render_shot(sh_, out, workdir):
         L = R.get('dur') or float(sh(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', R['path']]).strip() or 0)
         slow = min(1.6, max(1.0, dur / max(.5, L - 1.5))) if L else 1.0
         start = max(0, min(L - dur / slow - .2, 1.0 + (L - dur / slow) * random.random() * .5)) if L else 0
-        base = ['-ss', f'{start:.2f}', '-stream_loop', '-1', '-i', R['path']]
+        if sp.get('sync'):  # clip hablado real: a velocidad 1.0, desde el principio, sin bucle (la voz es el audio del propio clip); congela el último fotograma si sobra
+            slow = 1.0; start = 0
+            base = ['-i', R['path']]
+        else:
+            base = ['-ss', f'{start:.2f}', '-stream_loop', '-1', '-i', R['path']]
         crop = sp.get('crop')  # recorte de franjas negras de origen: [x, y, w, h] relativos
         cf = f'crop=iw*{crop[2]}:ih*{crop[3]}:iw*{crop[0]}:ih*{crop[1]},' if crop else 'cropdetect=limit=24:round=2:reset=0,' if False else ''
-        vf = f'setpts={slow:.3f}*PTS,{cf}scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},fps={FPS},' + (grade_de(sh_) if not R.get('old') else 'eq=contrast=1.05')
+        vf = f'setpts={slow:.3f}*PTS,{cf}scale={W}:{H}:force_original_aspect_ratio=decrease:flags=lanczos,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,fps={FPS},tpad=stop_mode=clone:stop_duration=30,' + ('eq=contrast=1.0' if sp.get('sync') else (grade_de(sh_) if not R.get('old') else 'eq=contrast=1.05')) if sp.get('sync') else f'setpts={slow:.3f}*PTS,{cf}scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},fps={FPS},' + (grade_de(sh_) if not R.get('old') else 'eq=contrast=1.05')
     else:
         p = f'{workdir}/prep_{sha_archivo(R["path"])[:20]}_{CODIGO_RENDER[:8]}.jpg'
         if not os.path.exists(p): prep_still(R['path'], p)

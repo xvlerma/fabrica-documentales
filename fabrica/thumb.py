@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); KIT = os.path.join(os.path.di
 W, H, Y = 1280, 720, (242, 255, 0)
 TXT_CAJA = (10, 10, 10)   # letra de la caja (blanca si el acento es rojo)
 
-def make(out, foto, grande, caja, sub='', fondo=None, recorte=None, fondo_recorte=None, color=True, voltear=False, dx=0):
+def make(out, foto, grande, caja, sub='', fondo=None, recorte=None, fondo_recorte=None, color=True, voltear=False, dx=0, pre=''):
     if fondo:
         bg = Image.open(fondo).convert('RGB' if color else 'L')
         if fondo_recorte: bg = bg.crop(fondo_recorte)
@@ -39,7 +39,11 @@ def make(out, foto, grande, caja, sub='', fondo=None, recorte=None, fondo_recort
     x0 = 58; size = 178
     while d.textlength(grande, font=B('Black', size)) > 720 and size > 90: size -= 6
     f1 = B('Black', size)
-    d.text((x0 + 5, 185), grande, font=f1, fill=(0, 0, 0)); d.text((x0, 180), grande, font=f1, fill=(255, 255, 255))
+    gy0 = 180 + (28 if pre else 0)   # con texto previo, el gancho baja un poco
+    if pre:
+        fp = B('SemiBold', 56)   # el kit solo trae SemiBold como peso más ligero
+        d.text((x0 + 3, 160 + 3), pre, font=fp, fill=(0, 0, 0)); d.text((x0, 160), pre, font=fp, fill=(235, 235, 235))
+    d.text((x0 + 5, gy0 + 5), grande, font=f1, fill=(0, 0, 0)); d.text((x0, gy0), grande, font=f1, fill=(255, 255, 255))
     size2 = 150
     while d.textlength(caja, font=B('Black', size2)) > 700 and size2 > 70: size2 -= 6
     f2 = B('Black', size2); bb = d.textbbox((0, 0), caja, font=f2); tw, th = bb[2] - bb[0], bb[3] - bb[1]
@@ -149,7 +153,7 @@ def make2(out, foto, gancho, caja, plantilla='B', etiqueta=None, recorte=None, c
 if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('out'); a.add_argument('--foto', required=True); a.add_argument('--grande', required=True)
     a.add_argument('--caja', default=''); a.add_argument('--sub', default=''); a.add_argument('--fondo'); a.add_argument('--recorte'); a.add_argument('--fondo_recorte')
-    a.add_argument('--plantilla'); a.add_argument('--etiqueta'); a.add_argument('--centrado'); a.add_argument('--acento'); a.add_argument('--voltear', action='store_true'); a.add_argument('--dx', type=int, default=0)
+    a.add_argument('--plantilla'); a.add_argument('--etiqueta'); a.add_argument('--centrado'); a.add_argument('--acento'); a.add_argument('--voltear', action='store_true'); a.add_argument('--dx', type=int, default=0); a.add_argument('--pre', default='')
     r = a.parse_args()
     if r.acento: Y = tuple(int(v) for v in r.acento.split(',')); TXT_CAJA = (255, 255, 255)
     tup = lambda s: tuple(int(v) for v in s.split(',')) if s else None
@@ -157,4 +161,4 @@ if __name__ == '__main__':
         c = tuple(float(v) for v in r.centrado.split(',')) if r.centrado else (0.5, 0.5)
         print(make2(r.out, r.foto, r.grande, r.caja, r.plantilla, r.etiqueta, tup(r.recorte), c))
     else:
-        print(make(r.out, r.foto, r.grande, r.caja, r.sub, r.fondo, tup(r.recorte), tup(r.fondo_recorte), True, r.voltear, r.dx))
+        print(make(r.out, r.foto, r.grande, r.caja, r.sub, r.fondo, tup(r.recorte), tup(r.fondo_recorte), True, r.voltear, r.dx, r.pre))

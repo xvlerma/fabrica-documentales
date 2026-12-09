@@ -11,3 +11,7 @@ Imágenes IA nuevas estimadas: 45-60. Con Flux Fast (~0,4 cr) ≈ 18-24 cr; ≤1
 Música: Albéniz/Granados (dominio público, ya en assets) y Mixkit; ambientes con ficha.
 ## Euros adicionales previstos: 0. Incertidumbres: nº real de escenas con documento; cifra de caracteres; saldo Weave. Alternativa si crece: recortar a 17-18 min o esperar al reinicio de voz del 17-12.
 ## Fuera de fábrica (autorizado): Shorts y Facebook tras el máster, sin gasto de voz ni render nuevos.
+
+## Decisión 9-12-2026 01:40 (Joaquín)
+- Imágenes IA: GPT Image (~2 cr/imagen), NO Flux. Con el tope de 80 cr (pendiente de confirmar saldo) salen ~40 imágenes; se reservan para recreaciones sin rostros reconocibles y se prioriza archivo real (documentos, Gaceta, portadas de prensa, edificios, mapas).
+- Retratos de personajes públicos: no los descarga Claude; los aporta Joaquín (o lanza él el flujo `archivo`) con ficha de licencia; si no, ficha tipográfica con nombre y cargo.

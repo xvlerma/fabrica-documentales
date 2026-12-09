@@ -207,13 +207,9 @@
      "at": "En el folio ciento treinta y siete"
     },
     {
-     "image": "jobs/informe_uco/archivo/img/ret_sanchez.jpg",
+     "ai": "jobs/informe_uco/ai/moncloa_atardecer.jpg",
      "at": "Presidente del Gobierno",
-     "lt": [
-      "Pedro Sánchez",
-      "Presidente del Gobierno"
-     ],
-     "lt_at": 0.4
+     "rec": "Recreación"
     }
    ],
    "gap": 1.1,
@@ -326,14 +322,6 @@
      "at": "La UCO es la unidad"
     },
     {
-     "card": {
-      "type": "ficha",
-      "name": "Juez Pedraz",
-      "role": "Audiencia Nacional · Diligencias Previas 150/2025"
-     },
-     "at": "juez Pedraz"
-    },
-    {
      "ai": "jobs/informe_uco/ai/moviles_analisis.jpg",
      "at": "los móviles",
      "rec": "Recreación"
@@ -346,14 +334,6 @@
       "Investigada"
      ],
      "lt_at": 0.4
-    },
-    {
-     "card": {
-      "type": "ficha",
-      "name": "Javier Pérez Dolset",
-      "role": "Investigado"
-     },
-     "at": "Javier Pérez Dolset"
     },
     {
      "image": "jobs/informe_uco/archivo/img/ret_cerdan.jpg",
@@ -436,14 +416,6 @@
       "attrib": "La UCO · folio 153"
      },
      "at": "haría falta abrir"
-    },
-    {
-     "card": {
-      "type": "kw",
-      "word": "CONDICIONAL",
-      "sub": "según el propio informe"
-     },
-     "at": "condicional"
     }
    ],
    "gap": 1.1,
@@ -2539,6 +2511,5 @@
     16.374
    ]
   }
- ],
- "permitir_rerender": "Feedback de Joaquín 9-12-2026: gancho nuevo con «el one», explicación, título, aviso legal y fuentes, 13 recreaciones nuevas, sin Begoña, PSOE visible, fix de sincronía"
+ ]
 }

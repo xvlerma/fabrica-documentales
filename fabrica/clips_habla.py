@@ -59,7 +59,7 @@ for it in items:
             print('ERR frase no encontrada', name, 'ini' if not i0 else 'fin', '| oído:', ' '.join(w['w'] for w in W)[:400]); mal.append(name); continue
         s = max(0, W[i0[0]]['s'] - 0.35); e = W[i1[1]]['e'] + float(it.get('cola', 0.5))
         oido = ' '.join(w['w'] for w in W[i0[0]:i1[1] + 1])
-        tl = '\n'.join(f"{w['s'] - s:6.2f} {w['w']}" for w in W[i0[0]:i1[1] + 1])
+        tl = '\n'.join(f"{w['s'] - s:6.2f} {w['w']}" for w in W[i0[0]:] if w['s'] < e)
     else:
         s, e, oido, tl = t0, t1, '', ''
     run(['ffmpeg', '-y', '-v', 'error', '-ss', f'{s:.2f}', '-to', f'{e:.2f}', '-i', tmp, '-vf', 'scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=25,format=yuv420p',

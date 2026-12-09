@@ -45,7 +45,7 @@ POOL = {
  15: ['ia_20', 'ia_16', 'ia_19', 'ia_17', 'ia_30', 'ia_24__l', 'ia_23', 'ia_20__l', 'ia_19__r', 'ia_16__l', 'ia_17__r'],
  16: [], 17: ['ia_19__l', 'ia_20__r', 'ia_20', 'ia_19', 'ia_18__r', 'ia_30'],
  18: ['ia_31__l', 'ia_28__l', 'paracuellos_cementerio_c0', 'ia_29', 'ia_12__l', 'ia_01__l'], 19: [], 20: ['ia_01__r', 'ia_12__r', 'ia_31__r', 'ia_29__r', 'ia_28', 'ia_11', 'ia_03']}
-POOL[11][0] = 'paracuellos_cementerio_c5'; POOL[11] += ['ia_09', 'ia_10', 'ia_13']
+POOL[11][0] = 'paracuellos_cementerio_c5'; POOL[11] += ['ia_09', 'ia_10', 'ia_11']
 CARDS = {
  16: [card(type='quote', text='Designar para dicha Delegación especial de la Dirección general de Prisiones a don Melchor Rodríguez García.', attrib='Gaceta de la República · 3-12-1936, p. 859')],
  19: [card(type='list', header='Lo que sabemos con certeza', items=[['1', 'Hubo listas'], ['2', 'Hubo autobuses'], ['3', 'Hubo más de dos mil muertos'], ['4', 'Las sacas terminaron el 4 de diciembre']]),

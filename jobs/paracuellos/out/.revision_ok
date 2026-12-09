@@ -2,22 +2,22 @@
  "alcance": "global",
  "desde": null,
  "hasta": null,
- "huella": "801ecb800166d6a2f6e7a76313a699709e6d7f36052d85d8aff1709e8da0691f",
- "planos_revisados": 193,
- "recursos_con_archivo": 160,
+ "huella": "f3fad3fc2c9f85c0e251d63ec1d83dccf54919cdc7bac2096e300a7295f8b716",
+ "planos_revisados": 194,
+ "recursos_con_archivo": 168,
  "recursos_sin_archivo_local": 0,
  "evidencias": {
   "rotulos_evidencia.json": "7a8e58155fe8b2a79c9011143aa5f718bdec6ba1134bb39c74e88aad618e90a2",
-  "sincronia.txt": "3360d35e50c357a021829373c5d447613894b8aa0962d88a54b98f2c034bb185"
+  "sincronia.txt": "6a69b36b0253b914357c90bbc6818888a2bdb73c542645be902aa03ee4800a54"
  },
- "fecha": "2026-12-09T09:30:50",
+ "fecha": "2026-12-09T09:39:41",
  "resultado": "OK",
  "fallos": 0,
  "avisos_provisionales": 1,
  "no_evaluable": null,
  "no_evaluado": [],
  "indicadores": [
-  "archivo real 14 % (mínimo 55 %): sin metraje real no hay autoridad documental",
+  "archivo real 10 % (mínimo 55 %): sin metraje real no hay autoridad documental",
   "material en movimiento 48 % (mínimo 50 %): todo quieto cansa",
   "metraje de verdad 0 % (mínimo 15 %): parallax sobre foto fija no es movimiento real; hace falta vídeo de archivo o clip",
   "grafismo de datos 0 % (mínimo 5 %): las cifras habladas se pierden"

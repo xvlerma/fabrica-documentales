@@ -76,7 +76,7 @@
 "unit": 1,
 "heard": "en territorio republicano durante la Guerra Civil, en palabras del historiador Paul Preston.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_07__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_25.jpg",
 "at": "en territorio republicano durante "
 }
 },
@@ -87,7 +87,7 @@
 "unit": 1,
 "heard": "En cuatro semanas, entre el siete de noviembre",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_08__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_07__l.jpg",
 "at": "En cuatro semanas, entre el siete "
 }
 },
@@ -98,7 +98,7 @@
 "unit": 1,
 "heard": "y el cuatro de diciembre, salen treinta y tres sacas de las cárceles de Madrid.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_02__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_08__r.jpg",
 "at": "y el cuatro de diciembre, salen tr"
 }
 },
@@ -109,7 +109,7 @@
 "unit": 1,
 "heard": "Veintitrés terminan en asesinatos. ¿Cuántos murieron? ¿Quién firmó las órdenes?",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_02__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_02__r.jpg",
 "at": "Veintitrés terminan en asesinatos."
 }
 },
@@ -120,7 +120,7 @@
 "unit": 1,
 "heard": "¿Quién lo sabía? ¿Y quién, por fin, lo detuvo? Esta película no te pide que creas a nadie.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_07__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_02__l.jpg",
 "at": "¿Quién lo sabía?"
 }
 },
@@ -131,7 +131,7 @@
 "unit": 1,
 "heard": "Te enseña qué dicen los documentos. Y también lo que todavía no dicen.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_26__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_07__r.jpg",
 "at": "Te enseña qué dicen los documentos"
 }
 },
@@ -383,7 +383,7 @@
 "unit": 3,
 "heard": "cinco. De Porlier, entre ciento ochenta y doscientos. De Ventas, cerca de doscientos.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_25.jpg",
+"image": "jobs/paracuellos/archivo/img/autobus_tranvias_c0.jpg",
 "at": "De Porlier, entre ciento ochenta y"
 }
 },
@@ -394,7 +394,7 @@
 "unit": 3,
 "heard": "Los suben a autobuses. Los llevan por la carretera de Barcelona, hacia el este.",
 "spec": {
-"image": "jobs/paracuellos/archivo/img/autobus_tranvias_c0.jpg",
+"ai": "jobs/paracuellos/ai/ia_09.jpg",
 "at": "Los suben a autobuses."
 }
 },
@@ -405,7 +405,7 @@
 "unit": 3,
 "heard": "A Paracuellos del Jarama, a un arroyo. A Torrejón de Ardoz, al soto de Aldovea.",
 "spec": {
-"image": "jobs/paracuellos/archivo/img/modelo_c0.jpg",
+"ai": "jobs/paracuellos/ai/ia_10.jpg",
 "at": "A Paracuellos del Jarama, a un arr"
 }
 },
@@ -427,7 +427,7 @@
 "unit": 3,
 "heard": "según la cronología que recoge Hispanopedia a partir de Ruiz.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_25__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_09__l.jpg",
 "at": "según la cronología que recoge His"
 }
 },
@@ -438,7 +438,7 @@
 "unit": 3,
 "heard": "Existe una estimación del primer día. Dos investigadores de línea conservadora, Romero Samper",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_25__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_09__r.jpg",
 "at": "Existe una estimación del primer d"
 }
 },
@@ -449,7 +449,7 @@
 "unit": 3,
 "heard": "y Ezpeleta, cuentan unos mil cuarenta y cuatro asesinados el siete de noviembre.",
 "spec": {
-"image": "jobs/paracuellos/archivo/img/modelo_c1.jpg",
+"ai": "jobs/paracuellos/ai/ia_10__l.jpg",
 "at": "y Ezpeleta, cuentan unos mil cuare"
 }
 },
@@ -460,7 +460,7 @@
 "unit": 3,
 "heard": "Es una cifra que otros historiadores no han confirmado. Nadie en la ciudad sabe todavía lo que ha pasado.",
 "spec": {
-"image": "jobs/paracuellos/archivo/img/modelo_c5.jpg",
+"ai": "jobs/paracuellos/ai/ia_10__r.jpg",
 "at": "Es una cifra que otros historiador"
 }
 },
@@ -471,7 +471,7 @@
 "unit": 3,
 "heard": "Pero alguien empieza a atar cabos. Un diplomático. Félix",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_08.jpg",
+"ai": "jobs/paracuellos/ai/ia_26__l.jpg",
 "at": "Pero alguien empieza a atar cabos."
 }
 },
@@ -509,7 +509,7 @@
 "unit": 5,
 "heard": "Busca a un conocido detenido. Así llega hasta las fosas.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_09.jpg",
+"image": "jobs/paracuellos/archivo/img/paracuellos_cementerio_c0.jpg",
 "at": "Busca a un conocido detenido."
 }
 },
@@ -520,7 +520,7 @@
 "unit": 5,
 "heard": "Schlayer lo cuenta años después en un libro, *Diplomático en el Madrid rojo*.",
 "spec": {
-"image": "jobs/paracuellos/archivo/img/paracuellos_cementerio_c0.jpg",
+"ai": "jobs/paracuellos/ai/ia_13__l.jpg",
 "at": "Schlayer lo cuenta años después en"
 }
 },
@@ -531,7 +531,7 @@
 "unit": 5,
 "heard": "Es un testimonio valioso. Pero no imparcial: Schlayer era un hombre conservador y simpatizaba con las derechas.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_10.jpg",
+"ai": "jobs/paracuellos/ai/ia_13__r.jpg",
 "at": "Es un testimonio valioso."
 }
 },
@@ -542,7 +542,7 @@
 "unit": 5,
 "heard": "Hay que leerlo con eso presente. Avisa al encargado de negocios de Argentina, Edgardo Pérez Quesada,",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_13__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_09.jpg",
 "at": "Hay que leerlo con eso presente."
 }
 },
@@ -553,7 +553,7 @@
 "unit": 5,
 "heard": "que decide comprobarlo y escribe un informe a sus superiores.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_13__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_10.jpg",
 "at": "que decide comprobarlo y escribe u"
 }
 },
@@ -575,7 +575,7 @@
 "unit": 7,
 "heard": "Esto escribe Pérez Quesada. Pero añade que percibió el olor de la descomposición y",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_10__l.jpg",
+"image": "jobs/paracuellos/archivo/img/paracuellos_cementerio_c4.jpg",
 "at": "Esto escribe Pérez Quesada."
 }
 },
@@ -586,7 +586,7 @@
 "unit": 7,
 "heard": "que los vecinos le hablaron de varios centenares de personas enterradas.",
 "spec": {
-"image": "jobs/paracuellos/archivo/img/paracuellos_cementerio_c4.jpg",
+"ai": "jobs/paracuellos/ai/ia_14__l.jpg",
 "at": "que los vecinos le hablaron de var"
 }
 },
@@ -597,7 +597,7 @@
 "unit": 7,
 "heard": "Es un testimonio honesto en sus límites. Pérez Quesada no dice que lo vio.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_09__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_16.jpg",
 "at": "Es un testimonio honesto en sus lí"
 }
 },
@@ -608,7 +608,7 @@
 "unit": 7,
 "heard": "Dice qué le contaron y qué olió. Eso también es información.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_10__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_16__l.jpg",
 "at": "Dice qué le contaron y qué olió."
 }
 },
@@ -619,7 +619,7 @@
 "unit": 7,
 "heard": "El trece de noviembre llega a una finca de Torrejón el médico suizo Georges",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_10__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_16__r.jpg",
 "at": "El trece de noviembre llega a una "
 }
 },
@@ -646,7 +646,7 @@
 "unit": 7,
 "heard": "Henny redacta un informe confidencial para la Cruz Roja.",
 "spec": {
-"image": "jobs/paracuellos/archivo/img/paracuellos_cementerio_c4.jpg",
+"ai": "jobs/paracuellos/ai/ia_10__l.jpg",
 "at": "Henny redacta un informe confidenc"
 }
 },
@@ -700,7 +700,7 @@
 "unit": 10,
 "heard": "con el membrete de la Dirección General de Seguridad. Algunas llevaban la firma de Segundo",
 "spec": {
-"image": "jobs/paracuellos/archivo/img/gaceta_republica_c1.jpg",
+"ai": "jobs/paracuellos/ai/ia_06__l.jpg",
 "at": "con el membrete de la Dirección Ge"
 }
 },
@@ -727,7 +727,7 @@
 "unit": 10,
 "heard": "Preston cuenta que Serrano Poncela firmó órdenes de «liberación» desde el veintiséis de noviembre.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_06__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_17__r.jpg",
 "at": "Preston cuenta que Serrano Poncela"
 }
 },
@@ -738,7 +738,7 @@
 "unit": 10,
 "heard": "Dos de esas órdenes, con veintiséis y ciento seis nombres, se publicaron en la Causa General, el gran sumario",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_17__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_30__l.jpg",
 "at": "Dos de esas órdenes, con veintiséi"
 }
 },
@@ -749,7 +749,7 @@
 "unit": 10,
 "heard": "que el régimen de Franco abrió después de la guerra.",
 "spec": {
-"image": "jobs/paracuellos/archivo/img/gaceta_republica_c2.jpg",
+"ai": "jobs/paracuellos/ai/ia_06__r.jpg",
 "at": "que el régimen de Franco abrió des"
 }
 },
@@ -760,7 +760,7 @@
 "unit": 10,
 "heard": "Todos los nombres de esas listas aparecen entre los asesinados.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_30__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_17__l.jpg",
 "at": "Todos los nombres de esas listas a"
 }
 },
@@ -771,7 +771,7 @@
 "unit": 10,
 "heard": "Segundo, lo que se discute.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_06__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_30__r.jpg",
 "at": "Segundo, lo que se discute."
 }
 },
@@ -782,7 +782,7 @@
 "unit": 10,
 "heard": "Existe un acta de una reunión del siete de noviembre entre las Juventudes Socialistas Unificadas y la CNT.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_17__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_06.jpg",
 "at": "Existe un acta de una reunión del "
 }
 },
@@ -793,7 +793,7 @@
 "unit": 10,
 "heard": "Según la transcripción que dio a conocer el periodista Martínez Reverte, el acta decía «ejecución inmediata.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_30__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_17.jpg",
 "at": "Según la transcripción que dio a c"
 }
 },
@@ -804,7 +804,7 @@
 "unit": 10,
 "heard": "Cubriendo la responsabilidad». Pero el historiador Jesús Salgado sostiene que ese documento era un borrador",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_16__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_30.jpg",
 "at": "Cubriendo la responsabilidad»."
 }
 },
@@ -815,7 +815,7 @@
 "unit": 10,
 "heard": "sin firmar, y que la transcripción omitía palabras. Dos lecturas de un mismo papel.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_16__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_06__l.jpg",
 "at": "sin firmar, y que la transcripción"
 }
 },
@@ -826,7 +826,7 @@
 "unit": 10,
 "heard": "Y tercero, lo que no sabemos.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_16.jpg",
+"ai": "jobs/paracuellos/ai/ia_17__r.jpg",
 "at": "Y tercero, lo que no sabemos."
 }
 },
@@ -837,7 +837,7 @@
 "unit": 10,
 "heard": "Hasta donde alcanza lo que se ha publicado, no conocemos una orden general, firmada por un responsable político concreto,",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_06.jpg",
+"ai": "jobs/paracuellos/ai/ia_30__l.jpg",
 "at": "Hasta donde alcanza lo que se ha p"
 }
 },
@@ -848,7 +848,7 @@
 "unit": 10,
 "heard": "que diga «matad a los presos». Lo que hay son listas y notificaciones, testigos y fosas.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_17.jpg",
+"ai": "jobs/paracuellos/ai/ia_06__r.jpg",
 "at": "que diga «matad a los presos»."
 }
 },
@@ -892,7 +892,7 @@
 "unit": 11,
 "heard": "Y por encima de él, en el Gobierno, el ministro",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_14__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_18__l.jpg",
 "at": "Y por encima de él, en el Gobierno"
 }
 },
@@ -903,7 +903,7 @@
 "unit": 11,
 "heard": "de la Gobernación: el socialista Ángel Galarza, en el cargo desde el cuatro de septiembre.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_18__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_14__r.jpg",
 "at": "Gobernación: el socialista Ángel G"
 }
 },
@@ -914,7 +914,7 @@
 "unit": 11,
 "heard": "Según la Fundación Disenso, desde mediados de agosto el ministro y el director general permitieron",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_14__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_18__r.jpg",
 "at": "Según la Fundación Disenso, desde "
 }
 },
@@ -925,7 +925,7 @@
 "unit": 11,
 "heard": "que milicianos entraran en las cárceles a hacer registros, y no tomaron medidas cuando los funcionarios avisaron.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_18__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_05__l.jpg",
 "at": "que milicianos entraran en las cár"
 }
 },
@@ -936,7 +936,7 @@
 "unit": 11,
 "heard": "Es la lectura de una fundación de orientación conservadora.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_05__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_05__r.jpg",
 "at": "Es la lectura de una fundación de "
 }
 },
@@ -947,7 +947,7 @@
 "unit": 11,
 "heard": "El diplomático argentino Pérez Quesada escribió que el director de la Modelo",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_05__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_30__r.jpg",
 "at": "El diplomático argentino Pérez Que"
 }
 },
@@ -958,7 +958,7 @@
 "unit": 11,
 "heard": "y un subdirector de Seguridad hicieron todo lo posible por",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_30__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_14.jpg",
 "at": "y un subdirector de Seguridad hici"
 }
 },
@@ -969,7 +969,7 @@
 "unit": 11,
 "heard": "por aplazar la salida de los presos, porque temían una matanza.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_14.jpg",
+"ai": "jobs/paracuellos/ai/ia_18.jpg",
 "at": "aplazar la salida de los presos, p"
 }
 },
@@ -980,7 +980,7 @@
 "unit": 11,
 "heard": "Y señala, en su informe, que la orden de firmar aquello habría partido de Muñoz",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_18.jpg",
+"ai": "jobs/paracuellos/ai/ia_16__l.jpg",
 "at": "Y señala, en su informe,"
 }
 },
@@ -991,7 +991,7 @@
 "unit": 11,
 "heard": "Martínez la noche del seis al siete, la misma en",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_16__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_05.jpg",
 "at": "Martínez la noche del seis al siet"
 }
 },
@@ -1002,7 +1002,7 @@
 "unit": 11,
 "heard": "en que él y el Gobierno se marchaban hacia Valencia.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_05.jpg",
+"ai": "jobs/paracuellos/ai/ia_17__l.jpg",
 "at": "que él y el Gobierno se marchaban "
 }
 },
@@ -1013,7 +1013,7 @@
 "unit": 11,
 "heard": "Para el historiador Ruiz, la red de asesinatos no obedecía a un plan previo.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_06__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_14__l.jpg",
 "at": "Para el historiador Ruiz, la red d"
 }
 },
@@ -1024,7 +1024,7 @@
 "unit": 11,
 "heard": "La forjaron organizaciones del Frente Popular junto con una Dirección General de Seguridad ya depurada.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_17__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_18__l.jpg",
 "at": "La forjaron organizaciones del Fre"
 }
 },
@@ -1035,7 +1035,7 @@
 "unit": 11,
 "heard": "El comité que actuaba lo hizo por iniciativa propia.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_14__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_14__r.jpg",
 "at": "El comité que actuaba lo hizo por "
 }
 },
@@ -1046,7 +1046,7 @@
 "unit": 11,
 "heard": "Pero recibió después la legitimación de Galarza y Muñoz, en forma de órdenes de evacuación.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_18__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_18__r.jpg",
 "at": "Pero recibió después la legitimaci"
 }
 },
@@ -1057,7 +1057,7 @@
 "unit": 11,
 "heard": "Es decir: según esta lectura, ni una orden única desde arriba, ni un simple desborde desde abajo.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_14__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_05__l.jpg",
 "at": "Es decir: según esta lectura, ni u"
 }
 },
@@ -1068,7 +1068,7 @@
 "unit": 11,
 "heard": "Una cadena. Y los documentos que sobreviven son, sobre todo, los últimos eslabones.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_18__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_05__r.jpg",
 "at": "Una cadena."
 }
 },
@@ -1101,7 +1101,7 @@
 "unit": 12,
 "heard": "que el consejero de Orden Público, Carrillo, ha visitado en nombre de la Junta al pleno del Tribunal Supremo.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_15__l.jpg",
+"image": "jobs/paracuellos/archivo/img/gaceta_republica_c1.jpg",
 "at": "que el consejero de Orden Público,"
 }
 },
@@ -1112,7 +1112,7 @@
 "unit": 12,
 "heard": "El doce, la prensa informa de",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_15__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_15__l.jpg",
 "at": "El doce, la prensa informa de"
 }
 },
@@ -1123,7 +1123,7 @@
 "unit": 12,
 "heard": "de que el cuerpo diplomático, reunido el día diez, ha ofrecido a la Junta su colaboración",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_05__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_15__r.jpg",
 "at": "que el cuerpo diplomático, reunido"
 }
 },
@@ -1134,7 +1134,7 @@
 "unit": 12,
 "heard": "para cualquier cometido útil al pueblo de Madrid, y especialmente, en lo relativo a la seguridad de la población civil.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_15.jpg",
+"ai": "jobs/paracuellos/ai/ia_14__r.jpg",
 "at": "para cualquier cometido útil al pu"
 }
 },
@@ -1145,7 +1145,7 @@
 "unit": 12,
 "heard": "En las portadas que hemos podido consultar, nada habla de las sacas.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_14__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_05__l.jpg",
 "at": "En las portadas que hemos podido c"
 }
 },
@@ -1156,7 +1156,7 @@
 "unit": 12,
 "heard": "Titulares de guerra, de resistencia, de la Junta.",
 "spec": {
-"image": "jobs/paracuellos/archivo/img/autobus_tranvias_c1.jpg",
+"ai": "jobs/paracuellos/ai/ia_11__r.jpg",
 "at": "Titulares de guerra, de resistenci"
 }
 },
@@ -1167,7 +1167,7 @@
 "unit": 13,
 "heard": "Volvamos al acta del siete de noviembre, la de la «ejecución inmediata».",
 "spec": {
-"image": "jobs/paracuellos/archivo/img/milicianos_madrid_c2.jpg",
+"ai": "jobs/paracuellos/ai/ia_16__r.jpg",
 "at": "Volvamos al acta del siete de novi"
 }
 },
@@ -1178,7 +1178,7 @@
 "unit": 13,
 "heard": "Hay un problema de cronología que los críticos con la tesis de Martínez Reverte señalan desde hace años.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_05__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_15.jpg",
 "at": "Hay un problema de cronología que "
 }
 },
@@ -1189,7 +1189,7 @@
 "unit": 13,
 "heard": "Según el texto del libro, la decisión de fusilar a los presos se tomó a las diez",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_16__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_05__r.jpg",
 "at": "Según el texto del libro, la decis"
 }
 },
@@ -1200,7 +1200,7 @@
 "unit": 13,
 "heard": "diez y media del ocho de noviembre. Pero, como han indicado entre otros Ian Gibson",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_06__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_15__l.jpg",
 "at": "y media del ocho de noviembre."
 }
 },
@@ -1211,7 +1211,7 @@
 "unit": 13,
 "heard": "y Javier Cervera, a esa hora los presos de la primera saca llevaban muertos más de un día.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_17__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_15__r.jpg",
 "at": "y Javier Cervera, a esa hora los p"
 }
 },
@@ -1222,7 +1222,7 @@
 "unit": 13,
 "heard": "Quienes sostienen que la CNT no tuvo participación añaden otro",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_15__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_06.jpg",
 "at": "Quienes sostienen que la CNT no tu"
 }
 },
@@ -1233,7 +1233,7 @@
 "unit": 13,
 "heard": "otro argumento: en el acta no figuran los nombres de los presentes.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_15__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_17.jpg",
 "at": "argumento: en el acta no figuran l"
 }
 },
@@ -1244,7 +1244,7 @@
 "unit": 13,
 "heard": "Un mismo papel. Tres historiadores. Y ninguno puede probar lo que el papel no dice.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_06.jpg",
+"ai": "jobs/paracuellos/ai/ia_14.jpg",
 "at": "Un mismo papel."
 }
 },
@@ -1270,7 +1270,7 @@
 "unit": 15,
 "heard": "Paul Preston calcula entre dos mil doscientos y dos mil quinientos ejecutados desde el siete de noviembre.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_30__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_16.jpg",
 "at": "Paul Preston calcula entre dos mil"
 }
 },
@@ -1281,7 +1281,7 @@
 "unit": 15,
 "heard": "Julián Casanova habla de dos mil setecientos. Hugh Thomas y Antony Beevor, de unos dos mil.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_16.jpg",
+"ai": "jobs/paracuellos/ai/ia_18__l.jpg",
 "at": "Julián Casanova habla de dos mil s"
 }
 },
@@ -1358,7 +1358,7 @@
 "unit": 16,
 "heard": "Y hay un dato más: según Cervera, casi todas las ejecuciones en la capital, el noventa",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_09.jpg",
+"ai": "jobs/paracuellos/ai/ia_13.jpg",
 "at": "Y hay un dato más: según Cervera, "
 }
 },
@@ -1369,7 +1369,7 @@
 "unit": 16,
 "heard": "y siete coma seis por ciento, se produjeron antes de la Navidad de mil novecientos treinta y seis.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_10.jpg",
+"ai": "jobs/paracuellos/ai/ia_09__l.jpg",
 "at": "y siete coma seis por ciento, se p"
 }
 },
@@ -1380,7 +1380,7 @@
 "unit": 16,
 "heard": "Sea cual sea la cifra exacta, hablamos de más de dos mil personas.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_13.jpg",
+"ai": "jobs/paracuellos/ai/ia_13__l.jpg",
 "at": "Sea cual sea la cifra exacta, habl"
 }
 },
@@ -1391,7 +1391,7 @@
 "unit": 16,
 "heard": "Muertas sin juicio, en cuatro semanas.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_09__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_13__r.jpg",
 "at": "Muertas sin juicio, en cuatro sema"
 }
 },
@@ -1434,7 +1434,7 @@
 "unit": 19,
 "heard": "Desde su departamento dependía la Dirección General de Seguridad, que emitía las notificaciones.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_23.jpg",
+"ai": "jobs/paracuellos/ai/ia_04__r.jpg",
 "at": "Desde su departamento dependía la "
 }
 },
@@ -1445,7 +1445,7 @@
 "unit": 19,
 "heard": "Preston escribe que Carrillo decidía en última instancia sobre las",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_04__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_04__l.jpg",
 "at": "Preston escribe que Carrillo decid"
 }
 },
@@ -1456,7 +1456,7 @@
 "unit": 19,
 "heard": "las liberaciones, aunque las órdenes de evacuación no las firmó él.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_23__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_22__r.jpg",
 "at": "liberaciones, aunque las órdenes d"
 }
 },
@@ -1467,7 +1467,7 @@
 "unit": 19,
 "heard": "Para los historiadores críticos con él, eso basta. Ricardo de la Cierva dedicó a Carrillo un libro entero, *Carrillo miente*,",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_04__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_03__r.jpg",
 "at": "Para los historiadores críticos co"
 }
 },
@@ -1478,7 +1478,7 @@
 "unit": 19,
 "heard": "y señala en él trece falsedades en sus memorias. Pero Preston no lo ve tan sencillo.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_23__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_22.jpg",
 "at": "y señala en él trece falsedades en"
 }
 },
@@ -1489,7 +1489,7 @@
 "unit": 19,
 "heard": "Considera que señalar a Carrillo como único responsable es incongruente,",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_30.jpg",
+"ai": "jobs/paracuellos/ai/ia_28__r.jpg",
 "at": "Considera que señalar a Carrillo c"
 }
 },
@@ -1500,7 +1500,7 @@
 "unit": 19,
 "heard": "porque la responsabilidad fue compartida entre varias personas e instancias: Miaja, el general",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_03__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_30.jpg",
 "at": "porque la responsabilidad fue comp"
 }
 },
@@ -1511,7 +1511,7 @@
 "unit": 19,
 "heard": "Vicente Rojo, el cónsul soviético Gorev, el Partido Comunista y los asesores soviéticos.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_25__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_30__r.jpg",
 "at": "Vicente Rojo, el cónsul soviético "
 }
 },
@@ -1522,7 +1522,7 @@
 "unit": 19,
 "heard": "Y añade que Carrillo no queda por eso exento de culpa: tomó decisiones",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_30__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_30__l.jpg",
 "at": "Y añade que Carrillo no queda por "
 }
 },
@@ -1571,7 +1571,7 @@
 "unit": 19,
 "heard": "que fue una matanza de españoles contra españoles, nacida de la reunión del siete de noviembre.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_23.jpg",
+"ai": "jobs/paracuellos/ai/ia_04__r.jpg",
 "at": "que fue una matanza de españoles c"
 }
 },
@@ -1582,7 +1582,7 @@
 "unit": 19,
 "heard": "¿Qué dijo el propio Carrillo? Según la cronología de Hispanopedia, el once de noviembre la",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_04__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_11__r.jpg",
 "at": "¿Qué dijo el propio Carrillo?"
 }
 },
@@ -1593,7 +1593,7 @@
 "unit": 19,
 "heard": "la Junta de Defensa dio por suspendida la evacuación de presos.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_23__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_04__l.jpg",
 "at": "Junta de Defensa dio por suspendid"
 }
 },
@@ -1604,7 +1604,7 @@
 "unit": 19,
 "heard": "Pero las sacas volvieron el dieciocho de noviembre.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_04__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_22__r.jpg",
 "at": "Pero las sacas volvieron el diecio"
 }
 },
@@ -1615,7 +1615,7 @@
 "unit": 19,
 "heard": "Y continuaron hasta el tres de diciembre. En sus memorias póstumas, publicadas dos meses después de su muerte,",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_23__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_03__r.jpg",
 "at": "Y continuaron hasta el tres de dic"
 }
 },
@@ -1642,7 +1642,7 @@
 "unit": 19,
 "heard": "Escribe:",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_30.jpg",
+"ai": "jobs/paracuellos/ai/ia_22__l.jpg",
 "at": "Escribe:"
 }
 },
@@ -1653,7 +1653,7 @@
 "unit": 20,
 "heard": "«Así es como yo imagino lo que sucedió.»",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_22__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_12__l.jpg",
 "at": "«Así es como yo imagino lo que suc"
 }
 },
@@ -1664,7 +1664,7 @@
 "unit": 21,
 "heard": "Y atribuye lo ocurrido a redes de justicia popular",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_12__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_12__r.jpg",
 "at": "Y atribuye lo ocurrido a redes de "
 }
 },
@@ -1675,7 +1675,7 @@
 "unit": 21,
 "heard": "que querían eliminar fascistas, a las que se sumaron gentes llegadas de zonas ya perdidas.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_12__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_29__l.jpg",
 "at": "que querían eliminar fascistas, a "
 }
 },
@@ -1686,7 +1686,7 @@
 "unit": 21,
 "heard": "Dice también que se quedó casi en estado de coma al enterarse,",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_11__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_29__r.jpg",
 "at": "Dice también que se quedó casi en "
 }
 },
@@ -1697,7 +1697,7 @@
 "unit": 21,
 "heard": "y que propuso pedir al Gobierno en Valencia una investigación.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_29__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_12.jpg",
 "at": "y que propuso pedir al Gobierno en"
 }
 },
@@ -1708,7 +1708,7 @@
 "unit": 21,
 "heard": "Quien critica a Carrillo ve en ese relato una forma de distanciarse.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_29__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_11.jpg",
 "at": "Quien critica a Carrillo ve en ese"
 }
 },
@@ -1719,7 +1719,7 @@
 "unit": 21,
 "heard": "Quien lo defiende ve en él a un joven desbordado por una situación que no controlaba.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_12.jpg",
+"ai": "jobs/paracuellos/ai/ia_29.jpg",
 "at": "Quien lo defiende ve en él a un jo"
 }
 },
@@ -1730,7 +1730,7 @@
 "unit": 21,
 "heard": "Los documentos, hoy, no zanjan esa discusión. Y está Miaja, que presidía la Junta.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_11.jpg",
+"ai": "jobs/paracuellos/ai/ia_28.jpg",
 "at": "Los documentos, hoy, no zanjan esa"
 }
 },
@@ -1741,7 +1741,7 @@
 "unit": 21,
 "heard": "El diario El Debate sostiene que conocía lo que ocurría y no hizo nada por impedirlo.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_29.jpg",
+"ai": "jobs/paracuellos/ai/ia_03.jpg",
 "at": "El diario El Debate sostiene que c"
 }
 },
@@ -1752,7 +1752,7 @@
 "unit": 21,
 "heard": "Es una de las lecturas; no la única.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_28.jpg",
+"ai": "jobs/paracuellos/ai/ia_11__l.jpg",
 "at": "Es una de las lecturas; no la únic"
 }
 },
@@ -1811,7 +1811,7 @@
 "unit": 24,
 "heard": "Tras las sacas del siete y el ocho de noviembre, el presidente del Tribunal Supremo",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_21__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_23.jpg",
 "at": "Tras las sacas del siete y el ocho"
 }
 },
@@ -1844,7 +1844,7 @@
 "unit": 24,
 "heard": "Del diez al diecisiete de noviembre, no hay sacas. Cuando llega a las cárceles, según el relato",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_21__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_20__r.jpg",
 "at": "Del diez al diecisiete de noviembr"
 }
 },
@@ -1855,7 +1855,7 @@
 "unit": 24,
 "heard": "que de él se hace, impone una norma tajante: nadie sale de noche.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_20__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_19__l.jpg",
 "at": "que de él se hace, impone una norm"
 }
 },
@@ -1866,7 +1866,7 @@
 "unit": 24,
 "heard": "Pero el catorce de noviembre, tras tres horas de violenta discusión con el ministro de Justicia,",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_19__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_23__l.jpg",
 "at": "Pero el catorce de noviembre, tras"
 }
 },
@@ -1889,49 +1889,60 @@
 {
 "n": 167,
 "t": 913.18,
-"d": 5.64,
+"d": 3.8,
 "unit": 24,
-"heard": "Y el dieciocho vuelven las sacas. Rodríguez viaja a Valencia.",
+"heard": "Y el dieciocho vuelven las sacas. Rodríguez",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_21.jpg",
+"ai": "jobs/paracuellos/ai/ia_23__r.jpg",
 "at": "Y el dieciocho vuelven las sacas."
 }
 },
 {
 "n": 168,
-"t": 918.82,
-"d": 3.32,
+"t": 916.98,
+"d": 3.18,
 "unit": 24,
-"heard": "Y el uno de diciembre, el Ministerio de Justicia dicta una orden",
+"heard": "viaja a Valencia. Y el uno de diciembre,",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_24__l.jpg",
-"at": "Y el uno de diciembre, el Minister"
+"ai": "jobs/paracuellos/ai/ia_23.jpg",
+"at": "viaja a Valencia. Y el uno de dici"
 }
 },
 {
 "n": 169,
+"t": 920.16,
+"d": 1.98,
+"unit": 24,
+"heard": "el Ministerio de Justicia dicta una orden",
+"spec": {
+"ai": "jobs/paracuellos/ai/ia_23__l.jpg",
+"at": "Ministerio de Justicia dicta una o"
+}
+},
+{
+"n": 170,
 "t": 922.14,
 "d": 2.06,
 "unit": 24,
 "heard": "que se publica en la Gaceta de la República",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_20.jpg",
+"ai": "jobs/paracuellos/ai/ia_24__l.jpg",
 "at": "que se publica en la Gaceta de la "
 }
 },
 {
-"n": 170,
+"n": 171,
 "t": 924.2,
 "d": 5.34,
 "unit": 24,
 "heard": "el tres de diciembre, en la página ochocientos cincuenta y nueve.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_19.jpg",
+"ai": "jobs/paracuellos/ai/ia_17__r.jpg",
 "at": "tres de diciembre, en la página oc"
 }
 },
 {
-"n": 171,
+"n": 172,
 "t": 929.53,
 "d": 11.83,
 "unit": 25,
@@ -1946,106 +1957,106 @@
 }
 },
 {
-"n": 172,
+"n": 173,
 "t": 941.36,
 "d": 4.12,
 "unit": 26,
 "heard": "El tercer punto de esa misma orden obliga al director general de Seguridad",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_20__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_19__l.jpg",
 "at": "El tercer punto de esa misma orden"
 }
 },
 {
-"n": 173,
+"n": 174,
 "t": 945.48,
 "d": 4.54,
 "unit": 26,
 "heard": "y a los directores de las prisiones de Madrid a colaborar con él.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_19__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_20__r.jpg",
 "at": "y a los directores de las prisione"
 }
 },
 {
-"n": 174,
+"n": 175,
 "t": 950.02,
 "d": 9.62,
 "unit": 26,
 "heard": "El cuatro de diciembre, las sacas terminan. Para siempre. El ocho de diciembre, tras un bombardeo sobre la población, una",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_21__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_20.jpg",
 "at": "El cuatro de diciembre, las sacas "
 }
 },
 {
-"n": 175,
+"n": 176,
 "t": 959.64,
 "d": 4.32,
 "unit": 26,
 "heard": "una multitud armada quiere vengarse en la cárcel de Alcalá de Henares.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_20__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_19.jpg",
 "at": "multitud armada quiere vengarse en"
 }
 },
 {
-"n": 176,
+"n": 177,
 "t": 963.96,
 "d": 2.22,
 "unit": 26,
 "heard": "Rodríguez se enfrenta a ella casi solo.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_19__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_20__l.jpg",
 "at": "Rodríguez se enfrenta a ella casi "
 }
 },
 {
-"n": 177,
+"n": 178,
 "t": 966.18,
 "d": 7.14,
 "unit": 26,
 "heard": "Una placa en Alcalá lo recuerda como salvador de mil quinientos treinta y dos presos.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_20.jpg",
+"ai": "jobs/paracuellos/ai/ia_19__r.jpg",
 "at": "Una placa en Alcalá lo recuerda co"
 }
 },
 {
-"n": 178,
+"n": 179,
 "t": 973.32,
 "d": 5.32,
 "unit": 26,
 "heard": "Al final de la guerra, los vencedores lo condenaron a veinte años de cárcel.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_19.jpg",
+"ai": "jobs/paracuellos/ai/ia_19__l.jpg",
 "at": "Al final de la guerra, los vencedo"
 }
 },
 {
-"n": 179,
+"n": 180,
 "t": 978.64,
 "d": 7.78,
 "unit": 26,
 "heard": "Sus amigos del bando contrario se movieron para ayudarle. Una figura incómoda para los relatos de todos los bandos.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_19__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_20__r.jpg",
 "at": "Sus amigos del bando contrario se "
 }
 },
 {
-"n": 180,
+"n": 181,
 "t": 986.42,
 "d": 8.34,
 "unit": 26,
 "heard": "Pero que existió. Y que, con una firma y una decisión, consiguió lo que otros no consiguieron.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_20__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_20.jpg",
 "at": "Pero que existió."
 }
 },
 {
-"n": 181,
+"n": 182,
 "t": 994.76,
 "d": 3.0,
 "unit": 27,
@@ -2055,7 +2066,7 @@
 }
 },
 {
-"n": 182,
+"n": 183,
 "t": 997.76,
 "d": 4.7,
 "unit": 29,
@@ -2066,7 +2077,7 @@
 }
 },
 {
-"n": 183,
+"n": 184,
 "t": 1002.46,
 "d": 4.32,
 "unit": 29,
@@ -2077,7 +2088,7 @@
 }
 },
 {
-"n": 184,
+"n": 185,
 "t": 1006.78,
 "d": 5.74,
 "unit": 29,
@@ -2088,29 +2099,29 @@
 }
 },
 {
-"n": 185,
+"n": 186,
 "t": 1012.52,
 "d": 5.7,
 "unit": 29,
 "heard": "La cifra de víctimas, la responsabilidad de Carrillo, el papel de los soviéticos.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_25.jpg",
+"ai": "jobs/paracuellos/ai/ia_01__l.jpg",
 "at": "La cifra de víctimas, la responsab"
 }
 },
 {
-"n": 186,
+"n": 187,
 "t": 1018.22,
 "d": 4.81,
 "unit": 29,
 "heard": "Los historiadores no han cerrado ninguna de esas preguntas.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_25__r.jpg",
+"ai": "jobs/paracuellos/ai/ia_12__l.jpg",
 "at": "Los historiadores no han cerrado n"
 }
 },
 {
-"n": 187,
+"n": 188,
 "t": 1023.03,
 "d": 11.72,
 "unit": 30,
@@ -2142,7 +2153,7 @@
 }
 },
 {
-"n": 188,
+"n": 189,
 "t": 1034.75,
 "d": 13.63,
 "unit": 30,
@@ -2170,7 +2181,7 @@
 }
 },
 {
-"n": 189,
+"n": 190,
 "t": 1048.38,
 "d": 3.28,
 "unit": 32,
@@ -2181,7 +2192,7 @@
 }
 },
 {
-"n": 190,
+"n": 191,
 "t": 1051.66,
 "d": 3.92,
 "unit": 32,
@@ -2192,24 +2203,24 @@
 }
 },
 {
-"n": 191,
+"n": 192,
 "t": 1055.58,
 "d": 5.42,
 "unit": 32,
 "heard": "Y qué pasó con el escrutinio de las elecciones de mil novecientos treinta y seis.",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_02.jpg",
+"ai": "jobs/paracuellos/ai/ia_03__l.jpg",
 "at": "Y qué pasó con el escrutinio de la"
 }
 },
 {
-"n": 192,
+"n": 193,
 "t": 1061.0,
 "d": 8.92,
 "unit": 32,
 "heard": "La pregunta final es la misma de siempre: ¿qué habrías hecho tú?",
 "spec": {
-"ai": "jobs/paracuellos/ai/ia_11__l.jpg",
+"ai": "jobs/paracuellos/ai/ia_28__r.jpg",
 "at": "La pregunta final es la misma de s"
 }
 }

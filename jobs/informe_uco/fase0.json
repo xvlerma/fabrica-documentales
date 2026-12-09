@@ -1,30 +1,44 @@
 {
  "tema": {
-  "origen": "",
-  "comparacion": "",
-  "alternativa_otro_genero": ""
+  "origen": "Joaquín impone el tema (título «Pedro Sánchez - El informe de la UCO», 9-12-2026): se respeta y se optimiza el enfoque.",
+  "comparacion": "Tema de máxima actualidad (informe UCO 180/2026 del 2-12-2026, derrota electoral y dimisión de Sánchez como líder del Pesóe); continuación natural de «Pedro Sánchez - EL INMORTAL» (26-11-2026).",
+  "alternativa_otro_genero": "No aplica: el tema lo fija Joaquín."
  },
  "duracion": {
-  "objetivo_min": [],
-  "fundamento": "",
-  "material": "",
-  "formato": "",
-  "comparables": "",
-  "voz_estimada_min": null,
-  "final_estimado_min": null,
+  "objetivo_min": [
+   12,
+   15
+  ],
+  "fundamento": "El informe tiene 22 secuencias contables y cada una se despacha en 12-15 s; con 12 cortes reales de entrevistas el material verificado sostiene 12-15 min. Alargar exigiría relleno sin fuente, contrario a la carta editorial. Guion v1: 1.615 palabras habladas + ~175 s de audio real.",
+  "material": "Informe UCO 180/2026 (PDF 155 págs. verificado en imagen: f.33, 83, 137-143, 149-153), dossier de 22 episodios, 12 cortes hablados de Aldama, Koldo y Sánchez con transcripción palabra a palabra",
+  "formato": "documental narrado (Pepe García) con voces de lectura rotuladas «Lectura dramatizada» y cortes reales con medio y fecha",
+  "comparables": "canal: «Pedro Sánchez - EL INMORTAL» (26-11-2026, ver Studio), pucherazo 53:43 (45.612 vistas), Calvo Sotelo 20:08 (1.737); formato corto de actualidad ~13 min",
+  "voz_estimada_min": 11.5,
+  "final_estimado_min": 14,
   "monetizacion": {
-   "disponible": null,
-   "nota": ""
+   "disponible": false,
+   "nota": "canal con <1000 suscriptores el 7-12-2026; sin monetización disponible; no se añade relleno"
   },
-  "fecha": "",
+  "fecha": "2026-12-09 16:35 Madrid (guion v1 verificado, voz aún no generada)",
   "responsables": [
    "Guion",
    "Estrategia"
   ]
  },
  "autorizacion": {
-  "proveedores": {},
-  "publicacion": ""
+  "proveedores": {
+   "elevenlabs": {
+    "tope": 14000,
+    "unidad": "caracteres",
+    "campo_gasto": "elevenlabs_caracteres"
+   },
+   "weave": {
+    "tope": 150,
+    "unidad": "creditos",
+    "campo_gasto": "gasto_creditos"
+   }
+  },
+  "publicacion": "Subida privada, programación y publicación SOLO con orden expresa de Joaquín. ElevenLabs y créditos Weave ya contratados autorizados; vídeo de pago prohibido sin permiso."
  },
  "revision_cruzada": {
   "atribucion": "",
@@ -186,9 +200,9 @@
   }
  },
  "estado": {
-  "ultima_accion": "",
-  "siguiente": "",
+  "ultima_accion": "guion v1 verificado contra imagen de página (ep. 4, 19, 22); modo sync en engine",
+  "siguiente": "generar voz (narrador Pepe + lecturas) y guardar generation_id en voz_plan.json; luego recursos y build.py",
   "procesos": [],
-  "situacion": ""
+  "situacion": "tarea_preparada"
  }
 }

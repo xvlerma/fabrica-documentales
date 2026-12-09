@@ -21,3 +21,13 @@ Después: job.json real (build.py estilo jobs/rumasa/build.py, anclas por frase 
 - Mismo vídeo (ID 8LNZxIwl9Tg, copiado de la URL de Studio) pasado de Privado a Público tras verificar: sin avisos, HD, miniatura A, .srt, pantalla final, Uso de IA = Sí (se detectó que el primer guardado lo dejó en «No» y se corrigió y comprobó tras recargar).
 - Comentario fijado publicado. Mid-rolls: la pestaña de monetización del vídeo no carga opciones (canal sin monetización activa): no aplicable.
 - URL: https://www.youtube.com/watch?v=8LNZxIwl9Tg
+
+## 9-12-2026 · Difusión multiplataforma (Chrome externo, orden de Joaquín)
+- YouTube Podcast: documental añadido al pódcast «DocuVox · Documentales sonoros» (ahora 19 vídeos, 23-F el primero).
+- 5 Shorts públicos en YouTube (Vídeo relacionado = documental): apertura, tres_no, telex, tarjeta, final. Comentario fijado en Shorts: NO colocado (la página de visionado de los Shorts no mostró caja de comentarios); pendiente de reintentar.
+- Spotify (Spotify for Creators): episodio publicado con MP3 propio y créditos públicos (límite 4000 caracteres con HTML). Portada del episodio: pendiente de verificar.
+- iVoox: borrador completo en el paso 3 (MP3, portada 1400×1400, «Uso de la IA: Sí», créditos y capítulos). PENDIENTE: Joaquín debe marcar los términos de uso y pulsar Publicar (el clasificador del entorno no permite aceptar términos en su nombre).
+- TikTok: 5 clips con etiqueta de contenido IA (pendiente comprobar estado tras revisión).
+- Instagram: 5 Reels publicados. Stories: no se pueden crear desde la web de Instagram; Instagram no está vinculado a Meta Business Suite → no hechas.
+- Facebook (página DocuVox, Meta Business Suite): 5 Reels (los 4 últimos también como historia de Facebook; el primero solo reel) con enlace de YouTube en la descripción. Publicación del documental: se publicó como enlace a YouTube con descripción propia de Facebook (tarjeta con miniatura), NO como subida nativa del MP4 de 247 MB (el límite de transferencia del navegador automatizado es 3,8 MB y Facebook bloquea la inyección por CSP).
+- Medición: revisar a las 48 h (11-12-2026) y a los 7 días (16-12-2026): visualizaciones y suscriptores aportados por Shorts/Reels/TikTok, CTR hacia el documental.

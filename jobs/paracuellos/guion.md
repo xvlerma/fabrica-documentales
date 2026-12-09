@@ -84,6 +84,42 @@ Pero el historiador Jesús Salgado sostiene que ese documento era un borrador si
 
 Y tercero, lo que no sabemos. No se ha publicado ninguna orden general, firmada por un responsable político concreto, que diga «matad a los presos». Lo que hay son listas y notificaciones, y decenas de testigos y de fosas. [V27: PEND — comprobar con Preston/Cervera que no consta orden expresa publicada; hasta entonces, reformular como «no conocemos»]
 
+## 4b · Quién firmaba
+
+Los papeles no caen del cielo. Alguien los firma. Y en aquel noviembre, quien firmaba era la Dirección General de Seguridad.
+
+Al frente de ella estaba, desde julio, Manuel Muñoz Martínez, un militar y diputado republicano. Y por encima de él, en el Gobierno, el ministro de la Gobernación: el socialista Ángel Galarza, en el cargo desde el cuatro de septiembre. [V57: Muñoz Martínez, DGS desde julio de 1936 — Wikipedia EN/DBE; Galarza, Interior desde 4-9-1936 — Wikipedia EN] [RETRATO: ficha tipográfica Muñoz Martínez, Galarza]
+
+Según la Fundación Disenso, desde mediados de agosto el ministro y el director general permitieron que milicianos entraran en las cárceles a hacer registros, y no tomaron medidas cuando los funcionarios avisaron. Es la lectura de una fundación de orientación conservadora. [V58: Fundación Disenso, Efemérides 28 — ATRIBUIR y decir su orientación]
+
+El diplomático argentino Pérez Quesada escribió que el director de la Modelo y un subdirector de Seguridad hicieron todo lo posible por aplazar la salida de los presos, porque temían una matanza. [TEST] Y señala, en su informe, que la orden de firmar aquello habría partido de Muñoz Martínez la noche del seis al siete, la misma en que él y el Gobierno se marchaban hacia Valencia. [V59: El Debate 2-12-2022 — resumen del informe; «parece que»: Pérez Quesada lo plantea como probable, no probado; decirlo así]
+
+Para el historiador Ruiz, la red de asesinatos no obedecía a un plan previo. La forjaron organizaciones del Frente Popular junto con una Dirección General de Seguridad ya depurada. El comité que actuaba lo hizo por iniciativa propia. Pero recibió después la legitimación de Galarza y Muñoz, en forma de órdenes de evacuación. [V60: Libertad Digital, reseña de Ruiz 2012 — ATRIBUIR a Ruiz]
+
+Es decir: según esta lectura, ni una orden única desde arriba, ni un simple desborde desde abajo. Una cadena. Y los documentos que sobreviven son, sobre todo, los últimos eslabones.
+
+## 4c · Lo que contaba la prensa
+
+Mientras tanto, ¿qué leía el madrileño?
+
+El nueve de noviembre, la prensa anuncia la constitución de la Junta de Defensa. Miaja la preside; Carrillo, de Orden Público. [LOC] Es el titular del día. [V61: prensa 9-11-1936, Hemeroteca digital (mcu.es / UCM): «La Junta de Defensa de Madrid actúa con plenitud de eficacia» — localizar facsímil con licencia; NO citar texto literal más de 15 palabras]
+
+El diez, otro diario recoge que el consejero de Orden Público, Carrillo, ha visitado en nombre de la Junta al pleno del Tribunal Supremo. [V62: mcu.es, 10-11-1936 — localizar cabecera exacta]
+
+El doce, la prensa informa de que el cuerpo diplomático, reunido el día diez, ha ofrecido a la Junta su colaboración para cualquier cometido útil al pueblo de Madrid, y especialmente, en lo relativo a la seguridad de la población civil. [V63: mcu.es 12-11-1936, núm. 457 — cabecera: localizar]
+
+Nadie en esas páginas habla de las sacas. La censura, el miedo y la guerra lo cubren todo. Esto también es un dato histórico: lo que ocurría en Paracuellos no estaba en la prensa de Madrid. [V64: PEND — comprobar que ninguna de esas portadas menciona las sacas antes de afirmarlo; si no, reformular a «en las portadas que hemos revisado»]
+
+## 4d · Un acta que no cuadra
+
+Volvamos al acta del siete de noviembre, la de la «ejecución inmediata». Hay un problema de cronología que los críticos con la tesis de Martínez Reverte señalan desde hace años.
+
+Según el texto del libro, la decisión de fusilar a los presos se tomó a las diez y media del ocho de noviembre. Pero, como han indicado entre otros Ian Gibson y Javier Cervera, a esa hora los presos de la primera saca llevaban muertos más de un día. [V65: texto de Paul Sharkey (Christie Books) respondiendo a Martínez Reverte: cita a Gibson y Cervera — fuente anarquista, ATRIBUIR; verificar con Cervera/Gibson antes de rodar]
+
+Quien defiende la tesis contraria responde que el acta puede ser un borrador, que puede describir una decisión posterior sobre otras sacas, o que el documento está incompleto. Los defensores de que la CNT no tuvo ninguna participación sostienen que los nombres de los presentes no figuran en el papel. [V66: misma fuente; contraargumento: PEND — buscar réplica de Martínez Reverte o de Beevor]
+
+Un mismo papel. Tres historiadores. Y ninguno puede probar lo que el papel no dice.
+
 ## 5 · ¿Cuántos fueron?
 
 La cifra es una de las grandes discusiones.

@@ -28,23 +28,23 @@ RET = {  # nombre en la locución -> (imagen, rótulo, subtítulo, contexto)
  'Carrillo no niega': ('carrillo_tardio_ret', 'Santiago Carrillo', 'Consejero de Orden Público en 1936 · foto de décadas después', 'Carrillo')}
 PINS = {1: ['Largo Caballero', 'Miaja'], 3: ['Schlayer'], 5: ['Henny'], 6: ['Serrano Poncela'], 12: ['Serrano Poncela', 'Carrillo no niega'], 15: ['Melchor Rodríguez García nació', 'García Oliver']}
 POOL = {
- 0: ['ia_02', 'modelo_c2', 'ia_07', 'ia_26', 'ia_08', 'ia_07__l', 'ia_08__r', 'ia_02__r'],
+ 0: ['ia_02', 'modelo_c2', 'ia_07', 'ia_26', 'ia_08', 'ia_25', 'ia_07__l', 'ia_08__r', 'ia_02__r'],
  1: ['ia_01', 'ia_28', 'ia_03', 'ia_24', 'ia_11', 'ia_12', 'ia_22', 'ia_29', 'ia_01__l', 'ia_28__r', 'ia_03__l', 'ia_24__r'],
- 2: ['modelo_c1', 'modelo_c5', 'ia_08', 'ia_25', 'autobus_tranvias_c0', 'modelo_c0', 'ia_02__l', 'ia_07__r'],
+ 2: ['modelo_c1', 'modelo_c5', 'ia_08', 'autobus_tranvias_c0', 'ia_07', 'ia_09', 'ia_10', 'ia_26', 'ia_02__l'],
  3: ['ia_13', 'ia_09', 'paracuellos_cementerio_c0', 'ia_10', 'ia_13__l'],
  4: ['ia_09__r'],
- 5: ['ia_10__l', 'paracuellos_cementerio_c4', 'ia_09__l', 'ia_10__r'],
- 6: ['ia_06', 'ia_17', 'ia_30', 'gaceta_republica_c1', 'ia_16', 'ia_06__l', 'ia_17__r', 'gaceta_republica_c2', 'ia_30__l'],
+ 5: ['ia_10__l', 'paracuellos_cementerio_c4', 'ia_09__l', 'ia_14__l', 'ia_10__r', 'ia_16'],
+ 6: ['ia_06', 'ia_17', 'ia_30', 'ia_16', 'ia_06__l', 'ia_17__r', 'ia_30__l'],
  7: ['ia_30__r', 'ia_14', 'ia_18', 'ia_16__l', 'ia_05', 'ia_06__r', 'ia_17__l', 'ia_14__l', 'ia_18__l'],
- 8: ['ia_15', 'ia_14__r', 'autobus_tranvias_c1', 'ia_15__l', 'ia_05__l'],
- 9: ['ia_05__r', 'milicianos_madrid_c2', 'ia_16__r', 'ia_06', 'ia_17', 'ia_14', 'ia_15', 'ia_18'],
- 10: ['ia_16', 'ia_30__l', 'ia_18__r'],
+ 8: ['ia_15', 'ia_14__r', 'autobus_tranvias_c1', 'gaceta_republica_c1', 'ia_15__l', 'ia_05__l'],
+ 9: ['ia_05__r', 'ia_16__r', 'ia_06', 'ia_17', 'ia_14', 'ia_15', 'ia_18'],
+ 10: ['ia_16', 'ia_18__l', 'ia_18__r'],
  11: ['cementerio_c5', 'ia_10__r', 'paracuellos_cementerio_c1', 'paracuellos_cementerio_c2', 'ia_16__l'],
- 12: ['ia_05', 'ia_30', 'ia_22__l', 'ia_04', 'ia_23', 'ia_03__r', 'ia_25__l', 'ia_05__r', 'ia_04__r', 'ia_23__l', 'ia_30__r'],
+ 12: ['ia_05', 'ia_30', 'ia_22__l', 'ia_04', 'ia_03__r', 'ia_05__r', 'ia_04__r', 'ia_30__r', 'ia_22', 'ia_11__r', 'ia_28__r'],
  13: ['ia_22__r'], 14: ['ia_30__r', 'ia_05__l', 'ia_12', 'ia_11', 'ia_29', 'ia_28', 'ia_03'],
- 15: ['ia_21', 'ia_20', 'ia_24__l', 'ia_19', 'ia_23__r', 'ia_21__l', 'ia_20__l', 'ia_19__r'],
- 16: [], 17: ['ia_19__l', 'ia_20__r', 'ia_20', 'ia_21__r', 'ia_19'],
- 18: ['ia_31__l', 'ia_28__l', 'paracuellos_cementerio_c0', 'ia_29', 'ia_25', 'ia_12__l'], 19: [], 20: ['ia_01__r', 'ia_12__r', 'ia_31__r', 'ia_29__r', 'ia_25__l', 'ia_11', 'ia_02']}
+ 15: ['ia_20', 'ia_16', 'ia_19', 'ia_17', 'ia_30', 'ia_24__l', 'ia_23', 'ia_20__l', 'ia_19__r', 'ia_16__l', 'ia_17__r'],
+ 16: [], 17: ['ia_19__l', 'ia_20__r', 'ia_20', 'ia_19', 'ia_18__r', 'ia_30'],
+ 18: ['ia_31__l', 'ia_28__l', 'paracuellos_cementerio_c0', 'ia_29', 'ia_12__l', 'ia_01__l'], 19: [], 20: ['ia_01__r', 'ia_12__r', 'ia_31__r', 'ia_29__r', 'ia_28', 'ia_11', 'ia_03']}
 POOL[11][0] = 'paracuellos_cementerio_c5'; POOL[11] += ['ia_09', 'ia_10', 'ia_13']
 CARDS = {
  16: [card(type='quote', text='Designar para dicha Delegación especial de la Dirección general de Prisiones a don Melchor Rodríguez García.', attrib='Gaceta de la República · 3-12-1936, p. 859')],
@@ -67,12 +67,17 @@ def frases(t):
     for f in out: parte(f)
     return fin
 
+IAPINS = {15: [('viaja a Valencia', 'ia_23'), ('Ministerio de Justicia dicta', 'ia_23__l')]}
 RESP = {6: 'ia_16', 12: 'ia_05', 15: 'ia_21', 18: 'ia_31'}
 USOS = collections.Counter(); PLAN = {}; GLAST = [None]
+FALLBACK = [f'ia_{n:02d}{s}' for n in (1, 3, 5, 11, 12, 16, 18, 28, 29, 30) for s in ('', '__l', '__r')]
 POS = {}; CNT = [0]
 def pick(pool, pi):
     c = [k for k in pool if k != GLAST[0]] or list(pool)
-    c.sort(key=lambda k: (CNT[0] - POS.get(k, -999) < 8, USOS[k] >= 3, CNT[0] - POS.get(k, -999) < 50, USOS[k], pool.index(k)))
+    if min(USOS[k] for k in c) >= 3 or all(CNT[0] - POS.get(k, -999) < 8 for k in c):
+        c = c + [k for k in FALLBACK if k != GLAST[0] and k not in c]
+    c = [k for k in c if USOS[k] < 3] or c
+    c.sort(key=lambda k: (CNT[0] - POS.get(k, -999) < 8, USOS[k] >= 3, CNT[0] - POS.get(k, -999) < 50, USOS[k], pool.index(k) if k in pool else 99))
     return c[0], pi + 1
 for n in range(NU):
     t = TXT[n]; fr = frases(t)
@@ -85,6 +90,11 @@ for n in range(NU):
         i = max(j for j in range(len(fr)) if t.find(fr[j]) <= k)
         ret, rot, sub, ctx = RET[key]; sh = im(ret); sh['lt'] = [rot, sub]; sh['lt_at'] = 0.3
         anchors[i] = (t[k:k + 34], sh); WP[i] = len(t[t.find(fr[i]):k].split())
+    for key, img in IAPINS.get(n, []):
+        k = t.find(key); assert k >= 0, (n, key)
+        i = max(j for j in range(len(fr)) if t.find(fr[j]) <= k)
+        if i not in anchors:
+            anchors[i] = (t[k:k + 34], ai(img)); WP[i] = len(t[t.find(fr[i]):k].split())
     fx = FICHAS.get(n)
     if fx and 0 not in anchors: anchors[0] = (fr[0][:34], dict(fx))
     cardlist = list(CARDS.get(n, []))

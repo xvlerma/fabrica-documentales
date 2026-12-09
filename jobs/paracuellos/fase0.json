@@ -10,14 +10,14 @@
    24
   ],
   "fundamento": "Central ~20 min. Datos: comparables útiles 19-30 min (Aladetres 19:13, Enigmas 29:31, LD 26:22); media de visualización del canal 21:45; Octubre 1934 (18,3 min, 148 planos) como precedente de producción. Criterio editorial: la duración exacta depende de las escenas verificables (por confirmar en la investigación).",
-  "material": "Pendiente de investigación: órdenes y listas de traslado, actas de la Junta de Defensa, testimonios, cifras discutidas, Melchor Rodríguez; archivo real antes que IA.",
-  "formato": "Documental completo, una voz (Pepe García), recreaciones frecuentes, archivo real con retrato y rótulo de nombre en personajes famosos.",
+  "material": "Guion v1.2: 15.080 caracteres de voz (16-19,5 min según ritmo). Material verificado: Gaceta 3-12-1936, listas/notificaciones DGS, Preston, Cervera, Casanova, Ruiz, Pérez Quesada, Schlayer, Carrillo (memorias), Melchor Rodríguez; archivo Commons (Modelo, cementerio, autobuses) y 8 retratos aportados por Joaquín.",
+  "formato": "Documental completo multivoz (narrador + locutor de noticias + lector de documentos + testigo + experto), retratos con rótulo (aportados por Joaquín, licencia CC declarada), recreaciones sin rostros reconocibles, archivo real antes que IA.",
   "comparables": "Telemadrid 49:18 (1,7 M); Enigmas del Tiempo 29:31 (1,3 M) y 16:09 (511 K); Aladetres 19:13 (574 K); LDcultura 26:22 (233 K).",
-  "voz_estimada_min": 18.5,
-  "final_estimado_min": 20,
+  "voz_estimada_min": 17.5,
+  "final_estimado_min": 19.5,
   "monetizacion": {
-   "disponible": null,
-   "nota": "No obtenida: Studio no consultado. Sin relleno para alcanzar umbrales."
+   "disponible": true,
+   "nota": "Monetización limitada en el pucherazo (docs/ESTRATEGIA_CANAL.md); estado de Studio no reconsultado hoy. Sin relleno para alcanzar umbrales: la duración la fija el material verificable."
   },
   "fecha": "2026-12-09T01:18",
   "responsables": [
@@ -26,8 +26,21 @@
   ]
  },
  "autorizacion": {
-  "proveedores": {},
-  "publicacion": ""
+  "proveedores": {
+   "ElevenLabs": {
+    "tope": 17500,
+    "unidad": "caracteres",
+    "campo_gasto": "elevenlabs_caracteres",
+    "alcance": "voz final multivoz + muestras (1 toma, generations_count=1); saldo 23.481 el 9-12-2026"
+   },
+   "Weave": {
+    "tope": 80,
+    "unidad": "creditos",
+    "campo_gasto": "gasto_creditos",
+    "alcance": "GPT Image ~2 cr/imagen (decisión de Joaquín 9-12), ≈40 imágenes; sin Flux; sin clips de vídeo IA"
+   }
+  },
+  "publicacion": "Subida privada → comprobación → Público: autorizada por Joaquín en su prompt de Fase 0 (9-12-2026) una vez pasadas todas las puertas."
  },
  "revision_cruzada": {
   "atribucion": "",

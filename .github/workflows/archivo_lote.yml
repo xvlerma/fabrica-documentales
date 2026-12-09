@@ -1,0 +1,18 @@
+name: archivo_lote
+on:
+  workflow_dispatch:
+    inputs:
+      lista: {description: 'fichero con líneas dest|búsqueda', required: true, default: 'jobs/paracuellos/retratos_lote.txt'}
+permissions: {contents: write}
+jobs:
+  traer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: |
+          while IFS='|' read -r d q; do [ -z "$d" ] && continue; python3 fabrica/traer_archivo.py "$d" "$q" || echo "SIN RESULTADO: $q"; done < "${{ inputs.lista }}"
+      - run: |
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add jobs; git commit -qm "archivo_lote: ${{ inputs.lista }}" || true
+          git pull -q --rebase origin main && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:main

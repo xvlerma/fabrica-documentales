@@ -115,10 +115,11 @@ def componer(cfg):
         szb = cfg.get('caja_sz', 116); fb = barlow('Black', szb)
         while d.textlength(cfg['caja'], font=fb) > 730 - 2 * int(.38 * szb) and szb > 56: szb -= 2; fb = barlow('Black', szb)
         tb = d.textbbox((0, 0), cfg['caja'], font=fb, anchor='ls')          # tinta real: x0,y0,x1,y1 respecto a la línea base
-        pad = int(.38 * szb); inkw = tb[2] - tb[0]; inkh = tb[3] - tb[1]
-        bw = inkw + 2 * pad; bh = int(inkh + 2 * .30 * szb)
+        pad = int(.38 * szb); inkw = tb[2] - tb[0]
+        cb = d.textbbox((0, 0), 'H', font=fb, anchor='ls'); caph = cb[3] - cb[1]      # centrado óptico sobre la altura de mayúsculas (sin ¿ ni descendentes)
+        bw = inkw + 2 * pad; bh = int(caph + .66 * szb)
         d.rectangle([bx0, by0, bx0 + bw, by0 + bh], fill=AMARILLO)
-        d.text((bx0 + pad - tb[0], by0 + (bh - inkh) / 2 - tb[1]), cfg['caja'], font=fb, fill=NEGRO, anchor='ls')
+        d.text((bx0 + pad - tb[0], by0 + (bh + caph) / 2), cfg['caja'], font=fb, fill=NEGRO, anchor='ls')
     # subtítulo
     fs, _ = ajusta(d, cfg['sub'], lambda s: barlow('SemiBold', s), AN + 30, 38, 26)
     d.text((M, 639), cfg['sub'], font=fs, fill=GRIS, anchor='ls')

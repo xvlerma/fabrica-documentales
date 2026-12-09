@@ -12,7 +12,7 @@ En la puerta de la cárcel Modelo esperan autobuses de la Sociedad Madrileña de
 
 A muchos presos les dicen que van a ser trasladados. A otros, que quedan en libertad. [V3: notificaciones de traslado o libertad con membrete de la DGS — Hispanopedia; Wikipedia EN]
 
-Muchos no llegarán nunca a ese destino. Esa misma mañana, en los campos de Paracuellos del Jarama y de Torrejón de Ardoz, empieza lo que Paul Preston llamó la mayor atrocidad cometida en territorio republicano durante la Guerra Civil. [V4: Preston citado en Hispanopedia; localizar en Ebre 38 antes de rodar la cita]
+Muchos no llegarán nunca a ese destino. Esa misma mañana, en los campos de Paracuellos del Jarama y de Torrejón de Ardoz, empieza una de las mayores matanzas cometidas en territorio republicano durante la Guerra Civil, en palabras del historiador Paul Preston. [V4: paráfrasis de Preston (Ebre 38, citado en Hispanopedia); sin comillas, no se atribuye literal]
 
 En cuatro semanas, entre el siete de noviembre y el cuatro de diciembre, salen treinta y tres sacas de las cárceles de Madrid. Veintitrés terminan en asesinatos. [V5: 33 sacas / 23 mortales — Hispanopedia (fechas: 7, 8, 9, 18, 24-30 nov, 1 y 3 dic); contrastar con Preston/Cervera]
 
@@ -46,7 +46,7 @@ El siete de noviembre salen de las cárceles de Madrid entre mil cuatrocientos y
 
 Los suben a autobuses. Los llevan por la carretera de Barcelona, hacia el este. A Paracuellos del Jarama, a un arroyo. A Torrejón de Ardoz, al soto de Aldovea. [V13: destinos — Preston, Hispanopedia]
 
-Al día siguiente, una nueva saca de la Modelo, con cuatrocientas catorce personas, termina en el Soto de Aldovea. [V14: 8 nov, 414 — Hispanopedia (Ruiz); contrastar]
+Al día siguiente, una nueva saca de la Modelo, con cuatrocientas catorce personas, termina en el Soto de Aldovea, según la cronología que recoge Hispanopedia a partir de Ruiz. [V14: dato atribuido; no afirmar como cifra firme]
 
 Existe una estimación del primer día. Dos investigadores de línea conservadora, Romero Samper y Ezpeleta, cuentan unos mil cuarenta y cuatro asesinados el siete de noviembre. Es una cifra que otros historiadores no han confirmado. [V15: Aportes nº 86, 2014, CEU — atribuir; marcar C]
 
@@ -76,13 +76,11 @@ Primero, lo que sí consta. Los presos salían con listas y con notificaciones d
 
 Preston cuenta que Serrano Poncela firmó órdenes de «liberación» desde el veintiséis de noviembre. Dos de esas órdenes, con veintiséis y ciento seis nombres, se publicaron en la Causa General, el gran sumario que el régimen de Franco abrió después de la guerra. Todos los nombres de esas listas aparecen entre los asesinados. [V23: Preston, Ebre 38 — fuente franquista: ATRIBUIR; MOSTRAR documento si hay facsímil con licencia]
 
-[DOC] «Evacuación definitiva.» Es la expresión que se atribuye a Serrano Poncela para designar lo que esas listas decidían. [V24: Infovaticana — fuente secundaria: PEND texto literal; si no se localiza, quitar]
-
 Segundo, lo que se discute. Existe un acta de una reunión del siete de noviembre entre las Juventudes Socialistas Unificadas y la CNT. Según la transcripción que dio a conocer el periodista Martínez Reverte, el acta decía «ejecución inmediata. Cubriendo la responsabilidad». [V25: Hispanopedia]
 
 Pero el historiador Jesús Salgado sostiene que ese documento era un borrador sin firmar, y que la transcripción omitía palabras. Dos lecturas de un mismo papel. [V26: Hispanopedia, atribución a Salgado] [DOC en pantalla: acta, si hay imagen con licencia; si no, tarjeta de cita]
 
-Y tercero, lo que no sabemos. No se ha publicado ninguna orden general, firmada por un responsable político concreto, que diga «matad a los presos». Lo que hay son listas y notificaciones, y decenas de testigos y de fosas. [V27: PEND — comprobar con Preston/Cervera que no consta orden expresa publicada; hasta entonces, reformular como «no conocemos»]
+Y tercero, lo que no sabemos. Hasta donde alcanza lo que se ha publicado, no conocemos una orden general, firmada por un responsable político concreto, que diga «matad a los presos». Lo que hay son listas y notificaciones, testigos y fosas. [V27: formulado como «hasta donde alcanza lo publicado»; no afirma ausencia absoluta]
 
 ## 4b · Quién firmaba
 
@@ -108,7 +106,7 @@ El diez, otro diario recoge que el consejero de Orden Público, Carrillo, ha vis
 
 El doce, la prensa informa de que el cuerpo diplomático, reunido el día diez, ha ofrecido a la Junta su colaboración para cualquier cometido útil al pueblo de Madrid, y especialmente, en lo relativo a la seguridad de la población civil. [V63: mcu.es 12-11-1936, núm. 457 — cabecera: localizar]
 
-Nadie en esas páginas habla de las sacas. La censura, el miedo y la guerra lo cubren todo. Esto también es un dato histórico: lo que ocurría en Paracuellos no estaba en la prensa de Madrid. [V64: PEND — comprobar que ninguna de esas portadas menciona las sacas antes de afirmarlo; si no, reformular a «en las portadas que hemos revisado»]
+En las portadas que hemos podido consultar, nada habla de las sacas. Titulares de guerra, de resistencia, de la Junta. [V64: reformulado a «las portadas consultadas» (extractos de búsqueda de Hemeroteca); no se afirma sobre toda la prensa]
 
 ## 4d · Un acta que no cuadra
 
@@ -116,7 +114,7 @@ Volvamos al acta del siete de noviembre, la de la «ejecución inmediata». Hay 
 
 Según el texto del libro, la decisión de fusilar a los presos se tomó a las diez y media del ocho de noviembre. Pero, como han indicado entre otros Ian Gibson y Javier Cervera, a esa hora los presos de la primera saca llevaban muertos más de un día. [V65: texto de Paul Sharkey (Christie Books) respondiendo a Martínez Reverte: cita a Gibson y Cervera — fuente anarquista, ATRIBUIR; verificar con Cervera/Gibson antes de rodar]
 
-Quien defiende la tesis contraria responde que el acta puede ser un borrador, que puede describir una decisión posterior sobre otras sacas, o que el documento está incompleto. Los defensores de que la CNT no tuvo ninguna participación sostienen que los nombres de los presentes no figuran en el papel. [V66: misma fuente; contraargumento: PEND — buscar réplica de Martínez Reverte o de Beevor]
+Quienes sostienen que la CNT no tuvo participación añaden otro argumento: en el acta no figuran los nombres de los presentes. [V66: misma fuente (Sharkey/Christie Books, de orientación anarquista); la réplica de Martínez Reverte NO se ha localizado: no se inventa; el guion presenta solo lo que esa fuente afirma, atribuido]
 
 Un mismo papel. Tres historiadores. Y ninguno puede probar lo que el papel no dice.
 
@@ -148,7 +146,7 @@ Hugh Thomas, por su parte, pensaba que el responsable más probable era Serrano 
 
 Y no todos creen en una trama soviética. El historiador Ruiz, que rechaza esa tesis, sostiene que fue una matanza de españoles contra españoles, nacida de la reunión del siete de noviembre. [V36: Hispanopedia (Ruiz)]
 
-¿Qué dijo el propio Carrillo? En la Junta de Defensa, el once de noviembre, afirmó: [DOC] «Se ha suspendido la evacuación.» [V37: Hispanopedia, cita de Preston/Ruiz: localizar acta; fecha 11-11]
+¿Qué dijo el propio Carrillo? Según la cronología de Hispanopedia, el once de noviembre la Junta de Defensa dio por suspendida la evacuación de presos. [V37: sin cita literal; acta no localizada]
 
 Pero las sacas volvieron el dieciocho de noviembre. Y continuaron hasta el tres de diciembre. [V38: Hispanopedia, cronología]
 
@@ -168,7 +166,7 @@ Tras las sacas del siete y el ocho de noviembre, el presidente del Tribunal Supr
 
 Del diez al diecisiete de noviembre, no hay sacas. [V45: Hispanopedia]
 
-Cuando llega a una cárcel, según su propio relato, impone una norma tajante: nadie sale de noche. Que nadie salga entre las seis de la tarde y las ocho de la mañana. [V46: Rebelión, citando orden; el texto exacto: PEND]
+Cuando llega a las cárceles, según el relato que de él se hace, impone una norma tajante: nadie sale de noche. [V46: Rebelión; texto exacto no localizado: sin horas ni cita]
 
 Pero el catorce de noviembre, el ministro de Justicia, García Oliver, le pide que deje de preocuparse por los presos. Rodríguez dimite. Y el dieciocho vuelven las sacas. [V47: Hispanopedia; Preston: García Oliver no le dio finalmente el cargo en noviembre]
 
@@ -191,8 +189,6 @@ Una figura incómoda para los relatos de todos los bandos. Pero que existió. Y 
 ## 8 · Después de Paracuellos
 
 La matanza de Paracuellos fue la mayor, pero no fue la única. Y no fue un caso aislado de lo que ocurrió en una guerra civil. [V55: contexto: violencia en ambas zonas — Casanova, Julia: ~50.000 en zona republicana; ~100.000 en la sublevada (Zaragoza TFG 2016 citando Casanova)] [Carta editorial: no relativizar; «el mejor argumento contrario»]
-
-Cuando terminó la guerra, el nuevo régimen convirtió Paracuellos en memoria oficial. Los muertos fueron exhumados, honrados y cantados. Los otros, los de la fosa sin nombre del otro bando, tardaron décadas en tener esa misma atención. [V56: contexto de memoria — Casanova y otros; criterio editorial: sobrio; PEND una fuente concreta]
 
 Hoy, noventa años después, Paracuellos sigue siendo una discusión política. La cifra de víctimas, la responsabilidad de Carrillo, el papel de los soviéticos. Los historiadores no han cerrado ninguna de esas preguntas.
 

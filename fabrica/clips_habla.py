@@ -38,8 +38,9 @@ for it in items:
     t0, t1 = float(it.get('t0', 0)), float(it.get('t1', 0))
     if it.get('ini_frase') and it.get('fin_frase'):
         a, b = max(0, t0 - 25), t1 + 25
-        run(['ffmpeg', '-y', '-v', 'error', '-ss', str(a), '-to', str(b), '-i', tmp, '-vn', '-ac', '1', '-ar', '16000', '/tmp/w.wav'])
-        segs, _ = M.transcribe('/tmp/w.wav', language='es', vad_filter=False, word_timestamps=True)
+        import numpy as np
+        raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(a), '-to', str(b), '-i', tmp, '-vn', '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'], capture_output=True, check=True).stdout
+        segs, _ = M.transcribe(np.frombuffer(raw, dtype=np.float32), language='es', vad_filter=False, word_timestamps=True)
         W = [dict(w=w.word.strip(), s=w.start + a, e=w.end + a) for s in segs for w in s.words]
         i0 = seq(W, it['ini_frase'])
         i1 = seq(W, it['fin_frase'], i0[1] if i0 else 0) if i0 else None

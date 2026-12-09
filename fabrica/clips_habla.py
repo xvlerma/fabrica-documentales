@@ -28,13 +28,13 @@ def seq(words, phrase, start=0):
     return None
 for it in items:
     vid, name = it['id'], it['nombre']; out = f'{D}/{name}.mp4'
-    if vid not in cache:
-        loc = f'{job}/archivo/origen/v_{vid}.mp4'   # descargado por el usuario con jobs/<id>/descargar_clips.bat
+    if name not in cache:
+        loc = f'{job}/archivo/origen/{name}.mp4'   # ventana del vídeo original (±30 s), descargado por el usuario con descargar_clips.bat
         if os.path.exists(loc):
-            cache[vid] = (loc, {}); print('origen local', loc)
+            cache[name] = (loc, {}); print('origen local', loc)
         else:
             print('ERR sin origen local', loc, '(YouTube bloquea la descarga desde los servidores de GitHub)'); mal.append(name); continue
-    tmp, meta = cache[vid]
+    tmp, meta = cache[name]
     t0, t1 = float(it.get('t0', 0)), float(it.get('t1', 0))
     if it.get('ini_frase') and it.get('fin_frase'):
         a, b = max(0, t0 - 25), t1 + 25

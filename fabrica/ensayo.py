@@ -29,7 +29,7 @@ def main(job_dir):
     bloq += [x for x in E.SYNC if 'título dentro' in x]; avis += [x for x in E.SYNC if 'título dentro' not in x]
     for n, s in enumerate(shots):
         if s['d'] < 0.6: bloq.append(f'plano {n} dura {s["d"]:.2f} s (<0,6)')
-        if s['d'] > 14 and 'card' not in s['spec']: bloq.append(f'plano {n} dura {s["d"]:.1f} s (>14)')
+        if s['d'] > 14 and 'card' not in s['spec'] and not s['spec'].get('sync'): bloq.append(f'plano {n} dura {s["d"]:.1f} s (>14) [{(s["spec"].get("image") or s["spec"].get("ai") or s["spec"].get("file") or "")[-40:]}]')
     E_ = [dict(n=k, t=x['t'], d=x['d'], unit=x['unit'], heard=x.get('heard', ''), spec=x['spec']) for k, x in enumerate(shots)]
     bloq += [f'auditoría: {x}' for x in REV.auditoria(E_)]
     con_lt = [s for s in shots if s['spec'].get('lt')]

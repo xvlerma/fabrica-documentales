@@ -2,8 +2,2331 @@
  "id": "informe_uco",
  "title": "Pedro Sánchez - El informe de la UCO",
  "channel": "DocuVox",
- "stage": "voces",
+ "stage": "cast",
  "perfil": "editorial",
- "units": [],
- "rev": 2
+ "align": true,
+ "align_model": "small",
+ "no_pad": true,
+ "reuse": {
+  "max": 1
+ },
+ "auto_sfx": {},
+ "sfx_max": 4,
+ "max_shot": 8.0,
+ "partir_largos": false,
+ "min_shot": 1.6,
+ "anchor_lead": 0.1,
+ "theme": {
+  "base": "guerra_moderna",
+  "grade": "neutro"
+ },
+ "music": {
+  "tema": {
+   "mixkit": "https://assets.mixkit.co/music/565/565.mp3",
+   "title": "Fallen (Asper)",
+   "artist": "Eugenio Mininni",
+   "min_secs": 120
+  },
+  "tension": {
+   "mixkit": "https://assets.mixkit.co/music/605/605.mp3",
+   "title": "Delirium",
+   "artist": "Eugenio Mininni",
+   "min_secs": 120
+  },
+  "clima": {
+   "mixkit": "https://assets.mixkit.co/music/188/188.mp3",
+   "title": "Echoes",
+   "artist": "Andrew Ev",
+   "min_secs": 120
+  },
+  "cierre": {
+   "mixkit": "https://assets.mixkit.co/music/594/594.mp3",
+   "title": "River Flow",
+   "artist": "Eugenio Mininni",
+   "min_secs": 120
+  }
+ },
+ "audio": {
+  "voice_db": -20,
+  "bed_db": {},
+  "inter_db": -22,
+  "pause_stretch": 1.0,
+  "pause_cap": 1.0,
+  "gap_n": 1.1,
+  "gap_q": 1.0,
+  "duck": {
+   "up": -21,
+   "down": -29.5,
+   "attack": 0.3,
+   "release": 1.1,
+   "hold": 0.5,
+   "nivelar_k": 1.0,
+   "max_boost": 15
+  }
+ },
+ "tempo": 1.0,
+ "parts": 4,
+ "codec": "hevc",
+ "max_kbps": 750,
+ "audio_kbps": "112k",
+ "intro": [
+  "assets/intro/docuvox.mp4"
+ ],
+ "seed": 2026,
+ "seguro": true,
+ "chapters": [
+  {
+   "unit": 8,
+   "title": "El informe"
+  },
+  {
+   "unit": 13,
+   "title": "Episodio 1: la carta y las reuniones"
+  },
+  {
+   "unit": 23,
+   "title": "Episodios 2 a 11"
+  },
+  {
+   "unit": 32,
+   "title": "Episodios 12 a 19"
+  },
+  {
+   "unit": 40,
+   "title": "Los testigos y la grabación"
+  },
+  {
+   "unit": 48,
+   "title": "La captura borrada"
+  },
+  {
+   "unit": 53,
+   "title": "La conclusión"
+  },
+  {
+   "unit": 60,
+   "title": "Los que hablan"
+  },
+  {
+   "unit": 75,
+   "title": "Cierre"
+  }
+ ],
+ "units": [
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Dos de diciembre de dos mil veintiséis. La Guardia Civil entrega a un juez un informe. Ciento cincuenta y cuatro folios. Y en uno de ellos, el treinta y tres, aparece una frase que nadie esperaba leer en un documento oficial.",
+   "url": "jobs/informe_uco/voces/v19.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/portada_pdf001.jpg",
+      "title": "Informe UCO 180/2026 · portada",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.0,
+       0.0,
+       1.0,
+       0.55
+      ]
+     },
+     "at": "entrega a un juez"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 154,
+      "label": "folios"
+     },
+     "at": "Ciento cincuenta y cuatro"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/folio033_mariachis.jpg",
+      "title": "Informe UCO 180/2026 · folio 33",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.05,
+       0.2,
+       0.9,
+       0.35
+      ]
+     },
+     "at": "el treinta y tres"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[lectura] «Me he pasado la tarde con Pedro Sánchez y sus mariachis.»",
+   "url": "jobs/informe_uco/voces/v01.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Me he pasado la tarde con Pedro Sánchez y sus mariachis.",
+      "attrib": "Lectura dramatizada · mensaje de Javier Pérez Dolset · folio 33"
+     }
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Lo escribe uno de los investigados, a su hermana. Y esa misma semana, un hombre que lo sabe todo sobre este caso lo dice en televisión.",
+   "url": "jobs/informe_uco/voces/v00.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/folio033_mariachis.jpg",
+      "title": "Folio 33 · mensaje de Dolset a su hermana",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.12,
+       0.38,
+       0.76,
+       0.06
+      ]
+     },
+     "at": "Lo escribe"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Víctor de Aldama",
+      "role": "Empresario · colabora con la justicia, según él mismo"
+     },
+     "at": "un hombre que lo sabe todo"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    8.647
+   ]
+  },
+  {
+   "k": "R",
+   "url": "jobs/informe_uco/archivo/habla/aldama_trece_gancho.mp3",
+   "text": "pero que yo voy a seguir adelante y que voy a meter al señor Pedro Sánchez en la cárcel, que no lo hubo nadie. El AUCO ha hecho un magnífico trabajo en esta investigación, que es justamente lo que ha hecho, pero está haciendo otros trabajos magníficos en otras investigaciones, en las cuales hay un secreto sumario que me encantaría hablar, pero no puedo hablar.\n\n  0.00 pero\n  0.14 que\n  0.30 yo\n  0.44 voy\n  0.56 a\n  0.68 seguir\n  0.88 adelante\n  1.34 y\n  1.62 que\n  1.70 voy\n  1.82 a\n  1.94 meter\n  2.16 al\n  2.40 señor\n  2.66 Pedro\n  3.20 Sánchez\n  3.60 en\n  3.76 la\n  3.88 cárcel,\n  4.44 que\n  4.54 no\n  4.66 lo\n  4.76 hubo\n  4.90 nadie.\n  5.38 El\n  5.46 AUCO\n  5.62 ha\n  5.70 hecho\n  5.80 un\n  5.94 magnífico\n  6.36 trabajo\n  6.66 en\n  6.86 esta\n  7.04 investigación,\n  7.72 que\n  7.80 es\n  7.90 justamente\n  8.24 lo\n  8.54 que\n  8.66 ha\n  8.74 hecho,\n  9.26 pero\n  9.42 está\n  9.60 haciendo\n  9.84 otros\n 10.10 trabajos\n 10.60 magníficos\n 11.36 en\n 11.60 otras\n 11.78 investigaciones,\n 12.80 en\n 12.92 las\n 13.00 cuales\n 13.20 hay\n 13.56 un\n 13.68 secreto\n 13.98 sumario\n 14.32 que\n 14.58 me\n 14.68 encantaría\n 15.08 hablar,\n 15.34 pero\n 15.44 no\n 15.56 puedo\n 15.74 hablar.",
+   "gap": 1.0,
+   "shots": [
+    {
+     "file": "jobs/informe_uco/archivo/habla/aldama_trece_gancho.mp4",
+     "sync": true,
+     "lt": [
+      "Víctor de Aldama",
+      "TRECE · 2-12-2026"
+     ],
+     "lt_fijo": true,
+     "lt_at": 0.5
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Veintidós episodios. Un presidente. Y una pregunta que el informe deja flotando: ¿quién dio la orden?",
+   "url": "jobs/informe_uco/voces/v00.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 22,
+      "label": "episodios",
+      "prefix": ""
+     },
+     "at": "Veintidós episodios"
+    }
+   ],
+   "gap": 1.6,
+   "clip": [
+    8.647,
+    7.593
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/informe_uco/ai/juzgado_pasillo.jpg",
+     "rec": "Recreación"
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Informe número ciento ochenta de dos mil veintiséis. Unidad Central Operativa, Delincuencia Económica. Diligencias Previas ciento cincuenta de dos mil veinticinco, Audiencia Nacional, juez Pedraz.",
+   "url": "jobs/informe_uco/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/portada_pdf001.jpg",
+      "title": "Informe UCO 180/2026 · Delincuencia Económica",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.0,
+       0.0,
+       1.0,
+       0.45
+      ]
+     },
+     "at": "Informe número ciento ochenta"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Juez Pedraz",
+      "role": "Audiencia Nacional · Diligencias Previas 150/2025"
+     },
+     "at": "juez Pedraz"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    11.947
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Los investigados principales son tres: Leire Díez, Javier Pérez Dolset y Santos Cerdán. Y la UCO ha ordenado lo que encontró en sus móviles, sus correos y sus grabaciones en veintidós secuencias de hechos.",
+   "url": "jobs/informe_uco/voces/v02.mp3",
+   "shots": [
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_leire.jpg",
+     "at": "Leire Díez",
+     "lt": [
+      "Leire Díez",
+      "Investigada"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_cerdan.jpg",
+     "at": "Santos Cerdán",
+     "lt": [
+      "Santos Cerdán",
+      "Investigado"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 22,
+      "label": "secuencias de hechos"
+     },
+     "at": "veintidós secuencias"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    11.947,
+    13.0
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[lectura] «Hasta veintidós secuencias de hechos que, de forma individual, ponen de manifiesto el aparente papel desempeñado por el Presidente del Gobierno.»",
+   "url": "jobs/informe_uco/voces/v03.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/folio152_chat_santos_sanchez_22secuencias.jpg",
+      "title": "Informe UCO · folio 152",
+      "lines": [
+       "Lectura dramatizada del informe"
+      ],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.1,
+       0.67,
+       0.8,
+       0.08
+      ]
+     }
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] «Aparente», escribe la UCO. Y habla en condicional: Pedro Sánchez «habría sido al menos uno de los destinatarios y beneficiarios últimos» de la actividad del grupo investigado.",
+   "url": "jobs/informe_uco/voces/v02.mp3",
+   "shots": [
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_sanchez.jpg",
+     "at": "Pedro Sánchez",
+     "lt": [
+      "Pedro Sánchez",
+      "Presidente del Gobierno"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Habría sido al menos uno de los destinatarios y beneficiarios últimos",
+      "attrib": "La UCO · en condicional"
+     },
+     "at": "habla en condicional"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    24.947,
+    11.035
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Cuatro planos organizan todo el informe: quién recibe el beneficio, quién conoce, quién se reúne y quién decide. Veintidós episodios. Vamos a recorrerlos.",
+   "url": "jobs/informe_uco/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Los cuatro planos del informe",
+      "items": [
+       [
+        "1",
+        "quién recibe el beneficio"
+       ],
+       [
+        "2",
+        "quién conoce"
+       ],
+       [
+        "3",
+        "quién se reúne"
+       ],
+       [
+        "4",
+        "quién decide"
+       ]
+      ]
+     },
+     "at": "quién recibe el beneficio"
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    35.982,
+    10.418
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Veinticuatro de abril de dos mil veinticuatro. Pedro Sánchez publica una carta a la ciudadanía: se toma unos días para reflexionar sobre si sigue.",
+   "url": "jobs/informe_uco/voces/v04.mp3",
+   "shots": [
+    {
+     "ai": "jobs/informe_uco/ai/carta_despacho2.jpg",
+     "at": "una carta",
+     "rec": "Recreación"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    9.027
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Ese mismo día, según la UCO, Dolset, que tiene audios sobre el espionaje a Sánchez y a su entorno, busca llegar al Pesóe. Y Leire Díez coge un avión a Madrid.",
+   "url": "jobs/informe_uco/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Javier Pérez Dolset",
+      "role": "Investigado"
+     },
+     "at": "Dolset"
+    },
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_leire.jpg",
+     "at": "Leire Díez coge",
+     "lt": [
+      "Leire Díez",
+      "Investigada"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "ai": "jobs/informe_uco/ai/avion_amanecer.jpg",
+     "at": "un avión",
+     "rec": "Recreación"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    9.027,
+    10.225
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[lectura] «Me ha mandado Santos ir. Tenemos información que ayudaría al presidente.»",
+   "url": "jobs/informe_uco/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Me ha mandado Santos ir. Tenemos información que ayudaría al presidente.",
+      "attrib": "Lectura dramatizada · mensaje de Leire Díez · abril de 2024"
+     }
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    4.464
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] El veinticinco de abril, Dolset dice que va a Moncloa. Esa noche escribe a su hermana la frase del folio treinta y tres. La UCO la presenta como un comentario personal entre hermanos, y como la segunda referencia a una reunión en Moncloa esa tarde.",
+   "url": "jobs/informe_uco/voces/v04.mp3",
+   "shots": [
+    {
+     "ai": "jobs/informe_uco/ai/moncloa_atardecer.jpg",
+     "at": "va a Moncloa",
+     "rec": "Recreación"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/folio033_mariachis.jpg",
+      "title": "Folio 33 · mensaje de Dolset a su hermana",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.12,
+       0.38,
+       0.76,
+       0.06
+      ]
+     },
+     "at": "la frase del folio"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    19.252,
+    14.983
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] El veintiséis de abril, según la UCO, hay otra reunión, en Ferraz: Cerdán, Leire Díez, Dolset, Antolín, Serrano y Antonio Hernando, del Gabinete de la Presidencia. A las ocho y media de la noche, tres medios publican a la vez.",
+   "url": "jobs/informe_uco/voces/v04.mp3",
+   "shots": [
+    {
+     "ai": "jobs/informe_uco/ai/sala_reunion.jpg",
+     "at": "hay otra reunión",
+     "rec": "Recreación"
+    },
+    {
+     "ai": "jobs/informe_uco/ai/sede_partido.jpg",
+     "at": "en Ferraz",
+     "rec": "Recreación"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Reunión en Ferraz · 26-4-2024 · según la UCO",
+      "items": [
+       [
+        "Santos Cerdán · Leire Díez",
+        "Javier Pérez Dolset"
+       ],
+       [
+        "Antolín · Serrano",
+        "Antonio Hernando · Gabinete de la Presidencia"
+       ]
+      ]
+     },
+     "at": "Cerdán, Leire"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "20:30",
+      "sub": "tres medios publican a la vez"
+     },
+     "at": "A las ocho y media"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    34.235,
+    15.665
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Tres días después, el veintinueve, Sánchez comparece en Moncloa.",
+   "url": "jobs/informe_uco/voces/v04.mp3",
+   "shots": [
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_sanchez.jpg",
+     "at": "Tres días después",
+     "lt": [
+      "Pedro Sánchez",
+      "Presidente del Gobierno"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    49.9,
+    4.389
+   ]
+  },
+  {
+   "k": "R",
+   "url": "jobs/informe_uco/archivo/habla/sanchez_2024_seguir.mp3",
+   "text": "he informado previamente al jefe del Estado esta misma mañana. He decidido seguir, seguir con más fuerzas y cabe al frente de la presidencia del gobierno de España. Esta decisión nos supone un punto y seguido. Es un punto y aparte, se lo garantizo.\n\n  0.35 he\n  1.51 informado\n  1.93 previamente\n  2.37 al\n  2.57 jefe\n  2.73 del\n  2.93 Estado\n  3.21 esta\n  4.33 misma\n  4.59 mañana.\n  7.83 He\n  8.27 decidido\n  8.73 seguir,\n  9.89 seguir\n 10.55 con\n 10.83 más\n 11.03 fuerzas\n 11.43 y\n 11.61 cabe\n 11.87 al\n 12.63 frente\n 12.91 de\n 13.59 la\n 13.69 presidencia\n 14.11 del\n 14.23 gobierno\n 14.41 de\n 14.67 España.\n 16.21 Esta\n 16.75 decisión\n 17.15 nos\n 17.31 supone\n 17.63 un\n 17.79 punto\n 18.03 y\n 18.13 seguido.\n 19.43 Es\n 19.55 un\n 19.69 punto\n 19.95 y\n 20.07 aparte,\n 20.95 se\n 21.11 lo\n 21.21 garantizo.",
+   "gap": 1.0,
+   "shots": [
+    {
+     "file": "jobs/informe_uco/archivo/habla/sanchez_2024_seguir.mp4",
+     "sync": true,
+     "lt": [
+      "Pedro Sánchez",
+      "La Moncloa · 29-4-2024"
+     ],
+     "lt_fijo": true,
+     "lt_at": 0.5
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Y Leire Díez, según su mensaje de ese día, escribe esto:",
+   "url": "jobs/informe_uco/voces/v04.mp3",
+   "shots": [
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_leire.jpg",
+     "at": "Y Leire Díez",
+     "lt": [
+      "Leire Díez",
+      "Investigada"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    54.288,
+    4.032
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[lectura] «El jefe nos va a poner en un altar.»",
+   "url": "jobs/informe_uco/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "El jefe nos va a poner en un altar.",
+      "attrib": "Lectura dramatizada · mensaje de Leire Díez · 29-4-2024"
+     }
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    4.464,
+    2.576
+   ]
+  },
+  {
+   "k": "B",
+   "track": "clima",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Episodio dos, catorce de mayo. Dolset escribe que está «pendiente de una reunión con tu amigo Pedro S.». Leire tiene una cita con Santos a las cinco y media. Sánchez estaba ese día en Madrid.",
+   "url": "jobs/informe_uco/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep02_folio069.jpg",
+      "title": "Informe UCO 180/2026 · folio 69",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.17,
+       0.74,
+       0.06
+      ]
+     },
+     "at": "Episodio dos"
+    },
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_cerdan.jpg",
+     "at": "con Santos",
+     "lt": [
+      "Santos Cerdán",
+      "Investigado"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    13.05
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Episodio tres, cuatro de junio. Begoña Gómez es citada como investigada. Dolset escribe: «Antes estaban preocupados, ahora ya están asustados.» Y pide un resumen de dos hojas «para el Presidente: no va a leer más».",
+   "url": "jobs/informe_uco/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep03_folio079.jpg",
+      "title": "Informe UCO 180/2026 · folio 79",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.06,
+       0.74,
+       0.1
+      ]
+     },
+     "at": "Episodio tres"
+    },
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_begona.jpg",
+     "at": "Begoña Gómez",
+     "lt": [
+      "Begoña Gómez",
+      "Citada como investigada"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Para el Presidente: no va a leer más",
+      "attrib": "Según el mensaje de Pérez Dolset"
+     },
+     "at": "para el Presidente"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    13.05,
+    15.987
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Episodio cuatro, trece de junio. Según la UCO, un audio en un dispositivo de Dolset recoge una llamada con quien podría ser el abogado de Miriam Serrano. En él, Dolset dice: «Yo soy una de las personas a las que han encargado acabar con lo que se llama la máquina del fango… que ahora ha decidido llamarla así el Presidente.»",
+   "url": "jobs/informe_uco/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep04_folio083.jpg",
+      "title": "Informe UCO 180/2026 · folio 83",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.48,
+       0.74,
+       0.08
+      ]
+     },
+     "at": "Episodio cuatro"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "LA MÁQUINA DEL FANGO",
+      "sub": "según un audio de Dolset"
+     },
+     "at": "máquina del fango"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    29.037,
+    20.727
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Episodio cinco, veintisiete de junio. Leire cuenta que Cerdán le ha dicho que «Pedro S. sabe que soy yo la que está haciendo todo». La UCO le atribuye «excepcional valor probatorio».",
+   "url": "jobs/informe_uco/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep05_folio088.jpg",
+      "title": "Informe UCO 180/2026 · folio 88",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.23,
+       0.74,
+       0.08
+      ]
+     },
+     "at": "Episodio cinco"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Excepcional valor probatorio",
+      "attrib": "La UCO, sobre este mensaje"
+     },
+     "at": "La UCO le atribuye"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    49.763,
+    12.376
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Episodio seis, quince de julio: Leire habla de los que le han dicho que se ponga al frente. «En la calle Ferraz, comunicados con el Palacio de la Moncloa.» Episodio siete, veintiuno de julio: espera «a ver qué decide el number one mañana». Es la citación de Sánchez como testigo.",
+   "url": "jobs/informe_uco/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep06_folio090.jpg",
+      "title": "Informe UCO 180/2026 · folio 90",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.09,
+       0.74,
+       0.08
+      ]
+     },
+     "at": "Episodio seis"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "En la calle Ferraz, comunicados con el Palacio de la Moncloa.",
+      "attrib": "Según un mensaje de Leire Díez"
+     },
+     "at": "En la calle Ferraz"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep07_folio090.jpg",
+      "title": "Informe UCO 180/2026 · folio 90",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.26,
+       0.74,
+       0.07
+      ]
+     },
+     "at": "Episodio siete"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "CITACIÓN COMO TESTIGO",
+      "sub": "según el mensaje de Leire Díez"
+     },
+     "at": "Es la citación"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    62.14,
+    18.74
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Episodio ocho, veintisiete de agosto: «Ya tenemos una estrategia». Su prioridad, escribe Leire, es «el presidente». Episodio nueve, seis de septiembre: «Tengo que parar otro incendio… contra los padres del one.» La UCO apunta que no consta que se presentara ninguna querella.",
+   "url": "jobs/informe_uco/voces/v18.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep08_folio092.jpg",
+      "title": "Informe UCO 180/2026 · folio 92",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.28,
+       0.74,
+       0.07
+      ]
+     },
+     "at": "Episodio ocho"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep09_folio094.jpg",
+      "title": "Informe UCO 180/2026 · folio 94",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.5,
+       0.74,
+       0.06
+      ]
+     },
+     "at": "Episodio nueve"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "No consta que se presentara ninguna querella",
+      "attrib": "La UCO"
+     },
+     "at": "La UCO apunta"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    19.844
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Episodio diez, quince de septiembre. Dolset, en un audio: cuando imputan a la mujer del Presidente, «este equipo pasa a depender directamente del Presidente». Y añade, según su audio, que el Presidente habría dicho a Bolaños: «haz lo que te diga Leire».",
+   "url": "jobs/informe_uco/voces/v18.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep10_folio099.jpg",
+      "title": "Informe UCO 180/2026 · folio 99",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.46,
+       0.74,
+       0.08
+      ]
+     },
+     "at": "Episodio diez"
+    },
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_bolanos.jpg",
+     "at": "a Bolaños",
+     "lt": [
+      "Félix Bolaños",
+      "Ministro de la Presidencia y Justicia"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Haz lo que te diga Leire",
+      "attrib": "Según un audio de Dolset"
+     },
+     "at": "haz lo que te diga Leire"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    19.844,
+    15.996
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Episodio once, dieciocho de septiembre. Dolset: «El gran jefe ha pegado un puñetazo en la mesa.» Leire: «El one dice que seguir. Que estoy haciendo cosas grandes.»",
+   "url": "jobs/informe_uco/voces/v18.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep11_folio104.jpg",
+      "title": "Informe UCO 180/2026 · folio 104",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.34,
+       0.74,
+       0.22
+      ]
+     },
+     "at": "Episodio once"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "El gran jefe ha pegado un puñetazo en la mesa",
+      "attrib": "Según un mensaje de Dolset"
+     },
+     "at": "ha pegado un puñetazo"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "El one dice que seguir. Que estoy haciendo cosas grandes.",
+      "attrib": "Según un mensaje de Leire Díez"
+     },
+     "at": "El one dice"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    35.84,
+    11.44
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 30.0
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Episodio doce, trece de enero de dos mil veinticinco. Leire: su prioridad «es lo de los hidrocarburos por orden del one».",
+   "url": "jobs/informe_uco/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep12_folio108.jpg",
+      "title": "Informe UCO 180/2026 · folio 108",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.48,
+       0.74,
+       0.09
+      ]
+     },
+     "at": "Episodio doce"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "POR ORDEN DEL ONE",
+      "sub": "según un mensaje de Leire Díez"
+     },
+     "at": "por orden del one"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    8.429
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Episodio trece, veinticuatro de enero: «Voy a hacer docu para Pte Gob». Es un documento sobre supuestas escuchas ilegales a Ábalos y a Sánchez. Según la UCO, aparece en el portátil de Leire, en el iPad de Dolset y en el iMac de Cerdán, y se imprime el veintisiete de enero y el cuatro de febrero.",
+   "url": "jobs/informe_uco/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep13_folio110.jpg",
+      "title": "Informe UCO 180/2026 · folio 110",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.38,
+       0.74,
+       0.08
+      ]
+     },
+     "at": "Episodio trece"
+    },
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_abalos.jpg",
+     "at": "Ábalos",
+     "lt": [
+      "José Luis Ábalos",
+      "Exministro de Transportes"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "ai": "jobs/informe_uco/ai/impresora.jpg",
+     "at": "se imprime",
+     "rec": "Recreación"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    8.429,
+    19.461
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Episodio catorce, treinta de enero. Leire escribe a Ismael Oliver sobre la defensa de Koldo: «El presi lo tiene claro». Oliver contesta: «Dile al presidente y al jefe que espabilen.»",
+   "url": "jobs/informe_uco/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep14_folio125.jpg",
+      "title": "Informe UCO 180/2026 · folio 125",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.19,
+       0.74,
+       0.07
+      ]
+     },
+     "at": "Episodio catorce"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Dile al presidente y al jefe que espabilen",
+      "attrib": "Mensaje de Ismael Oliver a Leire Díez, según la UCO"
+     },
+     "at": "Oliver contesta"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    27.89,
+    12.481
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Episodio quince: una anotación de la agenda de Leire, «reunión con P.S.», sin fecha ni contexto. Episodio dieciséis: «Santi y yo dirigimos un comité de crisis que ha impuesto el one.» Episodio diecisiete: «Estoy haciendo un docu para Santi para mañana, que tiene que hablar con el One.»",
+   "url": "jobs/informe_uco/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep15_folio127.jpg",
+      "title": "Informe UCO 180/2026 · folio 127",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.26,
+       0.74,
+       0.06
+      ]
+     },
+     "at": "Episodio quince"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep16_folio128.jpg",
+      "title": "Informe UCO 180/2026 · folio 128",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.63,
+       0.74,
+       0.08
+      ]
+     },
+     "at": "Episodio dieciséis"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep17_folio130.jpg",
+      "title": "Informe UCO 180/2026 · folio 130",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.38,
+       0.74,
+       0.08
+      ]
+     },
+     "at": "Episodio diecisiete"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    40.371,
+    19.522
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Episodio dieciocho, catorce de febrero. Tras una noticia sobre ella, Leire cuenta que «ayer le dijo el one a S que me dijera que estoy haciendo un trabajo enorme y que no me venga abajo».",
+   "url": "jobs/informe_uco/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep18_folio137.jpg",
+      "title": "Informe UCO 180/2026 · folio 137",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.34,
+       0.74,
+       0.16
+      ]
+     },
+     "at": "Episodio dieciocho"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Ayer le dijo el one a S que me dijera que estoy haciendo un trabajo enorme y que no me venga abajo",
+      "attrib": "Según un mensaje de Leire Díez"
+     },
+     "at": "ayer le dijo"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    59.893,
+    11.781
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Episodio diecinueve, veinte de febrero. Ábalos declara en el Supremo. Tras la declaración, Dolset escribe a un conocido: «Os tengo que ver en el postre a los dos… hemos hablado con los jefes.» La UCO se pregunta quiénes son esos «jefes».",
+   "url": "jobs/informe_uco/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep19a_folio140.jpg",
+      "title": "Informe UCO 180/2026 · folio 140",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.41,
+       0.74,
+       0.07
+      ]
+     },
+     "at": "Episodio diecinueve"
+    },
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_abalos.jpg",
+     "at": "Ábalos declara",
+     "lt": [
+      "José Luis Ábalos",
+      "Exministro de Transportes"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "ai": "jobs/informe_uco/ai/restaurante_mesa.jpg",
+     "at": "en el postre",
+     "rec": "Recreación"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep19b_folio141.jpg",
+      "title": "Informe UCO 180/2026 · folio 141",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.19,
+       0.74,
+       0.07
+      ]
+     },
+     "at": "La UCO se pregunta"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    71.674,
+    15.543
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Y recurre a una anotación en una agenda de Leire, sin fecha: «Indicaciones de J.L.A. por orden del Presidente.» La propia UCO reconoce que no puede situarla en el tiempo. Pero la interpreta como una referencia a Pedro Sánchez. Es una interpretación de la UCO. Leire, en otro mensaje, había escrito: «Lo hago por el Pesóe y el Gobierno.»",
+   "url": "jobs/informe_uco/voces/v07.mp3",
+   "shots": [
+    {
+     "ai": "jobs/informe_uco/ai/agenda.jpg",
+     "at": "anotación en una agenda",
+     "rec": "Recreación"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep19c_folio139.jpg",
+      "title": "Informe UCO 180/2026 · folio 139",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.03,
+       0.74,
+       0.07
+      ]
+     },
+     "at": "Indicaciones"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "INTERPRETACIÓN DE LA UCO",
+      "sub": "la propia UCO reconoce que no puede situarla en el tiempo"
+     },
+     "at": "Es una interpretación"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Lo hago por el Pesóe y el Gobierno.",
+      "attrib": "Según otro mensaje de Leire Díez"
+     },
+     "at": "Lo hago por"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    87.217,
+    22.063
+   ]
+  },
+  {
+   "k": "B",
+   "track": "clima",
+   "offset": 40.0
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Episodio veinte, marzo de dos mil veinticinco. Dos testigos. El primero, Daniel Mateo, declara que Leire hablaba «en nombre del uno».",
+   "url": "jobs/informe_uco/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep20a_folio144.jpg",
+      "title": "Informe UCO 180/2026 · folio 144",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.53,
+       0.74,
+       0.06
+      ]
+     },
+     "at": "Episodio veinte"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Daniel Mateo",
+      "role": "Testigo"
+     },
+     "at": "Daniel Mateo"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    9.825
+   ]
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[lectura] «Me dice que no, que es el presidente… se vuelve a reír y me dice que no, que es Pedro.»",
+   "url": "jobs/informe_uco/voces/v10.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Me dice que no, que es el presidente… se vuelve a reír y me dice que no, que es Pedro.",
+      "attrib": "Lectura dramatizada · declaración de Daniel Mateo"
+     }
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Y el comandante Villalba recuerda otra versión del mismo «uno»: «el uno del partido, el uno del Gobierno».",
+   "url": "jobs/informe_uco/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep20b_folio146.jpg",
+      "title": "Informe UCO 180/2026 · folio 146",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.19,
+       0.74,
+       0.05
+      ]
+     },
+     "at": "comandante Villalba"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    9.825,
+    5.341
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Episodio veintiuno, veintiocho de marzo. Leire, sobre una reunión en la Fiscalía General: «Puede hacer que el presidente directamente me adore.»",
+   "url": "jobs/informe_uco/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep21_folio147.jpg",
+      "title": "Informe UCO 180/2026 · folio 147",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.22,
+       0.74,
+       0.08
+      ]
+     },
+     "at": "Episodio veintiuno"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    15.166,
+    11.413
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Y episodio veintidós, siete de mayo de dos mil veinticinco. Una grabación hecha, aparentemente, por Dolset, en una reunión con el fiscal Ignacio Stampa. Dolset cuenta que, cuando imputaron a Begoña Gómez, Leire le llamó por los audios de los espionajes. Y esto es lo que dice a continuación, según la transcripción de la UCO.",
+   "url": "jobs/informe_uco/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep22a_folio149.jpg",
+      "title": "Informe UCO 180/2026 · folio 149",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.47,
+       0.74,
+       0.09
+      ]
+     },
+     "at": "Y episodio veintidós"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Ignacio Stampa",
+      "role": "Fiscal · reunión del 7 de mayo de 2025"
+     },
+     "at": "Ignacio Stampa"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    26.578,
+    20.161
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[lectura] «Entonces el Presidente ya dijo, que se limpie todo.» Leire: «Límpiese.» Dolset: «Límpiese, sin límite.»",
+   "url": "jobs/informe_uco/voces/v11.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep22b_folio150.jpg",
+      "title": "Informe UCO 180/2026 · folio 150",
+      "lines": [
+       "Lectura dramatizada · transcripción de la UCO"
+      ],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.18,
+       0.43,
+       0.74,
+       0.06
+      ]
+     }
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] La UCO subraya que ambos atribuyen a Pedro Sánchez esa decisión. Es lo que dicen ellos, en una conversación con un fiscal. En esa misma grabación, cuando Stampa pregunta si el ministro de Justicia sabe que se han reunido con él, Leire responde: «Lo sabrá.»",
+   "url": "jobs/informe_uco/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Lo sabrá",
+      "attrib": "Leire Díez, ante el fiscal · se refiere al ministro de Justicia"
+     },
+     "at": "Lo sabrá"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    46.739,
+    15.821
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 60.0
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Cinco de junio de dos mil veinticinco, trece horas, dieciocho minutos. En el iMac de Santos Cerdán, según la UCO, hay una captura de un chat con «Pedro Sánchez». Dos minutos después, la conversación se elimina.",
+   "url": "jobs/informe_uco/voces/v12.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/folio152_chat_santos_sanchez_22secuencias.jpg",
+      "title": "Informe UCO · folio 152",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.1,
+       0.5,
+       0.8,
+       0.2
+      ]
+     },
+     "at": "Cinco de junio"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "13:18",
+      "sub": "captura de un chat con «Pedro Sánchez»"
+     },
+     "at": "trece horas"
+    },
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_cerdan.jpg",
+     "at": "iMac de Santos Cerdán",
+     "lt": [
+      "Santos Cerdán",
+      "Investigado"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "ai": "jobs/informe_uco/ai/movil_chat.jpg",
+     "at": "se elimina",
+     "rec": "Recreación"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    14.158
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] La imagen es esta. Leído un documento titulado «La democracia es esto y funciona».",
+   "url": "jobs/informe_uco/voces/v12.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/folio152_chat_santos_sanchez_22secuencias.jpg",
+      "title": "Informe UCO · folio 152 · la captura",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.1,
+       0.53,
+       0.8,
+       0.16
+      ]
+     },
+     "at": "La imagen es esta"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    14.158,
+    6.101
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[lectura] «Leído el documento de \"La democracia es esto y funciona\". Tiene algunas buenas ideas. Gracias. ¿Con quién lo has escrito?» Respuesta: «Con mi equipo y revisado con Antonio Rodicio.»",
+   "url": "jobs/informe_uco/voces/v13.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Leído el documento de «La democracia es esto y funciona». Tiene algunas buenas ideas. Gracias. ¿Con quién lo has escrito? — Con mi equipo y revisado con Antonio Rodicio.",
+      "attrib": "Lectura dramatizada · captura del folio 152"
+     }
+    }
+   ],
+   "gap": 1.2
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Eso es lo que muestra la captura. Lo que la UCO añade lo dice a continuación.",
+   "url": "jobs/informe_uco/voces/v12.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/folio152_chat_santos_sanchez_22secuencias.jpg",
+      "title": "Informe UCO · folio 152",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.05,
+       0.45,
+       0.9,
+       0.3
+      ]
+     },
+     "at": "Eso es lo que muestra"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    20.259,
+    4.781
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 60.0
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Folio ciento cincuenta y tres. Dos párrafos. Primero, la cautela.",
+   "url": "jobs/informe_uco/voces/v14.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "153",
+      "sub": "folio · conclusión de la UCO"
+     },
+     "at": "Folio ciento cincuenta y tres"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    4.182
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[lectura] «Todo lo expuesto en el presente informe ha de entenderse en términos de presunción… por lo que quedan sometidas a la valoración judicial.»",
+   "url": "jobs/informe_uco/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/folio153_conclusion_presuncion.jpg",
+      "title": "Informe UCO · folio 153",
+      "lines": [
+       "Lectura dramatizada del informe"
+      ],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.1,
+       0.37,
+       0.8,
+       0.12
+      ]
+     }
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    8.133
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Y después, la frase que ha dado la vuelta al país.",
+   "url": "jobs/informe_uco/voces/v14.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "LA FRASE",
+      "sub": "folio 153"
+     },
+     "at": "la frase"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    4.182,
+    4.531
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[lectura] «Pedro Sánchez Pérez-Castejón, en su condición de Presidente del Gobierno y Secretario General del Pesóe, adquiere un papel relevante y de responsabilidad en su relación directa con la organización criminal que se investiga.»",
+   "url": "jobs/informe_uco/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/folio153_conclusion_presuncion.jpg",
+      "title": "Informe UCO · folio 153",
+      "lines": [
+       "Lectura dramatizada del informe"
+      ],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.1,
+       0.5,
+       0.8,
+       0.12
+      ]
+     }
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    8.133,
+    13.369
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[lectura] «Se requeriría iniciar una investigación sobre esta persona, actualmente aforada.»",
+   "url": "jobs/informe_uco/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Se requeriría iniciar una investigación sobre esta persona, actualmente aforada.",
+      "attrib": "La UCO · folio 153"
+     }
+    }
+   ],
+   "gap": 0.9,
+   "clip": [
+    21.502,
+    5.298
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Eso es lo que escribe la UCO. Lo que venga a continuación depende del juez.",
+   "url": "jobs/informe_uco/voces/v14.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Juez Pedraz",
+      "role": "Audiencia Nacional · decide qué hacer con el informe"
+     },
+     "at": "depende del juez"
+    }
+   ],
+   "gap": 1.6,
+   "clip": [
+    8.713,
+    4.887
+   ]
+  },
+  {
+   "k": "B",
+   "track": "clima",
+   "offset": 80.0
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Mientras el informe llega a la mesa de Pedraz, empiezan a hablar los que estuvieron dentro.",
+   "url": "jobs/informe_uco/voces/v16.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Después del informe",
+      "title": "Los que hablan",
+      "sub": "Aldama · Koldo García"
+     }
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    4.928
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Víctor de Aldama, el empresario que, según él mismo, colabora con la justicia, lo dice en Telecinco el veintidós de junio.",
+   "url": "jobs/informe_uco/voces/v16.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Víctor de Aldama",
+      "role": "Empresario · colabora con la justicia, según él mismo"
+     },
+     "at": "Víctor de Aldama"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    4.928,
+    8.562
+   ]
+  },
+  {
+   "k": "R",
+   "url": "jobs/informe_uco/archivo/habla/aldama_telecinco.mp3",
+   "text": "yo ya he apuntado al señor José Luis Rodríguez Zapatero, igual que he apuntado al señor Pedro Sánchez y vuelvo a decir, el señor Rodríguez Zapatero, si como se ha demostrado la justicia funciona en este país, irá a la cárcel y el señor Pedro Sánchez detrás de él.\n\n  0.35 yo\n  0.57 ya\n  0.75 he\n  0.85 apuntado\n  1.31 al\n  1.51 señor\n  1.71 José\n  2.19 Luis\n  2.39 Rodríguez\n  2.69 Zapatero,\n  3.45 igual\n  3.77 que\n  3.97 he\n  4.03 apuntado\n  4.43 al\n  4.53 señor\n  4.73 Pedro\n  4.97 Sánchez\n  5.39 y\n  6.31 vuelvo\n  6.53 a\n  6.61 decir,\n  6.95 el\n  7.03 señor\n  7.21 Rodríguez\n  7.57 Zapatero,\n  8.23 si\n  8.41 como\n  8.87 se\n  8.99 ha\n  9.03 demostrado\n  9.31 la\n  9.41 justicia\n  9.79 funciona\n 10.05 en\n 10.27 este\n 10.39 país,\n 11.15 irá\n 11.79 a\n 11.87 la\n 11.87 cárcel\n 12.17 y\n 12.59 el\n 12.73 señor\n 12.89 Pedro\n 13.07 Sánchez\n 13.37 detrás\n 13.63 de\n 13.75 él.",
+   "gap": 1.0,
+   "shots": [
+    {
+     "file": "jobs/informe_uco/archivo/habla/aldama_telecinco.mp4",
+     "sync": true,
+     "lt": [
+      "Víctor de Aldama",
+      "Informativos Telecinco · 22-6-2026"
+     ],
+     "lt_fijo": true,
+     "lt_at": 0.5
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Y al día siguiente, en Telemadrid.",
+   "url": "jobs/informe_uco/voces/v16.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "TELEMADRID",
+      "sub": "23 de junio de 2026"
+     },
+     "at": "Telemadrid"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    13.491,
+    1.097
+   ]
+  },
+  {
+   "k": "R",
+   "url": "jobs/informe_uco/archivo/habla/aldama_telemadrid_carcel.mp3",
+   "text": "dijo usted que tanto uno como otro, tanto Zapatero como Sánchez iban a acabar en prisión. ¿Por qué? Bueno, uno que está imputado, que es el señor Zapatero, y el otro va a acabar imputado por diferentes cuestiones, pero va a ser imputado y va a acabar en la cárcel como Zapatero. Pronto. Si un hito que se tiene que cumplir, no tardando mucho sale, que no depende de mí, depende de otras estancias.\n\n  0.35 dijo\n  0.57 usted\n  0.91 que\n  2.63 tanto\n  2.83 uno\n  3.13 como\n  3.33 otro,\n  4.45 tanto\n  4.71 Zapatero\n  5.27 como\n  5.43 Sánchez\n  5.93 iban\n  7.01 a\n  7.17 acabar\n  7.41 en\n  7.81 prisión.\n  8.77 ¿Por\n  9.19 qué?\n 10.73 Bueno,\n 11.15 uno\n 11.29 que\n 11.39 está\n 11.53 imputado,\n 12.09 que\n 12.09 es\n 12.21 el\n 12.33 señor\n 12.49 Zapatero,\n 13.31 y\n 14.09 el\n 14.25 otro\n 14.41 va\n 14.59 a\n 14.67 acabar\n 14.83 imputado\n 15.43 por\n 15.97 diferentes\n 16.39 cuestiones,\n 17.81 pero\n 18.73 va\n 18.91 a\n 18.97 ser\n 19.09 imputado\n 19.57 y\n 20.03 va\n 20.13 a\n 20.21 acabar\n 20.31 en\n 20.41 la\n 20.49 cárcel\n 20.73 como\n 20.99 Zapatero.\n 22.37 Pronto.\n 24.17 Si\n 24.67 un\n 25.15 hito\n 25.45 que\n 25.51 se\n 25.61 tiene\n 25.75 que\n 25.85 cumplir,\n 26.97 no\n 27.05 tardando\n 27.87 mucho\n 28.15 sale,\n 30.33 que\n 30.39 no\n 30.49 depende\n 30.77 de\n 31.25 mí,\n 31.53 depende\n 31.77 de\n 32.39 otras\n 33.41 estancias.",
+   "gap": 1.0,
+   "shots": [
+    {
+     "file": "jobs/informe_uco/archivo/habla/aldama_telemadrid_carcel.mp4",
+     "sync": true,
+     "lt": [
+      "Víctor de Aldama",
+      "Telemadrid · 23-6-2026"
+     ],
+     "lt_fijo": true,
+     "lt_at": 0.5
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] La noche electoral, el veintinueve de noviembre, vuelve a hablar, esta vez en su cuenta de X.",
+   "url": "jobs/informe_uco/voces/v16.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "29 DE NOVIEMBRE",
+      "sub": "su cuenta de X"
+     },
+     "at": "veintinueve de noviembre"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    14.588,
+    5.645
+   ]
+  },
+  {
+   "k": "R",
+   "url": "jobs/informe_uco/archivo/habla/aldama_x_indicios.mp3",
+   "text": "que no dejen pasar ni una sea este señor, ¿vale? Porque hay motivos suficientes, indicios suficientes y pruebas suficientes para meter a este señor en la cárcel, como llevo diciendo mucho tiempo,\n\n  0.35 que\n  0.43 no\n  0.55 dejen\n  0.69 pasar\n  0.91 ni\n  1.15 una\n  1.35 sea\n  1.79 este\n  2.05 señor,\n  2.87 ¿vale?\n  3.25 Porque\n  3.47 hay\n  3.75 motivos\n  4.39 suficientes,\n  5.91 indicios\n  6.43 suficientes\n  7.15 y\n  7.77 pruebas\n  8.05 suficientes\n  8.63 para\n  9.61 meter\n  9.81 a\n  9.93 este\n 10.03 señor\n 10.25 en\n 10.37 la\n 10.45 cárcel,\n 11.03 como\n 11.67 llevo\n 11.91 diciendo\n 12.15 mucho\n 12.47 tiempo,",
+   "gap": 1.0,
+   "shots": [
+    {
+     "file": "jobs/informe_uco/archivo/habla/aldama_x_indicios.mp4",
+     "sync": true,
+     "lt": [
+      "Víctor de Aldama",
+      "Su cuenta de X · 29-11-2026"
+     ],
+     "lt_fijo": true,
+     "lt_at": 0.5
+    }
+   ]
+  },
+  {
+   "k": "R",
+   "url": "jobs/informe_uco/archivo/habla/aldama_x_compromiso.mp3",
+   "text": "yo seguiré haciendo lo que tengo que hacer que es colaborar ayudar a la justicia y a lo que me he comprometido que es meter a Pedro Sánchez en la cárcel\n\n  0.35 yo\n  0.73 seguiré\n  1.21 haciendo\n  1.57 lo\n  1.77 que\n  1.87 tengo\n  2.03 que\n  2.13 hacer\n  2.31 que\n  2.45 es\n  2.53 colaborar\n  3.23 ayudar\n  3.97 a\n  4.17 la\n  4.21 justicia\n  4.67 y\n  5.41 a\n  5.47 lo\n  5.57 que\n  5.67 me\n  5.83 he\n  5.91 comprometido\n  6.45 que\n  6.87 es\n  6.97 meter\n  7.27 a\n  7.45 Pedro\n  7.65 Sánchez\n  8.09 en\n  8.47 la\n  8.59 cárcel",
+   "gap": 1.0,
+   "shots": [
+    {
+     "file": "jobs/informe_uco/archivo/habla/aldama_x_compromiso.mp4",
+     "sync": true
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Según Aldama, el origen estaría en un contrato de trenes de Cercanías: dos mil cuatrocientos millones de euros. En una entrevista en octubre, dijo esto.",
+   "url": "jobs/informe_uco/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/informe_uco/ai/tren_cercanias.jpg",
+     "at": "contrato de trenes",
+     "rec": "Recreación"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 2400,
+      "label": "millones de euros · contrato de trenes de Cercanías, según Aldama"
+     },
+     "at": "dos mil cuatrocientos"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    20.233,
+    11.564
+   ]
+  },
+  {
+   "k": "R",
+   "url": "jobs/informe_uco/archivo/habla/aldama_trenes_orden.mp3",
+   "text": "El presidente del gobierno Pedro Sánchez llama a José Luis Ávalos y le dice que se tiene que encargar de la nueva licitación que va a salir de trenes y hablar con Stunler. Lo que hace José Luis Ávalos es mandar a Goldo y a mi persona, a Valencia, hablar con el presidente de Stunler, que es Inigo Parra.\n\n  0.35 El\n  0.45 presidente\n  0.91 del\n  1.21 gobierno\n  1.43 Pedro\n  1.75 Sánchez\n  2.15 llama\n  3.19 a\n  4.15 José\n  4.25 Luis\n  4.41 Ávalos\n  4.85 y\n  5.53 le\n  5.63 dice\n  5.79 que\n  5.99 se\n  6.13 tiene\n  6.35 que\n  6.51 encargar\n  7.05 de\n  7.63 la\n  8.15 nueva\n  8.33 licitación\n  8.77 que\n  8.89 va\n  8.97 a\n  9.05 salir\n  9.19 de\n  9.33 trenes\n  9.75 y\n  9.93 hablar\n 10.15 con\n 10.63 Stunler.\n 11.75 Lo\n 11.85 que\n 11.95 hace\n 12.07 José\n 12.23 Luis\n 12.39 Ávalos\n 12.81 es\n 13.35 mandar\n 14.23 a\n 14.77 Goldo\n 15.23 y\n 16.11 a\n 16.39 mi\n 16.53 persona,\n 17.15 a\n 17.23 Valencia,\n 18.15 hablar\n 18.37 con\n 18.53 el\n 18.67 presidente\n 18.99 de\n 19.21 Stunler,\n 19.75 que\n 19.81 es\n 19.93 Inigo\n 20.19 Parra.",
+   "gap": 1.0,
+   "shots": [
+    {
+     "file": "jobs/informe_uco/archivo/habla/aldama_trenes_orden.mp4",
+     "sync": true,
+     "lt": [
+      "Víctor de Aldama",
+      "Telemadrid · octubre de 2026"
+     ],
+     "lt_fijo": true,
+     "lt_at": 0.5
+    }
+   ]
+  },
+  {
+   "k": "R",
+   "url": "jobs/informe_uco/archivo/habla/aldama_comisiones_lo_imagino.mp3",
+   "text": "parte de la comisión era para el partido y otra parte de la comisión era para repartirse. Obviamente a mí no me han dicho y no puedo decir, no voy a decir algo que no me han dicho, que parte de esa comisión iba para el presidente del gobierno. Pero si el presidente del gobierno es el que está dando una orden de que se vaya a hablar para ese contrato, entiendo que se lleva una parte.\n\n  0.35 parte\n  0.63 de\n  0.77 la\n  0.83 comisión\n  1.19 era\n  1.71 para\n  1.89 el\n  2.03 partido\n  2.29 y\n  3.09 otra\n  3.31 parte\n  3.53 de\n  3.65 la\n  3.73 comisión\n  3.97 era\n  4.25 para\n  4.41 repartirse.\n  5.93 Obviamente\n  6.33 a\n  6.59 mí\n  6.75 no\n  6.89 me\n  6.99 han\n  7.05 dicho\n  7.23 y\n  7.33 no\n  7.41 puedo\n  7.59 decir,\n  7.91 no\n  7.99 voy\n  8.09 a\n  8.15 decir\n  8.23 algo\n  8.43 que\n  8.55 no\n  8.63 me\n  8.71 han\n  8.79 dicho,\n  9.39 que\n  9.75 parte\n 10.23 de\n 10.37 esa\n 10.49 comisión\n 10.89 iba\n 11.65 para\n 11.87 el\n 12.01 presidente\n 12.23 del\n 12.45 gobierno.\n 13.05 Pero\n 13.11 si\n 13.27 el\n 13.57 presidente\n 13.57 del\n 13.71 gobierno\n 13.93 es\n 14.09 el\n 14.17 que\n 14.25 está\n 14.41 dando\n 14.61 una\n 14.75 orden\n 15.05 de\n 15.59 que\n 15.67 se\n 15.83 vaya\n 16.01 a\n 16.73 hablar\n 17.15 para\n 17.37 ese\n 17.53 contrato,\n 18.11 entiendo\n 18.83 que\n 19.39 se\n 19.53 lleva\n 19.65 una\n 19.77 parte.",
+   "gap": 1.0,
+   "shots": [
+    {
+     "file": "jobs/informe_uco/archivo/habla/aldama_comisiones_lo_imagino.mp4",
+     "sync": true
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Eso es lo que dice Aldama. Lo que no dice, y él mismo lo aclara, es qué parte iba al presidente.",
+   "url": "jobs/informe_uco/voces/v16.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "¿QUÉ PARTE IBA AL PRESIDENTE?",
+      "sub": "Aldama no lo afirma"
+     },
+     "at": "qué parte iba"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    31.797,
+    4.606
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] En el otro extremo, Koldo García. Condenado, en prisión. Esto dice desde Soto del Real.",
+   "url": "jobs/informe_uco/voces/v16.mp3",
+   "shots": [
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_koldo.jpg",
+     "at": "Koldo García",
+     "lt": [
+      "Koldo García",
+      "Condenado · en prisión"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    36.403,
+    6.415
+   ]
+  },
+  {
+   "k": "R",
+   "url": "jobs/informe_uco/archivo/habla/koldo_prision.mp3",
+   "text": "y lo primero que voy a decir es que desmiento que es totalmente falso la noticia que han publicado sobre mi persona diciendo que he cogido dinero para el partido socialista o para la internacional socialista que lo comentan varios medios de comunicación imparciales de este gran país, vale diciendo que me ha dado el señor Aldama es totalmente falso, es mentira y no existe ninguna prueba\n\n  0.35 y\n  0.87 lo\n  0.97 primero\n  1.21 que\n  1.41 voy\n  1.51 a\n  1.61 decir\n  1.81 es\n  2.07 que\n  2.61 desmiento\n  3.49 que\n  3.85 es\n  4.01 totalmente\n  4.35 falso\n  5.07 la\n  5.65 noticia\n  6.27 que\n  6.69 han\n  6.83 publicado\n  7.49 sobre\n  8.45 mi\n  8.63 persona\n  8.97 diciendo\n  9.33 que\n  9.65 he\n  9.77 cogido\n 10.07 dinero\n 10.55 para\n 11.33 el\n 11.85 partido\n 12.27 socialista\n 13.25 o\n 13.59 para\n 13.87 la\n 14.03 internacional\n 14.57 socialista\n 15.35 que\n 15.83 lo\n 15.97 comentan\n 16.47 varios\n 16.81 medios\n 17.15 de\n 17.33 comunicación\n 17.83 imparciales\n 19.57 de\n 19.65 este\n 19.85 gran\n 20.05 país,\n 20.69 vale\n 21.03 diciendo\n 22.29 que\n 22.75 me\n 22.87 ha\n 22.97 dado\n 23.09 el\n 23.27 señor\n 23.49 Aldama\n 23.93 es\n 24.53 totalmente\n 25.11 falso,\n 26.67 es\n 26.97 mentira\n 27.67 y\n 28.03 no\n 28.13 existe\n 28.41 ninguna\n 28.83 prueba",
+   "gap": 1.0,
+   "shots": [
+    {
+     "file": "jobs/informe_uco/archivo/habla/koldo_prision.mp4",
+     "sync": true,
+     "lt": [
+      "Koldo García",
+      "Vídeo en YouTube · diciembre de 2026"
+     ],
+     "lt_fijo": true,
+     "lt_at": 0.5
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Dos hombres. Dos versiones. Y un informe de ciento cincuenta y cuatro folios sobre la mesa de Pedraz.",
+   "url": "jobs/informe_uco/voces/v16.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Dos versiones",
+      "left": {
+       "name": "Víctor de Aldama",
+       "lines": [
+        "Colabora con la justicia, según él"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Koldo García",
+       "lines": [
+        "Condenado · desmiente una noticia sobre él"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Dos hombres"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/portada_pdf001.jpg",
+      "title": "Informe UCO 180/2026 · 154 folios",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.0,
+       0.0,
+       1.0,
+       0.55
+      ]
+     },
+     "at": "ciento cincuenta y cuatro"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    42.818,
+    6.622
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Sánchez ha dicho que no se ha reunido nunca con las personas que cita el informe.",
+   "url": "jobs/informe_uco/voces/v17.mp3",
+   "shots": [
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_sanchez.jpg",
+     "at": "Sánchez ha dicho",
+     "lt": [
+      "Pedro Sánchez",
+      "Presidente del Gobierno"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    4.688
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] A fecha de hoy, Anticorrupción no ha pedido imputarlo y el juez no prevé decidir hasta dos mil veintisiete.",
+   "url": "jobs/informe_uco/voces/v17.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "2027",
+      "sub": "el juez no prevé decidir antes"
+     },
+     "at": "dos mil veintisiete"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    4.688,
+    6.693
+   ]
+  },
+  {
+   "k": "B",
+   "track": "cierre",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Veintidós episodios. ¿Quién dio la orden? El informe lo deja escrito en una palabra: presunción.",
+   "url": "jobs/informe_uco/voces/v17.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/folio153_conclusion_presuncion.jpg",
+      "title": "Informe UCO · folio 153",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.1,
+       0.37,
+       0.8,
+       0.12
+      ]
+     },
+     "at": "Veintidós episodios"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "PRESUNCIÓN",
+      "sub": "la palabra que deja escrita el informe"
+     },
+     "at": "una palabra"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    11.381,
+    7.349
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] ¿Va a la cárcel? Tú decides, en los comentarios.",
+   "url": "jobs/informe_uco/voces/v17.mp3",
+   "shots": [
+    {
+     "ai": "jobs/informe_uco/ai/carcel_exterior.jpg",
+     "at": "¿Va a la cárcel",
+     "rec": "Recreación"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    18.73,
+    3.67
+   ]
+  }
+ ]
 }

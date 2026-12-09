@@ -200,8 +200,8 @@
   }
  },
  "estado": {
-  "ultima_accion": "guion v1 verificado contra imagen de página (ep. 4, 19, 22); modo sync en engine",
-  "siguiente": "generar voz (narrador Pepe + lecturas) y guardar generation_id en voz_plan.json; luego recursos y build.py",
+  "ultima_accion": "voz generada (18 unidades, 9.549 créditos ElevenLabs), ids en voz_plan.json",
+  "siguiente": "traer MP3 al repo con workflow voces, build.py, recursos (folios, retratos, recreaciones)",
   "procesos": [],
   "situacion": "tarea_preparada"
  }

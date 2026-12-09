@@ -3,11 +3,35 @@
   "flow": "Ksv4RMzlDvCLnmzA7URh",
   "modelo": "eleven_v4",
   "narrador": "7LgubCiTdepr3xQCpZtv (Pepe García)",
-  "lecturas": {},
+  "lecturas": {
+   "LECTOR UCO": "6dk05W2awjN3BwgSZj5U (Jorge Hernández)",
+   "LEIRE": "7zbUEXkSr8kEKXdx606c (Macarena)",
+   "DOLSET": "OMWmRY8slGlr6mHJSqwy (Gonzalo)",
+   "TESTIGO": "t9LRTh3y1ioN00e9wsNh (Aaron Abad)",
+   "LOCUTOR NOTICIAS": "4ui1DEkTGfRSG3GdvCcf (Santiago)"
+  },
   "tomas": 1,
   "unidades": {
-   "prueba_gancho": "lBx2l5uDcqDzARtk6Q2C"
+   "prueba_gancho_p1": "lBx2l5uDcqDzARtk6Q2C",
+   "00_gancho_NARRADOR_p2-3": "447HUPGfpfgxOvmkR8Qi",
+   "01_gancho_DOLSET": "cZcvamkDNfnUPMg3Fzbq",
+   "02_acto1_NARRADOR": "hE9ilK51eR8KlzTrWRJO",
+   "03_acto1_LECTOR": "81FMPFZlBecsgqBUy5D2",
+   "04_acto2_NARRADOR": "1fo8v9Ud2jQiK6bYPVQa",
+   "05_acto2_LEIRE": "xCJaSpe1Chj4giwnjPPg",
+   "06_acto3a_NARRADOR": "gJFv9ix5WWfTwKpJThfd",
+   "07_acto3b_NARRADOR": "c3QPYTrdQWZX5V7MZ9ct",
+   "08_acto3b_LOCUTOR": "fbzn7TtdXxEeqtzbA19L",
+   "09_acto3c_NARRADOR": "8DcIIQDrbSl3oMcjHakG",
+   "10_acto3c_TESTIGO": "L1hRe7qVhXkSCcnjkiMC",
+   "11_acto3c_LECTOR": "PaWv6pXI6IGwsI6WAeQh",
+   "12_acto4_NARRADOR": "F25HwsWIM0A7fCRSbtQ6",
+   "13_acto4_LECTOR": "qjiNK6AyoXuAmakbadym",
+   "14_acto5_NARRADOR": "FUmDzdngv92OIWdeZkXN",
+   "15_acto5_LECTOR": "0wtH4CyzU1vJlrnrmxDM",
+   "16_acto6_NARRADOR": "yWhI1toNE3SCgfh8iqZj",
+   "17_cierre_NARRADOR": "ybC4M14xnkeZM7HJwizs"
   },
-  "nota": "prueba del gancho (236 caracteres); escucha del creador pendiente"
+  "nota": "Textos por unidad en voz_textos.json (índices 0-17 = 00..17; unidad 4 con «Pesóe»). Escucha del creador pendiente. Créditos ElevenLabs gastados: 9.549."
  }
 }

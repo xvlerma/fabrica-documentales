@@ -128,6 +128,8 @@ def build_audio(job, U):
             a_, d_ = u['clip']; cp = f"{src}.c{a_:.3f}_{d_:.3f}.wav"
             if not os.path.exists(cp): sh(['ffmpeg', '-loglevel', 'error', '-y', '-ss', f'{a_:.3f}', '-t', f'{d_:.3f}', '-i', src, '-ar', str(SR), cp])
             src = cp
+        if u['k'] == 'R':  # clip hablado real: el audio es el del propio vídeo; sin tempo, sin recorte de silencios y sin compresión de pausas (si no, la voz se desfasa de la boca)
+            return gain_to(load(src), VOICE - 1), True
         return gain_to(stretch_pauses(trimv(load(tempo(src, u.get('tempo', job.get('tempo', 0.96)))))), VOICE - (0 if u['k'] in ('N', 'T') else 1)), True
     _bad = []
     for _i, _u in enumerate(U):

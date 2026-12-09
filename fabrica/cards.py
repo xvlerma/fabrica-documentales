@@ -821,8 +821,8 @@ def lower_third(a, b, out, color=None):
 def rec_tag(text, out):
     """Etiqueta fija de recreación (abajo a la derecha): la imagen no es archivo, es una escena reconstruida."""
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); lab = text_layer(text, font('corm500', 34), CREAM)
-    bx = Image.new('RGBA', (lab.width + 44, lab.height + 24), (0, 0, 0, 170)); im.alpha_composite(bx, (W - 60 - bx.width, H - 60 - bx.height // 2))
-    im.alpha_composite(lab, (W - 82 - lab.width, H - 60 - lab.height // 2 + 2)); im.save(out)
+    bx = Image.new('RGBA', (lab.width + 44, lab.height + 24), (0, 0, 0, 170)); im.alpha_composite(bx, (W - 96 - bx.width, H - 96 - bx.height // 2))
+    im.alpha_composite(lab, (W - 118 - lab.width, H - 96 - lab.height // 2 + 2)); im.save(out)
 
 def end_screen(out, bg_path=None, kit=None):
     """Pantalla final DocuVox (fondo para los elementos de YouTube): imagen del propio episodio en B/N, marca y huecos."""

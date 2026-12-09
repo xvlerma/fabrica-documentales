@@ -17,16 +17,20 @@ SRC[0] = [(f'jobs/{JID}/voces/v19.mp3', [0]), (f'jobs/{JID}/voces/v00.mp3', [1, 
 SRC[6] = [(f'jobs/{JID}/voces/v06.mp3', [0, 1, 2, 3, 4]), (f'jobs/{JID}/voces/v18.mp3', [5, 6, 7])]
 SRC[18] = [(f'jobs/{JID}/voces/v21.mp3', [0, 1, 2])]   # gancho v2 («el one»)
 SRC[19] = [(f'jobs/{JID}/voces/v22.mp3', [0, 1, 2, 3, 4])]   # explicación para quien no conoce el caso
-SRC[20] = [(f'jobs/{JID}/voces/v23.mp3', [0, 1])]   # aviso legal y fuentes
+SRC[20] = [(f'jobs/{JID}/voces/v23.mp3', [0, 1])]
+SRC[21] = [(f'jobs/{JID}/voces/v24.mp3', [0, 1, 2, 3, 4, 5, 6, 7])]   # quién es quién   # aviso legal y fuentes
 FO = f'jobs/{JID}/archivo/folios/'; IMG = f'jobs/{JID}/archivo/img/'; AID = f'jobs/{JID}/ai/'; HAB = f'jobs/{JID}/archivo/habla/'
 SIN = 'Lectura dramatizada'
 
 # ---------- atajos ----------
+def ancho(f):  # el zoom del documento debe enseñar la frase entera: más ancho a los lados y un poco de aire arriba y abajo
+    x, y, w, h = f; x2 = min(0.99, x + w + 0.07); x = max(0.01, x - 0.07); y2 = min(0.995, y + h + 0.012); y = max(0.0, y - 0.012)
+    return [round(x, 3), round(y, 3), round(x2 - x, 3), round(y2 - y, 3)]
 def folio(ep, at, lines=None, titulo=None, focus=None):
     f = FOC[ep]; return dict(card=dict(type='doc', layout='pleno', image=FO + f['file'], title=titulo or f'Informe UCO 180/2026 · folio {f["folio"]}',
-        lines=lines or [], source='UCO · Audiencia Nacional · DP 150/2025', focus=focus or f['focus']), at=at)
+        lines=lines or [], source='UCO · Audiencia Nacional · DP 150/2025', focus=ancho(focus or f['focus'])), at=at)
 def pagina(fname, at, focus, titulo, lines=None):
-    return dict(card=dict(type='doc', layout='pleno', image=FO + fname, title=titulo, lines=lines or [], source='UCO · Audiencia Nacional · DP 150/2025', focus=focus), at=at)
+    return dict(card=dict(type='doc', layout='pleno', image=FO + fname, title=titulo, lines=lines or [], source='UCO · Audiencia Nacional · DP 150/2025', focus=ancho(focus)), at=at)
 def ret(name, at, lt1, lt2): return dict(image=IMG + name + '.jpg', at=at, lt=[lt1, lt2], lt_at=0.4)
 def rec(name, at): return dict(ai=AID + name + '.jpg', at=at, rec='Recreación')
 def quote(text, attrib, at): return dict(card=dict(type='quote', text=text, attrib=attrib), at=at)
@@ -66,7 +70,7 @@ S = {
            quote('Por orden del one · El one dice que seguir', 'Según mensajes de Leire Díez', 'Por orden del one'),
            pagina('ep18_folio137.jpg', 'En el folio ciento treinta y siete', [0.22, 0.30, 0.72, 0.095], 'Informe UCO 180/2026 · folio 137'),
            rec('moncloa_atardecer', 'Presidente del Gobierno')],
- (18, 2): [counter(22, 'episodios', 'Veintidós episodios', prefix='')],
+ (18, 2): [counter(22, 'episodios', 'Veintidós episodios', prefix=''), kw('UN APODO', 'que lo cambia todo', 'apodo')],
  (19, 0): [kw('PASO A PASO', 'sin jerga y sin siglas', 'Vamos por partes')],
  (19, 1): [pagina('portada_pdf001.jpg', 'La UCO es la unidad', [0.0, 0.0, 1.0, 0.45], 'Informe UCO 180/2026 · Delincuencia Económica'),
            rec('moviles_analisis', 'los móviles'), ret('ret_leire', 'Leire Díez', 'Leire Díez', 'Investigada'),
@@ -75,6 +79,14 @@ S = {
            ret('ret_sanchez', 'Pedro Sánchez', 'Pedro Sánchez', 'Presidente del Gobierno')],
  (19, 3): [kw('NO IMPUTADO', 'Sánchez, en esta causa', 'no está imputado'), quote('Se requeriría iniciar una investigación sobre esta persona, actualmente aforada.', 'La UCO · folio 153', 'haría falta abrir')],
  (19, 4): [pagina('portada_pdf001.jpg', 'lo que dice el informe', [0.0, 0.5, 1.0, 0.5], 'Informe UCO 180/2026 · portada')],
+ (21, 0): [kw('QUIÉN ES QUIÉN', 'para no perderte', 'chuleta')],
+ (21, 1): [ret('ret_sanchez', 'Pedro Sánchez', 'Pedro Sánchez', 'Presidente del Gobierno')],
+ (21, 2): [ret('ret_cerdan', 'Santos Cerdán', 'Santos Cerdán', 'Exsecretario de Organización del PSOE')],
+ (21, 3): [ret('ret_leire', 'Leire Díez', 'Leire Díez', 'Investigada'), kw('«LA FONTANERA»', 'apodo en la prensa', 'fontanera')],
+ (21, 4): [ret('ret_dolset', 'Javier Pérez Dolset', 'Javier Pérez Dolset', 'Investigado'), quote('El gran jefe', 'Dolset sobre Pedro Sánchez · folio 104', 'el gran jefe')],
+ (21, 5): [ret('ret_abalos', 'José Luis Ábalos', 'José Luis Ábalos', 'Exministro de Transportes'), ret('ret_koldo', 'Koldo García', 'Koldo García', 'Su antiguo asesor')],
+ (21, 6): [ficha('Víctor de Aldama', 'Empresario · caso Koldo', 'Víctor de Aldama')],
+ (21, 7): [kw('ATENTO A LOS NOMBRES', '22 episodios · una red', 'Atento')],
  (20, 0): [kw('PRESUNCIÓN DE INOCENCIA', 'todas las personas mencionadas', 'presunción de inocencia')],
  (20, 1): [kw('RECREACIÓN', 'ilustración, no imagen real', 'recreación'), lista('Fuentes', [['Informe UCO 180/2026', 'Audiencia Nacional'], ['TRECE', 'Telemadrid'], ['Informativos Telecinco', 'La Moncloa'], ['El Confidencial', 'Wikimedia Commons']], 'Fuentes')],
  (2, 0): [pagina('portada_pdf001.jpg', 'Informe número ciento ochenta', [0.0, 0.0, 1.0, 0.45], 'Informe UCO 180/2026 · Delincuencia Económica'), ficha('Juez Pedraz', 'Audiencia Nacional · Diligencias Previas 150/2025', 'juez Pedraz')],
@@ -83,7 +95,7 @@ S = {
  (2, 2): [quote('Habría sido al menos uno de los destinatarios y beneficiarios últimos', 'La UCO · en condicional', 'habla en condicional')],
  (2, 3): [lista('Los cuatro planos del informe', [['1', 'quién recibe el beneficio'], ['2', 'quién conoce'], ['3', 'quién se reúne'], ['4', 'quién decide']], 'quién recibe el beneficio')],
  (4, 0): [rec('carta_despacho2', 'una carta')],
- (4, 1): [ficha('Javier Pérez Dolset', 'Investigado', 'Dolset'), ret('ret_leire', 'Leire Díez coge', 'Leire Díez', 'Investigada'), rec('avion_amanecer', 'un avión')],
+ (4, 1): [ret('ret_dolset', 'Dolset', 'Javier Pérez Dolset', 'Investigado'), ret('ret_leire', 'Leire Díez coge', 'Leire Díez', 'Investigada'), rec('avion_amanecer', 'un avión')],
  (4, 2): [rec('moncloa_atardecer', 'va a Moncloa'), pagina('folio033_mariachis.jpg', 'la frase del folio', [0.12, 0.38, 0.76, 0.06], 'Folio 33 · mensaje de Dolset a su hermana')],
  (4, 3): [rec('sala_reunion', 'hay otra reunión'), rec('sede_partido', 'en Ferraz'),
           lista('Reunión en Ferraz · 26-4-2024 · según la UCO', [['Santos Cerdán · Leire Díez', 'Javier Pérez Dolset'], ['Antolín · Serrano', 'Antonio Hernando · Gabinete de la Presidencia']], 'Cerdán, Leire'),
@@ -140,7 +152,7 @@ S = {
 }
 # ---------- guion: orden de emisión ----------
 SEQ = [(18, 0), (18, 1), 'aldama_trece_gancho', (18, 2), 'M:titulo',
-       (19, 0), (19, 1), (19, 2), (19, 3), (19, 4), (3, 0), (2, 2), (2, 3),
+       (19, 0), (19, 1), (19, 2), (19, 3), (21, 0), (21, 1), (21, 2), (21, 3), (21, 4), (21, 5), (21, 6), (21, 7), (19, 4), (3, 0), (2, 2), (2, 3),
        (4, 0), (4, 1), (5, 0), (4, 2), (4, 3), (4, 4), 'sanchez_2024_seguir', (4, 5), (5, 1),
        (6, 0), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (6, 6), (6, 7),
        (7, 0), (7, 1), (7, 2), (7, 3), (7, 4), (7, 5), (7, 6),

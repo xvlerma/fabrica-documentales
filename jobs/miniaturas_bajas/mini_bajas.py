@@ -97,8 +97,8 @@ def componer(cfg):
     d.text((M, 213), cfg['linea'], font=f, fill=BLANCO, anchor='ls')
     # PALABRA grande: ocupa el ancho del bloque (tope de altura como en el modelo)
     sz = 140; f = mont(sz, 900)
-    while d.textlength(cfg['palabra'], font=f) > AN and sz > 60: sz -= 2; f = mont(sz, 900)
     yp = 343
+    while (d.textlength(cfg['palabra'], font=f) > AN or -f.getbbox(cfg['palabra'], anchor='ls')[1] > yp - 236) and sz > 60: sz -= 2; f = mont(sz, 900)
     sombra = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(sombra)
     ds.text((M + 4, yp + 5), cfg['palabra'], font=f, fill=(0, 0, 0, 200), anchor='ls')
     sombra = sombra.filter(ImageFilter.GaussianBlur(4)); im.paste(sombra, (0, 0), sombra); d = ImageDraw.Draw(im)
@@ -118,36 +118,37 @@ E = 'jobs/miniaturas_bajas/archivo/'
 CFG = {
  '23f': dict(video='8LNZxIwl9Tg', linea='Tejero, Armada y el Rey', palabra='23-F', caja='¿QUIÉN SABÍA QUÉ?',
              sub='DOCUMENTAL COMPLETO · LOS PAPELES DEL GOLPE', foto='jobs/golpe23f/miniaturas/tejero_recorte.png', foco=(0.5, 0.4), x_foto=640),
- 'rumasa': dict(video='jlrPeikvoIM', linea='La expropiación de', palabra='RUMASA', caja='¿ROBO O RESCATE?',
-             sub='DOCUMENTAL COMPLETO · 23 DE FEBRERO DE 1983', foto=E + 'felipe_gonzalez_c1.jpg', foco=(0.5, 0.42), zoom=1.0),
+ 'rumasa': dict(color=True, video='jlrPeikvoIM', linea='La expropiación de', palabra='RUMASA', caja='¿ROBO O RESCATE?',
+             sub='DOCUMENTAL COMPLETO · 23 DE FEBRERO DE 1983', foto=E + 'gonzalez3_c3.jpg', foco=(0.5, 0.42), contraste=1.08),
  'cortes': dict(color=True, video='PaxfpwLWxx4', linea='La conquista de México', palabra='CORTÉS', caja='500 CONTRA UN IMPERIO',
-             sub='DOCUMENTAL COMPLETO · TENOCHTITLAN 1519', foto=E + 'cortes_c2.jpg', foco=(0.5, 0.25), crop=(0, 0, 1, .8), contraste=1.2),
- 'sanjurjada': dict(video='zOY084nwlws', linea='El golpe de 1932', palabra='SANJURJADA', caja='FRACASÓ EN UN DÍA',
-             sub='DOCUMENTAL COMPLETO · SEVILLA, 10 DE AGOSTO', foto='jobs/ej21/archivo/img/general_sanjurjo.jpg', foco=(0.5, 0.3), crop=(0, 0, 1, .6)),
+             sub='DOCUMENTAL COMPLETO · TENOCHTITLAN 1519', foto='jobs/miniaturas_bajas/ai_free/mb_cortes.jpg', foco=(0.45, 0.45), x_foto=560, fundido=210, contraste=1.0, sat=1.1),
+ 'sanjurjada': dict(video='zOY084nwlws', linea='El ensayo del 36', palabra='SANJURJADA', caja='CAMINO A LA GUERRA CIVIL',
+             sub='DOCUMENTAL COMPLETO · EL PRIMER GOLPE · 1932', foto='jobs/ej21/archivo/img/general_sanjurjo.jpg', foco=(0.5, 0.3), crop=(0, 0, 1, .6)),
  'leyendanegra': dict(color=True, video='V0zHztxS5vY', linea='Imperio español', palabra='LEYENDA NEGRA', caja='¿MITO O PROPAGANDA?',
-             sub='DOCUMENTAL COMPLETO · CÓMO NACIÓ', foto=E + 'felipe2_c1.jpg', foco=(0.5, 0.45), crop=(0, .05, 1, .9), contraste=1.15),
- 'republica': dict(video='jfAJul_lcGQ', linea='Guerra Civil · ¿Y si…?', palabra='REPÚBLICA', caja='¿Y SI HUBIERA GANADO?',
+             sub='DOCUMENTAL COMPLETO · CÓMO NACIÓ', foto='jobs/miniaturas_bajas/ai_free/mb_leyenda.jpg', foco=(0.47, 0.45), x_foto=520, fundido=200, contraste=1.0, sat=1.05),
+ 'republica': dict(video='jfAJul_lcGQ', linea='Guerra Civil · Historia alternativa', palabra='REPÚBLICA', caja='LA ESPAÑA QUE NO FUE',
              sub='DOCUMENTAL COMPLETO · ESPAÑA 1939', foto=E + 'azana_c3.jpg', foco=(0.5, 0.4)),
- 'sanchez': dict(color=True, video='PW0rMONMoIs', linea='Pedro', palabra='SÁNCHEZ', caja='SU PRÓXIMO MOVIMIENTO',
+ 'sanchez': dict(color=True, video='PW0rMONMoIs', linea='Pedro', palabra='SÁNCHEZ', caja='¿POR QUÉ NO CAE?',
              sub='DOCUMENTAL COMPLETO · DOCUVOX ORIGINAL', foto=E + 'sanchez3_c1.jpg', crop=(0.2, 0.0, 0.52, 0.6), foco=(0.5, 0.35)),
  'espana': dict(color=True, video='5zUvfx2b09c', linea='Cómo funciona realmente', palabra='ESPAÑA', caja='GANAR NO BASTA',
-             sub='DOCUMENTAL COMPLETO · LAS REGLAS DEL PODER', foto=E + 'congreso_c0.jpg', foco=(0.45, 0.6), zoom=1.05),
+             sub='DOCUMENTAL COMPLETO · LAS REGLAS DEL PODER', foto=E + 'congreso_c0.jpg', foco=(0.45, 0.6), zoom=1.05, x_foto=700, fundido=200),
  'corralito': dict(color=True, video='C4Imj1KO7Kg', linea='Argentina, 2001', palabra='CORRALITO', caja='¿PODRÍA PASAR AQUÍ?',
              sub='DOCUMENTAL COMPLETO · BANCOS CERRADOS', foto=E + 'delarua_c5.jpg', foco=(0.5, 0.3), crop=(0, 0, 1, .7)),
  'bankia': dict(color=True, video='7zUqeZLW1Is', linea='El caso', palabra='BANKIA', caja='EL MAYOR RESCATE',
-             sub='DOCUMENTAL COMPLETO · ASÍ SE GESTÓ', foto=E + 'rato_c0.jpg', foco=(0.45, 0.2), crop=(0, 0, 1, .55)),
- 'estafas': dict(video='EIbqrUcYsqI', linea='Las estafas más grandes de la historia', palabra='ESTAFAS', caja='DE PONZI A MADOFF',
-             sub='DOCUMENTAL COMPLETO · LAS MAYORES DE LA HISTORIA', foto=[E + 'ponzi_c3.jpg', E + 'madoff_c1.jpg'],
-             cfg0=dict(foco=(0.5, 0.3), crop=(0, 0, 1, .6)), cfg1=dict(foco=(0.5, 0.4)), x_foto=560, fundido=200),
+             sub='DOCUMENTAL COMPLETO · ASÍ SE GESTÓ', foto=E + 'rato_c0.jpg', foco=(0.62, 0.2), crop=(0, 0, 1, .55), flip=True),
+ 'estafas': dict(color=True, video='EIbqrUcYsqI', linea='Los mayores fraudes', palabra='ESTAFAS', caja='DE PONZI A MADOFF',
+             sub='DOCUMENTAL COMPLETO · LAS MAYORES DE LA HISTORIA', foto=[E + 'ponzi2_c3.jpg', E + 'madoff2_c0.jpg'],
+             cfg0=dict(color=True, crop=(0.27, 0.03, 0.73, 0.69), foco=(0.5, 0.5), contraste=1.25, sat=0), cfg1=dict(color=True, crop=(0.2, 0.0, 0.8, 1), foco=(0.5, 0.5), contraste=1.0, sat=0.95), x_foto=640, fundido=60),
  'roma': dict(color=True, video='_3VyGf6Shzk', linea='Imperio Romano', palabra='ROMA', caja='DE ALDEA A DUEÑA DEL MUNDO',
              sub='HISTORIA COMPLETA · ASCENSO Y GLORIA', foto=E + 'augusto_c1.jpg', foco=(0.5, 0.2), crop=(0, 0, 1, .55), contraste=1.2),
  'oromoscu': dict(video='wsY6154EJHQ', linea='Guerra Civil', palabra='ORO DE MOSCÚ', caja='EL TESORO DE LA REPÚBLICA',
-             sub='DOCUMENTAL COMPLETO · MADRID – MOSCÚ, 1936', foto=E + 'negrin_c0.jpg', foco=(0.5, 0.35)),
+             sub='DOCUMENTAL COMPLETO · MADRID – MOSCÚ, 1936', foto=E + 'negrin_c0.jpg', foco=(0.58, 0.35), flip=True),
  'termopilas': dict(color=True, video='QvtIRelOWvQ', linea='La batalla que inspiró a 300', palabra='TERMÓPILAS', caja='300 CONTRA UN IMPERIO',
-             sub='DOCUMENTAL COMPLETO · 480 A. C.', foto=E + 'leonidas_c5.jpg', foco=(0.5, 0.3), crop=(0, 0, 1, .75), contraste=1.2),
+             sub='DOCUMENTAL COMPLETO · 480 A. C.', foto=E + 'leonidas_c5.jpg', foco=(0.58, 0.3), crop=(0, 0, 1, .75), flip=True, contraste=1.2),
  'extremos': dict(color=True, video='WYUMTJsk4GA', linea='Lugares extremos', palabra='EXTREMO', caja='A −67,7 °C VIVE GENTE',
-             sub='DOCUMENTAL COMPLETO · 9 LUGARES AL LÍMITE', foto=E + 'oymyakon_c0.jpg', foco=(0.4, 0.5)),
+             sub='DOCUMENTAL COMPLETO · 9 LUGARES AL LÍMITE', foto='jobs/miniaturas_bajas/ai_free/mb_extremos.jpg', foco=(0.5, 0.45), x_foto=560, fundido=210, contraste=1.0),
 }
+CFG['23f_color'] = dict(CFG['23f'], color=True)
 
 if __name__ == '__main__':
     ids = sys.argv[1:] or list(CFG)

@@ -76,40 +76,44 @@
  "seguro": true,
  "chapters": [
   {
-   "unit": 8,
+   "unit": 7,
    "title": "El informe"
   },
   {
-   "unit": 13,
+   "unit": 15,
    "title": "Episodio 1: la carta y las reuniones"
   },
   {
-   "unit": 23,
+   "unit": 25,
    "title": "Episodios 2 a 11"
   },
   {
-   "unit": 32,
+   "unit": 34,
    "title": "Episodios 12 a 19"
   },
   {
-   "unit": 40,
+   "unit": 42,
    "title": "Los testigos y la grabación"
   },
   {
-   "unit": 48,
+   "unit": 50,
    "title": "La captura borrada"
   },
   {
-   "unit": 53,
+   "unit": 55,
    "title": "La conclusión"
   },
   {
-   "unit": 60,
+   "unit": 62,
    "title": "Los que hablan"
   },
   {
-   "unit": 75,
+   "unit": 77,
    "title": "Cierre"
+  },
+  {
+   "unit": 82,
+   "title": "Aviso legal y fuentes"
   }
  ],
  "units": [
@@ -120,26 +124,14 @@
   },
   {
    "k": "N",
-   "n": 0,
-   "text": "[serious] Dos de diciembre de dos mil veintiséis. La Guardia Civil entrega a un juez un informe. Ciento cincuenta y cuatro folios. Y en uno de ellos, el treinta y tres, aparece una frase que nadie esperaba leer en un documento oficial.",
-   "url": "jobs/informe_uco/voces/v19.mp3",
+   "n": 18,
+   "text": "[serious] Dos de diciembre de dos mil veintiséis. La Guardia Civil entrega a un juez un informe de ciento cincuenta y cuatro folios. Y en él, la UCO escribe que veintidós hechos ponen de manifiesto el aparente papel del Presidente del Gobierno en lo que investiga.",
+   "url": "jobs/informe_uco/voces/v21.mp3",
    "shots": [
     {
-     "card": {
-      "type": "doc",
-      "layout": "pleno",
-      "image": "jobs/informe_uco/archivo/folios/portada_pdf001.jpg",
-      "title": "Informe UCO 180/2026 · portada",
-      "lines": [],
-      "source": "UCO · Audiencia Nacional · DP 150/2025",
-      "focus": [
-       0.0,
-       0.0,
-       1.0,
-       0.55
-      ]
-     },
-     "at": "entrega a un juez"
+     "ai": "jobs/informe_uco/ai/juzgado_pasillo.jpg",
+     "at": "entrega a un juez",
+     "rec": "Recreación"
     },
     {
      "card": {
@@ -147,80 +139,87 @@
       "to": 154,
       "label": "folios"
      },
-     "at": "Ciento cincuenta y cuatro"
+     "at": "ciento cincuenta y cuatro"
     },
     {
      "card": {
       "type": "doc",
       "layout": "pleno",
-      "image": "jobs/informe_uco/archivo/folios/folio033_mariachis.jpg",
-      "title": "Informe UCO 180/2026 · folio 33",
-      "lines": [],
+      "image": "jobs/informe_uco/archivo/folios/folio152_chat_santos_sanchez_22secuencias.jpg",
+      "title": "Informe UCO · folio 152",
+      "lines": [
+       "Lectura dramatizada del informe"
+      ],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.05,
-       0.2,
-       0.9,
-       0.35
+       0.1,
+       0.67,
+       0.8,
+       0.08
       ]
      },
-     "at": "el treinta y tres"
-    }
-   ],
-   "gap": 1.1
-  },
-  {
-   "k": "N",
-   "n": 1,
-   "text": "[lectura] «Me he pasado la tarde con Pedro Sánchez y sus mariachis.»",
-   "url": "jobs/informe_uco/voces/v01.mp3",
-   "shots": [
-    {
-     "card": {
-      "type": "quote",
-      "text": "Me he pasado la tarde con Pedro Sánchez y sus mariachis.",
-      "attrib": "Lectura dramatizada · mensaje de Javier Pérez Dolset · folio 33"
-     }
-    }
-   ],
-   "gap": 2.8
-  },
-  {
-   "k": "N",
-   "n": 0,
-   "text": "[serious] Lo escribe uno de los investigados, a su hermana. Y esa misma semana, un hombre que lo sabe todo sobre este caso lo dice en televisión.",
-   "url": "jobs/informe_uco/voces/v00.mp3",
-   "shots": [
-    {
-     "card": {
-      "type": "doc",
-      "layout": "pleno",
-      "image": "jobs/informe_uco/archivo/folios/folio033_mariachis.jpg",
-      "title": "Folio 33 · mensaje de Dolset a su hermana",
-      "lines": [],
-      "source": "UCO · Audiencia Nacional · DP 150/2025",
-      "focus": [
-       0.12,
-       0.38,
-       0.76,
-       0.06
-      ]
-     },
-     "at": "Lo escribe"
-    },
-    {
-     "card": {
-      "type": "ficha",
-      "name": "Víctor de Aldama",
-      "role": "Empresario · colabora con la justicia, según él mismo"
-     },
-     "at": "un hombre que lo sabe todo"
+     "at": "ponen de manifiesto"
     }
    ],
    "gap": 1.1,
    "clip": [
     0.0,
-    8.647
+    14.051
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] Y en los mensajes de los investigados hay una palabra que se repite. «El one». «Por orden del one». «El one dice que seguir». ¿Quién es el one? En el folio ciento treinta y siete, la UCO responde: las referencias a «el one» lo serían al Presidente del Gobierno.",
+   "url": "jobs/informe_uco/voces/v21.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "«EL ONE»",
+      "sub": "una palabra que se repite en los mensajes"
+     },
+     "at": "una palabra que se repite"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Por orden del one · El one dice que seguir",
+      "attrib": "Según mensajes de Leire Díez"
+     },
+     "at": "Por orden del one"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/ep18_folio137.jpg",
+      "title": "Informe UCO 180/2026 · folio 137",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.22,
+       0.3,
+       0.72,
+       0.095
+      ]
+     },
+     "at": "En el folio ciento treinta y siete"
+    },
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_sanchez.jpg",
+     "at": "Presidente del Gobierno",
+     "lt": [
+      "Pedro Sánchez",
+      "Presidente del Gobierno"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    14.051,
+    16.852
    ]
   },
   {
@@ -243,9 +242,9 @@
   },
   {
    "k": "N",
-   "n": 0,
-   "text": "[serious] Veintidós episodios. Un presidente. Y una pregunta que el informe deja flotando: ¿quién dio la orden?",
-   "url": "jobs/informe_uco/voces/v00.mp3",
+   "n": 18,
+   "text": "[serious] Veintidós episodios. Un informe. Y un apodo que lo cambia todo.",
+   "url": "jobs/informe_uco/voces/v21.mp3",
    "shots": [
     {
      "card": {
@@ -259,17 +258,21 @@
    ],
    "gap": 1.6,
    "clip": [
-    8.647,
-    7.593
+    30.903,
+    5.097
    ]
   },
   {
    "k": "M",
-   "secs": 3.0,
+   "secs": 3.6,
    "shots": [
     {
-     "ai": "jobs/informe_uco/ai/juzgado_pasillo.jpg",
-     "rec": "Recreación"
+     "card": {
+      "type": "capitulo",
+      "kicker": "Informe UCO 180/2026",
+      "title": "EL ONE",
+      "sub": "Veintidós episodios. Un presidente. Según la UCO."
+     }
     }
    ]
   },
@@ -280,9 +283,30 @@
   },
   {
    "k": "N",
-   "n": 2,
-   "text": "[serious] Informe número ciento ochenta de dos mil veintiséis. Unidad Central Operativa, Delincuencia Económica. Diligencias Previas ciento cincuenta de dos mil veinticinco, Audiencia Nacional, juez Pedraz.",
-   "url": "jobs/informe_uco/voces/v02.mp3",
+   "n": 19,
+   "text": "[serious] Vamos por partes, porque esto es más sencillo de lo que parece.",
+   "url": "jobs/informe_uco/voces/v22.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "PASO A PASO",
+      "sub": "sin jerga y sin siglas"
+     },
+     "at": "Vamos por partes"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    4.069
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] La UCO es la unidad de la Guardia Civil que investiga delitos económicos. En una causa de la Audiencia Nacional, que lleva el juez Pedraz, analizó los móviles, los correos y las grabaciones de tres investigados: Leire Díez, Javier Pérez Dolset y Santos Cerdán.",
+   "url": "jobs/informe_uco/voces/v22.mp3",
    "shots": [
     {
      "card": {
@@ -299,7 +323,7 @@
        0.45
       ]
      },
-     "at": "Informe número ciento ochenta"
+     "at": "La UCO es la unidad"
     },
     {
      "card": {
@@ -308,20 +332,12 @@
       "role": "Audiencia Nacional · Diligencias Previas 150/2025"
      },
      "at": "juez Pedraz"
-    }
-   ],
-   "gap": 1.1,
-   "clip": [
-    0.0,
-    11.947
-   ]
-  },
-  {
-   "k": "N",
-   "n": 2,
-   "text": "[serious] Los investigados principales son tres: Leire Díez, Javier Pérez Dolset y Santos Cerdán. Y la UCO ha ordenado lo que encontró en sus móviles, sus correos y sus grabaciones en veintidós secuencias de hechos.",
-   "url": "jobs/informe_uco/voces/v02.mp3",
-   "shots": [
+    },
+    {
+     "ai": "jobs/informe_uco/ai/moviles_analisis.jpg",
+     "at": "los móviles",
+     "rec": "Recreación"
+    },
     {
      "image": "jobs/informe_uco/archivo/img/ret_leire.jpg",
      "at": "Leire Díez",
@@ -332,6 +348,14 @@
      "lt_at": 0.4
     },
     {
+     "card": {
+      "type": "ficha",
+      "name": "Javier Pérez Dolset",
+      "role": "Investigado"
+     },
+     "at": "Javier Pérez Dolset"
+    },
+    {
      "image": "jobs/informe_uco/archivo/img/ret_cerdan.jpg",
      "at": "Santos Cerdán",
      "lt": [
@@ -339,20 +363,123 @@
       "Investigado"
      ],
      "lt_at": 0.4
-    },
-    {
-     "card": {
-      "type": "counter",
-      "to": 22,
-      "label": "secuencias de hechos"
-     },
-     "at": "veintidós secuencias"
     }
    ],
    "gap": 1.1,
    "clip": [
-    11.947,
-    13.0
+    4.069,
+    15.604
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] Lo que encontró lo ordena en veintidós episodios. Veintidós momentos concretos, con fecha, mensajes y documentos, en los que aparece, según la UCO, el Presidente del Gobierno, Pedro Sánchez.",
+   "url": "jobs/informe_uco/voces/v22.mp3",
+   "shots": [
+    {
+     "ai": "jobs/informe_uco/ai/agentes_uco.jpg",
+     "at": "Veintidós momentos",
+     "rec": "Recreación"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Cada episodio trae",
+      "items": [
+       [
+        "una fecha",
+        "mensajes"
+       ],
+       [
+        "documentos",
+        "folios del informe"
+       ]
+      ]
+     },
+     "at": "con fecha"
+    },
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_sanchez.jpg",
+     "at": "Pedro Sánchez",
+     "lt": [
+      "Pedro Sánchez",
+      "Presidente del Gobierno"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    19.673,
+    11.714
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] Un matiz importante: Sánchez no está imputado en esta causa. La propia UCO reconoce que, para investigarlo, haría falta abrir otra investigación, porque es aforado. Y habla siempre en condicional.",
+   "url": "jobs/informe_uco/voces/v22.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "NO IMPUTADO",
+      "sub": "Sánchez, en esta causa"
+     },
+     "at": "no está imputado"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Se requeriría iniciar una investigación sobre esta persona, actualmente aforada.",
+      "attrib": "La UCO · folio 153"
+     },
+     "at": "haría falta abrir"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "CONDICIONAL",
+      "sub": "según el propio informe"
+     },
+     "at": "condicional"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    31.388,
+    11.906
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] Esto es lo que dice el informe. Episodio por episodio.",
+   "url": "jobs/informe_uco/voces/v22.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/informe_uco/archivo/folios/portada_pdf001.jpg",
+      "title": "Informe UCO 180/2026 · portada",
+      "lines": [],
+      "source": "UCO · Audiencia Nacional · DP 150/2025",
+      "focus": [
+       0.0,
+       0.5,
+       1.0,
+       0.5
+      ]
+     },
+     "at": "lo que dice el informe"
+    }
+   ],
+   "gap": 1.4,
+   "clip": [
+    43.294,
+    3.426
    ]
   },
   {
@@ -388,15 +515,6 @@
    "text": "[serious] «Aparente», escribe la UCO. Y habla en condicional: Pedro Sánchez «habría sido al menos uno de los destinatarios y beneficiarios últimos» de la actividad del grupo investigado.",
    "url": "jobs/informe_uco/voces/v02.mp3",
    "shots": [
-    {
-     "image": "jobs/informe_uco/archivo/img/ret_sanchez.jpg",
-     "at": "Pedro Sánchez",
-     "lt": [
-      "Pedro Sánchez",
-      "Presidente del Gobierno"
-     ],
-     "lt_at": 0.4
-    },
     {
      "card": {
       "type": "quote",
@@ -613,13 +731,9 @@
    "url": "jobs/informe_uco/voces/v04.mp3",
    "shots": [
     {
-     "image": "jobs/informe_uco/archivo/img/ret_sanchez.jpg",
-     "at": "Tres días después",
-     "lt": [
-      "Pedro Sánchez",
-      "Presidente del Gobierno"
-     ],
-     "lt_at": 0.4
+     "ai": "jobs/informe_uco/ai/atril_moncloa.jpg",
+     "at": "Sánchez comparece",
+     "rec": "Recreación"
     }
    ],
    "gap": 1.1,
@@ -756,15 +870,6 @@
      "at": "Episodio tres"
     },
     {
-     "image": "jobs/informe_uco/archivo/img/ret_begona.jpg",
-     "at": "Begoña Gómez",
-     "lt": [
-      "Begoña Gómez",
-      "Citada como investigada"
-     ],
-     "lt_at": 0.4
-    },
-    {
      "card": {
       "type": "quote",
       "text": "Para el Presidente: no va a leer más",
@@ -803,12 +908,9 @@
      "at": "Episodio cuatro"
     },
     {
-     "card": {
-      "type": "kw",
-      "word": "LA MÁQUINA DEL FANGO",
-      "sub": "según un audio de Dolset"
-     },
-     "at": "máquina del fango"
+     "ai": "jobs/informe_uco/ai/maquina_fango.jpg",
+     "at": "máquina del fango",
+     "rec": "Recreación"
     }
    ],
    "gap": 1.1,
@@ -839,6 +941,11 @@
       ]
      },
      "at": "Episodio cinco"
+    },
+    {
+     "ai": "jobs/informe_uco/ai/mensaje_movil_noche.jpg",
+     "at": "Pedro S. sabe",
+     "rec": "Recreación"
     },
     {
      "card": {
@@ -989,6 +1096,11 @@
      "at": "Episodio diez"
     },
     {
+     "ai": "jobs/informe_uco/ai/llamada_despacho.jpg",
+     "at": "cuando imputan",
+     "rec": "Recreación"
+    },
+    {
      "image": "jobs/informe_uco/archivo/img/ret_bolanos.jpg",
      "at": "a Bolaños",
      "lt": [
@@ -1034,6 +1146,11 @@
       ]
      },
      "at": "Episodio once"
+    },
+    {
+     "ai": "jobs/informe_uco/ai/puno_mesa.jpg",
+     "at": "puñetazo",
+     "rec": "Recreación"
     },
     {
      "card": {
@@ -1216,6 +1333,11 @@
      "at": "Episodio dieciséis"
     },
     {
+     "ai": "jobs/informe_uco/ai/comite_crisis.jpg",
+     "at": "comité de crisis",
+     "rec": "Recreación"
+    },
+    {
      "card": {
       "type": "doc",
       "layout": "pleno",
@@ -1377,7 +1499,7 @@
     {
      "card": {
       "type": "quote",
-      "text": "Lo hago por el Pesóe y el Gobierno.",
+      "text": "Lo hago por el PSOE y el Gobierno.",
       "attrib": "Según otro mensaje de Leire Díez"
      },
      "at": "Lo hago por"
@@ -1416,6 +1538,11 @@
       ]
      },
      "at": "Episodio veinte"
+    },
+    {
+     "ai": "jobs/informe_uco/ai/sala_declaracion.jpg",
+     "at": "Dos testigos",
+     "rec": "Recreación"
     },
     {
      "card": {
@@ -1470,6 +1597,11 @@
       ]
      },
      "at": "comandante Villalba"
+    },
+    {
+     "ai": "jobs/informe_uco/ai/agentes_uco.jpg",
+     "at": "el uno del partido",
+     "rec": "Recreación"
     }
    ],
    "gap": 1.1,
@@ -1500,6 +1632,11 @@
       ]
      },
      "at": "Episodio veintiuno"
+    },
+    {
+     "ai": "jobs/informe_uco/ai/fiscalia_noche.jpg",
+     "at": "Fiscalía General",
+     "rec": "Recreación"
     }
    ],
    "gap": 1.1,
@@ -1640,7 +1777,7 @@
      "lt_at": 0.4
     },
     {
-     "ai": "jobs/informe_uco/ai/movil_chat.jpg",
+     "ai": "jobs/informe_uco/ai/imac_borrado.jpg",
      "at": "se elimina",
      "rec": "Recreación"
     }
@@ -1862,6 +1999,11 @@
    "text": "[serious] Eso es lo que escribe la UCO. Lo que venga a continuación depende del juez.",
    "url": "jobs/informe_uco/voces/v14.mp3",
    "shots": [
+    {
+     "ai": "jobs/informe_uco/ai/juez_mesa.jpg",
+     "at": "Lo que venga",
+     "rec": "Recreación"
+    },
     {
      "card": {
       "type": "ficha",
@@ -2237,6 +2379,11 @@
    "url": "jobs/informe_uco/voces/v17.mp3",
    "shots": [
     {
+     "ai": "jobs/informe_uco/ai/balanza_justicia.jpg",
+     "at": "no ha pedido imputarlo",
+     "rec": "Recreación"
+    },
+    {
      "card": {
       "type": "kw",
       "word": "2027",
@@ -2304,6 +2451,19 @@
      "ai": "jobs/informe_uco/ai/carcel_exterior.jpg",
      "at": "¿Va a la cárcel",
      "rec": "Recreación"
+    },
+    {
+     "ai": "jobs/informe_uco/ai/juez_mesa.jpg",
+     "at": "Tú decides",
+     "rec": "Recreación"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "PRESUNCIÓN DE INOCENCIA",
+      "sub": "hasta sentencia firme"
+     },
+     "at": "comentarios"
     }
    ],
    "gap": 1.1,
@@ -2311,7 +2471,74 @@
     18.73,
     3.67
    ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Este documental reproduce el contenido de un informe policial y de declaraciones públicas, siempre atribuidos a quienes los hicieron. Nada de lo expuesto prueba la culpabilidad de nadie: todas las personas mencionadas gozan de presunción de inocencia mientras no haya sentencia firme.",
+   "url": "jobs/informe_uco/voces/v23.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "PRESUNCIÓN DE INOCENCIA",
+      "sub": "todas las personas mencionadas"
+     },
+     "at": "presunción de inocencia"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    15.226
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Las escenas marcadas como recreación son ilustraciones, no imágenes reales. Fuentes: informe de la UCO número ciento ochenta de dos mil veintiséis, de la Audiencia Nacional; TRECE; Telemadrid; Informativos Telecinco; La Moncloa; El Confidencial; y Wikimedia Commons.",
+   "url": "jobs/informe_uco/voces/v23.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "RECREACIÓN",
+      "sub": "ilustración, no imagen real"
+     },
+     "at": "recreación"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Fuentes",
+      "items": [
+       [
+        "Informe UCO 180/2026",
+        "Audiencia Nacional"
+       ],
+       [
+        "TRECE",
+        "Telemadrid"
+       ],
+       [
+        "Informativos Telecinco",
+        "La Moncloa"
+       ],
+       [
+        "El Confidencial",
+        "Wikimedia Commons"
+       ]
+      ]
+     },
+     "at": "Fuentes"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    15.226,
+    16.374
+   ]
   }
  ],
- "rev": 1
+ "permitir_rerender": "Feedback de Joaquín 9-12-2026: gancho nuevo con «el one», explicación, título, aviso legal y fuentes, 13 recreaciones nuevas, sin Begoña, PSOE visible, fix de sincronía"
 }

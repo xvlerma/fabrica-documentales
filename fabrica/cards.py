@@ -818,6 +818,12 @@ def lower_third(a, b, out, color=None):
     if b: im.alpha_composite(text_layer(b, fit('corm500i', 40, b, W - 300), CREAM), (144, H - 138))
     im.save(out)
 
+def rec_tag(text, out):
+    """Etiqueta fija de recreación (abajo a la derecha): la imagen no es archivo, es una escena reconstruida."""
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); lab = text_layer(text, font('corm500', 34), CREAM)
+    bx = Image.new('RGBA', (lab.width + 44, lab.height + 24), (0, 0, 0, 170)); im.alpha_composite(bx, (W - 60 - bx.width, H - 60 - bx.height // 2))
+    im.alpha_composite(lab, (W - 82 - lab.width, H - 60 - lab.height // 2 + 2)); im.save(out)
+
 def end_screen(out, bg_path=None, kit=None):
     """Pantalla final DocuVox (fondo para los elementos de YouTube): imagen del propio episodio en B/N, marca y huecos."""
     kit = kit or os.path.join(os.path.dirname(HERE), 'assets', 'brand')

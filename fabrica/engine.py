@@ -693,6 +693,12 @@ def render_shot(sh_, out, workdir):
         ins += ['-loop', '1', '-framerate', str(FPS), '-i', kp]
         chain += f';[{k}:v]format=rgba,fade=t=in:st={a0}:d=0.12:alpha=1,fade=t=out:st={a1 - .3:.2f}:d=0.3:alpha=1[o{k}];[{last}][o{k}]overlay=0:0:shortest=1[b{k}]'
         last = f'b{k}'; k += 1
+    if sp.get('rec'):  # etiqueta «Recreación» visible durante todo el plano (escena reconstruida, no archivo)
+        rp = f'{workdir}/rec_{hashlib.sha1(repr((sp["rec"], THEME_KEY, CODIGO_RENDER)).encode()).hexdigest()[:20]}.png'
+        if not os.path.exists(rp): CARDS.rec_tag(sp['rec'], rp)
+        ins += ['-loop', '1', '-framerate', str(FPS), '-i', rp]
+        chain += f';[{k}:v]format=rgba,fade=t=in:st=0.3:d=0.4:alpha=1[o{k}];[{last}][o{k}]overlay=0:0:shortest=1[b{k}]'
+        last = f'b{k}'; k += 1
     if BRAND.get('mosca') and R['kind'] != 'card':
         ins += ['-loop', '1', '-framerate', str(FPS), '-i', BRAND['mosca']]
         chain += f';[{last}][{k}:v]overlay=0:0:shortest=1[b{k}]'; last = f'b{k}'; k += 1

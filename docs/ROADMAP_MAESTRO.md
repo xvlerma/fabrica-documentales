@@ -73,6 +73,7 @@ Al aceptar el máster de un documental nuevo, Estrategia cierra el título, la m
 
 ### Decisiones que conserva Joaquín
 
+- **EJ22 (9-12-2026):** revisión de restricciones aprobada (libertad creativa, destino privado/publicable, archivo de terceros, vetos y música sujetos a revisión). Decisiones y plan de integración en `docs/PENDIENTES.md` («EJ22 · Revisión de restricciones»); se integra en la reorganización híbrida sin documentos nuevos.
 - Encargar un tema porque quiere hacerlo, aunque los datos favorezcan otra propuesta.
 - Delegar la elección y aceptar o rechazar la recomendación estratégica.
 - Determinar la línea editorial del canal y aceptar el documental modelo.

@@ -43,12 +43,14 @@
   "publicacion": "Subida privada → comprobación → Público: autorizada por Joaquín en su prompt de Fase 0 (9-12-2026) una vez pasadas todas las puertas."
  },
  "revision_cruzada": {
-  "atribucion": "",
-  "detalle": ""
+  "atribucion": "misma_instancia",
+  "detalle": "Una sola instancia (Claude) con varias perspectivas: guion/rigor, coherencia imagen-locución (32 hojas de casting), licencias, tarjetas y sincronía. Sin revisor independiente.",
+  "nota": "Revisión de hojas cast_NN, revision.py y comprobaciones hecha por la misma instancia que montó el episodio; sin segunda instancia ni persona independiente."
  },
  "audio": {
-  "escucha": "",
-  "alcance": ""
+  "escucha": "solo_medido",
+  "alcance": "",
+  "nota": "Mezcla medida (ducking −11,5 dB bajo voz, −29,8 dB en pausas); no escuchada por un humano antes del render. Joaquín puede escucharla en la subida privada antes de pasar a Público."
  },
  "titulo_definitivo": {
   "titulo": "",

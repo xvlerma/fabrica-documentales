@@ -80,39 +80,39 @@
    "title": "El informe"
   },
   {
-   "unit": 15,
+   "unit": 20,
    "title": "Episodio 1: la carta y las reuniones"
   },
   {
-   "unit": 25,
+   "unit": 30,
    "title": "Episodios 2 a 11"
   },
   {
-   "unit": 34,
+   "unit": 39,
    "title": "Episodios 12 a 19"
   },
   {
-   "unit": 42,
+   "unit": 47,
    "title": "Los testigos y la grabación"
   },
   {
-   "unit": 50,
+   "unit": 55,
    "title": "La captura borrada"
   },
   {
-   "unit": 55,
+   "unit": 60,
    "title": "La conclusión"
   },
   {
-   "unit": 62,
+   "unit": 67,
    "title": "Los que hablan"
   },
   {
-   "unit": 77,
+   "unit": 82,
    "title": "Cierre"
   },
   {
-   "unit": 82,
+   "unit": 87,
    "title": "Aviso legal y fuentes"
   }
  ],
@@ -152,10 +152,10 @@
       ],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.1,
-       0.67,
-       0.8,
-       0.08
+       0.03,
+       0.658,
+       0.94,
+       0.104
       ]
      },
      "at": "ponen de manifiesto"
@@ -198,10 +198,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.22,
-       0.3,
-       0.72,
-       0.095
+       0.15,
+       0.288,
+       0.84,
+       0.119
       ]
      },
      "at": "En el folio ciento treinta y siete"
@@ -250,6 +250,14 @@
       "prefix": ""
      },
      "at": "Veintidós episodios"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "UN APODO",
+      "sub": "que lo cambia todo"
+     },
+     "at": "apodo"
     }
    ],
    "gap": 1.6,
@@ -313,10 +321,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
+       0.01,
        0.0,
-       0.0,
-       1.0,
-       0.45
+       0.98,
+       0.462
       ]
      },
      "at": "La UCO es la unidad"
@@ -426,6 +434,130 @@
   },
   {
    "k": "N",
+   "n": 21,
+   "text": "[serious] Antes de seguir, una chuleta para que no te pierdas: quién es quién.",
+   "url": "jobs/informe_uco/voces/v24.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "QUIÉN ES QUIÉN",
+      "sub": "para no perderte"
+     },
+     "at": "chuleta"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    0.0,
+    4.377
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Santos Cerdán: durante años, el número tres del Pesóe. Era su secretario de Organización: el que manejaba la maquinaria del partido. Y también es uno de los investigados en esta causa.",
+   "url": "jobs/informe_uco/voces/v24.mp3",
+   "shots": [
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_cerdan.jpg",
+     "at": "Santos Cerdán",
+     "lt": [
+      "Santos Cerdán",
+      "Exsecretario de Organización del PSOE"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    4.377,
+    11.659
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Leire Díez: la clave de todo esto. Estuvo vinculada al Pesóe y se movía en su órbita. La prensa la bautizó «la fontanera». ¿Por qué? Porque un fontanero es quien arregla las fugas sin que nadie se entere. Y ese es el papel que se le atribuye: resolver problemas en la sombra, a base de llamadas y contactos. En sus mensajes, según la UCO, habla de preparar documentos «para el Presidente del Gobierno».",
+   "url": "jobs/informe_uco/voces/v24.mp3",
+   "shots": [
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_leire.jpg",
+     "at": "Leire Díez",
+     "lt": [
+      "Leire Díez",
+      "Investigada"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "«LA FONTANERA»",
+      "sub": "arregla fugas sin que se note"
+     },
+     "at": "fontanero"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    16.036,
+    25.678
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Javier Pérez Dolset: ¿y qué pinta aquí? Es un empresario, no un político. Pero sus mensajes y grabaciones son una de las fuentes del informe. En ellos habla de reuniones con «su amigo Pedro S.», y llama «el gran jefe» al presidente. Por eso la UCO lo investiga.",
+   "url": "jobs/informe_uco/voces/v24.mp3",
+   "shots": [
+    {
+     "image": "jobs/informe_uco/archivo/img/ret_dolset.jpg",
+     "at": "Javier Pérez Dolset",
+     "lt": [
+      "Javier Pérez Dolset",
+      "Investigado"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "El gran jefe",
+      "attrib": "Dolset sobre Pedro Sánchez · folio 104"
+     },
+     "at": "el gran jefe"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    41.715,
+    17.043
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Tres investigados, un mismo hilo: lo que dicen de él. Ahora sí. Atento a los nombres.",
+   "url": "jobs/informe_uco/voces/v24.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "ATENTO A LOS NOMBRES",
+      "sub": "22 episodios · tres investigados"
+     },
+     "at": "Atento"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    58.758,
+    6.322
+   ]
+  },
+  {
+   "k": "N",
    "n": 19,
    "text": "[serious] Esto es lo que dice el informe. Episodio por episodio.",
    "url": "jobs/informe_uco/voces/v22.mp3",
@@ -439,10 +571,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.0,
-       0.5,
-       1.0,
-       0.5
+       0.01,
+       0.488,
+       0.98,
+       0.507
       ]
      },
      "at": "lo que dice el informe"
@@ -471,10 +603,10 @@
       ],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.1,
-       0.67,
-       0.8,
-       0.08
+       0.03,
+       0.658,
+       0.94,
+       0.104
       ]
      }
     }
@@ -565,12 +697,13 @@
    "url": "jobs/informe_uco/voces/v04.mp3",
    "shots": [
     {
-     "card": {
-      "type": "ficha",
-      "name": "Javier Pérez Dolset",
-      "role": "Investigado"
-     },
-     "at": "Dolset"
+     "image": "jobs/informe_uco/archivo/img/ret_dolset.jpg",
+     "at": "Dolset",
+     "lt": [
+      "Javier Pérez Dolset",
+      "Investigado"
+     ],
+     "lt_at": 0.4
     },
     {
      "image": "jobs/informe_uco/archivo/img/ret_leire.jpg",
@@ -633,10 +766,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.12,
-       0.38,
-       0.76,
-       0.06
+       0.05,
+       0.368,
+       0.9,
+       0.084
       ]
      },
      "at": "la frase del folio"
@@ -794,10 +927,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.17,
-       0.74,
-       0.06
+       0.11,
+       0.158,
+       0.88,
+       0.084
       ]
      },
      "at": "Episodio dos"
@@ -833,10 +966,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.06,
-       0.74,
-       0.1
+       0.11,
+       0.048,
+       0.88,
+       0.124
       ]
      },
      "at": "Episodio tres"
@@ -871,10 +1004,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.48,
-       0.74,
-       0.08
+       0.11,
+       0.468,
+       0.88,
+       0.104
       ]
      },
      "at": "Episodio cuatro"
@@ -906,10 +1039,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.23,
-       0.74,
-       0.08
+       0.11,
+       0.218,
+       0.88,
+       0.104
       ]
      },
      "at": "Episodio cinco"
@@ -949,10 +1082,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.09,
-       0.74,
-       0.08
+       0.11,
+       0.078,
+       0.88,
+       0.104
       ]
      },
      "at": "Episodio seis"
@@ -966,10 +1099,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.26,
-       0.74,
-       0.07
+       0.11,
+       0.248,
+       0.88,
+       0.094
       ]
      },
      "at": "Episodio siete"
@@ -1004,10 +1137,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.28,
-       0.74,
-       0.07
+       0.11,
+       0.268,
+       0.88,
+       0.094
       ]
      },
      "at": "Episodio ocho"
@@ -1021,10 +1154,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.5,
-       0.74,
-       0.06
+       0.11,
+       0.488,
+       0.88,
+       0.084
       ]
      },
      "at": "Episodio nueve"
@@ -1059,10 +1192,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.46,
-       0.74,
-       0.08
+       0.11,
+       0.448,
+       0.88,
+       0.104
       ]
      },
      "at": "Episodio diez"
@@ -1111,10 +1244,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.34,
-       0.74,
-       0.22
+       0.11,
+       0.328,
+       0.88,
+       0.244
       ]
      },
      "at": "Episodio once"
@@ -1159,10 +1292,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.48,
-       0.74,
-       0.09
+       0.11,
+       0.468,
+       0.88,
+       0.114
       ]
      },
      "at": "Episodio doce"
@@ -1197,10 +1330,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.38,
-       0.74,
-       0.08
+       0.11,
+       0.368,
+       0.88,
+       0.104
       ]
      },
      "at": "Episodio trece"
@@ -1241,10 +1374,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.19,
-       0.74,
-       0.07
+       0.11,
+       0.178,
+       0.88,
+       0.094
       ]
      },
      "at": "Episodio catorce"
@@ -1279,10 +1412,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.26,
-       0.74,
-       0.06
+       0.11,
+       0.248,
+       0.88,
+       0.084
       ]
      },
      "at": "Episodio quince"
@@ -1296,10 +1429,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.63,
-       0.74,
-       0.08
+       0.11,
+       0.618,
+       0.88,
+       0.104
       ]
      },
      "at": "Episodio dieciséis"
@@ -1318,10 +1451,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.38,
-       0.74,
-       0.08
+       0.11,
+       0.368,
+       0.88,
+       0.104
       ]
      },
      "at": "Episodio diecisiete"
@@ -1348,10 +1481,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.34,
-       0.74,
-       0.16
+       0.11,
+       0.328,
+       0.88,
+       0.184
       ]
      },
      "at": "Episodio dieciocho"
@@ -1386,10 +1519,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.41,
-       0.74,
-       0.07
+       0.11,
+       0.398,
+       0.88,
+       0.094
       ]
      },
      "at": "Episodio diecinueve"
@@ -1417,10 +1550,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.19,
-       0.74,
-       0.07
+       0.11,
+       0.178,
+       0.88,
+       0.094
       ]
      },
      "at": "La UCO se pregunta"
@@ -1452,10 +1585,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.03,
-       0.74,
-       0.07
+       0.11,
+       0.018,
+       0.88,
+       0.094
       ]
      },
      "at": "Indicaciones"
@@ -1503,10 +1636,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.53,
-       0.74,
-       0.06
+       0.11,
+       0.518,
+       0.88,
+       0.084
       ]
      },
      "at": "Episodio veinte"
@@ -1562,10 +1695,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.19,
-       0.74,
-       0.05
+       0.11,
+       0.178,
+       0.88,
+       0.074
       ]
      },
      "at": "comandante Villalba"
@@ -1597,10 +1730,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.22,
-       0.74,
-       0.08
+       0.11,
+       0.208,
+       0.88,
+       0.104
       ]
      },
      "at": "Episodio veintiuno"
@@ -1632,10 +1765,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.47,
-       0.74,
-       0.09
+       0.11,
+       0.458,
+       0.88,
+       0.114
       ]
      },
      "at": "Y episodio veintidós"
@@ -1672,10 +1805,10 @@
       ],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.18,
-       0.43,
-       0.74,
-       0.06
+       0.11,
+       0.418,
+       0.88,
+       0.084
       ]
      }
     }
@@ -1723,10 +1856,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.1,
-       0.5,
-       0.8,
-       0.2
+       0.03,
+       0.488,
+       0.94,
+       0.224
       ]
      },
      "at": "Cinco de junio"
@@ -1775,10 +1908,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.1,
-       0.53,
-       0.8,
-       0.16
+       0.03,
+       0.518,
+       0.94,
+       0.184
       ]
      },
      "at": "La imagen es esta"
@@ -1821,10 +1954,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.05,
-       0.45,
-       0.9,
-       0.3
+       0.01,
+       0.438,
+       0.98,
+       0.324
       ]
      },
      "at": "Eso es lo que muestra"
@@ -1879,10 +2012,10 @@
       ],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.1,
-       0.37,
-       0.8,
-       0.12
+       0.03,
+       0.358,
+       0.94,
+       0.144
       ]
      }
     }
@@ -1931,10 +2064,10 @@
       ],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.1,
-       0.5,
-       0.8,
-       0.12
+       0.03,
+       0.488,
+       0.94,
+       0.144
       ]
      }
     }
@@ -2307,10 +2440,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
+       0.01,
        0.0,
-       0.0,
-       1.0,
-       0.55
+       0.98,
+       0.562
       ]
      },
      "at": "ciento cincuenta y cuatro"
@@ -2390,10 +2523,10 @@
       "lines": [],
       "source": "UCO · Audiencia Nacional · DP 150/2025",
       "focus": [
-       0.1,
-       0.37,
-       0.8,
-       0.12
+       0.03,
+       0.358,
+       0.94,
+       0.144
       ]
      },
      "at": "Veintidós episodios"
@@ -2512,6 +2645,5 @@
    ]
   }
  ],
- "rev": 1,
- "permitir_rerender": "3er render autorizado por Joaquín (9-12-2026): sync de clips reales (motor), Dolset, quién es quién, zooms de documentos, etiqueta Recreación, sensacionalismo"
+ "permitir_rerender": "4o render: el 3o salió con job.json sin regenerar (faltaban inciso quién es quién, retrato Dolset, zooms anchos); autorizado por Joaquín (9-12-2026)"
 }

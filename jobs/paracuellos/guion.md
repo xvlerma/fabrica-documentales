@@ -36,7 +36,7 @@ Lo que preocupaba a las nuevas autoridades tenía un nombre: la Quinta Columna. 
 
 Aquel miedo no nacía de la nada. Desde el verano, las prisiones madrileñas habían conocido ya la violencia. El veintidós de agosto, una turba asaltó la Modelo y fusiló a una treintena de presos, entre ellos Melquíades Álvarez y Fernando Primo de Rivera. [V11: 22-8-1936 — Muy Interesante, Wikipedia EN] [RETRATO: Melquíades Álvarez, Primo de Rivera si hay]
 
-Las sacas ya habían empezado. El veintinueve de octubre, treinta y dos presos de la cárcel de Ventas fueron fusilados en el cementerio de Aravaca. Entre ellos, el fundador de las JONS, Ramiro Ledesma Ramos. Ledesma habría dicho que lo mataran donde él quisiera, no donde ellos quisieran. [V11b: 29-10-1936 Aravaca, 32 de Ventas — Fundación Disenso; Ledesma 29-10 — Wikipedia EN; la frase: «dicen que» — La Mañana UY: NO locutar como cita, solo como «se cuenta»; Maeztu: fuentes discrepan (Disenso lo sitúa ahí; Muy Interesante, 3-oct a 1-nov) → no afirmar fecha concreta]
+Las sacas ya habían empezado. El veintinueve de octubre, treinta y dos presos de la cárcel de Ventas fueron fusilados en el cementerio de Aravaca. Entre ellos, el fundador de las JONS, Ramiro Ledesma Ramos.
 
 Pero lo que ocurre en noviembre es de otra naturaleza. Ya no es una turba. Son listas, autobuses y órdenes.
 

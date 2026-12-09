@@ -2,15 +2,1286 @@
  "id": "paracuellos",
  "title": "Paracuellos: qué dicen los documentos",
  "channel": "DocuVox",
- "stage": "estrategia",
+ "stage": "cast",
  "perfil": "editorial",
+ "align": true,
+ "align_model": "small",
+ "no_pad": true,
  "reuse": {
-  "max": 1
+  "max": 3,
+  "gap": 300
  },
+ "auto_sfx": {},
+ "sfx_max": 0,
+ "max_shot": 9.5,
+ "partir_largos": false,
+ "min_shot": 1.6,
+ "anchor_lead": 0.1,
+ "theme": {
+  "base": "guerra_moderna",
+  "grade": "neutro",
+  "dim": [
+   158,
+   158,
+   150
+  ]
+ },
+ "music": {
+  "tema": {
+   "url": "assets/musica/albeniz_leyenda_musopen.ogg",
+   "fuente": "wikimedia",
+   "title": "Asturias (Leyenda), Suite española op. 47 — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación de Musopen",
+   "license": "Dominio público",
+   "page": "https://commons.wikimedia.org/wiki/File:Isaac_Albeniz_-_suite_espanola_op._47_-_leyenda.ogg",
+   "revisado": true
+  },
+  "capitulo": {
+   "url": "assets/musica/granados_goyescas_intermezzo_usmb.ogg",
+   "fuente": "wikimedia",
+   "title": "Intermezzo de Goyescas — Enrique Granados",
+   "credit": "Enrique Granados (composición) · U.S. Marine Band",
+   "license": "Dominio público (obra del Gobierno de EE. UU.)",
+   "page": "https://commons.wikimedia.org/wiki/File:Intermezzo_from_Goyescas_-_U.S._Marine_Band.ogg",
+   "revisado": true
+  },
+  "tension": {
+   "url": "assets/musica/albeniz_rondena_iberia.ogg",
+   "fuente": "wikimedia",
+   "title": "Rondeña (Iberia) — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación CC0",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Albéniz_-_Rondeña_from_Iberia.ogg",
+   "revisado": true
+  }
+ },
+ "audio": {
+  "voice_db": -20,
+  "bed_db": {},
+  "inter_db": -22,
+  "pause_stretch": 1.0,
+  "pause_cap": 1.0,
+  "gap_n": 1.1,
+  "gap_q": 1.0,
+  "duck": {
+   "up": -21,
+   "down": -29.5,
+   "attack": 0.3,
+   "release": 1.1,
+   "hold": 0.5,
+   "nivelar_k": 1.0,
+   "max_boost": 15,
+   "trim": {
+    "capitulo": 1.5,
+    "tension": 0.5
+   }
+  }
+ },
+ "tempo": 1.0,
+ "parts": 3,
+ "codec": "hevc",
+ "max_kbps": 750,
+ "audio_kbps": "112k",
+ "intro": [
+  "assets/intro/docuvox.mp4"
+ ],
+ "seed": 1936,
+ "seguro": true,
+ "chapters": [
+  {
+   "unit": 1,
+   "title": "Madrid, 7 de noviembre de 1936"
+  },
+  {
+   "unit": 2,
+   "title": "Madrid en noviembre del 36"
+  },
+  {
+   "unit": 3,
+   "title": "Las sacas: lo que consta"
+  },
+  {
+   "unit": 5,
+   "title": "El testimonio de Schlayer"
+  },
+  {
+   "unit": 10,
+   "title": "¿Qué dicen los documentos?"
+  },
+  {
+   "unit": 11,
+   "title": "La Dirección General de Seguridad"
+  },
+  {
+   "unit": 12,
+   "title": "Lo que leía el madrileño"
+  },
+  {
+   "unit": 13,
+   "title": "El problema del acta"
+  },
+  {
+   "unit": 15,
+   "title": "La cifra"
+  },
+  {
+   "unit": 19,
+   "title": "La responsabilidad: Carrillo y la Junta"
+  },
+  {
+   "unit": 24,
+   "title": "Melchor Rodríguez"
+  },
+  {
+   "unit": 29,
+   "title": "Lo que sabemos y lo que no"
+  }
+ ],
+ "units": [
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 0,
+   "text": "[serious] Madrid. Siete de noviembre de mil novecientos treinta y seis. Todavía no ha amanecido. En la puerta de la cárcel Modelo esperan autobuses de la Sociedad Madrileña de Tranvías. Un funcionario lee nombres de una lista. A muchos presos les dicen que van a ser trasladados. A otros, que quedan en libertad. Muchos no llegarán nunca a ese destino. Esa misma mañana, en los campos de Paracuellos del Jarama y de Torrejón de Ardoz, empieza una de las mayores matanzas cometidas en territorio republicano durante la Guerra Civil, en palabras del historiador Paul Preston. En cuatro semanas, entre el siete de noviembre y el cuatro de diciembre, salen treinta y tres sacas de las cárceles de Madrid. Veintitrés terminan en asesinatos. ¿Cuántos murieron? ¿Quién firmó las órdenes? ¿Quién lo sabía? ¿Y quién, por fin, lo detuvo? Esta película no te pide que creas a nadie. Te enseña qué dicen los documentos. Y también lo que todavía no dicen.",
+   "url": "jobs/paracuellos/voces/v00.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "7 de noviembre de 1936",
+      "role": "Madrid · cárcel Modelo · antes del amanecer"
+     },
+     "at": "Madrid."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_02.jpg",
+     "at": "Todavía no ha amanecido."
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/modelo_c2.jpg",
+     "at": "Un funcionario lee nombres de una "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_07.jpg",
+     "at": "A otros, que quedan en libertad."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_26.jpg",
+     "at": "Esa misma mañana, en los campos de"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_08.jpg",
+     "at": "y de Torrejón de Ardoz, empieza un"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_07__l.jpg",
+     "at": "en territorio republicano durante "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_08__r.jpg",
+     "at": "En cuatro semanas, entre el siete "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_02__r.jpg",
+     "at": "y el cuatro de diciembre, salen tr"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_02__l.jpg",
+     "at": "Veintitrés terminan en asesinatos."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_07__r.jpg",
+     "at": "¿Quién lo sabía?"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_26__l.jpg",
+     "at": "Te enseña qué dicen los documentos"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Para entender Paracuellos hay que entender Madrid en noviembre del treinta y seis. Las columnas de Franco están a las puertas de la capital. El Gobierno de Largo Caballero decide marcharse a Valencia en la noche del seis al siete. Deja atrás una ciudad con miles de presos políticos en sus cárceles. Preston habla de unos ocho mil. Eran militares, falangistas, sacerdotes, políticos de derechas y gente detenida solo por sospecha. Y deja una Junta de Defensa de Madrid, presidida por el general José Miaja. La Consejería de Orden Público queda en manos de un joven dirigente de las Juventudes Socialistas Unificadas, recién llegado al Partido Comunista. Santiago Carrillo tiene veintiún años. Lo que preocupaba a las nuevas autoridades tenía un nombre: la Quinta Columna. El temor de que los presos, si las tropas entraban en Madrid, se sumaran a ellas desde dentro. Aquel miedo no nacía de la nada. Desde el verano, las prisiones madrileñas habían conocido ya la violencia. El veintidós de agosto, una turba asaltó la Modelo y fusiló a una treintena de presos, entre ellos Melquíades Álvarez y Fernando Primo de Rivera. Las sacas ya habían empezado. El veintinueve de octubre, treinta y dos presos de la cárcel de Ventas fueron fusilados en el cementerio de Aravaca. Entre ellos, el fundador de las JONS, Ramiro Ledesma Ramos. Pero lo que ocurre en noviembre es de otra naturaleza. Ya no es una turba. Son listas, autobuses y órdenes.",
+   "url": "jobs/paracuellos/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_01.jpg",
+     "at": "Para entender Paracuellos hay que "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_28.jpg",
+     "at": "Las columnas de Franco están a las"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/largo_caballero_ret.jpg",
+     "lt": [
+      "Francisco Largo Caballero",
+      "Presidente del Gobierno de la República"
+     ],
+     "lt_at": 0.3,
+     "at": "Largo Caballero decide marcharse a"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_03.jpg",
+     "at": "Deja atrás una ciudad con miles de"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_24.jpg",
+     "at": "Preston habla de unos ocho mil."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_11.jpg",
+     "at": "Eran militares, falangistas, sacer"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/miaja_ret.jpg",
+     "lt": [
+      "José Miaja",
+      "Presidente de la Junta de Defensa de Madrid"
+     ],
+     "lt_at": 0.3,
+     "at": "Miaja. La Consejería de Orden Públ"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_12.jpg",
+     "at": "La Consejería de Orden Público que"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_22.jpg",
+     "at": "dirigente de las Juventudes Social"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_29.jpg",
+     "at": "Santiago Carrillo tiene veintiún a"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_01__l.jpg",
+     "at": "El temor de que los presos, si las"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_28__r.jpg",
+     "at": "Aquel miedo no nacía de la nada."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_03__l.jpg",
+     "at": "El veintidós de agosto, una turba "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_24__r.jpg",
+     "at": "y fusiló a una treintena de presos"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_01__r.jpg",
+     "at": "Las sacas ya habían empezado."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_28__l.jpg",
+     "at": "y dos presos de la cárcel de Venta"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_03__r.jpg",
+     "at": "Entre ellos, el fundador de las JO"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_24__l.jpg",
+     "at": "Pero lo que ocurre en noviembre es"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_11__l.jpg",
+     "at": "Ya no es una turba."
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] El siete de noviembre salen de las cárceles de Madrid entre mil cuatrocientos y mil quinientos presos. De la Modelo, más de novecientos. De San Antón, ciento setenta y cinco. De Porlier, entre ciento ochenta y doscientos. De Ventas, cerca de doscientos. Los suben a autobuses. Los llevan por la carretera de Barcelona, hacia el este. A Paracuellos del Jarama, a un arroyo. A Torrejón de Ardoz, al soto de Aldovea. Al día siguiente, una nueva saca de la Modelo, con cuatrocientas catorce personas, termina en el Soto de Aldovea, según la cronología que recoge Hispanopedia a partir de Ruiz. Existe una estimación del primer día. Dos investigadores de línea conservadora, Romero Samper y Ezpeleta, cuentan unos mil cuarenta y cuatro asesinados el siete de noviembre. Es una cifra que otros historiadores no han confirmado. Nadie en la ciudad sabe todavía lo que ha pasado. Pero alguien empieza a atar cabos. Un diplomático.",
+   "url": "jobs/paracuellos/voces/v02.mp3",
+   "shots": [
+    {
+     "image": "jobs/paracuellos/archivo/img/modelo_c1.jpg",
+     "at": "El siete de noviembre salen de las"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/modelo_c5.jpg",
+     "at": "De la Modelo, más de novecientos."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_25.jpg",
+     "at": "De Porlier, entre ciento ochenta y"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/autobus_tranvias_c0.jpg",
+     "at": "Los suben a autobuses."
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/modelo_c0.jpg",
+     "at": "A Paracuellos del Jarama, a un arr"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_08__l.jpg",
+     "at": "Al día siguiente, una nueva saca d"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_25__l.jpg",
+     "at": "según la cronología que recoge His"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_25__r.jpg",
+     "at": "Existe una estimación del primer d"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/modelo_c1.jpg",
+     "at": "y Ezpeleta, cuentan unos mil cuare"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/modelo_c5.jpg",
+     "at": "Es una cifra que otros historiador"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_08.jpg",
+     "at": "Pero alguien empieza a atar cabos."
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 30.0
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Félix Schlayer es un ingeniero alemán que representa a Noruega en Madrid. Al estallar la guerra, con el embajador de vacaciones, se hace cargo de la legación. Busca a un conocido detenido. Así llega hasta las fosas. Schlayer lo cuenta años después en un libro, *Diplomático en el Madrid rojo*. Es un testimonio valioso. Pero no imparcial: Schlayer era un hombre conservador y simpatizaba con las derechas. Hay que leerlo con eso presente. Avisa al encargado de negocios de Argentina, Edgardo Pérez Quesada, que decide comprobarlo y escribe un informe a sus superiores.",
+   "url": "jobs/paracuellos/voces/v03.mp3",
+   "shots": [
+    {
+     "image": "jobs/paracuellos/archivo/img/schlayer_ret.jpg",
+     "lt": [
+      "Félix Schlayer",
+      "Cónsul de Noruega en Madrid"
+     ],
+     "lt_at": 0.3,
+     "at": "Schlayer es un ingeniero alemán qu"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_13.jpg",
+     "at": "Al estallar la guerra, con el emba"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_09.jpg",
+     "at": "Busca a un conocido detenido."
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/paracuellos_cementerio_c0.jpg",
+     "at": "Schlayer lo cuenta años después en"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_10.jpg",
+     "at": "Es un testimonio valioso."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_13__l.jpg",
+     "at": "Hay que leerlo con eso presente."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_13__r.jpg",
+     "at": "que decide comprobarlo y escribe u"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] «No vi los cadáveres.»",
+   "url": "jobs/paracuellos/voces/v04.mp3",
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_09__r.jpg",
+     "at": "«No vi los cadáveres.»"
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Esto escribe Pérez Quesada. Pero añade que percibió el olor de la descomposición y que los vecinos le hablaron de varios centenares de personas enterradas. Es un testimonio honesto en sus límites. Pérez Quesada no dice que lo vio. Dice qué le contaron y qué olió. Eso también es información. El trece de noviembre llega a una finca de Torrejón el médico suizo Georges Henny, delegado del Comité Internacional de la Cruz Roja. Henny redacta un informe confidencial para la Cruz Roja.",
+   "url": "jobs/paracuellos/voces/v05.mp3",
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_10__l.jpg",
+     "at": "Esto escribe Pérez Quesada."
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/paracuellos_cementerio_c4.jpg",
+     "at": "que los vecinos le hablaron de var"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_09__l.jpg",
+     "at": "Es un testimonio honesto en sus lí"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_10__r.jpg",
+     "at": "Dice qué le contaron y qué olió."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_10__l.jpg",
+     "at": "El trece de noviembre llega a una "
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/henny_ret.jpg",
+     "lt": [
+      "Georges Henny",
+      "Delegado del Comité Internacional de la Cruz Roja"
+     ],
+     "lt_at": 0.3,
+     "at": "Henny, delegado del Comité Interna"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/paracuellos_cementerio_c4.jpg",
+     "at": "Henny redacta un informe confidenc"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_16.jpg"
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 60.0
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Aquí llega la pregunta que da título a esta película. ¿Qué dicen los documentos? Primero, lo que sí consta. Los presos salían con listas y con notificaciones de traslado o de libertad, con el membrete de la Dirección General de Seguridad. Algunas llevaban la firma de Segundo Serrano Poncela, delegado de Orden Público. Preston cuenta que Serrano Poncela firmó órdenes de «liberación» desde el veintiséis de noviembre. Dos de esas órdenes, con veintiséis y ciento seis nombres, se publicaron en la Causa General, el gran sumario que el régimen de Franco abrió después de la guerra. Todos los nombres de esas listas aparecen entre los asesinados. Segundo, lo que se discute. Existe un acta de una reunión del siete de noviembre entre las Juventudes Socialistas Unificadas y la CNT. Según la transcripción que dio a conocer el periodista Martínez Reverte, el acta decía «ejecución inmediata. Cubriendo la responsabilidad». Pero el historiador Jesús Salgado sostiene que ese documento era un borrador sin firmar, y que la transcripción omitía palabras. Dos lecturas de un mismo papel. Y tercero, lo que no sabemos. Hasta donde alcanza lo que se ha publicado, no conocemos una orden general, firmada por un responsable político concreto, que diga «matad a los presos». Lo que hay son listas y notificaciones, testigos y fosas.",
+   "url": "jobs/paracuellos/voces/v06.mp3",
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_06.jpg",
+     "at": "Aquí llega la pregunta que da títu"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_17.jpg",
+     "at": "¿Qué dicen los documentos?"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_30.jpg",
+     "at": "Los presos salían con listas y con"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/gaceta_republica_c1.jpg",
+     "at": "con el membrete de la Dirección Ge"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/serrano_poncela_ret.jpg",
+     "lt": [
+      "Segundo Serrano Poncela",
+      "Delegado de Orden Público"
+     ],
+     "lt_at": 0.3,
+     "at": "Serrano Poncela, delegado de Orden"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_06__l.jpg",
+     "at": "Preston cuenta que Serrano Poncela"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_17__r.jpg",
+     "at": "Dos de esas órdenes, con veintiséi"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/gaceta_republica_c2.jpg",
+     "at": "que el régimen de Franco abrió des"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_30__l.jpg",
+     "at": "Todos los nombres de esas listas a"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_06__r.jpg",
+     "at": "Segundo, lo que se discute."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_17__l.jpg",
+     "at": "Existe un acta de una reunión del "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_30__r.jpg",
+     "at": "Según la transcripción que dio a c"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_16__l.jpg",
+     "at": "Cubriendo la responsabilidad»."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_16__r.jpg",
+     "at": "sin firmar, y que la transcripción"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_16.jpg",
+     "at": "Y tercero, lo que no sabemos."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_06.jpg",
+     "at": "Hasta donde alcanza lo que se ha p"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_17.jpg",
+     "at": "que diga «matad a los presos»."
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Los papeles no caen del cielo. Alguien los firma. Y en aquel noviembre, quien firmaba era la Dirección General de Seguridad. Al frente de ella estaba, desde julio, Manuel Muñoz Martínez, un militar y diputado republicano. Y por encima de él, en el Gobierno, el ministro de la Gobernación: el socialista Ángel Galarza, en el cargo desde el cuatro de septiembre. Según la Fundación Disenso, desde mediados de agosto el ministro y el director general permitieron que milicianos entraran en las cárceles a hacer registros, y no tomaron medidas cuando los funcionarios avisaron. Es la lectura de una fundación de orientación conservadora. El diplomático argentino Pérez Quesada escribió que el director de la Modelo y un subdirector de Seguridad hicieron todo lo posible por aplazar la salida de los presos, porque temían una matanza. Y señala, en su informe, que la orden de firmar aquello habría partido de Muñoz Martínez la noche del seis al siete, la misma en que él y el Gobierno se marchaban hacia Valencia. Para el historiador Ruiz, la red de asesinatos no obedecía a un plan previo. La forjaron organizaciones del Frente Popular junto con una Dirección General de Seguridad ya depurada. El comité que actuaba lo hizo por iniciativa propia. Pero recibió después la legitimación de Galarza y Muñoz, en forma de órdenes de evacuación. Es decir: según esta lectura, ni una orden única desde arriba, ni un simple desborde desde abajo. Una cadena. Y los documentos que sobreviven son, sobre todo, los últimos eslabones.",
+   "url": "jobs/paracuellos/voces/v07.mp3",
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_14.jpg",
+     "at": "Los papeles no caen del cielo."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_18.jpg",
+     "at": "Y en aquel noviembre, quien firmab"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_05.jpg",
+     "at": "Al frente de ella estaba, desde ju"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_14__l.jpg",
+     "at": "Y por encima de él, en el Gobierno"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_18__l.jpg",
+     "at": "Gobernación: el socialista Ángel G"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_14__r.jpg",
+     "at": "Según la Fundación Disenso, desde "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_18__r.jpg",
+     "at": "que milicianos entraran en las cár"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_05__l.jpg",
+     "at": "Es la lectura de una fundación de "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_05__r.jpg",
+     "at": "El diplomático argentino Pérez Que"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_30__r.jpg",
+     "at": "y un subdirector de Seguridad hici"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_14.jpg",
+     "at": "aplazar la salida de los presos, p"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_18.jpg",
+     "at": "Y señala, en su informe,"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_16__l.jpg",
+     "at": "Martínez la noche del seis al siet"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_05.jpg",
+     "at": "que él y el Gobierno se marchaban "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_06__r.jpg",
+     "at": "Para el historiador Ruiz, la red d"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_17__l.jpg",
+     "at": "La forjaron organizaciones del Fre"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_14__l.jpg",
+     "at": "El comité que actuaba lo hizo por "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_18__l.jpg",
+     "at": "Pero recibió después la legitimaci"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_14__r.jpg",
+     "at": "Es decir: según esta lectura, ni u"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_18__r.jpg",
+     "at": "Una cadena."
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Mientras tanto, ¿qué leía el madrileño? El nueve de noviembre, la prensa anuncia la constitución de la Junta de Defensa. Miaja la preside; Carrillo, de Orden Público. El diez, otro diario recoge que el consejero de Orden Público, Carrillo, ha visitado en nombre de la Junta al pleno del Tribunal Supremo. El doce, la prensa informa de que el cuerpo diplomático, reunido el día diez, ha ofrecido a la Junta su colaboración para cualquier cometido útil al pueblo de Madrid, y especialmente, en lo relativo a la seguridad de la población civil. En las portadas que hemos podido consultar, nada habla de las sacas. Titulares de guerra, de resistencia, de la Junta.",
+   "url": "jobs/paracuellos/voces/v08.mp3",
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_15.jpg",
+     "at": "Mientras tanto, ¿qué leía el madri"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/autobus_tranvias_c1.jpg",
+     "at": "Miaja la preside; Carrillo, de Ord"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_15__l.jpg",
+     "at": "que el consejero de Orden Público,"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_15__r.jpg",
+     "at": "El doce, la prensa informa de"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_05__l.jpg",
+     "at": "que el cuerpo diplomático, reunido"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_15.jpg",
+     "at": "para cualquier cometido útil al pu"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_14__r.jpg",
+     "at": "En las portadas que hemos podido c"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/autobus_tranvias_c1.jpg",
+     "at": "Titulares de guerra, de resistenci"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Volvamos al acta del siete de noviembre, la de la «ejecución inmediata». Hay un problema de cronología que los críticos con la tesis de Martínez Reverte señalan desde hace años. Según el texto del libro, la decisión de fusilar a los presos se tomó a las diez y media del ocho de noviembre. Pero, como han indicado entre otros Ian Gibson y Javier Cervera, a esa hora los presos de la primera saca llevaban muertos más de un día. Quienes sostienen que la CNT no tuvo participación añaden otro argumento: en el acta no figuran los nombres de los presentes. Un mismo papel. Tres historiadores. Y ninguno puede probar lo que el papel no dice.",
+   "url": "jobs/paracuellos/voces/v09.mp3",
+   "shots": [
+    {
+     "image": "jobs/paracuellos/archivo/img/milicianos_madrid_c2.jpg",
+     "at": "Volvamos al acta del siete de novi"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_05__r.jpg",
+     "at": "Hay un problema de cronología que "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_16__r.jpg",
+     "at": "Según el texto del libro, la decis"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_06__l.jpg",
+     "at": "y media del ocho de noviembre."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_17__r.jpg",
+     "at": "y Javier Cervera, a esa hora los p"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_15__l.jpg",
+     "at": "Quienes sostienen que la CNT no tu"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_15__r.jpg",
+     "at": "argumento: en el acta no figuran l"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_06.jpg",
+     "at": "Un mismo papel."
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B"
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[serious] La cifra es una de las grandes discusiones. Paul Preston calcula entre dos mil doscientos y dos mil quinientos ejecutados desde el siete de noviembre. Julián Casanova habla de dos mil setecientos. Hugh Thomas y Antony Beevor, de unos dos mil. Javier Cervera, de más de dos mil. Ricardo de la Cierva, en mil novecientos setenta y dos, dio dos mil setecientos cincuenta.",
+   "url": "jobs/paracuellos/voces/v10.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 2500,
+      "label": "ejecutados desde el 7 de noviembre · estimación de Preston (2.200–2.500)"
+     },
+     "at": "La cifra es una de las grandes dis"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_30__l.jpg",
+     "at": "Paul Preston calcula entre dos mil"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_16.jpg",
+     "at": "Julián Casanova habla de dos mil s"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_18__r.jpg",
+     "at": "Javier Cervera, de más de dos mil."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_16__l.jpg",
+     "at": "Ricardo de la Cierva, en mil novec"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] En la divulgación aparecen cifras más altas, de hasta cinco mil. Los historiadores no las respaldan. ¿Por qué esa diferencia? Cervera ha explicado que algunas listas antiguas incluyen nombres repetidos, y también víctimas de sacas anteriores al siete de noviembre. Entre ellas, a Ramiro Ledesma, muerto el veintinueve de octubre. Y hay un dato más: según Cervera, casi todas las ejecuciones en la capital, el noventa y siete coma seis por ciento, se produjeron antes de la Navidad de mil novecientos treinta y seis. Sea cual sea la cifra exacta, hablamos de más de dos mil personas. Muertas sin juicio, en cuatro semanas.",
+   "url": "jobs/paracuellos/voces/v11.mp3",
+   "shots": [
+    {
+     "image": "jobs/paracuellos/archivo/img/paracuellos_cementerio_c5.jpg",
+     "at": "En la divulgación aparecen cifras "
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/paracuellos_cementerio_c1.jpg",
+     "at": "Los historiadores no las respaldan"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/paracuellos_cementerio_c2.jpg",
+     "at": "y también víctimas de sacas anteri"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_10__r.jpg",
+     "at": "Entre ellas, a Ramiro Ledesma, mue"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_09.jpg",
+     "at": "Y hay un dato más: según Cervera, "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_10.jpg",
+     "at": "y siete coma seis por ciento, se p"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_13.jpg",
+     "at": "Sea cual sea la cifra exacta, habl"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_09__l.jpg",
+     "at": "Muertas sin juicio, en cuatro sema"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_05.jpg"
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Esta es la parte más discutida. Y la que más importa. Santiago Carrillo era consejero de Orden Público de la Junta. Desde su departamento dependía la Dirección General de Seguridad, que emitía las notificaciones. Preston escribe que Carrillo decidía en última instancia sobre las liberaciones, aunque las órdenes de evacuación no las firmó él. Para los historiadores críticos con él, eso basta. Ricardo de la Cierva dedicó a Carrillo un libro entero, *Carrillo miente*, y señala en él trece falsedades en sus memorias. Pero Preston no lo ve tan sencillo. Considera que señalar a Carrillo como único responsable es incongruente, porque la responsabilidad fue compartida entre varias personas e instancias: Miaja, el general Vicente Rojo, el cónsul soviético Gorev, el Partido Comunista y los asesores soviéticos. Y añade que Carrillo no queda por eso exento de culpa: tomó decisiones y sabía lo que ocurría con los presos. Hugh Thomas, por su parte, pensaba que el responsable más probable era Serrano Poncela, y no Carrillo. Y no todos creen en una trama soviética. El historiador Ruiz, que rechaza esa tesis, sostiene que fue una matanza de españoles contra españoles, nacida de la reunión del siete de noviembre. ¿Qué dijo el propio Carrillo? Según la cronología de Hispanopedia, el once de noviembre la Junta de Defensa dio por suspendida la evacuación de presos. Pero las sacas volvieron el dieciocho de noviembre. Y continuaron hasta el tres de diciembre. En sus memorias póstumas, publicadas dos meses después de su muerte, Carrillo no niega las muertes. Escribe:",
+   "url": "jobs/paracuellos/voces/v12.mp3",
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_22__l.jpg",
+     "at": "Esta es la parte más discutida."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_04.jpg",
+     "at": "Santiago Carrillo era consejero de"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_23.jpg",
+     "at": "Desde su departamento dependía la "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_04__r.jpg",
+     "at": "Preston escribe que Carrillo decid"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_23__l.jpg",
+     "at": "liberaciones, aunque las órdenes d"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_04__l.jpg",
+     "at": "Para los historiadores críticos co"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_23__r.jpg",
+     "at": "y señala en él trece falsedades en"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_30.jpg",
+     "at": "Considera que señalar a Carrillo c"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_03__r.jpg",
+     "at": "porque la responsabilidad fue comp"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_25__l.jpg",
+     "at": "Vicente Rojo, el cónsul soviético "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_30__r.jpg",
+     "at": "Y añade que Carrillo no queda por "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_22__l.jpg",
+     "at": "y sabía lo que ocurría con los pre"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/serrano_poncela_ret.jpg",
+     "lt": [
+      "Segundo Serrano Poncela",
+      "Delegado de Orden Público"
+     ],
+     "lt_at": 0.3,
+     "at": "Serrano Poncela, y no Carrillo. Y "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_04.jpg",
+     "at": "Y no todos creen en una trama sovi"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_23.jpg",
+     "at": "que fue una matanza de españoles c"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_04__r.jpg",
+     "at": "¿Qué dijo el propio Carrillo?"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_23__l.jpg",
+     "at": "Junta de Defensa dio por suspendid"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_04__l.jpg",
+     "at": "Pero las sacas volvieron el diecio"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_23__r.jpg",
+     "at": "Y continuaron hasta el tres de dic"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/carrillo_tardio_ret.jpg",
+     "lt": [
+      "Santiago Carrillo",
+      "Consejero de Orden Público en 1936 · foto de décadas después"
+     ],
+     "lt_at": 0.3,
+     "at": "Carrillo no niega las muertes. Esc"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_30.jpg",
+     "at": "Escribe:"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] «Así es como yo imagino lo que sucedió.»",
+   "url": "jobs/paracuellos/voces/v13.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Así es como yo imagino lo que sucedió.",
+      "attrib": "Santiago Carrillo · memorias póstumas"
+     },
+     "at": "«Así es como yo imagino lo que suc"
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Y atribuye lo ocurrido a redes de justicia popular que querían eliminar fascistas, a las que se sumaron gentes llegadas de zonas ya perdidas. Dice también que se quedó casi en estado de coma al enterarse, y que propuso pedir al Gobierno en Valencia una investigación. Quien critica a Carrillo ve en ese relato una forma de distanciarse. Quien lo defiende ve en él a un joven desbordado por una situación que no controlaba. Los documentos, hoy, no zanjan esa discusión. Y está Miaja, que presidía la Junta. El diario El Debate sostiene que conocía lo que ocurría y no hizo nada por impedirlo. Es una de las lecturas; no la única.",
+   "url": "jobs/paracuellos/voces/v14.mp3",
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_12__l.jpg",
+     "at": "Y atribuye lo ocurrido a redes de "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_12__r.jpg",
+     "at": "que querían eliminar fascistas, a "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_11__r.jpg",
+     "at": "Dice también que se quedó casi en "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_29__l.jpg",
+     "at": "y que propuso pedir al Gobierno en"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_29__r.jpg",
+     "at": "Quien critica a Carrillo ve en ese"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_12.jpg",
+     "at": "Quien lo defiende ve en él a un jo"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_11.jpg",
+     "at": "Los documentos, hoy, no zanjan esa"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_29.jpg",
+     "at": "El diario El Debate sostiene que c"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_28.jpg",
+     "at": "Es una de las lecturas; no la únic"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_21.jpg"
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 100.0
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Y ahora, la parte de esta historia que casi nadie cuenta. Melchor Rodríguez García nació en Sevilla, en Triana, en mil ochocientos noventa y tres. Había sido torero. Era anarquista, de la CNT. Tras las sacas del siete y el ocho de noviembre, el presidente del Tribunal Supremo y un abogado piden por telegrama que se le encargue de las prisiones de Madrid. El nueve o el diez de noviembre se hace cargo de ellas, de forma no oficial. Del diez al diecisiete de noviembre, no hay sacas. Cuando llega a las cárceles, según el relato que de él se hace, impone una norma tajante: nadie sale de noche. Pero el catorce de noviembre, tras tres horas de violenta discusión con el ministro de Justicia, García Oliver, según el propio Rodríguez, dimite. Y el dieciocho vuelven las sacas. Rodríguez viaja a Valencia. Y el uno de diciembre, el Ministerio de Justicia dicta una orden que se publica en la Gaceta de la República el tres de diciembre, en la página ochocientos cincuenta y nueve.",
+   "url": "jobs/paracuellos/voces/v15.mp3",
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_20.jpg",
+     "at": "Y ahora, la parte de esta historia"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/melchor_ret.jpg",
+     "lt": [
+      "Melchor Rodríguez García",
+      "Delegado especial de Prisiones"
+     ],
+     "lt_at": 0.3,
+     "at": "Melchor Rodríguez García nació en "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_19.jpg",
+     "at": "Había sido torero."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_21__l.jpg",
+     "at": "Tras las sacas del siete y el ocho"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_20__l.jpg",
+     "at": "y un abogado piden por telegrama q"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_19__r.jpg",
+     "at": "El nueve o el diez de noviembre se"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_21__r.jpg",
+     "at": "Del diez al diecisiete de noviembr"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_20__r.jpg",
+     "at": "que de él se hace, impone una norm"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_19__l.jpg",
+     "at": "Pero el catorce de noviembre, tras"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/garcia_oliver_ret.jpg",
+     "lt": [
+      "Juan García Oliver",
+      "Ministro de Justicia"
+     ],
+     "lt_at": 0.3,
+     "at": "García Oliver, según el propio Rod"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_21.jpg",
+     "at": "Y el dieciocho vuelven las sacas."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_24__l.jpg",
+     "at": "Y el uno de diciembre, el Minister"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_20.jpg",
+     "at": "que se publica en la Gaceta de la "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_19.jpg",
+     "at": "tres de diciembre, en la página oc"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] «Que se cree el cargo de Delegado especial de la Dirección general de Prisiones.» «Designar para dicha Delegación especial de la Dirección general de Prisiones a don Melchor Rodríguez García.»",
+   "url": "jobs/paracuellos/voces/v16.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Que se cree el cargo de Delegado especial de la Dirección general de Prisiones.",
+      "attrib": "Gaceta de la República · 3-12-1936, p. 859"
+     },
+     "at": "«Que se cree el cargo de Delegado "
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Designar para dicha Delegación especial de la Dirección general de Prisiones a don Melchor Rodríguez García.",
+      "attrib": "Gaceta de la República · 3-12-1936, p. 859"
+     },
+     "at": "«Designar para dicha Delegación es"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] El tercer punto de esa misma orden obliga al director general de Seguridad y a los directores de las prisiones de Madrid a colaborar con él. El cuatro de diciembre, las sacas terminan. Para siempre. El ocho de diciembre, tras un bombardeo sobre la población, una multitud armada quiere vengarse en la cárcel de Alcalá de Henares. Rodríguez se enfrenta a ella casi solo. Una placa en Alcalá lo recuerda como salvador de mil quinientos treinta y dos presos. Al final de la guerra, los vencedores lo condenaron a veinte años de cárcel. Sus amigos del bando contrario se movieron para ayudarle. Una figura incómoda para los relatos de todos los bandos. Pero que existió. Y que, con una firma y una decisión, consiguió lo que otros no consiguieron.",
+   "url": "jobs/paracuellos/voces/v17.mp3",
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_19__l.jpg",
+     "at": "El tercer punto de esa misma orden"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_20__r.jpg",
+     "at": "y a los directores de las prisione"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_21__r.jpg",
+     "at": "El cuatro de diciembre, las sacas "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_20__l.jpg",
+     "at": "multitud armada quiere vengarse en"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_19__r.jpg",
+     "at": "Rodríguez se enfrenta a ella casi "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_20.jpg",
+     "at": "Una placa en Alcalá lo recuerda co"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_19.jpg",
+     "at": "Al final de la guerra, los vencedo"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_19__l.jpg",
+     "at": "Sus amigos del bando contrario se "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_20__r.jpg",
+     "at": "Pero que existió."
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_31.jpg"
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 114.0
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] La matanza de Paracuellos fue la mayor, pero no fue la única. Y no fue un caso aislado de lo que ocurrió en una guerra civil. Hoy, noventa años después, Paracuellos sigue siendo una discusión política. La cifra de víctimas, la responsabilidad de Carrillo, el papel de los soviéticos. Los historiadores no han cerrado ninguna de esas preguntas.",
+   "url": "jobs/paracuellos/voces/v18.mp3",
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_31__l.jpg",
+     "at": "La matanza de Paracuellos fue la m"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_28__l.jpg",
+     "at": "Y no fue un caso aislado de lo que"
+    },
+    {
+     "image": "jobs/paracuellos/archivo/img/paracuellos_cementerio_c0.jpg",
+     "at": "Hoy, noventa años después, Paracue"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_25.jpg",
+     "at": "La cifra de víctimas, la responsab"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_25__r.jpg",
+     "at": "Los historiadores no han cerrado n"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] Esto es lo que sabemos con certeza. Que hubo listas. Que hubo autobuses. Que hubo más de dos mil muertos. Que las sacas terminaron el cuatro de diciembre, un día después de que la Gaceta publicara el nombramiento de Melchor Rodríguez. Y esto es lo que seguimos sin saber. Quién dio la primera orden. Quién la conoció. Y quién pudo haberla frenado antes.",
+   "url": "jobs/paracuellos/voces/v19.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Lo que sabemos con certeza",
+      "items": [
+       [
+        "1",
+        "Hubo listas"
+       ],
+       [
+        "2",
+        "Hubo autobuses"
+       ],
+       [
+        "3",
+        "Hubo más de dos mil muertos"
+       ],
+       [
+        "4",
+        "Las sacas terminaron el 4 de diciembre"
+       ]
+      ]
+     },
+     "at": "Esto es lo que sabemos con certeza"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_31__r.jpg",
+     "at": "Que hubo listas."
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_01__l.jpg",
+     "at": "Que las sacas terminaron el cuatro"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Lo que seguimos sin saber",
+      "items": [
+       [
+        "1",
+        "Quién dio la primera orden"
+       ],
+       [
+        "2",
+        "Quién la conoció"
+       ],
+       [
+        "3",
+        "Quién pudo haberla frenado antes"
+       ]
+      ]
+     },
+     "at": "que la Gaceta publicara el nombram"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_12__l.jpg",
+     "at": "Y esto es lo que seguimos sin sabe"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_29__l.jpg",
+     "at": "Quién la conoció."
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "B"
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Si quieres entender cómo se llegó hasta aquí, mira cómo se asesinó a Calvo Sotelo pocos días antes del golpe. Y qué pasó con el escrutinio de las elecciones de mil novecientos treinta y seis. La pregunta final es la misma de siempre: ¿qué habrías hecho tú?",
+   "url": "jobs/paracuellos/voces/v20.mp3",
+   "shots": [
+    {
+     "ai": "jobs/paracuellos/ai/ia_01__r.jpg",
+     "at": "Si quieres entender cómo se llegó "
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_02.jpg",
+     "at": "se asesinó a Calvo Sotelo pocos dí"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_11__l.jpg",
+     "at": "Y qué pasó con el escrutinio de la"
+    },
+    {
+     "ai": "jobs/paracuellos/ai/ia_02__l.jpg",
+     "at": "La pregunta final es la misma de s"
+    }
+   ],
+   "gap": 1.1
+  }
+ ],
  "directrices_creador": [
   "retrato+rótulo de nombre para personajes famosos",
   "más recreaciones",
   "no repetir imágenes IA"
- ],
- "rev": 1
+ ]
 }

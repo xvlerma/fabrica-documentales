@@ -12,8 +12,9 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageOps
 
 HERE = os.path.dirname(os.path.abspath(__file__)); KIT = os.path.join(os.path.dirname(HERE), 'assets', 'brand')
 W, H, Y = 1280, 720, (242, 255, 0)
+TXT_CAJA = (10, 10, 10)   # letra de la caja (blanca si el acento es rojo)
 
-def make(out, foto, grande, caja, sub='', fondo=None, recorte=None, fondo_recorte=None, color=True):
+def make(out, foto, grande, caja, sub='', fondo=None, recorte=None, fondo_recorte=None, color=True, voltear=False):
     if fondo:
         bg = Image.open(fondo).convert('RGB' if color else 'L')
         if fondo_recorte: bg = bg.crop(fondo_recorte)
@@ -22,6 +23,7 @@ def make(out, foto, grande, caja, sub='', fondo=None, recorte=None, fondo_recort
     im = bg if color else Image.merge('RGB', [bg] * 3)
     p = Image.open(foto).convert('RGB' if color else 'L')
     if recorte: p = p.crop(recorte)
+    if voltear: p = ImageOps.mirror(p)
     p = ImageEnhance.Contrast(ImageOps.autocontrast(p, cutoff=1)).enhance(1.25)
     if color: p = ImageEnhance.Color(p).enhance(1.18)
     ph = 760; p = p.resize((int(p.width * ph / p.height), ph), Image.LANCZOS)
@@ -41,16 +43,25 @@ def make(out, foto, grande, caja, sub='', fondo=None, recorte=None, fondo_recort
     size2 = 150
     while d.textlength(caja, font=B('Black', size2)) > 700 and size2 > 70: size2 -= 6
     f2 = B('Black', size2); bb = d.textbbox((0, 0), caja, font=f2); tw, th = bb[2] - bb[0], bb[3] - bb[1]
-    d.rectangle([x0 - 6, 400, x0 + tw + 30, 400 + th + 46], fill=Y); d.text((x0 + 12, 400 + 23 - bb[1]), caja, font=f2, fill=(10, 10, 10))
+    d.rectangle([x0 - 6, 400, x0 + tw + 30, 400 + th + 46], fill=Y); d.text((x0 + 12, 400 + 23 - bb[1]), caja, font=f2, fill=TXT_CAJA)
     if sub:
         f3 = B('SemiBold', 40); d.text((x0 + 2, 600), sub.upper(), font=f3, fill=(205, 205, 205))
         tb = d.textbbox((x0 + 2, 600), sub.upper(), font=f3); d.ellipse([tb[2] + 14, 615, tb[2] + 28, 629], fill=Y)
     logo = Image.open(f'{KIT}/DocuVox_Logo_Horizontal_Amarillo-Blanco.png').convert('RGBA'); lw = 210
+    if Y != (242, 255, 0): logo = _recolor_logo(logo)
     logo = logo.resize((lw, int(logo.height * lw / logo.width)), Image.LANCZOS); im.paste(logo, (x0, 52), logo)
     im.save(out, quality=93); im.resize((320, 180), Image.LANCZOS).save(os.path.splitext(out)[0] + '_mini.jpg', quality=90)
     return out
 
 # ===================== Design System DocuVox v2 (docs/MINIATURAS.md, 4-12-2026) =====================
+def _recolor_logo(logo):
+    """Sustituye el amarillo del logo por el acento elegido (conserva el blanco)."""
+    px = logo.load()
+    for x in range(logo.width):
+        for y in range(logo.height):
+            r, g, b, a = px[x, y]
+            if a and r > 150 and g > 150 and b < 140 and abs(r - g) < 60: px[x, y] = (*Y, a)
+    return logo
 NEGRO = (11, 11, 12)
 PILA = {}   # cajas reales de etiqueta, gancho y caja (las lee miniatura_check.py)
 def _grade(p):
@@ -138,10 +149,12 @@ def make2(out, foto, gancho, caja, plantilla='B', etiqueta=None, recorte=None, c
 if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('out'); a.add_argument('--foto', required=True); a.add_argument('--grande', required=True)
     a.add_argument('--caja', default=''); a.add_argument('--sub', default=''); a.add_argument('--fondo'); a.add_argument('--recorte'); a.add_argument('--fondo_recorte')
-    a.add_argument('--plantilla'); a.add_argument('--etiqueta'); a.add_argument('--centrado')
-    r = a.parse_args(); tup = lambda s: tuple(int(v) for v in s.split(',')) if s else None
+    a.add_argument('--plantilla'); a.add_argument('--etiqueta'); a.add_argument('--centrado'); a.add_argument('--acento'); a.add_argument('--voltear', action='store_true')
+    r = a.parse_args()
+    if r.acento: Y = tuple(int(v) for v in r.acento.split(',')); TXT_CAJA = (255, 255, 255)
+    tup = lambda s: tuple(int(v) for v in s.split(',')) if s else None
     if r.plantilla:
         c = tuple(float(v) for v in r.centrado.split(',')) if r.centrado else (0.5, 0.5)
         print(make2(r.out, r.foto, r.grande, r.caja, r.plantilla, r.etiqueta, tup(r.recorte), c))
     else:
-        print(make(r.out, r.foto, r.grande, r.caja, r.sub, r.fondo, tup(r.recorte), tup(r.fondo_recorte)))
+        print(make(r.out, r.foto, r.grande, r.caja, r.sub, r.fondo, tup(r.recorte), tup(r.fondo_recorte), True, r.voltear))

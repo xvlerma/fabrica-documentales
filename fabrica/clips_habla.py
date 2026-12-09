@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Clips de VÍDEO HABLADO de terceros (YouTube), recortados por FRASE y no por segundos, con su audio.
+Origen: jobs/<id>/archivo/origen/v_<video_id>.mp4 (los baja el usuario con jobs/<id>/descargar_clips.bat).
 Uso: CLIPS='<json>' python3 fabrica/clips_habla.py jobs/<id>
 JSON: [{"id": "<video_id>", "nombre": "...", "ini_frase": "primeras palabras", "fin_frase": "últimas palabras", "t0": 10, "t1": 60,
         "cola": 0.5, "medio": "...", "fecha": "AAAA-MM-DD"}]
@@ -28,13 +29,11 @@ def seq(words, phrase, start=0):
 for it in items:
     vid, name = it['id'], it['nombre']; out = f'{D}/{name}.mp4'
     if vid not in cache:
-        tmp = f'/tmp/{vid}.mp4'
-        m = run(['yt-dlp', '-J', '--no-playlist', f'https://www.youtube.com/watch?v={vid}'])
-        try: meta = json.loads(m.stdout)
-        except Exception: meta = {}
-        r = run(['yt-dlp', '--no-playlist', '-f', 'bv*[height<=720]+ba/b[height<=720]', '--merge-output-format', 'mp4', '-o', tmp, f'https://www.youtube.com/watch?v={vid}'])
-        if not os.path.exists(tmp): print('ERR dl', vid, r.stderr[-300:]); mal.append(name); continue
-        cache[vid] = (tmp, meta)
+        loc = f'{job}/archivo/origen/v_{vid}.mp4'   # descargado por el usuario con jobs/<id>/descargar_clips.bat
+        if os.path.exists(loc):
+            cache[vid] = (loc, {}); print('origen local', loc)
+        else:
+            print('ERR sin origen local', loc, '(YouTube bloquea la descarga desde los servidores de GitHub)'); mal.append(name); continue
     tmp, meta = cache[vid]
     t0, t1 = float(it.get('t0', 0)), float(it.get('t1', 0))
     if it.get('ini_frase') and it.get('fin_frase'):

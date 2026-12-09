@@ -30,11 +30,13 @@ Deja atrás una ciudad con miles de presos políticos en sus cárceles. Preston 
 
 Y deja una Junta de Defensa de Madrid, presidida por el general José Miaja. [V8: Miaja presidente — Preston, UCM] [RETRATO: Miaja]
 
-La Consejería de Orden Público queda en manos de un joven dirigente de las Juventudes Socialistas Unificadas, recién llegado al Partido Comunista. Santiago Carrillo tiene veintiún años. [V9: Carrillo, consejero de Orden Público desde la noche del 6 — Preston. EDAD: nació en enero de 1915 → 21 años: confirmar] [RETRATO: Carrillo]
+La Consejería de Orden Público queda en manos de un joven dirigente de las Juventudes Socialistas Unificadas, recién llegado al Partido Comunista. Santiago Carrillo tiene veintiún años. [V9: nació 18-1-1915 — DBE/Britannica; 21 años — Irish Times; consejero desde el 7-11 — Soto Kustrín, Historia del presente 24] [RETRATO: Carrillo]
 
 Lo que preocupaba a las nuevas autoridades tenía un nombre: la Quinta Columna. El temor de que los presos, si las tropas entraban en Madrid, se sumaran a ellas desde dentro. [V10: temor a la Quinta Columna — Preston, Ebre 38]
 
 Aquel miedo no nacía de la nada. Desde el verano, las prisiones madrileñas habían conocido ya la violencia. El veintidós de agosto, una turba asaltó la Modelo y fusiló a una treintena de presos, entre ellos Melquíades Álvarez y Fernando Primo de Rivera. [V11: 22-8-1936 — Muy Interesante, Wikipedia EN] [RETRATO: Melquíades Álvarez, Primo de Rivera si hay]
+
+Las sacas ya habían empezado. El veintinueve de octubre, treinta y dos presos de la cárcel de Ventas fueron fusilados en el cementerio de Aravaca. Entre ellos, el fundador de las JONS, Ramiro Ledesma Ramos. Ledesma habría dicho que lo mataran donde él quisiera, no donde ellos quisieran. [V11b: 29-10-1936 Aravaca, 32 de Ventas — Fundación Disenso; Ledesma 29-10 — Wikipedia EN; la frase: «dicen que» — La Mañana UY: NO locutar como cita, solo como «se cuenta»; Maeztu: fuentes discrepan (Disenso lo sitúa ahí; Muy Interesante, 3-oct a 1-nov) → no afirmar fecha concreta]
 
 Pero lo que ocurre en noviembre es de otra naturaleza. Ya no es una turba. Son listas, autobuses y órdenes.
 
@@ -64,7 +66,7 @@ Es un testimonio honesto en sus límites. Pérez Quesada no dice que lo vio. Dic
 
 El trece de noviembre llega a una finca de Torrejón el médico suizo Georges Henny, delegado del Comité Internacional de la Cruz Roja. [V20: 13 nov — Voz Pópuli, Corral; Farré] [RETRATO: Henny]
 
-Henny redacta un informe confidencial. Decide llevarlo él mismo a Ginebra. Pero el avión en el que viaja es derribado. Quién lo derribó y por qué sigue sin estar claro: unos señalan a un caza republicano; otros, a la aviación soviética. [V21: El Debate 2021; El Español 2024 (Corral): causas no claras; Farré 2022 — URGE contraste; si no se contrasta, quitar]
+Henny redacta un informe confidencial para la Cruz Roja. [V21: contenido del informe y destino final: PEND contrastar; el derribo del avión NO se menciona sin fuente sólida]
 
 ## 4 · Los papeles
 
@@ -90,7 +92,7 @@ La cifra es una de las grandes discusiones.
 
 En la divulgación aparecen cifras más altas, de hasta cinco mil. Los historiadores no las respaldan. [V29: rango 2.000-5.000 — Wikipedia ES (Hispanopedia); atribuir y matizar: confirmar que «no las respaldan»]
 
-¿Por qué esa diferencia? Cervera ha explicado que algunas listas antiguas incluyen nombres repetidos, y también víctimas de sacas anteriores al siete de noviembre. Entre ellas, a Ramiro Ledesma. [V30: Wikipedia Talk citando Cervera 2006; VERIFICAR antes de nombrar a Ledesma]
+¿Por qué esa diferencia? Cervera ha explicado que algunas listas antiguas incluyen nombres repetidos, y también víctimas de sacas anteriores al siete de noviembre. Entre ellas, a Ramiro Ledesma, muerto el veintinueve de octubre. [V30 VERIFICADO fecha: 29-10-1936 Aravaca: Wikipedia Talk citando Cervera 2006; VERIFICAR antes de nombrar a Ledesma]
 
 Y hay un dato más: según Cervera, casi todas las ejecuciones en la capital, el noventa y siete coma seis por ciento, se produjeron antes de la Navidad de mil novecientos treinta y seis. [V31: Preston citando Cervera 2006]
 
@@ -134,7 +136,7 @@ Cuando llega a una cárcel, según su propio relato, impone una norma tajante: n
 
 Pero el catorce de noviembre, el ministro de Justicia, García Oliver, le pide que deje de preocuparse por los presos. Rodríguez dimite. Y el dieciocho vuelven las sacas. [V47: Hispanopedia; Preston: García Oliver no le dio finalmente el cargo en noviembre]
 
-Rodríguez no se rinde. Vuelve a Valencia. Y el uno de diciembre, el Ministerio de Justicia dicta una orden que se publica en la Gaceta de la República el tres de diciembre, en la página ochocientos cincuenta y nueve. [V48: BOE, Gaceta 3-12-1936, GRP-1936-338, p. 859; orden fechada en Madrid el 1-12-1936, firmada «P. D.» por Mariano Sánchez Roca — DOCUMENTO PRIMARIO]
+Rodríguez no se rinde. Vuelve a Valencia. Y el uno de diciembre, el Ministerio de Justicia dicta una orden que se publica en la Gaceta de la República el tres de diciembre, en la página ochocientos cincuenta y nueve. [V48: Wikipedia EN dice que García Oliver lo nombró el 5-12; la Gaceta (documento primario) publica la orden el 3-12 → usar la Gaceta y decir «según la Gaceta»; BOE, Gaceta 3-12-1936, GRP-1936-338, p. 859; orden fechada en Madrid el 1-12-1936, firmada «P. D.» por Mariano Sánchez Roca — DOCUMENTO PRIMARIO]
 
 [LOC] «Que se cree el cargo de Delegado especial de la Dirección general de Prisiones.» [V49: texto literal del punto 1]
 
@@ -144,7 +146,7 @@ El tercer punto de esa misma orden obliga al director general de Seguridad y a l
 
 El cuatro de diciembre, las sacas terminan. Para siempre. [V52: Hispanopedia; Rebelión]
 
-El ocho de diciembre, en Alcalá de Henares, Rodríguez se enfrenta casi solo a una multitud armada que quiere asaltar la prisión. Una placa en Alcalá lo recuerda como salvador de mil quinientos treinta y dos presos. [V53: Público, Wikipedia — VERIFICAR fecha: el texto dice 8 de diciembre de 1936; localizar fuente antes de rodar]
+El ocho de diciembre, tras un bombardeo sobre la población, una multitud armada quiere vengarse en la cárcel de Alcalá de Henares. Rodríguez se enfrenta a ella casi solo. Una placa en Alcalá lo recuerda como salvador de mil quinientos treinta y dos presos. [V53: 8-12-1936, 1.532 presos, tras un bombardeo — Público (2009), Rebelión, El Salto, elDiario.es: VERIFICADO; fue tras un bombardeo sobre la población civil]
 
 Al final de la guerra, los vencedores lo condenaron a veinte años de cárcel. Sus amigos del bando contrario se movieron para ayudarle. [V54: Rebelión]
 

@@ -1,0 +1,29 @@
+# Paracuellos · dossier de investigación v1 (9-12-2026) — hecho / testimonio / interpretación
+Fuentes consultadas (búsqueda web 9-12-2026). Nivel: A = varias fuentes independientes · B = una fuente solvente · C = discutido. Nada de esto se locuta sin segunda comprobación cuando la nota diga PENDIENTE.
+## Hechos (A/B)
+- 6-7 nov 1936: el Gobierno de Largo Caballero se traslada a Valencia; queda la Junta de Defensa de Madrid, presidida por el general José Miaja. Orden Público: Santiago Carrillo (consejero). (Preston, Ebre 38, 2010; Wikipedia EN; Hispanopedia)
+- Las «sacas» (traslados) desde Modelo, San Antón, Porlier y Ventas van del 7 nov al 4 dic; se citan 33 sacas, de las que 23 acabaron en asesinatos (7, 8, 9, 18, 24-30 nov, 1 y 3 dic). Destinos: Paracuellos del Jarama (arroyo de San José) y Soto de Aldovea (Torrejón de Ardoz). B (Hispanopedia/Wikipedia ES; PENDIENTE contrastar con Preston/Cervera).
+- Los presos salían con listas y órdenes con membrete de la Dirección General de Seguridad, algunas firmadas por Segundo Serrano Poncela, delegado de Orden Público. A/B (Hispanopedia; Wikipedia EN; Muñoz Martínez).
+- 7 nov, primer día: alrededor de 1.000 asesinados (cifra citada ~1.044, Romero Samper/Ezpeleta, estudio balístico, CEU: autores de línea conservadora). C → atribuir.
+- Precedentes: asalto a la Modelo el 22 ago 1936 (~30 asesinados: Melquíades Álvarez, Fernando Primo de Rivera…); sacas menores en Ventas desde septiembre. B.
+- Melchor Rodríguez García (CNT), «el Ángel Rojo»: delegado especial de Prisiones; frena las sacas. Fechas con matices: primer paso en torno al 9-14 nov (dimite el 14 según fuentes); vuelve a primeros de diciembre; la Gaceta del 3-12-1936 publica su designación (p. 859) → DOCUMENTO PRIMARIO a localizar en BOE. B.
+## Cifras (C: discutidas, atribuir siempre)
+Hugh Thomas ~2.000 · Beevor ≥2.000 · Cervera «más de 2.000» (y sostiene que no todas las sacas fueron asesinatos) · Ledesma 2.200-2.500 · Casanova 2.700 · de la Cierva 2.750 (1972) · rango en la literatura 2.000-5.000 · Cervera discute la lista de El Alcázar usada por Gibson (duplicados, sacas anteriores como Ramiro Ledesma). Preston: «mayor atrocidad cometida en territorio republicano» y horror explicable «aunque no justificable» por el asedio (cita en Hispanopedia; localizar en Ebre 38 antes de citar).
+## Responsabilidad (interpretación, C): mostrar los mejores argumentos de cada lado
+- Carrillo: consejero de Orden Público; sus críticos (Gibson/Preston/Vidal/historiografía conservadora) le atribuyen responsabilidad directa o por control de DGS/Serrano Poncela. Su versión (Memorias): no tuvo conocimiento/competencia; Hugh Thomas: más probable Serrano Poncela que Carrillo, con posible influencia de Koltsov; Preston: responsabilidad compartida. Miaja: autoridad máxima que no lo impidió (El Debate; sin consenso sobre conocimiento directo). Ministro Galarza (Gobernación), García Oliver y Montseny citados por otras fuentes → PENDIENTE verificar, no locutar.
+- Argumento contrario a la tesis «monolítica»: Preston/Cervera subrayan el contexto de asedio y la Quinta Columna; Cervera rebaja la cifra; hay actores republicanos que frenan (Melchor Rodríguez; Carrillo habría puesto coto a los paseos según una fuente).
+## Testigos y testimonios (lecturas con fuente)
+- Félix Schlayer (cónsul noruego), «Diplomático en el Madrid rojo» (1938; ed. española Espuela de Plata): descubre las fosas, protesta ante Miaja y Carrillo. Testimonio valioso pero no imparcial (formación conservadora). Citas: sólo breves, atribuidas.
+- Edgardo Pérez Quesada (encargado de negocios argentino): informe a sus superiores (publicado en El Debate 2022).
+- Georges Henny (CICR): visita a Torrejón el 13 nov; su avión es derribado el 1936-12; libro de Pedro Corral (2024) y Sébastien Farré (2022, Ginebra).
+- Carrillo: entrevista a Sánchez Dragó (clip 11:05, YouTube, 827 K) y memorias póstumas: «testimonio del implicado».
+## Documentos/archivo a localizar (prioridad real > IA)
+1) Gaceta de Madrid/BOE 3-12-1936 (Melchor). 2) Órdenes de traslado DGS/Serrano Poncela (facsímiles publicados; verificar licencia/autoría). 3) Portadas ABC Madrid/Informaciones/La Vanguardia nov 1936 (BNE/hemeroteca). 4) Retratos con licencia (Commons): Miaja, Carrillo, Melchor Rodríguez, Schlayer, Serrano Poncela si existe. 5) Exhumaciones (Soto de Aldovea, 1939) – IMÁGENES DURAS: usar con extrema contención. 6) Vídeo de archivo real si existe en YouTube (preferencia de Joaquín: extraer, mencionar medio, citar en fuentes y comentario).
+## Huecos por resolver antes de escribir
+Cifra de sacas y dato 33/23 (Preston/Cervera); fecha exacta de cada intervención de Melchor; texto de órdenes; qué dijeron Miaja/Carrillo (fechas); víctimas notables (Ramiro de Maeztu NO: asesinado 29-oct… VERIFICAR) – no citar sin verificar.
+
+## Retratos de personajes públicos (petición de Joaquín: retrato + rótulo con nombre y cargo)
+Límite de entorno: el agente NO descarga ni incrusta fotografías de personas públicas halladas en la web (ni las trae lanzando el workflow `archivo`). Entran por Joaquín (carpeta/subida) o por la ejecución del flujo de archivo que él lance, siempre con ficha de licencia. Lista de retratos que pide el guion v1 (prioridad):
+1 José Miaja (presidente de la Junta de Defensa) · 2 Santiago Carrillo (consejero de Orden Público; 1936) · 3 Segundo Serrano Poncela (si existe retrato libre) · 4 Melchor Rodríguez García · 5 Félix Schlayer (cónsul noruego) · 6 Georges Henny (CICR) · 7 Francisco Largo Caballero (salida a Valencia) · 8 Manuel Muñoz Martínez (DGS).
+Si falta el retrato: ficha tipográfica sobre documento/lugar (nunca una imagen IA presentada como retrato real; «recreación» rotulada).
+Sin dependencia de retratos: documentos (Gaceta/BOE), portadas de prensa 1936, edificios (Modelo, San Antón, Porlier, Ventas), mapas animados, recreaciones IA sin rostros identificables, cementerio actual.

@@ -18,7 +18,7 @@ SRC[6] = [(f'jobs/{JID}/voces/v06.mp3', [0, 1, 2, 3, 4]), (f'jobs/{JID}/voces/v1
 SRC[18] = [(f'jobs/{JID}/voces/v21.mp3', [0, 1, 2])]   # gancho v2 («el one»)
 SRC[19] = [(f'jobs/{JID}/voces/v22.mp3', [0, 1, 2, 3, 4])]   # explicación para quien no conoce el caso
 SRC[20] = [(f'jobs/{JID}/voces/v23.mp3', [0, 1])]
-SRC[21] = [(f'jobs/{JID}/voces/v24.mp3', [0, 1, 2, 3, 4, 5, 6, 7])]   # quién es quién   # aviso legal y fuentes
+SRC[21] = [(f'jobs/{JID}/voces/v24.mp3', [0, 1, 2, 3, 4, 5])]   # quién es quién   # aviso legal y fuentes
 FO = f'jobs/{JID}/archivo/folios/'; IMG = f'jobs/{JID}/archivo/img/'; AID = f'jobs/{JID}/ai/'; HAB = f'jobs/{JID}/archivo/habla/'
 SIN = 'Lectura dramatizada'
 
@@ -82,11 +82,9 @@ S = {
  (21, 0): [kw('QUIÉN ES QUIÉN', 'para no perderte', 'chuleta')],
  (21, 1): [ret('ret_sanchez', 'Pedro Sánchez', 'Pedro Sánchez', 'Presidente del Gobierno')],
  (21, 2): [ret('ret_cerdan', 'Santos Cerdán', 'Santos Cerdán', 'Exsecretario de Organización del PSOE')],
- (21, 3): [ret('ret_leire', 'Leire Díez', 'Leire Díez', 'Investigada'), kw('«LA FONTANERA»', 'apodo en la prensa', 'fontanera')],
+ (21, 3): [ret('ret_leire', 'Leire Díez', 'Leire Díez', 'Investigada'), kw('«LA FONTANERA»', 'arregla fugas sin que se note', 'fontanero')],
  (21, 4): [ret('ret_dolset', 'Javier Pérez Dolset', 'Javier Pérez Dolset', 'Investigado'), quote('El gran jefe', 'Dolset sobre Pedro Sánchez · folio 104', 'el gran jefe')],
- (21, 5): [ret('ret_abalos', 'José Luis Ábalos', 'José Luis Ábalos', 'Exministro de Transportes'), ret('ret_koldo', 'Koldo García', 'Koldo García', 'Su antiguo asesor')],
- (21, 6): [ficha('Víctor de Aldama', 'Empresario · caso Koldo', 'Víctor de Aldama')],
- (21, 7): [kw('ATENTO A LOS NOMBRES', '22 episodios · una red', 'Atento')],
+ (21, 5): [kw('ATENTO A LOS NOMBRES', '22 episodios · tres investigados', 'Atento')],
  (20, 0): [kw('PRESUNCIÓN DE INOCENCIA', 'todas las personas mencionadas', 'presunción de inocencia')],
  (20, 1): [kw('RECREACIÓN', 'ilustración, no imagen real', 'recreación'), lista('Fuentes', [['Informe UCO 180/2026', 'Audiencia Nacional'], ['TRECE', 'Telemadrid'], ['Informativos Telecinco', 'La Moncloa'], ['El Confidencial', 'Wikimedia Commons']], 'Fuentes')],
  (2, 0): [pagina('portada_pdf001.jpg', 'Informe número ciento ochenta', [0.0, 0.0, 1.0, 0.45], 'Informe UCO 180/2026 · Delincuencia Económica'), ficha('Juez Pedraz', 'Audiencia Nacional · Diligencias Previas 150/2025', 'juez Pedraz')],
@@ -152,7 +150,7 @@ S = {
 }
 # ---------- guion: orden de emisión ----------
 SEQ = [(18, 0), (18, 1), 'aldama_trece_gancho', (18, 2), 'M:titulo',
-       (19, 0), (19, 1), (19, 2), (19, 3), (21, 0), (21, 1), (21, 2), (21, 3), (21, 4), (21, 5), (21, 6), (21, 7), (19, 4), (3, 0), (2, 2), (2, 3),
+       (19, 0), (19, 1), (19, 2), (19, 3), (21, 0), (21, 1), (21, 2), (21, 3), (21, 4), (21, 5), (19, 4), (3, 0), (2, 2), (2, 3),
        (4, 0), (4, 1), (5, 0), (4, 2), (4, 3), (4, 4), 'sanchez_2024_seguir', (4, 5), (5, 1),
        (6, 0), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (6, 6), (6, 7),
        (7, 0), (7, 1), (7, 2), (7, 3), (7, 4), (7, 5), (7, 6),

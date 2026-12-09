@@ -106,7 +106,7 @@ def componer(cfg):
     d.text((M, yp), cfg['palabra'], font=f, fill=BLANCO, anchor='ls')
     # caja del gancho: proporcional al texto (alto y ancho según el tamaño de letra) y texto centrado en tinta al 100 %
     bx0, by0 = 52, 401
-    szb = 116; fb = barlow('Black', szb)
+    szb = cfg.get('caja_sz', 116); fb = barlow('Black', szb)
     while d.textlength(cfg['caja'], font=fb) > 730 - 2 * int(.38 * szb) and szb > 56: szb -= 2; fb = barlow('Black', szb)
     tb = d.textbbox((0, 0), cfg['caja'], font=fb, anchor='ls')          # tinta real: x0,y0,x1,y1 respecto a la línea base
     pad = int(.38 * szb); inkw = tb[2] - tb[0]; inkh = tb[3] - tb[1]
@@ -124,17 +124,17 @@ CFG = {
  '23f': dict(video='8LNZxIwl9Tg', linea='Tejero, Armada y el Rey', palabra='23-F', caja='¿QUIÉN SABÍA QUÉ?',
              sub='DOCUMENTAL COMPLETO · LOS PAPELES DEL GOLPE', foto='jobs/golpe23f/miniaturas/tejero_recorte.png', foco=(0.5, 0.4), x_foto=640),
  'rumasa': dict(color=True, video='jlrPeikvoIM', linea='La expropiación de', palabra='RUMASA', caja='¿ROBO O RESCATE?',
-             sub='DOCUMENTAL COMPLETO · 23 DE FEBRERO DE 1983', foto='jobs/miniaturas_bajas/ai_free/mb_ruiz.jpg', foco=(0.5, 0.42), x_foto=620, fundido=200, contraste=1.0),
+             sub='DOCUMENTAL COMPLETO · 23 DE FEBRERO DE 1983', foto=E + 'ruizmateos2_c4.jpg', crop=(0.38, 0.03, 0.8, 0.56), foco=(0.5, 0.45), x_foto=700, fundido=140, contraste=1.1),
  'cortes': dict(color=True, video='PaxfpwLWxx4', linea='La conquista de México', palabra='CORTÉS', caja='500 CONTRA UN IMPERIO',
              sub='DOCUMENTAL COMPLETO · TENOCHTITLAN 1519', foto='jobs/miniaturas_bajas/ai_free/mb_cortes2.jpg', foco=(0.5, 0.4), x_foto=600, fundido=200, contraste=1.0),
  'sanjurjada': dict(video='zOY084nwlws', linea='El ensayo del 36', palabra='SANJURJADA', caja='CAMINO A LA GUERRA CIVIL',
-             sub='DOCUMENTAL COMPLETO · EL PRIMER GOLPE · 1932', foto='jobs/ej21/archivo/img/general_sanjurjo.jpg', foco=(0.5, 0.3), crop=(0, 0, 1, .6), x_foto=780, fundido=110),
+             sub='DOCUMENTAL COMPLETO · EL PRIMER GOLPE · 1932', foto='jobs/ej21/archivo/img/general_sanjurjo.jpg', foco=(0.5, 0.3), crop=(0, 0, 1, .95), x_foto=790, fundido=60),
  'leyendanegra': dict(color=True, video='V0zHztxS5vY', linea='Imperio español', palabra='LEYENDA NEGRA', caja='¿MITO O PROPAGANDA?',
              sub='DOCUMENTAL COMPLETO · CÓMO NACIÓ', foto='jobs/miniaturas_bajas/ai_free/mb_leyenda2.jpg', foco=(0.5, 0.4), x_foto=600, fundido=200, contraste=1.0, sat=1.05),
  'republica': dict(video='jfAJul_lcGQ', linea='Guerra Civil · Historia alternativa', palabra='REPÚBLICA', caja='LA ESPAÑA QUE NO FUE',
              sub='DOCUMENTAL COMPLETO · ESPAÑA 1939', foto=E + 'azana_c3.jpg', foco=(0.5, 0.4)),
- 'sanchez': dict(duo=True, video='PW0rMONMoIs', linea='Pedro', palabra='SÁNCHEZ', caja='SU ARMA SECRETA',
-             sub='DOCUMENTAL COMPLETO · DOCUVOX ORIGINAL', foto=E + 'sanchez3_c1.jpg', crop=(0.25, 0.02, 0.49, 0.5), foco=(0.5, 0.4), x_foto=680, fundido=150, contraste=1.4, gamma=1.3),
+ 'sanchez': dict(video='PW0rMONMoIs', linea='Pedro', palabra='SÁNCHEZ', caja='AK47', caja_sz=150,
+             sub='DOCUMENTAL COMPLETO · DOCUVOX ORIGINAL', foto=E + 'sanchez_usuario.jpg', foco=(0.54, 0.45), x_foto=620, fundido=150, contraste=1.05),
  'espana': dict(color=True, video='5zUvfx2b09c', linea='Cómo funciona realmente', palabra='ESPAÑA', caja='GANAR NO BASTA',
              sub='DOCUMENTAL COMPLETO · LAS REGLAS DEL PODER', foto=E + 'congreso_c0.jpg', foco=(0.45, 0.6), zoom=1.05, x_foto=700, fundido=200),
  'corralito': dict(color=True, video='C4Imj1KO7Kg', linea='Argentina, 2001', palabra='CORRALITO', caja='¿PODRÍA PASAR AQUÍ?',

@@ -32,3 +32,9 @@ miniatura.jpg (BONO / ¿COMISIONES? / DOCUMENTAL COMPLETO · LICENCIAS SOLARES).
 - En 4 clips con banner propio mi rótulo se solapa (arreglarlo exige 2º render).
 - Mezcla/música sin escucha humana todavía.
 - Regresión R22 (21 workflows, máx. 12) fallo previo ajeno al episodio.
+
+## ACTUALIZACIÓN v3 (10-12-2026)
+Título elegido: Bono y las facturas de «escanear»: ¿cobró comisiones? Documental completo
+Descripción final (con aviso legal y créditos correctos): `descripcion_youtube.txt`. OJO: `creditos_publicos.txt` generado por la fábrica sale con créditos del 23-F (error ajeno al episodio): no pegarlo.
+Comentario fijado: «Las facturas dicen una cosa y las fuentes cercanas a Bono otra. ¿Qué te parece más llamativo? Todo lo dicho es lo publicado por cada medio; Bono goza de presunción de inocencia.»
+Aviso legal: en el vídeo (voz + tarjeta), descripción, comentario fijado, iVoox y Spotify.

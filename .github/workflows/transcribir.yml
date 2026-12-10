@@ -5,6 +5,10 @@ on:
       job:
         description: 'id del trabajo (carpeta en jobs/)'
         required: true
+      carpeta:
+        description: 'subcarpeta de jobs/<job> con los mp3'
+        required: false
+        default: 'archivo/habla'
 permissions:
   contents: write
 concurrency:
@@ -23,7 +27,7 @@ jobs:
           import numpy as np
           from faster_whisper import WhisperModel
           m = WhisperModel('small', device='cpu', compute_type='int8')
-          for f in sorted(glob.glob('jobs/${{ inputs.job }}/archivo/habla/*.mp3')):
+          for f in sorted(glob.glob('jobs/${{ inputs.job }}/${{ inputs.carpeta }}/*.mp3')):
               out = f[:-4] + '.txt'
               raw = subprocess.run(['ffmpeg','-loglevel','error','-i',f,'-f','f32le','-ac','1','-ar','16000','-'],capture_output=True,check=True).stdout
               segs, _ = m.transcribe(np.frombuffer(raw, np.float32), language='es', word_timestamps=True, vad_filter=False)
@@ -35,6 +39,6 @@ jobs:
       - name: guardar
         run: |
           git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
-          git add jobs/${{ inputs.job }}/archivo/habla
+          git add jobs/${{ inputs.job }}/${{ inputs.carpeta }}
           git commit -qm "transcripciones de clips: ${{ inputs.job }}" || exit 0
           git pull -q --rebase origin ${{ github.ref_name }} && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:${{ github.ref_name }}

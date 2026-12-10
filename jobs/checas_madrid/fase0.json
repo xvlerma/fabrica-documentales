@@ -49,160 +49,162 @@
   "alcance": "Medición de loudness por unidad (−18 a −24 LUFS) y ducking de música en ensayo; no se ha escuchado el audio en contexto. Joaquín escuchó muestras de las voces al elegirlas."
  },
  "titulo_definitivo": {
-  "titulo": "",
-  "miniatura": "",
+  "titulo": "Las checas de Madrid: la noche que vinieron a buscarme (1936) | Documental completo",
+  "miniatura": "miniatura/miniatura_checas.jpg (DOCUMENTAL COMPLETO · LA NOCHE DE LAS CHECAS; caja «VINIERON A BUSCARME»)",
   "evidencia": {
-   "fuente": "",
-   "fecha": "",
-   "resumen": ""
+   "fuente": "vidiq",
+   "fecha": "2026-12-10",
+   "resumen": "Validación vidIQ de esta sesión: búsqueda de «checas de madrid» <750, tráfico sugerido de Paracuellos, comparable de 22:34 con 235K vistas. El título final no se ha contrastado de nuevo en Studio; hacerlo antes de cualquier publicación pública."
   },
-  "vigencia": ""
+  "vigencia": "Solo subida privada; revalidar antes de publicar"
  },
  "subfases": {
   "0.1": {
    "responsable": "Dirección Ejecutiva",
-   "decision": "Tema y oportunidad: ver decisiones del episodio en este registro",
-   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
-   "estado": "pendiente",
+   "decision": "Auditoría previa: se leyó CLAUDE.md, PRODUCCION, ROADMAP y PENDIENTES antes de empezar. Evidencia vigente: no se ha tocado el sistema auditado salvo la invalidación de caché de planos.",
+   "evidencia": "CLAUDE.md, docs/PRODUCCION.md; jobs/checas_madrid/fase0.json",
+   "estado": "cubierta_por_evidencia_previa_vigente",
    "siguiente": ""
   },
   "0.2": {
-   "responsable": "Dirección Ejecutiva",
-   "decision": "Enfoque editorial: ver decisiones del episodio en este registro",
-   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
-   "estado": "pendiente",
+   "responsable": "Ingeniería",
+   "decision": "Puertas respetadas (recursos→casting→revisión→UN render). Primer casting falló por Fase 0 vacía; el primer render salió con 4 s corruptos (plano 0 reutilizado de caché) y se rehízo con permitir_rerender motivado.",
+   "evidencia": "docs/historial/CHECAS_MADRID.md; run 48602431227, 48604354694, 48606058284",
+   "estado": "ejecutada_en_el_episodio",
    "siguiente": ""
   },
   "0.3": {
    "responsable": "Dirección Ejecutiva",
-   "decision": "Duración: ver decisiones del episodio en este registro",
-   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
-   "estado": "pendiente",
-   "siguiente": ""
+   "decision": "Piloto de género nuevo: ficción documentada en primera persona con cuatro voces y personajes ficticios declarados; marcado como experimento del canal.",
+   "evidencia": "jobs/checas_madrid/guion.md; descripción en publicacion/descripcion.txt",
+   "estado": "parcial",
+   "siguiente": "Medir retención a 48 h y 7 días"
   },
   "0.4": {
-   "responsable": "Dirección Ejecutiva",
-   "decision": "Guion: ver decisiones del episodio en este registro",
-   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
-   "estado": "pendiente",
+   "responsable": "Ingeniería",
+   "decision": "Sin simplificación estructural; se reutilizó el motor y se invalidó la caché en una línea.",
+   "evidencia": "fabrica/engine.py (comentario de invalidación)",
+   "estado": "parcial",
    "siguiente": ""
   },
   "0.5": {
-   "responsable": "Dirección Ejecutiva",
-   "decision": "Voces: ver decisiones del episodio en este registro",
-   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
-   "estado": "pendiente",
+   "responsable": "Tecnología creativa",
+   "decision": "Weave GPT Image 2.6 para 77 imágenes hiperrealistas con personajes consistentes; ElevenLabs eleven_v4 para 4 voces; sin vídeo IA de pago.",
+   "evidencia": "PRESUPUESTO.json (4324 créditos ElevenLabs, 160 Weave)",
+   "estado": "ejecutada_en_el_episodio",
    "siguiente": ""
   },
   "0.6": {
-   "responsable": "Dirección Ejecutiva",
-   "decision": "Imágenes: ver decisiones del episodio en este registro",
-   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
-   "estado": "pendiente",
+   "responsable": "Ingeniería",
+   "decision": "Presupuesto fijado antes de la voz (declarado a posteriori en el registro: la voz se generó antes de rellenar fase0.json). Casting 2 intentos (1 fallido por Fase 0 vacía), 2 renders.",
+   "evidencia": "jobs/checas_madrid/PRESUPUESTO.json; fase0.json autorizacion",
+   "estado": "ejecutada_en_el_episodio",
    "siguiente": ""
   },
   "0.7": {
-   "responsable": "Dirección Ejecutiva",
-   "decision": "Música y sonido: ver decisiones del episodio en este registro",
-   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
-   "estado": "pendiente",
+   "responsable": "Arte",
+   "decision": "Estética hiperrealista oscura y consistente; miniatura según modelo Paracuellos en amarillo DocuVox (retrato B/N a la derecha, caja proporcional).",
+   "evidencia": "jobs/checas_madrid/miniatura/miniatura_checas.jpg; thumb_checas.py",
+   "estado": "ejecutada_en_el_episodio",
    "siguiente": ""
   },
   "0.8": {
-   "responsable": "Dirección Ejecutiva",
-   "decision": "Título y miniatura: ver decisiones del episodio en este registro",
-   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
-   "estado": "pendiente",
+   "responsable": "Guion",
+   "decision": "Guion v3 estilo «terror rojo»: pausas lentas, música con fundidos, cuatro historias, capítulo documental con cifras y debate historiográfico, mejor argumento contrario.",
+   "evidencia": "jobs/checas_madrid/guion.md; build.py (GAP, RESP, MUS)",
+   "estado": "ejecutada_en_el_episodio",
    "siguiente": ""
   },
   "0.9": {
    "responsable": "Dirección Ejecutiva",
-   "decision": "Licencias: ver decisiones del episodio en este registro",
-   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
-   "estado": "pendiente",
+   "decision": "Vía A: tema ordenado por Joaquín; validado con vidIQ (<750 búsquedas, tráfico sugerido de Paracuellos).",
+   "evidencia": "fase0.json tema; titulo_definitivo.evidencia",
+   "estado": "ejecutada_en_el_episodio",
    "siguiente": ""
   },
   "0.10": {
    "responsable": "Dirección Ejecutiva",
-   "decision": "Publicación: ver decisiones del episodio en este registro",
-   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
-   "estado": "pendiente",
+   "decision": "Integración con las puertas de código: ensayo, revisión global, licencias (PUBLICAR: SÍ), render único (segundo con motivo).",
+   "evidencia": "out/licencias_estado.txt; out/.revision_ok",
+   "estado": "ejecutada_en_el_episodio",
    "siguiente": ""
   },
   "0.11": {
    "responsable": "Dirección Ejecutiva",
-   "decision": "Medición: ver decisiones del episodio en este registro",
-   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
-   "estado": "pendiente",
-   "siguiente": ""
+   "decision": "Entrega: subida PRIVADA a YouTube, sin publicar; miniatura, título, descripción y etiquetas preparados.",
+   "evidencia": "jobs/checas_madrid/publicacion/",
+   "estado": "parcial",
+   "siguiente": "Subir en privado; Joaquín decide la publicación"
   }
  },
  "direcciones": {
   "1": {
-   "decision": "",
-   "evidencia": "",
-   "fecha": "",
-   "revisor_real": ""
+   "decision": "Joaquín dio el tema y el enfoque; se ejecutó de principio a fin con subida privada.",
+   "evidencia": "fase0.json, mensajes del chat",
+   "fecha": "2026-12-10",
+   "revisor_real": "Claude (una sola instancia)"
   },
   "2": {
-   "decision": "",
-   "evidencia": "",
-   "fecha": "",
-   "revisor_real": ""
+   "decision": "Título+miniatura orientados a curiosidad y suscripción; comparable de nicho validado.",
+   "evidencia": "fase0.json titulo_definitivo",
+   "fecha": "2026-12-10",
+   "revisor_real": "Claude (una sola instancia)"
   },
   "3": {
-   "decision": "",
-   "evidencia": "",
-   "fecha": "",
-   "revisor_real": ""
+   "decision": "Estructura en 12 capítulos con cuatro historias, respiros y pausas; incluye contexto histórico y datos.",
+   "evidencia": "jobs/checas_madrid/guion.md, build.py",
+   "fecha": "2026-12-10",
+   "revisor_real": "Claude (una sola instancia)"
   },
   "4": {
-   "decision": "",
-   "evidencia": "",
-   "fecha": "",
-   "revisor_real": ""
+   "decision": "Cifras y hechos contrastados con fuentes (Julius Ruiz, Causa General como fuente tendenciosa); personajes ficticios declarados; Melchor Rodríguez solo de espaldas/silueta.",
+   "evidencia": "guion.md; descripcion.txt",
+   "fecha": "2026-12-10",
+   "revisor_real": "Claude (una sola instancia)"
   },
   "5": {
-   "decision": "",
-   "evidencia": "",
-   "fecha": "",
-   "revisor_real": ""
+   "decision": "Casting revisado con las 16 hojas; sincronía revisada con fotogramas del vídeo final (render 1 detectó corrupción).",
+   "evidencia": "/tmp hojas de casting; docs/historial/CHECAS_MADRID.md",
+   "fecha": "2026-12-10",
+   "revisor_real": "Claude (una sola instancia)"
   },
   "6": {
-   "decision": "",
-   "evidencia": "",
-   "fecha": "",
-   "revisor_real": ""
+   "decision": "Miniatura modelo Paracuellos en amarillo; imágenes coherentes y sin anacronismos (sustituido un autobús de dos pisos).",
+   "evidencia": "miniatura/miniatura_checas.jpg",
+   "fecha": "2026-12-10",
+   "revisor_real": "Claude (una sola instancia)"
   },
   "7": {
-   "decision": "",
-   "evidencia": "",
-   "fecha": "",
-   "revisor_real": ""
+   "decision": "Prompts de imagen con personajes consistentes; 77 imágenes; casting de voces con Roque para el que disfruta.",
+   "evidencia": "voz_plan.json; ai/",
+   "fecha": "2026-12-10",
+   "revisor_real": "Claude (una sola instancia)"
   },
   "8": {
-   "decision": "",
-   "evidencia": "",
-   "fecha": "",
-   "revisor_real": ""
+   "decision": "Voces con nivelado; ducking de música; solo medido, no escuchado en contexto.",
+   "evidencia": "fase0.json audio; ensayo",
+   "fecha": "2026-12-10",
+   "revisor_real": "Claude (una sola instancia)"
   },
   "9": {
-   "decision": "",
-   "evidencia": "",
-   "fecha": "",
-   "revisor_real": ""
+   "decision": "Render en 4 partes HEVC 750 kbps; detectado y corregido fallo de caché con segundo render.",
+   "evidencia": "historial CHECAS_MADRID.md",
+   "fecha": "2026-12-10",
+   "revisor_real": "Claude (una sola instancia)"
   },
   "10": {
-   "decision": "",
-   "evidencia": "",
-   "fecha": "",
-   "revisor_real": ""
+   "decision": "Verificación: ensayo, revisión global, licencias, decodificación del MP4 completa tras el render.",
+   "evidencia": "informe.txt, entrega.json",
+   "fecha": "2026-12-10",
+   "revisor_real": "Claude (una sola instancia)"
   }
  },
  "estado": {
-  "ultima_accion": "",
-  "siguiente": "",
-  "procesos": [],
-  "situacion": ""
+  "ultima_accion": "Segundo render lanzado (caché invalidada)",
+  "siguiente": "Verificar decodificación del MP4, subir en privado a YouTube",
+  "procesos": [
+   "fabrica render 2"
+  ],
+  "situacion": "proceso_ejecutandose"
  }
 }

@@ -151,13 +151,36 @@ S = {
  (19, 8): [a('ministro_espalda', 'Cuando Bono responda')],
  (19, 9): [kw('SUSCRÍBETE', 'y cuéntanos qué te ha parecido más extraño', 'Si quieres que sigamos')],
 }
+# ---------- v3 (10-12-2026): facturas «escanear» (El Confidencial, Olmo) ----------
+SRCF = 'El Confidencial · José María Olmo · 10-12-2026'
+def fac(img, title, focus, at): return doc(img, title, SRCF, focus, at)
+S.update({
+ (22, 0): [fac('facturas_joasa_pareja.jpg', 'Facturas de Joasa 2012 SL · 2020', [0.03, 0.08, 0.94, 0.88], 'Según El Confidencial'),
+           counter(9000, 'euros en 62 días · dos facturas de Joasa 2012', 'Nueve mil euros'),
+           fac('factura_joasa_2020_06.jpg', 'Factura de Joasa 2012 SL · 30-6-2020', [0.39, 0.485, 0.2, 0.085], 'El concepto, literal')],
+ (23, 0): [fac('facturas_joasa_pareja.jpg', 'Facturas de Joasa 2012 SL · 2020', [0.03, 0.08, 0.94, 0.88], 'Volvamos a esas facturas')],
+ (23, 1): [fac('factura_joasa_2020_06.jpg', 'Factura de Joasa 2012 SL · 30-6-2020', [0.44, 0.395, 0.05, 0.035], 'La primera'),
+           fac('factura_joasa_2020_06.jpg', 'Total: 7.260 € (6.000 € + IVA)', [0.6, 0.76, 0.05, 0.03], 'siete mil doscientos sesenta'),
+           fac('factura_joasa_2020_09.jpg', 'Factura de Joasa 2012 SL · 1-9-2020', [0.42, 0.435, 0.07, 0.03], 'La segunda'),
+           fac('factura_joasa_2020_09.jpg', 'Total: 3.630 € (3.000 € + IVA)', [0.6, 0.85, 0.05, 0.03], 'tres mil seiscientos treinta'),
+           counter(62, 'días entre las dos facturas · 10.890 € con IVA', 'Diez mil ochocientos noventa')],
+ (23, 2): [fac('factura_joasa_2020_09.jpg', 'El concepto, en las dos facturas', [0.37, 0.545, 0.22, 0.09], 'con el mismo concepto')],
+ (23, 3): [tres('Lo que dice el papel · lo que dicen las fuentes', [
+     dict(h='El papel', color=VERDE, items=['Prestación de servicios para escanear, datar, fechar y organizar un fichero documental para una página web', '6.000 € + IVA (30-6-2020) y 3.000 € + IVA (1-9-2020)']),
+     dict(h='Fuentes cercanas a Bono', color=ROJO, items=['Esos trabajos nunca se hicieron', 'El texto ocultaba la mediación ante el Gobierno', 'Versión de El Confidencial y de esas fuentes']),
+     dict(h='Bono', color=ARENA, items=['No ha respondido a las preguntas del diario'])], 'Según El Confidencial')],
+ (23, 4): [kw('EL PAPEL PRUEBA LO QUE PONE', 'No prueba por sí solo que el trabajo no se hiciera ni que fuera por licencias', 'La factura prueba'),
+           A('nw_solar_aerea', 'mil doscientos trece megavatios'),
+           tline('Lo que cuenta el diario', [['30-6-2020', 'Primera factura'], ['1-9-2020', 'Segunda factura'], ['2024', 'Permisos para 1.213 MW'], ['2020', '+50 facturas similares']], 'Y asegura que Joasa')],
+ (24, 0): [a('balanza', 'Aviso legal'), lista('Aviso legal', [['Fuentes', 'Informaciones de El Confidencial, El Español, The Objective y otros, atribuidas'], ['Estado', 'No son hechos probados judicialmente'], ['Bono', 'Goza de presunción de inocencia'], ['DocuVox', 'No afirma delito alguno; las valoraciones son opinión'], ['Rectificación', 'Escríbenos y lo publicaremos']], 'Este documental recoge'), kw('AVISO LEGAL', 'Informaciones atribuidas · presunción de inocencia', 'Si te sientes aludido')],
+})
 RESP = {(3, 5): dict(secs=3.5, shots=[A('nw_la_mancha', None)]), (7, 0): dict(secs=3.5, shots=[a('cajas_coche', None)]),
         (8, 2): dict(secs=3.5, shots=[a('camara_acorazada', None)]), (14, 2): dict(secs=3.0, shots=[a('notaria', None)]), (19, 5): dict(secs=3.5, shots=[a('reloj_espera', None)])}
 GAP = {(2, 0): 6.8, (19, 2): 7.0, (4, 8): 2.5, (6, 2): 1.8, (12, 0): 1.4, (3, 4): 1.4, (3, 10): 1.4, (4, 5): 1.3, (4, 9): 1.4, (5, 3): 1.2, (6, 5): 1.6, (6, 8): 1.8, (7, 5): 1.6, (8, 1): 1.4, (11, 2): 1.2, (13, 2): 1.2, (14, 0): 1.4, (19, 3): 1.8, (19, 6): 1.8, (19, 8): 1.4}
 # Música: Leyenda abre; Goyescas en el contexto biográfico; Rondeña en el misterio de las cajas; clima en la parte documental; Leyenda cierra.
 MUS = {(1, 0): ('tema', 0.0), (3, 5): ('capitulo', 20.0), (4, 0): ('clima', 0.0), (6, 3): ('tension', 60.0), (7, 0): ('clima', 40.0), (8, 2): ('tension', 140.0),
        (14, 2): ('clima', 70.0), (19, 2): ('capitulo', 100.0), (19, 5): ('tema', 100.0)}
-CAP = {(1, 0): 'La exclusiva', (3, 5): 'Quién es Bono', (4, 0): 'Qué dice El Confidencial', (4, 7): '¿Qué es un permiso solar?', (5, 2): 'La sociedad y el dinero', (6, 3): 'El permiso que sí se concedió',
+CAP = {(23, 0): 'Las facturas de «escanear»', (24, 0): 'Aviso legal', (1, 0): 'La exclusiva', (3, 5): 'Quién es Bono', (4, 0): 'Qué dice El Confidencial', (4, 7): '¿Qué es un permiso solar?', (5, 2): 'La sociedad y el dinero', (6, 3): 'El permiso que sí se concedió',
        (7, 0): 'Koldo y el miedo', (8, 2): 'Las cajas', (14, 2): 'El dinero fuera', (16, 0): 'Lo que dice Bono', (19, 2): 'Lo que no se sabe', (19, 5): 'Cierre'}
 LECTURA = {o['n'] for o in J('voz_unidades.json') if o['voz'] != 'narrador'}
 

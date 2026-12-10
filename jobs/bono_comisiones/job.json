@@ -2,7 +2,7 @@
  "id": "bono_comisiones",
  "title": "¿Cobró Bono comisiones por las licencias solares?",
  "channel": "DocuVox",
- "stage": "render",
+ "stage": "cast",
  "perfil": "editorial",
  "align": true,
  "align_model": "small",
@@ -89,52 +89,60 @@
  "seguro": true,
  "chapters": [
   {
-   "unit": 4,
+   "unit": 5,
    "title": "La exclusiva"
   },
   {
-   "unit": 11,
+   "unit": 12,
    "title": "Quién es Bono"
   },
   {
-   "unit": 15,
+   "unit": 16,
    "title": "Qué dice El Confidencial"
   },
   {
-   "unit": 20,
+   "unit": 21,
    "title": "¿Qué es un permiso solar?"
   },
   {
-   "unit": 24,
+   "unit": 25,
    "title": "La sociedad y el dinero"
   },
   {
-   "unit": 29,
+   "unit": 27,
+   "title": "Las facturas de «escanear»"
+  },
+  {
+   "unit": 35,
    "title": "El permiso que sí se concedió"
   },
   {
-   "unit": 38,
+   "unit": 44,
    "title": "Koldo y el miedo"
   },
   {
-   "unit": 45,
+   "unit": 51,
    "title": "Las cajas"
   },
   {
-   "unit": 61,
+   "unit": 67,
    "title": "El dinero fuera"
   },
   {
-   "unit": 68,
+   "unit": 74,
    "title": "Lo que dice Bono"
   },
   {
-   "unit": 76,
+   "unit": 82,
    "title": "Lo que no se sabe"
   },
   {
-   "unit": 81,
+   "unit": 87,
    "title": "Cierre"
+  },
+  {
+   "unit": 93,
+   "title": "Aviso legal"
   }
  ],
  "units": [
@@ -191,6 +199,57 @@
      "lt_at": 0.5
     }
    ]
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] Según El Confidencial: dos facturas. Treinta de junio y uno de septiembre de dos mil veinte. Nueve mil euros en sesenta y dos días. El concepto, literal: escanear, datar y fechar documentos para una página web.",
+   "url": "jobs/bono_comisiones/voces/v22.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/bono_comisiones/archivo/img/facturas_joasa_pareja.jpg",
+      "title": "Facturas de Joasa 2012 SL · 2020",
+      "lines": [],
+      "source": "El Confidencial · José María Olmo · 10-12-2026",
+      "focus": [
+       0.01,
+       0.068,
+       0.98,
+       0.904
+      ]
+     },
+     "at": "Según El Confidencial"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 9000,
+      "label": "euros en 62 días · dos facturas de Joasa 2012"
+     },
+     "at": "Nueve mil euros"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/bono_comisiones/archivo/img/factura_joasa_2020_06.jpg",
+      "title": "Factura de Joasa 2012 SL · 30-6-2020",
+      "lines": [],
+      "source": "El Confidencial · José María Olmo · 10-12-2026",
+      "focus": [
+       0.32,
+       0.473,
+       0.34,
+       0.109
+      ]
+     },
+     "at": "El concepto, literal"
+    }
+   ],
+   "gap": 1.1
   },
   {
    "k": "B",
@@ -778,6 +837,265 @@
    "clip": [
     37.149,
     12.051
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Volvamos a esas facturas, porque son lo más concreto que ha enseñado el diario.",
+   "url": "jobs/bono_comisiones/voces/v23.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/bono_comisiones/archivo/img/facturas_joasa_pareja.jpg",
+      "title": "Facturas de Joasa 2012 SL · 2020",
+      "lines": [],
+      "source": "El Confidencial · José María Olmo · 10-12-2026",
+      "focus": [
+       0.01,
+       0.068,
+       0.98,
+       0.904
+      ]
+     },
+     "at": "Volvamos a esas facturas"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    4.54
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] La primera, del treinta de junio de dos mil veinte: seis mil euros más IVA, siete mil doscientos sesenta en total. La segunda, del uno de septiembre: tres mil euros más IVA, tres mil seiscientos treinta. Diez mil ochocientos noventa euros con IVA, en sesenta y dos días.",
+   "url": "jobs/bono_comisiones/voces/v23.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/bono_comisiones/archivo/img/factura_joasa_2020_06.jpg",
+      "title": "Factura de Joasa 2012 SL · 30-6-2020",
+      "lines": [],
+      "source": "El Confidencial · José María Olmo · 10-12-2026",
+      "focus": [
+       0.37,
+       0.383,
+       0.19,
+       0.059
+      ]
+     },
+     "at": "La primera"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/bono_comisiones/archivo/img/factura_joasa_2020_06.jpg",
+      "title": "Total: 7.260 € (6.000 € + IVA)",
+      "lines": [],
+      "source": "El Confidencial · José María Olmo · 10-12-2026",
+      "focus": [
+       0.53,
+       0.748,
+       0.19,
+       0.054
+      ]
+     },
+     "at": "siete mil doscientos sesenta"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/bono_comisiones/archivo/img/factura_joasa_2020_09.jpg",
+      "title": "Factura de Joasa 2012 SL · 1-9-2020",
+      "lines": [],
+      "source": "El Confidencial · José María Olmo · 10-12-2026",
+      "focus": [
+       0.35,
+       0.423,
+       0.21,
+       0.054
+      ]
+     },
+     "at": "La segunda"
+    },
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/bono_comisiones/archivo/img/factura_joasa_2020_09.jpg",
+      "title": "Total: 3.630 € (3.000 € + IVA)",
+      "lines": [],
+      "source": "El Confidencial · José María Olmo · 10-12-2026",
+      "focus": [
+       0.53,
+       0.838,
+       0.19,
+       0.054
+      ]
+     },
+     "at": "tres mil seiscientos treinta"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 62,
+      "label": "días entre las dos facturas · 10.890 € con IVA"
+     },
+     "at": "Diez mil ochocientos noventa"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    4.54,
+    17.743
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Las dos las emite Joasa dos mil doce, con el mismo concepto: escanear, datar, fechar y organizar un fichero documental para una página web.",
+   "url": "jobs/bono_comisiones/voces/v23.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/bono_comisiones/archivo/img/factura_joasa_2020_09.jpg",
+      "title": "El concepto, en las dos facturas",
+      "lines": [],
+      "source": "El Confidencial · José María Olmo · 10-12-2026",
+      "focus": [
+       0.3,
+       0.533,
+       0.36,
+       0.114
+      ]
+     },
+     "at": "con el mismo concepto"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    22.282,
+    9.738
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Según El Confidencial, fuentes cercanas a Bono aseguran que esos trabajos nunca se hicieron, y que el texto servía para ocultar el servicio real: la mediación ante el Gobierno. Es la versión del diario y de esas fuentes. Bono no ha respondido.",
+   "url": "jobs/bono_comisiones/voces/v23.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "tres",
+      "title": "Lo que dice el papel · lo que dicen las fuentes",
+      "cols": [
+       {
+        "h": "El papel",
+        "color": [
+         88,
+         160,
+         100
+        ],
+        "items": [
+         "Prestación de servicios para escanear, datar, fechar y organizar un fichero documental para una página web",
+         "6.000 € + IVA (30-6-2020) y 3.000 € + IVA (1-9-2020)"
+        ]
+       },
+       {
+        "h": "Fuentes cercanas a Bono",
+        "color": [
+         178,
+         60,
+         40
+        ],
+        "items": [
+         "Esos trabajos nunca se hicieron",
+         "El texto ocultaba la mediación ante el Gobierno",
+         "Versión de El Confidencial y de esas fuentes"
+        ]
+       },
+       {
+        "h": "Bono",
+        "color": [
+         170,
+         150,
+         120
+        ],
+        "items": [
+         "No ha respondido a las preguntas del diario"
+        ]
+       }
+      ]
+     },
+     "at": "Según El Confidencial"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    32.02,
+    14.007
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] La factura prueba lo que pone el papel. No prueba, por sí sola, ni que el trabajo no se hiciera ni que se pagara por licencias. Pero el diario sitúa a la empresa que pagó entre las que, en dos mil veinticuatro, lograron permisos para mil doscientos trece megavatios. Y asegura que Joasa emitió, solo en dos mil veinte, más de medio centenar de facturas similares a empresas de varios sectores.",
+   "url": "jobs/bono_comisiones/voces/v23.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "kw",
+      "word": "EL PAPEL PRUEBA LO QUE PONE",
+      "sub": "No prueba por sí solo que el trabajo no se hiciera ni que fuera por licencias"
+     },
+     "at": "La factura prueba"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/nw_solar_aerea.jpg",
+     "at": "mil doscientos trece megavatios",
+     "rec": "Ilustración"
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Lo que cuenta el diario",
+      "events": [
+       [
+        "30-6-2020",
+        "Primera factura"
+       ],
+       [
+        "1-9-2020",
+        "Segunda factura"
+       ],
+       [
+        "2024",
+        "Permisos para 1.213 MW"
+       ],
+       [
+        "2020",
+        "+50 facturas similares"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "Y asegura que Joasa"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    46.028,
+    25.652
    ]
   },
   {
@@ -2136,8 +2454,58 @@
     78.852,
     8.348
    ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Aviso legal. Este documental recoge informaciones publicadas por El Confidencial, El Español, The Objective y otros medios, atribuidas en cada caso a su fuente. Son informaciones periodísticas, no hechos probados judicialmente. José Bono goza de presunción de inocencia y, según El Confidencial, no respondió a sus preguntas. DocuVox no afirma que se haya cometido delito alguno, y las valoraciones son opinión. Los documentos se reproducen con fines informativos, con indicación de su fuente. Si te sientes aludido y quieres rectificar, escríbenos y lo publicaremos.",
+   "url": "jobs/bono_comisiones/voces/v24.mp3",
+   "shots": [
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_balanza.jpg",
+     "at": "Aviso legal",
+     "rec": "Ilustración"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Aviso legal",
+      "items": [
+       [
+        "Fuentes",
+        "Informaciones de El Confidencial, El Español, The Objective y otros, atribuidas"
+       ],
+       [
+        "Estado",
+        "No son hechos probados judicialmente"
+       ],
+       [
+        "Bono",
+        "Goza de presunción de inocencia"
+       ],
+       [
+        "DocuVox",
+        "No afirma delito alguno; las valoraciones son opinión"
+       ],
+       [
+        "Rectificación",
+        "Escríbenos y lo publicaremos"
+       ]
+      ]
+     },
+     "at": "Este documental recoge"
+    },
+    {
+     "card": {
+      "type": "kw",
+      "word": "AVISO LEGAL",
+      "sub": "Informaciones atribuidas · presunción de inocencia"
+     },
+     "at": "Si te sientes aludido"
+    }
+   ],
+   "gap": 1.1
   }
  ],
- "permitir_rerender": "v2: guion reescrito (ráfaga inicial, avisos al final), BOE corregido, 31 imágenes nuevas; autorizado por Joaquín 10-12-2026",
- "rev": 1
+ "permitir_rerender": "v3: facturas Joasa (El Confidencial 10-12-2026), apertura y aviso legal; autorizado por Joaquín 10-12-2026"
 }

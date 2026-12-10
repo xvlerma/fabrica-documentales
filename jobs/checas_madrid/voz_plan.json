@@ -1,15 +1,228 @@
 {
-  "casting": {
-    "reportero": {"voz": "Pepe García", "voice_id": "7LgubCiTdepr3xQCpZtv", "estado": "aprobada (narrador principal)"},
-    "relojero": {"voz": "Oliver", "voice_id": "bMIdItbZXoHowF85mbi4", "estado": "aprobada (secundaria)"},
-    "obligado": {"voz": "Rodrigo - Warm Spanish Narrator", "voice_id": "v2UIb6nJm38uahTHNpTv", "estado": "candidata, muestra generada"},
-    "disfruta": {"voz": "Néstor - Deep Calm Narrator", "voice_id": "y3QZXBVdGkWBnlHwEtgG", "alternativa": {"voz": "Roque", "voice_id": "Yqxik8v3XlyYOTWnDIVu"}, "estado": "candidata, muestras generadas"}
+ "casting": {
+  "reportero": {
+   "voz": "Pepe García",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "estado": "aprobada (narrador principal)"
   },
-  "muestras_casting": [
-    {"voz": "Rodrigo", "generation_id": "iEK64u1lStzs6cCD7BTX", "creditos": 70, "modelo": "eleven_v4"},
-    {"voz": "Néstor", "generation_id": "VwoxpeyIXAECGXzSBiE4", "creditos": 60, "modelo": "eleven_v4"},
-    {"voz": "Roque", "generation_id": "MzdOqE4fqLCgTy4nMwp4", "creditos": 60, "modelo": "eleven_v4"}
-  ],
-  "saldo_antes_casting_caracteres": 92854,
-  "generaciones": []
+  "relojero": {
+   "voz": "Oliver",
+   "voice_id": "bMIdItbZXoHowF85mbi4",
+   "estado": "aprobada (secundaria)"
+  },
+  "obligado": {
+   "voz": "Rodrigo - Warm Spanish Narrator",
+   "voice_id": "v2UIb6nJm38uahTHNpTv",
+   "estado": "candidata, muestra generada"
+  },
+  "disfruta": {
+   "voz": "Roque",
+   "voice_id": "Yqxik8v3XlyYOTWnDIVu",
+   "estado": "elegida por Joaquin (Nestor descartado: volumen bajo)"
+  }
+ },
+ "muestras_casting": [
+  {
+   "voz": "Rodrigo",
+   "generation_id": "iEK64u1lStzs6cCD7BTX",
+   "creditos": 70,
+   "modelo": "eleven_v4"
+  },
+  {
+   "voz": "Néstor",
+   "generation_id": "VwoxpeyIXAECGXzSBiE4",
+   "creditos": 60,
+   "modelo": "eleven_v4"
+  },
+  {
+   "voz": "Roque",
+   "generation_id": "MzdOqE4fqLCgTy4nMwp4",
+   "creditos": 60,
+   "modelo": "eleven_v4"
+  }
+ ],
+ "saldo_antes_casting_caracteres": 92854,
+ "generaciones": [
+  {
+   "unidad": "u00_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "u6JMi2ahEFxYmjVEeGOz",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u01_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "V4sRp06SFxWSMS3tQIR2",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u02_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "ok1QSEbLALeUSHqJCryI",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u03_H",
+   "voice_id": "bMIdItbZXoHowF85mbi4",
+   "generation_id": "HrBaDbSF0A866ASffaPX",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u04_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "nT5kclOgCiYgmcEqttMp",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u05_H",
+   "voice_id": "bMIdItbZXoHowF85mbi4",
+   "generation_id": "rAWjk45rvDjduD3II4mx",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u06_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "lygyVDX0iFJEi3kRrRqD",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u07_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "EgOKcoIaaObOlKY60YeN",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u08_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "5d9z5cesluNNvLiHAbhb",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u09_O",
+   "voice_id": "v2UIb6nJm38uahTHNpTv",
+   "generation_id": "YFwCHCGQlUAuT3T6L2fQ",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u10_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "qVteUlAwIvWDsRfXuZ3l",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u11_O",
+   "voice_id": "v2UIb6nJm38uahTHNpTv",
+   "generation_id": "ekQMN2Ey4bB4z81gaUxs",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u12_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "u8Dj6cyrlQd6deSHVBxc",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u13_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "MIrKiN0DDFSXOBnpq1nP",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u14_D",
+   "voice_id": "Yqxik8v3XlyYOTWnDIVu",
+   "generation_id": "p0xHhV2pBX918czXKFxS",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u15_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "8XPWLUMuxglwc1nPyTxL",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u16_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "Kh9OlE0EHCboJfbRmNZm",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u17_H",
+   "voice_id": "bMIdItbZXoHowF85mbi4",
+   "generation_id": "o6a8vOpVj2woCWAOm1q0",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u18_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "vPf5XNjGZuDUxqeMIexF",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u19_H",
+   "voice_id": "bMIdItbZXoHowF85mbi4",
+   "generation_id": "kw7JHapj8MTCV4hrY9dQ",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u20_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "FLx2bZC6plAsDxHc1Mel",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u21_O",
+   "voice_id": "v2UIb6nJm38uahTHNpTv",
+   "generation_id": "icsvnx5CEkcoYHYmw2aR",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u22_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "P4whaDItuRocdxy8mi3a",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u23_O",
+   "voice_id": "v2UIb6nJm38uahTHNpTv",
+   "generation_id": "AsJ3IQDf6NGDd4aqIeR0",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u24_H",
+   "voice_id": "bMIdItbZXoHowF85mbi4",
+   "generation_id": "yQ1MJZrFiRU3g1GdhAkj",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u25_O",
+   "voice_id": "v2UIb6nJm38uahTHNpTv",
+   "generation_id": "P8genrDiFnRvVnhvt0Bz",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u26_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "ZCE7hltjiVjAI01W0Ndg",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u27_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "BPAoiDLcrfRId8KBMZRB",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u28_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "bcnRGqXOOfb9bOTOW65P",
+   "modelo": "eleven_v4"
+  },
+  {
+   "unidad": "u29_R",
+   "voice_id": "7LgubCiTdepr3xQCpZtv",
+   "generation_id": "7WI7Y9to7bGhpa1Cbwsl",
+   "modelo": "eleven_v4"
+  }
+ ],
+ "creditos_generaciones": 4134
 }

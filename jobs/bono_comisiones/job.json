@@ -2,7 +2,7 @@
  "id": "bono_comisiones",
  "title": "¿Cobró Bono comisiones por las licencias solares?",
  "channel": "DocuVox",
- "stage": "render",
+ "stage": "cast",
  "perfil": "editorial",
  "align": true,
  "align_model": "small",
@@ -89,55 +89,109 @@
  "seguro": true,
  "chapters": [
   {
-   "unit": 1,
+   "unit": 4,
    "title": "La exclusiva"
   },
   {
-   "unit": 10,
+   "unit": 11,
    "title": "Quién es Bono"
   },
   {
-   "unit": 17,
+   "unit": 15,
    "title": "Qué dice El Confidencial"
   },
   {
-   "unit": 24,
+   "unit": 20,
    "title": "¿Qué es un permiso solar?"
   },
   {
-   "unit": 29,
+   "unit": 24,
    "title": "La sociedad y el dinero"
   },
   {
-   "unit": 37,
+   "unit": 29,
    "title": "El permiso que sí se concedió"
   },
   {
-   "unit": 46,
+   "unit": 38,
    "title": "Koldo y el miedo"
   },
   {
-   "unit": 57,
+   "unit": 45,
    "title": "Las cajas"
   },
   {
-   "unit": 78,
+   "unit": 61,
    "title": "El dinero fuera"
   },
   {
-   "unit": 85,
+   "unit": 68,
    "title": "Lo que dice Bono"
   },
   {
-   "unit": 93,
+   "unit": 76,
    "title": "Lo que no se sabe"
   },
   {
-   "unit": 98,
+   "unit": 81,
    "title": "Cierre"
   }
  ],
  "units": [
+  {
+   "k": "R",
+   "url": "jobs/bono_comisiones/archivo/habla/c10b_t.mp3",
+   "text": "Pero yo soy una persona honrada y decente.",
+   "gap": 1.0,
+   "shots": [
+    {
+     "file": "jobs/bono_comisiones/archivo/habla/c10b_t.mp4",
+     "sync": true,
+     "lt": [
+      "José Bono",
+      "Antena 3, La Mesa · noviembre de 2026"
+     ],
+     "lt_fijo": true,
+     "lt_at": 0.5
+    }
+   ]
+  },
+  {
+   "k": "R",
+   "url": "jobs/bono_comisiones/archivo/habla/c05a_t.mp3",
+   "text": "Yo tengo 117.000 documentos…",
+   "gap": 1.0,
+   "shots": [
+    {
+     "file": "jobs/bono_comisiones/archivo/habla/c05a_t.mp4",
+     "sync": true,
+     "lt": [
+      "José Bono",
+      "RTVE, La noche en 24 horas · 13-1-2022"
+     ],
+     "lt_fijo": true,
+     "lt_at": 0.5
+    }
+   ]
+  },
+  {
+   "k": "R",
+   "url": "jobs/bono_comisiones/archivo/habla/c12b.mp3",
+   "text": "Miedo no. No me dio miedo Franco, y si me dio, me lo comí. No me van a dar miedo.",
+   "gap": 1.0,
+   "shots": [
+    {
+     "file": "jobs/bono_comisiones/archivo/habla/c12b.mp4",
+     "sync": true,
+     "lt": [
+      "José Bono",
+      "Antena 3, Espejo Público · 25-11-2026"
+     ],
+     "lt_fijo": true,
+     "lt_at": 0.5
+    }
+   ]
+  },
   {
    "k": "B",
    "track": "tema",
@@ -249,80 +303,6 @@
   {
    "k": "N",
    "n": 3,
-   "text": "[serious] Antes de seguir, una cosa tiene que quedar clara. Nada de lo que vas a oír es una sentencia. Bono no está imputado por esto. Y, según el diario, no respondió a sus preguntas.",
-   "url": "jobs/bono_comisiones/voces/v03.mp3",
-   "shots": [
-    {
-     "card": {
-      "type": "kw",
-      "word": "PRESUNCIÓN DE INOCENCIA",
-      "sub": "Nada de lo que vas a oír es una sentencia"
-     },
-     "at": "Antes de seguir"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_sala_vista.jpg",
-     "at": "Nada de lo que vas a oír",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_reloj_espera.jpg",
-     "at": "no respondió",
-     "rec": "Ilustración"
-    }
-   ],
-   "gap": 0.7,
-   "clip": [
-    21.121,
-    12.902
-   ]
-  },
-  {
-   "k": "N",
-   "n": 3,
-   "text": "[serious] Lo que sí vamos a hacer es ordenar lo publicado: qué documentos se mencionan, qué dice cada medio, qué dice él con su propia voz, y qué falta por saber.",
-   "url": "jobs/bono_comisiones/voces/v03.mp3",
-   "shots": [
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_periodista_docs.jpg",
-     "at": "Lo que sí vamos a hacer",
-     "rec": "Ilustración"
-    },
-    {
-     "card": {
-      "type": "list",
-      "header": "Lo que vamos a hacer",
-      "items": [
-       [
-        "Qué documentos",
-        "se mencionan"
-       ],
-       [
-        "Qué dice cada medio",
-        "con su nombre"
-       ],
-       [
-        "Qué dice él",
-        "con su propia voz"
-       ],
-       [
-        "Qué falta",
-        "por saber"
-       ]
-      ]
-     },
-     "at": "ordenar lo publicado"
-    }
-   ],
-   "gap": 0.7,
-   "clip": [
-    34.023,
-    11.192
-   ]
-  },
-  {
-   "k": "N",
-   "n": 3,
    "text": "[serious] ¿Qué hay detrás de la empresa de un exministro? ¿Qué es un permiso solar y por qué alguien pagaría por conseguirlo? ¿Y qué hay en las cajas que Bono dice guardar?",
    "url": "jobs/bono_comisiones/voces/v03.mp3",
    "shots": [
@@ -427,57 +407,6 @@
   {
    "k": "N",
    "n": 3,
-   "text": "[serious] Después, ministro de Defensa con Zapatero, y presidente del Congreso de los Diputados. Cuando dejó la política, se quedó con algo más difícil de dejar: la agenda.",
-   "url": "jobs/bono_comisiones/voces/v03.mp3",
-   "shots": [
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_ministerio_defensa.jpg",
-     "at": "Después, ministro de Defensa",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_congreso_fachada.jpg",
-     "at": "presidente del Congreso de los Diputados",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_diario_manos.jpg",
-     "at": "Cuando dejó la política",
-     "rec": "Ilustración"
-    }
-   ],
-   "gap": 0.7,
-   "clip": [
-    72.748,
-    11.25
-   ]
-  },
-  {
-   "k": "N",
-   "n": 3,
-   "text": "[serious] Durante años fue un barón crítico. En dos mil diecisiete apoyó a Susana Díaz contra Pedro Sánchez en las primarias del Pesóe.",
-   "url": "jobs/bono_comisiones/voces/v03.mp3",
-   "shots": [
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_ministro_espalda.jpg",
-     "at": "Durante años fue un barón crítico",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_sala_asamblea.jpg",
-     "at": "En dos mil diecisiete",
-     "rec": "Ilustración"
-    }
-   ],
-   "gap": 0.7,
-   "clip": [
-    83.998,
-    8.658
-   ]
-  },
-  {
-   "k": "N",
-   "n": 3,
    "text": "[serious] En dos mil veintiséis, la campaña electoral lo cambió todo. Bono reapareció en un mitin en Albacete, junto a Sánchez, y se fundió con él en un abrazo.",
    "url": "jobs/bono_comisiones/voces/v03.mp3",
    "shots": [
@@ -497,33 +426,10 @@
      "rec": "Ilustración"
     }
    ],
-   "gap": 0.7,
+   "gap": 1.1,
    "clip": [
     92.656,
     10.214
-   ]
-  },
-  {
-   "k": "N",
-   "n": 3,
-   "text": "[serious] Poco después, el hombre que había estado años fuera de los focos volvió a estar en todas las portadas. Pero ya no por política.",
-   "url": "jobs/bono_comisiones/voces/v03.mp3",
-   "shots": [
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_periodico.jpg",
-     "at": "Poco después",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_titular_pantalla.jpg",
-     "at": "volvió a estar en todas",
-     "rec": "Ilustración"
-    }
-   ],
-   "gap": 1.4,
-   "clip": [
-    102.87,
-    8.73
    ]
   },
   {
@@ -705,50 +611,6 @@
   {
    "k": "N",
    "n": 4,
-   "text": "[serious] Un dato que no demuestra, por sí solo, ningún trato de favor. Pero es el que el diario pone sobre la mesa.",
-   "url": "jobs/bono_comisiones/voces/v04.mp3",
-   "shots": [
-    {
-     "card": {
-      "type": "kw",
-      "word": "NO ES UNA PRUEBA",
-      "sub": "Un dato no demuestra por sí solo un trato de favor"
-     },
-     "at": "Un dato que no demuestra"
-    }
-   ],
-   "gap": 1.3,
-   "clip": [
-    58.993,
-    6.673
-   ]
-  },
-  {
-   "k": "N",
-   "n": 4,
-   "text": "[serious] El Confidencial añade que la promotora ya había vendido plantas a fondos y energéticas como Lightsource, Q Energy, Sonnedix o Trina.",
-   "url": "jobs/bono_comisiones/voces/v04.mp3",
-   "shots": [
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_planta_aerea.jpg",
-     "at": "El Confidencial añade",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_apreton.jpg",
-     "at": "a fondos y energéticas",
-     "rec": "Ilustración"
-    }
-   ],
-   "gap": 0.7,
-   "clip": [
-    65.666,
-    8.629
-   ]
-  },
-  {
-   "k": "N",
-   "n": 4,
    "text": "[serious] Para entender por qué esto importa, hay que entender qué se compra cuando se paga por un permiso.",
    "url": "jobs/bono_comisiones/voces/v04.mp3",
    "shots": [
@@ -857,32 +719,6 @@
   {
    "k": "N",
    "n": 5,
-   "text": "[serious] Y por eso, cuando un antiguo alto cargo aparece en torno a esos permisos, surgen preguntas. Lo contrario no se puede afirmar sin pruebas.",
-   "url": "jobs/bono_comisiones/voces/v05.mp3",
-   "shots": [
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_edificio_noche.jpg",
-     "at": "Y por eso, cuando un antiguo alto cargo",
-     "rec": "Ilustración"
-    },
-    {
-     "card": {
-      "type": "kw",
-      "word": "NO PRUEBA NADA",
-      "sub": "Que surjan preguntas no es una acusación"
-     },
-     "at": "surgen preguntas"
-    }
-   ],
-   "gap": 0.7,
-   "clip": [
-    8.71,
-    9.053
-   ]
-  },
-  {
-   "k": "N",
-   "n": 5,
    "text": "[serious] Volvamos a Joasa dos mil doce. Según El Confidencial, entre dos mil dieciocho y dos mil veinticinco ingresó cinco millones trescientos cuarenta y dos mil quinientos euros.",
    "url": "jobs/bono_comisiones/voces/v05.mp3",
    "shots": [
@@ -904,29 +740,6 @@
    "clip": [
     17.763,
     10.995
-   ]
-  },
-  {
-   "k": "N",
-   "n": 5,
-   "text": "[serious] Importante: es el total de ingresos de la sociedad. No son comisiones solares. El diario no dice que todo ese dinero venga de ahí.",
-   "url": "jobs/bono_comisiones/voces/v05.mp3",
-   "shots": [
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_firmas.jpg",
-     "at": "Importante: es el total",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_notaria.jpg",
-     "at": "No son comisiones solares",
-     "rec": "Ilustración"
-    }
-   ],
-   "gap": 1.2,
-   "clip": [
-    28.758,
-    8.391
    ]
   },
   {
@@ -1019,70 +832,6 @@
    ]
   },
   {
-   "k": "N",
-   "n": 6,
-   "text": "[serious] ¿Es ilegal dejar de detallar un bien? No lo afirma ningún medio. Lo que sí es verdad es que el cambio se ha notado.",
-   "url": "jobs/bono_comisiones/voces/v06.mp3",
-   "shots": [
-    {
-     "card": {
-      "type": "kw",
-      "word": "¿ES ILEGAL?",
-      "sub": "Ningún medio lo afirma"
-     },
-     "at": "¿Es ilegal dejar de detallar"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_inspector.jpg",
-     "at": "Lo que sí es verdad",
-     "rec": "Ilustración"
-    }
-   ],
-   "gap": 0.7,
-   "clip": [
-    13.038,
-    8.757
-   ]
-  },
-  {
-   "k": "N",
-   "n": 6,
-   "text": "[serious] Además, según El Confidencial, la sociedad tuvo otros clientes: Construcciones Sarrión, Gévora, Escribano M&E y Tecnove.",
-   "url": "jobs/bono_comisiones/voces/v06.mp3",
-   "shots": [
-    {
-     "card": {
-      "type": "list",
-      "header": "Otros clientes, según El Confidencial",
-      "items": [
-       [
-        "Construcciones Sarrión",
-        ""
-       ],
-       [
-        "Gévora",
-        ""
-       ],
-       [
-        "Escribano M&E",
-        ""
-       ],
-       [
-        "Tecnove",
-        ""
-       ]
-      ]
-     },
-     "at": "Además, según El Confidencial"
-    }
-   ],
-   "gap": 1.8,
-   "clip": [
-    21.795,
-    7.044
-   ]
-  },
-  {
    "k": "B",
    "track": "tension",
    "offset": 60.0
@@ -1163,8 +912,8 @@
   {
    "k": "N",
    "n": 6,
-   "text": "[serious] Lo que sí consta en el Boletín Oficial del Estado, el dos de agosto de dos mil veinticuatro, son autorizaciones de construcción para las plantas Tagus uno y Tagus dos, en Toledo, a nombre de una sociedad cuyo único socio es Lightsource.",
-   "url": "jobs/bono_comisiones/voces/v06.mp3",
+   "text": "[serious] Lo que sí consta en el Boletín Oficial del Estado es una resolución del dos de agosto de dos mil veinticuatro, publicada en octubre, que autoriza la construcción de las plantas Tagus uno y Tagus dos, en Toledo, a nombre de Khons Sun Power. Según El Español, su único socio es Lightsource.",
+   "url": "jobs/bono_comisiones/voces/v21.mp3",
    "shots": [
     {
      "ai": "jobs/bono_comisiones/ai_free/bn_boe.jpg",
@@ -1172,21 +921,34 @@
      "rec": "Ilustración"
     },
     {
+     "card": {
+      "type": "doc",
+      "layout": "pleno",
+      "image": "jobs/bono_comisiones/archivo/img/boe_tagus2_p1.jpg",
+      "title": "BOE núm. 241 · 5 de octubre de 2024",
+      "lines": [],
+      "source": "Boletín Oficial del Estado · BOE-A-2024-20150",
+      "focus": [
+       0.18,
+       0.226,
+       0.72,
+       0.098
+      ]
+     },
+     "at": "una resolución del dos de agosto"
+    },
+    {
      "ai": "jobs/bono_comisiones/ai_free/bn_toledo.jpg",
-     "at": "para las plantas Tagus uno",
+     "at": "las plantas Tagus uno",
      "rec": "Ilustración"
     },
     {
      "ai": "jobs/bono_comisiones/ai_free/bn_planta_aerea.jpg",
-     "at": "cuyo único socio",
+     "at": "su único socio",
      "rec": "Ilustración"
     }
    ],
-   "gap": 0.7,
-   "clip": [
-    55.336,
-    13.729
-   ]
+   "gap": 0.7
   },
   {
    "k": "N",
@@ -1232,7 +994,7 @@
        },
        {
         "n": "2024 · Autorizaciones",
-        "sub": "BOE, 2-8-2024"
+        "sub": "Resolución 2-8-2024 · BOE 5-10-2024"
        }
       ],
       "links": [
@@ -1369,29 +1131,6 @@
   {
    "k": "N",
    "n": 7,
-   "text": "[serious] Después viene lo político. El Bono que apoyó a Susana Díaz contra Sánchez reaparecía, en plena campaña, defendiéndole.",
-   "url": "jobs/bono_comisiones/voces/v07.mp3",
-   "shots": [
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_mitin.jpg",
-     "at": "Después viene lo político",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_multitud_manos.jpg",
-     "at": "reaparecía, en plena campaña",
-     "rec": "Ilustración"
-    }
-   ],
-   "gap": 0.7,
-   "clip": [
-    23.8,
-    8.461
-   ]
-  },
-  {
-   "k": "N",
-   "n": 7,
    "text": "[serious] ¿Por qué ahora? Bono dio su explicación a El País, en una entrevista de Natalia Junquera, el veintiséis de noviembre. Dijo que llamó a Sánchez, y que un político, que no nombró, le avisó de que podría haber una investigación de la UCO si seguía apoyándole.",
    "url": "jobs/bono_comisiones/voces/v07.mp3",
    "shots": [
@@ -1441,81 +1180,6 @@
    "clip": [
     47.865,
     4.455
-   ]
-  },
-  {
-   "k": "R",
-   "url": "jobs/bono_comisiones/archivo/habla/c12b.mp3",
-   "text": "Miedo no. No me dio miedo Franco, y si me dio, me lo comí. No me van a dar miedo.",
-   "gap": 1.0,
-   "shots": [
-    {
-     "file": "jobs/bono_comisiones/archivo/habla/c12b.mp4",
-     "sync": true,
-     "lt": [
-      "José Bono",
-      "Antena 3, Espejo Público · 25-11-2026"
-     ],
-     "lt_fijo": true,
-     "lt_at": 0.5
-    }
-   ]
-  },
-  {
-   "k": "N",
-   "n": 8,
-   "text": "[serious] Dos lecturas de un mismo episodio. La de Bono: le reforzó. La de quienes sospechan: que algo le preocupaba. No hay prueba pública de ninguna de las dos.",
-   "url": "jobs/bono_comisiones/voces/v08.mp3",
-   "shots": [
-    {
-     "card": {
-      "type": "kw",
-      "word": "DOS LECTURAS",
-      "sub": "de un mismo episodio"
-     },
-     "at": "Dos lecturas"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_telefono.jpg",
-     "at": "La de Bono",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_inspector.jpg",
-     "at": "La de quienes sospechan",
-     "rec": "Ilustración"
-    }
-   ],
-   "gap": 0.7,
-   "clip": [
-    0.0,
-    10.423
-   ]
-  },
-  {
-   "k": "N",
-   "n": 8,
-   "text": "[serious] Y otra, en la boca del líder del PP de Castilla-La Mancha, Paco Núñez, en febrero: «No sabemos si están asustados, le tiene miedo al expresidente o están avergonzados». Es una pregunta política, no un dato.",
-   "url": "jobs/bono_comisiones/voces/v08.mp3",
-   "shots": [
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_micros.jpg",
-     "at": "Y otra, en la boca",
-     "rec": "Ilustración"
-    },
-    {
-     "card": {
-      "type": "quote",
-      "text": "No sabemos si están asustados, le tiene miedo al expresidente o están avergonzados.",
-      "attrib": "Paco Núñez, PP de Castilla-La Mancha · febrero de 2026 · una pregunta política, no un dato"
-     },
-     "at": "No sabemos si están asustados"
-    }
-   ],
-   "gap": 1.4,
-   "clip": [
-    10.423,
-    14.065
    ]
   },
   {
@@ -1864,125 +1528,10 @@
      "at": "se cerró sin conclusiones"
     }
    ],
-   "gap": 0.7,
+   "gap": 1.1,
    "clip": [
     0.0,
     26.996
-   ]
-  },
-  {
-   "k": "N",
-   "n": 13,
-   "text": "[serious] Y, de haberse cometido algún delito, estaría prescrito.",
-   "url": "jobs/bono_comisiones/voces/v13.mp3",
-   "shots": [
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_reloj_arena.jpg",
-     "at": "Y, de haberse",
-     "rec": "Ilustración"
-    }
-   ],
-   "gap": 1.2,
-   "clip": [
-    26.996,
-    3.68
-   ]
-  },
-  {
-   "k": "N",
-   "n": 13,
-   "text": "[serious] Además, Cuatro contó en dos mil veintiuno que Bono confirmaba que el CNI trató de silenciar a Bárbara Rey, y que él ordenó que no se pagara ni un euro por ese asunto. Aseguró que nadie cobró nada del presupuesto de Defensa.",
-   "url": "jobs/bono_comisiones/voces/v13.mp3",
-   "shots": [
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_plato_tv.jpg",
-     "at": "Además, Cuatro contó",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_sobre.jpg",
-     "at": "que el CNI trató",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_hacienda.jpg",
-     "at": "y que él ordenó",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_ministerio_defensa.jpg",
-     "at": "Aseguró que nadie cobró",
-     "rec": "Ilustración"
-    }
-   ],
-   "gap": 1.1,
-   "clip": [
-    30.676,
-    14.524
-   ]
-  },
-  {
-   "k": "R",
-   "url": "jobs/bono_comisiones/archivo/habla/c06a.mp3",
-   "text": "Puedo asegurarle que en mi época de ministro nadie recibió ni un euro del presupuesto de Defensa por tener relaciones con el jefe del Estado. El director del CNI, Alberto Saiz, ha confirmado que se cumplieron mis instrucciones de que con el presupuesto del Estado...",
-   "gap": 1.0,
-   "shots": [
-    {
-     "file": "jobs/bono_comisiones/archivo/habla/c06a.mp4",
-     "sync": true,
-     "lt": [
-      "Declaración de José Bono",
-      "Leída en Cuatro · cita de El Periódico de España · 2021"
-     ],
-     "lt_fijo": true,
-     "lt_at": 0.5
-    }
-   ]
-  },
-  {
-   "k": "N",
-   "n": 14,
-   "text": "[serious] ¿Hay secretos de Estado en esas cajas? Ningún medio lo prueba. Es una pregunta abierta, y así la dejamos.",
-   "url": "jobs/bono_comisiones/voces/v14.mp3",
-   "shots": [
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_camara_acorazada.jpg",
-     "at": "¿Hay secretos de Estado",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_cajas_coche.jpg",
-     "at": "Es una pregunta abierta",
-     "rec": "Ilustración"
-    }
-   ],
-   "gap": 1.4,
-   "clip": [
-    0.0,
-    7.198
-   ]
-  },
-  {
-   "k": "N",
-   "n": 14,
-   "text": "[serious] Y sobre el miedo: lo único publicado son preguntas políticas, como la de Núñez. Ninguna fuente prueba que alguien lo tenga por esos papeles.",
-   "url": "jobs/bono_comisiones/voces/v14.mp3",
-   "shots": [
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_mitin.jpg",
-     "at": "Y sobre el miedo",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/bono_comisiones/ai_free/bn_llamada_noche.jpg",
-     "at": "Ninguna fuente prueba",
-     "rec": "Ilustración"
-    }
-   ],
-   "gap": 0.7,
-   "clip": [
-    7.198,
-    9.369
    ]
   },
   {
@@ -2331,7 +1880,7 @@
         "items": [
          "Joasa 2012 existe y la administra Bono (El Confidencial)",
          "RIC Energy admite una factura de consultoría de 2020 (El Español)",
-         "Autorizaciones en el BOE de 2-8-2024",
+         "Autorización de construcción de 2-8-2024 (BOE 5-10-2024)",
          "La agenda de Koldo recoge reuniones en 2021 (El Confidencial)",
          "En sus memorias, Bono forzó un armario del Estado Mayor en 2004",
          "Bono dice tener 117.000 documentos (RTVE, 2022)"
@@ -2435,6 +1984,24 @@
    "k": "B",
    "track": "tema",
    "offset": 100.0
+  },
+  {
+   "k": "R",
+   "url": "jobs/bono_comisiones/archivo/habla/c10b_t.mp3",
+   "text": "Pero yo soy una persona honrada y decente.",
+   "gap": 1.0,
+   "shots": [
+    {
+     "file": "jobs/bono_comisiones/archivo/habla/c10b_t.mp4",
+     "sync": true,
+     "lt": [
+      "José Bono",
+      "Antena 3, La Mesa · noviembre de 2026"
+     ],
+     "lt_fijo": true,
+     "lt_at": 0.5
+    }
+   ]
   },
   {
    "k": "N",
@@ -2570,6 +2137,5 @@
     8.348
    ]
   }
- ],
- "rev": 1
+ ]
 }

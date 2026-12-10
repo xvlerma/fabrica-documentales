@@ -1,5 +1,35 @@
 [
  {
+  "recurso": "jobs/bono_comisiones/archivo/habla/c10b_t.mp4",
+  "rotulo": "José Bono",
+  "subtitulo": "Antena 3, La Mesa · noviembre de 2026",
+  "contexto": "Pero yo soy",
+  "estado": "verificada",
+  "ficha": "jobs/bono_comisiones/archivo/habla/c10b_t.json",
+  "fecha": "2026-11",
+  "acredita": "Clip real de Antena 3 · La Mesa (vía vídeo de reacción en YouTube, recortado) (2026-11); rótulo con medio y fecha, comprobado contra el vídeo (rótulos o subtítulos incrustados)."
+ },
+ {
+  "recurso": "jobs/bono_comisiones/archivo/habla/c05a_t.mp4",
+  "rotulo": "José Bono",
+  "subtitulo": "RTVE, La noche en 24 horas · 13-1-2022",
+  "contexto": "Yo tengo 117",
+  "estado": "verificada",
+  "ficha": "jobs/bono_comisiones/archivo/habla/c05a_t.json",
+  "fecha": "2022-01-13",
+  "acredita": "Clip real de RTVE · La noche en 24 horas (2022-01-13); rótulo con medio y fecha, comprobado contra el vídeo (rótulos o subtítulos incrustados)."
+ },
+ {
+  "recurso": "jobs/bono_comisiones/archivo/habla/c12b.mp4",
+  "rotulo": "José Bono",
+  "subtitulo": "Antena 3, Espejo Público · 25-11-2026",
+  "contexto": "Miedo no No",
+  "estado": "verificada",
+  "ficha": "jobs/bono_comisiones/archivo/habla/c12b.json",
+  "fecha": "2026-11-25",
+  "acredita": "Clip real de Antena 3 · Espejo Público (2026-11-25); rótulo con medio y fecha, comprobado contra el vídeo (rótulos o subtítulos incrustados)."
+ },
+ {
   "recurso": "jobs/bono_comisiones/archivo/img/bono_rtve_2022.jpg",
   "rotulo": "José Bono",
   "subtitulo": "Exministro de Defensa · RTVE, 2022",
@@ -18,16 +48,6 @@
   "ficha": "jobs/bono_comisiones/archivo/habla/c24.json",
   "fecha": "2026",
   "acredita": "Clip real de The Objective · vídeo (Enrique Morales) (2026); rótulo con medio y fecha, comprobado contra el vídeo (rótulos o subtítulos incrustados)."
- },
- {
-  "recurso": "jobs/bono_comisiones/archivo/habla/c12b.mp4",
-  "rotulo": "José Bono",
-  "subtitulo": "Antena 3, Espejo Público · 25-11-2026",
-  "contexto": "Miedo no No",
-  "estado": "verificada",
-  "ficha": "jobs/bono_comisiones/archivo/habla/c12b.json",
-  "fecha": "2026-11-25",
-  "acredita": "Clip real de Antena 3 · Espejo Público (2026-11-25); rótulo con medio y fecha, comprobado contra el vídeo (rótulos o subtítulos incrustados)."
  },
  {
   "recurso": "jobs/bono_comisiones/archivo/habla/c05a.mp4",
@@ -70,16 +90,6 @@
   "acredita": "Clip real de The Objective · vídeo (2026); rótulo con medio y fecha, comprobado contra el vídeo (rótulos o subtítulos incrustados)."
  },
  {
-  "recurso": "jobs/bono_comisiones/archivo/habla/c06a.mp4",
-  "rotulo": "Declaración de José Bono",
-  "subtitulo": "Leída en Cuatro · cita de El Periódico de España · 2021",
-  "contexto": "Puedo asegurarle que",
-  "estado": "verificada",
-  "ficha": "jobs/bono_comisiones/archivo/habla/c06a.json",
-  "fecha": "2021",
-  "acredita": "Clip real de Cuatro · Al Día (lectura de una declaración de Bono a El Periódico de España) (2021); rótulo con medio y fecha, comprobado contra el vídeo (rótulos o subtítulos incrustados)."
- },
- {
   "recurso": "jobs/bono_comisiones/archivo/habla/c18.mp4",
   "rotulo": "El Debate",
   "subtitulo": "Vídeo · diciembre de 2026",
@@ -118,5 +128,15 @@
   "ficha": "jobs/bono_comisiones/archivo/habla/c12c.json",
   "fecha": "2026-11-25",
   "acredita": "Clip real de Antena 3 · Espejo Público (2026-11-25); rótulo con medio y fecha, comprobado contra el vídeo (rótulos o subtítulos incrustados)."
+ },
+ {
+  "recurso": "jobs/bono_comisiones/archivo/habla/c10b_t.mp4",
+  "rotulo": "José Bono",
+  "subtitulo": "Antena 3, La Mesa · noviembre de 2026",
+  "contexto": "Pero yo soy",
+  "estado": "verificada",
+  "ficha": "jobs/bono_comisiones/archivo/habla/c10b_t.json",
+  "fecha": "2026-11",
+  "acredita": "Clip real de Antena 3 · La Mesa (vía vídeo de reacción en YouTube, recortado) (2026-11); rótulo con medio y fecha, comprobado contra el vídeo (rótulos o subtítulos incrustados)."
  }
 ]

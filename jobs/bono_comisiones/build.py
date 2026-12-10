@@ -30,6 +30,10 @@ def barras(title, bars, source, at): return C(dict(type='barras', title=title, b
 def tres(title, cols, at): return C(dict(type='tres', title=title, cols=cols), at)
 VERDE = [88, 160, 100]; ROJO = [178, 60, 40]; ARENA = [170, 150, 120]
 RET_BONO = dict(image=IMG + 'bono_rtve_2022.jpg', lt=['José Bono', 'Exministro de Defensa · RTVE, 2022'], lt_at=0.4)
+def ancho(f):  # el zoom del documento enseña la frase entera: más ancho y un poco de aire
+    x, y, w, h = f; x2 = min(0.99, x + w + 0.07); x = max(0.01, x - 0.07); y2 = min(0.995, y + h + 0.012); y = max(0.0, y - 0.012)
+    return [round(x, 3), round(y, 3), round(x2 - x, 3), round(y2 - y, 3)]
+def doc(img, title, source, focus, at): return dict(card=dict(type='doc', layout='pleno', image=IMG + img, title=title, lines=[], source=source, focus=ancho(focus)), at=at)
 def Bono(at): return dict(RET_BONO, at=at)
 
 # ---------- clips reales: rótulo (nombre, medio · fecha) ----------
@@ -45,7 +49,15 @@ CLIPS = {
  'c12a': ('José Bono', 'Antena 3, Espejo Público · 25-11-2026'),
  'c10b': ('José Bono', 'Antena 3, La Mesa · noviembre de 2026'),
  'c12c': ('José Bono', 'Antena 3, Espejo Público · 25-11-2026'),
+ 'c10b_t': ('José Bono', 'Antena 3, La Mesa · noviembre de 2026'),
+ 'c05a_t': ('José Bono', 'RTVE, La noche en 24 horas · 13-1-2022'),
 }
+# v2 (10-12-2026, ritmo): párrafos de aviso o relleno que se quitan (la voz ya grabada se reutiliza; solo se omiten sus cortes)
+DROP = {(3, 2), (3, 3), (3, 7), (3, 8), (3, 10), (4, 5), (4, 6), (5, 1), (5, 3), (6, 1), (6, 2), (7, 3), (8, 0), (8, 1), (13, 2), (13, 3), (14, 0), (14, 1)}
+SKIP_CLIPS = {'c06a', 'c12b'}   # c06a: fuera de tema (Bárbara Rey); c12b se mueve a la ráfaga inicial
+NEWTXT = {(6, 6): 'Lo que sí consta en el Boletín Oficial del Estado es una resolución del dos de agosto de dos mil veinticuatro, publicada en octubre, que autoriza la construcción de las plantas Tagus uno y Tagus dos, en Toledo, a nombre de Khons Sun Power. Según El Español, su único socio es Lightsource.'}
+INS = {(19, 5): 'c10b_t'}   # eco de cierre: el «persona honrada» de la ráfaga, justo antes de la pregunta final
+RAFAGA = ['c10b_t', 'c05a_t', 'c12b']
 def clip(name):
     txt = open(os.path.join(HERE, 'archivo', 'habla', name + '.txt'), encoding='utf-8').read().split('\n\n')[0].strip()
     sh = dict(file=HAB + name + '.mp4', sync=True, lt=list(CLIPS[name]), lt_fijo=True, lt_at=0.5)
@@ -89,9 +101,9 @@ S = {
  (6, 3): [ficha('El Español', 'Diario · comprueba una parte de la noticia', 'Otro periódico, El Español')],
  (6, 4): [ficha('RIC Energy', 'Promotora · admite, según El Español, una factura de consultoría a Joasa en 2020', 'La promotora que El Confidencial no nombraba'), a('correos', 'Y RIC Energy ha admitido')],
  (6, 5): [kw('CONSULTORÍA', 'No «comisión»', 'Consultoría. No'), a('apreton', 'Y esa factura')],
- (6, 6): [a('boe', 'Lo que sí consta'), a('toledo', 'para las plantas Tagus uno'), a('planta_aerea', 'cuyo único socio')],
+ (6, 6): [a('boe', 'Lo que sí consta'), doc('boe_tagus2_p1.jpg', 'BOE núm. 241 · 5 de octubre de 2024', 'Boletín Oficial del Estado · BOE-A-2024-20150', [0.25, 0.238, 0.58, 0.074], 'una resolución del dos de agosto'), a('toledo', 'las plantas Tagus uno'), a('planta_aerea', 'su único socio')],
  (6, 7): [a('subestacion', 'Y El Español recuerda'), a('red_electrica', 'habían obtenido acceso')],
- (6, 8): [cadena('Tres fechas, ¿una causa?', [dict(n='2020 · Factura de consultoría', sub='RIC Energy a Joasa · admitida'), dict(n='2020 · Acceso a la red', sub='plantas de Toledo'), dict(n='2024 · Autorizaciones', sub='BOE, 2-8-2024')],
+ (6, 8): [cadena('Tres fechas, ¿una causa?', [dict(n='2020 · Factura de consultoría', sub='RIC Energy a Joasa · admitida'), dict(n='2020 · Acceso a la red', sub='plantas de Toledo'), dict(n='2024 · Autorizaciones', sub='Resolución 2-8-2024 · BOE 5-10-2024')],
                  [dict(lab='¿relación?', estilo='punteado'), dict(lab='¿relación?', estilo='punteado')], '¿Se puede unir todo esto', pie='El orden en el tiempo no prueba una causa.')],
  (6, 9): [a('congreso_fachada', 'Las preguntas del PP'), quote('¿Cuánto cobró por conseguirlas?', 'Pregunta del Partido Popular · 9-12-2026 · una pregunta política, no un hallazgo', 'cuánto cobró por conseguirlas')],
  (7, 0): [a('carpeta', 'Hay una pieza más')],
@@ -128,7 +140,7 @@ S = {
  (19, 0): [a('balanza', 'Es su defensa'), a('sala_vista', 'Pero hay otro punto')],
  (19, 1): [a('periodico', 'Y hay un punto más'), a('sobre', 'no respondió a sus preguntas'), a('correos', 'sobre la sociedad, el cliente')],
  (19, 2): [tres('Lo que se sabe y lo que no', [
-     dict(h='Documentado', color=VERDE, items=['Joasa 2012 existe y la administra Bono (El Confidencial)', 'RIC Energy admite una factura de consultoría de 2020 (El Español)', 'Autorizaciones en el BOE de 2-8-2024', 'La agenda de Koldo recoge reuniones en 2021 (El Confidencial)', 'En sus memorias, Bono forzó un armario del Estado Mayor en 2004', 'Bono dice tener 117.000 documentos (RTVE, 2022)']),
+     dict(h='Documentado', color=VERDE, items=['Joasa 2012 existe y la administra Bono (El Confidencial)', 'RIC Energy admite una factura de consultoría de 2020 (El Español)', 'Autorización de construcción de 2-8-2024 (BOE 5-10-2024)', 'La agenda de Koldo recoge reuniones en 2021 (El Confidencial)', 'En sus memorias, Bono forzó un armario del Estado Mayor en 2004', 'Bono dice tener 117.000 documentos (RTVE, 2022)']),
      dict(h='Negado por Bono', color=ROJO, items=['Tener sociedades offshore', 'Haber robado', 'Que le moviera el miedo', 'Comisiones solares: sin respuesta publicada']),
      dict(h='Sin probar', color=ARENA, items=['Que cobrara comisiones por licencias', 'Que hubiera trato de favor', 'Qué se habló en las reuniones de 2021', 'Qué contienen las cajas', 'Que Hacienda haya concluido nada'])], 'Pongámoslo en una tabla')],
  (19, 3): [kw('PRESUNCIÓN DE INOCENCIA', 'Ni un juez ni la Fiscalía han dicho que haya delito · hoy', 'Ni un juez ni la Fiscalía')],
@@ -157,6 +169,10 @@ def piezas_de(e):
     if len(ps) == 1: return [(mp3, None, [0])]
     tr, gr = cortes.cortes(os.path.join(ROOT, mp3), ps, min_gap=0.15)
     out = [(mp3, list(t_), list(g_)) for t_, g_ in zip(tr, gr)]
+    if n == 6:   # el párrafo 6 (BOE) se sustituye por v21: la resolución es del 2-8-2024 pero se publicó en el BOE el 5-10-2024
+        k = next(i for i, (_, _, g_) in enumerate(out) if 6 in g_)
+        assert out[k][2] == [6], f'el párrafo 6 de la unidad 6 no queda aislado en su corte: {out[k][2]}'
+        out[k] = (f'jobs/{JID}/voces/v21.mp3', None, [6])
     if n == 3:   # el párrafo 6 (1983) se sustituye por v20
         k = next(i for i, (_, _, g_) in enumerate(out) if 6 in g_)
         assert out[k][2] == [6], f'el párrafo 6 de la unidad 3 no queda aislado en su corte: {out[k][2]}'
@@ -165,24 +181,31 @@ def piezas_de(e):
 
 units, chapters = [], []
 _seq = []
+for _c in RAFAGA: units.append(clip(_c))
 for e in SEQ:
-    if e['k'] == 'R': units.append(clip(e['clip'])); continue
+    if e['k'] == 'R':
+        if e['clip'] not in SKIP_CLIPS: units.append(clip(e['clip']))
+        continue
     n = e['n']; ps = paras(e)
+    _last = max(x for x in range(len(ps)) if (n, x) not in DROP)
     for mp3, tramo, g in piezas_de(e):
+        g = [x for x in g if (n, x) not in DROP]
+        if not g: continue
         # unir con el siguiente grupo de la misma pieza si algún párrafo no tiene plano
-        txt = '\n\n'.join(ps[x] for x in g); shots = []
+        txt = '\n\n'.join(NEWTXT.get((n, x), ps[x]) for x in g); shots = []
         for x in g:
             for s in S[(n, x)]:
-                if s.get('at'): assert s['at'] in ps[x], f'ancla «{s["at"]}» no está en {(n, x)}: {ps[x][:80]}'
+                if s.get('at'): assert s['at'] in NEWTXT.get((n, x), ps[x]), f'ancla «{s["at"]}» no está en {(n, x)}: {ps[x][:80]}'
                 shots.append({a: b for a, b in s.items() if b is not None})
         first = (n, g[0])
         if first in RESP: units.append(dict(k='M', secs=RESP[first]['secs'], shots=[{kk: vv for kk, vv in s.items() if vv is not None} for s in RESP[first]['shots']]))
         if first in MUS: tr_, off = MUS[first]; units.append(dict(k='B', track=tr_, offset=off))
         tag = '[lectura] ' if n in LECTURA else '[serious] '
-        u = dict(k='N', n=n, text=tag + txt, url=mp3, shots=shots, gap=GAP.get((n, g[-1]), 1.1 if g[-1] == len(ps) - 1 else 0.7))
+        u = dict(k='N', n=n, text=tag + txt, url=mp3, shots=shots, gap=GAP.get((n, g[-1]), 1.1 if g[-1] == _last else 0.7))
         if tramo: u['clip'] = tramo
         for x in g:
             if (n, x) in CAP: chapters.append(dict(unit=len(units), title=CAP[(n, x)]))
+        if first in INS: units.append(clip(INS[first]))
         units.append(u)
 
 def musica(f, title, credit, lic, page): return dict(url='assets/musica/' + f, fuente='wikimedia', title=title, credit=credit, license=lic, page=page, revisado=True)

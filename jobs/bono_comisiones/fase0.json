@@ -41,12 +41,12 @@
   "publicacion": "Subida/programación/publicación solo con orden expresa de Joaquín. ElevenLabs y Weave: todos los créditos necesarios aprobados el 10-12-2026."
  },
  "revision_cruzada": {
-  "atribucion": "",
-  "detalle": ""
+  "atribucion": "misma_instancia",
+  "detalle": "Revisión pre-render hecha por la misma instancia que montó el episodio: 23 hojas cast_NN abiertas una a una (181 planos coherentes con la locución), revision.py global OK, identidad OK, ensayo OK. La revisión cruzada formal (revision_cruzada.py, sincronía) se hace tras el render."
  },
  "audio": {
-  "escucha": "",
-  "alcance": ""
+  "escucha": "solo_medido",
+  "alcance": "Voces ElevenLabs v01..v20 transcritas y alineadas (align.json); música y mezcla sin escucha humana todavía: queda pendiente la escucha de Joaquín (Puerta 6)."
  },
  "titulo_definitivo": {
   "titulo": "",
@@ -200,9 +200,9 @@
   }
  },
  "estado": {
-  "ultima_accion": "",
-  "siguiente": "",
+  "ultima_accion": "casting OK y revision.py OK (181 planos); render único lanzado",
+  "siguiente": "revisar sincronia_NN.jpg y revision_cruzada.py; paquete de lanzamiento; parar antes de subir",
   "procesos": [],
-  "situacion": ""
+  "situacion": "render"
  }
 }

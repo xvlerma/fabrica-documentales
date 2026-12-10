@@ -619,9 +619,14 @@ def render_shot(sh_, out, workdir):
     key = clave_plano(sh_)
     if os.path.exists(out):
         kv = clave_de_mp4(out)
-        if kv == key: _anota(sh_['n'], 'reutilizado', 'clave idéntica', key); return out
-        _anota(sh_['n'], 'regenerado', 'el plano existente no trae clave (versión antigua o ajena)' if kv is None else 'la clave del plano existente es de otro contenido o parámetros', key)
-        os.remove(out)
+        if kv == key:
+            # un plano restaurado de la caché solo se reutiliza si decodifica entero sin errores (causa de los paquetes HEVC corruptos de checas_madrid)
+            _chk = subprocess.run(['ffmpeg', '-v', 'error', '-i', out, '-f', 'null', '-'], capture_output=True, text=True)
+            if _chk.returncode == 0 and not _chk.stderr.strip(): _anota(sh_['n'], 'reutilizado', 'clave idéntica', key); return out
+            _anota(sh_['n'], 'regenerado', 'el plano en caché no decodifica limpio (corrupto)', key); os.remove(out)
+        else:
+            _anota(sh_['n'], 'regenerado', 'el plano existente no trae clave (versión antigua o ajena)' if kv is None else 'la clave del plano existente es de otro contenido o parámetros', key)
+            os.remove(out)
     else: _anota(sh_['n'], 'regenerado', 'no existía', key)
     f0 = round(sh_['t'] * FPS); f1 = round((sh_['t'] + sh_['d']) * FPS); N = max(1, f1 - f0); dur = N / FPS
     R = sh_['res']; sp = sh_['spec']; fx = []

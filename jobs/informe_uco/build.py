@@ -80,7 +80,7 @@ S = {
  (19, 4): [pagina('portada_pdf001.jpg', 'lo que dice el informe', [0.0, 0.5, 1.0, 0.5], 'Informe UCO 180/2026 · portada')],
  (21, 0): [kw('QUIÉN ES QUIÉN', 'para no perderte', 'chuleta')],
  (21, 1): [ret('ret_cerdan', 'Santos Cerdán', 'Santos Cerdán', 'Exsecretario de Organización del PSOE')],
- (21, 2): [ret('ret_leire', 'Leire Díez', 'Leire Díez', 'Investigada'), kw('«LA FONTANERA»', 'arregla fugas sin que se note', 'fontanero')],
+ (21, 2): [dict(ret('ret_leire', 'Leire Díez', 'Leire Díez', 'Investigada'), lt_at=0.55), kw('«LA FONTANERA»', 'arregla fugas sin que nadie se entere', 'fontanero')],
  (21, 3): [ret('ret_dolset', 'Javier Pérez Dolset', 'Javier Pérez Dolset', 'Investigado'), quote('El gran jefe', 'Dolset sobre Pedro Sánchez · folio 104', 'el gran jefe')],
  (21, 4): [kw('ATENTO A LOS NOMBRES', '22 episodios · tres investigados', 'Atento')],
  (20, 0): [kw('PRESUNCIÓN DE INOCENCIA', 'todas las personas mencionadas', 'presunción de inocencia')],

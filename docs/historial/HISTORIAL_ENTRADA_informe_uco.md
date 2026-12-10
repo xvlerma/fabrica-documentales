@@ -9,3 +9,6 @@ Motivo: feedback tras el primer render. Gancho nuevo sobre «el one» (folio 137
 
 ## 4o render (9-12-2026)
 - El 3er render salió con job.json sin regenerar (planos antiguos: sin «quién es quién», sin retrato de Dolset, zooms sin ensanchar). Solución: regenerar con `build.py render` antes de lanzar. Conservado: corrección de sincronía de clips reales (medida −0,02 s en los 9 clips).
+
+## 5o render (10-12-2026)
+- El 4o render salió con corrupción de vídeo localizada en ~140-150 s (planos 21-22: retrato de Leire + tarjeta «la fontanera»; 107 errores HEVC, parches grises). Se cambia la clave de esos planos (lt_at y subtítulo) para forzar su regeneración. El resto (sincronía −0,02 s, zooms anchos, Dolset, quién es quién) se mantiene.

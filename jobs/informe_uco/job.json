@@ -479,13 +479,13 @@
       "Leire Díez",
       "Investigada"
      ],
-     "lt_at": 0.4
+     "lt_at": 0.55
     },
     {
      "card": {
       "type": "kw",
       "word": "«LA FONTANERA»",
-      "sub": "arregla fugas sin que se note"
+      "sub": "arregla fugas sin que nadie se entere"
      },
      "at": "fontanero"
     }
@@ -2617,5 +2617,5 @@
    ]
   }
  ],
- "permitir_rerender": "4o render: el 3o salió con job.json sin regenerar (faltaban inciso quién es quién, retrato Dolset, zooms anchos); autorizado por Joaquín (9-12-2026)"
+ "permitir_rerender": "5o render: el 4o salió con un plano de vídeo corrupto (~2:20, retrato de Leire en el quién es quién); se regenera ese plano; autorizado por Joaquín (9-12-2026)"
 }

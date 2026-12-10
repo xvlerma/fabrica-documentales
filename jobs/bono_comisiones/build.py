@@ -52,92 +52,95 @@ def clip(name):
     return dict(k='R', url=HAB + name + '.mp3', text=txt, gap=1.0, shots=[sh])
 
 # ---------- planos por (unidad, párrafo) ----------
+def a(k, at): return A('bn_' + k, at)
 S = {
- (1, 0): [A('bn_periodico', 'Nueve de diciembre'), A('bn_redaccion', 'Un periodista')],
+ (1, 0): [a('periodico', 'Nueve de diciembre'), a('redaccion', 'Un periodista'), a('titular_pantalla', 'publica una frase')],
  (2, 0): [quote('Bono cobró comisiones por conseguir licencias del Gobierno de Sánchez para construir plantas solares por toda España.', 'Titular de El Confidencial · 9-12-2026 · lectura del titular')],
- (3, 0): [ficha('José María Olmo', 'Jefe de investigación · El Confidencial', 'Lo firma José María Olmo'), A('bn_expedientes', 'facturas, correos')],
- (3, 1): [Bono('José Bono ha sido ministro'), A('bn_abrazo', 'abrazado a Pedro Sánchez')],
- (3, 2): [kw('PRESUNCIÓN DE INOCENCIA', 'Nada de lo que vas a oír es una sentencia', 'Antes de seguir')],
- (3, 3): [lista('Lo que vamos a hacer', [['Qué documentos', 'se mencionan'], ['Qué dice cada medio', 'con su nombre'], ['Qué dice él', 'con su propia voz'], ['Qué falta', 'por saber']], 'ordenar lo publicado')],
- (3, 4): [A('bn_edificio_noche', '¿Qué hay detrás'), A('bn_solar2', '¿Qué es un permiso solar'), A('bn_cajas', 'cajas que Bono dice guardar')],
+ (3, 0): [ficha('José María Olmo', 'Jefe de investigación · El Confidencial', 'Lo firma José María Olmo'), a('periodista_docs', 'facturas, correos')],
+ (3, 1): [Bono('José Bono ha sido ministro'), a('congreso_fachada', 'presidente del Congreso'), a('castillo_manchego', 'presidente de Castilla-La Mancha'), a('abrazo', 'Y hace apenas')],
+ (3, 2): [kw('PRESUNCIÓN DE INOCENCIA', 'Nada de lo que vas a oír es una sentencia', 'Antes de seguir'), a('sala_vista', 'Nada de lo que vas a oír'), a('reloj_espera', 'no respondió')],
+ (3, 3): [a('periodista_docs', 'Lo que sí vamos a hacer'), lista('Lo que vamos a hacer', [['Qué documentos', 'se mencionan'], ['Qué dice cada medio', 'con su nombre'], ['Qué dice él', 'con su propia voz'], ['Qué falta', 'por saber']], 'ordenar lo publicado')],
+ (3, 4): [a('edificio_noche', '¿Qué hay detrás'), a('solar2', '¿Qué es un permiso solar'), a('cajas', 'cajas que Bono dice guardar')],
  (3, 5): [kw('¿QUIÉN ES BONO?', 'Si no sabes nada de él, esto es para ti', 'Empezamos por quién es Bono')],
- (3, 6): [tline('José Bono', [['1983', 'Preside Castilla-La Mancha'], ['2004', 'Ministro de Defensa'], ['2008', 'Preside el Congreso'], ['2017', 'Apoya a Susana Díaz']], 'José Bono nació')],
- (3, 7): [A('bn_corredor', 'Después, ministro de Defensa'), A('bn_agenda', 'la agenda')],
- (3, 8): [A('bn_mitin', 'Durante años fue un barón crítico')],
- (3, 9): [A('bn_abrazo', 'reapareció en un mitin')],
- (3, 10): [A('bn_periodico', 'Poco después')],
+ (3, 6): [a('albacete_pueblo', 'José Bono nació'), tline('José Bono', [['1983', 'Preside Castilla-La Mancha'], ['2004', 'Ministro de Defensa'], ['2008', 'Preside el Congreso'], ['2017', 'Apoya a Susana Díaz']], 'Ha sido todo')],
+ (3, 7): [a('ministerio_defensa', 'Después, ministro de Defensa'), a('congreso_fachada', 'presidente del Congreso de los Diputados'), a('diario_manos', 'Cuando dejó la política')],
+ (3, 8): [a('ministro_espalda', 'Durante años fue un barón crítico'), a('sala_asamblea', 'En dos mil diecisiete')],
+ (3, 9): [a('multitud_manos', 'En dos mil veintiséis, la campaña'), a('mitin', 'Bono reapareció en un mitin'), a('abrazo', 'y se fundió con él')],
+ (3, 10): [a('periodico', 'Poco después'), a('titular_pantalla', 'volvió a estar en todas')],
  (4, 0): [kw('SUS PALABRAS', 'no las nuestras', 'Veamos qué dice exactamente')],
- (4, 1): [A('bn_planta_detalle', 'una corporación de proyectos renovables')],
- (4, 2): [A('bn_firmas', 'facturas, correos electrónicos')],
- (4, 3): [cadena('Lo que afirma El Confidencial', [dict(n='Corporación renovable', sub='2020 · no nombrada'), dict(n='Joasa 2012 SL', sub='Administra Bono'), dict(n='Gestiones'), dict(n='Autorizaciones', gris=True)],
+ (4, 1): [a('apreton', 'Según el diario'), a('planta_aerea', 'una corporación de proyectos renovables')],
+ (4, 2): [a('correos', 'El diario asegura'), a('factura_sello', 'facturas, correos electrónicos'), a('telefono', 'Y dice que preguntó')],
+ (4, 3): [a('cuentas', 'Aquí hay un dato que importa'), cadena('Lo que afirma El Confidencial', [dict(n='Corporación renovable', sub='2020 · no nombrada'), dict(n='Joasa 2012 SL', sub='Administra Bono'), dict(n='Gestiones'), dict(n='Autorizaciones', gris=True)],
                  [dict(lab='contrata'), dict(lab='según el diario'), dict(lab='no probado', estilo='punteado')], 'una sociedad', pie='Todo según El Confidencial. La última flecha no está probada.')],
- (4, 4): [lista('Según El Confidencial', [['1.213 MW', 'autorizados en agosto de 2024'], ['96 %', 'de sus proyectos salió adelante'], ['66 %', 'media de sus competidoras']], 'mil doscientos trece'), A('bn_solar2', 'noventa y seis por ciento')],
+ (4, 4): [a('solar2', 'Y aquí lo que el diario afirma'), lista('Según El Confidencial', [['1.213 MW', 'autorizados en agosto de 2024'], ['96 %', 'de sus proyectos salió adelante'], ['66 %', 'media de sus competidoras']], 'En agosto de dos mil veinticuatro'), a('sala_inversores', 'frente al sesenta y seis')],
  (4, 5): [kw('NO ES UNA PRUEBA', 'Un dato no demuestra por sí solo un trato de favor', 'Un dato que no demuestra')],
- (4, 6): [A('bn_subestacion', 'ya había vendido plantas')],
- (4, 7): [A('bn_hacienda', 'qué se compra')],
+ (4, 6): [a('planta_aerea', 'El Confidencial añade'), a('apreton', 'a fondos y energéticas')],
+ (4, 7): [a('ventanilla', 'Para entender')],
  (4, 8): [cadena('Cómo nace una planta solar', ['Terreno', 'Acceso a la red', 'Autorización administrativa', 'Construcción', 'Venta a un fondo'], [dict(), dict(), dict(), dict()], 'Una planta solar no se levanta', pie='Ejemplo general, sin nombres')],
- (4, 9): [A('bn_subestacion', 'el acceso a la red eléctrica')],
- (5, 0): [A('bn_planta_detalle', 'Un proyecto con esos papeles')],
- (5, 1): [kw('NO PRUEBA NADA', 'Que surjan preguntas no es una acusación', 'surgen preguntas')],
- (5, 2): [counter(5342500, 'euros de ingresos totales de Joasa 2018-2025 · no son comisiones solares', 'Según El Confidencial, entre')],
- (5, 3): [A('bn_firmas', 'No son comisiones solares')],
- (5, 4): [barras('Activos de Joasa 2012', [dict(lab='2020', v=739, txt='739.000 €'), dict(lab='2025', v=1990, txt='casi 2 M€')], 'Fuente: The Objective', 'En paralelo, The Objective')],
- (6, 0): [A('bn_tanger2', 'bienes en el extranjero')],
- (6, 1): [kw('¿ES ILEGAL?', 'Ningún medio lo afirma', '¿Es ilegal dejar de detallar')],
+ (4, 9): [a('red_electrica', 'Primero, el acceso a la red'), a('boe', 'Segundo, la autorización'), a('planta_detalle', 'Y solo entonces')],
+ (5, 0): [a('expedientes', 'Un proyecto con esos papeles'), a('sala_inversores', 'suele poder venderse'), a('cuentas', 'Por eso los permisos valen dinero')],
+ (5, 1): [a('edificio_noche', 'Y por eso, cuando un antiguo alto cargo'), kw('NO PRUEBA NADA', 'Que surjan preguntas no es una acusación', 'surgen preguntas')],
+ (5, 2): [a('factura_sello', 'Volvamos a Joasa'), counter(5342500, 'euros de ingresos totales de Joasa 2018-2025 · no son comisiones solares', 'Según El Confidencial, entre')],
+ (5, 3): [a('firmas', 'Importante: es el total'), a('notaria', 'No son comisiones solares')],
+ (5, 4): [a('redaccion', 'En paralelo, The Objective'), barras('Activos de Joasa 2012', [dict(lab='2020', v=739, txt='739.000 €'), dict(lab='2025', v=1990, txt='casi 2 M€')], 'Fuente: The Objective', 'La sociedad cerró')],
+ (6, 0): [a('cuentas', 'The Objective añade'), a('tanger_edificios', 'En dos mil veinticuatro sí aparecían'), a('tanger2', 'cinco inmuebles en Tánger'), a('notaria', 'valorados en unos')],
+ (6, 1): [kw('¿ES ILEGAL?', 'Ningún medio lo afirma', '¿Es ilegal dejar de detallar'), a('inspector', 'Lo que sí es verdad')],
  (6, 2): [lista('Otros clientes, según El Confidencial', [['Construcciones Sarrión', ''], ['Gévora', ''], ['Escribano M&E', ''], ['Tecnove', '']], 'Además, según El Confidencial')],
  (6, 3): [ficha('El Español', 'Diario · comprueba una parte de la noticia', 'Otro periódico, El Español')],
- (6, 4): [ficha('RIC Energy', 'Promotora · admite, según El Español, una factura de consultoría a Joasa en 2020', 'La promotora que El Confidencial no nombraba')],
- (6, 5): [kw('CONSULTORÍA', 'No «comisión»', 'Consultoría. No')],
- (6, 6): [A('bn_solar2', 'Boletín Oficial del Estado')],
- (6, 7): [A('bn_subestacion', 'acceso a la red en dos mil veinte')],
+ (6, 4): [ficha('RIC Energy', 'Promotora · admite, según El Español, una factura de consultoría a Joasa en 2020', 'La promotora que El Confidencial no nombraba'), a('correos', 'Y RIC Energy ha admitido')],
+ (6, 5): [kw('CONSULTORÍA', 'No «comisión»', 'Consultoría. No'), a('apreton', 'Y esa factura')],
+ (6, 6): [a('boe', 'Lo que sí consta'), a('toledo', 'para las plantas Tagus uno'), a('planta_aerea', 'cuyo único socio')],
+ (6, 7): [a('subestacion', 'Y El Español recuerda'), a('red_electrica', 'habían obtenido acceso')],
  (6, 8): [cadena('Tres fechas, ¿una causa?', [dict(n='2020 · Factura de consultoría', sub='RIC Energy a Joasa · admitida'), dict(n='2020 · Acceso a la red', sub='plantas de Toledo'), dict(n='2024 · Autorizaciones', sub='BOE, 2-8-2024')],
                  [dict(lab='¿relación?', estilo='punteado'), dict(lab='¿relación?', estilo='punteado')], '¿Se puede unir todo esto', pie='El orden en el tiempo no prueba una causa.')],
- (6, 9): [quote('¿Cuánto cobró por conseguirlas?', 'Pregunta del Partido Popular · 9-12-2026 · una pregunta política, no un hallazgo')],
- (7, 0): [A('bn_edificio_noche', 'Hay una pieza más')],
- (7, 1): [A('bn_agenda', 'incautó su agenda')],
- (7, 2): [A('bn_mesa_reunion', 'Reuniones. No dice')],
- (7, 3): [A('bn_mitin', 'Después viene lo político')],
- (7, 4): [A('bn_telefono', 'Dijo que llamó a Sánchez')],
+ (6, 9): [a('congreso_fachada', 'Las preguntas del PP'), quote('¿Cuánto cobró por conseguirlas?', 'Pregunta del Partido Popular · 9-12-2026 · una pregunta política, no un hallazgo', 'El Partido Popular exige')],
+ (7, 0): [a('carpeta', 'Hay una pieza más')],
+ (7, 1): [a('furgon', 'La UCO, la unidad'), a('agenda', 'incautó su agenda'), a('diario_manos', 'recoge reuniones con Bono')],
+ (7, 2): [a('mesa_reunion', 'Reuniones. No dice'), a('cafe_espaldas', 'qué se habló')],
+ (7, 3): [a('mitin', 'Después viene lo político'), a('multitud_manos', 'reaparecía, en plena campaña')],
+ (7, 4): [a('redaccion', '¿Por qué ahora?'), a('llamada_noche', 'Dijo que llamó a Sánchez'), a('telefono', 'y que un político'), a('furgon', 'podría haber una investigación')],
  (7, 5): [kw('REFORZÓ SU COMPROMISO', 'No miedo, según Bono · El País, 26-11-2026', 'Bono dice que eso reforzó')],
- (8, 0): [kw('DOS LECTURAS', 'de un mismo episodio', 'Dos lecturas')],
- (8, 1): [quote('No sabemos si están asustados, le tiene miedo al expresidente o están avergonzados.', 'Paco Núñez, PP de Castilla-La Mancha · febrero de 2026 · una pregunta política, no un dato', 'Y otra, en la boca')],
- (8, 2): [A('bn_cajas', 'los papeles de Bono')],
- (9, 0): [counter(117000, 'documentos y 57.000 fotografías datadas · según Bono, RTVE 2022', 'Tiene ciento diecisiete mil')],
- (9, 1): [A('bn_expedientes', 'En esa misma entrevista')],
- (10, 0): [lista('Sus papeles, según Bono', [['117.000', 'documentos archivados'], ['19.000 y pico', 'entregados'], ['Y seguirá', 'entregando']], 'Son sus papeles personales')],
- (10, 1): [A('bn_mesa_reunion', 'Y todavía añade')],
- (11, 0): [A('bn_corredor', 'Hasta aquí, sus palabras')],
- (11, 1): [A('bn_armario', 'En sus memorias')],
- (11, 2): [A('bn_ministro_espalda', 'Un coronel que estaba allí')],
+ (8, 0): [kw('DOS LECTURAS', 'de un mismo episodio', 'Dos lecturas'), a('telefono', 'La de Bono'), a('inspector', 'La de quienes sospechan')],
+ (8, 1): [a('micros', 'Y otra, en la boca'), quote('No sabemos si están asustados, le tiene miedo al expresidente o están avergonzados.', 'Paco Núñez, PP de Castilla-La Mancha · febrero de 2026 · una pregunta política, no un dato', 'No sabemos si están asustados')],
+ (8, 2): [a('cajas', 'Y llegamos')],
+ (9, 0): [a('plato_tv', 'Esto lo dice él mismo'), counter(117000, 'documentos y 57.000 fotografías datadas · según Bono, RTVE 2022', 'Tiene ciento diecisiete mil')],
+ (9, 1): [a('expedientes', 'En esa misma')],
+ (10, 0): [a('camara_acorazada', 'Son sus papeles personales'), lista('Sus papeles, según Bono', [['117.000', 'documentos archivados'], ['19.000 y pico', 'entregados'], ['Y seguirá', 'entregando']], 'Dice que los tiene a buen recaudo')],
+ (10, 1): [a('sala_asamblea', 'Y todavía añade'), a('mesa_reunion', 'Lo contaré con todo detalle'), a('reloj_arena', 'pero aún no es el momento'), a('carpeta', 'Ojo: habla')],
+ (11, 0): [a('corredor', 'Hasta aquí')],
+ (11, 1): [a('despacho_militar', 'En sus memorias'), a('armario', 'forzó un armario'), a('ministerio_defensa', 'Fue el trece de octubre')],
+ (11, 2): [a('corredor', 'Un coronel que estaba allí')],
  (12, 0): [quote('Asaltó mis propias dependencias… prácticamente vaciaron el armario.', 'Coronel Pardo de Donlebún · relato escrito, citado por The Objective · lectura del texto publicado')],
- (13, 0): [A('bn_cajas', 'The Objective cuenta')],
- (13, 1): [A('bn_corredor', 'Aquí tenemos que ser muy cuidadosos'), kw('SIN CONCLUSIONES', 'La investigación interna de Defensa se cerró sin demostrar nada', 'Defensa abrió una investigación')],
- (13, 2): [A('bn_balanza', 'de haberse cometido')],
- (13, 3): [A('bn_periodico', 'Además, Cuatro contó')],
- (14, 0): [A('bn_edificio_noche', '¿Hay secretos de Estado')],
- (14, 1): [A('bn_mitin', 'Y sobre el miedo')],
- (14, 2): [A('bn_hacienda', 'Hay una tercera línea')],
- (14, 3): [A('bn_tanger2', 'en Tánger'), A('bn_santo_domingo', 'Santo Domingo')],
- (15, 0): [kw('FUENTES ANÓNIMAS', 'No hay conclusiones oficiales', 'Son fuentes anónimas')],
+ (13, 0): [a('cajas_coche', 'The Objective cuenta'), a('cajas', 'cajas de cartón'), a('sobre', 'siguen en su poder'), a('cafe_espaldas', 'cubrirse las espaldas')],
+ (13, 1): [a('balanza', 'Aquí tenemos que ser muy cuidadosos'), a('despacho_militar', 'Defensa abrió una investigación'), kw('SIN CONCLUSIONES', 'La investigación interna de Defensa se cerró sin demostrar nada', 'se cerró sin conclusiones')],
+ (13, 2): [a('reloj_arena', 'Y, de haberse')],
+ (13, 3): [a('plato_tv', 'Además, Cuatro contó'), a('sobre', 'que el CNI trató'), a('hacienda', 'y que él ordenó'), a('ministerio_defensa', 'Aseguró que nadie cobró')],
+ (14, 0): [a('camara_acorazada', '¿Hay secretos de Estado'), a('cajas_coche', 'Es una pregunta abierta')],
+ (14, 1): [a('mitin', 'Y sobre el miedo'), a('llamada_noche', 'Ninguna fuente prueba')],
+ (14, 2): [a('hacienda', 'Hay una tercera línea')],
+ (14, 3): [a('inspector', 'A principios de diciembre, El Debate'), a('estrecho', 'con el que Bono compró'), a('tanger_edificios', 'Según El Debate, en Tánger'), a('santo_domingo', 'y en Santo Domingo')],
+ (15, 0): [kw('FUENTES ANÓNIMAS', 'No hay conclusiones oficiales', 'Son fuentes anónimas'), a('sala_vista', 'No hay conclusiones oficiales')],
  (15, 1): [ficha('Alejandro Entrambasaguas', 'Periodista · El Debate', 'El periodista Alejandro'), quote('Una contraprestación', 'Tesis del periodista, no un hecho · El Debate', 'una contraprestación')],
  (15, 2): [kw('NEGADO', 'Bono niega tener sociedades offshore', 'Bono ha negado')],
- (16, 0): [kw('SU VERSIÓN', 'Declaraciones de finales de noviembre de 2026', 'Ahora, lo que él ha dicho')],
- (17, 0): [A('bn_ministro_espalda', 'Primero, que es una persona honrada')],
- (18, 0): [A('bn_firmas', 'Y se ofrece')],
- (19, 0): [A('bn_balanza', 'Es su defensa')],
- (19, 1): [A('bn_periodico', 'Y hay un punto más')],
+ (16, 0): [kw('SU VERSIÓN', 'Declaraciones de finales de noviembre de 2026', 'Ahora, lo que él ha dicho'), a('micros', 'Ojo: son declaraciones de finales'), a('reloj_espera', 'Sobre las comisiones solares')],
+ (17, 0): [a('ministro_espalda', 'Primero, que es una persona honrada')],
+ (18, 0): [a('firmas', 'Y se ofrece')],
+ (19, 0): [a('balanza', 'Es su defensa'), a('sala_vista', 'Pero hay otro punto')],
+ (19, 1): [a('periodico', 'Y hay un punto más'), a('sobre', 'no respondió a sus preguntas'), a('correos', 'sobre la sociedad, el cliente')],
  (19, 2): [tres('Lo que se sabe y lo que no', [
      dict(h='Documentado', color=VERDE, items=['Joasa 2012 existe y la administra Bono (El Confidencial)', 'RIC Energy admite una factura de consultoría de 2020 (El Español)', 'Autorizaciones en el BOE de 2-8-2024', 'La agenda de Koldo recoge reuniones en 2021 (El Confidencial)', 'En sus memorias, Bono forzó un armario del Estado Mayor en 2004', 'Bono dice tener 117.000 documentos (RTVE, 2022)']),
      dict(h='Negado por Bono', color=ROJO, items=['Tener sociedades offshore', 'Haber robado', 'Que le moviera el miedo', 'Comisiones solares: sin respuesta publicada']),
      dict(h='Sin probar', color=ARENA, items=['Que cobrara comisiones por licencias', 'Que hubiera trato de favor', 'Qué se habló en las reuniones de 2021', 'Qué contienen las cajas', 'Que Hacienda haya concluido nada'])], 'Pongámoslo en una tabla')],
  (19, 3): [kw('PRESUNCIÓN DE INOCENCIA', 'Ni un juez ni la Fiscalía han dicho que haya delito · hoy', 'Ni un juez ni la Fiscalía')],
- (19, 4): [A('bn_expedientes', 'un diario asegura tener')],
- (19, 5): [A('bn_edificio_noche', 'Entonces, ¿cobró Bono')],
- (19, 6): [A('bn_mesa_reunion', 'la respuesta honesta')],
- (19, 7): [lista('Sin respuesta', [['2020', '¿Qué contrató aquella empresa?'], ['2021', '¿Qué se habló en las reuniones?'], ['Hoy', '¿Qué hay en las cajas?']], 'Lo que sí sabemos')],
- (19, 8): [A('bn_ministro_espalda', 'Cuando Bono responda')],
+ (19, 4): [a('expedientes', 'Y, a la vez'), a('carpeta', 'Eso merece una respuesta')],
+ (19, 5): [a('edificio_noche', 'Entonces, ¿cobró Bono')],
+ (19, 6): [a('mesa_reunion', 'Hoy, la respuesta honesta'), a('titular_pantalla', 'un diario dice que sí'), a('factura_sello', 'Otro confirma una factura'), a('balanza', 'Bono ha negado antes'), a('hacienda', 'Y ninguna autoridad')],
+ (19, 7): [a('periodista_docs', 'Lo que sí sabemos'), lista('Sin respuesta', [['2020', '¿Qué contrató aquella empresa?'], ['2021', '¿Qué se habló en las reuniones?'], ['Hoy', '¿Qué hay en las cajas?']], '¿Qué contrató exactamente')],
+ (19, 8): [a('ministro_espalda', 'Cuando Bono responda')],
  (19, 9): [kw('SUSCRÍBETE', 'y cuéntanos qué te ha parecido más extraño', 'Si quieres que sigamos')],
 }
+RESP = {(3, 5): dict(secs=3.5, shots=[a('castillo_manchego', None)]), (7, 0): dict(secs=3.5, shots=[a('cajas_coche', None)]),
+        (8, 2): dict(secs=3.5, shots=[a('camara_acorazada', None)]), (14, 2): dict(secs=3.0, shots=[a('notaria', None)]), (19, 5): dict(secs=3.5, shots=[a('reloj_espera', None)])}
 GAP = {(3, 4): 1.4, (3, 10): 1.4, (4, 5): 1.3, (4, 9): 1.4, (5, 3): 1.2, (6, 5): 1.6, (6, 8): 1.8, (7, 5): 1.6, (8, 1): 1.4, (11, 2): 1.2, (13, 2): 1.2, (14, 0): 1.4, (19, 3): 1.8, (19, 6): 1.8, (19, 8): 1.4}
 # Música: Leyenda abre; Goyescas en el contexto biográfico; Rondeña en el misterio de las cajas; clima en la parte documental; Leyenda cierra.
 MUS = {(1, 0): ('tema', 0.0), (3, 5): ('capitulo', 20.0), (4, 0): ('clima', 0.0), (6, 3): ('tension', 60.0), (7, 0): ('clima', 40.0), (8, 2): ('tension', 140.0),
@@ -161,6 +164,7 @@ def piezas_de(e):
     return out
 
 units, chapters = [], []
+_seq = []
 for e in SEQ:
     if e['k'] == 'R': units.append(clip(e['clip'])); continue
     n = e['n']; ps = paras(e)
@@ -172,6 +176,7 @@ for e in SEQ:
                 if s.get('at'): assert s['at'] in ps[x], f'ancla «{s["at"]}» no está en {(n, x)}: {ps[x][:80]}'
                 shots.append({a: b for a, b in s.items() if b is not None})
         first = (n, g[0])
+        if first in RESP: units.append(dict(k='M', secs=RESP[first]['secs'], shots=[{kk: vv for kk, vv in s.items() if vv is not None} for s in RESP[first]['shots']]))
         if first in MUS: tr_, off = MUS[first]; units.append(dict(k='B', track=tr_, offset=off))
         tag = '[lectura] ' if n in LECTURA else '[serious] '
         u = dict(k='N', n=n, text=tag + txt, url=mp3, shots=shots, gap=GAP.get((n, g[-1]), 1.1 if g[-1] == len(ps) - 1 else 0.7))
@@ -194,6 +199,11 @@ job = dict(id=JID, title='¿Cobró Bono comisiones por las licencias solares?', 
            tempo=1.0, parts=4, codec='hevc', max_kbps=750, audio_kbps='112k', intro=['assets/intro/docuvox.mp4'], seed=2026, seguro=True,
            chapters=chapters, units=units)
 if os.environ.get('RERENDER'): job['permitir_rerender'] = os.environ['RERENDER']
+_seq = [sh_.get('ai') for u_ in units for sh_ in u_.get('shots', []) if sh_.get('ai')]
+from collections import Counter
+_bad = [(k_, c_) for k_, c_ in Counter(_seq).items() if c_ > 3]
+_near = [(i_, _seq[i_]) for i_ in range(len(_seq)) for j_ in range(max(0, i_ - 3), i_) if _seq[j_] == _seq[i_]]
+print('AVISO usos>3:', _bad, '· cercanos:', _near)
 json.dump(job, open(os.path.join(HERE, 'job.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 Ns = [u for u in units if u['k'] == 'N']
 print(f'unidades {len(units)} (voz {len(Ns)}, clips {sum(u["k"] == "R" for u in units)}, música {sum(u["k"] == "B" for u in units)}) · planos {sum(len(u.get("shots", [])) for u in units)} · capítulos {len(chapters)}')

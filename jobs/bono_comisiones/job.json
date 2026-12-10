@@ -93,47 +93,47 @@
    "title": "La exclusiva"
   },
   {
-   "unit": 9,
+   "unit": 10,
    "title": "Quién es Bono"
   },
   {
-   "unit": 16,
+   "unit": 17,
    "title": "Qué dice El Confidencial"
   },
   {
-   "unit": 23,
+   "unit": 24,
    "title": "¿Qué es un permiso solar?"
   },
   {
-   "unit": 28,
+   "unit": 29,
    "title": "La sociedad y el dinero"
   },
   {
-   "unit": 36,
+   "unit": 37,
    "title": "El permiso que sí se concedió"
   },
   {
-   "unit": 44,
+   "unit": 46,
    "title": "Koldo y el miedo"
   },
   {
-   "unit": 54,
+   "unit": 57,
    "title": "Las cajas"
   },
   {
-   "unit": 74,
+   "unit": 78,
    "title": "El dinero fuera"
   },
   {
-   "unit": 81,
+   "unit": 85,
    "title": "Lo que dice Bono"
   },
   {
-   "unit": 89,
+   "unit": 93,
    "title": "Lo que no se sabe"
   },
   {
-   "unit": 93,
+   "unit": 98,
    "title": "Cierre"
   }
  ],
@@ -157,6 +157,11 @@
     {
      "ai": "jobs/bono_comisiones/ai_free/bn_redaccion.jpg",
      "at": "Un periodista",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_titular_pantalla.jpg",
+     "at": "publica una frase",
      "rec": "Ilustración"
     }
    ],
@@ -193,7 +198,7 @@
      "at": "Lo firma José María Olmo"
     },
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_expedientes.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_periodista_docs.jpg",
      "at": "facturas, correos",
      "rec": "Ilustración"
     }
@@ -220,8 +225,18 @@
      "at": "José Bono ha sido ministro"
     },
     {
+     "ai": "jobs/bono_comisiones/ai_free/bn_congreso_fachada.jpg",
+     "at": "presidente del Congreso",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_castillo_manchego.jpg",
+     "at": "presidente de Castilla-La Mancha",
+     "rec": "Ilustración"
+    },
+    {
      "ai": "jobs/bono_comisiones/ai_free/bn_abrazo.jpg",
-     "at": "abrazado a Pedro Sánchez",
+     "at": "Y hace apenas",
      "rec": "Ilustración"
     }
    ],
@@ -244,6 +259,16 @@
       "sub": "Nada de lo que vas a oír es una sentencia"
      },
      "at": "Antes de seguir"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_sala_vista.jpg",
+     "at": "Nada de lo que vas a oír",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_reloj_espera.jpg",
+     "at": "no respondió",
+     "rec": "Ilustración"
     }
    ],
    "gap": 0.7,
@@ -258,6 +283,11 @@
    "text": "[serious] Lo que sí vamos a hacer es ordenar lo publicado: qué documentos se mencionan, qué dice cada medio, qué dice él con su propia voz, y qué falta por saber.",
    "url": "jobs/bono_comisiones/voces/v03.mp3",
    "shots": [
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_periodista_docs.jpg",
+     "at": "Lo que sí vamos a hacer",
+     "rec": "Ilustración"
+    },
     {
      "card": {
       "type": "list",
@@ -319,6 +349,16 @@
    ]
   },
   {
+   "k": "M",
+   "secs": 3.5,
+   "shots": [
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_castillo_manchego.jpg",
+     "rec": "Ilustración"
+    }
+   ]
+  },
+  {
    "k": "B",
    "track": "capitulo",
    "offset": 20.0
@@ -347,9 +387,14 @@
   {
    "k": "N",
    "n": 3,
-   "text": "[serious] José Bono nació en Salobre, Albacete. Ha sido todo en el Pesóe: presidente de Castilla-La Mancha desde mil novecientos ochenta y dos hasta dos mil cuatro.",
+   "text": "[serious] José Bono nació en Salobre, Albacete. Ha sido todo en el Pesóe: presidente de Castilla-La Mancha desde mil novecientos ochenta y tres hasta dos mil cuatro.",
    "url": "jobs/bono_comisiones/voces/v20.mp3",
    "shots": [
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_albacete_pueblo.jpg",
+     "at": "José Bono nació",
+     "rec": "Ilustración"
+    },
     {
      "card": {
       "type": "timeline",
@@ -374,7 +419,7 @@
       ],
       "anim": "rapida"
      },
-     "at": "José Bono nació"
+     "at": "Ha sido todo"
     }
    ],
    "gap": 0.7
@@ -386,13 +431,18 @@
    "url": "jobs/bono_comisiones/voces/v03.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_corredor.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_ministerio_defensa.jpg",
      "at": "Después, ministro de Defensa",
      "rec": "Ilustración"
     },
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_agenda.jpg",
-     "at": "la agenda",
+     "ai": "jobs/bono_comisiones/ai_free/bn_congreso_fachada.jpg",
+     "at": "presidente del Congreso de los Diputados",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_diario_manos.jpg",
+     "at": "Cuando dejó la política",
      "rec": "Ilustración"
     }
    ],
@@ -409,8 +459,13 @@
    "url": "jobs/bono_comisiones/voces/v03.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_mitin.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_ministro_espalda.jpg",
      "at": "Durante años fue un barón crítico",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_sala_asamblea.jpg",
+     "at": "En dos mil diecisiete",
      "rec": "Ilustración"
     }
    ],
@@ -427,8 +482,18 @@
    "url": "jobs/bono_comisiones/voces/v03.mp3",
    "shots": [
     {
+     "ai": "jobs/bono_comisiones/ai_free/bn_multitud_manos.jpg",
+     "at": "En dos mil veintiséis, la campaña",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_mitin.jpg",
+     "at": "Bono reapareció en un mitin",
+     "rec": "Ilustración"
+    },
+    {
      "ai": "jobs/bono_comisiones/ai_free/bn_abrazo.jpg",
-     "at": "reapareció en un mitin",
+     "at": "y se fundió con él",
      "rec": "Ilustración"
     }
    ],
@@ -447,6 +512,11 @@
     {
      "ai": "jobs/bono_comisiones/ai_free/bn_periodico.jpg",
      "at": "Poco después",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_titular_pantalla.jpg",
+     "at": "volvió a estar en todas",
      "rec": "Ilustración"
     }
    ],
@@ -489,7 +559,12 @@
    "url": "jobs/bono_comisiones/voces/v04.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_planta_detalle.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_apreton.jpg",
+     "at": "Según el diario",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_planta_aerea.jpg",
      "at": "una corporación de proyectos renovables",
      "rec": "Ilustración"
     }
@@ -507,8 +582,18 @@
    "url": "jobs/bono_comisiones/voces/v04.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_firmas.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_correos.jpg",
+     "at": "El diario asegura",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_factura_sello.jpg",
      "at": "facturas, correos electrónicos",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_telefono.jpg",
+     "at": "Y dice que preguntó",
      "rec": "Ilustración"
     }
    ],
@@ -524,6 +609,11 @@
    "text": "[serious] Aquí hay un dato que importa: el diario habla de una sociedad. Se llama Joasa dos mil doce, Sociedad Limitada. La administra Bono en solitario desde dos mil dieciocho. Su hijo figura como apoderado desde dos mil veintitrés.",
    "url": "jobs/bono_comisiones/voces/v04.mp3",
    "shots": [
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_cuentas.jpg",
+     "at": "Aquí hay un dato que importa",
+     "rec": "Ilustración"
+    },
     {
      "card": {
       "type": "cadena",
@@ -575,6 +665,11 @@
    "url": "jobs/bono_comisiones/voces/v04.mp3",
    "shots": [
     {
+     "ai": "jobs/bono_comisiones/ai_free/bn_solar2.jpg",
+     "at": "Y aquí lo que el diario afirma",
+     "rec": "Ilustración"
+    },
+    {
      "card": {
       "type": "list",
       "header": "Según El Confidencial",
@@ -593,11 +688,11 @@
        ]
       ]
      },
-     "at": "mil doscientos trece"
+     "at": "En agosto de dos mil veinticuatro"
     },
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_solar2.jpg",
-     "at": "noventa y seis por ciento",
+     "ai": "jobs/bono_comisiones/ai_free/bn_sala_inversores.jpg",
+     "at": "frente al sesenta y seis",
      "rec": "Ilustración"
     }
    ],
@@ -635,8 +730,13 @@
    "url": "jobs/bono_comisiones/voces/v04.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_subestacion.jpg",
-     "at": "ya había vendido plantas",
+     "ai": "jobs/bono_comisiones/ai_free/bn_planta_aerea.jpg",
+     "at": "El Confidencial añade",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_apreton.jpg",
+     "at": "a fondos y energéticas",
      "rec": "Ilustración"
     }
    ],
@@ -653,8 +753,8 @@
    "url": "jobs/bono_comisiones/voces/v04.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_hacienda.jpg",
-     "at": "qué se compra",
+     "ai": "jobs/bono_comisiones/ai_free/bn_ventanilla.jpg",
+     "at": "Para entender",
      "rec": "Ilustración"
     }
    ],
@@ -705,8 +805,18 @@
    "url": "jobs/bono_comisiones/voces/v04.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_subestacion.jpg",
-     "at": "el acceso a la red eléctrica",
+     "ai": "jobs/bono_comisiones/ai_free/bn_red_electrica.jpg",
+     "at": "Primero, el acceso a la red",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_boe.jpg",
+     "at": "Segundo, la autorización",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_planta_detalle.jpg",
+     "at": "Y solo entonces",
      "rec": "Ilustración"
     }
    ],
@@ -723,8 +833,18 @@
    "url": "jobs/bono_comisiones/voces/v05.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_planta_detalle.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_expedientes.jpg",
      "at": "Un proyecto con esos papeles",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_sala_inversores.jpg",
+     "at": "suele poder venderse",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_cuentas.jpg",
+     "at": "Por eso los permisos valen dinero",
      "rec": "Ilustración"
     }
    ],
@@ -740,6 +860,11 @@
    "text": "[serious] Y por eso, cuando un antiguo alto cargo aparece en torno a esos permisos, surgen preguntas. Lo contrario no se puede afirmar sin pruebas.",
    "url": "jobs/bono_comisiones/voces/v05.mp3",
    "shots": [
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_edificio_noche.jpg",
+     "at": "Y por eso, cuando un antiguo alto cargo",
+     "rec": "Ilustración"
+    },
     {
      "card": {
       "type": "kw",
@@ -761,6 +886,11 @@
    "text": "[serious] Volvamos a Joasa dos mil doce. Según El Confidencial, entre dos mil dieciocho y dos mil veinticinco ingresó cinco millones trescientos cuarenta y dos mil quinientos euros.",
    "url": "jobs/bono_comisiones/voces/v05.mp3",
    "shots": [
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_factura_sello.jpg",
+     "at": "Volvamos a Joasa",
+     "rec": "Ilustración"
+    },
     {
      "card": {
       "type": "counter",
@@ -784,6 +914,11 @@
    "shots": [
     {
      "ai": "jobs/bono_comisiones/ai_free/bn_firmas.jpg",
+     "at": "Importante: es el total",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_notaria.jpg",
      "at": "No son comisiones solares",
      "rec": "Ilustración"
     }
@@ -800,6 +935,11 @@
    "text": "[serious] En paralelo, The Objective ha analizado las cuentas más recientes. La sociedad cerró dos mil veinticinco con casi dos millones de euros en activos. En dos mil veinte tenía setecientos treinta y nueve mil.",
    "url": "jobs/bono_comisiones/voces/v05.mp3",
    "shots": [
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_redaccion.jpg",
+     "at": "En paralelo, The Objective",
+     "rec": "Ilustración"
+    },
     {
      "card": {
       "type": "barras",
@@ -818,7 +958,7 @@
       ],
       "source": "Fuente: The Objective"
      },
-     "at": "En paralelo, The Objective"
+     "at": "La sociedad cerró"
     }
    ],
    "gap": 1.1,
@@ -852,8 +992,23 @@
    "url": "jobs/bono_comisiones/voces/v06.mp3",
    "shots": [
     {
+     "ai": "jobs/bono_comisiones/ai_free/bn_cuentas.jpg",
+     "at": "The Objective añade",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_tanger_edificios.jpg",
+     "at": "En dos mil veinticuatro sí aparecían",
+     "rec": "Ilustración"
+    },
+    {
      "ai": "jobs/bono_comisiones/ai_free/bn_tanger2.jpg",
-     "at": "bienes en el extranjero",
+     "at": "cinco inmuebles en Tánger",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_notaria.jpg",
+     "at": "valorados en unos",
      "rec": "Ilustración"
     }
    ],
@@ -876,6 +1031,11 @@
       "sub": "Ningún medio lo afirma"
      },
      "at": "¿Es ilegal dejar de detallar"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_inspector.jpg",
+     "at": "Lo que sí es verdad",
+     "rec": "Ilustración"
     }
    ],
    "gap": 0.7,
@@ -961,6 +1121,11 @@
       "role": "Promotora · admite, según El Español, una factura de consultoría a Joasa en 2020"
      },
      "at": "La promotora que El Confidencial no nombraba"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_correos.jpg",
+     "at": "Y RIC Energy ha admitido",
+     "rec": "Ilustración"
     }
    ],
    "gap": 0.7,
@@ -982,6 +1147,11 @@
       "sub": "No «comisión»"
      },
      "at": "Consultoría. No"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_apreton.jpg",
+     "at": "Y esa factura",
+     "rec": "Ilustración"
     }
    ],
    "gap": 1.6,
@@ -997,8 +1167,18 @@
    "url": "jobs/bono_comisiones/voces/v06.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_solar2.jpg",
-     "at": "Boletín Oficial del Estado",
+     "ai": "jobs/bono_comisiones/ai_free/bn_boe.jpg",
+     "at": "Lo que sí consta",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_toledo.jpg",
+     "at": "para las plantas Tagus uno",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_planta_aerea.jpg",
+     "at": "cuyo único socio",
      "rec": "Ilustración"
     }
    ],
@@ -1016,7 +1196,12 @@
    "shots": [
     {
      "ai": "jobs/bono_comisiones/ai_free/bn_subestacion.jpg",
-     "at": "acceso a la red en dos mil veinte",
+     "at": "Y El Español recuerda",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_red_electrica.jpg",
+     "at": "habían obtenido acceso",
      "rec": "Ilustración"
     }
    ],
@@ -1078,17 +1263,33 @@
    "url": "jobs/bono_comisiones/voces/v06.mp3",
    "shots": [
     {
+     "ai": "jobs/bono_comisiones/ai_free/bn_congreso_fachada.jpg",
+     "at": "Las preguntas del PP",
+     "rec": "Ilustración"
+    },
+    {
      "card": {
       "type": "quote",
       "text": "¿Cuánto cobró por conseguirlas?",
       "attrib": "Pregunta del Partido Popular · 9-12-2026 · una pregunta política, no un hallazgo"
-     }
+     },
+     "at": "El Partido Popular exige"
     }
    ],
    "gap": 1.1,
    "clip": [
     85.124,
     11.836
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.5,
+   "shots": [
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_cajas_coche.jpg",
+     "rec": "Ilustración"
+    }
    ]
   },
   {
@@ -1103,7 +1304,7 @@
    "url": "jobs/bono_comisiones/voces/v07.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_edificio_noche.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_carpeta.jpg",
      "at": "Hay una pieza más",
      "rec": "Ilustración"
     }
@@ -1121,8 +1322,18 @@
    "url": "jobs/bono_comisiones/voces/v07.mp3",
    "shots": [
     {
+     "ai": "jobs/bono_comisiones/ai_free/bn_furgon.jpg",
+     "at": "La UCO, la unidad",
+     "rec": "Ilustración"
+    },
+    {
      "ai": "jobs/bono_comisiones/ai_free/bn_agenda.jpg",
      "at": "incautó su agenda",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_diario_manos.jpg",
+     "at": "recoge reuniones con Bono",
      "rec": "Ilustración"
     }
    ],
@@ -1142,6 +1353,11 @@
      "ai": "jobs/bono_comisiones/ai_free/bn_mesa_reunion.jpg",
      "at": "Reuniones. No dice",
      "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_cafe_espaldas.jpg",
+     "at": "qué se habló",
+     "rec": "Ilustración"
     }
    ],
    "gap": 0.7,
@@ -1160,6 +1376,11 @@
      "ai": "jobs/bono_comisiones/ai_free/bn_mitin.jpg",
      "at": "Después viene lo político",
      "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_multitud_manos.jpg",
+     "at": "reaparecía, en plena campaña",
+     "rec": "Ilustración"
     }
    ],
    "gap": 0.7,
@@ -1175,8 +1396,23 @@
    "url": "jobs/bono_comisiones/voces/v07.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_telefono.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_redaccion.jpg",
+     "at": "¿Por qué ahora?",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_llamada_noche.jpg",
      "at": "Dijo que llamó a Sánchez",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_telefono.jpg",
+     "at": "y que un político",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_furgon.jpg",
+     "at": "podría haber una investigación",
      "rec": "Ilustración"
     }
    ],
@@ -1238,6 +1474,16 @@
       "sub": "de un mismo episodio"
      },
      "at": "Dos lecturas"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_telefono.jpg",
+     "at": "La de Bono",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_inspector.jpg",
+     "at": "La de quienes sospechan",
+     "rec": "Ilustración"
     }
    ],
    "gap": 0.7,
@@ -1253,18 +1499,33 @@
    "url": "jobs/bono_comisiones/voces/v08.mp3",
    "shots": [
     {
+     "ai": "jobs/bono_comisiones/ai_free/bn_micros.jpg",
+     "at": "Y otra, en la boca",
+     "rec": "Ilustración"
+    },
+    {
      "card": {
       "type": "quote",
       "text": "No sabemos si están asustados, le tiene miedo al expresidente o están avergonzados.",
       "attrib": "Paco Núñez, PP de Castilla-La Mancha · febrero de 2026 · una pregunta política, no un dato"
      },
-     "at": "Y otra, en la boca"
+     "at": "No sabemos si están asustados"
     }
    ],
    "gap": 1.4,
    "clip": [
     10.423,
     14.065
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.5,
+   "shots": [
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_camara_acorazada.jpg",
+     "rec": "Ilustración"
+    }
    ]
   },
   {
@@ -1280,7 +1541,7 @@
    "shots": [
     {
      "ai": "jobs/bono_comisiones/ai_free/bn_cajas.jpg",
-     "at": "los papeles de Bono",
+     "at": "Y llegamos",
      "rec": "Ilustración"
     }
    ],
@@ -1315,6 +1576,11 @@
    "url": "jobs/bono_comisiones/voces/v09.mp3",
    "shots": [
     {
+     "ai": "jobs/bono_comisiones/ai_free/bn_plato_tv.jpg",
+     "at": "Esto lo dice él mismo",
+     "rec": "Ilustración"
+    },
+    {
      "card": {
       "type": "counter",
       "to": 117000,
@@ -1337,7 +1603,7 @@
    "shots": [
     {
      "ai": "jobs/bono_comisiones/ai_free/bn_expedientes.jpg",
-     "at": "En esa misma entrevista",
+     "at": "En esa misma",
      "rec": "Ilustración"
     }
    ],
@@ -1372,6 +1638,11 @@
    "url": "jobs/bono_comisiones/voces/v10.mp3",
    "shots": [
     {
+     "ai": "jobs/bono_comisiones/ai_free/bn_camara_acorazada.jpg",
+     "at": "Son sus papeles personales",
+     "rec": "Ilustración"
+    },
+    {
      "card": {
       "type": "list",
       "header": "Sus papeles, según Bono",
@@ -1390,7 +1661,7 @@
        ]
       ]
      },
-     "at": "Son sus papeles personales"
+     "at": "Dice que los tiene a buen recaudo"
     }
    ],
    "gap": 0.7,
@@ -1406,8 +1677,23 @@
    "url": "jobs/bono_comisiones/voces/v10.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_mesa_reunion.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_sala_asamblea.jpg",
      "at": "Y todavía añade",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_mesa_reunion.jpg",
+     "at": "Lo contaré con todo detalle",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_reloj_arena.jpg",
+     "at": "pero aún no es el momento",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_carpeta.jpg",
+     "at": "Ojo: habla",
      "rec": "Ilustración"
     }
    ],
@@ -1443,7 +1729,7 @@
    "shots": [
     {
      "ai": "jobs/bono_comisiones/ai_free/bn_corredor.jpg",
-     "at": "Hasta aquí, sus palabras",
+     "at": "Hasta aquí",
      "rec": "Ilustración"
     }
    ],
@@ -1460,8 +1746,18 @@
    "url": "jobs/bono_comisiones/voces/v11.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_armario.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_despacho_militar.jpg",
      "at": "En sus memorias",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_armario.jpg",
+     "at": "forzó un armario",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_ministerio_defensa.jpg",
+     "at": "Fue el trece de octubre",
      "rec": "Ilustración"
     }
    ],
@@ -1478,7 +1774,7 @@
    "url": "jobs/bono_comisiones/voces/v11.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_ministro_espalda.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_corredor.jpg",
      "at": "Un coronel que estaba allí",
      "rec": "Ilustración"
     }
@@ -1530,13 +1826,33 @@
    "url": "jobs/bono_comisiones/voces/v13.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_cajas.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_cajas_coche.jpg",
      "at": "The Objective cuenta",
      "rec": "Ilustración"
     },
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_corredor.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_cajas.jpg",
+     "at": "cajas de cartón",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_sobre.jpg",
+     "at": "siguen en su poder",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_cafe_espaldas.jpg",
+     "at": "cubrirse las espaldas",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_balanza.jpg",
      "at": "Aquí tenemos que ser muy cuidadosos",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_despacho_militar.jpg",
+     "at": "Defensa abrió una investigación",
      "rec": "Ilustración"
     },
     {
@@ -1545,7 +1861,7 @@
       "word": "SIN CONCLUSIONES",
       "sub": "La investigación interna de Defensa se cerró sin demostrar nada"
      },
-     "at": "Defensa abrió una investigación"
+     "at": "se cerró sin conclusiones"
     }
    ],
    "gap": 0.7,
@@ -1561,8 +1877,8 @@
    "url": "jobs/bono_comisiones/voces/v13.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_balanza.jpg",
-     "at": "de haberse cometido",
+     "ai": "jobs/bono_comisiones/ai_free/bn_reloj_arena.jpg",
+     "at": "Y, de haberse",
      "rec": "Ilustración"
     }
    ],
@@ -1579,8 +1895,23 @@
    "url": "jobs/bono_comisiones/voces/v13.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_periodico.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_plato_tv.jpg",
      "at": "Además, Cuatro contó",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_sobre.jpg",
+     "at": "que el CNI trató",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_hacienda.jpg",
+     "at": "y que él ordenó",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_ministerio_defensa.jpg",
+     "at": "Aseguró que nadie cobró",
      "rec": "Ilustración"
     }
    ],
@@ -1615,8 +1946,13 @@
    "url": "jobs/bono_comisiones/voces/v14.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_edificio_noche.jpg",
+     "ai": "jobs/bono_comisiones/ai_free/bn_camara_acorazada.jpg",
      "at": "¿Hay secretos de Estado",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_cajas_coche.jpg",
+     "at": "Es una pregunta abierta",
      "rec": "Ilustración"
     }
    ],
@@ -1636,12 +1972,27 @@
      "ai": "jobs/bono_comisiones/ai_free/bn_mitin.jpg",
      "at": "Y sobre el miedo",
      "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_llamada_noche.jpg",
+     "at": "Ninguna fuente prueba",
+     "rec": "Ilustración"
     }
    ],
    "gap": 0.7,
    "clip": [
     7.198,
     9.369
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_notaria.jpg",
+     "rec": "Ilustración"
+    }
    ]
   },
   {
@@ -1674,13 +2025,23 @@
    "url": "jobs/bono_comisiones/voces/v14.mp3",
    "shots": [
     {
-     "ai": "jobs/bono_comisiones/ai_free/bn_tanger2.jpg",
-     "at": "en Tánger",
+     "ai": "jobs/bono_comisiones/ai_free/bn_inspector.jpg",
+     "at": "A principios de diciembre, El Debate",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_estrecho.jpg",
+     "at": "con el que Bono compró",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_tanger_edificios.jpg",
+     "at": "Según El Debate, en Tánger",
      "rec": "Ilustración"
     },
     {
      "ai": "jobs/bono_comisiones/ai_free/bn_santo_domingo.jpg",
-     "at": "Santo Domingo",
+     "at": "y en Santo Domingo",
      "rec": "Ilustración"
     }
    ],
@@ -1721,6 +2082,11 @@
       "sub": "No hay conclusiones oficiales"
      },
      "at": "Son fuentes anónimas"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_sala_vista.jpg",
+     "at": "No hay conclusiones oficiales",
+     "rec": "Ilustración"
     }
    ],
    "gap": 0.7,
@@ -1810,6 +2176,16 @@
       "sub": "Declaraciones de finales de noviembre de 2026"
      },
      "at": "Ahora, lo que él ha dicho"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_micros.jpg",
+     "at": "Ojo: son declaraciones de finales",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_reloj_espera.jpg",
+     "at": "Sobre las comisiones solares",
+     "rec": "Ilustración"
     }
    ],
    "gap": 1.1
@@ -1888,6 +2264,11 @@
      "ai": "jobs/bono_comisiones/ai_free/bn_balanza.jpg",
      "at": "Es su defensa",
      "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_sala_vista.jpg",
+     "at": "Pero hay otro punto",
+     "rec": "Ilustración"
     }
    ],
    "gap": 0.7,
@@ -1905,6 +2286,16 @@
     {
      "ai": "jobs/bono_comisiones/ai_free/bn_periodico.jpg",
      "at": "Y hay un punto más",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_sobre.jpg",
+     "at": "no respondió a sus preguntas",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_correos.jpg",
+     "at": "sobre la sociedad, el cliente",
      "rec": "Ilustración"
     }
    ],
@@ -2015,7 +2406,12 @@
    "shots": [
     {
      "ai": "jobs/bono_comisiones/ai_free/bn_expedientes.jpg",
-     "at": "un diario asegura tener",
+     "at": "Y, a la vez",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_carpeta.jpg",
+     "at": "Eso merece una respuesta",
      "rec": "Ilustración"
     }
    ],
@@ -2023,6 +2419,16 @@
    "clip": [
     29.025,
     7.886
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.5,
+   "shots": [
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_reloj_espera.jpg",
+     "rec": "Ilustración"
+    }
    ]
   },
   {
@@ -2056,7 +2462,27 @@
    "shots": [
     {
      "ai": "jobs/bono_comisiones/ai_free/bn_mesa_reunion.jpg",
-     "at": "la respuesta honesta",
+     "at": "Hoy, la respuesta honesta",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_titular_pantalla.jpg",
+     "at": "un diario dice que sí",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_factura_sello.jpg",
+     "at": "Otro confirma una factura",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_balanza.jpg",
+     "at": "Bono ha negado antes",
+     "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_hacienda.jpg",
+     "at": "Y ninguna autoridad",
      "rec": "Ilustración"
     }
    ],
@@ -2072,6 +2498,11 @@
    "text": "[serious] Lo que sí sabemos es qué preguntas siguen sin respuesta. ¿Qué contrató exactamente aquella empresa en dos mil veinte? ¿Qué se habló en las reuniones de dos mil veintiuno? ¿Y qué hay, de verdad, en esas cajas?",
    "url": "jobs/bono_comisiones/voces/v19.mp3",
    "shots": [
+    {
+     "ai": "jobs/bono_comisiones/ai_free/bn_periodista_docs.jpg",
+     "at": "Lo que sí sabemos",
+     "rec": "Ilustración"
+    },
     {
      "card": {
       "type": "list",
@@ -2091,7 +2522,7 @@
        ]
       ]
      },
-     "at": "Lo que sí sabemos"
+     "at": "¿Qué contrató exactamente"
     }
    ],
    "gap": 0.7,

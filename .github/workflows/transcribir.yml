@@ -15,16 +15,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q faster-whisper
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null && pip install -q faster-whisper numpy
       - name: transcribir los clips hablados (palabra a palabra)
         run: |
           python3 - <<'PY'
-          import glob, os
+          import glob, os, subprocess
+          import numpy as np
           from faster_whisper import WhisperModel
           m = WhisperModel('small', device='cpu', compute_type='int8')
           for f in sorted(glob.glob('jobs/${{ inputs.job }}/archivo/habla/*.mp3')):
               out = f[:-4] + '.txt'
-              segs, _ = m.transcribe(f, language='es', word_timestamps=True, vad_filter=False)
+              raw = subprocess.run(['ffmpeg','-loglevel','error','-i',f,'-f','f32le','-ac','1','-ar','16000','-'],capture_output=True,check=True).stdout
+              segs, _ = m.transcribe(np.frombuffer(raw, np.float32), language='es', word_timestamps=True, vad_filter=False)
               words = [(w.start, w.word.strip()) for s in segs for w in s.words]
               txt = ' '.join(w for _, w in words)
               open(out, 'w', encoding='utf-8').write(txt + '\n\n' + '\n'.join('%6.2f %s' % (t, w) for t, w in words))

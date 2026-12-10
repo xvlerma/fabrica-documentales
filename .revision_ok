@@ -1,0 +1,28 @@
+{
+ "alcance": "global",
+ "desde": null,
+ "hasta": null,
+ "huella": "ff3e71873ee5e9aded3f34649ded73cea75211287a0dc456ec6c4a6b7e13e23a",
+ "planos_revisados": 142,
+ "recursos_con_archivo": 36,
+ "recursos_sin_archivo_local": 0,
+ "evidencias": {
+  "rotulos_evidencia.json": "443c568bbdfab93b8b357636766d266e0b3c894d35b42cd277e07965b18fff46",
+  "sincronia.txt": "ed3928dd5b79532a5a1c4b2d2eed5c612bbe5779e40e9215e971e79341562700"
+ },
+ "fecha": "2026-12-10T00:21:56",
+ "resultado": "OK",
+ "fallos": 0,
+ "avisos_provisionales": 11,
+ "no_evaluable": null,
+ "no_evaluado": [],
+ "indicadores": [
+  "SEVERIDAD ALTA: texto sobre fondo 61 % (por encima de 60 %); no bloquea, pero justifica el género en el historial",
+  "texto sobre fondo 61 % (máximo 30 %): el montaje parece barato",
+  "tarjetas de cita 12 % (máximo 10 %): se están usando como relleno",
+  "archivo real 9 % (mínimo 55 %): sin metraje real no hay autoridad documental",
+  "material en movimiento 21 % (mínimo 50 %): todo quieto cansa",
+  "metraje de verdad 0 % (mínimo 15 %): parallax sobre foto fija no es movimiento real; hace falta vídeo de archivo o clip",
+  "grafismo de datos 2 % (mínimo 5 %): las cifras habladas se pierden"
+ ]
+}

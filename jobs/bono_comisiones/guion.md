@@ -182,13 +182,9 @@ Bono ha negado tener sociedades offshore.
 
 ## 9 · Lo que dice Bono
 
-Ahora, lo que él ha dicho con su propia voz. Ojo: son declaraciones del veintiséis de noviembre, anteriores a la exclusiva de El Confidencial, sobre acusaciones anteriores. Sobre las comisiones solares no consta respuesta suya.
+Ahora, lo que él ha dicho con su propia voz. Ojo: son declaraciones de finales de noviembre, anteriores a la exclusiva de El Confidencial, sobre acusaciones anteriores. Sobre las comisiones solares no consta respuesta suya.
 
-Bono sostiene que se le ataca por no atacar a Sánchez.
-
-> CLIP 10 La Mesa (Antena 3, 26-nov) 07:05 «Si yo atacase a Pedro Sánchez, no me atacarían esta banda de sinvergüenzas inventando mentiras»
-
-Y que es honrado.
+Primero, que es una persona honrada.
 
 > CLIP 10 La Mesa 10:34-10:57 «Yo soy una persona honrada y decente… de quien no ha robado. Y los sinvergüenzas que dicen que lo he hecho tendrían que probarlo, digo yo, ¿no?»
 

@@ -782,6 +782,9 @@ def lectura_min(spec):
     if t == 'map': return 1.5 + 0.25 * n('points')
     if t == 'quote': return max(2.0, 0.35 * len(str(spec.get('text', '')).split()))
     if t == 'list': return 0.8 * n('items')
+    if t == 'cadena': return 2.0 + 0.5 * n('nodes')
+    if t == 'barras': return 2.5
+    if t == 'tres': return 1.5 + 1.2 * n('cols')
     if t == 'flow': return 2.5   # esquema: el estado final (corte) debe poder leerse
     if t == 'ficha':   # EJ20-C: la ficha no la lee la voz: 0,2 s por palabra de nombre y cargo (mín. 1 s), provisional
         return max(1.0, 0.2 * len((str(spec.get('name', '')) + ' ' + str(spec.get('role', ''))).split()))
@@ -963,3 +966,85 @@ def f_plano(spec, t, D):
     return fr
 
 KIND.update(plano=f_plano)
+
+# ---- EJ23 (Bono): cadena de flechas, barras comparadas y tabla de tres columnas ----
+GREY = (120, 112, 100)
+def f_cadena(spec, t, D):
+    """Esquema de flechas: nodos [{n, sub?}] y enlaces [{lab?, estilo: 'solido'|'punteado'}] entre cada par; pie opcional.
+    Cada flecha aparece en orden; las punteadas van en gris (hipótesis, «no probado»)."""
+    fr = bg(spec.get('seed', 61)); d = ImageDraw.Draw(fr); nodes = spec['nodes']; n = len(nodes); links = spec.get('links', [])
+    cols = spec.get('cols', n); rows = (n + cols - 1) // cols
+    bw = int(min(300, (W - 160 - (cols - 1) * 150) / cols)); bh = 170; gap = (W - 160 - cols * bw) / max(1, cols - 1) if cols > 1 else 0
+    ys0 = 330 if rows == 1 else 380; pos = []
+    for i in range(n):
+        r, c = divmod(i, cols); pos.append((80 + bw / 2 + c * (bw + gap), ys0 + r * 300))
+    step = (D * .6) / max(1, n)
+    for i, (nm) in enumerate(nodes):
+        a = ease((t - .15 - i * step) / .5); x, y = pos[i]; nd = nm if isinstance(nm, dict) else dict(n=nm)
+        col = GOLD if not nd.get('gris') else GREY
+        d.rounded_rectangle([x - bw / 2, y - bh / 2, x + bw / 2, y + bh / 2], radius=16, outline=tuple(col) + (int(255 * a),), width=4, fill=(20, 16, 12, int(200 * a)))
+        lines = wrap(CASE(nd['n']), fit('cinzel600', 34, CASE(nd['n']), bw - 24), bw - 24) if False else wrap(CASE(nd['n']), font('cinzel600', 30), bw - 28)
+        yy = y - (len(lines) - 1) * 20 - (14 if nd.get('sub') else 0)
+        for ln in lines[:3]:
+            put(fr, text_layer(ln, font('cinzel600', 30), CREAM if a > .3 else DIM, TR(0.04)), x, yy, a); yy += 40
+        if nd.get('sub'): put(fr, text_layer(nd['sub'], font('corm500i', 30), col), x, y + bh / 2 - 28, a)
+    for i, lk in enumerate(links):
+        if i + 1 >= n: break
+        k = ease((t - .3 - i * step - .25) / .6)
+        if k <= 0: continue
+        (x0, y0), (x1, y1) = pos[i], pos[i + 1]; grey = lk.get('estilo') == 'punteado'; col = GREY if grey else GOLD
+        if y0 == y1: a0 = (x0 + bw / 2 + 10, y0); a1 = (x1 - bw / 2 - 10, y1)
+        else: a0 = (x0, y0 + bh / 2 + 10); a1 = (x1, y1 - bh / 2 - 10)
+        xe, ye = a0[0] + (a1[0] - a0[0]) * k, a0[1] + (a1[1] - a0[1]) * k
+        if grey:
+            steps = 14
+            for j in range(steps):
+                if j % 2 == 0:
+                    u0, u1 = j / steps, (j + 1) / steps
+                    if u0 < k: d.line([(a0[0] + (a1[0] - a0[0]) * u0, a0[1] + (a1[1] - a0[1]) * u0), (a0[0] + (a1[0] - a0[0]) * min(u1, k), a0[1] + (a1[1] - a0[1]) * min(u1, k))], fill=col, width=6)
+        else: d.line([a0, (xe, ye)], fill=col, width=7)
+        if k > .95 and y0 == y1:
+            d.polygon([(a1[0], a1[1]), (a1[0] - 28, a1[1] - 17), (a1[0] - 28, a1[1] + 17)], fill=col)
+        elif k > .95:
+            d.polygon([(a1[0], a1[1]), (a1[0] - 17, a1[1] - 28), (a1[0] + 17, a1[1] - 28)], fill=col)
+        if lk.get('lab'): put(fr, text_layer(lk['lab'], font('corm500i', 30), CREAM if not grey else DIM), (a0[0] + a1[0]) / 2, (a0[1] + a1[1]) / 2 - 56, min(1, k))
+    if spec.get('title'): put(fr, text_layer(CASE(spec['title']), font('cinzel600', 44), GOLD, TR(0.12)), W / 2, 150, ease(t / .8))
+    if spec.get('pie'):
+        for j, ln in enumerate(wrap(spec['pie'], font('corm500i', 38), W - 300)):
+            put(fr, text_layer(ln, font('corm500i', 38), CREAM), W / 2, H - 150 + j * 48, ease((t - D * .55) / .6))
+    return fr
+
+def f_barras(spec, t, D):
+    """Dos o más barras comparadas: bars [{lab, v, txt}]; la última crece al final. Fuente al pie."""
+    fr = bg(spec.get('seed', 71)); d = ImageDraw.Draw(fr); bars = spec['bars']; m = max(b['v'] for b in bars); n = len(bars)
+    base = H - 260; top = 330; bw = 300; gap = 160; x0 = W / 2 - (n * bw + (n - 1) * gap) / 2
+    for i, b in enumerate(bars):
+        k = ease((t - .3 - i * .7) / .9); hh = (base - top) * b['v'] / m * k; x = x0 + i * (bw + gap); col = GOLD if i == n - 1 else GREY
+        d.rectangle([x, base - hh, x + bw, base], fill=col)
+        put(fr, text_layer(b['lab'], font('cinzel600', 44), CREAM), x + bw / 2, base + 50, k)
+        put(fr, text_layer(b.get('txt', ''), font('cinzel600', 56), CREAM), x + bw / 2, base - hh - 44, k)
+    d.line([(x0 - 40, base), (x0 + n * bw + (n - 1) * gap + 40, base)], fill=DIM, width=3)
+    if spec.get('title'): put(fr, text_layer(CASE(spec['title']), font('cinzel600', 44), GOLD, TR(0.1)), W / 2, 130, ease(t / .8))
+    if spec.get('source'): put(fr, text_layer(spec['source'], font('corm500i', 34), DIM), W / 2, H - 90, ease((t - 1) / .6))
+    return fr
+
+def f_tres(spec, t, D):
+    """Tres columnas (p. ej. DOCUMENTADO / NEGADO / SIN PROBAR): cols [{h, color, items[]}]."""
+    fr = bg(spec.get('seed', 83)); d = ImageDraw.Draw(fr); cols = spec['cols']; n = len(cols); cw = (W - 160 - (n - 1) * 40) / n
+    for i, c in enumerate(cols):
+        k = ease((t - .2 - i * .6) / .7); x = 80 + i * (cw + 40); col = _col(c.get('color'))
+        d.rounded_rectangle([x, 190, x + cw, H - 80], radius=14, outline=col + (int(255 * k),), width=4, fill=(18, 14, 10, int(180 * k)))
+        put(fr, text_layer(CASE(c['h']), font('cinzel600', 46), col, TR(0.08)), x + cw / 2, 250, k)
+        d.rectangle([x + 40, 292, x + cw - 40, 297], fill=col + (int(255 * k),))
+        yy = 350
+        for j, it in enumerate(c['items']):
+            kk = ease((t - .5 - i * .6 - j * .3) / .6)
+            for q, ln in enumerate(wrap(it, font('corm500', 33), cw - 90)):
+                lay = text_layer(ln, font('corm500', 33), CREAM)
+                put(fr, lay, x + 60 + lay.width / 2, yy, kk, 'mm')
+                if q == 0 and kk > 0: d.ellipse([x + 30, yy - 6, x + 42, yy + 6], fill=col + (int(255 * kk),))
+                yy += 42
+            yy += 18
+    if spec.get('title'): put(fr, text_layer(CASE(spec['title']), font('cinzel600', 44), GOLD, TR(0.1)), W / 2, 110, ease(t / .8))
+    return fr
+KIND.update(cadena=f_cadena, barras=f_barras, tres=f_tres)

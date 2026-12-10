@@ -66,7 +66,7 @@ Primero, el acceso a la red eléctrica. Sin un punto donde enganchar la planta, 
 
 Un proyecto con esos papeles en regla suele poder venderse a un fondo por mucho más que su valor de partida. Por eso los permisos valen dinero.
 
-Y por eso, cuando un antiguo alto cargo aparece en torno a esos permisos, surgen preguntas. Lo contrario no se puede afirmar sin pruebas.
+Y por eso, cuando un antiguo alto cargo aparece en torno a esos permisos, surgen preguntas. Y eso, por sí solo, no prueba nada.
 
 ## 4 · La sociedad y el dinero
 
@@ -80,7 +80,7 @@ En paralelo, The Objective ha analizado las cuentas más recientes. La sociedad 
 
 The Objective añade algo más: las cuentas de dos mil veinticinco ya no detallan los bienes en el extranjero. En dos mil veinticuatro sí aparecían cinco inmuebles en Tánger, valorados en unos doscientos sesenta mil euros. [V: The Objective, clip 24 00:25-00:44]
 
-¿Es ilegal dejar de detallar un bien? No lo afirma ningún medio. Lo que sí es verdad es que el cambio se ha notado.
+¿Es ilegal dejar de detallar un bien? No lo afirma ningún medio. Lo que sí consta es que el cambio existe.
 
 Además, según El Confidencial, la sociedad tuvo otros clientes: Construcciones Sarrión, Gévora, Escribano M&E y Tecnove. [V: El Confidencial]
 
@@ -118,11 +118,9 @@ Bono dice que eso reforzó su compromiso. No que le diera miedo.
 
 > CLIP 12 Espejo Público «Bono responde a las críticas del PP» 21:30-21:40 «Miedo, no. No me dio miedo Franco…»
 
-El diario El Español tituló esa historia de otra forma. Habló del «miedo a que la UCO investigara sus negocios». [V: titular de El Español citado de memoria de la búsqueda; artículo NO leído: confirmar antes de locutar]
+Dos lecturas de un mismo episodio. La de Bono: le reforzó. La de quienes sospechan: que algo le preocupaba. No hay prueba pública de ninguna de las dos.
 
-Dos lecturas de un mismo episodio. La de Bono: le reforzó. La de ese titular: tenía miedo. No hay prueba pública de ninguna de las dos.
-
-Y una tercera, en la boca del líder del PP de Castilla-La Mancha, Paco Núñez, en febrero: «No sabemos si están asustados, le tiene miedo al expresidente o están avergonzados». Es una pregunta política, no un dato. [V: El Español Castilla-La Mancha 26-2-2026]
+Y otra, en la boca del líder del PP de Castilla-La Mancha, Paco Núñez, en febrero: «No sabemos si están asustados, le tiene miedo al expresidente o están avergonzados». Es una pregunta política, no un dato. [V: El Español Castilla-La Mancha 26-2-2026]
 
 ## 7 · Las cajas
 
@@ -132,13 +130,13 @@ Y llegamos a lo que más intriga: los papeles de Bono.
 
 Esto lo dice él mismo, en televisión, en dos mil veintidós. Tiene ciento diecisiete mil documentos y cincuenta y siete mil fotografías.
 
-En esa misma entrevista le preguntan por la donación de sus papeles a la Fundación Pablo Iglesias.
+En esa misma entrevista habla de la entrega de sus papeles.
 
 > CLIP 05 RTVE 00:36:14-00:36:42 «Yo he dicho que tengo 117.000 documentos archivados. Los tengo a buen recaudo… He entregado 19.000 y pico… pienso seguir dando.»
 
-Son sus papeles personales de una vida política. Y dice que no los quiere tener en casa.
+Son sus papeles personales de una vida política. Dice que los tiene a buen recaudo, que ya ha entregado diecinueve mil y que seguirá entregando.
 
-Y todavía añade: «Lo contaré con todo detalle y con los documentos que tengo, pero aún no es el momento». [V: RTVE, 00:37:19, transcripción por verificar con audio]
+Y todavía añade, hablando del congreso del Pesóe del año dos mil: «Lo contaré con todo detalle y con los documentos que tengo, pero aún no es el momento». Ojo: habla de aquel congreso, no de ningún secreto de Estado. [V: RTVE 00:37:19; contexto: congreso PSOE 2000]
 
 > CLIP 05 RTVE 00:37:19-00:37:26
 
@@ -158,7 +156,7 @@ Aquí tenemos que ser muy cuidadosos. Defensa abrió una investigación interna 
 
 Y, de haberse cometido algún delito, estaría prescrito.
 
-Además, Cuatro contó en dos mil veintiuno que Bono admitía haber tratado con el director del CNI los pagos a Bárbara Rey. Él aseguró que nadie cobró ni un euro del presupuesto de Defensa por esas relaciones con el jefe del Estado.
+Además, Cuatro contó en dos mil veintiuno que Bono confirmaba que el CNI trató de silenciar a Bárbara Rey, y que él ordenó que no se pagara ni un euro por ese asunto. Aseguró que nadie cobró nada del presupuesto de Defensa.
 
 > CLIP 06 Cuatro 2021 00:00:42-00:00:57 «en mi época de ministro nadie recibió ni un euro del presupuesto de Defensa… me ha confirmado que se cumplieron mis instrucciones» (verificar contra audio)
 

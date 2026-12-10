@@ -1,30 +1,44 @@
 {
  "tema": {
-  "origen": "",
-  "comparacion": "",
-  "alternativa_otro_genero": ""
+  "origen": "Impuesto por Joaquín (9-12-2026): exclusiva de El Confidencial sobre Bono y licencias solares.",
+  "comparacion": "Tema impuesto; se optimiza el enfoque (historia atribuida, presunción de inocencia).",
+  "alternativa_otro_genero": "n/a (tema impuesto)"
  },
  "duracion": {
-  "objetivo_min": [],
-  "fundamento": "",
-  "material": "",
-  "formato": "",
-  "comparables": "",
-  "voz_estimada_min": null,
-  "final_estimado_min": null,
+  "objetivo_min": [
+   14,
+   18
+  ],
+  "fundamento": "Promesa: ordenar lo publicado (qué dice cada medio, qué dice Bono, qué falta). Material: 9 cortes reales de vídeo + 3 clips de medios + 5 esquemas. Formato: historia por actos con giros cada 45-60 s.",
+  "material": "Cortes reales RTVE/Antena 3/Cuatro/The Objective/El Debate; fuentes escritas verificadas.",
+  "formato": "Documental de actualidad, narrador + voces de lectura + clips con medio y fecha.",
+  "comparables": "Documentales DocuVox de actualidad (Pedro Sánchez - EL INMORTAL, 26-11-2026).",
+  "voz_estimada_min": 11.5,
+  "final_estimado_min": 16.5,
   "monetizacion": {
-   "disponible": null,
-   "nota": ""
+   "disponible": true,
+   "nota": "Canal DocuVox: ≥8 min permite mid-rolls; disponibilidad real a contrastar en Studio antes de publicar."
   },
-  "fecha": "",
+  "fecha": "2026-12-10",
   "responsables": [
    "Guion",
    "Estrategia"
   ]
  },
  "autorizacion": {
-  "proveedores": {},
-  "publicacion": ""
+  "proveedores": {
+   "elevenlabs": {
+    "tope": 100000,
+    "unidad": "caracteres",
+    "campo_gasto": "elevenlabs_caracteres"
+   },
+   "weave": {
+    "tope": 400,
+    "unidad": "creditos",
+    "campo_gasto": "gasto_creditos"
+   }
+  },
+  "publicacion": "Subida/programación/publicación solo con orden expresa de Joaquín. ElevenLabs y Weave: todos los créditos necesarios aprobados el 10-12-2026."
  },
  "revision_cruzada": {
   "atribucion": "",

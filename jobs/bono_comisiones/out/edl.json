@@ -1,0 +1,2469 @@
+[
+{
+"n": 0,
+"t": 0.0,
+"d": 3.6,
+"unit": 0,
+"heard": "Pero yo soy una persona honrada y decente.",
+"spec": {
+"file": "jobs/bono_comisiones/archivo/habla/c10b_t.mp4",
+"sync": true,
+"lt": [
+"José Bono",
+"Antena 3, La Mesa · noviembre de 2026"
+],
+"lt_fijo": true,
+"lt_at": 0.5
+}
+},
+{
+"n": 1,
+"t": 3.6,
+"d": 6.8,
+"unit": 1,
+"heard": "Yo tengo 117.000 documentos…",
+"spec": {
+"file": "jobs/bono_comisiones/archivo/habla/c05a_t.mp4",
+"sync": true,
+"lt": [
+"José Bono",
+"RTVE, La noche en 24 horas · 13-1-2022"
+],
+"lt_fijo": true,
+"lt_at": 0.5
+}
+},
+{
+"n": 2,
+"t": 10.4,
+"d": 6.8,
+"unit": 2,
+"heard": "Miedo no. No me dio miedo Franco, y si me dio, me lo comí. No me van a dar miedo.",
+"spec": {
+"file": "jobs/bono_comisiones/archivo/habla/c12b.mp4",
+"sync": true,
+"lt": [
+"José Bono",
+"Antena 3, Espejo Público · 25-11-2026"
+],
+"lt_fijo": true,
+"lt_at": 0.5
+}
+},
+{
+"n": 3,
+"t": 17.2,
+"d": 7.29,
+"unit": 3,
+"heard": "Según El Confidencial: dos facturas. Treinta de junio y uno de septiembre de dos mil veinte.",
+"spec": {
+"card": {
+"type": "doc",
+"layout": "pleno",
+"image": "jobs/bono_comisiones/archivo/img/facturas_joasa_pareja.jpg",
+"title": "Facturas de Joasa 2012 SL · 2020",
+"lines": [],
+"source": "El Confidencial · José María Olmo · 10-12-2026",
+"focus": [
+0.01,
+0.068,
+0.98,
+0.904
+]
+},
+"at": "Según El Confidencial"
+}
+},
+{
+"n": 4,
+"t": 24.49,
+"d": 3.59,
+"unit": 3,
+"heard": "Nueve mil euros en sesenta y dos días.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 9000,
+"label": "euros en 62 días · dos facturas de Joasa 2012"
+},
+"at": "Nueve mil euros"
+}
+},
+{
+"n": 5,
+"t": 28.08,
+"d": 7.52,
+"unit": 3,
+"heard": "El concepto, literal: escanear, datar y fechar documentos para una página web.",
+"spec": {
+"card": {
+"type": "doc",
+"layout": "pleno",
+"image": "jobs/bono_comisiones/archivo/img/factura_joasa_2020_06.jpg",
+"title": "Factura de Joasa 2012 SL · 30-6-2020",
+"lines": [],
+"source": "El Confidencial · José María Olmo · 10-12-2026",
+"focus": [
+0.32,
+0.473,
+0.34,
+0.109
+]
+},
+"at": "El concepto, literal"
+}
+},
+{
+"n": 6,
+"t": 35.61,
+"d": 3.08,
+"unit": 5,
+"heard": "Nueve de diciembre de dos mil veintiséis.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_periodico.jpg",
+"at": "Nueve de diciembre",
+"rec": "Ilustración"
+}
+},
+{
+"n": 7,
+"t": 38.69,
+"d": 1.94,
+"unit": 5,
+"heard": "Un periodista de El Confidencial",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_redaccion.jpg",
+"at": "Un periodista",
+"rec": "Ilustración"
+}
+},
+{
+"n": 8,
+"t": 40.63,
+"d": 5.6,
+"unit": 5,
+"heard": "publica una frase que ningún exministro quiere ver con su nombre.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_titular_pantalla.jpg",
+"at": "publica una frase",
+"rec": "Ilustración"
+}
+},
+{
+"n": 9,
+"t": 46.23,
+"d": 13.18,
+"unit": 6,
+"heard": "«Bono cobró comisiones por conseguir licencias del Gobierno de Sánchez para construir plantas solares por toda España.»",
+"spec": {
+"card": {
+"type": "quote",
+"text": "Bono cobró comisiones por conseguir licencias del Gobierno de Sánchez para construir plantas solares por toda España.",
+"attrib": "Titular de El Confidencial · 9-12-2026 · lectura del titular"
+}
+}
+},
+{
+"n": 10,
+"t": 59.41,
+"d": 5.24,
+"unit": 7,
+"heard": "Lo firma José María Olmo, jefe de investigación del diario. Y dice haber visto",
+"spec": {
+"card": {
+"type": "ficha",
+"name": "José María Olmo",
+"role": "Jefe de investigación · El Confidencial"
+},
+"at": "Lo firma José María Olmo"
+}
+},
+{
+"n": 11,
+"t": 64.65,
+"d": 3.48,
+"unit": 7,
+"heard": "facturas, correos y mensajes.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_periodista_docs.jpg",
+"at": "facturas, correos",
+"rec": "Ilustración"
+}
+},
+{
+"n": 12,
+"t": 68.13,
+"d": 2.5,
+"unit": 8,
+"heard": "José Bono ha sido ministro de Defensa,",
+"spec": {
+"image": "jobs/bono_comisiones/archivo/img/bono_rtve_2022.jpg",
+"lt": [
+"José Bono",
+"Exministro de Defensa · RTVE, 2022"
+],
+"lt_at": 0.4,
+"at": "José Bono ha sido ministro"
+}
+},
+{
+"n": 13,
+"t": 70.63,
+"d": 1.6,
+"unit": 8,
+"heard": "presidente del Congreso y",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_congreso_fachada.jpg",
+"at": "presidente del Congreso",
+"rec": "Ilustración"
+}
+},
+{
+"n": 14,
+"t": 72.23,
+"d": 4.24,
+"unit": 8,
+"heard": "presidente de Castilla-La Mancha durante más de veinte años.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_castillo_manchego.jpg",
+"at": "presidente de Castilla-La Mancha",
+"rec": "Ilustración"
+}
+},
+{
+"n": 15,
+"t": 76.47,
+"d": 5.39,
+"unit": 8,
+"heard": "Y hace apenas unos días estaba en un mitin, abrazado a Pedro Sánchez.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_abrazo.jpg",
+"at": "Y hace apenas",
+"rec": "Ilustración"
+}
+},
+{
+"n": 16,
+"t": 81.86,
+"d": 3.66,
+"unit": 9,
+"heard": "¿Qué hay detrás de la empresa de un exministro?",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_edificio_noche.jpg",
+"at": "¿Qué hay detrás",
+"rec": "Ilustración"
+}
+},
+{
+"n": 17,
+"t": 85.52,
+"d": 6.0,
+"unit": 9,
+"heard": "¿Qué es un permiso solar y por qué alguien pagaría por conseguirlo? ¿Y qué hay en las",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_solar2.jpg",
+"at": "¿Qué es un permiso solar",
+"rec": "Ilustración"
+}
+},
+{
+"n": 18,
+"t": 91.52,
+"d": 3.52,
+"unit": 9,
+"heard": "en las cajas que Bono dice guardar?",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_cajas.jpg",
+"at": "cajas que Bono dice guardar",
+"rec": "Ilustración"
+}
+},
+{
+"n": 19,
+"t": 95.05,
+"d": 3.5,
+"unit": 10,
+"heard": "",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_la_mancha.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 20,
+"t": 98.55,
+"d": 6.44,
+"unit": 12,
+"heard": "Empezamos por quién es Bono. Si no sabes nada de él, esto es para ti.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "¿QUIÉN ES BONO?",
+"sub": "Si no sabes nada de él, esto es para ti"
+},
+"at": "Empezamos por quién es Bono"
+}
+},
+{
+"n": 21,
+"t": 104.99,
+"d": 3.44,
+"unit": 13,
+"heard": "José Bono nació en Salobre, Albacete.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_albacete_pueblo.jpg",
+"at": "José Bono nació",
+"rec": "Ilustración"
+}
+},
+{
+"n": 22,
+"t": 108.43,
+"d": 8.72,
+"unit": 13,
+"heard": "Ha sido todo en el Pesóe: presidente de Castilla-La Mancha desde mil novecientos ochenta y tres hasta dos mil cuatro.",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "José Bono",
+"events": [
+[
+"1983",
+"Preside Castilla-La Mancha"
+],
+[
+"2004",
+"Ministro de Defensa"
+],
+[
+"2008",
+"Preside el Congreso"
+],
+[
+"2017",
+"Apoya a Susana Díaz"
+]
+],
+"anim": "rapida"
+},
+"at": "Ha sido todo"
+}
+},
+{
+"n": 23,
+"t": 117.16,
+"d": 4.34,
+"unit": 14,
+"heard": "En dos mil veintiséis, la campaña electoral lo cambió todo.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_multitud_manos.jpg",
+"at": "En dos mil veintiséis, la campaña",
+"rec": "Ilustración"
+}
+},
+{
+"n": 24,
+"t": 121.5,
+"d": 3.9,
+"unit": 14,
+"heard": "Bono reapareció en un mitin en Albacete, junto a Sánchez,",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_mitin.jpg",
+"at": "Bono reapareció en un mitin",
+"rec": "Ilustración"
+}
+},
+{
+"n": 25,
+"t": 125.4,
+"d": 3.25,
+"unit": 14,
+"heard": "y se fundió con él en un abrazo.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_abrazo.jpg",
+"at": "y se fundió con él",
+"rec": "Ilustración"
+}
+},
+{
+"n": 26,
+"t": 128.65,
+"d": 6.59,
+"unit": 16,
+"heard": "Veamos qué dice exactamente El Confidencial. Con sus palabras, no con las nuestras.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "SUS PALABRAS",
+"sub": "no las nuestras"
+},
+"at": "Veamos qué dice exactamente"
+}
+},
+{
+"n": 27,
+"t": 135.24,
+"d": 3.38,
+"unit": 17,
+"heard": "Según el diario, Bono fue contratado en dos mil veinte por",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_apreton.jpg",
+"at": "Según el diario",
+"rec": "Ilustración"
+}
+},
+{
+"n": 28,
+"t": 138.62,
+"d": 5.17,
+"unit": 17,
+"heard": "una corporación de proyectos renovables. El texto no la nombra.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_planta_aerea.jpg",
+"at": "una corporación de proyectos renovables",
+"rec": "Ilustración"
+}
+},
+{
+"n": 29,
+"t": 143.79,
+"d": 1.94,
+"unit": 18,
+"heard": "El diario asegura que lo documenta con",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_correos.jpg",
+"at": "El diario asegura",
+"rec": "Ilustración"
+}
+},
+{
+"n": 30,
+"t": 145.73,
+"d": 3.28,
+"unit": 18,
+"heard": "con facturas, correos electrónicos y mensajes.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_factura_sello.jpg",
+"at": "facturas, correos electrónicos",
+"rec": "Ilustración"
+}
+},
+{
+"n": 31,
+"t": 149.01,
+"d": 6.79,
+"unit": 18,
+"heard": "Y dice que preguntó a Bono, y que Bono no respondió a ninguna de las cuestiones planteadas.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_telefono.jpg",
+"at": "Y dice que preguntó",
+"rec": "Ilustración"
+}
+},
+{
+"n": 32,
+"t": 155.8,
+"d": 3.1,
+"unit": 19,
+"heard": "Aquí hay un dato que importa: el diario habla de",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_cuentas.jpg",
+"at": "Aquí hay un dato que importa",
+"rec": "Ilustración"
+}
+},
+{
+"n": 33,
+"t": 158.9,
+"d": 13.54,
+"unit": 19,
+"heard": "de una sociedad. Se llama Joasa dos mil doce, Sociedad Limitada. La administra Bono en solitario desde dos mil dieciocho. Su hijo figura como apoderado desde dos mil veintitrés.",
+"spec": {
+"card": {
+"type": "cadena",
+"title": "Lo que afirma El Confidencial",
+"nodes": [
+{
+"n": "Corporación renovable",
+"sub": "2020 · no nombrada"
+},
+{
+"n": "Joasa 2012 SL",
+"sub": "Administra Bono"
+},
+{
+"n": "Gestiones"
+},
+{
+"n": "Autorizaciones",
+"gris": true
+}
+],
+"links": [
+{
+"lab": "contrata"
+},
+{
+"lab": "según el diario"
+},
+{
+"lab": "no probado",
+"estilo": "punteado"
+}
+],
+"pie": "Todo según El Confidencial. La última flecha no está probada."
+},
+"at": "una sociedad"
+}
+},
+{
+"n": 34,
+"t": 172.44,
+"d": 3.32,
+"unit": 20,
+"heard": "Y aquí lo que el diario afirma sobre el resultado.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_paneles_rocio.jpg",
+"at": "Y aquí lo que el diario afirma",
+"rec": "Ilustración"
+}
+},
+{
+"n": 35,
+"t": 175.76,
+"d": 13.08,
+"unit": 20,
+"heard": "En agosto de dos mil veinticuatro, esa promotora obtuvo autorización administrativa para construir mil doscientos trece megavatios. Según la noticia, el noventa y seis por ciento de sus proyectos salió adelante,",
+"spec": {
+"card": {
+"type": "list",
+"header": "Según El Confidencial",
+"items": [
+[
+"1.213 MW",
+"autorizados en agosto de 2024"
+],
+[
+"96 %",
+"de sus proyectos salió adelante"
+],
+[
+"66 %",
+"media de sus competidoras"
+]
+]
+},
+"at": "En agosto de dos mil veinticuatro"
+}
+},
+{
+"n": 36,
+"t": 188.84,
+"d": 4.47,
+"unit": 20,
+"heard": "frente al sesenta y seis por ciento de la media de sus competidores.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_sala_inversores.jpg",
+"at": "frente al sesenta y seis",
+"rec": "Ilustración"
+}
+},
+{
+"n": 37,
+"t": 193.31,
+"d": 6.37,
+"unit": 21,
+"heard": "Para entender por qué esto importa, hay que entender qué se compra cuando se paga por un permiso.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_ventanilla.jpg",
+"at": "Para entender",
+"rec": "Ilustración"
+}
+},
+{
+"n": 38,
+"t": 199.69,
+"d": 9.31,
+"unit": 22,
+"heard": "Una planta solar no se levanta con terreno y paneles. Antes, hay que conseguir, en orden, tres cosas.",
+"spec": {
+"card": {
+"type": "cadena",
+"title": "Cómo nace una planta solar",
+"nodes": [
+"Terreno",
+"Acceso a la red",
+"Autorización administrativa",
+"Construcción",
+"Venta a un fondo"
+],
+"links": [
+{},
+{},
+{},
+{}
+],
+"pie": "Ejemplo general, sin nombres"
+},
+"at": "Una planta solar no se levanta"
+}
+},
+{
+"n": 39,
+"t": 208.99,
+"d": 6.36,
+"unit": 23,
+"heard": "Primero, el acceso a la red eléctrica. Sin un punto donde enganchar la planta, no vale nada.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_red_electrica.jpg",
+"at": "Primero, el acceso a la red",
+"rec": "Ilustración"
+}
+},
+{
+"n": 40,
+"t": 215.35,
+"d": 3.3,
+"unit": 23,
+"heard": "Segundo, la autorización administrativa del Gobierno.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_boe.jpg",
+"at": "Segundo, la autorización",
+"rec": "Ilustración"
+}
+},
+{
+"n": 41,
+"t": 218.65,
+"d": 4.59,
+"unit": 23,
+"heard": "Y solo entonces, la construcción.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_planta_detalle.jpg",
+"at": "Y solo entonces",
+"rec": "Ilustración"
+}
+},
+{
+"n": 42,
+"t": 223.24,
+"d": 1.98,
+"unit": 24,
+"heard": "Un proyecto con esos papeles en regla",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_expedientes.jpg",
+"at": "Un proyecto con esos papeles",
+"rec": "Ilustración"
+}
+},
+{
+"n": 43,
+"t": 225.22,
+"d": 4.5,
+"unit": 24,
+"heard": "suele poder venderse a un fondo por mucho más que su valor de partida.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_sala_inversores.jpg",
+"at": "suele poder venderse",
+"rec": "Ilustración"
+}
+},
+{
+"n": 44,
+"t": 229.72,
+"d": 3.24,
+"unit": 24,
+"heard": "Por eso los permisos valen dinero.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_calculadora.jpg",
+"at": "Por eso los permisos valen dinero",
+"rec": "Ilustración"
+}
+},
+{
+"n": 45,
+"t": 232.96,
+"d": 2.68,
+"unit": 25,
+"heard": "Volvamos a Joasa dos mil doce.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_facturas_sello.jpg",
+"at": "Volvamos a Joasa",
+"rec": "Ilustración"
+}
+},
+{
+"n": 46,
+"t": 235.64,
+"d": 9.19,
+"unit": 25,
+"heard": "Según El Confidencial, entre dos mil dieciocho y dos mil veinticinco ingresó cinco millones trescientos cuarenta y dos mil quinientos euros.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 5342500,
+"label": "euros de ingresos totales de Joasa 2018-2025 · no son comisiones solares"
+},
+"at": "Según El Confidencial, entre"
+}
+},
+{
+"n": 47,
+"t": 244.83,
+"d": 3.92,
+"unit": 26,
+"heard": "En paralelo, The Objective ha analizado las cuentas más recientes.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_redaccion.jpg",
+"at": "En paralelo, The Objective",
+"rec": "Ilustración"
+}
+},
+{
+"n": 48,
+"t": 248.75,
+"d": 9.06,
+"unit": 26,
+"heard": "La sociedad cerró dos mil veinticinco con casi dos millones de euros en activos. En dos mil veinte tenía setecientos treinta y nueve mil.",
+"spec": {
+"card": {
+"type": "barras",
+"title": "Activos de Joasa 2012",
+"bars": [
+{
+"lab": "2020",
+"v": 739,
+"txt": "739.000 €"
+},
+{
+"lab": "2025",
+"v": 1990,
+"txt": "casi 2 M€"
+}
+],
+"source": "Fuente: The Objective"
+},
+"at": "La sociedad cerró"
+}
+},
+{
+"n": 49,
+"t": 257.81,
+"d": 5.17,
+"unit": 27,
+"heard": "Volvamos a esas facturas, porque son lo más concreto que ha enseñado el diario.",
+"spec": {
+"card": {
+"type": "doc",
+"layout": "pleno",
+"image": "jobs/bono_comisiones/archivo/img/facturas_joasa_pareja.jpg",
+"title": "Facturas de Joasa 2012 SL · 2020",
+"lines": [],
+"source": "El Confidencial · José María Olmo · 10-12-2026",
+"focus": [
+0.01,
+0.068,
+0.98,
+0.904
+]
+},
+"at": "Volvamos a esas facturas"
+}
+},
+{
+"n": 50,
+"t": 262.97,
+"d": 4.66,
+"unit": 28,
+"heard": "La primera, del treinta de junio de dos mil veinte: seis mil euros más IVA,",
+"spec": {
+"card": {
+"type": "doc",
+"layout": "pleno",
+"image": "jobs/bono_comisiones/archivo/img/factura_joasa_2020_06.jpg",
+"title": "Factura de Joasa 2012 SL · 30-6-2020",
+"lines": [],
+"source": "El Confidencial · José María Olmo · 10-12-2026",
+"focus": [
+0.37,
+0.383,
+0.19,
+0.059
+]
+},
+"at": "La primera"
+}
+},
+{
+"n": 51,
+"t": 267.64,
+"d": 3.44,
+"unit": 28,
+"heard": "IVA, siete mil doscientos sesenta en total.",
+"spec": {
+"card": {
+"type": "doc",
+"layout": "pleno",
+"image": "jobs/bono_comisiones/archivo/img/factura_joasa_2020_06.jpg",
+"title": "Total: 7.260 € (6.000 € + IVA)",
+"lines": [],
+"source": "El Confidencial · José María Olmo · 10-12-2026",
+"focus": [
+0.53,
+0.748,
+0.19,
+0.054
+]
+},
+"at": "siete mil doscientos sesenta"
+}
+},
+{
+"n": 52,
+"t": 271.07,
+"d": 5.84,
+"unit": 28,
+"heard": "La segunda, del uno de septiembre: tres mil euros más IVA, tres mil seiscientos treinta.",
+"spec": {
+"card": {
+"type": "doc",
+"layout": "pleno",
+"image": "jobs/bono_comisiones/archivo/img/factura_joasa_2020_09.jpg",
+"title": "Factura de Joasa 2012 SL · 1-9-2020",
+"lines": [],
+"source": "El Confidencial · José María Olmo · 10-12-2026",
+"focus": [
+0.35,
+0.423,
+0.21,
+0.054
+]
+},
+"at": "La segunda"
+}
+},
+{
+"n": 53,
+"t": 276.91,
+"d": 8.14,
+"unit": 28,
+"heard": "Diez mil ochocientos noventa euros con IVA, en sesenta y dos días. Las dos las emite Joasa dos mil doce,",
+"spec": {
+"card": {
+"type": "counter",
+"to": 62,
+"label": "días entre las dos facturas · 10.890 € con IVA"
+},
+"at": "Diez mil ochocientos noventa"
+}
+},
+{
+"n": 54,
+"t": 285.06,
+"d": 7.8,
+"unit": 29,
+"heard": "con el mismo concepto: escanear, datar, fechar y organizar un fichero documental para una página web.",
+"spec": {
+"card": {
+"type": "doc",
+"layout": "pleno",
+"image": "jobs/bono_comisiones/archivo/img/factura_joasa_2020_09.jpg",
+"title": "El concepto, en las dos facturas",
+"lines": [],
+"source": "El Confidencial · José María Olmo · 10-12-2026",
+"focus": [
+0.3,
+0.533,
+0.36,
+0.114
+]
+},
+"at": "con el mismo concepto"
+}
+},
+{
+"n": 55,
+"t": 292.85,
+"d": 17.99,
+"unit": 30,
+"heard": "Según El Confidencial, fuentes cercanas a Bono aseguran que esos trabajos nunca se hicieron, y que el texto servía para ocultar el servicio real: la mediación ante el Gobierno. Es la versión del diario y de esas fuentes. Bono no ha respondido.",
+"spec": {
+"card": {
+"type": "tres",
+"title": "Lo que dice el papel · lo que dicen las fuentes",
+"cols": [
+{
+"h": "El papel",
+"color": [
+88,
+160,
+100
+],
+"items": [
+"Prestación de servicios para escanear, datar, fechar y organizar un fichero documental para una página web",
+"6.000 € + IVA (30-6-2020) y 3.000 € + IVA (1-9-2020)"
+]
+},
+{
+"h": "Fuentes cercanas a Bono",
+"color": [
+178,
+60,
+40
+],
+"items": [
+"Esos trabajos nunca se hicieron",
+"El texto ocultaba la mediación ante el Gobierno",
+"Versión de El Confidencial y de esas fuentes"
+]
+},
+{
+"h": "Bono",
+"color": [
+170,
+150,
+120
+],
+"items": [
+"No ha respondido a las preguntas del diario"
+]
+}
+]
+},
+"at": "Según El Confidencial"
+}
+},
+{
+"n": 56,
+"t": 310.84,
+"d": 14.2,
+"unit": 31,
+"heard": "La factura prueba lo que pone el papel. No prueba, por sí sola, ni que el trabajo no se hiciera ni que se pagara por licencias. Pero el diario sitúa a la empresa que pagó entre las que, en dos mil veinticuatro, lograron permisos para",
+"spec": {
+"card": {
+"type": "kw",
+"word": "EL PAPEL PRUEBA LO QUE PONE",
+"sub": "No prueba por sí solo que el trabajo no se hiciera ni que fuera por licencias"
+},
+"at": "La factura prueba"
+}
+},
+{
+"n": 57,
+"t": 325.04,
+"d": 2.6,
+"unit": 31,
+"heard": "para mil doscientos trece megavatios.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_solar_aerea.jpg",
+"at": "mil doscientos trece megavatios",
+"rec": "Ilustración"
+}
+},
+{
+"n": 58,
+"t": 327.64,
+"d": 8.78,
+"unit": 31,
+"heard": "Y asegura que Joasa emitió, solo en dos mil veinte, más de medio centenar de facturas similares a empresas de varios sectores.",
+"spec": {
+"card": {
+"type": "timeline",
+"header": "Lo que cuenta el diario",
+"events": [
+[
+"30-6-2020",
+"Primera factura"
+],
+[
+"1-9-2020",
+"Segunda factura"
+],
+[
+"2024",
+"Permisos para 1.213 MW"
+],
+[
+"2020",
+"+50 facturas similares"
+]
+],
+"anim": "rapida"
+},
+"at": "Y asegura que Joasa"
+}
+},
+{
+"n": 59,
+"t": 336.43,
+"d": 46.51,
+"unit": 32,
+"heard": "La sociedad Joasa 2012, administrada por José Bono, cerró 2025 con casi 2 millones de euros en activos, frente a los 739.000 euros que tenía en 2020. En cinco años, por tanto, ha sumado alrededor de 1,26 millones de euros y ha multiplicado por 2,7 el tamaño de su balance. Solo durante 2025, la compañía registró 186.000 euros de nuevas entradas en su inmovilizado material, mientras que el activo total creció en más de 452.000 euros respecto al año anterior. Las nuevas cuentas ya no detallan los bienes situados en el extranjero, que sí aparecían en los desglosados de la memoria de 2024. Ese año, Joasa identificó cinco inmuebles en Tánger, valorados en conjunto en unos 260.000 euros. En 2025, sin embargo, la sociedad mantiene el crecimiento de sus activos, pero deja fuera la localización de los bienes.",
+"spec": {
+"file": "jobs/bono_comisiones/archivo/habla/c24.mp4",
+"sync": true,
+"lt": [
+"Enrique Morales · The Objective",
+"Periodista · cuentas de Joasa 2012"
+],
+"lt_fijo": true,
+"lt_at": 0.5
+}
+},
+{
+"n": 60,
+"t": 382.94,
+"d": 7.04,
+"unit": 33,
+"heard": "The Objective añade algo más: las cuentas de dos mil veinticinco ya no detallan los bienes en el extranjero.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_cuentas.jpg",
+"at": "The Objective añade",
+"rec": "Ilustración"
+}
+},
+{
+"n": 61,
+"t": 389.98,
+"d": 1.84,
+"unit": 33,
+"heard": "En dos mil veinticuatro sí aparecían",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_tanger_edificios.jpg",
+"at": "En dos mil veinticuatro sí aparecían",
+"rec": "Ilustración"
+}
+},
+{
+"n": 62,
+"t": 391.82,
+"d": 1.84,
+"unit": 33,
+"heard": "cinco inmuebles en Tánger,",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_tanger2.jpg",
+"at": "cinco inmuebles en Tánger",
+"rec": "Ilustración"
+}
+},
+{
+"n": 63,
+"t": 393.66,
+"d": 3.59,
+"unit": 33,
+"heard": "valorados en unos doscientos sesenta mil euros.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_firma.jpg",
+"at": "valorados en unos",
+"rec": "Ilustración"
+}
+},
+{
+"n": 64,
+"t": 397.24,
+"d": 5.7,
+"unit": 35,
+"heard": "Otro periódico, El Español, ha comprobado una parte. Y confirma algo.",
+"spec": {
+"card": {
+"type": "ficha",
+"name": "El Español",
+"role": "Diario · comprueba una parte de la noticia"
+},
+"at": "Otro periódico, El Español"
+}
+},
+{
+"n": 65,
+"t": 402.95,
+"d": 5.6,
+"unit": 36,
+"heard": "La promotora que El Confidencial no nombraba aparece identificada: RIC Energy.",
+"spec": {
+"card": {
+"type": "ficha",
+"name": "RIC Energy",
+"role": "Promotora · admite, según El Español, una factura de consultoría a Joasa en 2020"
+},
+"at": "La promotora que El Confidencial no nombraba"
+}
+},
+{
+"n": 66,
+"t": 408.55,
+"d": 8.17,
+"unit": 36,
+"heard": "Y RIC Energy ha admitido, según El Español, que pagó al menos una factura a Joasa en dos mil veinte por consultoría.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_correos.jpg",
+"at": "Y RIC Energy ha admitido",
+"rec": "Ilustración"
+}
+},
+{
+"n": 67,
+"t": 416.72,
+"d": 4.98,
+"unit": 37,
+"heard": "Consultoría. No «comisión». Eso es lo que reconoce la empresa.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "CONSULTORÍA",
+"sub": "No «comisión»"
+},
+"at": "Consultoría. No"
+}
+},
+{
+"n": 68,
+"t": 421.7,
+"d": 6.26,
+"unit": 37,
+"heard": "Y esa factura, por sí sola, no prueba que se pagara por conseguir licencias.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_apreton.jpg",
+"at": "Y esa factura",
+"rec": "Ilustración"
+}
+},
+{
+"n": 69,
+"t": 427.96,
+"d": 2.92,
+"unit": 38,
+"heard": "Lo que sí consta en el Boletín Oficial del Estado es",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_boe.jpg",
+"at": "Lo que sí consta",
+"rec": "Ilustración"
+}
+},
+{
+"n": 70,
+"t": 430.88,
+"d": 5.98,
+"unit": 38,
+"heard": "una resolución del dos de agosto de dos mil veinticuatro, publicada en octubre, que autoriza la construcción",
+"spec": {
+"card": {
+"type": "doc",
+"layout": "pleno",
+"image": "jobs/bono_comisiones/archivo/img/boe_tagus2_p1.jpg",
+"title": "BOE núm. 241 · 5 de octubre de 2024",
+"lines": [],
+"source": "Boletín Oficial del Estado · BOE-A-2024-20150",
+"focus": [
+0.18,
+0.226,
+0.72,
+0.098
+]
+},
+"at": "una resolución del dos de agosto"
+}
+},
+{
+"n": 71,
+"t": 436.86,
+"d": 6.86,
+"unit": 38,
+"heard": "de las plantas Tagus uno y Tagus dos, en Toledo, a nombre de Khons Sun Power. Según El Español,",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_toledo.jpg",
+"at": "las plantas Tagus uno",
+"rec": "Ilustración"
+}
+},
+{
+"n": 72,
+"t": 443.72,
+"d": 2.9,
+"unit": 38,
+"heard": "su único socio es Lightsource.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_planta_aerea.jpg",
+"at": "su único socio",
+"rec": "Ilustración"
+}
+},
+{
+"n": 73,
+"t": 446.62,
+"d": 4.52,
+"unit": 39,
+"heard": "Y El Español recuerda que las plantas toledanas La Sagra uno y Tagus uno y dos",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_subestacion.jpg",
+"at": "Y El Español recuerda",
+"rec": "Ilustración"
+}
+},
+{
+"n": 74,
+"t": 451.14,
+"d": 4.14,
+"unit": 39,
+"heard": "dos habían obtenido acceso a la red en dos mil veinte.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_red_electrica.jpg",
+"at": "habían obtenido acceso",
+"rec": "Ilustración"
+}
+},
+{
+"n": 75,
+"t": 455.28,
+"d": 10.25,
+"unit": 40,
+"heard": "¿Se puede unir todo esto? El orden en el tiempo no demuestra una causa. Esa es la frase que más importa en este documental.",
+"spec": {
+"card": {
+"type": "cadena",
+"title": "Tres fechas, ¿una causa?",
+"nodes": [
+{
+"n": "2020 · Factura de consultoría",
+"sub": "RIC Energy a Joasa · admitida"
+},
+{
+"n": "2020 · Acceso a la red",
+"sub": "plantas de Toledo"
+},
+{
+"n": "2024 · Autorizaciones",
+"sub": "Resolución 2-8-2024 · BOE 5-10-2024"
+}
+],
+"links": [
+{
+"lab": "¿relación?",
+"estilo": "punteado"
+},
+{
+"lab": "¿relación?",
+"estilo": "punteado"
+}
+],
+"pie": "El orden en el tiempo no prueba una causa."
+},
+"at": "¿Se puede unir todo esto"
+}
+},
+{
+"n": 76,
+"t": 465.53,
+"d": 6.48,
+"unit": 41,
+"heard": "Las preguntas del PP no se han hecho esperar. El Partido Popular exige al Gobierno explicaciones:",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_congreso_fachada.jpg",
+"at": "Las preguntas del PP",
+"rec": "Ilustración"
+}
+},
+{
+"n": 77,
+"t": 472.01,
+"d": 6.83,
+"unit": 41,
+"heard": "«¿cuánto cobró por conseguirlas?». Es la pregunta de un partido político, no un hallazgo.",
+"spec": {
+"card": {
+"type": "quote",
+"text": "¿Cuánto cobró por conseguirlas?",
+"attrib": "Pregunta del Partido Popular · 9-12-2026 · una pregunta política, no un hallazgo"
+},
+"at": "cuánto cobró por conseguirlas"
+}
+},
+{
+"n": 78,
+"t": 478.84,
+"d": 3.5,
+"unit": 42,
+"heard": "",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_cajas_coche.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 79,
+"t": 482.34,
+"d": 4.9,
+"unit": 44,
+"heard": "Hay una pieza más, y es la que ha hecho que el caso suba de tono.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_carpeta.jpg",
+"at": "Hay una pieza más",
+"rec": "Ilustración"
+}
+},
+{
+"n": 80,
+"t": 487.24,
+"d": 4.16,
+"unit": 45,
+"heard": "La UCO, la unidad de la Guardia Civil que investigó a Koldo García,",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_furgon.jpg",
+"at": "La UCO, la unidad",
+"rec": "Ilustración"
+}
+},
+{
+"n": 81,
+"t": 491.4,
+"d": 4.14,
+"unit": 45,
+"heard": "incautó su agenda. Según El Confidencial, esa agenda",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_agenda.jpg",
+"at": "incautó su agenda",
+"rec": "Ilustración"
+}
+},
+{
+"n": 82,
+"t": 495.54,
+"d": 5.01,
+"unit": 45,
+"heard": "recoge reuniones con Bono en abril y julio de dos mil veintiuno.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_diario_manos.jpg",
+"at": "recoge reuniones con Bono",
+"rec": "Ilustración"
+}
+},
+{
+"n": 83,
+"t": 500.55,
+"d": 6.7,
+"unit": 46,
+"heard": "Reuniones. No dice nada más la agenda. Y ningún medio ha publicado, hasta ahora,",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_mesa_reunion.jpg",
+"at": "Reuniones. No dice",
+"rec": "Ilustración"
+}
+},
+{
+"n": 84,
+"t": 507.25,
+"d": 1.71,
+"unit": 46,
+"heard": "qué se habló.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_cafe_espaldas.jpg",
+"at": "qué se habló",
+"rec": "Ilustración"
+}
+},
+{
+"n": 85,
+"t": 508.96,
+"d": 8.22,
+"unit": 47,
+"heard": "¿Por qué ahora? Bono dio su explicación a El País, en una entrevista de Natalia Junquera, el veintiséis de noviembre.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_escritorio.jpg",
+"at": "¿Por qué ahora?",
+"rec": "Ilustración"
+}
+},
+{
+"n": 86,
+"t": 517.18,
+"d": 1.6,
+"unit": 47,
+"heard": "Dijo que llamó a Sánchez,",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_llamada_noche.jpg",
+"at": "Dijo que llamó a Sánchez",
+"rec": "Ilustración"
+}
+},
+{
+"n": 87,
+"t": 518.78,
+"d": 2.94,
+"unit": 47,
+"heard": "y que un político, que no nombró, le avisó de",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_movil_llamada.jpg",
+"at": "y que un político",
+"rec": "Ilustración"
+}
+},
+{
+"n": 88,
+"t": 521.72,
+"d": 4.37,
+"unit": 47,
+"heard": "de que podría haber una investigación de la UCO si seguía apoyándole.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_furgon.jpg",
+"at": "podría haber una investigación",
+"rec": "Ilustración"
+}
+},
+{
+"n": 89,
+"t": 526.09,
+"d": 6.21,
+"unit": 48,
+"heard": "Bono dice que eso reforzó su compromiso. No que le diera miedo.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "REFORZÓ SU COMPROMISO",
+"sub": "No miedo, según Bono · El País, 26-11-2026"
+},
+"at": "Bono dice que eso reforzó"
+}
+},
+{
+"n": 90,
+"t": 532.3,
+"d": 3.5,
+"unit": 49,
+"heard": "",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_camara_acorazada.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 91,
+"t": 535.8,
+"d": 4.85,
+"unit": 51,
+"heard": "Y llegamos a lo que más intriga: los papeles de Bono.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_archivo_sotano.jpg",
+"at": "Y llegamos",
+"rec": "Ilustración"
+}
+},
+{
+"n": 92,
+"t": 540.65,
+"d": 15.91,
+"unit": 52,
+"heard": "Yo he guardado, es algo innato, porque claro, yo tengo 117.000 documentos y 57.000 fotografías datadas.",
+"spec": {
+"file": "jobs/bono_comisiones/archivo/habla/c05a.mp4",
+"sync": true,
+"lt": [
+"José Bono",
+"RTVE, La noche en 24 horas · 13-1-2022"
+],
+"lt_fijo": true,
+"lt_at": 0.5
+}
+},
+{
+"n": 93,
+"t": 556.56,
+"d": 3.92,
+"unit": 53,
+"heard": "Esto lo dice él mismo, en televisión, en dos mil veintidós.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_plato_tv.jpg",
+"at": "Esto lo dice él mismo",
+"rec": "Ilustración"
+}
+},
+{
+"n": 94,
+"t": 560.48,
+"d": 5.68,
+"unit": 53,
+"heard": "Tiene ciento diecisiete mil documentos y cincuenta y siete mil fotografías.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 117000,
+"label": "documentos y 57.000 fotografías datadas · según Bono, RTVE 2022"
+},
+"at": "Tiene ciento diecisiete mil"
+}
+},
+{
+"n": 95,
+"t": 566.16,
+"d": 4.46,
+"unit": 54,
+"heard": "En esa misma entrevista habla de la entrega de sus papeles.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_pasillo_archivo.jpg",
+"at": "En esa misma",
+"rec": "Ilustración"
+}
+},
+{
+"n": 96,
+"t": 570.62,
+"d": 30.0,
+"unit": 55,
+"heard": "Miren, yo he dicho que tengo 117 .000 documentos archivados, los tengo a buen recaudo porque no los quiero tener en casa para evitar tentaciones. He entregado 19 .000 y pico y es la primera entrega en el momento en que estén escaneados, datados, limpiadas algunas manchas que los documentos tienen. Pienso seguir dando.",
+"spec": {
+"file": "jobs/bono_comisiones/archivo/habla/c05b.mp4",
+"sync": true,
+"lt": [
+"José Bono",
+"RTVE, La noche en 24 horas · 13-1-2022"
+],
+"lt_fijo": true,
+"lt_at": 0.5
+}
+},
+{
+"n": 97,
+"t": 600.62,
+"d": 3.28,
+"unit": 56,
+"heard": "Son sus papeles personales de una vida política.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_camara_acorazada.jpg",
+"at": "Son sus papeles personales",
+"rec": "Ilustración"
+}
+},
+{
+"n": 98,
+"t": 603.9,
+"d": 6.66,
+"unit": 56,
+"heard": "Dice que los tiene a buen recaudo, que ya ha entregado diecinueve mil y que seguirá entregando.",
+"spec": {
+"card": {
+"type": "list",
+"header": "Sus papeles, según Bono",
+"items": [
+[
+"117.000",
+"documentos archivados"
+],
+[
+"19.000 y pico",
+"entregados"
+],
+[
+"Y seguirá",
+"entregando"
+]
+]
+},
+"at": "Dice que los tiene a buen recaudo"
+}
+},
+{
+"n": 99,
+"t": 610.56,
+"d": 4.56,
+"unit": 57,
+"heard": "Y todavía añade, hablando del congreso del Pesóe del año dos mil:",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_sala_asamblea.jpg",
+"at": "Y todavía añade",
+"rec": "Ilustración"
+}
+},
+{
+"n": 100,
+"t": 615.12,
+"d": 3.64,
+"unit": 57,
+"heard": "«Lo contaré con todo detalle y con los documentos que tengo,",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_sala_juntas.jpg",
+"at": "Lo contaré con todo detalle",
+"rec": "Ilustración"
+}
+},
+{
+"n": 101,
+"t": 618.76,
+"d": 2.36,
+"unit": 57,
+"heard": "pero aún no es el momento».",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_reloj_arena.jpg",
+"at": "pero aún no es el momento",
+"rec": "Ilustración"
+}
+},
+{
+"n": 102,
+"t": 621.12,
+"d": 6.03,
+"unit": 57,
+"heard": "Ojo: habla de aquel congreso, no de ningún secreto de Estado.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_caja_carpetas.jpg",
+"at": "Ojo: habla",
+"rec": "Ilustración"
+}
+},
+{
+"n": 103,
+"t": 627.15,
+"d": 8.62,
+"unit": 58,
+"heard": "Bueno, pues bien, lo contaré con todo detalle y con los documentos que tengo, pero aún no es el momento.",
+"spec": {
+"file": "jobs/bono_comisiones/archivo/habla/c05c.mp4",
+"sync": true,
+"lt": [
+"José Bono",
+"RTVE, La noche en 24 horas · 13-1-2022"
+],
+"lt_fijo": true,
+"lt_at": 0.5
+}
+},
+{
+"n": 104,
+"t": 635.76,
+"d": 6.8,
+"unit": 59,
+"heard": "Hasta aquí, sus palabras. Ahora, lo que cuentan otros sobre otro tipo de papeles.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_corredor.jpg",
+"at": "Hasta aquí",
+"rec": "Ilustración"
+}
+},
+{
+"n": 105,
+"t": 642.56,
+"d": 2.08,
+"unit": 60,
+"heard": "En sus memorias, Bono reconoce que",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_despacho_militar.jpg",
+"at": "En sus memorias",
+"rec": "Ilustración"
+}
+},
+{
+"n": 106,
+"t": 644.64,
+"d": 5.44,
+"unit": 60,
+"heard": "que forzó un armario del Estado Mayor para conseguir un dosier sobre el Yak cuarenta y dos.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_armario.jpg",
+"at": "forzó un armario",
+"rec": "Ilustración"
+}
+},
+{
+"n": 107,
+"t": 650.08,
+"d": 3.81,
+"unit": 60,
+"heard": "Fue el trece de octubre de dos mil cuatro.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_ministerio_dia.jpg",
+"at": "Fue el trece de octubre",
+"rec": "Ilustración"
+}
+},
+{
+"n": 108,
+"t": 653.89,
+"d": 8.15,
+"unit": 61,
+"heard": "Un coronel que estaba allí dejó escrita su versión. Califica lo ocurrido de esperpéntico.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_corredor.jpg",
+"at": "Un coronel que estaba allí",
+"rec": "Ilustración"
+}
+},
+{
+"n": 109,
+"t": 662.04,
+"d": 6.1,
+"unit": 62,
+"heard": "«Asaltó mis propias dependencias… prácticamente vaciaron el armario.»",
+"spec": {
+"card": {
+"type": "quote",
+"text": "Asaltó mis propias dependencias… prácticamente vaciaron el armario.",
+"attrib": "Coronel Pardo de Donlebún · relato escrito, citado por The Objective · lectura del texto publicado"
+}
+}
+},
+{
+"n": 110,
+"t": 668.13,
+"d": 39.01,
+"unit": 63,
+"heard": "¿Qué documento se llevó Bono en su etapa del Ministerio de Defensa? ¿Los está utilizando actualmente de alguna forma? El propio exministro reconoce en sus memorias que llegó a forzar un armario del Estado Mayor para conseguir un dossier sobre el Yak -42. El coronel que presenció aquello dejó escrita su versión. Califica lo sucedido de esperpéntico. Bono saltó su despacho y obligó a varios oficiales a abrir un archivador que vació de forma compulsiva, junto a su jefe de gabinete. Pese al intento de los militares por frenarle, Bono se llevó cientos de documentos en cajas de cartón, que, a día de hoy, siguen en su poder.",
+"spec": {
+"file": "jobs/bono_comisiones/archivo/habla/c23.mp4",
+"sync": true,
+"lt": [
+"The Objective",
+"Vídeo: «Así asaltó Bono el Estado Mayor para llevarse documentos»"
+],
+"lt_fijo": true,
+"lt_at": 0.5
+}
+},
+{
+"n": 111,
+"t": 707.14,
+"d": 3.46,
+"unit": 64,
+"heard": "The Objective cuenta que Bono se llevó cientos de documentos en",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_cajas_coche.jpg",
+"at": "The Objective cuenta",
+"rec": "Ilustración"
+}
+},
+{
+"n": 112,
+"t": 710.6,
+"d": 2.56,
+"unit": 64,
+"heard": "en cajas de cartón, que, según el medio,",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_cajas.jpg",
+"at": "cajas de cartón",
+"rec": "Ilustración"
+}
+},
+{
+"n": 113,
+"t": 713.16,
+"d": 4.48,
+"unit": 64,
+"heard": "siguen en su poder. Y añade que existe la sospecha de que lo hizo para",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_sobre.jpg",
+"at": "siguen en su poder",
+"rec": "Ilustración"
+}
+},
+{
+"n": 114,
+"t": 717.64,
+"d": 3.98,
+"unit": 64,
+"heard": "para cubrirse las espaldas. Es la sospecha del medio.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_cafe_espaldas.jpg",
+"at": "cubrirse las espaldas",
+"rec": "Ilustración"
+}
+},
+{
+"n": 115,
+"t": 721.62,
+"d": 3.84,
+"unit": 64,
+"heard": "Aquí tenemos que ser muy cuidadosos.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_balanza.jpg",
+"at": "Aquí tenemos que ser muy cuidadosos",
+"rec": "Ilustración"
+}
+},
+{
+"n": 116,
+"t": 725.46,
+"d": 5.24,
+"unit": 64,
+"heard": "Defensa abrió una investigación interna en dos mil diecisiete. Según el propio diario,",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_despacho_militar.jpg",
+"at": "Defensa abrió una investigación",
+"rec": "Ilustración"
+}
+},
+{
+"n": 117,
+"t": 730.7,
+"d": 6.6,
+"unit": 64,
+"heard": "se cerró sin conclusiones: no pudo demostrarse que se llevara documentos reservados.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "SIN CONCLUSIONES",
+"sub": "La investigación interna de Defensa se cerró sin demostrar nada"
+},
+"at": "se cerró sin conclusiones"
+}
+},
+{
+"n": 118,
+"t": 737.31,
+"d": 3.0,
+"unit": 65,
+"heard": "",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_notaria.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 119,
+"t": 740.31,
+"d": 5.38,
+"unit": 67,
+"heard": "Hay una tercera línea, y es la que afecta a su patrimonio fuera de España.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_auditor_libros.jpg",
+"at": "Hay una tercera línea",
+"rec": "Ilustración"
+}
+},
+{
+"n": 120,
+"t": 745.68,
+"d": 6.12,
+"unit": 68,
+"heard": "A principios de diciembre, El Debate publicó en exclusiva que Hacienda estaría investigando el origen del dinero",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_inspector.jpg",
+"at": "A principios de diciembre, El Debate",
+"rec": "Ilustración"
+}
+},
+{
+"n": 121,
+"t": 751.8,
+"d": 2.98,
+"unit": 68,
+"heard": "con el que Bono compró inmuebles en el extranjero.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_estrecho.jpg",
+"at": "con el que Bono compró",
+"rec": "Ilustración"
+}
+},
+{
+"n": 122,
+"t": 754.78,
+"d": 2.02,
+"unit": 68,
+"heard": "Según El Debate, en Tánger",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_tanger_edificios.jpg",
+"at": "Según El Debate, en Tánger",
+"rec": "Ilustración"
+}
+},
+{
+"n": 123,
+"t": 756.8,
+"d": 2.31,
+"unit": 68,
+"heard": "y en Santo Domingo.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_santo_domingo.jpg",
+"at": "y en Santo Domingo",
+"rec": "Ilustración"
+}
+},
+{
+"n": 124,
+"t": 759.11,
+"d": 35.02,
+"unit": 69,
+"heard": "La agencia tributaria tiene abierto una investigación a José Bono por el origen del dinero que utilizó para adquirir propiedades inmobiliarias fuera de España, en concreto en Marruecos y en la República Dominicana. Tal y como ha podido saber el debate en exclusiva, según fuentes conocedoras de la investigación, Hacienda también está verificando si el ex ministro de defensa y ex presidente del Congreso de los Diputados usó una red de sociedades para pagar menos impuestos. De todas las inversiones de Bono, Hacienda se ha centrado en los negocios que tienen Marruecos. En concreto, sobre cómo se hizo con cien...",
+"spec": {
+"file": "jobs/bono_comisiones/archivo/habla/c18.mp4",
+"sync": true,
+"lt": [
+"El Debate",
+"Vídeo · diciembre de 2026"
+],
+"lt_fijo": true,
+"lt_at": 0.5
+}
+},
+{
+"n": 125,
+"t": 794.13,
+"d": 2.7,
+"unit": 70,
+"heard": "Son fuentes anónimas del propio diario.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "FUENTES ANÓNIMAS",
+"sub": "No hay conclusiones oficiales"
+},
+"at": "Son fuentes anónimas"
+}
+},
+{
+"n": 126,
+"t": 796.83,
+"d": 5.41,
+"unit": 70,
+"heard": "No hay conclusiones oficiales. Y no consta que Hacienda haya dicho nada.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_pasillo_juzgado.jpg",
+"at": "No hay conclusiones oficiales",
+"rec": "Ilustración"
+}
+},
+{
+"n": 127,
+"t": 802.24,
+"d": 5.68,
+"unit": 71,
+"heard": "El periodista Alejandro Entrambasaguas va más lejos y sostiene que las viviendas de Santo Domingo fueron",
+"spec": {
+"card": {
+"type": "ficha",
+"name": "Alejandro Entrambasaguas",
+"role": "Periodista · El Debate"
+},
+"at": "El periodista Alejandro"
+}
+},
+{
+"n": 128,
+"t": 807.92,
+"d": 5.25,
+"unit": 71,
+"heard": "fueron «una contraprestación». Es su tesis, no un hecho.",
+"spec": {
+"card": {
+"type": "quote",
+"text": "Una contraprestación",
+"attrib": "Tesis del periodista, no un hecho · El Debate"
+},
+"at": "una contraprestación"
+}
+},
+{
+"n": 129,
+"t": 813.16,
+"d": 3.78,
+"unit": 72,
+"heard": "Bono ha negado tener sociedades offshore.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "NEGADO",
+"sub": "Bono niega tener sociedades offshore"
+},
+"at": "Bono ha negado"
+}
+},
+{
+"n": 130,
+"t": 816.95,
+"d": 11.01,
+"unit": 73,
+"heard": "Ha dicho otro sinvergüenza que yo tengo cuatro sociedades offshore en la República Dominicana, y yo no tengo ninguna.",
+"spec": {
+"file": "jobs/bono_comisiones/archivo/habla/c12a.mp4",
+"sync": true,
+"lt": [
+"José Bono",
+"Antena 3, Espejo Público · 25-11-2026"
+],
+"lt_fijo": true,
+"lt_at": 0.5
+}
+},
+{
+"n": 131,
+"t": 827.95,
+"d": 3.4,
+"unit": 74,
+"heard": "Ahora, lo que él ha dicho con su propia voz.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "SU VERSIÓN",
+"sub": "Declaraciones de finales de noviembre de 2026"
+},
+"at": "Ahora, lo que él ha dicho"
+}
+},
+{
+"n": 132,
+"t": 831.35,
+"d": 8.24,
+"unit": 74,
+"heard": "Ojo: son declaraciones de finales de noviembre, anteriores a la exclusiva de El Confidencial, sobre acusaciones anteriores.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_micros.jpg",
+"at": "Ojo: son declaraciones de finales",
+"rec": "Ilustración"
+}
+},
+{
+"n": 133,
+"t": 839.59,
+"d": 8.49,
+"unit": 74,
+"heard": "Sobre las comisiones solares no consta respuesta suya.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_sala_espera.jpg",
+"at": "Sobre las comisiones solares",
+"rec": "Ilustración"
+}
+},
+{
+"n": 134,
+"t": 848.08,
+"d": 2.34,
+"unit": 75,
+"heard": "Primero, que es una persona honrada.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_escaleras_traje.jpg",
+"at": "Primero, que es una persona honrada",
+"rec": "Ilustración"
+}
+},
+{
+"n": 135,
+"t": 850.42,
+"d": 21.5,
+"unit": 76,
+"heard": "Gente decente, la mayoría, pero yo soy una persona honrada y decente, que cuando me piden que hable, le explico con rotundidad, la rotundidad de quien no ha robado, de quien no ha robado. Y los sinvergüenzas que dicen que lo he hecho, tendrían que probarlo, digo yo, ¿no?",
+"spec": {
+"file": "jobs/bono_comisiones/archivo/habla/c10b.mp4",
+"sync": true,
+"lt": [
+"José Bono",
+"Antena 3, La Mesa · noviembre de 2026"
+],
+"lt_fijo": true,
+"lt_at": 0.5
+}
+},
+{
+"n": 136,
+"t": 871.93,
+"d": 3.94,
+"unit": 77,
+"heard": "Y se ofrece a enseñar su declaración de bienes.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_firmas.jpg",
+"at": "Y se ofrece",
+"rec": "Ilustración"
+}
+},
+{
+"n": 137,
+"t": 875.87,
+"d": 19.32,
+"unit": 78,
+"heard": "que debería venir con su declaración de bienes, con su IRPF, con su patrimonio, que yo estoy dispuesto a dárselo, sin estar obligado, porque como particular particular, de quien tengo que dar cuenta es esa tienda, mis hijos, y a quien me dé la gana. A usted, por ejemplo, cuando usted quiera. Pero a quien esa...",
+"spec": {
+"file": "jobs/bono_comisiones/archivo/habla/c12c.mp4",
+"sync": true,
+"lt": [
+"José Bono",
+"Antena 3, Espejo Público · 25-11-2026"
+],
+"lt_fijo": true,
+"lt_at": 0.5
+}
+},
+{
+"n": 138,
+"t": 895.19,
+"d": 7.48,
+"unit": 79,
+"heard": "Es su defensa. Y tiene un punto de fuerza: en un país como España, quien acusa debe probar.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/nw_justicia_estatua.jpg",
+"at": "Es su defensa",
+"rec": "Ilustración"
+}
+},
+{
+"n": 139,
+"t": 902.67,
+"d": 3.31,
+"unit": 79,
+"heard": "Pero hay otro punto que también hay que decir.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_sala_vista.jpg",
+"at": "Pero hay otro punto",
+"rec": "Ilustración"
+}
+},
+{
+"n": 140,
+"t": 905.98,
+"d": 3.18,
+"unit": 80,
+"heard": "Y hay un punto más: según El Confidencial,",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_periodico.jpg",
+"at": "Y hay un punto más",
+"rec": "Ilustración"
+}
+},
+{
+"n": 141,
+"t": 909.16,
+"d": 1.6,
+"unit": 80,
+"heard": "no respondió a sus preguntas sobre",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_sobre.jpg",
+"at": "no respondió a sus preguntas",
+"rec": "Ilustración"
+}
+},
+{
+"n": 142,
+"t": 910.76,
+"d": 6.95,
+"unit": 80,
+"heard": "sobre la sociedad, el cliente y las facturas. Esa respuesta, por ahora, no existe.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_correos.jpg",
+"at": "sobre la sociedad, el cliente",
+"rec": "Ilustración"
+}
+},
+{
+"n": 143,
+"t": 917.71,
+"d": 10.81,
+"unit": 82,
+"heard": "Pongámoslo en una tabla, porque es lo más honesto que podemos hacer.",
+"spec": {
+"card": {
+"type": "tres",
+"title": "Lo que se sabe y lo que no",
+"cols": [
+{
+"h": "Documentado",
+"color": [
+88,
+160,
+100
+],
+"items": [
+"Joasa 2012 existe y la administra Bono (El Confidencial)",
+"RIC Energy admite una factura de consultoría de 2020 (El Español)",
+"Autorización de construcción de 2-8-2024 (BOE 5-10-2024)",
+"La agenda de Koldo recoge reuniones en 2021 (El Confidencial)",
+"En sus memorias, Bono forzó un armario del Estado Mayor en 2004",
+"Bono dice tener 117.000 documentos (RTVE, 2022)"
+]
+},
+{
+"h": "Negado por Bono",
+"color": [
+178,
+60,
+40
+],
+"items": [
+"Tener sociedades offshore",
+"Haber robado",
+"Que le moviera el miedo",
+"Comisiones solares: sin respuesta publicada"
+]
+},
+{
+"h": "Sin probar",
+"color": [
+170,
+150,
+120
+],
+"items": [
+"Que cobrara comisiones por licencias",
+"Que hubiera trato de favor",
+"Qué se habló en las reuniones de 2021",
+"Qué contienen las cajas",
+"Que Hacienda haya concluido nada"
+]
+}
+]
+},
+"at": "Pongámoslo en una tabla"
+}
+},
+{
+"n": 144,
+"t": 928.52,
+"d": 8.14,
+"unit": 83,
+"heard": "Ni un juez ni la Fiscalía han dicho que Bono haya cometido un delito. Por esto. Hoy.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "PRESUNCIÓN DE INOCENCIA",
+"sub": "Ni un juez ni la Fiscalía han dicho que haya delito · hoy"
+},
+"at": "Ni un juez ni la Fiscalía"
+}
+},
+{
+"n": 145,
+"t": 936.66,
+"d": 5.26,
+"unit": 84,
+"heard": "Y, a la vez, un diario asegura tener facturas, correos y mensajes.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_expedientes.jpg",
+"at": "Y, a la vez",
+"rec": "Ilustración"
+}
+},
+{
+"n": 146,
+"t": 941.92,
+"d": 2.95,
+"unit": 84,
+"heard": "Eso merece una respuesta concreta, y por ahora no la hay.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_carpeta.jpg",
+"at": "Eso merece una respuesta",
+"rec": "Ilustración"
+}
+},
+{
+"n": 147,
+"t": 944.88,
+"d": 3.5,
+"unit": 85,
+"heard": "",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_reloj_espera.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 148,
+"t": 948.38,
+"d": 5.68,
+"unit": 87,
+"heard": "Pero yo soy una persona honrada y decente.",
+"spec": {
+"file": "jobs/bono_comisiones/archivo/habla/c10b_t.mp4",
+"sync": true,
+"lt": [
+"José Bono",
+"Antena 3, La Mesa · noviembre de 2026"
+],
+"lt_fijo": true,
+"lt_at": 0.5
+}
+},
+{
+"n": 149,
+"t": 954.06,
+"d": 4.85,
+"unit": 88,
+"heard": "Entonces, ¿cobró Bono comisiones por las licencias solares?",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_edificio_noche.jpg",
+"at": "Entonces, ¿cobró Bono",
+"rec": "Ilustración"
+}
+},
+{
+"n": 150,
+"t": 958.91,
+"d": 3.0,
+"unit": 89,
+"heard": "Hoy, la respuesta honesta es esta:",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_mesa_reunion.jpg",
+"at": "Hoy, la respuesta honesta",
+"rec": "Ilustración"
+}
+},
+{
+"n": 151,
+"t": 961.91,
+"d": 4.72,
+"unit": 89,
+"heard": "un diario dice que sí, apoyándose en documentos que dice haber visto.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_titular_pantalla.jpg",
+"at": "un diario dice que sí",
+"rec": "Ilustración"
+}
+},
+{
+"n": 152,
+"t": 966.63,
+"d": 3.36,
+"unit": 89,
+"heard": "Otro confirma una factura de consultoría.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_factura_sello.jpg",
+"at": "Otro confirma una factura",
+"rec": "Ilustración"
+}
+},
+{
+"n": 153,
+"t": 969.99,
+"d": 3.88,
+"unit": 89,
+"heard": "Bono ha negado antes acusaciones sobre su patrimonio y exige pruebas.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_balanza.jpg",
+"at": "Bono ha negado antes",
+"rec": "Ilustración"
+}
+},
+{
+"n": 154,
+"t": 973.87,
+"d": 5.26,
+"unit": 89,
+"heard": "pruebas. Y ninguna autoridad se ha pronunciado.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_hacienda.jpg",
+"at": "Y ninguna autoridad",
+"rec": "Ilustración"
+}
+},
+{
+"n": 155,
+"t": 979.13,
+"d": 4.0,
+"unit": 90,
+"heard": "Lo que sí sabemos es qué preguntas siguen sin respuesta.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_periodista_docs.jpg",
+"at": "Lo que sí sabemos",
+"rec": "Ilustración"
+}
+},
+{
+"n": 156,
+"t": 983.13,
+"d": 10.82,
+"unit": 90,
+"heard": "¿Qué contrató exactamente aquella empresa en dos mil veinte? ¿Qué se habló en las reuniones de dos mil veintiuno? ¿Y qué hay, de verdad, en esas cajas?",
+"spec": {
+"card": {
+"type": "list",
+"header": "Sin respuesta",
+"items": [
+[
+"2020",
+"¿Qué contrató aquella empresa?"
+],
+[
+"2021",
+"¿Qué se habló en las reuniones?"
+],
+[
+"Hoy",
+"¿Qué hay en las cajas?"
+]
+]
+},
+"at": "¿Qué contrató exactamente"
+}
+},
+{
+"n": 157,
+"t": 993.95,
+"d": 6.82,
+"unit": 91,
+"heard": "Cuando Bono responda a esas preguntas, o cuando lo haga la justicia, contaremos lo que venga.",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_ministro_espalda.jpg",
+"at": "Cuando Bono responda",
+"rec": "Ilustración"
+}
+},
+{
+"n": 158,
+"t": 1000.77,
+"d": 9.57,
+"unit": 92,
+"heard": "Si quieres que sigamos esta historia, suscríbete. Y cuéntanos en los comentarios: ¿qué te ha parecido más extraño de todo lo que has oído?",
+"spec": {
+"card": {
+"type": "kw",
+"word": "SUSCRÍBETE",
+"sub": "y cuéntanos qué te ha parecido más extraño"
+},
+"at": "Si quieres que sigamos"
+}
+},
+{
+"n": 159,
+"t": 1010.34,
+"d": 1.6,
+"unit": 93,
+"heard": "Aviso legal. Este",
+"spec": {
+"ai": "jobs/bono_comisiones/ai_free/bn_balanza.jpg",
+"at": "Aviso legal",
+"rec": "Ilustración"
+}
+},
+{
+"n": 160,
+"t": 1011.94,
+"d": 31.24,
+"unit": 93,
+"heard": "Este documental recoge informaciones publicadas por El Confidencial, El Español, The Objective y otros medios, atribuidas en cada caso a su fuente. Son informaciones periodísticas, no hechos probados judicialmente. José Bono goza de presunción de inocencia y, según El Confidencial, no respondió a sus preguntas. DocuVox no afirma que se haya cometido delito alguno, y las valoraciones son opinión. Los documentos se reproducen con fines informativos, con indicación de su fuente.",
+"spec": {
+"card": {
+"type": "list",
+"header": "Aviso legal",
+"items": [
+[
+"Fuentes",
+"Informaciones de El Confidencial, El Español, The Objective y otros, atribuidas"
+],
+[
+"Estado",
+"No son hechos probados judicialmente"
+],
+[
+"Bono",
+"Goza de presunción de inocencia"
+],
+[
+"DocuVox",
+"No afirma delito alguno; las valoraciones son opinión"
+],
+[
+"Rectificación",
+"Escríbenos y lo publicaremos"
+]
+]
+},
+"at": "Este documental recoge"
+}
+},
+{
+"n": 161,
+"t": 1043.18,
+"d": 8.74,
+"unit": 93,
+"heard": "Si te sientes aludido y quieres rectificar, escríbenos y lo publicaremos.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "AVISO LEGAL",
+"sub": "Informaciones atribuidas · presunción de inocencia"
+},
+"at": "Si te sientes aludido"
+}
+}
+]

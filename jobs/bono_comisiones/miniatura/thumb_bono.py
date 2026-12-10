@@ -47,7 +47,7 @@ tot = len(lines) * capH + (len(lines) - 1) * gap; ty = yb + (bh - tot) / 2 + cap
 for i, t in enumerate(lines):
     tw = d.textlength(t, font=f2); d.text((bx + (bw - tw) / 2, ty + i * (capH + gap)), t, font=f2, fill=(255, 255, 255), anchor='ls')
 # subtítulo: centro y≈626
-sub = 'DOCUMENTAL COMPLETO · LAS FACTURAS DE «ESCANEAR»'; s3 = 38; f3 = B('SemiBold', s3)
+sub = 'HONRADO HASTA QUE SE DEMUESTRE LO CONTRARIO'; s3 = 38; f3 = B('SemiBold', s3)
 while d.textlength(sub, font=f3) > 700 and s3 > 24: s3 -= 1; f3 = B('SemiBold', s3)
 d.text((x0 + 2, 626), sub, font=f3, fill=(225, 225, 225), anchor='lm')
 tb = d.textbbox((x0 + 2, 626), sub, font=f3, anchor='lm')

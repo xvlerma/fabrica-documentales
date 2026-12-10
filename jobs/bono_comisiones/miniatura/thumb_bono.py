@@ -8,7 +8,7 @@ bg = Image.new('RGB', (W, H), (14, 14, 15))
 p = Image.open(os.path.join(HERE, '..', 'archivo', 'img', 'bono_retrato_prensa.jpg')).convert('RGB')
 p = ImageEnhance.Contrast(ImageOps.autocontrast(p, cutoff=1)).enhance(1.15)
 ph = 740; p = p.resize((int(p.width * ph / p.height), ph), Image.LANCZOS)
-ox = 235; oy = -10
+ox = 290; oy = -10
 p = ImageEnhance.Brightness(p).enhance(0.78)
 m = Image.new('L', p.size, 255); md = ImageDraw.Draw(m)
 for x in range(380): md.line([(x, 0), (x, p.height)], fill=int(255 * (x / 380) ** 1.6))

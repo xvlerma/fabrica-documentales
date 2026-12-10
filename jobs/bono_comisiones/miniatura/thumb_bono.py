@@ -25,32 +25,31 @@ im = Image.composite(Image.new('RGB', (W, H), (8, 8, 9)), bg, g); d = ImageDraw.
 x0 = 58
 logo = Image.open(f'{KIT}/DocuVox_Logo_Horizontal_Amarillo-Blanco.png').convert('RGBA'); lw = 210
 logo = logo.resize((lw, int(logo.height * lw / logo.width)), Image.LANCZOS); im.paste(logo, (x0, 52), logo)
-# línea pequeña
-f0 = B('SemiBold', 54); d.text((x0 + 2, 122), 'JOSÉ BONO', font=f0, fill=(215, 215, 215))
-# palabra grande
-big = '“EL HONRADO”'; size = 190
-while d.textlength(big, font=B('Black', size)) > 690 and size > 90: size -= 4
-f1 = B('Black', size); bb1 = d.textbbox((0, 0), big, font=f1)
-y1 = 218 - bb1[1]
-d.text((x0 + 5, y1 + 5), big, font=f1, fill=(0, 0, 0)); d.text((x0, y1), big, font=f1, fill=(255, 255, 255))
-yb = 218 - bb1[1] + bb1[3] + 28
-# caja roja proporcional, texto centrado
-lines = ['HASTA QUE SE DEMUESTRE', 'LO CONTRARIO']; s2 = 78
-f2 = B('Black', s2)
-while max(d.textlength(t, font=f2) for t in lines) > 640 and s2 > 40: s2 -= 2; f2 = B('Black', s2)
-lh = [d.textbbox((0, 0), t, font=f2) for t in lines]; gap = 6
-tw = max(b[2] - b[0] for b in lh); th = sum(b[3] - b[1] for b in lh) + gap
-padx, pady = 28, 22; bw, bh = tw + 2 * padx, th + 2 * pady
-d.rectangle([x0 - 4, yb, x0 - 4 + bw, yb + bh], fill=ROJO)
-cy = yb + pady
-for t, b in zip(lines, lh):
-    tx = x0 - 4 + (bw - (b[2] - b[0])) / 2 - b[0]; d.text((tx, cy - b[1]), t, font=f2, fill=(255, 255, 255)); cy += b[3] - b[1] + gap
-# subtítulo
-sub = 'DOCUMENTAL COMPLETO · COMISIONES Y FACTURAS DE «ESCANEAR»'; s3 = 34; f3 = B('SemiBold', s3)
-while d.textlength(sub, font=f3) > 690 and s3 > 24: s3 -= 1; f3 = B('SemiBold', s3)
-ys = min(yb + bh + 26, 620); d.text((x0 + 2, ys), sub, font=f3, fill=(205, 205, 205))
-tb = d.textbbox((x0 + 2, ys), sub, font=f3)
-d.ellipse([tb[2] + 14, (tb[1] + tb[3]) // 2 - 7, tb[2] + 28, (tb[1] + tb[3]) // 2 + 7], fill=ROJO)
+# --- geometría medida sobre la miniatura modelo de Paracuellos (escala 1280x720) ---
+cap = lambda f: -f.getbbox('H', anchor='ls')[1]
+# línea pequeña (minúsculas, blanca): centro y≈200
+f0 = B('SemiBold', 64); d.text((x0, 200), 'José Bono', font=f0, fill=(255, 255, 255), anchor='lm')
+# palabra grande: cap-top y=252, alto de mayúscula ≈100
+big = '“EL HONRADO”'; size = 150
+while d.textlength(big, font=B('Black', size)) > 735 and size > 90: size -= 2
+f1 = B('Black', size); base = 252 + cap(f1)
+d.text((x0 + 5, base + 5), big, font=f1, fill=(0, 0, 0), anchor='ls'); d.text((x0, base), big, font=f1, fill=(255, 255, 255), anchor='ls')
+bigw = d.textlength(big, font=f1)
+# caja roja: arriba y=402, alto ≈145, ancho ≈ ancho de la palabra grande
+lines = ['HASTA QUE SE DEMUESTRE', 'LO CONTRARIO']; s2 = 70; f2 = B('Black', s2)
+bw = int(bigw) + 6
+while max(d.textlength(t, font=f2) for t in lines) > bw - 36 and s2 > 40: s2 -= 2; f2 = B('Black', s2)
+capH = cap(f2); gap = 16; bh = 145; bx = x0 + 4; yb = 402
+d.rectangle([bx, yb, bx + bw, yb + bh], fill=ROJO)
+tot = 2 * capH + gap; ty = yb + (bh - tot) / 2 + capH
+for i, t in enumerate(lines):
+    tw = d.textlength(t, font=f2); d.text((bx + (bw - tw) / 2, ty + i * (capH + gap)), t, font=f2, fill=(255, 255, 255), anchor='ls')
+# subtítulo: centro y≈626
+sub = 'DOCUMENTAL COMPLETO · COMISIONES Y FACTURAS DE «ESCANEAR»'; s3 = 38; f3 = B('SemiBold', s3)
+while d.textlength(sub, font=f3) > 700 and s3 > 24: s3 -= 1; f3 = B('SemiBold', s3)
+d.text((x0 + 2, 626), sub, font=f3, fill=(225, 225, 225), anchor='lm')
+tb = d.textbbox((x0 + 2, 626), sub, font=f3, anchor='lm')
+d.ellipse([tb[2] + 14, 626 - 7, tb[2] + 28, 626 + 7], fill=ROJO)
 out = os.path.join(HERE, 'miniatura_honrado.jpg'); im.save(out, quality=92)
 im.resize((320, 180), Image.LANCZOS).save(os.path.join(HERE, 'miniatura_honrado_mini.jpg'), quality=90)
-print(out, os.path.getsize(out), (bw, bh), size, 'sub_right', tb[2])
+print(out, os.path.getsize(out), (bw, bh), size, s2, 'sub_right', tb[2])

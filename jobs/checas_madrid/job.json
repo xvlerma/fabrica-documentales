@@ -79,6 +79,7 @@
  },
  "tempo": 1.0,
  "parts": 4,
+ "permitir_rerender": "10-12-2026: el primer render salió con 4 s corruptos (8,9-12,9 s) por un plano 0 reutilizado de la caché; se regenera con caché invalidada",
  "codec": "hevc",
  "max_kbps": 750,
  "audio_kbps": "112k",

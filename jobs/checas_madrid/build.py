@@ -67,7 +67,7 @@ job = dict(id=JID, title='Las checas de Madrid: la noche que vinieron a buscarme
                   'clima': {'mixkit': MIX + '188/188.mp3', 'title': 'Echoes', 'artist': 'Andrew Ev', 'min_secs': 120}},
            audio=dict(voice_db=-20, bed_db={}, inter_db=-22, pause_stretch=1.0, pause_cap=1.0, gap_n=1.1, gap_q=1.0,
                       duck=dict(up=-21, down=-29.5, attack=0.3, release=1.1, hold=0.5, nivelar_k=1.0, max_boost=15, trim={'capitulo': 1.5, 'tension': 0.5})),
-           tempo=1.0, parts=4, codec='hevc', max_kbps=750, audio_kbps='112k', intro=['assets/intro/docuvox.mp4'], seed=2026, seguro=True,
+           tempo=1.0, parts=4, permitir_rerender='10-12-2026: el primer render salió con 4 s corruptos (8,9-12,9 s) por un plano 0 reutilizado de la caché; se regenera con caché invalidada', codec='hevc', max_kbps=750, audio_kbps='112k', intro=['assets/intro/docuvox.mp4'], seed=2026, seguro=True,
            chapters=chapters, units=units)
 if os.environ.get('RERENDER'): job['permitir_rerender'] = os.environ['RERENDER']
 json.dump(job, open(os.path.join(HERE, 'job.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

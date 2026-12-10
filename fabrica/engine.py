@@ -1,4 +1,5 @@
 """Fábrica de documentales: del manifiesto (job.json) al MP4 final.
+# caché de planos invalidada el 10-12-2026 (plano reutilizado corrupto en checas_madrid; ver docs/historial/CHECAS_MADRID.md)
 Uso: python fabrica/engine.py jobs/<id>"""
 import copy
 import os, sys, json, glob, math, random, re, subprocess, shutil, traceback, hashlib, threading, time

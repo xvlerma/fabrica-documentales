@@ -25,7 +25,7 @@ S = {
  18: ['b02_rj_puerta', 'f09_le_pasillo', 'k03_rj_cuaderno_noche'], 19: ['g03_ma_interrogatorio'],
  20: ['c09_comite_local', 'e09_fusil_gorra'], 21: ['e10_to_silueta_garaje'], 22: ['b03_to_coche'],
  23: ['h01_carretera_parabrisas', 'h03_to_volante_ojos'], 24: ['d03_ma_cierra_taller'], 25: ['g04_gafas_rotas'],
- 26: ['i01_gobierno_valencia', 'i02_junta_defensa', 'g06_amanecer_camion', 'b08_autobuses', 'h02_convoy', 'h04_paisaje_alba', 'h05_arroyo_sombreros', 'i03_defensor_trinchera'],
+ 26: ['i01_gobierno_valencia', 'i02_junta_defensa', 'g06_amanecer_camion', 'e04_to_coche_detenido', 'h02_convoy', 'h04_paisaje_alba', 'h05_arroyo_sombreros', 'i03_defensor_trinchera'],
  27: ['j01_angel_puerta_alcala', 'j02_angel_multitud', 'b09_alcala', 'j03_presos_salen'],
 }
 CARDS = {

@@ -20,3 +20,10 @@ Motivo: feedback tras el primer render. Gancho nuevo sobre «el one» (folio 137
 - iVoox: formulario completo (título, descripción, portada, IA = Sí, etiquetas) pero NO enviado: sin plan de pago no hay modo privado y «Continuar» publica. Pendiente de orden.
 - Instagram y Facebook: no subidos (no hay modo privado/borrador fiable). YouTube Podcast: depende de publicar el documental.
 - Riesgos abiertos: licencia de la foto de Dolset sin verificar; logo «Suscríbete» ~12:05, clip «Telemadrid» ~13:55; medición a 48 h y 7 días tras publicar.
+
+## Publicación (10-12-2026, orden expresa «Hazlo todo ya»)
+- YouTube: documental https://youtu.be/-IMuEsgmEWw Público (miniatura cambiada por Joaquín); comentario fijado (@DocuVoxES); añadido al YouTube Podcast («DocuVox | Documentales sonoros») y a «Política española: documentales completos».
+- 5 Shorts Público con «Vídeo relacionado» = documental y comentario fijado: RrOVOTQHfbw, sKjI2IDDet8, QFJ6iuchnGc, ZYHRcj0sZjg, sa_v8eyqol4.
+- TikTok: 5 publicados (etiqueta IA ON). Instagram @docuvox_esp: 5 Reels (etiqueta IA ON). Facebook: 5 Reels (etiqueta IA ON).
+- iVoox publicado (id 185167319, Uso de la IA: Sí). Spotify for Creators: publicado.
+- Pendiente: medición a 48 h y 7 días; revisar licencia foto Dolset (sin crédito); defectos de vídeo sin corregir (logo «Suscríbete» ~12:05, clip «Telemadrid» ~13:55, cierre «¿Va a la cárcel?» / «¿Quién dio la orden?»).

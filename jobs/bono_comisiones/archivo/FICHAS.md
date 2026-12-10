@@ -5,7 +5,7 @@ Fuente: descargas del propietario (yt-dlp) de emisiones públicas; cortes con ff
 | c05a_117mil_documentos | RTVE, La Noche en 24h (2022) | Bono sobre los 117.000 documentos |
 | c05b_archivados_entregado_19mil | RTVE, La Noche en 24h (2022) | Archivados / entregado / 19.000 |
 | c05c_aun_no_es_el_momento | RTVE, La Noche en 24h (2022) | «Aún no es el momento» |
-| c10b_honrado_tendrian_que_probarlo | La Sexta, La Mesa del Congreso (Cristina Pardo) | «Tendrían que probarlo» |
+| c10b_honrado_tendrian_que_probarlo | YouTube, vídeo de reacción con imagen de La Sexta (Cristina Pardo); aparece un youtuber a la derecha, recorte o descarte | «Tendrían que probarlo» |
 | c12a_offshore_no_tengo | Antena 3, Espejo Público | Offshore: «no tengo» |
 | c12b_miedo_no_Franco | Antena 3, Espejo Público | Miedo: «no» |
 | c12c_declaracion_de_bienes | Antena 3, Espejo Público | Declaración de bienes |

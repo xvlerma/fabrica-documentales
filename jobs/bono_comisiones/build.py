@@ -141,7 +141,7 @@ S = {
 }
 RESP = {(3, 5): dict(secs=3.5, shots=[a('castillo_manchego', None)]), (7, 0): dict(secs=3.5, shots=[a('cajas_coche', None)]),
         (8, 2): dict(secs=3.5, shots=[a('camara_acorazada', None)]), (14, 2): dict(secs=3.0, shots=[a('notaria', None)]), (19, 5): dict(secs=3.5, shots=[a('reloj_espera', None)])}
-GAP = {(2, 0): 3.4, (19, 2): 7.0, (4, 8): 2.5, (6, 2): 1.8, (12, 0): 1.4, (3, 4): 1.4, (3, 10): 1.4, (4, 5): 1.3, (4, 9): 1.4, (5, 3): 1.2, (6, 5): 1.6, (6, 8): 1.8, (7, 5): 1.6, (8, 1): 1.4, (11, 2): 1.2, (13, 2): 1.2, (14, 0): 1.4, (19, 3): 1.8, (19, 6): 1.8, (19, 8): 1.4}
+GAP = {(2, 0): 6.8, (19, 2): 7.0, (4, 8): 2.5, (6, 2): 1.8, (12, 0): 1.4, (3, 4): 1.4, (3, 10): 1.4, (4, 5): 1.3, (4, 9): 1.4, (5, 3): 1.2, (6, 5): 1.6, (6, 8): 1.8, (7, 5): 1.6, (8, 1): 1.4, (11, 2): 1.2, (13, 2): 1.2, (14, 0): 1.4, (19, 3): 1.8, (19, 6): 1.8, (19, 8): 1.4}
 # Música: Leyenda abre; Goyescas en el contexto biográfico; Rondeña en el misterio de las cajas; clima en la parte documental; Leyenda cierra.
 MUS = {(1, 0): ('tema', 0.0), (3, 5): ('capitulo', 20.0), (4, 0): ('clima', 0.0), (6, 3): ('tension', 60.0), (7, 0): ('clima', 40.0), (8, 2): ('tension', 140.0),
        (14, 2): ('clima', 70.0), (19, 2): ('capitulo', 100.0), (19, 5): ('tema', 100.0)}

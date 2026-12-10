@@ -42,11 +42,11 @@
  },
  "revision_cruzada": {
   "atribucion": "misma_instancia",
-  "detalle": "Revisión pre-render hecha por la misma instancia que montó el episodio: 23 hojas cast_NN abiertas una a una (181 planos coherentes con la locución), revision.py global OK, identidad OK, ensayo OK. La revisión cruzada formal (revision_cruzada.py, sincronía) se hace tras el render."
+  "detalle": "Revisión pre-render v2 (10-12-2026) hecha por la misma instancia que montó el episodio: 18 hojas cast_NN abiertas una a una (146 planos coherentes con la locución), revision.py global OK, coherencia e identidad OK, auditoría visual OK (31 imágenes IA nuevas revisadas). La revisión cruzada formal (revision_cruzada.py, sincronía) se hace tras el render."
  },
  "audio": {
   "escucha": "solo_medido",
-  "alcance": "Voces ElevenLabs v01..v20 transcritas y alineadas (align.json); música y mezcla sin escucha humana todavía: queda pendiente la escucha de Joaquín (Puerta 6)."
+  "alcance": "Voces ElevenLabs v01..v21 reutilizadas del render anterior (v21 regrabada para la corrección del BOE) transcritas y alineadas (align.json); música y mezcla sin escucha humana todavía: queda pendiente la escucha de Joaquín (Puerta 6)."
  },
  "titulo_definitivo": {
   "titulo": "",

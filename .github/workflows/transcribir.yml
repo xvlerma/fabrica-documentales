@@ -1,0 +1,38 @@
+name: transcribir
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: 'id del trabajo (carpeta en jobs/)'
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: transcribir
+  cancel-in-progress: false
+jobs:
+  transcribir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q faster-whisper
+      - name: transcribir los clips hablados (palabra a palabra)
+        run: |
+          python3 - <<'PY'
+          import glob, os
+          from faster_whisper import WhisperModel
+          m = WhisperModel('small', device='cpu', compute_type='int8')
+          for f in sorted(glob.glob('jobs/${{ inputs.job }}/archivo/habla/*.mp3')):
+              out = f[:-4] + '.txt'
+              segs, _ = m.transcribe(f, language='es', word_timestamps=True, vad_filter=False)
+              words = [(w.start, w.word.strip()) for s in segs for w in s.words]
+              txt = ' '.join(w for _, w in words)
+              open(out, 'w', encoding='utf-8').write(txt + '\n\n' + '\n'.join('%6.2f %s' % (t, w) for t, w in words))
+              print(os.path.basename(f), len(words), 'palabras')
+          PY
+      - name: guardar
+        run: |
+          git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
+          git add jobs/${{ inputs.job }}/archivo/habla
+          git commit -qm "transcripciones de clips: ${{ inputs.job }}" || exit 0
+          git pull -q --rebase origin ${{ github.ref_name }} && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:${{ github.ref_name }}

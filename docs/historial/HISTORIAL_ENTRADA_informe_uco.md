@@ -12,3 +12,11 @@ Motivo: feedback tras el primer render. Gancho nuevo sobre «el one» (folio 137
 
 ## 5o render (10-12-2026)
 - El 4o render salió con corrupción de vídeo localizada en ~140-150 s (planos 21-22: retrato de Leire + tarjeta «la fontanera»; 107 errores HEVC, parches grises). Se cambia la clave de esos planos (lt_at y subtítulo) para forzar su regeneración. El resto (sincronía −0,02 s, zooms anchos, Dolset, quién es quién) se mantiene.
+
+## Subida privada (10-12-2026, orden de Joaquín)
+- YouTube: documental https://youtu.be/-IMuEsgmEWw en PRIVADO (título «Pedro Sánchez y el informe de la UCO: los 22 episodios que lo señalan», descripción, etiquetas, miniatura_FINAL, subtítulos .srt, no apto niños, contenido alterado/sintético = Sí).
+- 5 Shorts en PRIVADO (captura RrOVOTQHfbw, limpiese sKjI2IDDet8, fango QFJ6iuchnGc, carta ZYHRcj0sZjg, el_one). PENDIENTE: «Vídeo relacionado» (el selector solo lista vídeos públicos) y comentarios fijados → al publicar.
+- TikTok: 5 borradores con etiqueta IA. Spotify for Creators: borrador del episodio (portada 1400, 17:52).
+- iVoox: formulario completo (título, descripción, portada, IA = Sí, etiquetas) pero NO enviado: sin plan de pago no hay modo privado y «Continuar» publica. Pendiente de orden.
+- Instagram y Facebook: no subidos (no hay modo privado/borrador fiable). YouTube Podcast: depende de publicar el documental.
+- Riesgos abiertos: licencia de la foto de Dolset sin verificar; logo «Suscríbete» ~12:05, clip «Telemadrid» ~13:55; medición a 48 h y 7 días tras publicar.

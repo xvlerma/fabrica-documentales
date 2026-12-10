@@ -36,7 +36,7 @@ f1 = B('Black', size); base = 252 + cap(f1)
 d.text((x0 + 5, base + 5), big, font=f1, fill=(0, 0, 0), anchor='ls'); d.text((x0, base), big, font=f1, fill=(255, 255, 255), anchor='ls')
 bigw = d.textlength(big, font=f1)
 # caja roja: arriba y=402, alto ≈145, ancho ≈ ancho de la palabra grande
-lines = ['Y ALGO MÁS…']; s2 = 110; f2 = B('Black', s2)
+lines = ['«EL HONRADO»']; s2 = 110; f2 = B('Black', s2)
 bw = int(bigw) + 6
 while max(d.textlength(t, font=f2) for t in lines) > bw - 36 and s2 > 40: s2 -= 2; f2 = B('Black', s2)
 capH = cap(f2); gap = 16; bh = 145; bx = x0 + 4; yb = 402
@@ -45,7 +45,7 @@ tot = len(lines) * capH + (len(lines) - 1) * gap; ty = yb + (bh - tot) / 2 + cap
 for i, t in enumerate(lines):
     tw = d.textlength(t, font=f2); d.text((bx + (bw - tw) / 2, ty + i * (capH + gap)), t, font=f2, fill=(255, 255, 255), anchor='ls')
 # subtítulo: centro y≈626
-sub = 'DOCUMENTAL COMPLETO · COMISIONES Y FACTURAS DE «ESCANEAR»'; s3 = 38; f3 = B('SemiBold', s3)
+sub = 'DOCUMENTAL COMPLETO · LAS FACTURAS Y LAS FUENTES'; s3 = 38; f3 = B('SemiBold', s3)
 while d.textlength(sub, font=f3) > 700 and s3 > 24: s3 -= 1; f3 = B('SemiBold', s3)
 d.text((x0 + 2, 626), sub, font=f3, fill=(225, 225, 225), anchor='lm')
 tb = d.textbbox((x0 + 2, 626), sub, font=f3, anchor='lm')

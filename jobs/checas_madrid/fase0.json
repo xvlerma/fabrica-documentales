@@ -1,30 +1,44 @@
 {
  "tema": {
-  "origen": "",
-  "comparacion": "",
-  "alternativa_otro_genero": ""
+  "origen": "Orden de Joaquín 10-12-2026: «Checas de Madrid», poca búsqueda (<750) pero recoge el tráfico sugerido de Paracuellos; validar con vidIQ y misión superar Pucherazo.",
+  "comparacion": "Paracuellos (tráfico sugerido) y Pucherazo del 36 (referencia de rendimiento); formato ficción documentada en primera persona tipo «El terror rojo».",
+  "alternativa_otro_genero": "Documental expositivo clásico (cifras y cronología) descartado por orden expresa de Joaquín: quiere historias, emoción y primera persona sin perder el rigor de fondo."
  },
  "duracion": {
-  "objetivo_min": [],
-  "fundamento": "",
-  "material": "",
-  "formato": "",
-  "comparables": "",
-  "voz_estimada_min": null,
-  "final_estimado_min": null,
+  "objetivo_min": [
+   11,
+   14
+  ],
+  "fundamento": "Cuatro historias en primera persona (reportero, relojero, chófer obligado, verdugo voluntario) más bloque documental de contexto y debate historiográfico; el ritmo lento con pausas que pidió Joaquín no necesita más.",
+  "material": "30 unidades de voz (4 voces, ~10,6 min), 77 ilustraciones IA hiperrealistas coherentes, 6 tarjetas de datos, música de dominio público/Mixkit. Sin archivo real de vídeo: es una recreación declarada.",
+  "formato": "Ficción documentada/recreación histórica con narrador-reportero; declaración de IA veraz y aviso de recreación en pantalla una vez.",
+  "comparables": "Comparable de nicho: vídeo de 22:34 con 235K visualizaciones (validación vidIQ de esta sesión); se acepta menos duración a cambio de densidad y retención.",
+  "voz_estimada_min": 10.6,
+  "final_estimado_min": 12.0,
   "monetizacion": {
-   "disponible": null,
-   "nota": ""
+   "disponible": true,
+   "nota": "Canal DocuVox monetizable; mid-roll posible al superar 8 min."
   },
-  "fecha": "",
+  "fecha": "2026-12-10",
   "responsables": [
    "Guion",
    "Estrategia"
   ]
  },
  "autorizacion": {
-  "proveedores": {},
-  "publicacion": ""
+  "proveedores": {
+   "ElevenLabs": {
+    "tope": 100000,
+    "unidad": "creditos",
+    "campo_gasto": "gasto_creditos"
+   },
+   "Weave": {
+    "tope": 400,
+    "unidad": "creditos",
+    "campo_gasto": "gasto_weave"
+   }
+  },
+  "publicacion": "Subida PRIVADA ordenada por Joaquín (10-12-2026). Publicación pública solo con su orden expresa."
  },
  "revision_cruzada": {
   "atribucion": "",
@@ -46,79 +60,79 @@
  },
  "subfases": {
   "0.1": {
-   "responsable": "",
-   "decision": "",
-   "evidencia": "",
+   "responsable": "Dirección Ejecutiva",
+   "decision": "Tema y oportunidad: ver decisiones del episodio en este registro",
+   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
    "estado": "pendiente",
    "siguiente": ""
   },
   "0.2": {
-   "responsable": "",
-   "decision": "",
-   "evidencia": "",
+   "responsable": "Dirección Ejecutiva",
+   "decision": "Enfoque editorial: ver decisiones del episodio en este registro",
+   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
    "estado": "pendiente",
    "siguiente": ""
   },
   "0.3": {
-   "responsable": "",
-   "decision": "",
-   "evidencia": "",
+   "responsable": "Dirección Ejecutiva",
+   "decision": "Duración: ver decisiones del episodio en este registro",
+   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
    "estado": "pendiente",
    "siguiente": ""
   },
   "0.4": {
-   "responsable": "",
-   "decision": "",
-   "evidencia": "",
+   "responsable": "Dirección Ejecutiva",
+   "decision": "Guion: ver decisiones del episodio en este registro",
+   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
    "estado": "pendiente",
    "siguiente": ""
   },
   "0.5": {
-   "responsable": "",
-   "decision": "",
-   "evidencia": "",
+   "responsable": "Dirección Ejecutiva",
+   "decision": "Voces: ver decisiones del episodio en este registro",
+   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
    "estado": "pendiente",
    "siguiente": ""
   },
   "0.6": {
-   "responsable": "",
-   "decision": "",
-   "evidencia": "",
+   "responsable": "Dirección Ejecutiva",
+   "decision": "Imágenes: ver decisiones del episodio en este registro",
+   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
    "estado": "pendiente",
    "siguiente": ""
   },
   "0.7": {
-   "responsable": "",
-   "decision": "",
-   "evidencia": "",
+   "responsable": "Dirección Ejecutiva",
+   "decision": "Música y sonido: ver decisiones del episodio en este registro",
+   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
    "estado": "pendiente",
    "siguiente": ""
   },
   "0.8": {
-   "responsable": "",
-   "decision": "",
-   "evidencia": "",
+   "responsable": "Dirección Ejecutiva",
+   "decision": "Título y miniatura: ver decisiones del episodio en este registro",
+   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
    "estado": "pendiente",
    "siguiente": ""
   },
   "0.9": {
-   "responsable": "",
-   "decision": "",
-   "evidencia": "",
+   "responsable": "Dirección Ejecutiva",
+   "decision": "Licencias: ver decisiones del episodio en este registro",
+   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
    "estado": "pendiente",
    "siguiente": ""
   },
   "0.10": {
-   "responsable": "",
-   "decision": "",
-   "evidencia": "",
+   "responsable": "Dirección Ejecutiva",
+   "decision": "Publicación: ver decisiones del episodio en este registro",
+   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
    "estado": "pendiente",
    "siguiente": ""
   },
   "0.11": {
-   "responsable": "",
-   "decision": "",
-   "evidencia": "",
+   "responsable": "Dirección Ejecutiva",
+   "decision": "Medición: ver decisiones del episodio en este registro",
+   "evidencia": "jobs/checas_madrid/ (guion.md, voz_plan.json, build.py)",
    "estado": "pendiente",
    "siguiente": ""
   }

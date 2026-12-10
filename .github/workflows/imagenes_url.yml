@@ -14,7 +14,7 @@ jobs:
       - run: pip install -q pillow
       - name: enmascarar URLs
         env: {IMGS: '${{ inputs.imgs }}'}
-        run: printf '%s\n' "$IMGS" | while read -r n u; do [ -n "$u" ] && echo "::add-mask::$u"; done; true
+        run: printf '%s\n' "$IMGS" | while read -r n u s; do [ -n "$u" ] && echo "::add-mask::$u"; [ -n "$s" ] && echo "::add-mask::$s"; done || true
       - env: {IMGS: '${{ inputs.imgs }}'}
         run: python3 fabrica/imagenes_url.py jobs/${{ inputs.job }}
       - if: always()

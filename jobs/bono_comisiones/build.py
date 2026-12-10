@@ -162,7 +162,6 @@ S.update({
  (23, 1): [fac('factura_joasa_2020_06.jpg', 'Factura de Joasa 2012 SL · 30-6-2020', [0.44, 0.395, 0.05, 0.035], 'La primera'),
            fac('factura_joasa_2020_06.jpg', 'Total: 7.260 € (6.000 € + IVA)', [0.6, 0.76, 0.05, 0.03], 'siete mil doscientos sesenta'),
            fac('factura_joasa_2020_09.jpg', 'Factura de Joasa 2012 SL · 1-9-2020', [0.42, 0.435, 0.07, 0.03], 'La segunda'),
-           fac('factura_joasa_2020_09.jpg', 'Total: 3.630 € (3.000 € + IVA)', [0.6, 0.85, 0.05, 0.03], 'tres mil seiscientos treinta'),
            counter(62, 'días entre las dos facturas · 10.890 € con IVA', 'Diez mil ochocientos noventa')],
  (23, 2): [fac('factura_joasa_2020_09.jpg', 'El concepto, en las dos facturas', [0.37, 0.545, 0.22, 0.09], 'con el mismo concepto')],
  (23, 3): [tres('Lo que dice el papel · lo que dicen las fuentes', [

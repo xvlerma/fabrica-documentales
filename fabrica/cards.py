@@ -1007,7 +1007,7 @@ def f_cadena(spec, t, D):
             d.polygon([(a1[0], a1[1]), (a1[0] - 28, a1[1] - 17), (a1[0] - 28, a1[1] + 17)], fill=col)
         elif k > .95:
             d.polygon([(a1[0], a1[1]), (a1[0] - 17, a1[1] - 28), (a1[0] + 17, a1[1] - 28)], fill=col)
-        if lk.get('lab'): put(fr, text_layer(lk['lab'], font('corm500i', 30), CREAM if not grey else DIM), (a0[0] + a1[0]) / 2, (a0[1] + a1[1]) / 2 - 56, min(1, k))
+        if lk.get('lab'): put(fr, text_layer(lk['lab'], font('corm500i', 30), CREAM if not grey else DIM), (a0[0] + a1[0]) / 2, min(a0[1], a1[1]) - bh / 2 - 34, min(1, k))
     if spec.get('title'): put(fr, text_layer(CASE(spec['title']), font('cinzel600', 44), GOLD, TR(0.12)), W / 2, 150, ease(t / .8))
     if spec.get('pie'):
         for j, ln in enumerate(wrap(spec['pie'], font('corm500i', 38), W - 300)):

@@ -26,7 +26,7 @@ Empezamos por quién es Bono. Si no sabes nada de él, esto es para ti.
 
 ## 1 · Quién es Bono
 
-José Bono nació en Salobre, Albacete. Ha sido todo en el Pesóe: presidente de Castilla-La Mancha desde mil novecientos ochenta y dos hasta dos mil cuatro.
+José Bono nació en Salobre, Albacete. Ha sido todo en el Pesóe: presidente de Castilla-La Mancha desde mil novecientos ochenta y tres hasta dos mil cuatro.
 
 Después, ministro de Defensa con Zapatero, y presidente del Congreso de los Diputados. Cuando dejó la política, se quedó con algo más difícil de dejar: la agenda.
 

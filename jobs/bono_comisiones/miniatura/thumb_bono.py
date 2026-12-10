@@ -28,20 +28,20 @@ logo = logo.resize((lw, int(logo.height * lw / logo.width)), Image.LANCZOS); im.
 # --- geometría medida sobre la miniatura modelo de Paracuellos (escala 1280x720) ---
 cap = lambda f: -f.getbbox('H', anchor='ls')[1]
 # línea pequeña (minúsculas, blanca): centro y≈200
-f0 = B('SemiBold', 64); d.text((x0, 200), 'José Bono', font=f0, fill=(255, 255, 255), anchor='lm')
+f0 = B('SemiBold', 64); d.text((x0, 200), 'Las comisiones de', font=f0, fill=(255, 255, 255), anchor='lm')
 # palabra grande: cap-top y=252, alto de mayúscula ≈100
-big = '“EL HONRADO”'; size = 150
+big = 'JOSÉ BONO'; size = 150
 while d.textlength(big, font=B('Black', size)) > 735 and size > 90: size -= 2
 f1 = B('Black', size); base = 252 + cap(f1)
 d.text((x0 + 5, base + 5), big, font=f1, fill=(0, 0, 0), anchor='ls'); d.text((x0, base), big, font=f1, fill=(255, 255, 255), anchor='ls')
 bigw = d.textlength(big, font=f1)
 # caja roja: arriba y=402, alto ≈145, ancho ≈ ancho de la palabra grande
-lines = ['HASTA QUE SE DEMUESTRE', 'LO CONTRARIO']; s2 = 70; f2 = B('Black', s2)
+lines = ['Y ALGO MÁS…']; s2 = 110; f2 = B('Black', s2)
 bw = int(bigw) + 6
 while max(d.textlength(t, font=f2) for t in lines) > bw - 36 and s2 > 40: s2 -= 2; f2 = B('Black', s2)
 capH = cap(f2); gap = 16; bh = 145; bx = x0 + 4; yb = 402
 d.rectangle([bx, yb, bx + bw, yb + bh], fill=ROJO)
-tot = 2 * capH + gap; ty = yb + (bh - tot) / 2 + capH
+tot = len(lines) * capH + (len(lines) - 1) * gap; ty = yb + (bh - tot) / 2 + capH
 for i, t in enumerate(lines):
     tw = d.textlength(t, font=f2); d.text((bx + (bw - tw) / 2, ty + i * (capH + gap)), t, font=f2, fill=(255, 255, 255), anchor='ls')
 # subtítulo: centro y≈626

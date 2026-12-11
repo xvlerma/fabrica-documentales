@@ -64,7 +64,7 @@ for e in U:
 
 def musica(f, title, credit, lic, page): return dict(url='assets/musica/' + f, fuente='wikimedia', title=title, credit=credit, license=lic, page=page, revisado=True)
 MIX = 'https://assets.mixkit.co/music/'
-job = dict(id=JID, recordatorio_suscripcion=dict(activar=True, max_plano=20.0, mitad=False, cierre=False, audio_larga=f'jobs/{JID}/voces/recordatorio_larga.mp3', texto_larga='Perdone la pausa. Si le está gustando, suscríbase y active la campanita: somos un canal pequeño y nos ayuda mucho. Y ahora, volvamos a la historia.', permitir_marcador=True),  title='Las checas de Madrid: la noche que vinieron a buscarme (1936)', channel='DocuVox', stage=stage, perfil='editorial',
+job = dict(id=JID, recordatorio_suscripcion=dict(activar=True, max_plano=20.0, mitad=False, cierre=False, clip_larga='assets/recordatorio/larga_checas.mov', audio_larga=f'jobs/{JID}/voces/recordatorio_larga.mp3', texto_larga='Perdone la pausa. Si le está gustando, suscríbase y active la campanita: somos un canal pequeño y nos ayuda mucho. Y ahora, volvamos a la historia.', permitir_marcador=False),  title='Las checas de Madrid: la noche que vinieron a buscarme (1936)', channel='DocuVox', stage=stage, perfil='editorial',
            align=True, align_model='small', no_pad=True, reuse={'max': 1}, auto_sfx={}, sfx_max=4, max_shot=8.5, partir_largos=False, min_shot=1.6, anchor_lead=0.1,
            theme={'base': 'guerra_moderna', 'grade': 'neutro'},
            music={'tema': musica('albeniz_leyenda_musopen.ogg', 'Asturias (Leyenda), Suite española op. 47 — Isaac Albéniz', 'Isaac Albéniz (composición) · grabación de Musopen', 'Dominio público', 'https://commons.wikimedia.org/wiki/File:Isaac_Albeniz_-_suite_espanola_op._47_-_leyenda.ogg'),
@@ -73,7 +73,7 @@ job = dict(id=JID, recordatorio_suscripcion=dict(activar=True, max_plano=20.0, m
                   'clima': {'mixkit': MIX + '188/188.mp3', 'title': 'Echoes', 'artist': 'Andrew Ev', 'min_secs': 120}},
            audio=dict(voice_db=-20, bed_db={}, inter_db=-22, pause_stretch=1.0, pause_cap=1.0, gap_n=1.1, gap_q=1.0,
                       duck=dict(up=-21, down=-29.5, attack=0.3, release=1.1, hold=0.5, nivelar_k=1.0, max_boost=15, trim={'capitulo': 1.5, 'tension': 0.5})),
-           tempo=1.0, parts=4, permitir_rerender='11-12-2026 (4.º render): orden de Joaquín de renderizar, revisar y repetir hasta que quede bien: imágenes ancladas a la palabra, recordatorio de suscripción colocado por la fábrica y caché de planos validada por decodificación (engine 47caa58)', codec='hevc', max_kbps=750, audio_kbps='112k', intro=['assets/intro/docuvox.mp4'], seed=2026, seguro=True,
+           tempo=1.0, parts=4, permitir_rerender='11-12-2026 (5.º render, con el diseño aprobado del recordatorio): orden de Joaquín de renderizar, revisar y repetir hasta que quede bien: imágenes ancladas a la palabra, recordatorio de suscripción colocado por la fábrica y caché de planos validada por decodificación (engine 47caa58)', codec='hevc', max_kbps=750, audio_kbps='112k', intro=['assets/intro/docuvox.mp4'], seed=2026, seguro=True,
            chapters=chapters, units=units)
 if os.environ.get('RERENDER'): job['permitir_rerender'] = os.environ['RERENDER']
 json.dump(job, open(os.path.join(HERE, 'job.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

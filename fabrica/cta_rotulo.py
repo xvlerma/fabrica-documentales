@@ -3,7 +3,7 @@
 Uso: python3 fabrica/cta_rotulo.py <salida_dir>  -> frames RGBA (rotulo_%03d.png) y rotulo_croma.mp4 (fondo #00FF00)."""
 import os, sys, math, subprocess
 from PIL import Image, ImageDraw, ImageFont
-W, H, FPS, DUR = 1920, 1080, 25, 6.0
+W, H, FPS, DUR = 1920, 1080, 25, 6.0   # DUR se sobrescribe desde la línea de órdenes
 HERE = os.path.dirname(os.path.abspath(__file__)); FONT = os.path.join(HERE, '..', 'assets', 'brand', 'BarlowCondensed-SemiBold.ttf')
 AM = (245, 200, 0, 255); BL = (255, 255, 255, 255)
 CENTRO = os.environ.get('CTA_LAYOUT', 'centro') == 'centro'
@@ -24,7 +24,7 @@ def campana(sz, ang, punto):
         d.ellipse([px - r, py - r, px + r, py + r], fill=(255, 70, 50, a), outline=(16, 16, 16, a), width=int(sz * .05))
     return im
 def fotograma(t):
-    k_in = ease(t / .6); k_out = 1 - ease((t - 5.2) / .8); op = min(k_in, k_out)
+    k_in = ease(t / .6); k_out = 1 - ease((t - (DUR - .8)) / .8); op = min(k_in, k_out)
     dx = -int(60 * (1 - k_in)) * S                                       # desliza desde la izquierda
     L = Image.new('RGBA', (BW * S, BH * S), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     if CENTRO:
@@ -45,6 +45,14 @@ def fotograma(t):
     L = L.resize((BW, BH), Image.LANCZOS)
     a = L.getchannel('A').point(lambda v: int(v * op)); L.putalpha(a)
     fr = Image.new('RGBA', (W, H), (0, 0, 0, 0)); fr.alpha_composite(L, (X0 + dx // S, Y0)); return fr
+def mov(dest, dur):
+    """Capa con alfa (qtrle/argb) para fabrica/recordatorio.py: el fondo es la propia imagen del documental (transparencia)."""
+    global DUR; DUR = float(dur); import tempfile, shutil
+    tmp = tempfile.mkdtemp()
+    try:
+        for n in range(int(DUR * FPS)): fotograma(n / FPS).save(f'{tmp}/r_{n:03d}.png')
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-framerate', str(FPS), '-i', f'{tmp}/r_%03d.png', '-c:v', 'qtrle', '-pix_fmt', 'argb', dest], check=True)
+    finally: shutil.rmtree(tmp, ignore_errors=True)
 def main(out):
     os.makedirs(out, exist_ok=True); N = int(DUR * FPS)
     for n in range(N): fotograma(n / FPS).save(f'{out}/rotulo_{n:03d}.png')
@@ -52,4 +60,6 @@ def main(out):
     cmd = ['ffmpeg', '-y', '-v', 'error', '-framerate', str(FPS), '-i', f'{out}/rotulo_%03d.png', '-f', 'lavfi', '-i', f'color=c=0x00FF00:s={W}x{H}:r={FPS}:d={DUR}',
            '-filter_complex', '[1:v][0:v]overlay=0:0:shortest=1,format=yuv420p', '-c:v', 'libx264', '-crf', '14', f'{out}/rotulo_croma.mp4']
     subprocess.run(cmd, check=True)
-if __name__ == '__main__': main(sys.argv[1])
+if __name__ == '__main__':
+    if sys.argv[1].endswith('.mov'): mov(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else DUR)
+    else: main(sys.argv[1])

@@ -70,3 +70,4 @@ de Joaquín en 0.8 (voces).
 - **Hecho:** lógica de colocación, locución como bloque propio, capa sobre el plano sin cortar la imagen, controles en pre-vuelo/ensayo/revisión y `mezcla.json`; regresión R36-R39 (8, 18 y 35 min).
 - **Pendiente (Joaquín):** diseño final del clip (larga ≈6 s, corta ≈4 s) en `assets/recordatorio/` y audio con la voz del narrador de cada documental (`recordatorio_larga.mp3`, `_corta.mp3`). Hasta entonces el render rechaza el marcador provisional.
 - **Pendiente (previo):** R22 falla desde antes (21 workflows activos, máx. 12): archivar los pruebas/puntuales en `.github/workflows_archivo/`.
+- [hecho 11-12-2026] Diseño final del recordatorio (rótulo centrado + campana) en `assets/recordatorio/{larga,corta}.mov`; regenerable: `python3 fabrica/cta_rotulo.py <salida.mov> <segundos>`. Pendiente: audios de narrador `recordatorio_larga/_corta.mp3` para otros jobs.

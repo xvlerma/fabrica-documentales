@@ -942,7 +942,7 @@ def run(job_dir):
     job = json.load(open(f'{job_dir}/job.json')); U = job['units']
     job.setdefault('dir', job_dir)  # para el informe de generadores IA en licencias_estado.txt
     out_dir = f'{job_dir}/out'; wd = '/tmp/fabrica_work'; os.makedirs(out_dir, exist_ok=True); os.makedirs(f'{wd}/shots', exist_ok=True)
-    U, _rec_ap, _rec_av = REC.insertar(job, U, job_dir); job['units'] = U  # recordatorio de suscripción: bloques de voz en su sitio (si el job lo activa)
+    U, _rec_ap, _rec_av = REC.insertar(job, U, job_dir); job['units'] = U; REC.reindexa(job, _rec_ap)  # recordatorio de suscripción: bloques de voz en su sitio (si el job lo activa)
     for _a in _rec_av: log('  aviso recordatorio:', _a)
     import prevuelo; prevuelo.exige(job_dir, job, audio_tambien=job.get('stage') != 'cast')  # pre-vuelo: tarjetas y locución fija, antes de gastar render
     if not os.environ.get('FABRICA_PART') and job.get('stage') != 'cast':

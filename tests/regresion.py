@@ -479,8 +479,8 @@ def _():
     import recordatorio as REC
     j, ap, _, D = _rec_plan(18); pos = ap[0]['pos']
     j['units'][pos + 1]['marca'] = 'cap'; j['chapters'] = [dict(unit=pos + 1, title='X'), dict(unit=1, title='Y')]; j['inserts'] = [dict(after_unit=pos + 1, file='x')]
-    U2, a2, _ = REC.insertar(j, j['units'])
-    ok = U2[j['chapters'][0]['unit']].get('marca') == 'cap' and j['chapters'][1]['unit'] == 1 and U2[j['inserts'][0]['after_unit']].get('marca') == 'cap'
+    U2, a2, _ = REC.insertar(j, j['units']); REC.reindexa(j, a2); ap_ = j['chapters'][0]['unit']; REC.insertar(j, j['units'])  # insertar no muta (el pre-vuelo también lo llama)
+    ok = ap_ == j['chapters'][0]['unit'] and U2[j['chapters'][0]['unit']].get('marca') == 'cap' and j['chapters'][1]['unit'] == 1 and U2[j['inserts'][0]['after_unit']].get('marca') == 'cap'
     return ok, f'capítulo→{j["chapters"][0]["unit"]} (pos {pos})'
 
 

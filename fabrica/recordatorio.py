@@ -202,6 +202,11 @@ def insertar(job, U, job_dir=None):
         if a: u['url'] = a
         U2.insert(x['pos'], u)
     for x in ap: x['unidad'] = x['pos'] + sum(1 for y in ap if y['pos'] < x['pos'])
+    mp = lambda k: k + sum(1 for y in ap if y['pos'] <= k)             # los índices de unidad del job (capítulos, inserciones) se desplazan por los bloques insertados antes
+    for ch in job.get('chapters') or []:
+        if isinstance(ch.get('unit'), int): ch['unit'] = mp(ch['unit'])
+    for ins in job.get('inserts') or []:
+        if isinstance(ins.get('after_unit'), int): ins['after_unit'] = mp(ins['after_unit'])
     return U2, ap, av
 
 

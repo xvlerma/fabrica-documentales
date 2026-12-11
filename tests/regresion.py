@@ -474,6 +474,16 @@ def _():
     return ok, r.stdout.strip().splitlines()[-1] if r.stdout.strip() else r.stderr[-200:]
 
 
+@check('R40', 'BLOQUEANTE', 'Recordatorio: los capítulos y las inserciones del job se desplazan con los bloques insertados (el capítulo sigue apuntando a su unidad)')
+def _():
+    import recordatorio as REC
+    j, ap, _, D = _rec_plan(18); pos = ap[0]['pos']
+    j['units'][pos + 1]['marca'] = 'cap'; j['chapters'] = [dict(unit=pos + 1, title='X'), dict(unit=1, title='Y')]; j['inserts'] = [dict(after_unit=pos + 1, file='x')]
+    U2, a2, _ = REC.insertar(j, j['units'])
+    ok = U2[j['chapters'][0]['unit']].get('marca') == 'cap' and j['chapters'][1]['unit'] == 1 and U2[j['inserts'][0]['after_unit']].get('marca') == 'cap'
+    return ok, f'capítulo→{j["chapters"][0]["unit"]} (pos {pos})'
+
+
 if __name__ == '__main__':
     inf = sys.argv[sys.argv.index('--informe') + 1] if '--informe' in sys.argv else None
     L = ['REGRESIÓN DE LA FÁBRICA · ' + time.strftime('%Y-%m-%d %H:%M'), '']

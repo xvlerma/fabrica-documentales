@@ -69,6 +69,7 @@ def ajusta(d, txt, fn, ancho, sz, minimo=40):
     return f, sz
 
 def componer(cfg):
+    AC = cfg.get('acento', AMARILLO); TXC = cfg.get('texto_caja', NEGRO)
     im = fondo(cfg)
     X0 = cfg.get('x_foto', 610)                       # el retrato ocupa X0..1280
     fotos = cfg['foto'] if isinstance(cfg['foto'], list) else None
@@ -120,12 +121,12 @@ def componer(cfg):
         pad = int(.38 * szb); inkw = tb[2] - tb[0]
         cb = d.textbbox((0, 0), 'H', font=fb, anchor='ls'); caph = cb[3] - cb[1]      # centrado óptico sobre la altura de mayúsculas (sin ¿ ni descendentes)
         bw = inkw + 2 * pad; bh = int(caph + .66 * szb)
-        d.rectangle([bx0, by0, bx0 + bw, by0 + bh], fill=AMARILLO)
-        d.text((bx0 + pad - tb[0], by0 + (bh + caph) / 2), cfg['caja'], font=fb, fill=NEGRO, anchor='ls')
+        d.rectangle([bx0, by0, bx0 + bw, by0 + bh], fill=AC)
+        d.text((bx0 + pad - tb[0], by0 + (bh + caph) / 2), cfg['caja'], font=fb, fill=TXC, anchor='ls')
     # subtítulo
     fs, _ = ajusta(d, cfg['sub'], lambda s: barlow('SemiBold', s), AN + 30, 38, 26)
     d.text((M, 639), cfg['sub'], font=fs, fill=GRIS, anchor='ls')
-    r = d.textlength(cfg['sub'], font=fs); d.ellipse([M + r + 16, 639 - 22, M + r + 28, 639 - 10], fill=AMARILLO)
+    r = d.textlength(cfg['sub'], font=fs); d.ellipse([M + r + 16, 639 - 22, M + r + 28, 639 - 10], fill=AC)
     return im
 
 E = 'jobs/miniaturas_bajas/archivo/'
@@ -164,6 +165,9 @@ CFG = {
 CFG['23f_color'] = dict(CFG['23f'], color=True, neutro=True, sat=1.25)
 CFG['republica_bandera'] = dict(CFG['republica'], foto='jobs/miniaturas_bajas/ai_free/mb_bandera.jpg', foco=(0.62, 0.35))
 CFG['23f_bn'] = dict(CFG['23f'], contraste=1.2)
+
+CFG['checas_rojo'] = dict(video='GtIzSJwvbnM', linea='Madrid, 1936 · las', palabra='CHECAS', caja='TERROR ROJO', acento=(213, 16, 28), texto_caja=BLANCO,
+    sub='DOCUMENTAL COMPLETO · LA NOCHE DE LAS CHECAS', foto=E + 'checas_retrato_terror.jpg', foco=(0.55, 0.45), x_foto=690, fundido=130, contraste=1.1)
 
 if __name__ == '__main__':
     ids = sys.argv[1:] or list(CFG)

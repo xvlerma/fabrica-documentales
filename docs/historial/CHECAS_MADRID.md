@@ -18,3 +18,5 @@
 - 11-12-2026: subtítulos .srt publicados en GtIzSJwvbnM; descripciones de los 5 Shorts de checas reapuntadas de 2B8X74NUoLE a GtIzSJwvbnM. Pendiente tras publicarse (15:00): «Vídeo relacionado» de los 5 Shorts y comentario fijado (el selector no lista vídeos programados).
 
 - 11-12-2026: miniatura elegida por Joaquín = variante «TERROR ROJO» (jobs/checas_madrid/miniatura/miniatura_checas_terror_rojo.jpg), puesta en GtIzSJwvbnM. La «FINAL Checas» del chat del 10-12 no se conservó en el repo.
+
+- 11-12-2026: miniatura definitiva = variante TERROR ROJO v2 (caja 728x144 y letras a proporciones Paracuellos): jobs/checas_madrid/miniatura/miniatura_checas_terror_rojo_v2.jpg, subida a GtIzSJwvbnM.

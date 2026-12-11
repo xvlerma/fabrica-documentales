@@ -22,3 +22,10 @@
 - 11-12-2026: miniatura definitiva = variante TERROR ROJO v2 (caja 728x144 y letras a proporciones Paracuellos): jobs/checas_madrid/miniatura/miniatura_checas_terror_rojo_v2.jpg, subida a GtIzSJwvbnM.
 
 - 11-12-2026 15:05: documental público; «Vídeo relacionado» de los 5 Shorts = GtIzSJwvbnM; comentario con pregunta abierta publicado y fijado.
+
+## 11-12-2026 17:00-17:30 · Publicación multiplataforma
+- Spotify for Creators: episodio publicado (MP3 propio, portada 1400×1400, descripción con capítulos nuevos y enlace a GtIzSJwvbnM).
+- YouTube Podcast: GtIzSJwvbnM añadido a la lista «DocuVox | Documentales sonoros» (Pódcast).
+- TikTok: ya estaban los 5 Shorts (1 publicado, 4 programados 11/12/13 dic, IA ON). Subí por error un duplicado de «tres hombres» y lo eliminé (recuperable 30 días).
+- iVoox: formulario completo (título, descripción, portada, IA=Sí, etiquetas); pendiente solo la casilla de términos y Publicar (esperando ok de Joaquín).
+- Medición a 48 h y 7 días pendiente.

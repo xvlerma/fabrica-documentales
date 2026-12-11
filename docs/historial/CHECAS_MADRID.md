@@ -20,3 +20,5 @@
 - 11-12-2026: miniatura elegida por Joaquín = variante «TERROR ROJO» (jobs/checas_madrid/miniatura/miniatura_checas_terror_rojo.jpg), puesta en GtIzSJwvbnM. La «FINAL Checas» del chat del 10-12 no se conservó en el repo.
 
 - 11-12-2026: miniatura definitiva = variante TERROR ROJO v2 (caja 728x144 y letras a proporciones Paracuellos): jobs/checas_madrid/miniatura/miniatura_checas_terror_rojo_v2.jpg, subida a GtIzSJwvbnM.
+
+- 11-12-2026 15:05: documental público; «Vídeo relacionado» de los 5 Shorts = GtIzSJwvbnM; comentario con pregunta abierta publicado y fijado.

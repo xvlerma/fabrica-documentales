@@ -1,5 +1,14 @@
 {
  "id": "checas_madrid",
+ "recordatorio_suscripcion": {
+  "activar": true,
+  "max_plano": 20.0,
+  "mitad": false,
+  "cierre": false,
+  "audio_larga": "jobs/checas_madrid/voces/recordatorio_larga.mp3",
+  "texto_larga": "Perdone la pausa. Si le está gustando, suscríbase y active la campanita: somos un canal pequeño y nos ayuda mucho. Y ahora, volvamos a la historia.",
+  "permitir_marcador": true
+ },
  "title": "Las checas de Madrid: la noche que vinieron a buscarme (1936)",
  "channel": "DocuVox",
  "stage": "render",
@@ -156,31 +165,43 @@
     },
     {
      "ai": "jobs/checas_madrid/ai/b01_ra_butaca.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Este cuaderno"
     },
     {
      "ai": "jobs/checas_madrid/ai/c01_calle_coche_noche.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Yo era periodista"
     },
     {
      "ai": "jobs/checas_madrid/ai/k01_ra_foto_manos.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Vi cosas que no pude publicar"
     },
     {
      "ai": "jobs/checas_madrid/ai/c05_ra_retrato.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Uno estaba allí para morir"
     },
     {
      "ai": "jobs/checas_madrid/ai/c02_ra_manos_cuaderno.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Lo que voy a contarles"
     },
     {
      "ai": "jobs/checas_madrid/ai/b03_to_coche.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Otro, porque no tuvo valor"
     },
     {
      "ai": "jobs/checas_madrid/ai/b02_rj_puerta.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Y el tercero"
+    },
+    {
+     "ai": "jobs/checas_madrid/ai/k02_ra_ventana_lluvia.jpg",
+     "rec": "Ilustración",
+     "at": "cuánto hubo de verdad"
     }
    ],
    "gap": 1.1
@@ -197,27 +218,33 @@
     },
     {
      "ai": "jobs/checas_madrid/ai/c07_reparto_armas.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "El Gobierno había repartido armas"
     },
     {
      "ai": "jobs/checas_madrid/ai/c11_barricada.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Cuando terminó el combate"
     },
     {
      "ai": "jobs/checas_madrid/ai/c08_camion_milicianos.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "en cada barrio"
     },
     {
      "ai": "jobs/checas_madrid/ai/c10_ministerio_caos.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "La policía no se fiaba"
     },
     {
      "ai": "jobs/checas_madrid/ai/c12_mujer_balcon.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Detenían"
     },
     {
      "ai": "jobs/checas_madrid/ai/b09_alcala.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "El propio Gobierno"
     }
    ],
    "gap": 1.1
@@ -239,23 +266,33 @@
     },
     {
      "ai": "jobs/checas_madrid/ai/d01_ma_hija_reloj.jpg",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/checas_madrid/ai/d02_lavapies_vecinos.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Le gustaban los relojes"
     },
     {
      "ai": "jobs/checas_madrid/ai/b05_familia_cocina.jpg",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/checas_madrid/ai/c04_pendulo.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Tenía una hija de doce años"
     },
     {
      "ai": "jobs/checas_madrid/ai/d07_pilar_espera.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Y una mujer, Pilar"
+    },
+    {
+     "ai": "jobs/checas_madrid/ai/d02_lavapies_vecinos.jpg",
+     "rec": "Ilustración",
+     "at": "En agosto, la guerra"
+    },
+    {
+     "ai": "jobs/checas_madrid/ai/c04_pendulo.jpg",
+     "rec": "Ilustración",
+     "at": "Se hablaba por lo bajo"
+    },
+    {
+     "ai": "jobs/checas_madrid/ai/c10_ministerio_caos.jpg",
+     "rec": "Ilustración",
+     "at": "política de Lenin"
     }
    ],
    "gap": 0.6
@@ -338,51 +375,71 @@
    "url": "jobs/checas_madrid/voces/v07.mp3",
    "shots": [
     {
-     "card": {
-      "type": "kw",
-      "word": "COMITÉ PROVINCIAL DE INVESTIGACIÓN PÚBLICA",
-      "sub": "Madrid · agosto de 1936 · sede en Fomento, 9"
-     }
-    },
-    {
      "ai": "jobs/checas_madrid/ai/d08_despacho_oficial.jpg",
      "rec": "Ilustración"
     },
     {
+     "card": {
+      "type": "kw",
+      "word": "COMITÉ PROVINCIAL DE INVESTIGACIÓN PÚBLICA",
+      "sub": "Madrid · agosto de 1936 · sede en Fomento, 9"
+     },
+     "at": "Comité Provincial de Investigación"
+    },
+    {
      "ai": "jobs/checas_madrid/ai/d09_fachada_bellas_artes.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Su primera sede"
     },
     {
      "ai": "jobs/checas_madrid/ai/c06_avenida_atardecer.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Después se trasladó"
     },
     {
      "ai": "jobs/checas_madrid/ai/d10_pasillo_fomento.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "una casa de la calle"
     },
     {
      "ai": "jobs/checas_madrid/ai/d11_coches_negros.jpg",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/checas_madrid/ai/d12_fichero.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "A Fomento se le atribuyen"
     },
     {
      "ai": "jobs/checas_madrid/ai/d13_mapa_pinchos.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Hubo unos doscientos"
     },
     {
      "ai": "jobs/checas_madrid/ai/d14_brigada_puno.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "La de García Atadell"
     },
     {
      "ai": "jobs/checas_madrid/ai/b10_sala_sombra.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Durante mucho tiempo"
+    },
+    {
+     "ai": "jobs/checas_madrid/ai/d08_despacho_oficial.jpg",
+     "rec": "Ilustración",
+     "at": "la burocracia del Partido"
+    },
+    {
+     "ai": "jobs/checas_madrid/ai/d10_pasillo_fomento.jpg",
+     "rec": "Ilustración",
+     "at": "Lo fusilaron"
+    },
+    {
+     "ai": "jobs/checas_madrid/ai/d12_fichero.jpg",
+     "rec": "Ilustración",
+     "at": "las fichas del Ministerio"
     },
     {
      "ai": "jobs/checas_madrid/ai/g01_fomento_noche.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Esto no era una turba"
     }
    ],
    "gap": 1.6
@@ -420,12 +477,13 @@
    "url": "jobs/checas_madrid/voces/v10.mp3",
    "shots": [
     {
-     "ai": "jobs/checas_madrid/ai/e03_to_fusil.jpg",
+     "ai": "jobs/checas_madrid/ai/e04_to_coche_detenido.jpg",
      "rec": "Ilustración"
     },
     {
-     "ai": "jobs/checas_madrid/ai/e04_to_coche_detenido.jpg",
-     "rec": "Ilustración"
+     "ai": "jobs/checas_madrid/ai/e03_to_fusil.jpg",
+     "rec": "Ilustración",
+     "at": "Le dieron un fusil"
     }
    ],
    "gap": 1.1
@@ -455,11 +513,18 @@
     },
     {
      "ai": "jobs/checas_madrid/ai/e07_to_cama.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Porque no volver"
     },
     {
      "ai": "jobs/checas_madrid/ai/e11_to_lista.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "en los juicios de la posguerra"
+    },
+    {
+     "ai": "jobs/checas_madrid/ai/e05_to_nauseas.jpg",
+     "rec": "Ilustración",
+     "at": "Algunos decían"
     }
    ],
    "gap": 2.4
@@ -490,12 +555,14 @@
      "rec": "Ilustración"
     },
     {
-     "ai": "jobs/checas_madrid/ai/f02_le_sello.jpg",
-     "rec": "Ilustración"
+     "ai": "jobs/checas_madrid/ai/b04_le_despacho.jpg",
+     "rec": "Ilustración",
+     "at": "De pronto"
     },
     {
-     "ai": "jobs/checas_madrid/ai/b04_le_despacho.jpg",
-     "rec": "Ilustración"
+     "ai": "jobs/checas_madrid/ai/f02_le_sello.jpg",
+     "rec": "Ilustración",
+     "at": "un sello"
     }
    ],
    "gap": 1.1
@@ -512,7 +579,8 @@
     },
     {
      "ai": "jobs/checas_madrid/ai/f08_le_sonrisa.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Después me di cuenta"
     }
    ],
    "gap": 0.8
@@ -529,14 +597,16 @@
     },
     {
      "ai": "jobs/checas_madrid/ai/f05_le_perfil.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Y es el que más te asusta"
     },
     {
      "ai": "jobs/checas_madrid/ai/f07_dedos.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Pero conviene decir también lo contrario"
     }
    ],
-   "gap": 2.0
+   "gap": 1.2
   },
   {
    "k": "B",
@@ -555,11 +625,13 @@
     },
     {
      "ai": "jobs/checas_madrid/ai/g05_pasillo_oscuro.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Entré con mi carné"
     },
     {
      "ai": "jobs/checas_madrid/ai/f06_pasillo_zapatos.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Lo primero que vi"
     }
    ],
    "gap": 1.1
@@ -589,11 +661,13 @@
     },
     {
      "ai": "jobs/checas_madrid/ai/f09_le_pasillo.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Dentro estaba Leandro"
     },
     {
      "ai": "jobs/checas_madrid/ai/k03_rj_cuaderno_noche.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Esperé media hora"
     }
    ],
    "gap": 0.8
@@ -623,7 +697,8 @@
     },
     {
      "ai": "jobs/checas_madrid/ai/e09_fusil_gorra.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Quien lo conseguía"
     }
    ],
    "gap": 1.1
@@ -681,7 +756,8 @@
     },
     {
      "ai": "jobs/checas_madrid/ai/h03_to_volante_ojos.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Yo no podía mirarle"
     }
    ],
    "gap": 0.6
@@ -734,36 +810,48 @@
    "url": "jobs/checas_madrid/voces/v26.mp3",
    "shots": [
     {
-     "ai": "jobs/checas_madrid/ai/i01_gobierno_valencia.jpg",
+     "ai": "jobs/checas_madrid/ai/i03_defensor_trinchera.jpg",
      "rec": "Ilustración"
+    },
+    {
+     "ai": "jobs/checas_madrid/ai/i01_gobierno_valencia.jpg",
+     "rec": "Ilustración",
+     "at": "El seis, el Gobierno"
     },
     {
      "ai": "jobs/checas_madrid/ai/i02_junta_defensa.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "La defensa de la capital"
     },
     {
      "ai": "jobs/checas_madrid/ai/g06_amanecer_camion.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "El siete de noviembre"
     },
     {
      "ai": "jobs/checas_madrid/ai/e04_to_coche_detenido.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "subidos a autobuses"
     },
     {
      "ai": "jobs/checas_madrid/ai/h02_convoy.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Los llevaron a Paracuellos"
     },
     {
      "ai": "jobs/checas_madrid/ai/h04_paisaje_alba.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Los historiadores aún discuten"
+    },
+    {
+     "ai": "jobs/checas_madrid/ai/i02_junta_defensa.jpg",
+     "rec": "Ilustración",
+     "at": "que fuera Santiago Carrillo"
     },
     {
      "ai": "jobs/checas_madrid/ai/h05_arroyo_sombreros.jpg",
-     "rec": "Ilustración"
-    },
-    {
-     "ai": "jobs/checas_madrid/ai/i03_defensor_trinchera.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "Lo que no se discute"
     },
     {
      "card": {
@@ -791,16 +879,19 @@
      "rec": "Ilustración"
     },
     {
-     "ai": "jobs/checas_madrid/ai/j02_angel_multitud.jpg",
-     "rec": "Ilustración"
+     "ai": "jobs/checas_madrid/ai/b09_alcala.jpg",
+     "rec": "Ilustración",
+     "at": "inspector de Prisiones"
     },
     {
-     "ai": "jobs/checas_madrid/ai/b09_alcala.jpg",
-     "rec": "Ilustración"
+     "ai": "jobs/checas_madrid/ai/j02_angel_multitud.jpg",
+     "rec": "Ilustración",
+     "at": "una multitud quiso asaltar"
     },
     {
      "ai": "jobs/checas_madrid/ai/j03_presos_salen.jpg",
-     "rec": "Ilustración"
+     "rec": "Ilustración",
+     "at": "y no entraron"
     }
    ],
    "gap": 2.0
@@ -936,6 +1027,5 @@
    ],
    "gap": 1.1
   }
- ],
- "rev": 2
+ ]
 }

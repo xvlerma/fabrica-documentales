@@ -243,3 +243,8 @@ En el repositorio, con ficha (composición y grabación comprobadas por separado
 "fuente": "wikimedia", "title", "credit", "license", "page", "revisado": true}`; elegir la entrada con `fabrica/escucha.py`.
 Falla (†1946) no es dominio público en España hasta el 1-1-2027; Turina (†1949), hasta 2030.
 Efectos y ambientes aprobados: `assets/sfx/ej18d/` (Freesound CC0, ficha al lado). Para buscar más: Freesound por API desde Actions.
+
+## Recordatorio de suscripción: dónde se enchufa el diseño (11-12-2026)
+Clip de la capa (vídeo con alfa .mov/.webm, o fondo croma con `"croma": "00FF00"`), 1920×1080, 25 fps; versión larga ≈6 s y corta ≈4 s. Se sustituye **sin cambiar código** dejando los archivos en
+`assets/recordatorio/larga.mov` y `assets/recordatorio/corta.mov` (o con `clip_larga`/`clip_corta` en job.json). Mientras no existan se usa `assets/recordatorio/marcador_provisional.mov` (generado con
+`python3 fabrica/recordatorio.py marcador`; no es el diseño y el render lo rechaza salvo `"permitir_marcador": true`). Audio: `assets/recordatorio/larga.mp3` / `corta.mp3` o `jobs/<id>/voces/recordatorio_*.mp3`. Lógica en `docs/PRODUCCION.md`.

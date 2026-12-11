@@ -420,6 +420,60 @@ def _():
     return ok, 'enlazada desde CLAUDE.md y 0.7/0.9/0.11/1.4/1.6' if ok else f'faltan: {falta}'
 
 
+def _rec_plan(minutos, **conf):
+    import recordatorio as REC, importlib; sys.path.insert(0, 'tests/regresion'); import gen_recordatorio as G
+    d = tempfile.mkdtemp(); G.job(minutos, d); j = json.load(open(f'{d}/rec_{minutos}min/job.json'))
+    j['recordatorio_suscripcion'].update(conf); ap, av = REC.planifica(j, j['units']); L, D = REC.linea(j, j['units']); shutil.rmtree(d); return j, ap, av, D
+
+
+@check('R36', 'BLOQUEANTE', 'Recordatorio de suscripción: cae donde corresponde en jobs de 8, 18 y 35 min (ventana 15-25 %, cierre, mitad solo >30 min, separación 4 min)')
+def _():
+    det = []; ok = True
+    for m in (8, 18, 35):
+        j, ap, av, D = _rec_plan(m); ids = [x['id'] for x in ap]; p = ap[0]
+        lo, hi = max(.15 * D, 90), min(.25 * D, 600)
+        ok &= ids == (['primera', 'mitad', 'cierre'] if m == 35 else ['primera', 'cierre']) and lo - 5 <= p['t'] <= hi + 5
+        ok &= all(q['t'] - (a['t'] + a['d']) >= 240 for a, q in zip(ap, ap[1:])) and (D - ap[-1]['t']) <= 45
+        det.append(f'{m} min→{[(x["id"], round(x["t"])) for x in ap]}')
+    return ok, ' · '.join(det)
+
+
+@check('R37', 'BLOQUEANTE', 'Recordatorio: respeta fronteras prohibidas (frase clave, rótulo debajo, "recordatorio": "no"), se puede desactivar y fijar a mano')
+def _():
+    import recordatorio as REC
+    j, ap, _, D = _rec_plan(18); pos = ap[0]['pos']
+    j2 = json.loads(json.dumps(j)); j2['units'][pos - 1]['clave'] = True; a2, _ = REC.planifica(j2, j2['units'])
+    j3 = json.loads(json.dumps(j)); j3['units'][pos - 1]['shots'][-1]['lt'] = ['Nombre']; a3, _ = REC.planifica(j3, j3['units'])
+    j4 = json.loads(json.dumps(j)); j4['recordatorio_suscripcion']['activar'] = False; u4, a4, _ = REC.insertar(j4, j4['units'])
+    j5 = json.loads(json.dumps(j)); j5['recordatorio_suscripcion']['tiempos'] = {'primera': 600}; a5, _ = REC.planifica(j5, j5['units'])
+    ok = a2[0]['pos'] != pos and a3[0]['pos'] != pos and not a4 and len(u4) == len(j['units']) and abs(a5[0]['t'] - 600) < 45
+    return ok, f'clave→{a2[0]["pos"]}≠{pos}, rótulo→{a3[0]["pos"]}, desactivado→{len(a4)}, manual→{a5[0]["t"]:.0f}s'
+
+
+@check('R38', 'BLOQUEANTE', 'Recordatorio: los controles bloquean fuera de ventana, separación escasa, solape con rótulo y sin locución en render; y la capa entra y sale en su segundo')
+def _():
+    import recordatorio as REC
+    c = REC.conf(dict(recordatorio_suscripcion=True)); ap = lambda t, i='primera', **k: {**dict(id=i, t=t, d=6, locucion=True, provisional=False, problemas=[]), **k}
+    b1, _ = REC.comprueba(c, [ap(400), ap(560, 'cierre')], 600); b2, _ = REC.comprueba(c, [ap(100), ap(200, 'cierre')], 600)
+    b3, _ = REC.comprueba(c, [ap(100, problemas=['solape'])], 600); b4, _ = REC.comprueba(c, [dict(ap(100), locucion=False)], 600, estricto=True)
+    d = tempfile.mkdtemp(); rec = dict(at=2.0, d=3.0, clip=REC.PROVISIONAL, croma=None, version='larga', sha='x'); ch, last, ent = REC.filtro(rec, 1, 640, 360, 25, 'b0')
+    r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'lavfi', '-i', 'color=c=0x888888:s=640x360:r=25:d=7', *ent, '-filter_complex', '[0:v]format=yuv420p[b0]' + ch + f';[{last}]null[v]', '-map', '[v]', '-frames:v', '175', f'{d}/o.mp4'], capture_output=True, text=True)
+    def oscuro(t):
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-ss', str(t), '-i', f'{d}/o.mp4', '-frames:v', '1', '-vf', 'crop=200:20:220:290,format=gray', '-f', 'rawvideo', f'{d}/p.raw'])
+        b = open(f'{d}/p.raw', 'rb').read(); return sum(x for x in b) / len(b)
+    antes, durante, despues = oscuro(1.8), oscuro(3.5), oscuro(5.3); shutil.rmtree(d)
+    ok = bool(b1) and bool(b2) and bool(b3) and bool(b4) and durante < antes - 20 and abs(despues - antes) < 8
+    return ok, f'bloqueos {len(b1)}/{len(b2)}/{len(b3)}/{len(b4)} · brillo antes/durante/después {antes:.0f}/{durante:.0f}/{despues:.0f}'
+
+
+@check('R39', 'BLOQUEANTE', 'Recordatorio: el ensayo de un job de 8 min lo coloca, deja out/mezcla.json con la sección y la revisión lo lee')
+def _():
+    sys.path.insert(0, 'tests/regresion'); import gen_recordatorio as G
+    d = tempfile.mkdtemp(); G.job(8, d); r = run('fabrica/ensayo.py', f'{d}/rec_8min'); m = json.load(open('/tmp/ensayo_out/mezcla.json')); shutil.rmtree(d)
+    ok = r.returncode == 0 and 'RECORDATORIO «primera»' in r.stdout and len(m.get('recordatorio_suscripcion', [])) == 2
+    return ok, r.stdout.strip().splitlines()[-1] if r.stdout.strip() else r.stderr[-200:]
+
+
 if __name__ == '__main__':
     inf = sys.argv[sys.argv.index('--informe') + 1] if '--informe' in sys.argv else None
     L = ['REGRESIÓN DE LA FÁBRICA · ' + time.strftime('%Y-%m-%d %H:%M'), '']

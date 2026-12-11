@@ -132,7 +132,7 @@ def auditoria(edl, root='.'):
         if abs(gap) > 0.15: huecos.append((a.get('n'), round(gap, 2)))
     if huecos: f.append(f"{len(huecos)} huecos/solapes en la línea de tiempo (plano, segundos): {huecos[:6]}")
     cortos = [s.get('n') for s in E if s['d'] < 0.6]
-    largos = [(s.get('n'), round(s['d'])) for s in E if s['d'] > 14 and not (s['spec'].get('card') or {}).get('type') and not s['spec'].get('sync')]
+    largos = [(s.get('n'), round(s['d'])) for s in E if s['d'] > 14 and not (s['spec'].get('card') or {}).get('type') and not s['spec'].get('sync') and not (s['spec'].get('recordatorio') and s['d'] <= 20)]
     if cortos: f.append(f"planos de menos de 0,6 s (parpadeo): {cortos[:8]}")
     if largos: f.append(f"planos de más de 14 s sobre un mismo recurso (se hacen pesados): {largos[:8]}")
     falt = []
@@ -512,6 +512,10 @@ def evalua_global(job, edl, perfil=None, theme=None, quiet=False):
     from datetime import datetime
     job = job.rstrip('/')
     r, fallos, acc = revisa(job, edl, perfil, None, None, theme)
+    try:
+        import recordatorio as _REC  # recordatorio de suscripción: posición en la ventana, solapes, separación y locución (no cuenta como tarjeta ni como repetición)
+        fallos = list(fallos) + _REC.revision(job)
+    except ImportError: pass
     D = REVISION_DETALLE; no_eval = (D.get('rotulos') or {}).get('no_evaluable')
     h = huella_montaje(job, edl)
     base = dict(alcance='global', desde=None, hasta=None, huella=h['huella'], planos_revisados=h['planos'], recursos_con_archivo=h['recursos_con_archivo'],

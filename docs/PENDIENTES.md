@@ -65,3 +65,8 @@ de Joaquín en 0.8 (voces).
 - Calvo Sotelo PUBLICADO (7-12-2026 11:56, https://youtu.be/EyPx38vy68o). Mediciones de Fase 1: 48 h el 9-12, 7 días el 14-12, 28 días el 4-1-2027. Sin hacer (fuera de la orden): pantalla final, listas, comentario fijado, Shorts, pódcast y otras plataformas. Pendiente técnico: que la fábrica localice por código un vídeo ya subido (registro `publicacion/youtube.json`) antes de cualquier transferencia.
 - **Entregas privadas (7-12-2026):** Octubre de 1934 (`S2UaMzpT0U0`) y reedición de Cortés (`PaxfpwLWxx4`) subidas PRIVADAS, sin programar; la Cortés antigua (`IoV-Rn8qoTs`) sigue pública e intacta. Faltan pantalla final, listas, comentario fijado, Shorts y plataformas. Estreno, visibilidad pública y transición de la antigua: orden de Joaquín. Detalle y plan: `docs/historial/ENTREGA_PRIVADA_OCTUBRE1934_CORTES_REED.md`.
 - Los puntos aún vigentes de `docs/PENDIENTES_EJ18.md` (contraste de temas, jobs antiguos con URLs temporales, jitter de sincronía).
+
+## Recordatorio de suscripción (11-12-2026)
+- **Hecho:** lógica de colocación, locución como bloque propio, capa sobre el plano sin cortar la imagen, controles en pre-vuelo/ensayo/revisión y `mezcla.json`; regresión R36-R39 (8, 18 y 35 min).
+- **Pendiente (Joaquín):** diseño final del clip (larga ≈6 s, corta ≈4 s) en `assets/recordatorio/` y audio con la voz del narrador de cada documental (`recordatorio_larga.mp3`, `_corta.mp3`). Hasta entonces el render rechaza el marcador provisional.
+- **Pendiente (previo):** R22 falla desde antes (21 workflows activos, máx. 12): archivar los pruebas/puntuales en `.github/workflows_archivo/`.

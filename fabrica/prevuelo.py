@@ -79,6 +79,15 @@ def main():
         for i, t, ty, at in malos: print(f'✗ tarjeta «{ty}» no existe en este motor: unidad {i}, {t}, frase «{at}»')
         print('tipos disponibles:', ', '.join(kinds)); rc = 1 if malos else 0
         if not malos: print('TARJETAS: todas las que pide el job existen')
+    elif cmd == 'recordatorio':  # recordatorio de suscripción: posición, solapes, separación y locución (estimado, sin audio del montaje)
+        import recordatorio as R
+        if not R.conf(job): print('RECORDATORIO: no activado en este job'); return 0
+        estricto = '--render' in sys.argv
+        med, b, a, D = R.estimado(job, [u for u in job['units'] if not u.get('recordatorio')], jd, estricto)
+        for x in med: print(f'  recordatorio «{x["id"]}»: {x["t"]:.0f} s de {D:.0f} s ({x["t"]/D*100:.0f} %) · locución {"sí" if x["locucion"] else "NO"} · clip {"PROVISIONAL" if x["provisional"] else "final"}')
+        for x in b: print('✗', x)
+        for x in a: print('·', x)
+        rc = 1 if b else 0; print('RECORDATORIO:', 'BLOQUEA' if b else 'correcto')
     elif cmd == 'audio':
         lf = job.get('locucion_fija'); ref_p = (sys.argv[sys.argv.index('--ref') + 1] if '--ref' in sys.argv else (lf or {}).get('ref'))
         tol = float(sys.argv[sys.argv.index('--tol') + 1]) if '--tol' in sys.argv else (lf or {}).get('tol', 0.15)
@@ -101,6 +110,11 @@ def exige(job_dir, job, audio_tambien=True):
     if malos:
         det = '; '.join(f'«{ty}» en unidad {i}, {t}, frase «{at}»' for i, t, ty, at in malos)
         raise SystemExit(f'PRE-VUELO tarjetas: este motor no tiene {len(malos)} tarjeta(s) que pide el job: {det}')
+    if audio_tambien:  # recordatorio de suscripción: en el render exige locución y diseño final (en casting solo avisa)
+        import recordatorio as R
+        if R.conf(job):
+            _, b, _, _ = R.estimado(job, [u for u in job['units'] if not u.get('recordatorio')], job_dir, True)
+            if b: raise SystemExit('PRE-VUELO recordatorio de suscripción: ' + '; '.join(b))
     lf = job.get('locucion_fija')
     if lf and audio_tambien:
         p, m = audio(job, json.load(open(lf['ref'])), lf.get('tol', 0.15))

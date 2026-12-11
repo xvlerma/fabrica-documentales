@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np, librosa, soundfile as sf
 from PIL import Image, ImageFilter, ImageEnhance
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import puertas as PU, sources as SRC, cards as CARDS, parallax as PX, align as AL, licencias as LIC
+import puertas as PU, sources as SRC, cards as CARDS, parallax as PX, align as AL, licencias as LIC, recordatorio as REC
 
 SR, FPS, W, H = 44100, 25, 1920, 1080
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -254,6 +254,7 @@ def mix_audio(A, extra, out):
                    musica_en_pausas_db=round(float(np.median(br_[sil & (br_ > -60)])) if (sil & (br_ > -60)).any() else -99, 1),
                    respiros=len(A.get('respiros', [])), respiros_s=round(sum(d for _, d in A.get('respiros', [])), 1),
                    ducking=bool(dk))
+        if A.get('recordatorios') is not None: rep['recordatorio_suscripcion'] = [dict(id=x['id'], version=x['version'], t=x['t'], d=x['d'], locucion=x['locucion'], clip=x['clip'], provisional=x['provisional']) for x in A['recordatorios']]
         json.dump(rep, open(os.path.join(os.path.dirname(out), 'mezcla.json'), 'w'), indent=1)
         MEZCLA.update(rep); log('   mezcla:', rep)
     except Exception as e: log('  aviso informe de mezcla:', e)
@@ -352,6 +353,9 @@ def build_edl(job, U, A):
     for j, e in enumerate(tl):
         nxt = tl[j + 1]['t'] if j + 1 < len(tl) else A['end'] + 3
         t, d, i = e['t'], nxt - e['t'], e['i']
+        if U[i].get('recordatorio'):  # recordatorio de suscripción: la imagen no se corta, el plano anterior continúa (la capa se pega después)
+            if shots: shots[-1]['d'] += d
+            continue
         if e['k'] == 'S': pend = (t, d); continue
         if pend: t, d = pend[0], d + pend[1]; pend = None
         specs = U[i].get('shots') or [{'card': {'type': 'title', 'title': job.get('channel', ''), 'sub': job.get('title', '')}}]
@@ -386,6 +390,7 @@ def build_edl_sync(job, U, A):
     for j, e in enumerate(tl):
         nxt = tl[j + 1]['t'] if j + 1 < len(tl) else A['end'] + 3
         t, d, i = e['t'], nxt - e['t'], e['i']
+        if U[i].get('recordatorio'): continue  # recordatorio de suscripción: sin plano propio; el anterior continúa y la capa se pega abajo (REC.capas)
         if e['k'] == 'S': pend = (t, d); continue
         if pend: t, d = pend[0], d + pend[1]; pend = None
         u = U[i]
@@ -446,6 +451,7 @@ def build_edl_sync(job, U, A):
                                  gloss_dur=min(4.5, shots[k_]['d'] - at - 0.3))
     for s in shots:
         s['heard'] = ' '.join(w for (tw, w, _) in allw if s['t'] - 0.2 <= tw < s['t'] + s['d'])
+    REC.capas(job, U, A, shots, job.get('dir'))  # antes de partir planos largos: el plano bajo un recordatorio no se parte (la imagen no se corta)
     shots = parte_largos(shots, job)
     sync_report(job, shots, allw)
     return shots
@@ -464,7 +470,7 @@ def parte_largos(shots, job):
     out = []; hechas = 0
     for s_ in shots:
         sp = s_['spec']
-        if s_['d'] <= maxd or 'card' in sp or not s_.get('heard'):
+        if s_['d'] <= maxd or 'card' in sp or not s_.get('heard') or sp.get('recordatorio'):
             out.append(s_); continue
         frase = ' '.join(str(s_['heard']).split())
         if len(frase) < 28: out.append(s_); continue
@@ -511,7 +517,7 @@ def sync_report(job, shots, allw):
                 s['lt'] = None; s['spec'] = dict(s['spec'], lt=None)
         if 'card' in sp and sp['card'].get('type') == 'title' and s['k'] not in ('T', 'M') and not sp.get('at'):
             SYNC.append(f'plano {n} t={s["t"]:.1f}s: título dentro de una unidad de voz (usa una unidad T)')
-        if s['d'] > maxd and 'card' not in sp: SYNC.append(f'plano {n} t={s["t"]:.1f}s: dura {s["d"]:.1f} s; añade un plano o una tarjeta')
+        if s['d'] > maxd and 'card' not in sp and not sp.get('recordatorio'): SYNC.append(f'plano {n} t={s["t"]:.1f}s: dura {s["d"]:.1f} s; añade un plano o una tarjeta')
         c_ = sp.get('card') or {}
         if c_.get('type') == 'capitulo' and c_.get('title'):  # EJ18-D: el título desaparece y la voz lo repite enseguida
             e_ = s['t'] + s['d']; tk = [AL.norm(x) for x in re.split(r'[\s\-]+', c_['title']) if len(AL.norm(x)) > 3]
@@ -587,7 +593,7 @@ def sha_archivo(p):
     return _SHA[k]
 def _codigo_render():
     h = hashlib.sha256(); d = os.path.dirname(os.path.abspath(__file__))
-    for n in ('engine.py', 'cards.py', 'parallax.py', 'themes.json'):
+    for n in ('engine.py', 'cards.py', 'parallax.py', 'recordatorio.py', 'themes.json'):
         try: h.update(open(os.path.join(d, n), 'rb').read())
         except OSError: pass
     return h.hexdigest()
@@ -710,6 +716,8 @@ def render_shot(sh_, out, workdir):
     if BRAND.get('mosca') and R['kind'] != 'card':
         ins += ['-loop', '1', '-framerate', str(FPS), '-i', BRAND['mosca']]
         chain += f';[{last}][{k}:v]overlay=0:0:shortest=1[b{k}]'; last = f'b{k}'; k += 1
+    if sp.get('recordatorio'):  # capa del recordatorio de suscripción (diseño enchufado por ruta, ver recordatorio.py)
+        _ch, last, _in = REC.filtro(sp['recordatorio'], k, W, H, FPS, last); ins += _in; chain += _ch; k += 1
     chain += f';[{last}]' + (','.join(fx) if fx else 'null') + '[v]'
     cmd = ['ffmpeg', '-loglevel', 'error', '-y', *base, *ins, '-filter_complex', chain, '-map', '[v]', '-frames:v', str(N), '-r', str(FPS), *ENC, '-metadata', 'comment=fabrica_key:' + key, out + '.tmp.mp4']
     if gen is None: sh(cmd)
@@ -934,6 +942,8 @@ def run(job_dir):
     job = json.load(open(f'{job_dir}/job.json')); U = job['units']
     job.setdefault('dir', job_dir)  # para el informe de generadores IA en licencias_estado.txt
     out_dir = f'{job_dir}/out'; wd = '/tmp/fabrica_work'; os.makedirs(out_dir, exist_ok=True); os.makedirs(f'{wd}/shots', exist_ok=True)
+    U, _rec_ap, _rec_av = REC.insertar(job, U, job_dir); job['units'] = U  # recordatorio de suscripción: bloques de voz en su sitio (si el job lo activa)
+    for _a in _rec_av: log('  aviso recordatorio:', _a)
     import prevuelo; prevuelo.exige(job_dir, job, audio_tambien=job.get('stage') != 'cast')  # pre-vuelo: tarjetas y locución fija, antes de gastar render
     if not os.environ.get('FABRICA_PART') and job.get('stage') != 'cast':
         protege_entrega_previa(job_dir, job['id'], out_dir); escribe_entrega(out_dir, id=job['id'], estado='EN CURSO', mp4=None, inicio=time.strftime('%Y-%m-%dT%H:%M:%S'))
@@ -962,6 +972,10 @@ def run(job_dir):
     if job.get('anclas') and job.get('align'): ANC.ajusta_contadores(job, shots, CARDS, out_dir, log)
     escribe_sincronia(out_dir, shots, evaluada=bool(job.get('align')))
     log(f'   {len(shots)} planos')
+    _rb = REC.escribe(out_dir, A, job, A['end'] + 3)  # out/recordatorio.json: lo lee la revisión global
+    if _rb:
+        for _x in _rb[0]: log('  ✗ recordatorio:', _x)
+        for _x in _rb[1]: log('  · recordatorio:', _x)
     # PUERTA ANTI-REPETICIÓN (regla del creador, 2-12-2026): nunca el mismo clip o imagen dos veces seguidas.
     import revision as REV
     rep = REV.repeticiones([dict(t=x['t'], spec=x['spec']) for x in shots])

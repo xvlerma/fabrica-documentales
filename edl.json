@@ -1,0 +1,1292 @@
+[
+{
+"n": 0,
+"t": 0.0,
+"d": 8.1,
+"unit": 1,
+"heard": "Tengo ochenta y nueve años. Y todavía me despierto cuando oigo un motor parado delante de mi casa.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/k02_ra_ventana_lluvia.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 1,
+"t": 8.1,
+"d": 6.16,
+"unit": 1,
+"heard": "Este cuaderno lo escribí en Madrid, en el otoño de 1936.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/b01_ra_butaca.jpg",
+"rec": "Ilustración",
+"at": "Este cuaderno"
+}
+},
+{
+"n": 2,
+"t": 14.26,
+"d": 2.48,
+"unit": 1,
+"heard": "Yo era periodista.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c01_calle_coche_noche.jpg",
+"rec": "Ilustración",
+"at": "Yo era periodista"
+}
+},
+{
+"n": 3,
+"t": 16.74,
+"d": 12.8,
+"unit": 1,
+"heard": "Vi cosas que no pude publicar. Y conocí a tres hombres que, una misma noche, estuvieron en el mismo edificio... por razones muy distintas.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/k01_ra_foto_manos.jpg",
+"rec": "Ilustración",
+"at": "Vi cosas que no pude publicar"
+}
+},
+{
+"n": 4,
+"t": 29.54,
+"d": 3.2,
+"unit": 1,
+"heard": "Uno estaba allí para morir.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c05_ra_retrato.jpg",
+"rec": "Ilustración",
+"at": "Uno estaba allí para morir"
+}
+},
+{
+"n": 5,
+"t": 32.74,
+"d": 3.54,
+"unit": 1,
+"heard": "Otro, porque no tuvo valor para negarse.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/b03_to_coche.jpg",
+"rec": "Ilustración",
+"at": "Otro, porque no tuvo valor"
+}
+},
+{
+"n": 6,
+"t": 36.28,
+"d": 5.16,
+"unit": 1,
+"heard": "Y el tercero... porque le gustaba.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/b02_rj_puerta.jpg",
+"rec": "Ilustración",
+"at": "Y el tercero"
+}
+},
+{
+"n": 7,
+"t": 41.44,
+"d": 11.21,
+"unit": 1,
+"heard": "Lo que voy a contarles tiene un nombre. Los vencedores lo llamaron «el terror rojo». Los historiadores han discutido",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c02_ra_manos_cuaderno.jpg",
+"rec": "Ilustración",
+"at": "Lo que voy a contarles"
+}
+},
+{
+"n": 8,
+"t": 52.65,
+"d": 12.5,
+"unit": 1,
+"heard": "historiadores han discutido durante ochenta años cuánto hubo de verdad, quién lo ordenó, y hasta si merece ese nombre. Yo solo puedo decirles lo que vi. Y lo que después aprendí.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/k02_ra_ventana_lluvia.jpg",
+"rec": "Ilustración",
+"at": "cuánto hubo de verdad"
+}
+},
+{
+"n": 9,
+"t": 65.15,
+"d": 13.98,
+"unit": 2,
+"heard": "El diecisiete de julio de 1936 se sublevó el ejército en Marruecos. Dos días después, en Madrid, el golpe fracasó... pero con él se rompió algo más.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/b06_sol_julio.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 10,
+"t": 79.13,
+"d": 5.12,
+"unit": 2,
+"heard": "El Gobierno había repartido armas a los sindicatos para frenar a los militares.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c07_reparto_armas.jpg",
+"rec": "Ilustración",
+"at": "El Gobierno había repartido armas"
+}
+},
+{
+"n": 11,
+"t": 84.25,
+"d": 9.84,
+"unit": 2,
+"heard": "Cuando terminó el combate, las armas no volvieron. La policía no se fiaba del ejército, los jueces no se atrevían... y",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c11_barricada.jpg",
+"rec": "Ilustración",
+"at": "Cuando terminó el combate"
+}
+},
+{
+"n": 12,
+"t": 94.09,
+"d": 1.6,
+"unit": 2,
+"heard": "en cada barrio, en cada",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c08_camion_milicianos.jpg",
+"rec": "Ilustración",
+"at": "en cada barrio"
+}
+},
+{
+"n": 13,
+"t": 95.69,
+"d": 5.76,
+"unit": 2,
+"heard": "sindicato, surgió un comité que decía mandar en nombre de la revolución.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c10_ministerio_caos.jpg",
+"rec": "Ilustración",
+"at": "La policía no se fiaba"
+}
+},
+{
+"n": 14,
+"t": 101.45,
+"d": 13.44,
+"unit": 2,
+"heard": "Detenían. Registraban. Interrogaban. Y a veces, sin juicio, mataban. Los republicanos de orden, que los había, lo vieron enseguida.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c12_mujer_balcon.jpg",
+"rec": "Ilustración",
+"at": "Detenían"
+}
+},
+{
+"n": 15,
+"t": 114.89,
+"d": 15.96,
+"unit": 2,
+"heard": "El propio Gobierno intentó meter aquello en un cauce legal. Perdone la pausa. Si le está gustando, suscríbase y active la campanita: somos un canal pequeño y nos ayuda mucho. Y ahora, volvamos a la historia.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/b09_alcala.jpg",
+"rec": "Ilustración",
+"at": "El propio Gobierno",
+"recordatorio": {
+"at": 4.625,
+"d": 10.68,
+"clip": "assets/recordatorio/larga_checas.mov",
+"croma": null,
+"version": "larga",
+"sha": "28e7376f7f8f8f7f30e9"
+}
+}
+},
+{
+"n": 16,
+"t": 130.85,
+"d": 9.18,
+"unit": 5,
+"heard": "Matías Soler arreglaba relojes en una tienda de Lavapiés. No era de ningún partido. Ni votaba, casi.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/b07_puerta_taller.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 17,
+"t": 140.03,
+"d": 6.18,
+"unit": 5,
+"heard": "Le gustaban los relojes porque eran lo único que hacía exactamente lo que prometía.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d01_ma_hija_reloj.jpg",
+"rec": "Ilustración",
+"at": "Le gustaban los relojes"
+}
+},
+{
+"n": 18,
+"t": 146.21,
+"d": 2.3,
+"unit": 5,
+"heard": "Tenía una hija de doce años.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/b05_familia_cocina.jpg",
+"rec": "Ilustración",
+"at": "Tenía una hija de doce años"
+}
+},
+{
+"n": 19,
+"t": 148.51,
+"d": 5.52,
+"unit": 5,
+"heard": "Y una mujer, Pilar, que le guardaba la cena hasta las diez.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d07_pilar_espera.jpg",
+"rec": "Ilustración",
+"at": "Y una mujer, Pilar"
+}
+},
+{
+"n": 20,
+"t": 154.03,
+"d": 9.06,
+"unit": 5,
+"heard": "En agosto, la guerra ya no era una noticia. Era una ausencia: los vecinos que no volvían a casa.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d02_lavapies_vecinos.jpg",
+"rec": "Ilustración",
+"at": "En agosto, la guerra"
+}
+},
+{
+"n": 21,
+"t": 163.09,
+"d": 7.44,
+"unit": 5,
+"heard": "Se hablaba por lo bajo de las «checas». La palabra venía de Rusia, de la Cheka, la policía",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c04_pendulo.jpg",
+"rec": "Ilustración",
+"at": "Se hablaba por lo bajo"
+}
+},
+{
+"n": 22,
+"t": 170.53,
+"d": 8.16,
+"unit": 5,
+"heard": "política de Lenin. En España la usó primero la propaganda de los sublevados... y se quedó.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c10_ministerio_caos.jpg",
+"rec": "Ilustración",
+"at": "política de Lenin"
+}
+},
+{
+"n": 23,
+"t": 178.69,
+"d": 1.6,
+"unit": 6,
+"heard": "¿Quién es? Era una denuncia.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d06_sombrero_calle.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 24,
+"t": 180.29,
+"d": 6.79,
+"unit": 7,
+"heard": "denuncia. Anónima. Alguien había escrito que Matías Soler era «desafecto».",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d04_carta_anonima.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 25,
+"t": 187.08,
+"d": 7.29,
+"unit": 7,
+"heard": "No supo nunca quién. Puede que un vecino. Puede que un cliente que le debía dinero.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c03_tres_ventanas.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 26,
+"t": 194.37,
+"d": 2.9,
+"unit": 8,
+"heard": "Vuelvo enseguida. Es un trámite.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d05_despedida_puerta.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 27,
+"t": 197.27,
+"d": 4.6,
+"unit": 9,
+"heard": "No volvió esa noche.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d07_pilar_espera.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 28,
+"t": 201.87,
+"d": 3.5,
+"unit": 10,
+"heard": "",
+"spec": {
+"ai": "jobs/checas_madrid/ai/e06_to_espejo.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 29,
+"t": 205.37,
+"d": 7.36,
+"unit": 12,
+"heard": "El cuatro de agosto, el director general de Seguridad, Manuel Muñoz, creó un organismo para ordenar aquel caos: el",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d08_despacho_oficial.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 30,
+"t": 212.73,
+"d": 7.74,
+"unit": 12,
+"heard": "el Comité Provincial de Investigación Pública. Un comité oficial, con el visto bueno del ministro de la Gobernación.",
+"spec": {
+"card": {
+"type": "kw",
+"word": "COMITÉ PROVINCIAL DE INVESTIGACIÓN PÚBLICA",
+"sub": "Madrid · agosto de 1936 · sede en Fomento, 9"
+},
+"at": "Comité Provincial de Investigación"
+}
+},
+{
+"n": 31,
+"t": 220.47,
+"d": 3.22,
+"unit": 12,
+"heard": "Su primera sede fue el Círculo de Bellas Artes.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d09_fachada_bellas_artes.jpg",
+"rec": "Ilustración",
+"at": "Su primera sede"
+}
+},
+{
+"n": 32,
+"t": 223.69,
+"d": 3.24,
+"unit": 12,
+"heard": "Después se trasladó a Alcalá cuarenta, y más tarde a",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c06_avenida_atardecer.jpg",
+"rec": "Ilustración",
+"at": "Después se trasladó"
+}
+},
+{
+"n": 33,
+"t": 226.93,
+"d": 5.8,
+"unit": 12,
+"heard": "una casa de la calle de Fomento. Allí quedó el nombre: «la checa de Fomento».",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d10_pasillo_fomento.jpg",
+"rec": "Ilustración",
+"at": "una casa de la calle"
+}
+},
+{
+"n": 34,
+"t": 232.73,
+"d": 8.82,
+"unit": 12,
+"heard": "A Fomento se le atribuyen más de dos mil ejecuciones. Historiadores como Fernando Cohnen sostienen que no fue la única ni la peor.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d11_coches_negros.jpg",
+"rec": "Ilustración",
+"at": "A Fomento se le atribuyen"
+}
+},
+{
+"n": 35,
+"t": 241.55,
+"d": 6.24,
+"unit": 12,
+"heard": "Hubo unos doscientos centros de este tipo en Madrid. Había brigadas aún más famosas.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d13_mapa_pinchos.jpg",
+"rec": "Ilustración",
+"at": "Hubo unos doscientos"
+}
+},
+{
+"n": 36,
+"t": 247.79,
+"d": 3.52,
+"unit": 12,
+"heard": "La de García Atadell: cuarenta y ocho hombres.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d14_brigada_puno.jpg",
+"rec": "Ilustración",
+"at": "La de García Atadell"
+}
+},
+{
+"n": 37,
+"t": 251.31,
+"d": 9.14,
+"unit": 12,
+"heard": "Durante mucho tiempo se dijo que eran «incontrolados». El historiador Julius Ruiz demostró otra cosa: que la brigada nació por iniciativa de",
+"spec": {
+"ai": "jobs/checas_madrid/ai/b10_sala_sombra.jpg",
+"rec": "Ilustración",
+"at": "Durante mucho tiempo"
+}
+},
+{
+"n": 38,
+"t": 260.45,
+"d": 10.26,
+"unit": 12,
+"heard": "de la burocracia del Partido Socialista, para reforzar a la policía. Atadell huyó hacia Cuba en octubre, con el botín. Lo detuvieron en las Canarias.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d08_despacho_oficial.jpg",
+"rec": "Ilustración",
+"at": "la burocracia del Partido"
+}
+},
+{
+"n": 39,
+"t": 270.71,
+"d": 6.84,
+"unit": 12,
+"heard": "Lo fusilaron en julio de 1937. Y detrás de muchas detenciones había papeles:",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d10_pasillo_fomento.jpg",
+"rec": "Ilustración",
+"at": "Lo fusilaron"
+}
+},
+{
+"n": 40,
+"t": 277.55,
+"d": 6.42,
+"unit": 12,
+"heard": "las fichas del Ministerio de la Gobernación. Quien quería encontrarte, sabía dónde buscar.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d12_fichero.jpg",
+"rec": "Ilustración",
+"at": "las fichas del Ministerio"
+}
+},
+{
+"n": 41,
+"t": 283.97,
+"d": 5.28,
+"unit": 12,
+"heard": "Esto no era una turba. Era un sistema.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/g01_fomento_noche.jpg",
+"rec": "Ilustración",
+"at": "Esto no era una turba"
+}
+},
+{
+"n": 42,
+"t": 289.25,
+"d": 7.37,
+"unit": 13,
+"heard": "Tomás Vidal era chófer. Repartía pan. Un día lo pararon en la calle.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/e01_to_camion_pan.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 43,
+"t": 296.62,
+"d": 9.58,
+"unit": 14,
+"heard": "Me dijeron: «Tú sabes conducir. Te necesitamos». Yo dije que tenía mujer. Dijeron que por eso mismo.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/e02_to_parado.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 44,
+"t": 306.2,
+"d": 8.88,
+"unit": 15,
+"heard": "Así entró Tomás en el comité: sin ideas, sin odio, con un volante. Le dieron un coche incautado.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/e04_to_coche_detenido.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 45,
+"t": 315.08,
+"d": 11.87,
+"unit": 15,
+"heard": "Le dieron un fusil. Le dieron una consigna: «Lo que veas, no lo cuentes». Su tarea era llevar y traer. Sin preguntar adónde.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/e03_to_fusil.jpg",
+"rec": "Ilustración",
+"at": "Le dieron un fusil"
+}
+},
+{
+"n": 46,
+"t": 326.94,
+"d": 6.76,
+"unit": 16,
+"heard": "La primera noche que vi cómo les pegaban, me fui al coche... y vomité.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/e05_to_nauseas.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 47,
+"t": 333.71,
+"d": 2.42,
+"unit": 17,
+"heard": "Volvió a la mañana siguiente.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/e08_to_desayuno.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 48,
+"t": 336.13,
+"d": 4.7,
+"unit": 17,
+"heard": "Porque no volver significaba otra cosa. Después,",
+"spec": {
+"ai": "jobs/checas_madrid/ai/e07_to_cama.jpg",
+"rec": "Ilustración",
+"at": "Porque no volver"
+}
+},
+{
+"n": 49,
+"t": 340.83,
+"d": 4.76,
+"unit": 17,
+"heard": "en los juicios de la posguerra, muchos dirían lo mismo que Tomás.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/e11_to_lista.jpg",
+"rec": "Ilustración",
+"at": "en los juicios de la posguerra"
+}
+},
+{
+"n": 50,
+"t": 345.59,
+"d": 10.22,
+"unit": 17,
+"heard": "Algunos decían la verdad. Otros, no. Y ninguna de las dos cosas lo absuelve ni lo condena.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/e05_to_nauseas.jpg",
+"rec": "Ilustración",
+"at": "Algunos decían"
+}
+},
+{
+"n": 51,
+"t": 355.81,
+"d": 3.0,
+"unit": 18,
+"heard": "",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d03_ma_cierra_taller.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 52,
+"t": 358.81,
+"d": 9.82,
+"unit": 20,
+"heard": "Leandro Peña no necesitaba que lo obligaran. Se presentó solo. Había sido empleado de banca. Nadie le hacía caso.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/f01_le_entra.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 53,
+"t": 368.63,
+"d": 2.34,
+"unit": 20,
+"heard": "De pronto, tenía un despacho,",
+"spec": {
+"ai": "jobs/checas_madrid/ai/b04_le_despacho.jpg",
+"rec": "Ilustración",
+"at": "De pronto"
+}
+},
+{
+"n": 54,
+"t": 370.97,
+"d": 4.62,
+"unit": 20,
+"heard": "un sello... y gente que esperaba su palabra.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/f02_le_sello.jpg",
+"rec": "Ilustración",
+"at": "un sello"
+}
+},
+{
+"n": 55,
+"t": 375.58,
+"d": 4.98,
+"unit": 21,
+"heard": "Al principio me dio asco. Después, no.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/f03_le_espejo.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 56,
+"t": 380.56,
+"d": 5.36,
+"unit": 21,
+"heard": "Después me di cuenta de que me gustaba cómo me miraban cuando entraba en la sala.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/f08_le_sonrisa.jpg",
+"rec": "Ilustración",
+"at": "Después me di cuenta"
+}
+},
+{
+"n": 57,
+"t": 385.93,
+"d": 3.26,
+"unit": 22,
+"heard": "En todos los terrores hay un hombre así.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/f04_le_lista.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 58,
+"t": 389.19,
+"d": 5.32,
+"unit": 22,
+"heard": "Y es el que más te asusta, porque no necesita ninguna causa.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/f05_le_perfil.jpg",
+"rec": "Ilustración",
+"at": "Y es el que más te asusta"
+}
+},
+{
+"n": 59,
+"t": 394.51,
+"d": 12.32,
+"unit": 22,
+"heard": "Pero conviene decir también lo contrario: la mayoría de quienes pasaron por aquellas casas no eran sádicos. Eran personas corrientes, en un mundo sin reglas.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/f07_dedos.jpg",
+"rec": "Ilustración",
+"at": "Pero conviene decir también lo contrario"
+}
+},
+{
+"n": 60,
+"t": 406.83,
+"d": 8.08,
+"unit": 24,
+"heard": "Yo llegué a Fomento a las once de la noche. Un amigo me había dicho que ahí «se hacía justicia».",
+"spec": {
+"ai": "jobs/checas_madrid/ai/g01_fomento_noche.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 61,
+"t": 414.91,
+"d": 5.28,
+"unit": 24,
+"heard": "Entré con mi carné de prensa. Nadie me preguntó nada.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/g05_pasillo_oscuro.jpg",
+"rec": "Ilustración",
+"at": "Entré con mi carné"
+}
+},
+{
+"n": 62,
+"t": 420.19,
+"d": 9.29,
+"unit": 24,
+"heard": "Lo primero que vi fue a un hombre sentado en un banco, con las manos atadas. Llevaba todavía el delantal de relojero.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/f06_pasillo_zapatos.jpg",
+"rec": "Ilustración",
+"at": "Lo primero que vi"
+}
+},
+{
+"n": 63,
+"t": 429.48,
+"d": 3.94,
+"unit": 25,
+"heard": "Yo no he hecho nada. ¿Quiere que le repare el reloj?",
+"spec": {
+"ai": "jobs/checas_madrid/ai/g02_ma_celda.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 64,
+"t": 433.42,
+"d": 3.86,
+"unit": 26,
+"heard": "Le dije que no. No supe qué decirle.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/b02_rj_puerta.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 65,
+"t": 437.28,
+"d": 8.98,
+"unit": 26,
+"heard": "Dentro estaba Leandro. Fuera, Tomás. Dos hombres que esa noche estaban en la misma casa y no se hablaban.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/f09_le_pasillo.jpg",
+"rec": "Ilustración",
+"at": "Dentro estaba Leandro"
+}
+},
+{
+"n": 66,
+"t": 446.26,
+"d": 8.81,
+"unit": 26,
+"heard": "Esperé media hora. Cuando salió, no le habían tocado la cara. Pero había envejecido diez años.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/k03_rj_cuaderno_noche.jpg",
+"rec": "Ilustración",
+"at": "Esperé media hora"
+}
+},
+{
+"n": 67,
+"t": 455.07,
+"d": 6.55,
+"unit": 27,
+"heard": "Me han dicho que mañana habrá un papel. Y que con ese papel... podré irme a casa.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/g03_ma_interrogatorio.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 68,
+"t": 461.62,
+"d": 5.6,
+"unit": 28,
+"heard": "Era el «aval»: un papel firmado por un comité o un sindicato.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c09_comite_local.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 69,
+"t": 467.22,
+"d": 4.53,
+"unit": 28,
+"heard": "Quien lo conseguía, salía. A veces.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/e09_fusil_gorra.jpg",
+"rec": "Ilustración",
+"at": "Quien lo conseguía"
+}
+},
+{
+"n": 70,
+"t": 471.75,
+"d": 3.66,
+"unit": 29,
+"heard": "Me dijeron: «Llévalo a donde ya sabes».",
+"spec": {
+"ai": "jobs/checas_madrid/ai/e10_to_silueta_garaje.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 71,
+"t": 475.41,
+"d": 7.59,
+"unit": 30,
+"heard": "Tomás sabía lo que significaba. Y condujo.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/b03_to_coche.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 72,
+"t": 483.01,
+"d": 3.5,
+"unit": 31,
+"heard": "",
+"spec": {
+"ai": "jobs/checas_madrid/ai/g06_amanecer_camion.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 73,
+"t": 486.51,
+"d": 7.52,
+"unit": 33,
+"heard": "Matías me hablaba durante todo el camino. De su hija. De un reloj que nunca terminó.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/h01_carretera_parabrisas.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 74,
+"t": 494.03,
+"d": 8.64,
+"unit": 33,
+"heard": "Yo no podía mirarle. Paré donde me dijeron. Dos hombres se bajaron. Le dijeron a Matías que saliera.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/h03_to_volante_ojos.jpg",
+"rec": "Ilustración",
+"at": "Yo no podía mirarle"
+}
+},
+{
+"n": 75,
+"t": 502.66,
+"d": 2.24,
+"unit": 34,
+"heard": "¿Me puede decir qué hora es?",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d03_ma_cierra_taller.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 76,
+"t": 504.9,
+"d": 7.19,
+"unit": 35,
+"heard": "Le dije la hora. No supe decir otra cosa.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/g04_gafas_rotas.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 77,
+"t": 512.09,
+"d": 3.5,
+"unit": 36,
+"heard": "",
+"spec": {
+"ai": "jobs/checas_madrid/ai/h05_arroyo_sombreros.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 78,
+"t": 515.59,
+"d": 4.98,
+"unit": 38,
+"heard": "A comienzos de noviembre, las tropas de Franco estaban a las puertas de Madrid.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/i03_defensor_trinchera.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 79,
+"t": 520.57,
+"d": 3.44,
+"unit": 38,
+"heard": "El seis, el Gobierno salió hacia Valencia.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/i01_gobierno_valencia.jpg",
+"rec": "Ilustración",
+"at": "El seis, el Gobierno"
+}
+},
+{
+"n": 80,
+"t": 524.01,
+"d": 5.06,
+"unit": 38,
+"heard": "La defensa de la capital quedó en manos de una Junta, bajo el general Miaja.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/i02_junta_defensa.jpg",
+"rec": "Ilustración",
+"at": "La defensa de la capital"
+}
+},
+{
+"n": 81,
+"t": 529.07,
+"d": 8.14,
+"unit": 38,
+"heard": "El siete de noviembre empezaron las sacas: presos de la cárcel Modelo, entre ellos militares, políticos y religiosos,",
+"spec": {
+"ai": "jobs/checas_madrid/ai/g06_amanecer_camion.jpg",
+"rec": "Ilustración",
+"at": "El siete de noviembre"
+}
+},
+{
+"n": 82,
+"t": 537.21,
+"d": 2.16,
+"unit": 38,
+"heard": "subidos a autobuses.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/e04_to_coche_detenido.jpg",
+"rec": "Ilustración",
+"at": "subidos a autobuses"
+}
+},
+{
+"n": 83,
+"t": 539.37,
+"d": 2.76,
+"unit": 38,
+"heard": "Los llevaron a Paracuellos del Jarama, y a Torrejón.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/h02_convoy.jpg",
+"rec": "Ilustración",
+"at": "Los llevaron a Paracuellos"
+}
+},
+{
+"n": 84,
+"t": 542.13,
+"d": 8.1,
+"unit": 38,
+"heard": "Los historiadores aún discuten las cifras. Y aún discuten quién dio la orden. Ruiz no cree",
+"spec": {
+"ai": "jobs/checas_madrid/ai/h04_paisaje_alba.jpg",
+"rec": "Ilustración",
+"at": "Los historiadores aún discuten"
+}
+},
+{
+"n": 85,
+"t": 550.23,
+"d": 11.46,
+"unit": 38,
+"heard": "cree que fuera Santiago Carrillo, como sostuvo el franquismo; cree que la decisión salió de un tribunal revolucionario del Frente Popular. Otros siguen sin estar de acuerdo.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/i02_junta_defensa.jpg",
+"rec": "Ilustración",
+"at": "que fuera Santiago Carrillo"
+}
+},
+{
+"n": 86,
+"t": 561.69,
+"d": 3.35,
+"unit": 38,
+"heard": "Lo que no se discute es que ocurrió. Y que",
+"spec": {
+"ai": "jobs/checas_madrid/ai/h05_arroyo_sombreros.jpg",
+"rec": "Ilustración",
+"at": "Lo que no se discute"
+}
+},
+{
+"n": 87,
+"t": 565.04,
+"d": 3.35,
+"unit": 38,
+"heard": "que no fue un arrebato de una noche.",
+"spec": {
+"card": {
+"type": "counter",
+"to": 1532,
+"label": "presos en la cárcel de Alcalá de Henares · 8-12-1936"
+}
+}
+},
+{
+"n": 88,
+"t": 568.39,
+"d": 13.34,
+"unit": 40,
+"heard": "Pero también conocí a un hombre que paró aquello. Se llamaba Melchor Rodríguez. Era anarquista... y católico. Según su propio relato, tomó posesión como",
+"spec": {
+"ai": "jobs/checas_madrid/ai/j01_angel_puerta_alcala.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 89,
+"t": 581.73,
+"d": 8.0,
+"unit": 40,
+"heard": "como inspector de Prisiones el nueve de noviembre. Lo llamaron «el Ángel Rojo». El ocho de diciembre,",
+"spec": {
+"ai": "jobs/checas_madrid/ai/b09_alcala.jpg",
+"rec": "Ilustración",
+"at": "inspector de Prisiones"
+}
+},
+{
+"n": 90,
+"t": 589.73,
+"d": 10.7,
+"unit": 40,
+"heard": "una multitud quiso asaltar la cárcel de Alcalá de Henares. Dentro había mil quinientos treinta y dos presos. Melchor se plantó ante la puerta...",
+"spec": {
+"ai": "jobs/checas_madrid/ai/j02_angel_multitud.jpg",
+"rec": "Ilustración",
+"at": "una multitud quiso asaltar"
+}
+},
+{
+"n": 91,
+"t": 600.43,
+"d": 13.1,
+"unit": 40,
+"heard": "y no entraron. Años después, un general de Franco respondió por él. Murió en 1972, y su entierro fue multitudinario.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/j03_presos_salen.jpg",
+"rec": "Ilustración",
+"at": "y no entraron"
+}
+},
+{
+"n": 92,
+"t": 613.52,
+"d": 9.28,
+"unit": 41,
+"heard": "Hoy sabemos cosas que entonces no sabíamos. Julius Ruiz cuenta al menos ocho mil ejecuciones en Madrid en 1936. Y",
+"spec": {
+"card": {
+"type": "kw",
+"word": "«CHECAS»: ¿MITO O REALIDAD?",
+"sub": "Los historiadores no se ponen de acuerdo"
+}
+}
+},
+{
+"n": 93,
+"t": 622.81,
+"d": 9.28,
+"unit": 41,
+"heard": "Y concluye que hubo policías, políticos y sindicatos detrás. Otros historiadores, como Fernando Jiménez Herrera, sostienen",
+"spec": {
+"card": {
+"type": "counter",
+"to": 8000,
+"label": "ejecuciones en Madrid en 1936 · estimación mínima de Julius Ruiz"
+}
+}
+},
+{
+"n": 94,
+"t": 632.09,
+"d": 9.28,
+"unit": 41,
+"heard": "sostienen que lo de las «checas» es un mito: que eran comités revolucionarios, y que la imagen de un aparato de terror calcado de Moscú es propaganda del",
+"spec": {
+"card": {
+"type": "tres",
+"title": "Lo que dicen unos y otros",
+"cols": [
+{
+"h": "Documentado",
+"color": [
+88,
+160,
+100
+],
+"items": [
+"Ejecuciones sin juicio en Madrid en 1936",
+"Sacas de presos desde la cárcel Modelo desde el 7 de noviembre",
+"Comités con policías, partidos y sindicatos"
+]
+},
+{
+"h": "Discutido",
+"color": [
+170,
+150,
+120
+],
+"items": [
+"Cifras exactas",
+"Quién dio la orden de las sacas",
+"Si «checa» es el término adecuado"
+]
+},
+{
+"h": "También cierto",
+"color": [
+178,
+60,
+40
+],
+"items": [
+"El bando sublevado ejecutó a decenas de miles",
+"Un golpe militar en marcha y un enemigo a las puertas",
+"La Causa General es una fuente tendenciosa"
+]
+}
+]
+}
+}
+},
+{
+"n": 95,
+"t": 641.37,
+"d": 9.28,
+"unit": 41,
+"heard": "del bando vencedor. Y recuerdan que la Causa General, abierta por el régimen, es una fuente tendenciosa. Los defensores",
+"spec": {
+"ai": "jobs/checas_madrid/ai/k03_rj_cuaderno_noche.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 96,
+"t": 650.65,
+"d": 9.28,
+"unit": 41,
+"heard": "de la República recuerdan que aquello ocurrió con un golpe militar en marcha, con columnas enemigas a las puertas, y con el miedo a una «quinta columna».",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d13_mapa_pinchos.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 97,
+"t": 659.93,
+"d": 9.28,
+"unit": 41,
+"heard": "Y que el Gobierno acabó atajando la violencia. Es un argumento serio. No justifica una sola muerte inocente... pero",
+"spec": {
+"ai": "jobs/checas_madrid/ai/i03_defensor_trinchera.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 98,
+"t": 669.21,
+"d": 9.28,
+"unit": 41,
+"heard": "explica de dónde salió el miedo. Los demás recuerdan que el bando sublevado también ejecutó a decenas de miles de personas, durante",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d11_coches_negros.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 99,
+"t": 678.49,
+"d": 9.28,
+"unit": 41,
+"heard": "durante la guerra y después. Y es verdad. Ninguna de las dos cosas anula la otra.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c08_camion_milicianos.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 100,
+"t": 687.77,
+"d": 7.75,
+"unit": 43,
+"heard": "Matías Soler no tiene calle. Ni placa. Solo un reloj parado en la mesa de su nieta.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/d01_ma_hija_reloj.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 101,
+"t": 695.52,
+"d": 7.75,
+"unit": 43,
+"heard": "Tomás sobrevivió. Nunca volvió a conducir de noche. De Leandro supe poco.",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c04_pendulo.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 102,
+"t": 703.28,
+"d": 7.75,
+"unit": 43,
+"heard": "En 1937 desapareció de la historia. No sé cómo acabó. Dicen que la historia",
+"spec": {
+"ai": "jobs/checas_madrid/ai/k02_ra_ventana_lluvia.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 103,
+"t": 711.03,
+"d": 7.75,
+"unit": 43,
+"heard": "historia la escriben los vencedores. Yo creo que la escriben los que se acuerdan. Si esta historia le ha",
+"spec": {
+"ai": "jobs/checas_madrid/ai/k01_ra_foto_manos.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 104,
+"t": 718.78,
+"d": 7.75,
+"unit": 43,
+"heard": "ha hecho pensar, suscríbase. Tenemos más: Paracuellos y el asesinato de Calvo Sotelo. Y dígame en",
+"spec": {
+"ai": "jobs/checas_madrid/ai/c05_ra_retrato.jpg",
+"rec": "Ilustración"
+}
+},
+{
+"n": 105,
+"t": 726.53,
+"d": 7.75,
+"unit": 43,
+"heard": "en los comentarios... ¿usted habría conducido el coche?",
+"spec": {
+"card": {
+"type": "kw",
+"word": "SUSCRÍBETE",
+"sub": "¿Usted habría conducido el coche?"
+}
+}
+}
+]

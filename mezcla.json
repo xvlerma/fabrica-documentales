@@ -1,0 +1,20 @@
+{
+ "segundos": 734,
+ "musica_presente_pct": 98.8,
+ "musica_bajo_voz_db": -10.7,
+ "musica_en_pausas_db": -28.5,
+ "respiros": 4,
+ "respiros_s": 13.5,
+ "ducking": true,
+ "recordatorio_suscripcion": [
+  {
+   "id": "primera",
+   "version": "larga",
+   "t": 119.52,
+   "d": 10.73,
+   "locucion": true,
+   "clip": "assets/recordatorio/larga_checas.mov",
+   "provisional": false
+  }
+ ]
+}

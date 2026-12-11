@@ -29,3 +29,9 @@
 - TikTok: ya estaban los 5 Shorts (1 publicado, 4 programados 11/12/13 dic, IA ON). Subí por error un duplicado de «tres hombres» y lo eliminé (recuperable 30 días).
 - iVoox: formulario completo (título, descripción, portada, IA=Sí, etiquetas); pendiente solo la casilla de términos y Publicar (esperando ok de Joaquín).
 - Medición a 48 h y 7 días pendiente.
+
+## Difusión social (11-12-2026, tarde)
+- Facebook (página DocuVox): publicación con enlace y miniatura del documental; Shorts como reels (tres_hombres, denuncia, sistema, chofer, angel_rojo) con CTA a YouTube. Historia de Facebook activada solo en el primer reel de la tanda.
+- X (@docuvox_esp): vídeo en el muro + respuesta con solo el enlace (para que salga tarjeta con miniatura) + respuesta con fuentes, menciones y hashtags.
+- Instagram (@docuvox_esp): los 5 Shorts como reels con CTA «enlace en la bio». Stories: la web de escritorio no permite crearlas.
+- Pendiente: iVoox (casilla de términos y Publicar, a la espera de su OK); medición a 48 h y 7 días.

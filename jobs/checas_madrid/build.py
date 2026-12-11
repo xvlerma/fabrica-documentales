@@ -17,7 +17,7 @@ def tres(title, cols): return C(dict(type='tres', title=title, cols=cols))
 VERDE = [88, 160, 100]; ROJO = [178, 60, 40]; ARENA = [170, 150, 120]
 # unidad -> planos (en orden; sin ancla: se reparten por la duración de la voz)
 S = {
- 0: ['k02_ra_ventana_lluvia', 'b01_ra_butaca@Este cuaderno', 'c01_calle_coche_noche@Yo era periodista', 'k01_ra_foto_manos@Vi cosas que no pude publicar', 'c05_ra_retrato@Uno estaba allí para morir', 'c02_ra_manos_cuaderno@Lo que voy a contarles', 'b03_to_coche@Otro, porque no tuvo valor', 'b02_rj_puerta@Y el tercero', 'k02_ra_ventana_lluvia@cuánto hubo de verdad'],
+ 0: ['k02_ra_ventana_lluvia', 'b01_ra_butaca@Este cuaderno', 'c01_calle_coche_noche@Yo era periodista', 'k01_ra_foto_manos@Vi cosas que no pude publicar', 'c05_ra_retrato@Uno estaba allí para morir', 'b03_to_coche@Otro, porque no tuvo valor', 'b02_rj_puerta@Y el tercero', 'c02_ra_manos_cuaderno@Lo que voy a contarles', 'k02_ra_ventana_lluvia@cuánto hubo de verdad'],
  1: ['b06_sol_julio', 'c07_reparto_armas@El Gobierno había repartido armas', 'c11_barricada@Cuando terminó el combate', 'c08_camion_milicianos@en cada barrio', 'c10_ministerio_caos@La policía no se fiaba', 'c12_mujer_balcon@Detenían', 'b09_alcala@El propio Gobierno'],
  2: ['b07_puerta_taller', 'd01_ma_hija_reloj@Le gustaban los relojes', 'b05_familia_cocina@Tenía una hija de doce años', 'd07_pilar_espera@Y una mujer, Pilar', 'd02_lavapies_vecinos@En agosto, la guerra', 'c04_pendulo@Se hablaba por lo bajo', 'c10_ministerio_caos@política de Lenin'],
  3: ['d06_sombrero_calle'], 4: ['d04_carta_anonima', 'c03_tres_ventanas'], 5: ['d05_despedida_puerta'], 6: ['d07_pilar_espera'],
@@ -73,7 +73,7 @@ job = dict(id=JID, recordatorio_suscripcion=dict(activar=True, max_plano=20.0, m
                   'clima': {'mixkit': MIX + '188/188.mp3', 'title': 'Echoes', 'artist': 'Andrew Ev', 'min_secs': 120}},
            audio=dict(voice_db=-20, bed_db={}, inter_db=-22, pause_stretch=1.0, pause_cap=1.0, gap_n=1.1, gap_q=1.0,
                       duck=dict(up=-21, down=-29.5, attack=0.3, release=1.1, hold=0.5, nivelar_k=1.0, max_boost=15, trim={'capitulo': 1.5, 'tension': 0.5})),
-           tempo=1.0, parts=4, permitir_rerender='11-12-2026: orden de Joaquín de renderizar, revisar y repetir hasta que quede bien: imágenes ancladas a la palabra, recordatorio de suscripción colocado por la fábrica y caché de planos validada por decodificación (engine 47caa58)', codec='hevc', max_kbps=750, audio_kbps='112k', intro=['assets/intro/docuvox.mp4'], seed=2026, seguro=True,
+           tempo=1.0, parts=4, permitir_rerender='11-12-2026 (4.º render): orden de Joaquín de renderizar, revisar y repetir hasta que quede bien: imágenes ancladas a la palabra, recordatorio de suscripción colocado por la fábrica y caché de planos validada por decodificación (engine 47caa58)', codec='hevc', max_kbps=750, audio_kbps='112k', intro=['assets/intro/docuvox.mp4'], seed=2026, seguro=True,
            chapters=chapters, units=units)
 if os.environ.get('RERENDER'): job['permitir_rerender'] = os.environ['RERENDER']
 json.dump(job, open(os.path.join(HERE, 'job.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

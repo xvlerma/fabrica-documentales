@@ -88,7 +88,7 @@
  },
  "tempo": 1.0,
  "parts": 4,
- "permitir_rerender": "11-12-2026: orden de Joaquín de renderizar, revisar y repetir hasta que quede bien: imágenes ancladas a la palabra, recordatorio de suscripción colocado por la fábrica y caché de planos validada por decodificación (engine 47caa58)",
+ "permitir_rerender": "11-12-2026 (4.º render): orden de Joaquín de renderizar, revisar y repetir hasta que quede bien: imágenes ancladas a la palabra, recordatorio de suscripción colocado por la fábrica y caché de planos validada por decodificación (engine 47caa58)",
  "codec": "hevc",
  "max_kbps": 750,
  "audio_kbps": "112k",
@@ -184,11 +184,6 @@
      "at": "Uno estaba allí para morir"
     },
     {
-     "ai": "jobs/checas_madrid/ai/c02_ra_manos_cuaderno.jpg",
-     "rec": "Ilustración",
-     "at": "Lo que voy a contarles"
-    },
-    {
      "ai": "jobs/checas_madrid/ai/b03_to_coche.jpg",
      "rec": "Ilustración",
      "at": "Otro, porque no tuvo valor"
@@ -197,6 +192,11 @@
      "ai": "jobs/checas_madrid/ai/b02_rj_puerta.jpg",
      "rec": "Ilustración",
      "at": "Y el tercero"
+    },
+    {
+     "ai": "jobs/checas_madrid/ai/c02_ra_manos_cuaderno.jpg",
+     "rec": "Ilustración",
+     "at": "Lo que voy a contarles"
     },
     {
      "ai": "jobs/checas_madrid/ai/k02_ra_ventana_lluvia.jpg",

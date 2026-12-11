@@ -1,0 +1,5 @@
+ENTREGA RECHAZADA: no se entrega el MP4 (solo diagnóstico); el último máster válido se conserva.
+  ✗ entrega.json estado='FALLIDA', no 'OK' (nner/work/fabrica-documentales/fabrica-documentales/fabrica/engine.py", line 1133, in run
+    ch = ['0:00 Introducción'])
+  ✗ el manifiesto declara el archivo None, se esperaba 'checas_madrid.mp4'
+  ✗ no existe checas_madrid.mp4 en la carpeta de entrega

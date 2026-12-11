@@ -9,3 +9,4 @@
 - Vídeo final = empalme a nivel de paquete (PyAV) de R1 con el GOP 8,869–12,869 s de R2; decodificación completa sin errores, 745,62 s, audio de R1.
 - Subido a YouTube en PRIVADO, id 2B8X74NUoLE, subtítulos .srt y declaración de IA (Sí). Pendiente: revalidar título/miniatura en vidIQ/Studio antes de publicar.
 - Lección: tras cada render, decodificar el MP4 completo (ffmpeg -v error -i x.mp4 -f null -) y generar las hojas de sincronía desde el vídeo final.
+- 11-12-2026 · Tercer render autorizado por Joaquín («renderiza, revisa y renderiza otra vez hasta que quede perfecto; no lo subas»): imágenes ancladas a la palabra (`at`), recordatorio de suscripción colocado por `fabrica/recordatorio.py` (audio Sophie ya generado, marcador PROVISIONAL de capa: no es el diseño), validación de la caché de planos por decodificación. NO se sube ni se programa nada.

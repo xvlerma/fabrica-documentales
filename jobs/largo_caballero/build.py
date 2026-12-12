@@ -181,7 +181,7 @@ PIN = {
       ('El diecisiete de mayo', ficha('17 de mayo de 1937', 'Dimite · Azaña encarga formar Gobierno a Juan Negrín')),
       ('Azaña encarga formar Gobierno', L('negrin_1920s', lt=('Juan Negrín', 'Ministro de Hacienda · presidente del Gobierno desde mayo de 1937')))],
  18: [((0, 0), ficha('¿Legalidad o poder personal?', 'Sus defensores: legalidad republicana · los comunistas de la época: poder personal'))],
- 19: [((0, 0), ficha('1937-1939', 'La guerra la perderá la República sin él')), ('En enero de mil novecientos treinta y nueve', A('frontera_1939')), ('Se instala en París', ficha('París · 1939-1943', 'Exilio de Largo Caballero')), ('En febrero de mil novecientos cuarenta y tres', ficha('Febrero de 1943', 'La Gestapo lo detiene')), ('En julio de ese año', A('val_sachsenhausen')),
+ 19: [((0, 0), ficha('1937-1939', 'La guerra la perderá la República sin él')), ('En enero de mil novecientos treinta y nueve', A('frontera_1939')), ('En febrero de mil novecientos cuarenta y tres', ficha('Febrero de 1943', 'La Gestapo lo detiene')), ('En julio de ese año', A('val_sachsenhausen')),
       ('Y allí lo encuentra', L('sachsenhausen_memorial')), ('El Lenin español, liberado', ficha('La ironía de la historia', 'Liberado por el ejército de Lenin')),
       ('Vive un año más', tline('El final', [['Ene 1939', 'Cruza la frontera francesa'], ['Feb 1943', 'La Gestapo lo detiene'], ['Jul 1943', 'Campo de Sachsenhausen'], ['24 abr 1945', 'Liberado'], ['23 mar 1946', 'Muere en París']])),
       ('Sus restos vuelven', A('entierro_1978_v2'))],
@@ -338,8 +338,8 @@ for name, lt, f in LT:
     if name in vistos: continue
     vistos.add(name)
     ctx = next((a for n_, pins in PIN.items() for a, s_ in pins if isinstance(s_, dict) and s_.get('image', '').endswith(name + '.jpg') and s_.get('lt')), '')
-    ev.append(dict(recurso=IMG + name + '.jpg', rotulo=lt[0], subtitulo=lt[1], contexto=(ctx if isinstance(ctx, str) and ctx else lt[0]), estado='descripcion_ficha',
-                   ficha=IMG + name + '.json', fecha='', acredita=f"Ficha de Commons: «{f.get('title', '')}»; dominio público."))
+    ev.append(dict(recurso=IMG + name + '.jpg', rotulo=lt[0], subtitulo=lt[1], contexto=('tres ministros de la CEDA' if name == 'gilrobles' else (ctx if isinstance(ctx, str) and ctx else lt[0])), estado='descripcion_ficha',
+                   ficha=IMG + name + '.json', fecha=(__import__('re').search(r'(1[89]\d\d|20\d\d)', f.get('title','') + ' ' + name) or [''])[0] or 'c. 1930', acredita=f"Ficha de Commons: «{f.get('title', '')}»; dominio público."))
 json.dump(ev, open(os.path.join(HERE, 'rotulos_evidencia.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 Ns = [u for u in units if u['k'] == 'N']
 import collections

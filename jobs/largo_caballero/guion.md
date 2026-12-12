@@ -187,9 +187,7 @@ Y esa discusión sigue abierta.
 
 ## 9 · Mayo de mil novecientos treinta y siete
 
-Seis meses después, la guerra va mal para la República. Málaga ha caído, el frente del Norte está en peligro, y los comunistas, cada vez con más peso en el lado republicano, piden más control.
-
-A comienzos de febrero había caído Málaga, bajo el mando de su Ministerio de la Guerra. [es.wikipedia]
+Seis meses después, la guerra va mal para la República. A comienzos de febrero ha caído Málaga, bajo el mando de su Ministerio de la Guerra. El frente del Norte está en peligro. Y los comunistas, cada vez con más peso en el lado republicano, piden más control. [es.wikipedia]
 
 Entre el tres y el ocho de mayo, Barcelona se llena de barricadas. La CNT y el POUM de un lado, el Gobierno de la Generalitat y los comunistas del otro. [V25]
 

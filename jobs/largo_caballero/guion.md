@@ -63,7 +63,7 @@ Abril de mil novecientos treinta y uno. Cae la monarquía. Se proclama la Segund
 
 Y el albañil entra en el Gobierno. Largo Caballero es el primer ministro de Trabajo de la República. [V8]
 
-Durante dos años y medio hace algo que sus críticos de la derecha rara vez le reconocen: legisla. Con él se aprueba la Ley de Contrato de Trabajo. Se crean los jurados mixtos, tribunales donde patronos y obreros resuelven sus conflictos. Se dictan los decretos de términos municipales y de laboreo forzoso, que defendían a los jornaleros del campo. [V8]
+Durante dos años y medio hace algo que casi nunca se cuenta: legisla. Con él se aprueba la Ley de Contrato de Trabajo. Se crean los jurados mixtos, tribunales donde patronos y obreros resuelven sus conflictos. Se dictan los decretos de términos municipales y de laboreo forzoso, que defendían a los jornaleros del campo. [V8]
 
 Hay quien los aplaude y quien los acusa de ahogar al campo y de ser un instrumento de poder sindical. Las dos lecturas existen y las dos tienen datos.
 
@@ -81,7 +81,7 @@ Septiembre de mil novecientos treinta y tres. Se rompe la coalición entre socia
 
 Para Largo Caballero eso es una prueba: la República burguesa no sirve. Si las urnas pueden devolver el poder a quien no es de izquierdas, entonces el camino legal tiene un tope.
 
-El cinco de noviembre, en Jaén, lo dice casi con estas palabras: la redención de la Humanidad solo puede hacerla la clase obrera. [V11: atribuido, paráfrasis]
+El cinco de noviembre, en Jaén, lo dice casi con estas palabras: la redención de la Humanidad solo puede hacerla la clase obrera. En enero de mil novecientos treinta y cuatro, ya en la oposición, añade en Madrid que para conquistar el poder habrá que luchar en la calle contra la burguesía. [V11: atribuido, paráfrasis]
 
 El cambio es muy rápido. Los historiadores discuten por qué. Juan Francisco Fuentes atribuye una influencia decisiva a su consejero Luis Araquistáin. Aróstegui, su biógrafo, sostiene que no fue un viraje sino un movimiento defensivo, porque la posición moderada de Besteiro le parecía suicida. [V14]
 
@@ -91,7 +91,7 @@ Y en la prensa ya le llaman el Lenin español. [V13]
 
 Stanley Payne dedica a esa figura un capítulo entero, «el Lenin español y su equívoco adjunto». El apodo se hizo famoso, aunque, según una de las biografías, fue efímero.
 
-Paul Preston, que no es sospechoso de simpatizar con la derecha, matiza: su leninismo, dice, era sobre todo verbal. Un loro que repetía lo que le soplaban sus consejeros. [V14]
+Paul Preston matiza: su leninismo, dice, era sobre todo verbal. Un loro que repetía lo que le soplaban sus consejeros. [V14]
 
 Esa es la tesis del defensor, y es seria. Pero hay un problema: las palabras importan. Cuando el presidente del partido y del sindicato más grande de España habla de revolución, miles de militantes lo oyen. Y algunos lo toman al pie de la letra.
 
@@ -105,11 +105,13 @@ Si quieres el relato completo, está en nuestro documental «Octubre de mil nove
 
 Dos lecturas enfrentadas. La primera: fue una reacción defensiva. La República estaba en peligro, y los socialistas se movieron para impedir que la CEDA llegara al poder. Esa es la lectura de Marta Bizcarrondo y de buena parte de la historiografía de izquierdas. [V16]
 
-La segunda: fue la ruptura del pacto constitucional. Un partido que había gobernado con la República se alzó contra ella porque el resultado de unas elecciones no le gustaba. Es la tesis de Stanley Payne y de Pío Moa. [V16]
+La segunda: fue la ruptura del pacto constitucional. Un partido que había gobernado con la República se alzó contra ella porque el resultado de unas elecciones no le gustaba. Es la tesis de Stanley Payne y de historiadores como Manuel Álvarez Tardío y Roberto Villa García. [V16]
 
 Los hechos están en medio. Largo Caballero era el presidente del partido y de la UGT. El catorce de octubre fue detenido. Se le procesó por rebelión militar. [V15]
 
 Y el treinta de noviembre de mil novecientos treinta y cinco fue absuelto por falta de pruebas. El tribunal no pudo demostrar que hubiera ordenado la insurrección. Sí constaba que en sus discursos anteriores anunciaba la revolución social. [V15: HC 79, reseña]
+
+Salvador de Madariaga, liberal y republicano, dejó una frase muy repetida: con aquel alzamiento, la izquierda perdió la autoridad moral para condenar el de mil novecientos treinta y seis.
 
 Esa frontera entre anunciar y ordenar es la clave de todo su caso. Y vas a verla repetirse.
 
@@ -141,15 +143,15 @@ Largo Caballero es jefe del Gobierno y ministro de la Guerra. A su lado, Negrín
 
 En noviembre integra a la CNT: por primera vez, ministros anarquistas se sientan en un Gobierno de España. [V19]
 
-Su objetivo oficial es construir un Ejército regular, disciplinar las milicias y recuperar la autoridad del Estado. Es la tarea de un hombre de orden. [es.wikipedia]
+Su objetivo oficial es construir un Ejército regular, disciplinar las milicias y recuperar la autoridad del Estado. Pero en su Gobierno entran ministros comunistas, y desde octubre la República depende cada vez más de las armas soviéticas. [es.wikipedia]
 
-Pero el país que gobierna ya no es el que conoció. En la zona republicana, comités, sindicatos y partidos tienen cada uno sus patrullas, sus cárceles y sus listas.
+Y el país que gobierna ya no es el que conoció. En la zona republicana, comités, sindicatos y partidos tienen cada uno sus patrullas, sus cárceles y sus listas.
 
 Es el contexto en el que ocurrirá lo siguiente.
 
 ## 7b · El caso de José Antonio
 
-Hay un episodio de este Gobierno que la propaganda franquista convirtió en su gran acusación: el fusilamiento de José Antonio Primo de Rivera, el fundador de Falange, el veinte de noviembre de mil novecientos treinta y seis, en la cárcel de Alicante. [V24]
+Hay un episodio de este Gobierno que ha pesado mucho en el juicio sobre Largo Caballero: el fusilamiento de José Antonio Primo de Rivera, el fundador de Falange, el veinte de noviembre de mil novecientos treinta y seis, en la cárcel de Alicante. [V24]
 
 ¿Pesó Largo Caballero en esa decisión? Aquí las fuentes se contradicen, y conviene decirlo.
 
@@ -175,13 +177,15 @@ Aquí hay que ser muy precisos con lo que se sabe.
 
 Primero: las sacas ocurren con el Gobierno de Largo Caballero en el poder, aunque ya en Valencia. Eso es un hecho.
 
-Segundo: la orden directa de las matanzas. Los historiadores no han encontrado ningún documento que la ponga en la firma de Largo Caballero. Paul Preston habla de responsabilidades compartidas entre distintas personas e instancias. Tampoco hay consenso sobre cuánto sabía su Gobierno. [V23]
+Segundo: la Junta de Defensa. La Consejería de Orden Público estaba en manos de Santiago Carrillo, que siempre negó su implicación. Su director de Seguridad, Segundo Serrano Poncela, firmaba los traslados. Paul Preston considera ridículo que Carrillo no supiera nada. Y Pedro Corral lo señala como máximo responsable. [V23, V28]
 
-Tercero: Pedro Corral sostiene que sí hay una responsabilidad última de Largo Caballero. Su argumento: la Cruz Roja le pidió que actuara por los presos días antes y él respondió con evasivas. Y en su consejo de guerra, años después, nunca presumió de haber intentado detener nada. [V23: El Español]
+Tercero: la orden directa de las matanzas. Los historiadores no han encontrado ningún documento que la ponga en la firma de Largo Caballero. Preston habla de responsabilidades compartidas entre distintas personas e instancias. Tampoco hay consenso sobre cuánto sabía su Gobierno.
 
-Y cuarto: quien sí detuvo las sacas, a principios de diciembre, fue un anarquista y católico llamado Melchor Rodríguez, el Ángel Rojo, delegado de Prisiones. Y fue reprendido por el ministro de Justicia, el también anarquista García Oliver. [V22]
+Cuarto: Corral sostiene que también hay una responsabilidad última de Largo Caballero. Su argumento: la Cruz Roja le pidió que actuara por los presos días antes y él respondió con evasivas.
 
-Lo que queda cuando se descarta la propaganda de los dos lados es esto: no consta que Largo Caballero ordenara Paracuellos. Sí consta que su Gobierno no lo evitó a tiempo. La discusión está en cuánto pudo y cuánto sabía.
+Y quinto: quien sí detuvo las sacas, a principios de diciembre, fue un anarquista y católico llamado Melchor Rodríguez, el Ángel Rojo, delegado de Prisiones. Y fue reprendido por el ministro de Justicia, el también anarquista García Oliver.
+
+Lo que queda cuando se separan los hechos de las versiones de cada bando es esto: no consta que Largo Caballero ordenara Paracuellos. Sí consta que su Gobierno no lo evitó a tiempo. La discusión está en cuánto pudo y cuánto sabía.
 
 Y esa discusión sigue abierta.
 
@@ -229,8 +233,8 @@ Dos: en mayo de mil novecientos treinta y seis su facción impidió que Prieto p
 
 Tres: como jefe de Gobierno presidió la zona republicana en su año más violento. No consta que ordenara Paracuellos. Sí consta que su Gobierno no lo evitó, y que los historiadores discrepan en cuánto pudo evitarlo.
 
-Lo que dice su defensa merece que lo oigas: que cuando llegó el momento de ceder ante los comunistas, cayó antes de ceder. Y que su leninismo fue, quizá, más retórica que programa.
+Lo que dice su acusación merece que lo oigas: que anunció una revolución durante tres años, que impidió a Prieto frenar el desorden de la primavera de mil novecientos treinta y seis y que presidía el Gobierno cuando ocurrieron las sacas. Y lo que dice su defensa también: que cuando llegó el momento de ceder ante los comunistas, cayó antes de ceder. Y que su leninismo fue, quizá, más retórica que programa.
 
-Tal vez sea ese el nudo de Largo Caballero: dijo mucho, ordenó poco y, cuando todo se desbordó, ya no mandaba como había prometido.
+Tal vez sea ese el nudo de Largo Caballero: anunció una revolución sin saber controlarla y, cuando la violencia se desbordó, su Gobierno no logró pararla.
 
 Si te ha gustado este documental, suscríbete a DocuVox. Y cuéntanos en los comentarios: ¿dónde pondrías tú la frontera entre anunciar una guerra civil y provocarla?

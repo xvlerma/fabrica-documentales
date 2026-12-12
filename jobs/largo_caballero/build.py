@@ -85,7 +85,8 @@ for _k in ('azana_1933', 'negrin_1920s', 'miaja', 'companys', 'gilrobles', 'melc
            'besteiro_biblioteca', 'besteiro_retrato', 'claridad_1935', 'leviatan_1934', 'la_voz_elecciones_1936', 'val_barcelona_1937', 'val_sachsenhausen', 'sachsenhausen_memorial',
            'refugiados_costa', 'araquistain_retrato', 'frontera_1939', 'entierro_1978_v2', 'prision_alicante'):
     ALLOW[_k] = set()
-ALLOW['prieto_1936'] = ALLOW['prieto_retrato'] = {4, 11, 14}; ALLOW['pablo_iglesias_1923'] = ALLOW['pablo_iglesias_fundador'] = {2}
+ALLOW['leviatan_1934'] = {8}; ALLOW['claridad_1935'] = {8}
+ALLOW['prieto_1936'] = {4, 11, 14}; ALLOW['prieto_retrato'] = {14}; ALLOW['pablo_iglesias_1923'] = ALLOW['pablo_iglesias_fundador'] = {2}
 ALLOW['val_convoy_noche'] = {0, 15}; ALLOW['autobuses_noche_carretera'] = {0, 15, 16}; ALLOW['barranco_paracuellos'] = {15, 16}; ALLOW['huelga_1917'] = {2, 3, 20, 21}
 ALLOW['madrid_asedio'] = set(ALLOW['madrid_asedio']) | {13}; ALLOW['madrid_milicianos'] = set(ALLOW['madrid_milicianos']) | {13}; ALLOW['octavilla_5_regimiento'] = set(ALLOW['octavilla_5_regimiento']) | {13}; ALLOW['val_milicianos_barricada'] = {12, 13, 15, 16, 17, 20, 21}
 CABALLERO = {'caballero_1911', 'caballero_1927', 'caballero_1927b', 'caballero_1930s', 'caballero_retrato'}
@@ -111,14 +112,14 @@ PIN = {
      ('Aróstegui, su biógrafo', ficha('Aróstegui', 'Biógrafo de Largo Caballero · lo define como «pablista», heredero de Pablo Iglesias')),
      ('Y sus cuatro dirigentes', lista('Condenados en 1917', [['Julián Besteiro', 'Penal de Cartagena'], ['Anguiano', 'Penal de Cartagena'], ['Saborit', 'Penal de Cartagena'], ['Largo Caballero', 'Penal de Cartagena']])),
      ('En mil novecientos diecisiete', A('huelga_1917'))],
- 3: [('ya entonces comparte celda con Besteiro', L('besteiro_1917', lt=('Julián Besteiro', 'Presidente de la UGT · rival de Largo Caballero desde 1933'))),
+ 3: [('ya entonces comparte celda con Besteiro', L('besteiro_biblioteca', lt=('Julián Besteiro', 'Presidente de la UGT · rival de Largo Caballero desde 1933'))),
      ('de unos cien mil afiliados', counter(200000, 'afiliados de la UGT hacia 1920 · el doble en dos años'))],
  4: [('Septiembre de mil novecientos veintitrés', ficha('Septiembre de 1923', 'Golpe de Estado de Primo de Rivera · se disuelven las Cortes')),
      ('Su defensa era práctica', versus('La dictadura de Primo de Rivera', 'Largo Caballero', 'Prieto', ['entra en el Consejo de Estado (1924)', '«desde dentro se protege mejor a los obreros»'], ['dimite de la Ejecutiva del PSOE', 'el 25 de octubre, en protesta'])),
      ('Prieto lo vio de otra manera', L('prieto_1936', lt=('Indalecio Prieto', 'Dirigente socialista · rival de Largo Caballero'))),
      ('En el verano de mil novecientos veintinueve', L('caballero_1927'))],
  5: [((0, 0), ficha('Abril de 1931', 'Cae la monarquía · Segunda República')),
-     ('Largo Caballero es el primer ministro de Trabajo', L('caballero_1930s')),
+     ('Largo Caballero es el primer ministro de Trabajo', L('caballero_retrato')),
      ('Durante dos años y medio', L('gobierno_azana_1933')),
      ('Con él se aprueba', lista('Su obra como ministro de Trabajo', [['Ley de Contrato de Trabajo', ''], ['Jurados mixtos', 'patronos y obreros resuelven conflictos'], ['Términos municipales', 'defensa de los jornaleros'], ['Laboreo forzoso', 'defensa de los jornaleros']])),
      ('En octubre de mil novecientos treinta y dos', ficha('Octubre de 1932', 'Largo Caballero, presidente del Partido Socialista'))],
@@ -156,10 +157,10 @@ PIN = {
       ('llama al hombre más fuerte', L('azana_1933', lt=('Manuel Azaña', 'Presidente de la República'))),
       ('En noviembre integra a la CNT', ficha('Noviembre de 1936', 'Por primera vez, ministros anarquistas en un Gobierno de España'))],
  14: [((0, 0), ficha('20 de noviembre de 1936', 'Fusilamiento de José Antonio Primo de Rivera · cárcel de Alicante')),
+      ('Primo de Rivera, el fundador', A('prision_alicante')),
       ('¿Pesó Largo Caballero', ficha('La pregunta', '¿Pesó Largo Caballero en la decisión? Las fuentes se contradicen')),
       ('Pero Prieto, y el propio', ficha('La otra versión', 'Prieto y las memorias de Largo Caballero: se enteraron después, por un telegrama')),
       ('Y que Largo Caballero se negó', ficha('El «enterado»', 'Se negó a firmarlo: le repugnaba un hecho ya consumado')),
-      ('Dos versiones, una sola fecha', A('prision_alicante')),
       ('Mientras no aparezca', ficha('Veredicto', 'Ningún documento decide entre las dos versiones')),
       ('El historiador José María Zavala', versus('Dos versiones', 'José María Zavala', 'Prieto y las memorias', ['el jefe del Gobierno presionó para que se ejecutara'], ['se enteraron después, por un telegrama']))],
  15: [((0, 0), ficha('Principios de noviembre de 1936', 'Las columnas de Franco, a las puertas de Madrid')),

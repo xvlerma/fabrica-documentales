@@ -680,7 +680,7 @@
      "at": "Abril de mil novecientos treinta y"
     },
     {
-     "image": "jobs/largo_caballero/archivo/img/caballero_retrato.jpg",
+     "image": "jobs/largo_caballero/archivo/img/caballero_1927b.jpg",
      "at": "Largo Caballero es el primer minis"
     },
     {
@@ -738,7 +738,7 @@
      "at": "Las dos lecturas existen y las dos"
     },
     {
-     "image": "jobs/largo_caballero/archivo/img/caballero_1930s.jpg",
+     "image": "jobs/largo_caballero/archivo/img/caballero_retrato.jpg",
      "at": "que más tarde hablará de revolució"
     },
     {
@@ -871,7 +871,7 @@
    "url": "jobs/largo_caballero/voces/v08.mp3",
    "shots": [
     {
-     "image": "jobs/largo_caballero/archivo/img/caballero_1927b.jpg",
+     "image": "jobs/largo_caballero/archivo/img/caballero_1930s.jpg",
      "at": "El cambio es muy rápido."
     },
     {
@@ -1772,7 +1772,11 @@
    "url": "jobs/largo_caballero/voces/v15.mp3",
    "shots": [
     {
-     "ai": "jobs/largo_caballero/ai_free/carcel_modelo_exterior_v2.jpg",
+     "card": {
+      "type": "ficha",
+      "name": "Dos versiones, una fecha",
+      "role": "20 de noviembre de 1936 · ningún documento decide entre ellas"
+     },
      "at": "Dos versiones, una sola fecha, y n"
     },
     {
@@ -1975,11 +1979,11 @@
      "at": "Segundo: la Junta de Defensa."
     },
     {
-     "ai": "jobs/largo_caballero/ai_free/autobuses_noche_carretera.jpg",
+     "ai": "jobs/largo_caballero/ai_free/carcel_modelo_exterior_v2.jpg",
      "at": "Su director de Seguridad, Segundo "
     },
     {
-     "ai": "jobs/largo_caballero/ai_free/carcel_modelo_exterior_v2.jpg",
+     "ai": "jobs/largo_caballero/ai_free/autobuses_noche_carretera.jpg",
      "at": "Y Pedro Corral lo señala como máxi"
     }
    ],
@@ -2034,12 +2038,11 @@
    "url": "jobs/largo_caballero/voces/v17.mp3",
    "shots": [
     {
-     "image": "jobs/largo_caballero/archivo/img/melchor_rodriguez.jpg",
-     "lt": [
-      "Melchor Rodríguez",
-      "«El Ángel Rojo» · delegado de Prisiones"
-     ],
-     "lt_at": 0.3,
+     "card": {
+      "type": "ficha",
+      "name": "Melchor Rodríguez",
+      "role": "«El Ángel Rojo» · anarquista y católico · delegado de Prisiones · detiene las sacas"
+     },
      "at": "quien sí detuvo las sacas, a princ"
     },
     {
@@ -2625,7 +2628,7 @@
    "url": "jobs/largo_caballero/voces/v22.mp3",
    "shots": [
     {
-     "ai": "jobs/largo_caballero/ai_free/despacho_valencia.jpg",
+     "ai": "jobs/largo_caballero/ai_free/carcel_modelo_exterior_v2.jpg",
      "at": "Tal vez sea ese el nudo de Largo C"
     }
    ],
@@ -2642,7 +2645,7 @@
    "url": "jobs/largo_caballero/voces/v22.mp3",
    "shots": [
     {
-     "ai": "jobs/largo_caballero/ai_free/jurado_mixto_1932_v2.jpg",
+     "ai": "jobs/largo_caballero/ai_free/despacho_valencia.jpg",
      "at": "Si te ha gustado este documental, "
     },
     {

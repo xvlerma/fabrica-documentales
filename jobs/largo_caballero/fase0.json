@@ -16,8 +16,8 @@
   "voz_estimada_min": 18.5,
   "final_estimado_min": 20,
   "monetizacion": {
-   "disponible": null,
-   "nota": "Pucherazo con \"posible limitación de ingresos\"; resto no consultado. No se añade relleno para umbrales."
+   "disponible": false,
+   "nota": "12-12-2026 Studio > Ingresos: Pasos 1-2 completados (términos y AdSense); paso 3 «Espera la revisión» en curso. Sin monetización activa aún; no se añade relleno para umbrales."
   },
   "fecha": "2026-12-12",
   "responsables": [
@@ -26,7 +26,25 @@
   ]
  },
  "autorizacion": {
-  "proveedores": {},
+  "proveedores": {
+   "elevenlabs": {
+    "tope": 40000,
+    "unidad": "caracteres",
+    "campo_gasto": "elevenlabs_caracteres",
+    "nota": "Saldo 12-12-2026: 87.782 de 868.322 restantes (reinicio ~17-12). Estimado 17-20 K + reserva para correcciones. Voz: Pepe García. Sin cargo en €."
+   },
+   "weave": {
+    "tope": 300,
+    "unidad": "creditos",
+    "campo_gasto": "gasto_creditos",
+    "nota": "GPT Image ~2 cr/imagen, máx ~100 imágenes de recreación. Saldo NO leído: Cloudflare pide verificación humana en app.weavy.ai (Chrome externo). Solo créditos ya contratados; 0 € extra."
+   },
+   "vidiq_web": {
+    "tope": 0,
+    "unidad": "creditos",
+    "nota": "Solo consulta (sin créditos)."
+   }
+  },
   "publicacion": "Joaquín autoriza en el prompt maestro (12-12-2026): subida privada, comprobación en Studio y paso a Público del largo."
  },
  "revision_cruzada": {
@@ -189,8 +207,8 @@
   }
  },
  "estado": {
-  "ultima_accion": "Estrategia validada con vidIQ/Studio en Chrome externo (canal DocuVox seleccionado; Studio abría Jubilación y Dinero por defecto).",
-  "siguiente": "Presupuesto, plan narrativo e investigación factual; luego guion.",
+  "ultima_accion": "Guion v1 (2.800 palabras ≈20 min) en origin/main dac015a; monetización y proveedores registrados.",
+  "siguiente": "Prueba de transferencia de audio, casting/voz Pepe García, recursos de archivo, Weave pendiente de verificación humana.",
   "procesos": [],
   "situacion": "proceso_ejecutandose"
  }

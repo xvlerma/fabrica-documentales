@@ -1,4 +1,2664 @@
 {
- "rev": 5,
- "id": "largo_caballero"
+ "id": "largo_caballero",
+ "title": "Largo Caballero: ¿quién dio la orden de Paracuellos? | Documental completo",
+ "channel": "DocuVox",
+ "stage": "cast",
+ "perfil": "editorial",
+ "align": true,
+ "align_model": "small",
+ "no_pad": true,
+ "reuse": {
+  "max": 3,
+  "gap": 420
+ },
+ "auto_sfx": {},
+ "sfx_max": 0,
+ "max_shot": 9.5,
+ "partir_largos": false,
+ "min_shot": 1.6,
+ "anchor_lead": 0.1,
+ "theme": {
+  "base": "guerra_moderna",
+  "grade": "neutro",
+  "dim": [
+   158,
+   158,
+   150
+  ]
+ },
+ "music": {
+  "tema": {
+   "url": "assets/musica/albeniz_leyenda_musopen.ogg",
+   "fuente": "wikimedia",
+   "title": "Asturias (Leyenda), Suite española op. 47 — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación de Musopen",
+   "license": "Dominio público",
+   "page": "https://commons.wikimedia.org/wiki/File:Isaac_Albeniz_-_suite_espanola_op._47_-_leyenda.ogg",
+   "revisado": true
+  },
+  "capitulo": {
+   "url": "assets/musica/granados_goyescas_intermezzo_usmb.ogg",
+   "fuente": "wikimedia",
+   "title": "Intermezzo de Goyescas — Enrique Granados",
+   "credit": "Enrique Granados (composición) · U.S. Marine Band",
+   "license": "Dominio público (obra del Gobierno de EE. UU.)",
+   "page": "https://commons.wikimedia.org/wiki/File:Intermezzo_from_Goyescas_-_U.S._Marine_Band.ogg",
+   "revisado": true
+  },
+  "tension": {
+   "url": "assets/musica/albeniz_rondena_iberia.ogg",
+   "fuente": "wikimedia",
+   "title": "Rondeña (Iberia) — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación CC0",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Albéniz_-_Rondeña_from_Iberia.ogg",
+   "revisado": true
+  }
+ },
+ "audio": {
+  "voice_db": -20,
+  "bed_db": {},
+  "inter_db": -22,
+  "pause_stretch": 1.0,
+  "pause_cap": 1.0,
+  "gap_n": 1.1,
+  "gap_q": 1.0,
+  "duck": {
+   "up": -21,
+   "down": -29.5,
+   "attack": 0.3,
+   "release": 1.1,
+   "hold": 0.5,
+   "nivelar_k": 1.0,
+   "max_boost": 15,
+   "trim": {
+    "capitulo": 1.5,
+    "tension": 0.5
+   }
+  }
+ },
+ "tempo": 1.0,
+ "parts": 3,
+ "codec": "hevc",
+ "max_kbps": 750,
+ "audio_kbps": "112k",
+ "intro": [
+  "assets/intro/docuvox.mp4"
+ ],
+ "seed": 1936,
+ "seguro": true,
+ "chapters": [
+  {
+   "unit": 1,
+   "title": "La noche del seis de noviembre"
+  },
+  {
+   "unit": 10,
+   "title": "El estuquista"
+  },
+  {
+   "unit": 18,
+   "title": "El consejero de Primo de Rivera"
+  },
+  {
+   "unit": 22,
+   "title": "El ministro de la ley"
+  },
+  {
+   "unit": 27,
+   "title": "El giro"
+  },
+  {
+   "unit": 36,
+   "title": "Octubre del treinta y cuatro"
+  },
+  {
+   "unit": 45,
+   "title": "El año de la advertencia"
+  },
+  {
+   "unit": 55,
+   "title": "Presidente en guerra"
+  },
+  {
+   "unit": 62,
+   "title": "El caso de José Antonio"
+  },
+  {
+   "unit": 69,
+   "title": "Madrid, Paracuellos y la huida a Valencia"
+  },
+  {
+   "unit": 83,
+   "title": "Mayo de mil novecientos treinta y siete"
+  },
+  {
+   "unit": 92,
+   "title": "Sachsenhausen"
+  },
+  {
+   "unit": 98,
+   "title": "¿Qué sostenemos?"
+  }
+ ],
+ "units": [
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Noche del viernes seis de noviembre de mil novecientos treinta y seis. Madrid.",
+   "url": "jobs/largo_caballero/voces/v01.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "6 de noviembre de 1936",
+      "role": "Madrid · las tropas de Franco, a pocos kilómetros del centro"
+     },
+     "at": "Noche del viernes seis de noviembr"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    4.778
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Los soldados de Franco están a unos kilómetros del centro. Se oye la artillería. Y por las calles oscuras salen, uno detrás de otro, los coches oficiales del Gobierno de la República.",
+   "url": "jobs/largo_caballero/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/val_convoy_noche.jpg",
+     "at": "Se oye la artillería."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    4.778,
+    11.23
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Van hacia Valencia. En uno de ellos viaja el presidente del Consejo de Ministros y ministro de la Guerra: un hombre de sesenta y siete años, antiguo estuquista, al que sus seguidores llaman el Lenin español.",
+   "url": "jobs/largo_caballero/voces/v01.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "map",
+      "title": "Madrid · Valencia",
+      "bbox": [
+       -10.5,
+       35.3,
+       5.0,
+       44.3
+      ],
+      "pulse": true,
+      "anim": "rapida",
+      "points": [
+       {
+        "name": "Madrid",
+        "lon": -3.7,
+        "lat": 40.42
+       },
+       {
+        "name": "Valencia",
+        "lon": -0.38,
+        "lat": 39.47
+       }
+      ],
+      "arrows": [],
+      "links": []
+     },
+     "at": "Van hacia Valencia."
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/caballero_1930s.jpg",
+     "at": "un hombre de sesenta y siete años"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/madrid_asedio.jpg",
+     "at": "y siete años, antiguo estuquista, "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    16.007,
+    12.635
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Antes de irse deja una carta al general Miaja. Le encarga resistir y le entrega la defensa de la ciudad.",
+   "url": "jobs/largo_caballero/voces/v01.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/madrid_ciudad_universitaria.jpg",
+     "at": "Le encarga resistir y le entrega l"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    28.642,
+    6.879
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Al día siguiente, el siete de noviembre, empiezan las sacas de presos en las cárceles de Madrid. Los autobuses salen hacia un lugar que se llama Paracuellos del Jarama.",
+   "url": "jobs/largo_caballero/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/autobuses_noche_carretera.jpg",
+     "at": "Al día siguiente, el siete de novi"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/madrid_milicianos.jpg",
+     "at": "Los autobuses salen hacia un lugar"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    35.521,
+    9.987
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] ¿Qué sabía el hombre que acababa de irse? ¿Qué decidió, y qué dejó de decidir?",
+   "url": "jobs/largo_caballero/voces/v01.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/octavilla_5_regimiento.jpg",
+     "at": "¿Qué decidió, y qué dejó de decidi"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    45.508,
+    5.692
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Esta es la historia de Francisco Largo Caballero. No la del santo que dibuja su leyenda, ni la del monstruo que dibuja la contraria. Es la de un hombre que pasó de construir la ley laboral de la República a decir en voz alta que había que ir a la guerra civil. Y que acabó dirigiendo el Gobierno en el momento en que esa guerra le explotó en las manos.",
+   "url": "jobs/largo_caballero/voces/v02.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/caballero_1927.jpg",
+     "lt": [
+      "Francisco Largo Caballero",
+      "Presidente del Gobierno y ministro de la Guerra"
+     ],
+     "lt_at": 0.3,
+     "at": "Esta es la historia de Francisco L"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/caballero_retrato.jpg",
+     "at": "Es la de un hombre que pasó de con"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/caballero_1927b.jpg",
+     "at": "que había que ir a la guerra civil"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    22.05
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Al final podrás juzgar tú: ¿qué parte de lo que pasó fue suya, y qué parte no?",
+   "url": "jobs/largo_caballero/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "La pregunta",
+      "role": "¿Qué parte de lo que pasó fue suya, y qué parte no?"
+     },
+     "at": "Al final podrás juzgar tú: ¿qué pa"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    22.05,
+    5.95
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 30.0
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Francisco Largo Caballero nació el quince de octubre de mil ochocientos sesenta y nueve, en el barrio madrileño de Chamberí.",
+   "url": "jobs/largo_caballero/voces/v03.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "15 de octubre de 1869",
+      "role": "Nace Francisco Largo Caballero · Chamberí, Madrid"
+     },
+     "at": "Francisco Largo Caballero nació el"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    7.515
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Su familia era humilde. De niño empezó a trabajar, y acabó aprendiendo el oficio de estuquista: el que cubre de yeso las paredes de las casas que otros habitan.",
+   "url": "jobs/largo_caballero/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/val_estuquista.jpg",
+     "at": "Su familia era humilde."
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/asamblea_ugt_1910.jpg",
+     "at": "que cubre de yeso las paredes de l"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    7.515,
+    10.614
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] En mil ochocientos noventa se afilió a la UGT. A principios de esa década ingresó en el Partido Socialista, fundado por Pablo Iglesias.",
+   "url": "jobs/largo_caballero/voces/v03.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/caballero_1911.jpg",
+     "at": "En mil ochocientos noventa se afil"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/pablo_iglesias_1923.jpg",
+     "lt": [
+      "Pablo Iglesias",
+      "Fundador del Partido Socialista"
+     ],
+     "lt_at": 0.3,
+     "at": "fundado por Pablo Iglesias."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    18.129,
+    9.285
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] No era un intelectual. Era autodidacta, y su fuerza estaba en la organización: el sindicato antes que la doctrina.",
+   "url": "jobs/largo_caballero/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/penal_cartagena_1917.jpg",
+     "at": "Era autodidacta, y su fuerza estab"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    27.414,
+    8.168
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Aróstegui, su biógrafo, lo define mejor como «pablista», heredero de Pablo Iglesias, que como leninista.",
+   "url": "jobs/largo_caballero/voces/v03.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Aróstegui",
+      "role": "Biógrafo de Largo Caballero · lo define como «pablista», heredero de Pablo Iglesias"
+     },
+     "at": "Aróstegui, su biógrafo, lo define "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    35.582,
+    7.303
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] En mil novecientos diecisiete, la UGT y el Pesóe convocan una huelga general contra el Gobierno. La huelga fracasa. Y sus cuatro dirigentes —Besteiro, Anguiano, Saborit y el propio Largo Caballero— acaban condenados y encerrados en el penal de Cartagena.",
+   "url": "jobs/largo_caballero/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/huelga_1917.jpg",
+     "at": "En mil novecientos diecisiete, la "
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Condenados en 1917",
+      "items": [
+       [
+        "Julián Besteiro",
+        "Penal de Cartagena"
+       ],
+       [
+        "Anguiano",
+        "Penal de Cartagena"
+       ],
+       [
+        "Saborit",
+        "Penal de Cartagena"
+       ],
+       [
+        "Largo Caballero",
+        "Penal de Cartagena"
+       ]
+      ]
+     },
+     "at": "Y sus cuatro dirigentes —Besteiro,"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    42.884,
+    17.036
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Es la primera vez que Largo Caballero conoce la cárcel por una huelga. No será la última. Y fíjate en una cosa: ya entonces comparte celda con Besteiro, el hombre con el que, dieciséis años después, se enfrentará abiertamente.",
+   "url": "jobs/largo_caballero/voces/v04.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/cartel_cnt_ugt.jpg",
+     "at": "Es la primera vez que Largo Caball"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/besteiro_1917.jpg",
+     "lt": [
+      "Julián Besteiro",
+      "Presidente de la UGT · rival de Largo Caballero desde 1933"
+     ],
+     "lt_at": 0.3,
+     "at": "ya entonces comparte celda con Bes"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    15.563
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Y en octubre de mil novecientos dieciocho pasó a dirigir la UGT. Bajo su mando el sindicato creció a ritmo de récord: de unos cien mil afiliados a unos doscientos mil en dos años.\n\nEra ya el hombre fuerte del socialismo español. Y todavía no había hecho nada que lo convirtiera en el Lenin de nadie.",
+   "url": "jobs/largo_caballero/voces/v04.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/asamblea_ugt_1910.jpg",
+     "at": "Y en octubre de mil novecientos di"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 200000,
+      "label": "afiliados de la UGT hacia 1920 · el doble en dos años"
+     },
+     "at": "de unos cien mil afiliados a unos "
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/huelga_1917.jpg",
+     "at": "Era ya el hombre fuerte del social"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    15.563,
+    19.157
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Para entender lo que viene hay que mirar un detalle que casi nadie cuenta.",
+   "url": "jobs/largo_caballero/voces/v05.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/dictadura_1925.jpg",
+     "at": "Para entender lo que viene hay que"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    4.693
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Septiembre de mil novecientos veintitrés. Primo de Rivera da un golpe de Estado y disuelve las Cortes.\n\nEl Partido Socialista se divide ante la dictadura. Y en octubre de mil novecientos veinticuatro, Largo Caballero entra en el Consejo de Estado del régimen, en representación de la UGT.",
+   "url": "jobs/largo_caballero/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Septiembre de 1923",
+      "role": "Golpe de Estado de Primo de Rivera · se disuelven las Cortes"
+     },
+     "at": "Septiembre de mil novecientos vein"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/prieto_retrato.jpg",
+     "at": "El Partido Socialista se divide an"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    4.693,
+    17.641
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Su defensa era práctica: desde dentro se protegía mejor a los obreros que desde la acera. Prieto lo vio de otra manera: dimitió de la Ejecutiva del Pesóe el veinticinco de octubre, en protesta.\n\nEsa herida no se cerró nunca. De ahí viene una de las grandes peleas del socialismo español: Prieto contra Largo Caballero.\n\nEn el verano de mil novecientos veintinueve, Largo rompió con la colaboración, cuando la dictadura le ofreció un puesto en la Asamblea Nacional Consultiva.\n\nFíjate en el patrón: un hombre pragmático, que pactaba con quien hiciera falta para proteger a su gente. Guarda ese retrato. Más adelante lo vas a necesitar.",
+   "url": "jobs/largo_caballero/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "La dictadura de Primo de Rivera",
+      "left": {
+       "name": "Largo Caballero",
+       "lines": [
+        "entra en el Consejo de Estado (1924)",
+        "«desde dentro se protege mejor a los obreros»"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Prieto",
+       "lines": [
+        "dimite de la Ejecutiva del PSOE",
+        "el 25 de octubre, en protesta"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Su defensa era práctica: desde den"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/prieto_1936.jpg",
+     "lt": [
+      "Indalecio Prieto",
+      "Dirigente socialista · rival de Largo Caballero"
+     ],
+     "lt_at": 0.3,
+     "at": "Prieto lo vio de otra manera: dimi"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/caballero_1927b.jpg",
+     "at": "Esa herida no se cerró nunca."
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/caballero_1927.jpg",
+     "at": "En el verano de mil novecientos ve"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/dictadura_1925.jpg",
+     "at": "Fíjate en el patrón: un hombre pra"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/prieto_retrato.jpg",
+     "at": "Guarda ese retrato."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    22.335,
+    39.185
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 114.0
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Abril de mil novecientos treinta y uno. Cae la monarquía. Se proclama la Segunda República.\n\nY el albañil entra en el Gobierno. Largo Caballero es el primer ministro de Trabajo de la República.\n\nDurante dos años y medio hace algo que casi nunca se cuenta: legisla. Con él se aprueba la Ley de Contrato de Trabajo. Se crean los jurados mixtos, tribunales donde patronos y obreros resuelven sus conflictos. Se dictan los decretos de términos municipales y de laboreo forzoso, que defendían a los jornaleros del campo.",
+   "url": "jobs/largo_caballero/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Abril de 1931",
+      "role": "Cae la monarquía · Segunda República"
+     },
+     "at": "Abril de mil novecientos treinta y"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/caballero_1930s.jpg",
+     "at": "Largo Caballero es el primer minis"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/gobierno_azana_1933.jpg",
+     "at": "Durante dos años y medio hace algo"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Su obra como ministro de Trabajo",
+      "items": [
+       [
+        "Ley de Contrato de Trabajo",
+        ""
+       ],
+       [
+        "Jurados mixtos",
+        "patronos y obreros resuelven conflictos"
+       ],
+       [
+        "Términos municipales",
+        "defensa de los jornaleros"
+       ],
+       [
+        "Laboreo forzoso",
+        "defensa de los jornaleros"
+       ]
+      ]
+     },
+     "at": "Con él se aprueba la Ley de Contra"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/jurado_mixto_1932_v2.jpg",
+     "at": "Se dictan los decretos de términos"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    33.744
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Hay quien los aplaude y quien los acusa de ahogar al campo y de ser un instrumento de poder sindical. Las dos lecturas existen y las dos tienen datos.\n\nPero conviene quedarse con esto: en mil novecientos treinta y uno, el hombre que más tarde hablará de revolución es el ministro que lleva los conflictos laborales a los tribunales y a los reglamentos.\n\nEn octubre de mil novecientos treinta y dos lo eligen presidente del Partido Socialista.\n\nTodo apuntaba a un líder que haría de la República su casa.",
+   "url": "jobs/largo_caballero/voces/v06.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/republica_1931.jpg",
+     "at": "Hay quien los aplaude y quien los "
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/cortes_hemiciclo_v2.jpg",
+     "at": "Las dos lecturas existen y las dos"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/caballero_retrato.jpg",
+     "at": "que más tarde hablará de revolució"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Octubre de 1932",
+      "role": "Largo Caballero, presidente del Partido Socialista"
+     },
+     "at": "En octubre de mil novecientos trei"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    33.744,
+    30.336
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Y entonces, en el otoño de mil novecientos treinta y tres, ocurre algo.",
+   "url": "jobs/largo_caballero/voces/v07.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/gobierno_azana_1933.jpg",
+     "at": "Y entonces, en el otoño de mil nov"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/mitin_1933.jpg"
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Septiembre de mil novecientos treinta y tres. Se rompe la coalición entre socialistas y republicanos. Dos meses después, las elecciones las gana la derecha.",
+   "url": "jobs/largo_caballero/voces/v08.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Del Gobierno a la calle · 1933-1934",
+      "events": [
+       [
+        "Sep 1933",
+        "Se rompe la coalición"
+       ],
+       [
+        "Nov 1933",
+        "Gana la derecha"
+       ],
+       [
+        "5 nov 1933",
+        "Mitin en Jaén"
+       ],
+       [
+        "Ene 1934",
+        "Mitin en Madrid"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "Septiembre de mil novecientos trei"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    10.162
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Para Largo Caballero eso es una prueba: la República burguesa no sirve. Si las urnas pueden devolver el poder a quien no es de izquierdas, entonces el camino legal tiene un tope.",
+   "url": "jobs/largo_caballero/voces/v08.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/rotativa_prensa_v2.jpg",
+     "at": "Para Largo Caballero eso es una pr"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    10.162,
+    11.883
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] El cinco de noviembre, en Jaén, lo dice casi con estas palabras: la redención de la Humanidad solo puede hacerla la clase obrera. En enero de mil novecientos treinta y cuatro, ya en la oposición, añade en Madrid que para conquistar el poder habrá que luchar en la calle contra la burguesía.",
+   "url": "jobs/largo_caballero/voces/v08.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Jaén · 5 de noviembre de 1933",
+      "role": "Para él, la clase obrera es la única que puede redimir a la Humanidad"
+     },
+     "at": "El cinco de noviembre, en Jaén, lo"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/cortes_hemiciclo_v2.jpg",
+     "at": "En enero de mil novecientos treint"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    22.044,
+    18.782
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] El cambio es muy rápido. Los historiadores discuten por qué. Juan Francisco Fuentes atribuye una influencia decisiva a su consejero Luis Araquistáin. Aróstegui, su biógrafo, sostiene que no fue un viraje sino un movimiento defensivo, porque la posición moderada de Besteiro le parecía suicida.",
+   "url": "jobs/largo_caballero/voces/v08.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/caballero_1927.jpg",
+     "at": "El cambio es muy rápido."
+    },
+    {
+     "card": {
+      "type": "versus",
+      "title": "¿Por qué cambió?",
+      "left": {
+       "name": "Fuentes",
+       "lines": [
+        "influencia de su consejero Luis Araquistáin"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Aróstegui",
+       "lines": [
+        "no fue un viraje: un movimiento defensivo"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Los historiadores discuten por qué"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/araquistain_retrato.jpg",
+     "lt": [
+      "Luis Araquistáin",
+      "Consejero de Largo Caballero"
+     ],
+     "lt_at": 0.3,
+     "at": "Juan Francisco Fuentes atribuye un"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/claridad_1935.jpg",
+     "at": "Aróstegui, su biógrafo, sostiene q"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    40.826,
+    19.159
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Besteiro, por su parte, se opone con tesón en la UGT. Hasta que en enero de mil novecientos treinta y cuatro los partidarios de Largo Caballero lo derrotan.",
+   "url": "jobs/largo_caballero/voces/v08.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/besteiro_1930.jpg",
+     "lt": [
+      "Julián Besteiro",
+      "Moderado · derrotado en la UGT en enero de 1934"
+     ],
+     "lt_at": 0.3,
+     "at": "Besteiro, por su parte, se opone c"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    59.986,
+    9.668
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Y en la prensa ya le llaman el Lenin español.",
+   "url": "jobs/largo_caballero/voces/v08.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/mitin_1933.jpg",
+     "at": "Y en la prensa ya le llaman el Len"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    69.654,
+    3.626
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Stanley Payne dedica a esa figura un capítulo entero, «el Lenin español y su equívoco adjunto». El apodo se hizo famoso, aunque, según una de las biografías, fue efímero.",
+   "url": "jobs/largo_caballero/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "el Lenin español y su equívoco adjunto",
+      "attrib": "Stanley Payne · título de un capítulo"
+     },
+     "at": "Stanley Payne dedica a esa figura "
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/rotativa_prensa_v2.jpg",
+     "at": "El apodo se hizo famoso, aunque, s"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    12.011
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Paul Preston matiza: su leninismo, dice, era sobre todo verbal. Un loro que repetía lo que le soplaban sus consejeros.",
+   "url": "jobs/largo_caballero/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Paul Preston",
+      "role": "Su leninismo era «sobre todo verbal»"
+     },
+     "at": "Paul Preston matiza: su leninismo,"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    12.011,
+    8.777
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Esa es la tesis del defensor, y es seria. Pero hay un problema: las palabras importan. Cuando el presidente del partido y del sindicato más grande de España habla de revolución, miles de militantes lo oyen. Y algunos lo toman al pie de la letra.",
+   "url": "jobs/largo_caballero/voces/v09.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/caballero_1927b.jpg",
+     "at": "Esa es la tesis del defensor, y es"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/caballero_1930s.jpg",
+     "at": "Cuando el presidente del partido y"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/caballero_retrato.jpg",
+     "at": "Y algunos lo toman al pie de la le"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    20.788,
+    16.652
+   ]
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[serious] Cuatro de octubre de mil novecientos treinta y cuatro. Entran en el Gobierno tres ministros de la CEDA, el partido católico de Gil-Robles.\n\nPara los socialistas, es la señal. Se declara la huelga general. En Asturias se convierte en una insurrección armada. En Cataluña, Companys proclama un Estado catalán.",
+   "url": "jobs/largo_caballero/voces/v10.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/gilrobles.jpg",
+     "lt": [
+      "José María Gil-Robles",
+      "Líder de la CEDA · entra en el Gobierno el 4 de octubre de 1934"
+     ],
+     "lt_at": 0.3,
+     "at": "Cuatro de octubre de mil novecient"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "La señal",
+      "role": "Huelga general · en Asturias, insurrección armada · en Cataluña, un «Estado catalán»"
+     },
+     "at": "Para los socialistas, es la señal."
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/asturias_detenidos.jpg",
+     "at": "En Asturias se convierte en una in"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/companys.jpg",
+     "lt": [
+      "Lluís Companys",
+      "Presidente de la Generalitat de Cataluña"
+     ],
+     "lt_at": 0.3,
+     "at": "En Cataluña, Companys proclama un "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    19.595
+   ]
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[serious] Si quieres el relato completo, está en nuestro documental «Octubre de mil novecientos treinta y cuatro: ¿quién empezó?». Aquí solo nos importa una pregunta: ¿qué papel tuvo Largo Caballero?",
+   "url": "jobs/largo_caballero/voces/v10.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/cartel_cnt_ugt.jpg",
+     "at": "Si quieres el relato completo, est"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "La pregunta",
+      "role": "¿Qué papel tuvo Largo Caballero en Octubre del 34?"
+     },
+     "at": "Aquí solo nos importa una pregunta"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    19.595,
+    12.289
+   ]
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[serious] Dos lecturas enfrentadas. La primera: fue una reacción defensiva. La República estaba en peligro, y los socialistas se movieron para impedir que la CEDA llegara al poder. Esa es la lectura de Marta Bizcarrondo y de buena parte de la historiografía de izquierdas.",
+   "url": "jobs/largo_caballero/voces/v10.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Dos lecturas de Octubre del 34",
+      "left": {
+       "name": "Reacción defensiva",
+       "lines": [
+        "Marta Bizcarrondo y buena parte de la historiografía de izquierdas"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Ruptura del pacto",
+       "lines": [
+        "Payne, Álvarez Tardío y Villa García"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Dos lecturas enfrentadas."
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/asturias_1934.jpg",
+     "at": "La primera: fue una reacción defen"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Marta Bizcarrondo",
+      "role": "Octubre del 34 fue una reacción defensiva ante la CEDA"
+     },
+     "at": "Esa es la lectura de Marta Bizcarr"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    31.884,
+    16.782
+   ]
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[serious] La segunda: fue la ruptura del pacto constitucional. Un partido que había gobernado con la República se alzó contra ella porque el resultado de unas elecciones no le gustaba. Es la tesis de Stanley Payne y de historiadores como Manuel Álvarez Tardío y Roberto Villa García.",
+   "url": "jobs/largo_caballero/voces/v10.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/asturias_detenidos.jpg",
+     "at": "La segunda: fue la ruptura del pac"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Payne · Álvarez Tardío · Villa García",
+      "role": "Fue la ruptura del pacto constitucional"
+     },
+     "at": "Es la tesis de Stanley Payne y de "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    48.666,
+    17.254
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] Los hechos están en medio. Largo Caballero era el presidente del partido y de la UGT. El catorce de octubre fue detenido. Se le procesó por rebelión militar.",
+   "url": "jobs/largo_caballero/voces/v11.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Su proceso",
+      "events": [
+       [
+        "14 oct 1934",
+        "Detenido"
+       ],
+       [
+        "1934-35",
+        "Procesado por rebelión militar"
+       ],
+       [
+        "30 nov 1935",
+        "Absuelto por falta de pruebas"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "Los hechos están en medio."
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/tribunal_1935_v2.jpg",
+     "at": "El catorce de octubre fue detenido"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    10.794
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] Y el treinta de noviembre de mil novecientos treinta y cinco fue absuelto por falta de pruebas. El tribunal no pudo demostrar que hubiera ordenado la insurrección. Sí constaba que en sus discursos anteriores anunciaba la revolución social.",
+   "url": "jobs/largo_caballero/voces/v11.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/asturias_1934.jpg",
+     "at": "El tribunal no pudo demostrar que "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    10.794,
+    14.35
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] Salvador de Madariaga, liberal y republicano, dejó una frase muy repetida: con aquel alzamiento, la izquierda perdió la autoridad moral para condenar el de mil novecientos treinta y seis.",
+   "url": "jobs/largo_caballero/voces/v11.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Salvador de Madariaga",
+      "role": "Liberal y republicano · con aquel alzamiento, la izquierda perdió la autoridad moral"
+     },
+     "at": "Salvador de Madariaga, liberal y r"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    25.144,
+    12.066
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] Esa frontera entre anunciar y ordenar es la clave de todo su caso. Y vas a verla repetirse.",
+   "url": "jobs/largo_caballero/voces/v11.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/asturias_detenidos.jpg",
+     "at": "Esa frontera entre anunciar y orde"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    37.21,
+    6.55
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Cuando sale de la cárcel, el Partido Socialista está roto en dos. Prieto, moderado. Largo Caballero, radical.",
+   "url": "jobs/largo_caballero/voces/v12.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "El Partido Socialista, roto en dos",
+      "role": "Prieto, moderado · Largo Caballero, radical"
+     },
+     "at": "Cuando sale de la cárcel, el Parti"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    8.496
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] En diciembre de mil novecientos treinta y cinco, Prieto sale de una reunión del Comité Nacional dando un portazo. La escisión ya no tiene arreglo.",
+   "url": "jobs/largo_caballero/voces/v12.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Diciembre de 1935",
+      "role": "Prieto sale de una reunión del Comité Nacional con un portazo"
+     },
+     "at": "En diciembre de mil novecientos tr"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/prieto_1936.jpg",
+     "at": "La escisión ya no tiene arreglo."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    8.496,
+    9.529
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Llegan las elecciones de febrero del treinta y seis. Ganan los partidos del Frente Popular. Pero Largo Caballero no entra en el Gobierno.",
+   "url": "jobs/largo_caballero/voces/v12.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Febrero de 1936",
+      "role": "Ganan los partidos del Frente Popular · Largo Caballero no entra en el Gobierno"
+     },
+     "at": "Llegan las elecciones de febrero d"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/la_voz_elecciones_1936.jpg",
+     "at": "Ganan los partidos del Frente Popu"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    18.024,
+    8.867
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] En mayo, cuando Azaña pasa a la presidencia de la República y se busca un nuevo presidente de Gobierno, el candidato natural es Prieto. La facción caballerista le impide formar Gobierno.",
+   "url": "jobs/largo_caballero/voces/v12.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/prieto_retrato.jpg",
+     "at": "el candidato natural es Prieto."
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/cortes_hemiciclo_v2.jpg",
+     "at": "La facción caballerista le impide "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    26.892,
+    11.868
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Piensa lo que significa. El socialista más capaz de frenar el desorden de aquella primavera, que quería gobernar con los republicanos, no pudo hacerlo por la oposición de su propio partido. De Largo Caballero.",
+   "url": "jobs/largo_caballero/voces/v12.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Lo que significa",
+      "role": "El socialista más capaz de frenar el desorden no pudo gobernar por la oposición de su propio partido"
+     },
+     "at": "Piensa lo que significa."
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/prieto_1936.jpg",
+     "at": "con los republicanos, no pudo hace"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    38.76,
+    13.987
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Y mientras tanto, los mítines. En Linares, en enero, dice que para ser socialista hay que ser marxista. En Alicante, el treinta de enero, advierte de que, si triunfan las derechas, habrá que ir a la guerra civil.",
+   "url": "jobs/largo_caballero/voces/v12.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/mitin_1933.jpg",
+     "at": "Y mientras tanto, los mítines."
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Linares · enero de 1936",
+      "role": "Para ser socialista hay que ser marxista"
+     },
+     "at": "En Linares, en enero, dice que par"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Alicante · 30 de enero de 1936",
+      "role": "Si triunfan las derechas, habrá que ir a la guerra civil"
+     },
+     "at": "En Alicante, el treinta de enero, "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    52.747,
+    14.853
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] Atención al condicional. Es una advertencia, no una orden. Pero cuando una guerra civil se anuncia desde la tribuna del primer partido de la izquierda, a la derecha le da motivos para armarse. Y a su propia gente, la sensación de que la ley ya no cuenta.",
+   "url": "jobs/largo_caballero/voces/v13.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Un condicional",
+      "role": "Si triunfan las derechas, habrá que ir a la guerra civil: una advertencia, no una orden"
+     },
+     "at": "Atención al condicional."
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/val_milicianos_barricada.jpg",
+     "at": "Y a su propia gente, la sensación "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    16.068
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] Es la misma frontera de Octubre: anunciar no es ordenar. Pero tampoco es lo mismo que callar.",
+   "url": "jobs/largo_caballero/voces/v13.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "La frontera de Octubre",
+      "role": "Anunciar no es ordenar · pero tampoco es lo mismo que callar"
+     },
+     "at": "Es la misma frontera de Octubre: a"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    16.068,
+    6.873
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] Cinco meses después, el dieciocho de julio, el Ejército se levanta contra la República.",
+   "url": "jobs/largo_caballero/voces/v13.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "18 de julio de 1936",
+      "role": "El Ejército se levanta contra la República"
+     },
+     "at": "Cinco meses después, el dieciocho "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    22.941,
+    5.779
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 60.0
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] El cuatro de septiembre de mil novecientos treinta y seis, cae el Gobierno de José Giral. El presidente de la República, Azaña, llama al hombre más fuerte de la izquierda obrera.",
+   "url": "jobs/largo_caballero/voces/v14.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "4 de septiembre de 1936",
+      "role": "Cae el Gobierno de Giral · Largo Caballero, jefe del Gobierno y ministro de la Guerra"
+     },
+     "at": "El cuatro de septiembre de mil nov"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/azana_1933.jpg",
+     "lt": [
+      "Manuel Azaña",
+      "Presidente de la República"
+     ],
+     "lt_at": 0.3,
+     "at": "llama al hombre más fuerte de la i"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    11.392
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Largo Caballero es jefe del Gobierno y ministro de la Guerra. A su lado, Negrín en Hacienda, Prieto en Marina y Aire, Álvarez del Vayo en Estado y su hombre de confianza, Ángel Galarza, en Gobernación.",
+   "url": "jobs/largo_caballero/voces/v14.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "El Gobierno de septiembre de 1936",
+      "items": [
+       [
+        "Negrín",
+        "Hacienda"
+       ],
+       [
+        "Prieto",
+        "Marina y Aire"
+       ],
+       [
+        "Álvarez del Vayo",
+        "Estado"
+       ],
+       [
+        "Ángel Galarza",
+        "Gobernación"
+       ]
+      ]
+     },
+     "at": "A su lado, Negrín en Hacienda, Pri"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    11.392,
+    14.135
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] En noviembre integra a la CNT: por primera vez, ministros anarquistas se sientan en un Gobierno de España.",
+   "url": "jobs/largo_caballero/voces/v14.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Noviembre de 1936",
+      "role": "Por primera vez, ministros anarquistas en un Gobierno de España"
+     },
+     "at": "En noviembre integra a la CNT: por"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    25.527,
+    8.04
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Su objetivo oficial es construir un Ejército regular, disciplinar las milicias y recuperar la autoridad del Estado. Pero en su Gobierno entran ministros comunistas, y desde octubre la República depende cada vez más de las armas soviéticas.",
+   "url": "jobs/largo_caballero/voces/v14.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/consejo_ministros_1936_v2.jpg",
+     "at": "Su objetivo oficial es construir u"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/despacho_valencia.jpg",
+     "at": "Pero en su Gobierno entran ministr"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    33.567,
+    15.943
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Y el país que gobierna ya no es el que conoció. En la zona republicana, comités, sindicatos y partidos tienen cada uno sus patrullas, sus cárceles y sus listas.",
+   "url": "jobs/largo_caballero/voces/v14.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/madrid_asedio.jpg",
+     "at": "Y el país que gobierna ya no es el"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    49.511,
+    11.877
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Es el contexto en el que ocurrirá lo siguiente.",
+   "url": "jobs/largo_caballero/voces/v14.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/madrid_milicianos.jpg",
+     "at": "Es el contexto en el que ocurrirá "
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    61.388,
+    3.092
+   ]
+  },
+  {
+   "k": "B"
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Hay un episodio de este Gobierno que ha pesado mucho en el juicio sobre Largo Caballero: el fusilamiento de José Antonio Primo de Rivera, el fundador de Falange, el veinte de noviembre de mil novecientos treinta y seis, en la cárcel de Alicante.",
+   "url": "jobs/largo_caballero/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "20 de noviembre de 1936",
+      "role": "Fusilamiento de José Antonio Primo de Rivera · cárcel de Alicante"
+     },
+     "at": "Hay un episodio de este Gobierno"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/carcel_modelo_exterior_v2.jpg",
+     "at": "Primo de Rivera, el fundador de Fa"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    14.6
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] ¿Pesó Largo Caballero en esa decisión? Aquí las fuentes se contradicen, y conviene decirlo.",
+   "url": "jobs/largo_caballero/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "La pregunta",
+      "role": "¿Pesó Largo Caballero en la decisión? Las fuentes se contradicen"
+     },
+     "at": "¿Pesó Largo Caballero en esa decis"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    14.6,
+    6.58
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] El historiador José María Zavala sostiene que el jefe del Gobierno presionó para que se ejecutara la sentencia, incluso por influencia soviética.",
+   "url": "jobs/largo_caballero/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Dos versiones",
+      "left": {
+       "name": "José María Zavala",
+       "lines": [
+        "el jefe del Gobierno presionó para que se ejecutara"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Prieto y las memorias",
+       "lines": [
+        "se enteraron después, por un telegrama"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "El historiador José María Zavala s"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    21.18,
+    8.948
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Pero Prieto, y el propio Largo Caballero en sus memorias, cuentan otra cosa: que se enteraron después, por un telegrama, de que el hecho estaba consumado. Y que Largo Caballero se negó a firmar el enterado, porque le repugnaba un hecho ya consumado.",
+   "url": "jobs/largo_caballero/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "La otra versión",
+      "role": "Prieto y las memorias de Largo Caballero: se enteraron después, por un telegrama"
+     },
+     "at": "Pero Prieto, y el propio Largo Cab"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "El «enterado»",
+      "role": "Se negó a firmarlo: le repugnaba un hecho ya consumado"
+     },
+     "at": "Y que Largo Caballero se negó a fi"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    30.128,
+    15.401
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Dos versiones, una sola fecha, y ningún documento que decida entre ellas. Mientras no aparezca, aquí no cabe una condena. Y tampoco una absolución.",
+   "url": "jobs/largo_caballero/voces/v15.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/prision_alicante.jpg",
+     "at": "Dos versiones, una sola fecha, y n"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Veredicto",
+      "role": "Ningún documento decide entre las dos versiones"
+     },
+     "at": "Mientras no aparezca, aquí no cabe"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    45.529,
+    11.271
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.2,
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/madrid_asedio.jpg"
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 200.0
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Principios de noviembre. Las columnas de Franco llegan a las puertas de Madrid. El Gobierno decide trasladarse a Valencia.",
+   "url": "jobs/largo_caballero/voces/v16.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Principios de noviembre de 1936",
+      "role": "Las columnas de Franco, a las puertas de Madrid"
+     },
+     "at": "Principios de noviembre."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    7.584
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Es una decisión defendible militarmente: la capital puede caer y el Gobierno no puede caer con ella. Y es una decisión que Madrid vivió como un abandono. Los anarquistas de la CNT madrileña respondieron con una consigna: «Viva Madrid sin Gobierno».",
+   "url": "jobs/largo_caballero/voces/v16.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/madrid_combate_calle.jpg",
+     "at": "Es una decisión defendible militar"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/madrid_ciudad_universitaria.jpg",
+     "at": "Y es una decisión que Madrid vivió"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Viva Madrid sin Gobierno",
+      "attrib": "Consigna de la CNT madrileña"
+     },
+     "at": "Los anarquistas de la CNT madrileñ"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    7.584,
+    16.309
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] El seis de noviembre, el Gobierno parte. Queda la Junta de Defensa, presidida por Miaja. La Consejería de Orden Público la ocupa un chico de veintiún años, recién pasado del Pesóe al Partido Comunista: Santiago Carrillo.",
+   "url": "jobs/largo_caballero/voces/v16.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/miaja.jpg",
+     "lt": [
+      "José Miaja",
+      "General · presidente de la Junta de Defensa de Madrid"
+     ],
+     "lt_at": 0.3,
+     "at": "presidida por Miaja."
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Santiago Carrillo",
+      "role": "Consejero de Orden Público de la Junta de Defensa · 21 años"
+     },
+     "at": "La Consejería de Orden Público la "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    23.893,
+    14.28
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Desde el siete de noviembre, los presos son sacados de las cárceles. Se les lleva a Paracuellos del Jarama y a Torrejón de Ardoz. Y allí se les fusila.",
+   "url": "jobs/largo_caballero/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/junta_defensa_mesa.jpg",
+     "at": "Desde el siete de noviembre, los p"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/octavilla_5_regimiento.jpg",
+     "at": "Y allí se les fusila."
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    38.174,
+    9.213
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] ¿Cuántos fueron? La cifra sigue en disputa: desde unos dos mil hasta bastante más, según el autor y el criterio de recuento.",
+   "url": "jobs/largo_caballero/voces/v16.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "counter",
+      "to": 2000,
+      "label": "desde unos 2.000 · la cifra total sigue en disputa"
+     },
+     "at": "¿Cuántos fueron?"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    47.386,
+    8.101
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Aquí hay que ser muy precisos con lo que se sabe.",
+   "url": "jobs/largo_caballero/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/val_convoy_noche.jpg",
+     "at": "Aquí hay que ser muy precisos con "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    55.487,
+    2.917
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Primero: las sacas ocurren con el Gobierno de Largo Caballero en el poder, aunque ya en Valencia. Eso es un hecho.",
+   "url": "jobs/largo_caballero/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/barranco_paracuellos.jpg",
+     "at": "Eso es un hecho."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    58.404,
+    7.036
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Segundo: la Junta de Defensa. La Consejería de Orden Público estaba en manos de Santiago Carrillo, que siempre negó su implicación. Su director de Seguridad, Segundo Serrano Poncela, firmaba los traslados. Paul Preston considera ridículo que Carrillo no supiera nada. Y Pedro Corral lo señala como máximo responsable.",
+   "url": "jobs/largo_caballero/voces/v17.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Segundo Serrano Poncela",
+      "role": "Director de Seguridad · firmaba los traslados"
+     },
+     "at": "Segundo: la Junta de Defensa."
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/autobuses_noche_carretera.jpg",
+     "at": "Su director de Seguridad, Segundo "
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/carcel_modelo_exterior_v2.jpg",
+     "at": "Y Pedro Corral lo señala como máxi"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    21.455
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Tercero: la orden directa de las matanzas. Los historiadores no han encontrado ningún documento que la ponga en la firma de Largo Caballero. Preston habla de responsabilidades compartidas entre distintas personas e instancias. Tampoco hay consenso sobre cuánto sabía su Gobierno.",
+   "url": "jobs/largo_caballero/voces/v17.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/junta_defensa_mesa.jpg",
+     "at": "Preston habla de responsabilidades"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    21.455,
+    17.566
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Cuarto: Corral sostiene que también hay una responsabilidad última de Largo Caballero. Su argumento: la Cruz Roja le pidió que actuara por los presos días antes y él respondió con evasivas.",
+   "url": "jobs/largo_caballero/voces/v17.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Pedro Corral",
+      "role": "Señala también una responsabilidad última de Largo Caballero"
+     },
+     "at": "Cuarto: Corral sostiene que tambié"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    39.021,
+    12.547
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Y quinto: quien sí detuvo las sacas, a principios de diciembre, fue un anarquista y católico llamado Melchor Rodríguez, el Ángel Rojo, delegado de Prisiones. Y fue reprendido por el ministro de Justicia, el también anarquista García Oliver.",
+   "url": "jobs/largo_caballero/voces/v17.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/melchor_rodriguez.jpg",
+     "lt": [
+      "Melchor Rodríguez",
+      "«El Ángel Rojo» · delegado de Prisiones"
+     ],
+     "lt_at": 0.3,
+     "at": "quien sí detuvo las sacas, a princ"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/melchor_puerta_prision.jpg",
+     "at": "Y fue reprendido por el ministro d"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    51.569,
+    15.717
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Lo que queda cuando se separan los hechos de las versiones de cada bando es esto: no consta que Largo Caballero ordenara Paracuellos. Sí consta que su Gobierno no lo evitó a tiempo. La discusión está en cuánto pudo y cuánto sabía.",
+   "url": "jobs/largo_caballero/voces/v17.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Lo que se sabe",
+      "items": [
+       [
+        "Hecho",
+        "las sacas ocurren con su Gobierno en el poder"
+       ],
+       [
+        "No consta",
+        "que Largo Caballero ordenara Paracuellos"
+       ],
+       [
+        "Sí consta",
+        "que su Gobierno no lo evitó a tiempo"
+       ],
+       [
+        "En disputa",
+        "cuánto pudo y cuánto sabía"
+       ]
+      ]
+     },
+     "at": "Lo que queda cuando se separan los"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/carcel_modelo_exterior_v2.jpg",
+     "at": "Sí consta que su Gobierno no lo ev"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    67.286,
+    15.029
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Y esa discusión sigue abierta.",
+   "url": "jobs/largo_caballero/voces/v17.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/junta_defensa_mesa.jpg",
+     "at": "Y esa discusión sigue abierta."
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    82.315,
+    2.325
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 100.0
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] Seis meses después, la guerra va mal para la República. A comienzos de febrero ha caído Málaga, bajo el mando de su Ministerio de la Guerra. El frente del Norte está en peligro. Y los comunistas, cada vez con más peso en el lado republicano, piden más control.",
+   "url": "jobs/largo_caballero/voces/v18.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Febrero de 1937",
+      "role": "Cae Málaga"
+     },
+     "at": "Seis meses después, la guerra va m"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/consejo_ministros_1936_v2.jpg",
+     "at": "El frente del Norte está en peligr"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    16.948
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] Entre el tres y el ocho de mayo, Barcelona se llena de barricadas. La CNT y el POUM de un lado, el Gobierno de la Generalitat y los comunistas del otro.",
+   "url": "jobs/largo_caballero/voces/v18.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Barcelona · mayo de 1937",
+      "events": [
+       [
+        "3 mayo",
+        "Comienzan los combates"
+       ],
+       [
+        "8 mayo",
+        "Terminan las barricadas"
+       ],
+       [
+        "17 mayo",
+        "Dimite Largo Caballero"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "Entre el tres y el ocho de mayo, B"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/val_barcelona_1937.jpg",
+     "at": "La CNT y el POUM de un lado, el Go"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    16.948,
+    10.104
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] Cuando la crisis llega al Consejo de Ministros, los ministros comunistas exigen disolver el POUM. Largo Caballero se niega.",
+   "url": "jobs/largo_caballero/voces/v18.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Consejo de Ministros",
+      "role": "Los ministros comunistas exigen disolver el POUM · Largo Caballero se niega"
+     },
+     "at": "Cuando la crisis llega al Consejo "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    27.051,
+    8.165
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] Y ahora recuerda aquel retrato del principio: un hombre pragmático, que pacta con quien hace falta, pero que no se deja imponer.",
+   "url": "jobs/largo_caballero/voces/v18.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "El retrato del principio",
+      "role": "Un hombre pragmático, que pacta con quien hace falta, pero que no se deja imponer"
+     },
+     "at": "Y ahora recuerda aquel retrato del"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    35.216,
+    8.478
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] El diecisiete de mayo de mil novecientos treinta y siete, dimite. Azaña encarga formar Gobierno a Juan Negrín, que había sido su ministro de Hacienda.",
+   "url": "jobs/largo_caballero/voces/v18.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "17 de mayo de 1937",
+      "role": "Dimite · Azaña encarga formar Gobierno a Juan Negrín"
+     },
+     "at": "El diecisiete de mayo de mil novec"
+    },
+    {
+     "image": "jobs/largo_caballero/archivo/img/negrin_1920s.jpg",
+     "lt": [
+      "Juan Negrín",
+      "Ministro de Hacienda · presidente del Gobierno desde mayo de 1937"
+     ],
+     "lt_at": 0.3,
+     "at": "Azaña encarga formar Gobierno a Ju"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    43.694,
+    9.407
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] La paradoja es grande. Al Lenin español lo derriba el partido comunista. Y lo derriba porque se niega a hacer lo que los comunistas querían.",
+   "url": "jobs/largo_caballero/voces/v18.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/consejo_ministros_1936_v2.jpg",
+     "at": "Al Lenin español lo derriba el par"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    53.101,
+    9.939
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] ¿Era eso defender la legalidad republicana o defender su propio poder personal? Sus defensores dicen lo primero. Los comunistas de la época decían que dirigía el Gobierno a su manera, sin consultar. Probablemente hay algo de verdad en las dos cosas.",
+   "url": "jobs/largo_caballero/voces/v19.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "¿Legalidad o poder personal?",
+      "role": "Sus defensores: legalidad republicana · los comunistas de la época: poder personal"
+     },
+     "at": "¿Era eso defender la legalidad rep"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/despacho_valencia.jpg",
+     "at": "Los comunistas de la época decían "
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/refugiados_costa.jpg"
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 114.0
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] La guerra la perderá la República sin él.",
+   "url": "jobs/largo_caballero/voces/v20.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "1937-1939",
+      "role": "La guerra la perderá la República sin él"
+     },
+     "at": "La guerra la perderá la República "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    3.056
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] En enero de mil novecientos treinta y nueve cruza la frontera francesa. Se instala en París. En febrero de mil novecientos cuarenta y tres, la Gestapo lo detiene.\n\nEn julio de ese año lo meten en el campo de concentración de Sachsenhausen. Tiene setenta y tres años.",
+   "url": "jobs/largo_caballero/voces/v20.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/frontera_1939.jpg",
+     "at": "En enero de mil novecientos treint"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "París · 1939-1943",
+      "role": "Exilio de Largo Caballero"
+     },
+     "at": "Se instala en París."
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Febrero de 1943",
+      "role": "La Gestapo lo detiene"
+     },
+     "at": "En febrero de mil novecientos cuar"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/val_sachsenhausen.jpg",
+     "at": "En julio de ese año lo meten en el"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    3.056,
+    16.759
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Y allí lo encuentra, el veinticuatro de abril de mil novecientos cuarenta y cinco, una unidad polaca del Ejército Rojo.",
+   "url": "jobs/largo_caballero/voces/v20.mp3",
+   "shots": [
+    {
+     "image": "jobs/largo_caballero/archivo/img/sachsenhausen_memorial.jpg",
+     "at": "Y allí lo encuentra, el veinticuat"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    19.815,
+    6.949
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] El Lenin español, liberado por el ejército de Lenin. Es una de esas ironías que solo da la historia real, y que ningún guionista se atrevería a inventar.",
+   "url": "jobs/largo_caballero/voces/v20.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "La ironía de la historia",
+      "role": "Liberado por el ejército de Lenin"
+     },
+     "at": "El Lenin español, liberado por el "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    26.764,
+    9.851
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Vive un año más. Muere en París el veintitrés de marzo de mil novecientos cuarenta y seis.\n\nSus restos vuelven a Madrid el ocho de abril de mil novecientos setenta y ocho, tal como pidió en su testamento.",
+   "url": "jobs/largo_caballero/voces/v20.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "El final",
+      "events": [
+       [
+        "Ene 1939",
+        "Cruza la frontera francesa"
+       ],
+       [
+        "Feb 1943",
+        "La Gestapo lo detiene"
+       ],
+       [
+        "Jul 1943",
+        "Campo de Sachsenhausen"
+       ],
+       [
+        "24 abr 1945",
+        "Liberado"
+       ],
+       [
+        "23 mar 1946",
+        "Muere en París"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "Vive un año más."
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/entierro_1978_v2.jpg",
+     "at": "Sus restos vuelven a Madrid el och"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    36.615,
+    12.345
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 30.0
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Volvamos a la pregunta: ¿fue Largo Caballero el hombre que prometió una guerra civil y no supo gobernarla?",
+   "url": "jobs/largo_caballero/voces/v21.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/tribunal_1935_v2.jpg",
+     "at": "Volvamos a la pregunta: ¿fue Largo"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    7.143
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Lo que sostienen los documentos, en tres frases.",
+   "url": "jobs/largo_caballero/voces/v21.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/jurado_mixto_1932_v2.jpg",
+     "at": "Lo que sostienen los documentos, e"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    7.143,
+    3.41
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Una: entre mil novecientos treinta y tres y mil novecientos treinta y seis, Largo Caballero eligió llevar a su partido por la vía revolucionaria, cuando había sido el ministro que había hecho funcionar la vía legal. Fue una decisión suya y tuvo consecuencias.",
+   "url": "jobs/largo_caballero/voces/v21.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Una",
+      "role": "1933-1936 · eligió la vía revolucionaria cuando había hecho funcionar la vía legal"
+     },
+     "at": "Una: entre mil novecientos treinta"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/republica_1931.jpg",
+     "at": "cuando había sido el ministro que "
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    10.553,
+    16.048
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Dos: en mayo de mil novecientos treinta y seis su facción impidió que Prieto presidiera un Gobierno. Es, a nuestro juicio, de los pasos más difíciles de defender de su biografía.",
+   "url": "jobs/largo_caballero/voces/v21.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Dos",
+      "role": "Mayo de 1936 · su facción impidió que Prieto presidiera un Gobierno"
+     },
+     "at": "Dos: en mayo de mil novecientos tr"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/val_milicianos_barricada.jpg",
+     "at": "Es, a nuestro juicio, de los pasos"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    26.601,
+    11.627
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Tres: como jefe de Gobierno presidió la zona republicana en su año más violento. No consta que ordenara Paracuellos. Sí consta que su Gobierno no lo evitó, y que los historiadores discrepan en cuánto pudo evitarlo.",
+   "url": "jobs/largo_caballero/voces/v21.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Tres",
+      "role": "Presidió la zona republicana en su año más violento · no consta que ordenara Paracuellos"
+     },
+     "at": "Tres: como jefe de Gobierno presid"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/asturias_1934.jpg",
+     "at": "Sí consta que su Gobierno no lo ev"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    38.229,
+    14.089
+   ]
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] Lo que dice su acusación merece que lo oigas: que anunció una revolución durante tres años, que impidió a Prieto frenar el desorden de la primavera de mil novecientos treinta y seis y que presidía el Gobierno cuando ocurrieron las sacas. Y lo que dice su defensa también: que cuando llegó el momento de ceder ante los comunistas, cayó antes de ceder. Y que su leninismo fue, quizá, más retórica que programa.",
+   "url": "jobs/largo_caballero/voces/v21.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Acusación y defensa",
+      "left": {
+       "name": "Acusación",
+       "lines": [
+        "anunció una revolución durante tres años",
+        "impidió a Prieto frenar el desorden"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Defensa",
+       "lines": [
+        "cayó antes de ceder ante los comunistas",
+        "su leninismo fue más retórica que programa"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Lo que dice su acusación merece qu"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/huelga_1917.jpg",
+     "at": "que impidió a Prieto frenar el des"
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/rotativa_prensa_v2.jpg",
+     "at": "Y lo que dice su defensa también: "
+    },
+    {
+     "ai": "jobs/largo_caballero/ai_free/tribunal_1935_v2.jpg",
+     "at": "Y que su leninismo fue, quizá, más"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    52.317,
+    24.643
+   ]
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] Tal vez sea ese el nudo de Largo Caballero: anunció una revolución sin saber controlarla y, cuando la violencia se desbordó, su Gobierno no logró pararla.",
+   "url": "jobs/largo_caballero/voces/v22.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/despacho_valencia.jpg",
+     "at": "Tal vez sea ese el nudo de Largo C"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    0.0,
+    10.852
+   ]
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] Si te ha gustado este documental, suscríbete a DocuVox. Y cuéntanos en los comentarios: ¿dónde pondrías tú la frontera entre anunciar una guerra civil y provocarla?",
+   "url": "jobs/largo_caballero/voces/v22.mp3",
+   "shots": [
+    {
+     "ai": "jobs/largo_caballero/ai_free/jurado_mixto_1932_v2.jpg",
+     "at": "Si te ha gustado este documental, "
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "La pregunta",
+      "role": "¿Dónde pondrías tú la frontera entre anunciar una guerra civil y provocarla?"
+     },
+     "at": "Y cuéntanos en los comentarios: ¿d"
+    }
+   ],
+   "gap": 1.1,
+   "clip": [
+    10.852,
+    10.428
+   ]
+  }
+ ]
 }

@@ -33,3 +33,9 @@ Categorías: H hecho · T testimonio · I interpretación · V valoración · D 
 | 27 | Sus restos llegan a Madrid el 8-IV-1978 | H | es.wikipedia; reseña UNED | OK |
 
 Rótulos con fecha solo tras pasar de 1F a OK. Todo lo de PEND queda fuera de la voz.
+| 28 | Enero de 1934: Largo Caballero, ya en la oposición, dice en Madrid que para conquistar el poder habrá que luchar en la calle contra la burguesía | H | Fuentes secundarias débiles | 1F → atribuir como discurso reportado; contrastar antes de rótulo con fecha |
+| 29 | Madariaga: con el alzamiento de 1934 la izquierda perdió la autoridad moral para condenar el de 1936 | I | Cita muy difundida (columna Libertad Digital) | 1F → atribuida a Madariaga, sin comillas literales |
+| 30 | Tesis de Payne, Álvarez Tardío y Villa García sobre Octubre del 34 | I | Autores citados por atribución | 1F → atribuida, no se afirma como hecho |
+| 31 | Ministros comunistas en su Gobierno y dependencia creciente de armas soviéticas desde octubre de 1936 | H | Conocimiento general | 1F → contrastar con fuente antes del render |
+| 32 | Carrillo siempre negó implicación; su director de Seguridad Segundo Serrano Poncela firmó los traslados; Preston lo considera ridículo; Corral lo señala como principal responsable | H/I | Público; El Debate; CSIC | OK, atribuido |
+| 33 | RETIRADA la frase sobre su consejo de guerra posterior («nunca presumió de haber intentado detener nada»): sin fuente | - | - | RETIRADA del guion |

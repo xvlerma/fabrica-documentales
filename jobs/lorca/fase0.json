@@ -33,9 +33,9 @@
     "nota": "saldo 13-12-2026; sin compra; incluye margen para regenerar 1-2 unidades"
    },
    "weave": {
-    "tope": 0,
+    "tope": 120,
     "unidad": "creditos",
-    "nota": "saldo por comprobar; sin gasto hasta confirmarlo; ~2 créditos/imagen GPT Image; clips IA de pago prohibidos sin permiso"
+    "nota": "Aprobado por Joaquín 13-12 (pregunta estructurada): hasta 120 créditos, GPT Image 2.6 ~2/imagen, empezando por 5 escenas de validación; sin clips de pago. Conector MCP de Weave devolvió error inesperado en 6 llamadas (sin cobro conocido) → vía Chrome externo."
    }
   },
   "publicacion": "Subida privada + comprobación en Studio + PROGRAMAR a las 19:00 Madrid (adenda G sustituye §14.6). Autorizada en el mensaje de Joaquín."
@@ -200,15 +200,10 @@
   }
  },
  "estado": {
-  "ultima_accion": "Voz completa (9 MP3, 13,8 min). Lote 1 de archivo descargado; lote 2 (workflow archivo_lote, ref lorca) lanzado 13-12 ~04:40 Madrid.",
-  "siguiente": "Revisar candidatos de archivo (hojas *_cN.jpg), elegir con ficha, mapas/tarjetas, saldo Weave, 5 escenas IA de validación, música y sonidos, luego voz_unidades+build.py+ensayo.",
-  "procesos": [
-   {
-    "id": "archivo_lote lote 2 (rama lorca)",
-    "recoger": "gh run list --workflow 446354665; git pull origin lorca; revisar jobs/lorca/archivo/img/*_cN.jpg"
-   }
-  ],
-  "situacion": "proceso_ejecutandose"
+  "ultima_accion": "Archivo elegido (16 imágenes con ficha). Weave aprobado hasta 120 créditos; el conector MCP falla; pasar a Chrome externo (Weave web, Text Iterator) con las 5 escenas de validación.",
+  "siguiente": "Weave web: comprobar saldo, validar 5 escenas, tanda; mientras, tarjetas/mapas, build.py, ensayo.",
+  "procesos": [],
+  "situacion": "tarea_preparada"
  },
  "gasto_real": {
   "elevenlabs": {

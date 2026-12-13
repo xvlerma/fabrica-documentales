@@ -25,3 +25,6 @@ Siguiente: esperar a que completen (get_generations del flow GU9MeMHrACLWkXjEE8P
 ## 13-12 04:20 Madrid · VOZ COMPLETA ✅
 9 MP3 en jobs/lorca/voces (v01-v09), 826,0 s = 13,8 min (estimado 13,6). 6.203 créditos ElevenLabs cobrados (≈12.400 car.), 1 toma por unidad, 0 regeneraciones. Workflow voces run 49055030811 OK (el primero, 49054880131, falló solo por falta de job.json; no gastó nada).
 Siguiente: RECURSOS (archivo real con ficha, mapas, IA tras 5 escenas de validación y saldo Weave, música, sonidos) → voz_unidades/anclas → build.py → ensayo → casting.
+
+## 13-12 ~07:30 Madrid
+Archivo: 16 imágenes con ficha en archivo/fichas.json (revisado). Música/sfx del repo (Albéniz, Granados, Rondeña; ambientes ej18d). Weave: aprobado hasta 120 créditos; weave_run_model (MCP) falló 6 veces con error genérico (no se cobró nada que conste) → siguiente: Weave web en Chrome externo.

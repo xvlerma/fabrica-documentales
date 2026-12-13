@@ -47,18 +47,18 @@
 "credit": "IA"
 }
 ],
-"7": [
+"6": [
 {
 "kind": "image",
-"url": "jobs/lorca/archivo/img/fuente_vaqueros_museo.jpg",
-"id": "ai7",
+"url": "jobs/lorca/ai_free/w19_balcon.jpg",
+"id": "ai6",
 "credit": "IA"
 }
 ],
 "8": [
 {
 "kind": "image",
-"url": "jobs/lorca/archivo/img/lorca_barraca.jpg",
+"url": "jobs/lorca/archivo/img/fuente_vaqueros_museo.jpg",
 "id": "ai8",
 "credit": "IA"
 }
@@ -66,7 +66,7 @@
 "9": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/t09_kiosco_prensa.jpg",
+"url": "jobs/lorca/archivo/img/lorca_barraca.jpg",
 "id": "ai9",
 "credit": "IA"
 }
@@ -74,7 +74,7 @@
 "10": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/u13_patio.jpg",
+"url": "jobs/lorca/ai_free/t09_kiosco_prensa.jpg",
 "id": "ai10",
 "credit": "IA"
 }
@@ -82,7 +82,7 @@
 "11": [
 {
 "kind": "image",
-"url": "jobs/lorca/archivo/img/mapa_julio_1936.jpg",
+"url": "jobs/lorca/ai_free/u13_patio.jpg",
 "id": "ai11",
 "credit": "IA"
 }
@@ -90,7 +90,7 @@
 "12": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/val1_guardias_albaicin.jpg",
+"url": "jobs/lorca/archivo/img/mapa_julio_1936.jpg",
 "id": "ai12",
 "credit": "IA"
 }
@@ -98,15 +98,23 @@
 "13": [
 {
 "kind": "image",
-"url": "jobs/lorca/archivo/img/albaicin_1901.jpg",
+"url": "jobs/lorca/ai_free/val1_guardias_albaicin.jpg",
 "id": "ai13",
+"credit": "IA"
+}
+],
+"14": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/albaicin_1901.jpg",
+"id": "ai14",
 "credit": "IA"
 }
 ],
 "16": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/u01_telefono_candelero.jpg",
+"url": "jobs/lorca/archivo/img/valdes_guzman.jpg",
 "id": "ai16",
 "credit": "IA"
 }
@@ -114,15 +122,23 @@
 "17": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/u05_archivo.jpg",
+"url": "jobs/lorca/ai_free/u01_telefono_candelero.jpg",
 "id": "ai17",
+"credit": "IA"
+}
+],
+"18": [
+{
+"kind": "image",
+"url": "jobs/lorca/ai_free/u05_archivo.jpg",
+"id": "ai18",
 "credit": "IA"
 }
 ],
 "19": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/t07_barranco.jpg",
+"url": "jobs/lorca/archivo/img/del_arco.jpg",
 "id": "ai19",
 "credit": "IA"
 }
@@ -130,7 +146,7 @@
 "20": [
 {
 "kind": "image",
-"url": "jobs/lorca/archivo/img/lorca_calle_1933.jpg",
+"url": "jobs/lorca/ai_free/t07_barranco.jpg",
 "id": "ai20",
 "credit": "IA"
 }
@@ -138,23 +154,31 @@
 "21": [
 {
 "kind": "image",
-"url": "jobs/lorca/archivo/img/fernando_rios_1931.jpg",
+"url": "jobs/lorca/archivo/img/lorca_calle_1933.jpg",
 "id": "ai21",
 "credit": "IA"
 }
 ],
-"24": [
+"22": [
 {
 "kind": "image",
-"url": "jobs/lorca/archivo/img/huerta_san_vicente.jpg",
-"id": "ai24",
+"url": "jobs/lorca/archivo/img/fernando_rios_1931.jpg",
+"id": "ai22",
+"credit": "IA"
+}
+],
+"23": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/fernandez_montesinos.jpg",
+"id": "ai23",
 "credit": "IA"
 }
 ],
 "25": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/w07_arado.jpg",
+"url": "jobs/lorca/archivo/img/huerta_san_vicente.jpg",
 "id": "ai25",
 "credit": "IA"
 }
@@ -162,23 +186,23 @@
 "26": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/val2_salon_piano_1936.jpg",
+"url": "jobs/lorca/ai_free/w07_arado.jpg",
 "id": "ai26",
 "credit": "IA"
 }
 ],
-"28": [
+"27": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/t11_dormitorio.jpg",
-"id": "ai28",
+"url": "jobs/lorca/ai_free/val2_salon_piano_1936.jpg",
+"id": "ai27",
 "credit": "IA"
 }
 ],
 "29": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/w04_manuscritos.jpg",
+"url": "jobs/lorca/ai_free/t11_dormitorio.jpg",
 "id": "ai29",
 "credit": "IA"
 }
@@ -186,7 +210,7 @@
 "30": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/u06_puerta.jpg",
+"url": "jobs/lorca/ai_free/w04_manuscritos.jpg",
 "id": "ai30",
 "credit": "IA"
 }
@@ -194,63 +218,79 @@
 "31": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/u12_coche_noche.jpg",
+"url": "jobs/lorca/ai_free/u06_puerta.jpg",
 "id": "ai31",
+"credit": "IA"
+}
+],
+"32": [
+{
+"kind": "image",
+"url": "jobs/lorca/ai_free/u12_coche_noche.jpg",
+"id": "ai32",
 "credit": "IA"
 }
 ],
 "34": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/t10_imprenta.jpg",
+"url": "jobs/lorca/archivo/img/gil_robles_mitin.jpg",
 "id": "ai34",
 "credit": "IA"
 }
 ],
-"35": [
+"36": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/val5_detencion_de_espaldas.jpg",
-"id": "ai35",
+"url": "jobs/lorca/ai_free/t10_imprenta.jpg",
+"id": "ai36",
 "credit": "IA"
 }
 ],
 "37": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/u07_dos_hombres_cafe.jpg",
+"url": "jobs/lorca/ai_free/val5_detencion_de_espaldas.jpg",
 "id": "ai37",
 "credit": "IA"
 }
 ],
-"41": [
+"39": [
+{
+"kind": "image",
+"url": "jobs/lorca/ai_free/u07_dos_hombres_cafe.jpg",
+"id": "ai39",
+"credit": "IA"
+}
+],
+"43": [
 {
 "kind": "image",
 "url": "jobs/lorca/ai_free/t03_cafe.jpg",
-"id": "ai41",
+"id": "ai43",
 "credit": "IA"
 }
 ],
-"42": [
+"44": [
 {
 "kind": "image",
 "url": "jobs/lorca/ai_free/t05_maquina_escribir.jpg",
-"id": "ai42",
+"id": "ai44",
 "credit": "IA"
 }
 ],
-"49": [
+"47": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/w26_pasillo.jpg",
-"id": "ai49",
+"url": "jobs/lorca/archivo/img/falla_lorca_1926.jpg",
+"id": "ai47",
 "credit": "IA"
 }
 ],
 "50": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/t02_radio.jpg",
+"url": "jobs/lorca/archivo/img/agustin_penon.jpg",
 "id": "ai50",
 "credit": "IA"
 }
@@ -258,31 +298,47 @@
 "51": [
 {
 "kind": "image",
-"url": "jobs/lorca/archivo/img/ian_gibson.jpg",
+"url": "jobs/lorca/ai_free/w26_pasillo.jpg",
 "id": "ai51",
 "credit": "IA"
 }
 ],
-"56": [
+"52": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/u10_radio_vecinos.jpg",
-"id": "ai56",
+"url": "jobs/lorca/ai_free/t02_radio.jpg",
+"id": "ai52",
 "credit": "IA"
 }
 ],
-"57": [
+"53": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/w14_mapa_mesa.jpg",
-"id": "ai57",
+"url": "jobs/lorca/archivo/img/ian_gibson.jpg",
+"id": "ai53",
+"credit": "IA"
+}
+],
+"54": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/queipo_llano.jpg",
+"id": "ai54",
+"credit": "IA"
+}
+],
+"55": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/paul_preston.jpg",
+"id": "ai55",
 "credit": "IA"
 }
 ],
 "58": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/w16_callejon.jpg",
+"url": "jobs/lorca/ai_free/u10_radio_vecinos.jpg",
 "id": "ai58",
 "credit": "IA"
 }
@@ -290,79 +346,103 @@
 "59": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/t08_plaza_pueblo.jpg",
+"url": "jobs/lorca/ai_free/w14_mapa_mesa.jpg",
 "id": "ai59",
 "credit": "IA"
 }
 ],
-"64": [
+"60": [
+{
+"kind": "image",
+"url": "jobs/lorca/ai_free/w16_callejon.jpg",
+"id": "ai60",
+"credit": "IA"
+}
+],
+"61": [
+{
+"kind": "image",
+"url": "jobs/lorca/ai_free/t08_plaza_pueblo.jpg",
+"id": "ai61",
+"credit": "IA"
+}
+],
+"66": [
 {
 "kind": "image",
 "url": "jobs/lorca/ai_free/t06_camion_amanecer.jpg",
-"id": "ai64",
+"id": "ai66",
 "credit": "IA"
 }
 ],
-"65": [
+"67": [
 {
 "kind": "image",
 "url": "jobs/lorca/archivo/img/fuente_grande.jpg",
-"id": "ai65",
+"id": "ai67",
 "credit": "IA"
 }
 ],
-"70": [
+"69": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/marcelle_auclair.jpg",
+"id": "ai69",
+"credit": "IA"
+}
+],
+"73": [
 {
 "kind": "image",
 "url": "jobs/lorca/ai_free/val4_camino_viznar_noche.jpg",
-"id": "ai70",
-"credit": "IA"
-}
-],
-"71": [
-{
-"kind": "image",
-"url": "jobs/lorca/ai_free/w13_carretera.jpg",
-"id": "ai71",
-"credit": "IA"
-}
-],
-"72": [
-{
-"kind": "image",
-"url": "jobs/lorca/ai_free/u11_cementerio_cipreses.jpg",
-"id": "ai72",
+"id": "ai73",
 "credit": "IA"
 }
 ],
 "74": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/w17_campanario.jpg",
+"url": "jobs/lorca/ai_free/w13_carretera.jpg",
 "id": "ai74",
 "credit": "IA"
 }
 ],
-"90": [
+"75": [
 {
 "kind": "image",
-"url": "jobs/lorca/archivo/img/viznar_casas.jpg",
-"id": "ai90",
+"url": "jobs/lorca/ai_free/u11_cementerio_cipreses.jpg",
+"id": "ai75",
 "credit": "IA"
 }
 ],
-"91": [
+"76": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/w20_excavacion.jpg",
-"id": "ai91",
+"url": "jobs/lorca/ai_free/w17_campanario.jpg",
+"id": "ai76",
+"credit": "IA"
+}
+],
+"88": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/gerald_brenan.jpg",
+"id": "ai88",
+"credit": "IA"
+}
+],
+"89": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/agustin_penon.jpg",
+"id": "ai89",
 "credit": "IA"
 }
 ],
 "93": [
 {
 "kind": "image",
-"url": "jobs/lorca/archivo/img/viznar_entrada.jpg",
+"url": "jobs/lorca/archivo/img/molina_fajardo.jpg",
 "id": "ai93",
 "credit": "IA"
 }
@@ -370,56 +450,192 @@
 "94": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/u09_ladera_olivos.jpg",
+"url": "jobs/lorca/archivo/img/viznar_casas.jpg",
 "id": "ai94",
 "credit": "IA"
 }
 ],
-"95": [
+"98": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/w21_georradar.jpg",
-"id": "ai95",
-"credit": "IA"
-}
-],
-"96": [
-{
-"kind": "image",
-"url": "jobs/lorca/archivo/img/parque_lorca_avenida.jpg",
-"id": "ai96",
-"credit": "IA"
-}
-],
-"97": [
-{
-"kind": "image",
-"url": "jobs/lorca/ai_free/w24_libros_fotos.jpg",
-"id": "ai97",
+"url": "jobs/lorca/archivo/img/viznar_casas.jpg",
+"id": "ai98",
 "credit": "IA"
 }
 ],
 "99": [
 {
 "kind": "image",
-"url": "jobs/lorca/archivo/img/parque_lorca_homenaje.jpg",
+"url": "jobs/lorca/ai_free/w20_excavacion.jpg",
 "id": "ai99",
 "credit": "IA"
 }
 ],
-"100": [
+"101": [
 {
 "kind": "image",
-"url": "jobs/lorca/ai_free/w08_acequia.jpg",
-"id": "ai100",
+"url": "jobs/lorca/archivo/img/viznar_entrada.jpg",
+"id": "ai101",
+"credit": "IA"
+}
+],
+"102": [
+{
+"kind": "image",
+"url": "jobs/lorca/ai_free/u09_ladera_olivos.jpg",
+"id": "ai102",
+"credit": "IA"
+}
+],
+"103": [
+{
+"kind": "image",
+"url": "jobs/lorca/ai_free/w21_georradar.jpg",
+"id": "ai103",
+"credit": "IA"
+}
+],
+"105": [
+{
+"kind": "image",
+"url": "jobs/lorca/ai_free/w12_soldados_lejos.jpg",
+"id": "ai105",
 "credit": "IA"
 }
 ],
 "106": [
 {
 "kind": "image",
-"url": "jobs/lorca/archivo/img/lorca_huerta_1932.jpg",
+"url": "jobs/lorca/ai_free/w22_historiador.jpg",
 "id": "ai106",
+"credit": "IA"
+}
+],
+"109": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/virgen_luna_1936.jpg",
+"id": "ai109",
+"credit": "IA"
+}
+],
+"110": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/calvo_sotelo.jpg",
+"id": "ai110",
+"credit": "IA"
+}
+],
+"111": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/calvo_sotelo_mitin.jpg",
+"id": "ai111",
+"credit": "IA"
+}
+],
+"112": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/granada_elecciones_1936.jpg",
+"id": "ai112",
+"credit": "IA"
+}
+],
+"113": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/albaicin_1901.jpg",
+"id": "ai113",
+"credit": "IA"
+}
+],
+"115": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/fernando_rios_1931.jpg",
+"id": "ai115",
+"credit": "IA"
+}
+],
+"117": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/franco_1930.jpg",
+"id": "ai117",
+"credit": "IA"
+}
+],
+"118": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/emilio_mola.jpg",
+"id": "ai118",
+"credit": "IA"
+}
+],
+"123": [
+{
+"kind": "image",
+"url": "jobs/lorca/ai_free/w23_tribunal.jpg",
+"id": "ai123",
+"credit": "IA"
+}
+],
+"132": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/lorca_huerta_1932.jpg",
+"id": "ai132",
+"credit": "IA"
+}
+],
+"133": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/parque_lorca_avenida.jpg",
+"id": "ai133",
+"credit": "IA"
+}
+],
+"134": [
+{
+"kind": "image",
+"url": "jobs/lorca/ai_free/w24_libros_fotos.jpg",
+"id": "ai134",
+"credit": "IA"
+}
+],
+"135": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/maria_servini.jpg",
+"id": "ai135",
+"credit": "IA"
+}
+],
+"137": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/parque_lorca_homenaje.jpg",
+"id": "ai137",
+"credit": "IA"
+}
+],
+"138": [
+{
+"kind": "image",
+"url": "jobs/lorca/ai_free/w08_acequia.jpg",
+"id": "ai138",
+"credit": "IA"
+}
+],
+"144": [
+{
+"kind": "image",
+"url": "jobs/lorca/archivo/img/lorca_huerta_1932.jpg",
+"id": "ai144",
 "credit": "IA"
 }
 ]

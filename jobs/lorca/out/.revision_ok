@@ -2,24 +2,24 @@
  "alcance": "global",
  "desde": null,
  "hasta": null,
- "huella": "b3c0fd22c79d2926b8d054b4fca0ecdd6655c8969433c7b488504cda8d28e5da",
- "planos_revisados": 108,
- "recursos_con_archivo": 38,
+ "huella": "5abe5296d9634df3cf7ddb43d043dd084ab0470546b7324aed951aa83e5f72b5",
+ "planos_revisados": 146,
+ "recursos_con_archivo": 42,
  "recursos_sin_archivo_local": 0,
  "evidencias": {
-  "rotulos_evidencia.json": "3d56d7ceea8110f2e39ebd344b14c0320c1c467e26f33ff5f1a661e06c49879b",
-  "sincronia.txt": "7bad083a1b30e194f6838781f9a5e04bc6794c9f1c1c8d8af1cd670e4bc3cc75"
+  "rotulos_evidencia.json": "94f418f1fd7aee690ab2c3a06f269ed96ac1b947685ab10697aa59e71bdedb81",
+  "sincronia.txt": "34196f74ac653cfc39e0168cbb9c1083c3e44a569f7370c9a04cea9b6e4e1396"
  },
- "fecha": "2026-12-13T11:46:31",
+ "fecha": "2026-12-13T14:12:19",
  "resultado": "OK",
  "fallos": 0,
- "avisos_provisionales": 7,
+ "avisos_provisionales": 11,
  "no_evaluable": null,
  "no_evaluado": [],
  "indicadores": [
-  "texto sobre fondo 56 % (máximo 30 %): el montaje parece barato",
-  "archivo real 12 % (mínimo 55 %): sin metraje real no hay autoridad documental",
-  "material en movimiento 24 % (mínimo 50 %): todo quieto cansa",
+  "texto sobre fondo 48 % (máximo 30 %): el montaje parece barato",
+  "archivo real 23 % (mínimo 55 %): sin metraje real no hay autoridad documental",
+  "material en movimiento 28 % (mínimo 50 %): todo quieto cansa",
   "metraje de verdad 0 % (mínimo 15 %): parallax sobre foto fija no es movimiento real; hace falta vídeo de archivo o clip",
   "grafismo de datos 5 % (mínimo 5 %): las cifras habladas se pierden"
  ]

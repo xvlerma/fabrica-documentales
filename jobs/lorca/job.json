@@ -17,7 +17,7 @@
  },
  "title": "García Lorca: ¿quién ordenó matarlo? | Documental completo",
  "channel": "DocuVox",
- "stage": "render",
+ "stage": "cast",
  "perfil": "editorial",
  "align": true,
  "align_model": "small",
@@ -109,32 +109,36 @@
  "seguro": true,
  "chapters": [
   {
-   "unit": 4,
+   "unit": 5,
    "title": "Primera pregunta: ¿por qué estaba Lorca en Granada?"
   },
   {
-   "unit": 11,
+   "unit": 13,
    "title": "Segunda pregunta: ¿por qué buscó refugio en casa de un falangista?"
   },
   {
-   "unit": 20,
+   "unit": 23,
    "title": "Tercera pregunta: ¿quién decidió qué hacer con él?"
   },
   {
-   "unit": 37,
+   "unit": 41,
    "title": "Cuarta pregunta: ¿cómo acabó aquella noche?"
   },
   {
-   "unit": 45,
+   "unit": 52,
    "title": "Quinta pregunta: ¿por qué lo mataron?"
   },
   {
-   "unit": 54,
+   "unit": 61,
    "title": "Sexta pregunta: ¿cómo sabemos lo que sabemos?"
   },
   {
-   "unit": 59,
+   "unit": 67,
    "title": "Última pregunta: ¿dónde está Lorca?"
+  },
+  {
+   "unit": 72,
+   "title": "Contrapunto: el abogado del diablo"
   }
  ],
  "units": [
@@ -210,13 +214,29 @@
   {
    "k": "N",
    "n": 1,
-   "text": "[serious] En este documental reconstruimos la cadena de decisiones, hora a hora. Y te decimos quién sostiene cada explicación, con qué fuentes y dónde se acaban las pruebas.\n\nPrimera pregunta: ¿por qué estaba Lorca en Granada?",
+   "text": "[serious] En este documental reconstruimos la cadena de decisiones, hora a hora. Y te decimos quién sostiene cada explicación, con qué fuentes y dónde se acaban las pruebas.",
    "url": "jobs/lorca/voces/v01.mp3",
    "shots": [
     {
      "ai": "jobs/lorca/ai_free/u04_escritorio_libros.jpg",
      "at": "En este documental"
     },
+    {
+     "ai": "jobs/lorca/ai_free/w19_balcon.jpg",
+     "at": "Y te decimos quién"
+    }
+   ],
+   "gap": 3.0,
+   "clip": [
+    37.233,
+    11.578
+   ]
+  },
+  {
+   "k": "T",
+   "text": "[serious] Primera pregunta: ¿por qué estaba Lorca en Granada?",
+   "url": "jobs/lorca/voces/v01.mp3",
+   "shots": [
     {
      "card": {
       "type": "capitulo",
@@ -226,12 +246,12 @@
      }
     }
    ],
-   "gap": 1.7,
+   "secs": 5.51,
+   "voice_at": 1.6,
    "clip": [
-    37.233,
-    13.084
-   ],
-   "lead": 3.2
+    48.811,
+    1.506
+   ]
   },
   {
    "k": "N",
@@ -330,12 +350,13 @@
    "url": "jobs/lorca/voces/v02.mp3",
    "shots": [
     {
-     "card": {
-      "type": "ficha",
-      "name": "José Valdés Guzmán",
-      "role": "Comandante · gobernador civil de Granada"
-     },
-     "at": "El nuevo gobernador"
+     "image": "jobs/lorca/archivo/img/valdes_guzman.jpg",
+     "at": "El nuevo gobernador",
+     "lt": [
+      "José Valdés Guzmán",
+      "Comandante · gobernador civil de Granada"
+     ],
+     "lt_at": 0.4
     },
     {
      "ai": "jobs/lorca/ai_free/u01_telefono_candelero.jpg",
@@ -346,12 +367,13 @@
      "at": "Empezaron las detenciones"
     },
     {
-     "card": {
-      "type": "ficha",
-      "name": "Miguel Ángel del Arco",
-      "role": "Historiador · Universidad de Granada"
-     },
-     "at": "ha descrito"
+     "image": "jobs/lorca/archivo/img/del_arco.jpg",
+     "at": "El historiador Miguel",
+     "lt": [
+      "Miguel Ángel del Arco",
+      "Historiador · Universidad de Granada"
+     ],
+     "lt_at": 0.4
     }
    ],
    "gap": 1.5,
@@ -371,14 +393,9 @@
    ]
   },
   {
-   "k": "B",
-   "track": "capitulo",
-   "offset": 30.0
-  },
-  {
    "k": "N",
    "n": 2,
-   "text": "[serious] Lorca no era un dirigente político. Pero era el poeta más famoso de la ciudad, amigo del ministro socialista Fernando de los Ríos. Y su cuñado, Manuel Fernández-Montesinos, era el alcalde socialista de Granada, preso desde el veinte de julio.\n\nSegunda pregunta: ¿por qué buscó refugio en casa de un falangista?",
+   "text": "[serious] Lorca no era un dirigente político. Pero era el poeta más famoso de la ciudad, amigo del ministro socialista Fernando de los Ríos. Y su cuñado, Manuel Fernández-Montesinos, era el alcalde socialista de Granada, preso desde el veinte de julio.",
    "url": "jobs/lorca/voces/v02.mp3",
    "shots": [
     {
@@ -395,13 +412,31 @@
      "lt_at": 0.4
     },
     {
-     "card": {
-      "type": "ficha",
-      "name": "Manuel Fernández-Montesinos",
-      "role": "Alcalde socialista de Granada · cuñado de Lorca"
-     },
-     "at": "Y su cuñado"
-    },
+     "image": "jobs/lorca/archivo/img/fernandez_montesinos.jpg",
+     "at": "Y su cuñado",
+     "lt": [
+      "Manuel Fernández-Montesinos",
+      "Alcalde socialista de Granada · cuñado de Lorca"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 3.0,
+   "clip": [
+    41.63,
+    15.427
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 30.0
+  },
+  {
+   "k": "T",
+   "text": "[serious] Segunda pregunta: ¿por qué buscó refugio en casa de un falangista?",
+   "url": "jobs/lorca/voces/v02.mp3",
+   "shots": [
     {
      "card": {
       "type": "capitulo",
@@ -412,12 +447,12 @@
      }
     }
    ],
-   "gap": 1.8,
+   "secs": 8.81,
+   "voice_at": 1.6,
    "clip": [
-    41.63,
-    20.239
-   ],
-   "lead": 3.2
+    57.057,
+    4.812
+   ]
   },
   {
    "k": "N",
@@ -522,6 +557,15 @@
      "at": "Lo encabeza"
     },
     {
+     "image": "jobs/lorca/archivo/img/gil_robles_mitin.jpg",
+     "at": "la derecha católica",
+     "lt": [
+      "José María Gil-Robles",
+      "Líder de la CEDA"
+     ],
+     "lt_at": 0.4
+    },
+    {
      "card": {
       "type": "list",
       "header": "Los que acudieron",
@@ -607,13 +651,25 @@
   {
    "k": "N",
    "n": 3,
-   "text": "[serious] Es un testimonio recogido años después, no un documento de la época. Pero es la frase que mejor resume el rencor que se le atribuye a Ruiz Alonso.\n\nTercera pregunta: ¿quién decidió qué hacer con él?",
+   "text": "[serious] Es un testimonio recogido años después, no un documento de la época. Pero es la frase que mejor resume el rencor que se le atribuye a Ruiz Alonso.",
    "url": "jobs/lorca/voces/v03.mp3",
    "shots": [
     {
      "ai": "jobs/lorca/ai_free/u07_dos_hombres_cafe.jpg",
      "at": "Es un testimonio recogido"
-    },
+    }
+   ],
+   "gap": 3.0,
+   "clip": [
+    70.757,
+    9.416
+   ]
+  },
+  {
+   "k": "T",
+   "text": "[serious] Tercera pregunta: ¿quién decidió qué hacer con él?",
+   "url": "jobs/lorca/voces/v03.mp3",
+   "shots": [
     {
      "card": {
       "type": "capitulo",
@@ -623,12 +679,12 @@
      }
     }
    ],
-   "gap": 1.8,
+   "secs": 7.99,
+   "voice_at": 1.6,
    "clip": [
-    70.757,
-    13.403
-   ],
-   "lead": 3.2
+    80.173,
+    3.987
+   ]
   },
   {
    "k": "N",
@@ -755,12 +811,13 @@
    "url": "jobs/lorca/voces/v04.mp3",
    "shots": [
     {
-     "card": {
-      "type": "ficha",
-      "name": "Manuel de Falla",
-      "role": "Compositor · intentó salvar a su amigo"
-     },
-     "at": "Mientras tanto, Manuel de Falla"
+     "image": "jobs/lorca/archivo/img/falla_lorca_1926.jpg",
+     "at": "Mientras tanto, Manuel de Falla",
+     "lt": [
+      "Manuel de Falla (a la derecha, con Lorca)",
+      "Compositor · intentó salvar a su amigo"
+     ],
+     "lt_at": 0.4
     }
    ],
    "gap": 1.5,
@@ -839,12 +896,13 @@
    "url": "jobs/lorca/voces/v04.mp3",
    "shots": [
     {
-     "card": {
-      "type": "ficha",
-      "name": "Agustín Penón",
-      "role": "Investigador · Ruiz Alonso le habría dicho que la orden fue de Velasco Simarro (1956)"
-     },
-     "at": "Caballero lo apoya"
+     "image": "jobs/lorca/archivo/img/agustin_penon.jpg",
+     "at": "Caballero lo apoya",
+     "lt": [
+      "Agustín Penón",
+      "Investigador · entrevistó a Ruiz Alonso en 1956"
+     ],
+     "lt_at": 0.4
     },
     {
      "ai": "jobs/lorca/ai_free/w26_pasillo.jpg",
@@ -896,20 +954,22 @@
      "lt_at": 0.4
     },
     {
-     "card": {
-      "type": "ficha",
-      "name": "Gonzalo Queipo de Llano",
-      "role": "General · jefe de los sublevados en Andalucía"
-     },
-     "at": "Queipo de Llano"
+     "image": "jobs/lorca/archivo/img/queipo_llano.jpg",
+     "at": "Queipo de Llano",
+     "lt": [
+      "Gonzalo Queipo de Llano",
+      "General · jefe de los sublevados en Andalucía"
+     ],
+     "lt_at": 0.4
     },
     {
-     "card": {
-      "type": "ficha",
-      "name": "Paul Preston",
-      "role": "Historiador · da la llamada por cierta"
-     },
-     "at": "Paul Preston lo da"
+     "image": "jobs/lorca/archivo/img/paul_preston.jpg",
+     "at": "Paul Preston lo da",
+     "lt": [
+      "Paul Preston",
+      "Historiador · da la llamada por cierta"
+     ],
+     "lt_at": 0.4
     }
    ],
    "gap": 1.5,
@@ -1005,14 +1065,9 @@
    ]
   },
   {
-   "k": "B",
-   "track": "clima",
-   "offset": 45.0
-  },
-  {
    "k": "N",
    "n": 5,
-   "text": "[serious] Antes de seguir, una pregunta para los comentarios: ¿habías oído hablar de la familia Roldán antes de este vídeo? Porque es la pieza que cambia el relato que viene ahora.\n\nCuarta pregunta: ¿cómo acabó aquella noche?",
+   "text": "[serious] Antes de seguir, una pregunta para los comentarios: ¿habías oído hablar de la familia Roldán antes de este vídeo? Porque es la pieza que cambia el relato que viene ahora.",
    "url": "jobs/lorca/voces/v05.mp3",
    "shots": [
     {
@@ -1022,7 +1077,24 @@
       "attrib": "Pregunta para los comentarios"
      },
      "at": "Antes de seguir"
-    },
+    }
+   ],
+   "gap": 3.0,
+   "clip": [
+    49.412,
+    11.218
+   ]
+  },
+  {
+   "k": "B",
+   "track": "clima",
+   "offset": 45.0
+  },
+  {
+   "k": "T",
+   "text": "[serious] Cuarta pregunta: ¿cómo acabó aquella noche?",
+   "url": "jobs/lorca/voces/v05.mp3",
+   "shots": [
     {
      "card": {
       "type": "capitulo",
@@ -1032,12 +1104,12 @@
      }
     }
    ],
-   "gap": 1.5,
+   "secs": 5.89,
+   "voice_at": 1.6,
    "clip": [
-    49.412,
-    13.105
-   ],
-   "lead": 3.2
+    60.63,
+    1.887
+   ]
   },
   {
    "k": "N",
@@ -1117,12 +1189,29 @@
    "url": "jobs/lorca/voces/v06.mp3",
    "shots": [
     {
+     "image": "jobs/lorca/archivo/img/marcelle_auclair.jpg",
+     "at": "Un detalle importante",
+     "lt": [
+      "Marcelle Auclair",
+      "Escritora francesa · pidió el informe por la Embajada"
+     ],
+     "lt_at": 0.4
+    },
+    {
      "card": {
       "type": "ficha",
-      "name": "Marcelle Auclair",
-      "role": "Escritora francesa · pidió el informe por la Embajada en París"
+      "name": "Embajada de España en París",
+      "role": "Por esta vía se pidió el informe sobre la muerte de Lorca"
      },
-     "at": "Un detalle importante"
+     "at": "Embajada de España"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Nunca llegó a recibirlo.",
+      "attrib": "Marcelle Auclair · el informe no se envió"
+     },
+     "at": "Nunca llegó"
     }
    ],
    "gap": 1.5,
@@ -1214,28 +1303,19 @@
   {
    "k": "N",
    "n": 6,
-   "text": "[serious] No hace falta más detalle. Importa lo que pasó después: nada. Silencio.\n\nQuinta pregunta: ¿por qué lo mataron?",
+   "text": "[serious] No hace falta más detalle. Importa lo que pasó después: nada. Silencio.",
    "url": "jobs/lorca/voces/v06.mp3",
    "shots": [
     {
      "ai": "jobs/lorca/ai_free/u11_cementerio_cipreses.jpg",
      "at": "No hace falta más detalle"
-    },
-    {
-     "card": {
-      "type": "capitulo",
-      "kicker": "Capítulo 5",
-      "title": "¿Por qué lo mataron?",
-      "sub": "Cuatro explicaciones"
-     }
     }
    ],
-   "gap": 2.4,
+   "gap": 3.0,
    "clip": [
     48.855,
-    9.488
-   ],
-   "lead": 3.2
+    6.206
+   ]
   },
   {
    "k": "M",
@@ -1245,6 +1325,32 @@
      "ai": "jobs/lorca/ai_free/w17_campanario.jpg",
      "at": null
     }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 100.0
+  },
+  {
+   "k": "T",
+   "text": "[serious] Quinta pregunta: ¿por qué lo mataron?",
+   "url": "jobs/lorca/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 5",
+      "title": "¿Por qué lo mataron?",
+      "sub": "Cuatro explicaciones"
+     }
+    }
+   ],
+   "secs": 7.28,
+   "voice_at": 1.6,
+   "clip": [
+    55.06,
+    3.283
    ]
   },
   {
@@ -1433,7 +1539,7 @@
   {
    "k": "N",
    "n": 7,
-   "text": "[serious] ¿Cuál pesa más? Los historiadores no se ponen de acuerdo. Y es probable que no se excluyan entre sí.\n\nSexta pregunta: ¿cómo sabemos lo que sabemos?",
+   "text": "[serious] ¿Cuál pesa más? Los historiadores no se ponen de acuerdo. Y es probable que no se excluyan entre sí.",
    "url": "jobs/lorca/voces/v07.mp3",
    "shots": [
     {
@@ -1464,7 +1570,19 @@
       }
      },
      "at": "¿Cuál pesa más?"
-    },
+    }
+   ],
+   "gap": 3.0,
+   "clip": [
+    55.51,
+    6.426
+   ]
+  },
+  {
+   "k": "T",
+   "text": "[serious] Sexta pregunta: ¿cómo sabemos lo que sabemos?",
+   "url": "jobs/lorca/voces/v07.mp3",
+   "shots": [
     {
      "card": {
       "type": "capitulo",
@@ -1474,12 +1592,12 @@
      }
     }
    ],
-   "gap": 2.0,
+   "secs": 5.75,
+   "voice_at": 1.6,
    "clip": [
-    55.51,
-    8.176
-   ],
-   "lead": 3.2
+    61.936,
+    1.75
+   ]
   },
   {
    "k": "N",
@@ -1518,12 +1636,38 @@
      "at": "Durante décadas"
     },
     {
+     "image": "jobs/lorca/archivo/img/gerald_brenan.jpg",
+     "at": "Gerald Brenan",
+     "lt": [
+      "Gerald Brenan",
+      "Hispanista · el primer extranjero que investigó (1948)"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "image": "jobs/lorca/archivo/img/agustin_penon.jpg",
+     "at": "Entre mil novecientos cincuenta",
+     "lt": [
+      "Agustín Penón",
+      "Entrevistó a los testigos (1955-56)"
+     ],
+     "lt_at": 0.4
+    },
+    {
      "card": {
       "type": "ficha",
-      "name": "Agustín Penón",
-      "role": "Hispano-estadounidense · entrevistó a los testigos (1955-56)"
+      "name": "Hermanos Rosales",
+      "role": "Entre los entrevistados por Penón en Granada"
      },
-     "at": "Entre mil novecientos cincuenta"
+     "at": "los hermanos Rosales"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Investigación inédita",
+      "role": "El trabajo de Penón no se publicó durante décadas"
+     },
+     "at": "Su investigación quedó"
     }
    ],
    "gap": 1.8,
@@ -1560,12 +1704,34 @@
    "url": "jobs/lorca/voces/v08.mp3",
    "shots": [
     {
+     "image": "jobs/lorca/archivo/img/molina_fajardo.jpg",
+     "at": "ochenta y tres",
+     "lt": [
+      "Eduardo Molina Fajardo",
+      "Periodista falangista · «Los últimos días de García Lorca»"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "image": "jobs/lorca/archivo/img/viznar_casas.jpg",
+     "at": "De ahí salió"
+    },
+    {
      "card": {
-      "type": "ficha",
-      "name": "Eduardo Molina Fajardo",
-      "role": "Periodista falangista · «Los últimos días de García Lorca» (1983)"
+      "type": "list",
+      "header": "Molina Fajardo",
+      "items": [
+       [
+        "Valor",
+        "primer relato publicado desde dentro"
+       ],
+       [
+        "Límite",
+        "testimonios orales no siempre fiables"
+       ]
+      ]
      },
-     "at": "ochenta y tres"
+     "at": "Tiene un valor"
     }
    ],
    "gap": 1.5,
@@ -1575,14 +1741,9 @@
    ]
   },
   {
-   "k": "B",
-   "track": "capitulo",
-   "offset": 120.0
-  },
-  {
    "k": "N",
    "n": 8,
-   "text": "[serious] Y en dos mil quince, un informe de la Policía de Granada apareció publicado por Cadena SER y eldiario.es. Gibson lo calificó de enormemente importante, aunque matizó que gran parte ya estaba en Molina Fajardo.\n\nÚltima pregunta: ¿dónde está Lorca?",
+   "text": "[serious] Y en dos mil quince, un informe de la Policía de Granada apareció publicado por Cadena SER y eldiario.es. Gibson lo calificó de enormemente importante, aunque matizó que gran parte ya estaba en Molina Fajardo.",
    "url": "jobs/lorca/voces/v08.mp3",
    "shots": [
     {
@@ -1592,7 +1753,24 @@
       "role": "Publicado por Cadena SER y eldiario.es"
      },
      "at": "Y en dos mil quince"
-    },
+    }
+   ],
+   "gap": 3.0,
+   "clip": [
+    30.137,
+    14.701
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 120.0
+  },
+  {
+   "k": "T",
+   "text": "[serious] Última pregunta: ¿dónde está Lorca?",
+   "url": "jobs/lorca/voces/v08.mp3",
+   "shots": [
     {
      "card": {
       "type": "capitulo",
@@ -1602,12 +1780,12 @@
      }
     }
    ],
-   "gap": 1.5,
+   "secs": 5.6,
+   "voice_at": 1.6,
    "clip": [
-    30.137,
-    16.303
-   ],
-   "lead": 3.2
+    44.838,
+    1.602
+   ]
   },
   {
    "k": "N",
@@ -1670,10 +1848,330 @@
      "at": "Caballero habla de evidencias"
     }
    ],
-   "gap": 1.8,
+   "gap": 3.0,
    "clip": [
     73.268,
     15.132
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 60.0
+  },
+  {
+   "k": "T",
+   "text": "[serious] Antes de cerrar, un ejercicio incómodo pero necesario: el abogado del diablo.",
+   "url": "jobs/lorca/voces/v10.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Contrapunto",
+      "title": "El abogado del diablo",
+      "sub": "La versión de los sublevados",
+      "image": "jobs/lorca/archivo/img/mapa_julio_1936.jpg"
+     }
+    }
+   ],
+   "secs": 9.82,
+   "voice_at": 1.6,
+   "clip": [
+    0.0,
+    5.817
+   ]
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[serious] Vamos a exponer, con la mayor fidelidad posible, los argumentos con los que los sublevados y sus defensores han explicado y justificado lo ocurrido. No son los nuestros. Pero un documental serio no se limita a lo que dicen los que acusan: también cuenta qué respondieron los señalados.",
+   "url": "jobs/lorca/voces/v10.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/w12_soldados_lejos.jpg",
+     "at": "Vamos a exponer"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/w22_historiador.jpg",
+     "at": "Pero un documental serio"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    5.817,
+    18.183
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 30.0
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] Empecemos por lo que, según ellos, ocurrió antes. Entre las elecciones de febrero y el golpe de julio de mil novecientos treinta y seis, los historiadores Fernando del Rey y Manuel Álvarez Tardío contabilizan más de dos mil cien víctimas de la violencia política: cuatrocientos ochenta y cuatro muertos y más de mil seiscientos heridos graves. Iglesias quemadas, huelgas, atentados, tiroteos en la calle.\n\nEl trece de julio, el diputado monárquico José Calvo Sotelo fue sacado de su casa y asesinado por un grupo de guardias de asalto y militantes socialistas. Para los sublevados, aquello demostraba que el Estado ya no los protegía. El golpe, dirían después, no fue un asalto al orden, sino la reacción de un país que se creía al borde de la revolución.\n\nEn Granada, sostienen, se vivió igual. La ciudad quedó en manos de los militares, aislada, rodeada de frente enemigo y con el Albaicín todavía resistiendo. En esas condiciones, la autoridad creyó que cualquier sospechoso era un peligro inmediato.",
+   "url": "jobs/lorca/voces/v11.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Abogado del diablo",
+      "role": "Recreación narrativa · argumentos atribuidos a los sublevados y sus defensores"
+     },
+     "at": "Empecemos por lo que"
+    },
+    {
+     "card": {
+      "type": "counter",
+      "to": 484,
+      "label": "muertos por violencia política entre febrero y julio de 1936"
+     },
+     "at": "cuatrocientos ochenta y cuatro"
+    },
+    {
+     "image": "jobs/lorca/archivo/img/virgen_luna_1936.jpg",
+     "at": "Iglesias quemadas"
+    },
+    {
+     "image": "jobs/lorca/archivo/img/calvo_sotelo.jpg",
+     "at": "El trece de julio",
+     "lt": [
+      "José Calvo Sotelo",
+      "Diputado monárquico · asesinado el 13-7-1936"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "ai": "jobs/lorca/ai_free/w03_biblioteca_univ.jpg",
+     "at": "Para los sublevados"
+    },
+    {
+     "image": "jobs/lorca/archivo/img/granada_elecciones_1936.jpg",
+     "at": "En Granada, sostienen"
+    },
+    {
+     "image": "jobs/lorca/archivo/img/albaicin_1901.jpg",
+     "at": "con el Albaicín todavía"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    59.577
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] ¿Y Lorca? Su defensor diría que la denuncia no salió de la nada: Ruiz Alonso lo acusaba de ser amigo de Fernando de los Ríos y de tener tratos con los rusos. Era la lógica de aquellos días: o estabas con el movimiento, o estabas contra él.",
+   "url": "jobs/lorca/voces/v11.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Ramón Ruiz Alonso",
+      "role": "Exdiputado de la CEDA · autor de la denuncia"
+     },
+     "at": "Su defensor diría"
+    },
+    {
+     "image": "jobs/lorca/archivo/img/fernando_rios_1931.jpg",
+     "at": "amigo de Fernando de los Ríos",
+     "lt": [
+      "Fernando de los Ríos",
+      "Ministro socialista"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    59.577,
+    13.976
+   ]
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] Y hay un segundo argumento, muy repetido: que no fue una política. Que no existe una orden escrita. Que no hay prueba de que Franco, Mola o Queipo de Llano la dieran. Que fue un exceso local, de gente que actuó por odios personales. Esa fue, de hecho, la versión del propio régimen: un episodio fortuito, un error de aquellos días.\n\nTambién recuerdan que los Rosales, falangistas, hicieron todo lo posible por salvarlo. Y que en la zona republicana, ese mismo verano, miles de personas fueron ejecutadas sin juicio, entre ellas miles de sacerdotes y religiosos.\n\nConcluyen que no fue un crimen de Estado, sino una tragedia de una guerra en la que todos mataban. Hasta aquí, el abogado del diablo.",
+   "url": "jobs/lorca/voces/v11.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Un error de aquellos días.",
+      "attrib": "Versión del régimen franquista sobre el crimen"
+     },
+     "at": "Y hay un segundo argumento"
+    },
+    {
+     "image": "jobs/lorca/archivo/img/franco_1930.jpg",
+     "at": "Que no hay prueba de que Franco",
+     "lt": [
+      "Francisco Franco",
+      "General · futuro jefe del Estado"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "image": "jobs/lorca/archivo/img/emilio_mola.jpg",
+     "at": "Mola o Queipo",
+     "lt": [
+      "Emilio Mola",
+      "General · director del golpe"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Familia Rosales",
+      "role": "Falangistas · intentaron salvar a Lorca"
+     },
+     "at": "los Rosales, falangistas"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/w11_coche_dia.jpg",
+     "at": "en la zona republicana"
+    },
+    {
+     "card": {
+      "type": "versus",
+      "title": "Dos lecturas",
+      "left": {
+       "name": "Crimen de Estado",
+       "lines": [
+        "Tesis de los acusadores"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Tragedia de guerra",
+       "lines": [
+        "Tesis del abogado del diablo"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Concluyen que no fue"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    73.552,
+    41.408
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 40.0
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Ahora, lo que responden los hechos. Primero: ninguna violencia anterior justifica detener a un hombre sin cargos conocidos y ejecutarlo sin juicio. Segundo: la versión del accidente o del exceso incontrolado fue desmentida por la investigación posterior, y por un documento del propio régimen: el informe policial de mil novecientos sesenta y cinco, que dice que Lorca salió del Gobierno Civil en un coche de fuerzas dependientes del mismo. Tercero: que no exista una orden escrita no prueba que no hubiera cadena de mando; en aquella represión casi nadie firmaba. Y cuarto: la violencia en la zona republicana fue real y también injustificable, pero una injusticia no borra la otra.",
+   "url": "jobs/lorca/voces/v12.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/w23_tribunal.jpg",
+     "at": "Ahora, lo que responden los hechos"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Ninguna violencia previa justifica una ejecución sin juicio.",
+      "attrib": "Lo que responden los hechos · 1"
+     },
+     "at": "Primero:"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Informe de la Policía de Granada",
+      "role": "Jefatura Superior · 9 de julio de 1965 · desmiente el «error»"
+     },
+     "at": "Segundo:"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Sin orden escrita no es sin cadena de mando.",
+      "attrib": "Lo que responden los hechos · 3"
+     },
+     "at": "Tercero:"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Una injusticia no borra la otra.",
+      "attrib": "Lo que responden los hechos · 4"
+     },
+     "at": "Y cuarto:"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    43.0
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Aviso legal. Esta sección es un ejercicio periodístico de contraste. Resume, de forma atribuida, los argumentos que dieron los sublevados y sus defensores para explicar el crimen. No expresa la opinión de DocuVox ni de su equipo, y no justifica, avala ni disculpa el asesinato de Federico García Lorca ni ningún otro crimen. La voz del abogado del diablo es una recreación narrativa: no reproduce las palabras literales de ninguna persona real. Los datos citados proceden de fuentes historiográficas y se atribuyen a sus autores. Este documental respeta la memoria de todas las víctimas.",
+   "url": "jobs/lorca/voces/v12.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Aviso legal",
+      "role": "Ejercicio periodístico de contraste · argumentos atribuidos a sus autores"
+     },
+     "at": "Aviso legal"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "DocuVox",
+      "role": "No expresa su opinión ni justifica, avala o disculpa el crimen"
+     },
+     "at": "No expresa la opinión"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Recreación narrativa",
+      "role": "La voz del abogado del diablo no reproduce palabras literales de ninguna persona real"
+     },
+     "at": "La voz del abogado"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Fuentes",
+      "role": "Datos de fuentes historiográficas, atribuidos a sus autores"
+     },
+     "at": "Los datos citados"
+    },
+    {
+     "image": "jobs/lorca/archivo/img/lorca_huerta_1932.jpg",
+     "at": "Este documental respeta"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    43.0,
+    35.08
    ]
   },
   {
@@ -1704,12 +2202,21 @@
    "url": "jobs/lorca/voces/v09.mp3",
    "shots": [
     {
+     "image": "jobs/lorca/archivo/img/maria_servini.jpg",
+     "at": "En dos mil dieciséis",
+     "lt": [
+      "María Servini",
+      "Jueza argentina · aceptó la denuncia de la ARMH (2016)"
+     ],
+     "lt_at": 0.4
+    },
+    {
      "card": {
       "type": "ficha",
-      "name": "María Servini",
-      "role": "Jueza argentina · aceptó la denuncia de la ARMH (2016)"
+      "name": "ARMH",
+      "role": "Asociación para la Recuperación de la Memoria Histórica · denunció la desaparición"
      },
-     "at": "En dos mil dieciséis"
+     "at": "una denuncia de la ARMH"
     }
    ],
    "gap": 1.5,
@@ -1936,6 +2443,5 @@
     11.235
    ]
   }
- ],
- "rev": 1
+ ]
 }

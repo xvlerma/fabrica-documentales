@@ -203,7 +203,10 @@
   "ultima_accion": "Voz completa (9 MP3, 13,8 min). Lote 1 de archivo descargado; lote 2 (workflow archivo_lote, ref lorca) lanzado 13-12 ~04:40 Madrid.",
   "siguiente": "Revisar candidatos de archivo (hojas *_cN.jpg), elegir con ficha, mapas/tarjetas, saldo Weave, 5 escenas IA de validación, música y sonidos, luego voz_unidades+build.py+ensayo.",
   "procesos": [
-   "workflow archivo_lote (lote 2) en ref lorca"
+   {
+    "id": "archivo_lote lote 2 (rama lorca)",
+    "recoger": "gh run list --workflow 446354665; git pull origin lorca; revisar jobs/lorca/archivo/img/*_cN.jpg"
+   }
   ],
   "situacion": "proceso_ejecutandose"
  },

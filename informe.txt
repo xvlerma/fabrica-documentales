@@ -1,0 +1,51 @@
+== piel: Siglos XIX y XX, guerras mundiales, revoluciones, Guerra Fría · etalonaje neutro
+== 1/5 audio: colocando voces, música y efectos
+voz: 17.8 min, 2624 palabras narrador, total 21.0 min · respiros sin voz: 4 (12.1 s) · ambientes: 0
+   alineación: 79 unidades (79 con whisper, resto en caché o proporcional)
+== 2/5 guion visual
+  sincronía: plano 0 t=0.0s: dura 12.3 s; añade un plano o una tarjeta
+  sincronía: plano 1 t=12.3s: dura 10.9 s; añade un plano o una tarjeta
+  sincronía: plano 2 t=23.1s: dura 9.6 s; añade un plano o una tarjeta
+  sincronía: plano 6 t=49.4s: dura 9.5 s; añade un plano o una tarjeta
+  sincronía: plano 8 t=67.2s: dura 11.0 s; añade un plano o una tarjeta
+  sincronía: plano 14 t=113.0s: dura 9.5 s; añade un plano o una tarjeta
+  sincronía: plano 19 t=137.5s: dura 10.3 s; añade un plano o una tarjeta
+  sincronía: plano 23 t=158.9s: dura 9.9 s; añade un plano o una tarjeta
+  sincronía: plano 25 t=177.5s: dura 9.7 s; añade un plano o una tarjeta
+  sincronía: plano 36 t=249.7s: dura 12.2 s; añade un plano o una tarjeta
+  sincronía: plano 37 t=261.9s: dura 13.0 s; añade un plano o una tarjeta
+  sincronía: plano 39 t=283.6s: dura 12.3 s; añade un plano o una tarjeta
+  sincronía: plano 43 t=320.8s: dura 12.9 s; añade un plano o una tarjeta
+  sincronía: plano 47 t=354.1s: dura 11.6 s; añade un plano o una tarjeta
+  sincronía: plano 69 t=536.5s: dura 13.8 s; añade un plano o una tarjeta
+  sincronía: plano 75 t=593.3s: dura 9.9 s; añade un plano o una tarjeta
+  sincronía: plano 101 t=846.8s: dura 10.9 s; añade un plano o una tarjeta
+  sincronía: plano 103 t=866.4s: dura 10.3 s; añade un plano o una tarjeta
+  sincronía: plano 105 t=886.6s: dura 11.9 s; añade un plano o una tarjeta
+  sincronía: plano 111 t=942.0s: dura 11.9 s; añade un plano o una tarjeta
+  sincronía: plano 113 t=961.2s: dura 10.0 s; añade un plano o una tarjeta
+  sincronía: plano 115 t=975.8s: dura 10.1 s; añade un plano o una tarjeta
+  sincronía: plano 133 t=1114.2s: dura 9.9 s; añade un plano o una tarjeta
+  sincronía: plano 137 t=1146.9s: dura 13.2 s; añade un plano o una tarjeta
+   146 planos
+== 3/5 buscando y descargando material
+  ! plano 25 ({'image': 'jobs/lorca/archivo/img/huerta_san_vicente.jpg', 'at': 'El nueve de agosto'}) -> 'list' object has no attribute 'setdefault'; uso alternativa
+  ! plano 53 ({'image': 'jobs/lorca/archivo/img/ian_gibson.jpg', 'at': 'Según Ian Gibson, antes', 'lt': ['Ian Gibson', 'Hispanista · biógrafo de Lorca'], 'lt_at': 0.4}) -> 'list' object has no attribute 'setdefault'; uso alternativa
+  ! plano 54 ({'image': 'jobs/lorca/archivo/img/queipo_llano.jpg', 'at': 'Queipo de Llano', 'lt': ['Gonzalo Queipo de Llano', 'General · jefe de los sublevados en Andalucía'], 'lt_at': 0.4}) -> 'list' object has no attribute 'setdefault'; uso alternativa
+  ! plano 67 ({'image': 'jobs/lorca/archivo/img/fuente_grande.jpg', 'at': 'junto a Fuente Grande'}) -> 'list' object has no attribute 'setdefault'; uso alternativa
+  ! plano 88 ({'image': 'jobs/lorca/archivo/img/gerald_brenan.jpg', 'at': 'Gerald Brenan', 'lt': ['Gerald Brenan', 'Hispanista · el primer extranjero que investigó (1948)'], 'lt_at': 0.4}) -> 'list' object has no attribute 'setdefault'; uso alternativa
+== 4/5 mezcla final de audio
+   mezcla: {'segundos': 1264, 'musica_presente_pct': 97.5, 'musica_bajo_voz_db': -10.6, 'musica_en_pausas_db': -27.8, 'respiros': 4, 'respiros_s': 12.1, 'ducking': True, 'recordatorio_suscripcion': [{'id': 'primera', 'version': 'larga', 't': 469.79, 'd': 6.3, 'locucion': True, 'clip': 'assets/recordatorio/larga.mov', 'provisional': False}]}
+== 4/5 renderizando planos
+   plano 0/146
+   plano 20/146
+   plano 40/146
+   plano 60/146
+   plano 80/146
+   plano 100/146
+   plano 120/146
+   plano 140/146
+== 5/5 montaje final
+== licencias: PUBLICAR SÍ · 0 bloqueos · 0 avisos (licencias_estado.txt)
+   hojas de sincronía: 12
+FIN: jobs/lorca/out/lorca.mp4 · 21.4 min · 105 MB

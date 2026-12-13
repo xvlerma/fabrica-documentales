@@ -1,0 +1,20 @@
+{
+ "segundos": 1264,
+ "musica_presente_pct": 97.5,
+ "musica_bajo_voz_db": -10.6,
+ "musica_en_pausas_db": -27.8,
+ "respiros": 4,
+ "respiros_s": 12.1,
+ "ducking": true,
+ "recordatorio_suscripcion": [
+  {
+   "id": "primera",
+   "version": "larga",
+   "t": 469.79,
+   "d": 6.3,
+   "locucion": true,
+   "clip": "assets/recordatorio/larga.mov",
+   "provisional": false
+  }
+ ]
+}

@@ -40,3 +40,5 @@ No hecho todavía: build.py/job.json con planos, ensayo, casting, render, miniat
 ## 13-12 06:30 Madrid · Audio del recordatorio regenerado con Sophie (XirH81OfTmRrNPuPRQCg): larga ET8cUzjjs4DqcvYWWKwK, corta NxPSi5AWO0IAuuf8euX5 (71 créditos). NO regenerar. Pendiente: traerlos a jobs/lorca/voces/recordatorio_{larga,corta}.mp3 con el workflow voces.
 ## 13-12 07:10 · Pausas: elegida opción 1 (cortes por párrafo y por punto). cortes_voz.json creado (70 tramos / 76 párrafos). Sin gasto.
 ## 13-12 ~09:05 · Weave API operativa. Validación 5 escenas GPT Image 2.6: 4 aprobadas, 1 revisable (val3 bandera/rótulo). Gasto 10 créditos (de 120). Descarga vía Chrome externo (Downloads) + device_stage_files porque blobs.figma.com está bloqueado en el shell. Siguiente: tanda (≈24) sin pasar de 120.
+## 13-12 11:05 · Tanda 1 (12 escenas) lanzada, 24 créditos; gasto total Weave 34/120. Ids en ~/.docuvox_weave/tanda1_lorca.json (fuera del repo).
+## 13-12 11:30 · Tanda 1 QC: 10 aprobadas, 2 revisables (t04 teléfono/bandera, t12 almendros en flor). Gasto Weave total 34/120 (10 validación + 24 tanda 1). Descarga: Chrome (descargas automáticas con JS) + device_stage_files.

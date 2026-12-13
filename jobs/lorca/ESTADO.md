@@ -21,3 +21,7 @@ Flow ElevenLabs de la locución: GU9MeMHrACLWkXjEE8Ph (creado 13-12 ~04:30 Madri
 
 ## 13-12 ~04:45 · VOZ lanzada (9 unidades, generation_id en voz_plan.json) — NO regenerar
 Siguiente: esperar a que completen (get_generations del flow GU9MeMHrACLWkXjEE8Ph), URLs frescas → workflow `voces` (id 440830033, ref=lorca, inputs job=lorca, voces="1 url\n2 url…") → ffprobe de cada v0N.mp3 → duración real → ajustar plan de tiempo.
+
+## 13-12 04:20 Madrid · VOZ COMPLETA ✅
+9 MP3 en jobs/lorca/voces (v01-v09), 826,0 s = 13,8 min (estimado 13,6). 6.203 créditos ElevenLabs cobrados (≈12.400 car.), 1 toma por unidad, 0 regeneraciones. Workflow voces run 49055030811 OK (el primero, 49054880131, falló solo por falta de job.json; no gastó nada).
+Siguiente: RECURSOS (archivo real con ficha, mapas, IA tras 5 escenas de validación y saldo Weave, música, sonidos) → voz_unidades/anclas → build.py → ensayo → casting.

@@ -15,4 +15,4 @@ jobs:
       - run: |
           git config user.name fabrica; git config user.email fabrica@users.noreply.github.com
           git add jobs; git commit -qm "archivo_lote: ${{ inputs.lista }}" || true
-          git pull -q --rebase origin main && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:main
+          git pull -q --rebase origin ${{ github.ref_name }} && git push -q https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:${{ github.ref_name }}

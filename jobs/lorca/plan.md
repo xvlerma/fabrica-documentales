@@ -1,0 +1,34 @@
+# Plan de producción · «García Lorca: ¿quién ordenó matarlo?» (13-12-2026)
+Guion v2 (`guion.md`, 9 bloques), verificación en `verificacion.md`, origen del tema y desviaciones de la adenda en `SELECCION.md`.
+
+## Cinco decisiones editoriales (Carta Editorial)
+1. **Pregunta única:** ¿quién ordenó matar a García Lorca? Se plantea en la apertura y se responde en el cierre separando lo documentado, lo atribuido y lo que no se sabe.
+2. **Ángulo:** la cadena de decisiones hora a hora en Granada (detención → Gobierno Civil → Víznar), con quién sostiene cada explicación y con qué fuente.
+3. **Tesis provisional (valoración editorial, marcada como tal):** la cadena local (Ruiz Alonso → Gobierno Civil/Valdés → fuerzas a sus órdenes) basta para explicar el crimen; el motivo sigue debatido.
+4. **Mejor argumento contrario:** la tesis de Caballero/Góngora (orden de Velasco Simarro y venganza de la familia Roldán) y la del encargo desde Sevilla (Gibson); se exponen con su mejor versión y su límite.
+5. **Conclusión sobria:** no se inventa un culpable único; se distingue hecho, testimonio, interpretación, valoración y dato discutido. «Dadle café» y la fecha de la muerte, siempre atribuidos.
+
+## Qué entiende o descubre el espectador (por bloque)
+| Bloque | Entiende / siente | Qué aporta la imagen que la voz no da |
+|---|---|---|
+| 0 Apertura | Un crimen sin firmante; la pregunta | Retrato con rótulo (nombre y fechas), cielo/Granada de 1936 sin imagen gráfica |
+| 1 Granada, una isla | Por qué Granada era una trampa | Mapa del frente en agosto del 36 con Granada cercada |
+| 2 El refugio | La paradoja del falangista amigo | Casa Rosales en plano de la ciudad; retratos rotulados |
+| 3 Dos días | Quién pudo decidir; el giro de la llamada a Sevilla | Plano del Gobierno Civil; tarjeta de lectura de la denuncia perdida |
+| 4 Víznar | La madrugada, sin morbo | Mapa Granada–Víznar–Alfacar; paisaje del barranco |
+| 5 Cuatro explicaciones | Cuatro tesis comparadas con la misma vara | Tarjeta «versus» con quién la sostiene y su límite |
+| 6 Quién investigó | Cómo se supo y cuándo se ocultó | Portadas de libros (Brenan, Gibson), informe de 1965 |
+| 7 La tumba | Por qué sigue sin aparecer | Mapa de excavaciones 2009 y 2013-16 |
+| 8 Cierre | Lo documentado / atribuido / ignorado | Tarjeta de tres columnas; CTA con Calvo Sotelo en pantalla |
+
+## Plan de tiempo
+Voz ≈ 13,6 min (12.398 car. a 911 car./min) + pausas, respiros y aperturas de capítulo ≈ 17 min total. Rango declarado 16-19. Voz lenta (público 65+), rótulos grandes (TV 61,5 %), un plano nuevo cada 8-15 s, ninguno fijo > 15 s.
+
+## Imagen
+Prioridad: archivo real con ficha (Commons, BNE/Hemeroteca, Europeana, Archivo Municipal de Granada, Memoria de Madrid) > mapas y tarjetas propias > recreaciones IA identificadas (GPT Image en Weave, 16:9, sin anacronismos, sin violencia gráfica ni armas apuntando en los primeros 30 s). Prohibido material de «La bola negra». Sin repetición consecutiva.
+
+## Voz
+Pepe García (narrador). Lecturas de documentos como tarjetas rotuladas con la misma voz hasta que Joaquín confirme una segunda voz.
+
+## Música y sonido
+Dominio público/CC0: Albéniz (Granada/Rondeña/Leyenda), Granados, Falla si hay grabación libre; Mixkit como apoyo. Ducking activo; efectos con ficha (viento, pasos, campanas lejanas, imprenta). Sin escucha humana disponible: la mezcla queda «solo medida» y se declara así.

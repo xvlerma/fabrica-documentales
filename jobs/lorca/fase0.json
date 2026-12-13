@@ -27,8 +27,16 @@
  },
  "autorizacion": {
   "proveedores": {
-   "elevenlabs": "saldo 793.756/868.322 car. (13-12-2026): quedan 74.566 hasta el reinicio (~17-12); estimación 18-19K car. -> CUBIERTA sin compra",
-   "weave": "saldo por comprobar en Weave; imágenes GPT Image ~2 créditos c/u (preferencia Joaquín 9-12); clips IA de pago: NO sin permiso explícito"
+   "elevenlabs": {
+    "tope": 74566,
+    "unidad": "caracteres",
+    "nota": "saldo 13-12-2026; sin compra; incluye margen para regenerar 1-2 unidades"
+   },
+   "weave": {
+    "tope": 0,
+    "unidad": "creditos",
+    "nota": "saldo por comprobar; sin gasto hasta confirmarlo; ~2 créditos/imagen GPT Image; clips IA de pago prohibidos sin permiso"
+   }
   },
   "publicacion": "Subida privada + comprobación en Studio + PROGRAMAR a las 19:00 Madrid (adenda G sustituye §14.6). Autorizada en el mensaje de Joaquín."
  },

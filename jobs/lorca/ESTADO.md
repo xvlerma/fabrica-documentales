@@ -17,3 +17,4 @@ Primer prompt: dom 13-12-2026 02:51 Madrid. Rama de trabajo: `lorca` (no se toca
 2. Saldo Weave (no comprobado) y 5 escenas de validación IA antes de tandas; archivo real (Commons/Europeana/BNE) con ficha.
 3. Voz: Pepe García (7LgubCiTdepr3xQCpZtv) con eleven_v4; SIN segunda voz nueva (decisión reservada de Joaquín); lecturas como tarjetas rotuladas.
 4. Casting (abrir TODAS las hojas), UN render, revisión, miniatura (MINIATURAS.md + adenda E), paquete YouTube (adenda F), título puntuado en vidIQ, subida privada, programar 19:00 Madrid, auditoría.
+Flow ElevenLabs de la locución: GU9MeMHrACLWkXjEE8Ph (creado 13-12 ~04:30 Madrid). Se lanzan 9 generaciones (unidades 1-9), una por unidad, generations_count=1. NO relanzar: leer generation_id con creative_get_flow / get_flow_run_status.

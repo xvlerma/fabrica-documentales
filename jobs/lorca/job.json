@@ -1,3 +1,1884 @@
 {
- "rev": 2
+ "id": "lorca",
+ "title": "García Lorca: ¿quién ordenó matarlo? | Documental completo",
+ "channel": "DocuVox",
+ "stage": "cast",
+ "perfil": "editorial",
+ "align": true,
+ "align_model": "small",
+ "no_pad": true,
+ "reuse": {
+  "max": 1
+ },
+ "auto_sfx": {},
+ "sfx_max": 6,
+ "max_shot": 9.5,
+ "partir_largos": false,
+ "min_shot": 1.6,
+ "anchor_lead": 0.1,
+ "theme": {
+  "base": "guerra_moderna",
+  "grade": "neutro",
+  "dim": [
+   158,
+   158,
+   150
+  ]
+ },
+ "music": {
+  "tema": {
+   "url": "assets/musica/albeniz_leyenda_musopen.ogg",
+   "fuente": "wikimedia",
+   "title": "Asturias (Leyenda), Suite española op. 47 — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación de Musopen",
+   "license": "Dominio público",
+   "page": "https://commons.wikimedia.org/wiki/File:Isaac_Albeniz_-_suite_espanola_op._47_-_leyenda.ogg",
+   "revisado": true
+  },
+  "capitulo": {
+   "url": "assets/musica/granados_goyescas_intermezzo_usmb.ogg",
+   "fuente": "wikimedia",
+   "title": "Intermezzo de Goyescas — Enrique Granados",
+   "credit": "Enrique Granados (composición) · U.S. Marine Band",
+   "license": "Dominio público (obra del Gobierno de EE. UU.)",
+   "page": "https://commons.wikimedia.org/wiki/File:Intermezzo_from_Goyescas_-_U.S._Marine_Band.ogg",
+   "revisado": true
+  },
+  "tension": {
+   "url": "assets/musica/albeniz_rondena_iberia.ogg",
+   "fuente": "wikimedia",
+   "title": "Rondeña (Iberia) — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación CC0",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Albéniz_-_Rondeña_from_Iberia.ogg",
+   "revisado": true
+  },
+  "clima": {
+   "mixkit": "https://assets.mixkit.co/music/188/188.mp3",
+   "title": "Echoes",
+   "artist": "Andrew Ev",
+   "min_secs": 120
+  }
+ },
+ "audio": {
+  "voice_db": -20,
+  "bed_db": {},
+  "inter_db": -22,
+  "pause_stretch": 1.0,
+  "pause_cap": 1.0,
+  "gap_n": 1.1,
+  "gap_q": 1.0,
+  "duck": {
+   "up": -21,
+   "down": -29.5,
+   "attack": 0.3,
+   "release": 1.1,
+   "hold": 0.5,
+   "nivelar_k": 1.0,
+   "max_boost": 15,
+   "trim": {
+    "capitulo": 1.5,
+    "tension": 0.5
+   }
+  }
+ },
+ "tempo": 1.0,
+ "parts": 4,
+ "codec": "hevc",
+ "max_kbps": 750,
+ "audio_kbps": "112k",
+ "intro": [
+  "assets/intro/docuvox.mp4"
+ ],
+ "seed": 1936,
+ "seguro": true,
+ "chapters": [
+  {
+   "unit": 4,
+   "title": "Primera pregunta: ¿por qué estaba Lorca en Granada?"
+  },
+  {
+   "unit": 11,
+   "title": "Segunda pregunta: ¿por qué buscó refugio en casa de un falangista?"
+  },
+  {
+   "unit": 20,
+   "title": "Tercera pregunta: ¿quién decidió qué hacer con él?"
+  },
+  {
+   "unit": 37,
+   "title": "Cuarta pregunta: ¿cómo acabó aquella noche?"
+  },
+  {
+   "unit": 45,
+   "title": "Quinta pregunta: ¿por qué lo mataron?"
+  },
+  {
+   "unit": 54,
+   "title": "Sexta pregunta: ¿cómo sabemos lo que sabemos?"
+  },
+  {
+   "unit": 59,
+   "title": "Última pregunta: ¿dónde está Lorca?"
+  }
+ ],
+ "units": [
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Agosto de mil novecientos treinta y seis. Granada. Un poeta de treinta y ocho años sale de la casa donde se escondía, y nunca vuelve.",
+   "url": "jobs/lorca/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/t01_vista_granada.jpg",
+     "at": "Agosto de mil novecientos"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    9.741
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Nadie firmó su ejecución. Nadie la reivindicó. Y casi noventa años después, su cuerpo sigue sin aparecer.",
+   "url": "jobs/lorca/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/u03_calle_noche.jpg",
+     "at": "Nadie firmó su ejecución"
+    }
+   ],
+   "gap": 1.9,
+   "clip": [
+    9.741,
+    8.467
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Federico García Lorca es hoy uno de los escritores españoles más leídos del mundo. En dos mil veintiséis, el noventa aniversario de su muerte y una película sobre su figura han reabierto una pregunta incómoda: ¿lo mataron por sus ideas, por una venganza familiar o por ser quien era?",
+   "url": "jobs/lorca/voces/v01.mp3",
+   "shots": [
+    {
+     "image": "jobs/lorca/archivo/img/lorca_huerta_1932.jpg",
+     "at": "Federico García Lorca es hoy",
+     "lt": [
+      "Federico García Lorca",
+      "1898-1936"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    18.207,
+    19.026
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] En este documental reconstruimos la cadena de decisiones, hora a hora. Y te decimos quién sostiene cada explicación, con qué fuentes y dónde se acaban las pruebas.\n\nPrimera pregunta: ¿por qué estaba Lorca en Granada?",
+   "url": "jobs/lorca/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/u04_escritorio_libros.jpg",
+     "at": "En este documental"
+    },
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 1",
+      "title": "¿Por qué estaba Lorca en Granada?",
+      "sub": "Granada · verano de 1936"
+     }
+    }
+   ],
+   "gap": 1.7,
+   "clip": [
+    37.233,
+    13.084
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] Federico había nacido el cinco de junio de mil ochocientos noventa y ocho en Fuente Vaqueros, en la Vega de Granada. En el verano del treinta y seis era un autor célebre. «Bodas de sangre» y «Yerma» se habían representado, y tenía entre manos «La casa de Bernarda Alba».",
+   "url": "jobs/lorca/voces/v01.mp3",
+   "shots": [
+    {
+     "image": "jobs/lorca/archivo/img/fuente_vaqueros_museo.jpg",
+     "at": "Federico había nacido"
+    },
+    {
+     "image": "jobs/lorca/archivo/img/lorca_barraca.jpg",
+     "at": "Bodas de sangre"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    50.318,
+    19.56
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] A mediados de julio dejó Madrid, donde se respiraba un golpe de Estado, y viajó a Granada para pasar unos días con su familia. Quería estar en su casa el dieciocho de julio, el día de San Federico, su santo.",
+   "url": "jobs/lorca/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/t09_kiosco_prensa.jpg",
+     "at": "A mediados de julio"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/u13_patio.jpg",
+     "at": "Quería estar en su casa"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    69.878,
+    13.242
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Ese mismo día, el golpe militar empezaba en el Protectorado de Marruecos. En Granada la sublevación llegó el veinte de julio, a las cinco de la tarde, con apenas resistencia.\n\nSolo resistió el Albaicín, hasta el veintitrés. Después, la ciudad quedó en manos de los sublevados, rodeada de territorio republicano. Una isla.",
+   "url": "jobs/lorca/voces/v02.mp3",
+   "shots": [
+    {
+     "image": "jobs/lorca/archivo/img/mapa_julio_1936.jpg",
+     "at": "Ese mismo día"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/val1_guardias_albaicin.jpg",
+     "at": "En Granada la sublevación"
+    },
+    {
+     "image": "jobs/lorca/archivo/img/albaicin_1901.jpg",
+     "at": "Solo resistió"
+    },
+    {
+     "card": {
+      "type": "map",
+      "title": "Granada · agosto de 1936",
+      "bbox": [
+       -4.6,
+       36.6,
+       -2.6,
+       37.8
+      ],
+      "pulse": true,
+      "points": [
+       {
+        "name": "Granada",
+        "lon": -3.5986,
+        "lat": 37.1773
+       }
+      ],
+      "arrows": [],
+      "links": []
+     },
+     "at": "Una isla"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    20.849
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] El nuevo gobernador civil fue el comandante José Valdés Guzmán, uno de los oficiales que habían preparado el golpe. Controlaba el orden público.\n\nEmpezaron las detenciones y los fusilamientos. El historiador Miguel Ángel del Arco, de la Universidad de Granada, ha descrito el Gobierno Civil de aquel verano como un hervidero de gente y armas.",
+   "url": "jobs/lorca/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "José Valdés Guzmán",
+      "role": "Comandante · gobernador civil de Granada"
+     },
+     "at": "El nuevo gobernador"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/u01_telefono_candelero.jpg",
+     "at": "Controlaba el orden"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/u05_archivo.jpg",
+     "at": "Empezaron las detenciones"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Miguel Ángel del Arco",
+      "role": "Historiador · Universidad de Granada"
+     },
+     "at": "ha descrito"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    20.849,
+    20.782
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 2.6,
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/t07_barranco.jpg",
+     "at": null
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 30.0
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Lorca no era un dirigente político. Pero era el poeta más famoso de la ciudad, amigo del ministro socialista Fernando de los Ríos. Y su cuñado, Manuel Fernández-Montesinos, era el alcalde socialista de Granada, preso desde el veinte de julio.\n\nSegunda pregunta: ¿por qué buscó refugio en casa de un falangista?",
+   "url": "jobs/lorca/voces/v02.mp3",
+   "shots": [
+    {
+     "image": "jobs/lorca/archivo/img/lorca_calle_1933.jpg",
+     "at": "Lorca no era un dirigente"
+    },
+    {
+     "image": "jobs/lorca/archivo/img/fernando_rios_1931.jpg",
+     "at": "amigo del ministro",
+     "lt": [
+      "Fernando de los Ríos",
+      "Ministro socialista"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Manuel Fernández-Montesinos",
+      "role": "Alcalde socialista de Granada · cuñado de Lorca"
+     },
+     "at": "Y su cuñado"
+    },
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 2",
+      "title": "¿Por qué buscó refugio en casa de un falangista?",
+      "sub": "Granada · agosto de 1936",
+      "ai": "jobs/lorca/ai_free/u02_huerta_agosto.jpg"
+     }
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    41.63,
+    20.239
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] El nueve de agosto, unos hombres registran la Huerta de San Vicente, la finca familiar de los Lorca. Buscaban a unos trabajadores, pero el aviso era claro.\n\nLa familia descartó cruzar a la zona republicana: Granada estaba aislada. Federico pensó que el lugar más seguro era la casa de su amigo Luis Rosales, poeta, en pleno centro.",
+   "url": "jobs/lorca/voces/v02.mp3",
+   "shots": [
+    {
+     "image": "jobs/lorca/archivo/img/huerta_san_vicente.jpg",
+     "at": "El nueve de agosto"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/t07_barranco.jpg",
+     "at": "La familia descartó"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/val2_salon_piano_1936.jpg",
+     "at": "Federico pensó"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    61.87,
+    21.01
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] La familia Rosales era católica, acomodada y de Falange. Casi todos los hermanos eran falangistas. Para Lorca, eso era un escudo.",
+   "url": "jobs/lorca/voces/v03.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Familia Rosales",
+      "role": "Católica, acomodada y de Falange"
+     },
+     "at": "La familia Rosales"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/t11_dormitorio.jpg",
+     "at": "Para Lorca, eso"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    9.691
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Allí pasó una semana, sobre todo tocando el piano y leyendo.",
+   "url": "jobs/lorca/voces/v03.mp3",
+   "shots": [
+    {
+     "image": "jobs/lorca/archivo/img/lorca_dibujo_1926.jpg",
+     "at": "Allí pasó una semana"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    9.691,
+    4.458
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] El domingo dieciséis de agosto, un grupo armado se presenta en la casa. Según Gibson, fue un despliegue enorme: gente en los tejados y coches en la calle, como para detener a un terrorista. Y el Gobierno Civil estaba a unos minutos andando.",
+   "url": "jobs/lorca/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/u06_puerta.jpg",
+     "at": "El domingo dieciséis"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/u12_coche_noche.jpg",
+     "at": "coches en la calle"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    14.15,
+    16.12
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Lo encabeza Ramón Ruiz Alonso, exdiputado de la CEDA, la derecha católica de Gil-Robles. Le acompañan Juan Luis Trescastro y Luis García-Alix, además de guardias.",
+   "url": "jobs/lorca/voces/v03.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Ramón Ruiz Alonso",
+      "role": "Exdiputado de la CEDA · encabezó la detención"
+     },
+     "at": "Lo encabeza"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Los que acudieron",
+      "items": [
+       [
+        "Ramón Ruiz Alonso",
+        "exdiputado de la CEDA"
+       ],
+       [
+        "Juan Luis Trescastro",
+        "acompañante"
+       ],
+       [
+        "Luis García-Alix",
+        "acompañante"
+       ]
+      ]
+     },
+     "at": "Le acompañan"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    30.27,
+    11.337
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Ruiz Alonso había trabajado de linotipista en el diario «Ideal». Gibson lo retrata como un hombre rencoroso, enemigo de Fernando de los Ríos y del propio poeta.",
+   "url": "jobs/lorca/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/t10_imprenta.jpg",
+     "at": "Ruiz Alonso había trabajado"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    41.607,
+    10.495
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] La madre de los Rosales les planta cara. Pero se llevan a Federico. Según el relato que recoge Gibson, por el camino solo pidió que avisaran a su amigo Luis Rosales.",
+   "url": "jobs/lorca/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/val5_detencion_de_espaldas.jpg",
+     "at": "La madre de los Rosales"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    52.103,
+    10.928
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Según Miguel Rosales, Ruiz Alonso le dijo que Lorca había hecho «más daño con su pluma que otros con la pistola».",
+   "url": "jobs/lorca/voces/v03.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Más daño con su pluma que otros con la pistola.",
+      "attrib": "Miguel Rosales · testimonio recogido años después"
+     },
+     "at": "Según Miguel Rosales"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    63.031,
+    7.726
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Es un testimonio recogido años después, no un documento de la época. Pero es la frase que mejor resume el rencor que se le atribuye a Ruiz Alonso.\n\nTercera pregunta: ¿quién decidió qué hacer con él?",
+   "url": "jobs/lorca/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/u07_dos_hombres_cafe.jpg",
+     "at": "Es un testimonio recogido"
+    },
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 3",
+      "title": "¿Quién decidió qué hacer con él?",
+      "sub": "Granada · 16 de agosto de 1936"
+     }
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    70.757,
+    13.403
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] El Gobierno Civil estaba en la calle Duquesa, número catorce. Tras el golpe se había militarizado. Del Arco ha reconstruido su distribución: los detenidos abajo, los soldados y guardias de asalto en los pisos de arriba.",
+   "url": "jobs/lorca/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Gobierno Civil de Granada",
+      "role": "Calle Duquesa, 14 · militarizado tras el golpe"
+     },
+     "at": "El Gobierno Civil estaba"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Según Del Arco",
+      "items": [
+       [
+        "Planta baja",
+        "los detenidos"
+       ],
+       [
+        "Pisos de arriba",
+        "soldados y guardias de asalto"
+       ]
+      ]
+     },
+     "at": "los detenidos abajo"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    13.714
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Los Rosales no se quedan quietos. Piden a Valdés la libertad de Federico. Según el relato de Gibson, obtienen la promesa de que lo soltarán si no existe denuncia contra él.",
+   "url": "jobs/lorca/voces/v04.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/t03_cafe.jpg",
+     "at": "Los Rosales no se quedan"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    13.714,
+    10.832
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Pero existe una denuncia. La redactó Ruiz Alonso. Y hoy está perdida.",
+   "url": "jobs/lorca/voces/v04.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/t05_maquina_escribir.jpg",
+     "at": "Pero existe una denuncia"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Denuncia de Ruiz Alonso",
+      "role": "Perdida · solo se conoce por el relato de Gibson"
+     },
+     "at": "Y hoy está perdida"
+    }
+   ],
+   "gap": 2.0,
+   "clip": [
+    24.546,
+    6.174
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Según Gibson, acusaba a Lorca de espía de los rusos, de comunicarse con ellos por radio, de haber sido secretario de Fernando de los Ríos y de ser homosexual.",
+   "url": "jobs/lorca/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Los cargos, según Gibson",
+      "items": [
+       [
+        "Espía",
+        "de los rusos"
+       ],
+       [
+        "Radio",
+        "comunicarse con ellos"
+       ],
+       [
+        "Secretario",
+        "de Fernando de los Ríos"
+       ],
+       [
+        "Homosexual",
+        "acusación atribuida"
+       ]
+      ]
+     },
+     "at": "Según Gibson, acusaba"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    30.72,
+    9.941
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Mientras tanto, Manuel de Falla, el gran compositor, intenta salvar a su amigo. Los ruegos de Falla y de los hermanos Rosales fueron inútiles.",
+   "url": "jobs/lorca/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Manuel de Falla",
+      "role": "Compositor · intentó salvar a su amigo"
+     },
+     "at": "Mientras tanto, Manuel de Falla"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    40.661,
+    9.851
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Sobre quién ordenó la detención, hay dos versiones. La tradicional señala a Valdés Guzmán, a partir de la denuncia de Ruiz Alonso.",
+   "url": "jobs/lorca/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "Dos versiones",
+      "left": {
+       "name": "La tradicional",
+       "lines": [
+        "Valdés Guzmán, a partir de la denuncia"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "La de Caballero",
+       "lines": [
+        "Velasco Simarro, en ausencia del gobernador"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Sobre quién ordenó"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    50.512,
+    8.487
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Miguel Caballero, autor de «Las trece últimas horas en la vida de García Lorca», defiende otra: que en ausencia del gobernador, la orden la dio el teniente coronel retirado de la Guardia Civil Nicolás Velasco Simarro, secretario del gobernador.",
+   "url": "jobs/lorca/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Miguel Caballero",
+      "role": "Autor de «Las trece últimas horas en la vida de García Lorca»"
+     },
+     "at": "Miguel Caballero, autor"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    58.999,
+    15.026
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Caballero lo apoya en una conversación de mil novecientos cincuenta y seis: Ruiz Alonso le dijo al investigador Agustín Penón que la orden se la dio Velasco Simarro.",
+   "url": "jobs/lorca/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Agustín Penón",
+      "role": "Investigador · Ruiz Alonso le habría dicho que la orden fue de Velasco Simarro (1956)"
+     },
+     "at": "Caballero lo apoya"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    74.025,
+    10.055
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Y aquí empieza el misterio central.",
+   "url": "jobs/lorca/voces/v05.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/t02_radio.jpg",
+     "at": "Y aquí empieza el misterio"
+    }
+   ],
+   "gap": 2.0,
+   "clip": [
+    0.0,
+    2.679
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Según Ian Gibson, antes de matar a Lorca, Valdés se puso en contacto con el general Queipo de Llano, jefe de los sublevados en Andalucía. Paul Preston lo da por cierto.",
+   "url": "jobs/lorca/voces/v05.mp3",
+   "shots": [
+    {
+     "image": "jobs/lorca/archivo/img/ian_gibson.jpg",
+     "at": "Según Ian Gibson, antes",
+     "lt": [
+      "Ian Gibson",
+      "Hispanista · biógrafo de Lorca"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Gonzalo Queipo de Llano",
+      "role": "General · jefe de los sublevados en Andalucía"
+     },
+     "at": "Queipo de Llano"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Paul Preston",
+      "role": "Historiador · da la llamada por cierta"
+     },
+     "at": "Paul Preston lo da"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    2.679,
+    11.688
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] De esa llamada saldría una frase famosa: «Dadle café, mucho café». Una expresión que, según esta tradición, significaba fusilarlo.\n\nPero no hay ninguna orden escrita de Queipo. Es un indicio, no una prueba.",
+   "url": "jobs/lorca/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Dadle café, mucho café.",
+      "attrib": "Frase atribuida · según la tradición de Gibson"
+     },
+     "at": "De esa llamada"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Indicio, no prueba",
+      "items": [
+       [
+        "Llamada a Queipo",
+        "atribuida"
+       ],
+       [
+        "Orden escrita",
+        "no existe"
+       ]
+      ]
+     },
+     "at": "Pero no hay ninguna"
+    }
+   ],
+   "gap": 2.0,
+   "clip": [
+    14.367,
+    13.758
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Y Caballero sostiene lo contrario: que esa comunicación era improbable, porque Granada tenía conexiones de radio limitadas, y porque Valdés dependía del gobernador militar de la ciudad, no de Queipo.",
+   "url": "jobs/lorca/voces/v05.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/u10_radio_vecinos.jpg",
+     "at": "Y Caballero sostiene"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    28.125,
+    15.012
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/t02_radio.jpg",
+     "at": null
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Del Arco lo resume así: los historiadores todavía discuten quién dio la última orden.",
+   "url": "jobs/lorca/voces/v05.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/t08_plaza_pueblo.jpg",
+     "at": "Del Arco lo resume"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    43.137,
+    6.275
+   ]
+  },
+  {
+   "k": "B",
+   "track": "clima",
+   "offset": 45.0
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Antes de seguir, una pregunta para los comentarios: ¿habías oído hablar de la familia Roldán antes de este vídeo? Porque es la pieza que cambia el relato que viene ahora.\n\nCuarta pregunta: ¿cómo acabó aquella noche?",
+   "url": "jobs/lorca/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "¿Habías oído hablar de la familia Roldán antes de este vídeo?",
+      "attrib": "Pregunta para los comentarios"
+     },
+     "at": "Antes de seguir"
+    },
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 4",
+      "title": "¿Cómo acabó aquella noche?",
+      "sub": "Granada–Víznar · agosto de 1936"
+     }
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    49.412,
+    13.105
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Hay un documento oficial. Un informe de la Jefatura Superior de Policía de Granada, fechado el nueve de julio de mil novecientos sesenta y cinco. Dice que Lorca «fue sacado del Gobierno Civil por fuerzas dependientes del mismo».",
+   "url": "jobs/lorca/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Informe de la Policía de Granada",
+      "role": "Jefatura Superior · 9 de julio de 1965"
+     },
+     "at": "Hay un documento oficial"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Fue sacado del Gobierno Civil por fuerzas dependientes del mismo.",
+      "attrib": "Informe de la Jefatura Superior de Policía · 9-7-1965"
+     },
+     "at": "fue sacado del Gobierno Civil"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    62.517,
+    16.988
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Lo condujeron en coche hasta el término de Víznar, junto a Fuente Grande. Y con otro detenido, dice el informe. Otras fuentes hablan de cuatro: el maestro Dióscoro Galindo y los banderilleros Joaquín Arcollas y Francisco Galadí, además de Lorca.",
+   "url": "jobs/lorca/voces/v05.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/t06_camion_amanecer.jpg",
+     "at": "Lo condujeron en coche"
+    },
+    {
+     "image": "jobs/lorca/archivo/img/fuente_grande.jpg",
+     "at": "junto a Fuente Grande"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Con Lorca, según otras fuentes",
+      "items": [
+       [
+        "Dióscoro Galindo",
+        "maestro"
+       ],
+       [
+        "Joaquín Arcollas",
+        "banderillero"
+       ],
+       [
+        "Francisco Galadí",
+        "banderillero"
+       ]
+      ]
+     },
+     "at": "Otras fuentes hablan de cuatro"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    79.505,
+    16.335
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Un detalle importante: el informe no se envió. Se elaboró a petición de la escritora francesa Marcelle Auclair, amiga del poeta, que había preguntado por su muerte a través de la Embajada de España en París. Nunca llegó a recibirlo.",
+   "url": "jobs/lorca/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Marcelle Auclair",
+      "role": "Escritora francesa · pidió el informe por la Embajada en París"
+     },
+     "at": "Un detalle importante"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    15.02
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Cuando decimos «la madrugada», también tenemos un problema de fechas. Para Caballero pasaron unas trece horas entre la detención y la muerte, y el crimen sería del diecisiete. Para Gibson, el fusilamiento fue en la madrugada del dieciocho. Y otras fuentes lo sitúan el diecinueve.",
+   "url": "jobs/lorca/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "¿Cuándo murió?",
+      "events": [
+       [
+        "17-8",
+        "Caballero: unas trece horas tras la detención"
+       ],
+       [
+        "18-8",
+        "Gibson: madrugada"
+       ],
+       [
+        "19-8",
+        "Otras fuentes"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "Cuando decimos"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    15.02,
+    17.601
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Por eso, cuando alguien te dice «tres días» o «trece horas», conviene preguntar: ¿según quién?",
+   "url": "jobs/lorca/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "¿Según quién?",
+      "attrib": "La pregunta ante cualquier fecha"
+     },
+     "at": "Por eso, cuando alguien"
+    }
+   ],
+   "gap": 2.0,
+   "clip": [
+    32.621,
+    6.983
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Lo que no se discute es el final. Fue ejecutado sin juicio, sin sentencia y sin aviso a su familia, en el camino entre Víznar y Alfacar.",
+   "url": "jobs/lorca/voces/v06.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/val4_camino_viznar_noche.jpg",
+     "at": "Lo que no se discute"
+    }
+   ],
+   "gap": 1.9,
+   "clip": [
+    39.605,
+    9.25
+   ]
+  },
+  {
+   "k": "B"
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] No hace falta más detalle. Importa lo que pasó después: nada. Silencio.\n\nQuinta pregunta: ¿por qué lo mataron?",
+   "url": "jobs/lorca/voces/v06.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/u11_cementerio_cipreses.jpg",
+     "at": "No hace falta más detalle"
+    },
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 5",
+      "title": "¿Por qué lo mataron?",
+      "sub": "Cuatro explicaciones"
+     }
+    }
+   ],
+   "gap": 2.4,
+   "clip": [
+    48.855,
+    9.488
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "M",
+   "secs": 3.5,
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/u11_cementerio_cipreses.jpg",
+     "at": null
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Primera: la política. Para Ian Gibson, fue una víctima de la represión de los sublevados en Granada. Gibson sostiene que Valdés fue el principal responsable: podía salvarlo si hubiera querido.",
+   "url": "jobs/lorca/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Primera explicación: la política",
+      "items": [
+       [
+        "Quién la sostiene",
+        "Ian Gibson"
+       ],
+       [
+        "Su tesis",
+        "víctima de la represión de los sublevados"
+       ]
+      ]
+     },
+     "at": "Primera: la política"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    58.343,
+    12.51
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Su argumento: la denuncia de Ruiz Alonso, los cargos políticos que se le imputan y el contexto de miles de fusilados en la provincia.",
+   "url": "jobs/lorca/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Ian Gibson",
+      "role": "Valdés, principal responsable: podía salvarlo"
+     },
+     "at": "Su argumento"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    70.853,
+    8.542
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Segunda: los pleitos familiares. Miguel Caballero y Pilar Góngora defienden otra tesis: que el crimen nació de rencillas privadas. Los Roldán, una familia influyente de la Vega, eran rivales históricos de los García Lorca por tierras y pleitos.",
+   "url": "jobs/lorca/voces/v06.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Segunda explicación: los pleitos familiares",
+      "items": [
+       [
+        "Quién la sostiene",
+        "Miguel Caballero y Pilar Góngora"
+       ],
+       [
+        "Su tesis",
+        "rencillas privadas con los Roldán"
+       ]
+      ]
+     },
+     "at": "Segunda: los pleitos"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    79.395,
+    16.365
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Según Caballero, Trescastro conocía esa rivalidad y Ruiz Alonso habría sido manipulado, movido por su afán de protagonismo. Es una hipótesis suya, que no comparten todos los historiadores.",
+   "url": "jobs/lorca/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Juan Luis Trescastro",
+      "role": "Según Caballero, conocía la rivalidad con los Roldán"
+     },
+     "at": "Según Caballero, Trescastro"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    12.234
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Tercera: el rencor de la Guardia Civil. Caballero señala también a Velasco Simarro. Lorca había publicado en mil novecientos veintiocho el «Romance de la Guardia Civil española», muy crítico con el cuerpo.",
+   "url": "jobs/lorca/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Tercera explicación: el rencor de la Guardia Civil",
+      "items": [
+       [
+        "Quién la sostiene",
+        "Miguel Caballero"
+       ],
+       [
+        "Motivo",
+        "«Romance de la Guardia Civil española» (1928)"
+       ]
+      ]
+     },
+     "at": "Tercera: el rencor"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    12.234,
+    13.772
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Cuarta: la homosexualidad. El informe de mil novecientos sesenta y cinco habla de «prácticas de homosexualismo». Y Gibson sostiene que la denuncia perdida de Ruiz Alonso lo acusaba de eso también.",
+   "url": "jobs/lorca/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Cuarta explicación: la homosexualidad",
+      "items": [
+       [
+        "Fuente",
+        "informe policial de 1965"
+       ],
+       [
+        "Límite",
+        "una carta del Ministerio la desmiente"
+       ]
+      ]
+     },
+     "at": "Cuarta: la homosexualidad"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    26.006,
+    12.928
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Pero una carta del Ministerio del Interior de esa misma época, que aporta la asociación memorialista ARMH, dice que era una aberración que era vox populi, y que no tenía antecedentes en ese sentido. Es decir, reproduce la acusación y la desmiente a la vez.",
+   "url": "jobs/lorca/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Carta del Ministerio del Interior",
+      "role": "Aportada por la ARMH · reproduce la acusación y la desmiente"
+     },
+     "at": "Pero una carta"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    38.934,
+    16.576
+   ]
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] ¿Cuál pesa más? Los historiadores no se ponen de acuerdo. Y es probable que no se excluyan entre sí.\n\nSexta pregunta: ¿cómo sabemos lo que sabemos?",
+   "url": "jobs/lorca/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "¿Cuál pesa más?",
+      "left": {
+       "name": "Tesis política",
+       "lines": [
+        "Gibson"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Tesis privadas",
+       "lines": [
+        "Caballero y Góngora"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "¿Cuál pesa más?"
+    },
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 6",
+      "title": "¿Cómo sabemos lo que sabemos?",
+      "sub": "Historia de la investigación"
+     }
+    }
+   ],
+   "gap": 2.0,
+   "clip": [
+    55.51,
+    8.176
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Durante décadas, el régimen silenció el crimen. El primer extranjero que husmeó fue Gerald Brenan, en mil novecientos cuarenta y ocho.\n\nEntre mil novecientos cincuenta y cinco y cincuenta y seis, el hispano-estadounidense Agustín Penón entrevistó en Granada a todos los que tuvieran relación con Lorca, desde los hermanos Rosales hasta un joven vigilante del molino de Víznar donde estuvo recluido. Su investigación quedó inédita durante décadas.",
+   "url": "jobs/lorca/voces/v07.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "El silencio del régimen",
+      "events": [
+       [
+        "1948",
+        "Brenan"
+       ],
+       [
+        "1955-56",
+        "Penón"
+       ],
+       [
+        "1971",
+        "Gibson"
+       ],
+       [
+        "1983",
+        "Molina Fajardo"
+       ],
+       [
+        "2015",
+        "Informe policial"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "Durante décadas"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Agustín Penón",
+      "role": "Hispano-estadounidense · entrevistó a los testigos (1955-56)"
+     },
+     "at": "Entre mil novecientos cincuenta"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    63.687,
+    28.873
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] En mil novecientos setenta y uno, Ian Gibson publicó en París «La represión nacionalista de Granada en 1936 y la muerte de Federico García Lorca». El régimen lo prohibió.",
+   "url": "jobs/lorca/voces/v08.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Ian Gibson · 1971",
+      "role": "«La represión nacionalista de Granada en 1936…» · prohibido por el régimen"
+     },
+     "at": "setenta y uno"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    11.125
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] En mil novecientos ochenta y tres, el periodista falangista Eduardo Molina Fajardo publicó «Los últimos días de García Lorca». De ahí salió el lugar donde se buscó la tumba. Tiene un valor y un límite: se basa en testimonios orales no siempre fiables.",
+   "url": "jobs/lorca/voces/v08.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Eduardo Molina Fajardo",
+      "role": "Periodista falangista · «Los últimos días de García Lorca» (1983)"
+     },
+     "at": "ochenta y tres"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    11.125,
+    19.011
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 120.0
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Y en dos mil quince, un informe de la Policía de Granada apareció publicado por Cadena SER y eldiario.es. Gibson lo calificó de enormemente importante, aunque matizó que gran parte ya estaba en Molina Fajardo.\n\nÚltima pregunta: ¿dónde está Lorca?",
+   "url": "jobs/lorca/voces/v08.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Informe policial de 2015",
+      "role": "Publicado por Cadena SER y eldiario.es"
+     },
+     "at": "Y en dos mil quince"
+    },
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 7",
+      "title": "¿Dónde está Lorca?",
+      "sub": "Fuente Grande · Alfacar"
+     }
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    30.137,
+    16.303
+   ],
+   "lead": 3.2
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] En dos mil nueve, la Junta de Andalucía excavó seis zonas en Fuente Grande, en Alfacar. Se basaba en las investigaciones de Gibson y en el testimonio del enterrador forzoso, Manuel Castilla, «Manolo el Comunista», que tenía diecisiete años en aquel momento.",
+   "url": "jobs/lorca/voces/v08.mp3",
+   "shots": [
+    {
+     "image": "jobs/lorca/archivo/img/viznar_casas.jpg",
+     "at": "En dos mil nueve"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    46.44,
+    17.868
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] No apareció ningún resto. Los arqueólogos concluyeron que no hubo enterramientos allí. Lo único que encontraron fue una roca natural.",
+   "url": "jobs/lorca/voces/v08.mp3",
+   "shots": [
+    {
+     "image": "jobs/lorca/archivo/img/viznar_entrada.jpg",
+     "at": "No apareció ningún resto"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    64.308,
+    8.96
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Hubo un cuarto intento entre dos mil trece y dos mil dieciséis, con Caballero como asesor histórico. Tampoco apareció nada. Caballero habla de evidencias de que los restos pudieron ser retirados de su fosa. Es una hipótesis suya.",
+   "url": "jobs/lorca/voces/v08.mp3",
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/u09_ladera_olivos.jpg",
+     "at": "Hubo un cuarto intento"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    73.268,
+    15.132
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] La familia de Lorca no ha querido que se busque su cuerpo. Laura García Lorca, su sobrina, ha dicho que nadie tiene derecho a obligarlos. Otras familias, como la del maestro Galindo, sí piden recuperar a los suyos.",
+   "url": "jobs/lorca/voces/v09.mp3",
+   "shots": [
+    {
+     "image": "jobs/lorca/archivo/img/parque_lorca_avenida.jpg",
+     "at": "La familia de Lorca no ha querido"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    13.685
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] En dos mil dieciséis, una jueza argentina, María Servini, aceptó una denuncia de la ARMH por la desaparición del poeta. Y pidió a la justicia española los documentos policiales de mil novecientos sesenta y cinco.",
+   "url": "jobs/lorca/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "María Servini",
+      "role": "Jueza argentina · aceptó la denuncia de la ARMH (2016)"
+     },
+     "at": "En dos mil dieciséis"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    13.685,
+    14.164
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Gibson ha dicho que le angustia no saber dónde están los restos. Porque, dice, mientras no aparezcan, seguirán las teorías, las discusiones y también las mentiras.",
+   "url": "jobs/lorca/voces/v09.mp3",
+   "shots": [
+    {
+     "image": "jobs/lorca/archivo/img/parque_lorca_homenaje.jpg",
+     "at": "Gibson ha dicho"
+    }
+   ],
+   "gap": 1.9,
+   "clip": [
+    27.849,
+    11.224
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/lorca/ai_free/u09_ladera_olivos.jpg",
+     "at": null
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 114.0
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Volvamos a la pregunta del principio: ¿quién ordenó matar a Federico García Lorca?",
+   "url": "jobs/lorca/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "¿Quién ordenó matar a Federico García Lorca?",
+      "attrib": "La pregunta de este documental"
+     },
+     "at": "Volvamos a la pregunta"
+    }
+   ],
+   "gap": 2.0,
+   "clip": [
+    39.073,
+    5.999
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Lo documentado: lo detuvo un grupo encabezado por Ruiz Alonso, lo llevaron al Gobierno Civil de Granada, y salió de allí hacia Víznar en un coche de fuerzas dependientes de ese mismo Gobierno Civil. Lo dice un informe oficial de la policía franquista.",
+   "url": "jobs/lorca/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Lo documentado",
+      "items": [
+       [
+        "Detención",
+        "grupo encabezado por Ruiz Alonso"
+       ],
+       [
+        "Destino",
+        "Gobierno Civil → Víznar"
+       ],
+       [
+        "Fuente",
+        "informe de la policía franquista"
+       ]
+      ]
+     },
+     "at": "Lo documentado"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    45.073,
+    17.369
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Lo atribuido: que Valdés dio la orden, que consultó con Queipo, que Velasco Simarro firmó la detención, y que los Roldán estaban detrás. Cada cosa tiene su defensor y su límite.",
+   "url": "jobs/lorca/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Lo atribuido",
+      "items": [
+       [
+        "Valdés",
+        "dio la orden"
+       ],
+       [
+        "Queipo",
+        "consultado"
+       ],
+       [
+        "Velasco Simarro",
+        "firmó la detención"
+       ],
+       [
+        "Los Roldán",
+        "detrás"
+       ]
+      ]
+     },
+     "at": "Lo atribuido"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    62.441,
+    13.087
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Lo que no se sabe: la fecha exacta, quién dijo la última palabra y dónde está enterrado.",
+   "url": "jobs/lorca/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Lo que no se sabe",
+      "items": [
+       [
+        "La fecha",
+        "exacta"
+       ],
+       [
+        "La última palabra",
+        "quién la dijo"
+       ],
+       [
+        "La tumba",
+        "dónde está"
+       ]
+      ]
+     },
+     "at": "Lo que no se sabe"
+    }
+   ],
+   "gap": 2.0,
+   "clip": [
+    75.529,
+    5.32
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Nuestra valoración es sobria. Con los documentos que existen, la cadena local de Granada basta para explicar el crimen: Ruiz Alonso lo denunció y lo detuvo, el Gobierno Civil lo retuvo, y las fuerzas a sus órdenes lo sacaron de allí. Qué motivo movió esa cadena sigue siendo materia de debate.",
+   "url": "jobs/lorca/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Nuestra valoración",
+      "role": "La cadena local de Granada basta para explicar el crimen; el motivo sigue en debate"
+     },
+     "at": "Nuestra valoración"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    80.849,
+    22.12
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Y hay algo que no admite debate. Mataron a un poeta sin juicio. Y su obra sigue en pie.",
+   "url": "jobs/lorca/voces/v09.mp3",
+   "shots": [
+    {
+     "image": "jobs/lorca/archivo/img/lorca_calle_1933.jpg",
+     "at": "Y hay algo que no admite"
+    }
+   ],
+   "gap": 2.2,
+   "clip": [
+    102.969,
+    5.236
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Si te ha gustado, suscríbete a DocuVox. En el próximo documental contamos cómo mataron a Calvo Sotelo, cuatro días antes de la Guerra Civil. Lo tienes en pantalla.",
+   "url": "jobs/lorca/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Siguiente documental",
+      "role": "«4 días antes de la Guerra Civil: el asesinato de Calvo Sotelo»"
+     },
+     "at": "Si te ha gustado"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    108.205,
+    11.235
+   ]
+  }
+ ]
 }

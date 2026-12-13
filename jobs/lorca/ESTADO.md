@@ -34,3 +34,5 @@ Cloudflare 'Confirm you're human' en app.weavy.ai (Chrome externo). No se elude 
 No hecho todavía: build.py/job.json con planos, ensayo, casting, render, miniatura, paquete YouTube, subida, programación. Gasto real hasta ahora: ElevenLabs 6.203 créditos; Weave 0.
 
 ## 13-12 ~06:20 Madrid · Weave en MANTENIMIENTO programado (pantalla oficial en app.weavy.ai). Causa de los errores del conector. Reintentar luego por Chrome externo como en documentales anteriores; el tope aprobado de 120 créditos sigue vigente. No se pidió ningún bypass.
+
+## 13-12 06:25 Madrid · Avisos de Joaquín al montaje: pausas del locutor (sin metralleta) + recordatorio de suscripción a mitad de vídeo (ver plan.md). El montaje NO empieza hasta tener Weave. Falta generar audio del recordatorio con Pepe García (~100 car., autorizado en el tope de ElevenLabs).

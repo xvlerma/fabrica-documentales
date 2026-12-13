@@ -72,9 +72,9 @@ U = {
      L('lorca_calle_1933', 'Lorca no era un dirigente'), L('fernando_rios_1931', 'amigo del ministro', lt=['Fernando de los Ríos', 'Ministro socialista'], lt_at=0.4),
      ficha('Manuel Fernández-Montesinos', 'Alcalde socialista de Granada · cuñado de Lorca', 'Y su cuñado'),
      cap(2, '¿Por qué buscó refugio en casa de un falangista?', 'Granada · agosto de 1936', k='u02_huerta_agosto'),
-     L('huerta_san_vicente', 'El nueve de agosto'), A('t07_barranco', 'La familia descartó'), A('val2_salon_piano_1936', 'Federico pensó')],
+     L('huerta_san_vicente', 'El nueve de agosto'), A('w07_arado', 'La familia descartó'), A('val2_salon_piano_1936', 'Federico pensó')],
  3: [ficha('Familia Rosales', 'Católica, acomodada y de Falange', 'La familia Rosales'), A('t11_dormitorio', 'Para Lorca, eso'),
-     L('lorca_dibujo_1926', 'Allí pasó una semana'), A('u06_puerta', 'El domingo dieciséis'), A('u12_coche_noche', 'coches en la calle'),
+     A('w04_manuscritos', 'Allí pasó una semana'), A('u06_puerta', 'El domingo dieciséis'), A('u12_coche_noche', 'coches en la calle'),
      ficha('Ramón Ruiz Alonso', 'Exdiputado de la CEDA · encabezó la detención', 'Lo encabeza'),
      lista('Los que acudieron', [['Ramón Ruiz Alonso', 'exdiputado de la CEDA'], ['Juan Luis Trescastro', 'acompañante'], ['Luis García-Alix', 'acompañante']], 'Le acompañan'),
      A('t10_imprenta', 'Ruiz Alonso había trabajado'), A('val5_detencion_de_espaldas', 'La madre de los Rosales'),
@@ -132,7 +132,7 @@ U = {
      lista('Lo atribuido', [['Valdés', 'dio la orden'], ['Queipo', 'consultado'], ['Velasco Simarro', 'firmó la detención'], ['Los Roldán', 'detrás']], 'Lo atribuido'),
      lista('Lo que no se sabe', [['La fecha', 'exacta'], ['La última palabra', 'quién la dijo'], ['La tumba', 'dónde está']], 'Lo que no se sabe'),
      ficha('Nuestra valoración', 'La cadena local de Granada basta para explicar el crimen; el motivo sigue en debate', 'Nuestra valoración'),
-     L('lorca_calle_1933', 'Y hay algo que no admite'),
+     L('lorca_huerta_1932', 'Y hay algo que no admite'),
      ficha('Siguiente documental', '«4 días antes de la Guerra Civil: el asesinato de Calvo Sotelo»', 'Si te ha gustado')],
 }
 NP = lambda p: p
@@ -142,7 +142,7 @@ TITULOS = {5: 'Primera pregunta: ¿por qué estaba Lorca en Granada?', 13: 'Segu
            48: 'Quinta pregunta: ¿por qué lo mataron?', 57: 'Sexta pregunta: ¿cómo sabemos lo que sabemos?', 63: 'Última pregunta: ¿dónde está Lorca?'}
 # Pausas (aviso de Joaquín 13-12): 1,5 s entre párrafos, 1,8 s al fin de unidad; más largas tras pregunta, revelación o cita fuerte.
 GAP = {2: 1.9, 4: 1.7, 12: 1.8, 27: 2.0, 33: 2.0, 35: 1.9, 36: 2.0, 45: 2.0, 46: 1.9, 47: 2.4, 56: 2.0, 69: 1.9, 70: 2.0, 73: 2.0, 75: 2.2}
-RESP = {11: dict(secs=2.6, shots=[A('t07_barranco')]), 37: dict(secs=3.0, shots=[A('t02_radio')]),
+RESP = {11: dict(secs=2.6, shots=[A('t07_barranco')]), 37: dict(secs=3.0, shots=[A('w16_callejon')]),
         47: dict(secs=3.5, shots=[A('w17_campanario')]), 69: dict(secs=3.0, shots=[A('w08_acequia')])}
 SIL = {}
 MUS = {1: ('tema', 0.0), 13: ('capitulo', 30.0), 33: ('tension', 120.0), 40: ('clima', 45.0), 47: (None, None), 48: ('tema', 100.0),

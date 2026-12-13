@@ -1,5 +1,20 @@
 {
  "id": "lorca",
+ "recordatorio_suscripcion": {
+  "activar": true,
+  "primera": true,
+  "mitad": false,
+  "cierre": false,
+  "tiempos": {
+   "primera": 3000
+  },
+  "max_plano": 20.0,
+  "clip_larga": "assets/recordatorio/larga.mov",
+  "clip_corta": "assets/recordatorio/corta.mov",
+  "audio_larga": "jobs/lorca/voces/recordatorio_larga.mp3",
+  "audio_corta": "jobs/lorca/voces/recordatorio_corta.mp3",
+  "permitir_marcador": false
+ },
  "title": "García Lorca: ¿quién ordenó matarlo? | Documental completo",
  "channel": "DocuVox",
  "stage": "cast",
@@ -176,6 +191,14 @@
       "1898-1936"
      ],
      "lt_at": 0.4
+    },
+    {
+     "ai": "jobs/lorca/ai_free/w01_teatro_vacio.jpg",
+     "at": "una película sobre su figura"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/w10_reloj.jpg",
+     "at": "¿lo mataron por sus ideas"
     }
    ],
    "gap": 1.5,
@@ -822,13 +845,18 @@
       "role": "Investigador · Ruiz Alonso le habría dicho que la orden fue de Velasco Simarro (1956)"
      },
      "at": "Caballero lo apoya"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/w26_pasillo.jpg",
+     "at": "la orden se la dio Velasco Simarro"
     }
    ],
    "gap": 1.8,
    "clip": [
     74.025,
     10.055
-   ]
+   ],
+   "giro": true
   },
   {
    "k": "B",
@@ -937,6 +965,10 @@
     {
      "ai": "jobs/lorca/ai_free/u10_radio_vecinos.jpg",
      "at": "Y Caballero sostiene"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/w14_mapa_mesa.jpg",
+     "at": "porque Valdés dependía"
     }
    ],
    "gap": 1.5,
@@ -1164,6 +1196,10 @@
     {
      "ai": "jobs/lorca/ai_free/val4_camino_viznar_noche.jpg",
      "at": "Lo que no se discute"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/w13_carretera.jpg",
+     "at": "en el camino entre Víznar"
     }
    ],
    "gap": 1.9,
@@ -1206,7 +1242,7 @@
    "secs": 3.5,
    "shots": [
     {
-     "ai": "jobs/lorca/ai_free/u11_cementerio_cipreses.jpg",
+     "ai": "jobs/lorca/ai_free/w17_campanario.jpg",
      "at": null
     }
    ]
@@ -1582,6 +1618,18 @@
     {
      "image": "jobs/lorca/archivo/img/viznar_casas.jpg",
      "at": "En dos mil nueve"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/w20_excavacion.jpg",
+     "at": "Se basaba en las investigaciones"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Manuel Castilla",
+      "role": "Enterrador forzoso · «Manolo el Comunista» · 17 años en 1936"
+     },
+     "at": "el testimonio del enterrador"
     }
    ],
    "gap": 1.5,
@@ -1616,6 +1664,10 @@
     {
      "ai": "jobs/lorca/ai_free/u09_ladera_olivos.jpg",
      "at": "Hubo un cuarto intento"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/w21_georradar.jpg",
+     "at": "Caballero habla de evidencias"
     }
    ],
    "gap": 1.8,
@@ -1633,6 +1685,10 @@
     {
      "image": "jobs/lorca/archivo/img/parque_lorca_avenida.jpg",
      "at": "La familia de Lorca no ha querido"
+    },
+    {
+     "ai": "jobs/lorca/ai_free/w24_libros_fotos.jpg",
+     "at": "Otras familias"
     }
    ],
    "gap": 1.5,
@@ -1684,7 +1740,7 @@
    "secs": 3.0,
    "shots": [
     {
-     "ai": "jobs/lorca/ai_free/u09_ladera_olivos.jpg",
+     "ai": "jobs/lorca/ai_free/w08_acequia.jpg",
      "at": null
     }
    ]

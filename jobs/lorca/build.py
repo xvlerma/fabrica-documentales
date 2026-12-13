@@ -60,6 +60,7 @@ GR = (-3.5986, 37.1773)
 U = {
  1: [A('t01_vista_granada', 'Agosto de mil novecientos'), A('u03_calle_noche', 'Nadie firmó su ejecución'),
      L('lorca_huerta_1932', 'Federico García Lorca es hoy', lt=['Federico García Lorca', '1898-1936'], lt_at=0.4),
+     A('w01_teatro_vacio', 'una película sobre su figura'), A('w10_reloj', '¿lo mataron por sus ideas'),
      A('u04_escritorio_libros', 'En este documental'),
      cap(1, '¿Por qué estaba Lorca en Granada?', 'Granada · verano de 1936'),
      L('fuente_vaqueros_museo', 'Federico había nacido'), L('lorca_barraca', 'Bodas de sangre'),
@@ -88,14 +89,15 @@ U = {
      ficha('Manuel de Falla', 'Compositor · intentó salvar a su amigo', 'Mientras tanto, Manuel de Falla'),
      versus('Dos versiones', 'La tradicional', 'La de Caballero', 'Sobre quién ordenó', ll=['Valdés Guzmán, a partir de la denuncia'], lr=['Velasco Simarro, en ausencia del gobernador']),
      ficha('Miguel Caballero', 'Autor de «Las trece últimas horas en la vida de García Lorca»', 'Miguel Caballero, autor'),
-     ficha('Agustín Penón', 'Investigador · Ruiz Alonso le habría dicho que la orden fue de Velasco Simarro (1956)', 'Caballero lo apoya')],
+     ficha('Agustín Penón', 'Investigador · Ruiz Alonso le habría dicho que la orden fue de Velasco Simarro (1956)', 'Caballero lo apoya'),
+     A('w26_pasillo', 'la orden se la dio Velasco Simarro')],
  5: [A('t02_radio', 'Y aquí empieza el misterio'),
      L('ian_gibson', 'Según Ian Gibson, antes', lt=['Ian Gibson', 'Hispanista · biógrafo de Lorca'], lt_at=0.4),
      ficha('Gonzalo Queipo de Llano', 'General · jefe de los sublevados en Andalucía', 'Queipo de Llano'),
      ficha('Paul Preston', 'Historiador · da la llamada por cierta', 'Paul Preston lo da'),
      quote('Dadle café, mucho café.', 'Frase atribuida · según la tradición de Gibson', 'De esa llamada'),
      lista('Indicio, no prueba', [['Llamada a Queipo', 'atribuida'], ['Orden escrita', 'no existe']], 'Pero no hay ninguna'),
-     A('u10_radio_vecinos', 'Y Caballero sostiene'), A('t08_plaza_pueblo', 'Del Arco lo resume'),
+     A('u10_radio_vecinos', 'Y Caballero sostiene'), A('w14_mapa_mesa', 'porque Valdés dependía'), A('t08_plaza_pueblo', 'Del Arco lo resume'),
      quote('¿Habías oído hablar de la familia Roldán antes de este vídeo?', 'Pregunta para los comentarios', 'Antes de seguir'),
      cap(4, '¿Cómo acabó aquella noche?', 'Granada–Víznar · agosto de 1936'),
      ficha('Informe de la Policía de Granada', 'Jefatura Superior · 9 de julio de 1965', 'Hay un documento oficial'),
@@ -105,7 +107,7 @@ U = {
  6: [ficha('Marcelle Auclair', 'Escritora francesa · pidió el informe por la Embajada en París', 'Un detalle importante'),
      tline('¿Cuándo murió?', [['17-8', 'Caballero: unas trece horas tras la detención'], ['18-8', 'Gibson: madrugada'], ['19-8', 'Otras fuentes']], 'Cuando decimos'),
      quote('¿Según quién?', 'La pregunta ante cualquier fecha', 'Por eso, cuando alguien'),
-     A('val4_camino_viznar_noche', 'Lo que no se discute'), A('u11_cementerio_cipreses', 'No hace falta más detalle'),
+     A('val4_camino_viznar_noche', 'Lo que no se discute'), A('w13_carretera', 'en el camino entre Víznar'), A('u11_cementerio_cipreses', 'No hace falta más detalle'),
      cap(5, '¿Por qué lo mataron?', 'Cuatro explicaciones'),
      lista('Primera explicación: la política', [['Quién la sostiene', 'Ian Gibson'], ['Su tesis', 'víctima de la represión de los sublevados']], 'Primera: la política'),
      ficha('Ian Gibson', 'Valdés, principal responsable: podía salvarlo', 'Su argumento'),
@@ -122,8 +124,8 @@ U = {
      ficha('Eduardo Molina Fajardo', 'Periodista falangista · «Los últimos días de García Lorca» (1983)', 'ochenta y tres'),
      ficha('Informe policial de 2015', 'Publicado por Cadena SER y eldiario.es', 'Y en dos mil quince'),
      cap(7, '¿Dónde está Lorca?', 'Fuente Grande · Alfacar'),
-     L('viznar_casas', 'En dos mil nueve'), L('viznar_entrada', 'No apareció ningún resto'), A('u09_ladera_olivos', 'Hubo un cuarto intento')],
- 9: [L('parque_lorca_avenida', 'La familia de Lorca no ha querido'), ficha('María Servini', 'Jueza argentina · aceptó la denuncia de la ARMH (2016)', 'En dos mil dieciséis'),
+     L('viznar_casas', 'En dos mil nueve'), A('w20_excavacion', 'Se basaba en las investigaciones'), ficha('Manuel Castilla', 'Enterrador forzoso · «Manolo el Comunista» · 17 años en 1936', 'el testimonio del enterrador'), L('viznar_entrada', 'No apareció ningún resto'), A('u09_ladera_olivos', 'Hubo un cuarto intento'), A('w21_georradar', 'Caballero habla de evidencias')],
+ 9: [L('parque_lorca_avenida', 'La familia de Lorca no ha querido'), A('w24_libros_fotos', 'Otras familias'), ficha('María Servini', 'Jueza argentina · aceptó la denuncia de la ARMH (2016)', 'En dos mil dieciséis'),
      L('parque_lorca_homenaje', 'Gibson ha dicho'),
      quote('¿Quién ordenó matar a Federico García Lorca?', 'La pregunta de este documental', 'Volvamos a la pregunta'),
      lista('Lo documentado', [['Detención', 'grupo encabezado por Ruiz Alonso'], ['Destino', 'Gobierno Civil → Víznar'], ['Fuente', 'informe de la policía franquista']], 'Lo documentado'),
@@ -141,12 +143,13 @@ TITULOS = {5: 'Primera pregunta: ¿por qué estaba Lorca en Granada?', 13: 'Segu
 # Pausas (aviso de Joaquín 13-12): 1,5 s entre párrafos, 1,8 s al fin de unidad; más largas tras pregunta, revelación o cita fuerte.
 GAP = {2: 1.9, 4: 1.7, 12: 1.8, 27: 2.0, 33: 2.0, 35: 1.9, 36: 2.0, 45: 2.0, 46: 1.9, 47: 2.4, 56: 2.0, 69: 1.9, 70: 2.0, 73: 2.0, 75: 2.2}
 RESP = {11: dict(secs=2.6, shots=[A('t07_barranco')]), 37: dict(secs=3.0, shots=[A('t02_radio')]),
-        47: dict(secs=3.5, shots=[A('u11_cementerio_cipreses')]), 69: dict(secs=3.0, shots=[A('u09_ladera_olivos')])}
+        47: dict(secs=3.5, shots=[A('w17_campanario')]), 69: dict(secs=3.0, shots=[A('w08_acequia')])}
 SIL = {}
 MUS = {1: ('tema', 0.0), 13: ('capitulo', 30.0), 33: ('tension', 120.0), 40: ('clima', 45.0), 47: (None, None), 48: ('tema', 100.0),
        63: ('capitulo', 120.0), 70: ('tema', 114.0)}
 AMBP = {}
 LECTURA = set()
+GIRO = {32}
 def limpia(d): return {k: v for k, v in d.items() if v is not None}
 units, chapters = [], []
 for o in VU:
@@ -183,13 +186,14 @@ for o in VU:
         if pt is not None: chapters.append(dict(unit=len(units), title=TITULOS[pt]))
         am = next((AMBP[p] for p in range(p0, p1 + 1) if p in AMBP), None)
         if am: u['amb'] = am
+        if p1 in GIRO: u['giro'] = True
         units.append(u)
         for pr in [p for p in range(p0, p1 + 1) if p in RESP]: units.append(dict(k='M', **RESP[pr]))
 assert sum(o['b'] - o['a'] + 1 for o in VU) == len(P) - 1, 'hay párrafos sin unidad'
 
 def musica(f, title, credit, lic, page): return dict(url='assets/musica/' + f, fuente='wikimedia', title=title, credit=credit, license=lic, page=page, revisado=True)
 MIX = 'https://assets.mixkit.co/music/'
-job = dict(id=JID, title='García Lorca: ¿quién ordenó matarlo? | Documental completo', channel='DocuVox', stage=stage, perfil='editorial',
+job = dict(id=JID, recordatorio_suscripcion=dict(activar=True, primera=True, mitad=False, cierre=False, tiempos={'primera': 3000}, max_plano=20.0, clip_larga='assets/recordatorio/larga.mov', clip_corta='assets/recordatorio/corta.mov', audio_larga=f'jobs/{JID}/voces/recordatorio_larga.mp3', audio_corta=f'jobs/{JID}/voces/recordatorio_corta.mp3', permitir_marcador=False), title='García Lorca: ¿quién ordenó matarlo? | Documental completo', channel='DocuVox', stage=stage, perfil='editorial',
            align=True, align_model='small', no_pad=True, reuse={'max': 1}, auto_sfx={}, sfx_max=6,
            max_shot=9.5, partir_largos=False, min_shot=1.6, anchor_lead=0.1,
            theme={'base': 'guerra_moderna', 'grade': 'neutro', 'dim': [158, 158, 150]},

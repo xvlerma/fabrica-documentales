@@ -28,3 +28,7 @@ Siguiente: RECURSOS (archivo real con ficha, mapas, IA tras 5 escenas de validac
 
 ## 13-12 ~07:30 Madrid
 Archivo: 16 imágenes con ficha en archivo/fichas.json (revisado). Música/sfx del repo (Albéniz, Granados, Rondeña; ambientes ej18d). Weave: aprobado hasta 120 créditos; weave_run_model (MCP) falló 6 veces con error genérico (no se cobró nada que conste) → siguiente: Weave web en Chrome externo.
+
+## 13-12 ~07:45 Madrid · BLOQUEO Weave
+Cloudflare 'Confirm you're human' en app.weavy.ai (Chrome externo). No se elude (regla de seguridad). Conector MCP Weave: error genérico x7, sin cobro. Pendiente de Joaquín: pasar la verificación en su Chrome. Sin ello: opción B (archivo+mapas+tarjetas).
+No hecho todavía: build.py/job.json con planos, ensayo, casting, render, miniatura, paquete YouTube, subida, programación. Gasto real hasta ahora: ElevenLabs 6.203 créditos; Weave 0.

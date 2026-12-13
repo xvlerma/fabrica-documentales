@@ -200,10 +200,10 @@
   }
  },
  "estado": {
-  "ultima_accion": "Archivo elegido (16 imágenes con ficha). Weave aprobado hasta 120 créditos; el conector MCP falla; pasar a Chrome externo (Weave web, Text Iterator) con las 5 escenas de validación.",
-  "siguiente": "Weave web: comprobar saldo, validar 5 escenas, tanda; mientras, tarjetas/mapas, build.py, ensayo.",
+  "ultima_accion": "Weave web (app.weavy.ai) en Chrome externo muestra verificación Cloudflare «Confirm you're human»; no se elude. Conector MCP de Weave también falla.",
+  "siguiente": "Opción A: Joaquín pasa la verificación en el Chrome externo (1 clic) → validar 5 escenas IA y lote (tope 120 créditos). Opción B: montar con archivo (16 imágenes), mapas y tarjetas sin recreaciones IA. Mientras: build.py, tarjetas, ensayo.",
   "procesos": [],
-  "situacion": "tarea_preparada"
+  "situacion": "accion_humana_imprescindible"
  },
  "gasto_real": {
   "elevenlabs": {

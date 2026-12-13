@@ -95,3 +95,15 @@ Total de afirmaciones con fuente anotada: 47.
 - «72 horas» de la adenda: no sostenido → no se locuta.
 - Informe policial 9-7-1965: documento (H); sus calificaciones («homosexualismo», masón) se leen como lenguaje del informe, no como hechos.
 - Lugar de la tumba: sin localizar; excavaciones 2009 y 2013-16 negativas; familia se opone.
+## Contrapunto · el abogado del diablo (v3, 13-12-2026)
+Sección de contraste pedida por Joaquín: argumentos atribuidos a los sublevados y sus defensores, con respuesta de los hechos y aviso legal al final de la sección.
+| Afirmación | Fuente(s) | Estado |
+|---|---|---|
+| Entre febrero y julio de 1936: 2.143 víctimas de violencia política (484 muertos, 1.659 heridos graves) | Del Rey y Álvarez Tardío, «Fuego cruzado» (2024), vía Diario de León | ◐ se atribuye a los autores |
+| 13-7-1936: Calvo Sotelo sacado de su casa y asesinado por guardias de asalto y militantes socialistas | hecho ampliamente documentado (vídeo vecino de DocuVox) | ✔ |
+| La versión del régimen: crimen fortuito / «error» / «chispazos» | Franco (1938) y Pemán (1948) según Dialnet; Gibson | ◐ se atribuye |
+| Los Rosales intentaron salvarlo | guion v2 (Ara.cat, Gibson) | ✔ |
+| Miles de ejecutados sin juicio en zona republicana, entre ellos miles de religiosos | consenso historiográfico, sin cifra locutada | ✔ |
+| Informe policial de 1965: salió del Gobierno Civil en coche de fuerzas dependientes del mismo | Irish Times, Prensa Libre, eldiario.es | ✔ |
+| «En aquella represión casi nadie firmaba» | valoración editorial | V |
+Las recreaciones de voz del abogado están rotuladas («Recreación narrativa») y no atribuyen citas literales a nadie.

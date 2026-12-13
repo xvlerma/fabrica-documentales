@@ -1,0 +1,2272 @@
+{
+ "id": "hendaya1940",
+ "title": "Franco y Hitler en Hendaya: ¿por qué España no entró en la guerra? | Documental completo",
+ "channel": "DocuVox",
+ "stage": "cast",
+ "perfil": "editorial",
+ "recordatorio_suscripcion": {
+  "activar": false
+ },
+ "align": true,
+ "align_model": "small",
+ "no_pad": true,
+ "reuse": {
+  "max": 1
+ },
+ "auto_sfx": {},
+ "sfx_max": 6,
+ "max_shot": 9.5,
+ "partir_largos": false,
+ "min_shot": 1.6,
+ "anchor_lead": 0.1,
+ "theme": {
+  "base": "guerra_moderna",
+  "grade": "neutro",
+  "dim": [
+   158,
+   158,
+   150
+  ]
+ },
+ "music": {
+  "tema": {
+   "url": "assets/musica/albeniz_leyenda_musopen.ogg",
+   "fuente": "wikimedia",
+   "title": "Asturias (Leyenda), Suite española op. 47 — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación de Musopen",
+   "license": "Dominio público",
+   "page": "https://commons.wikimedia.org/wiki/File:Isaac_Albeniz_-_suite_espanola_op._47_-_leyenda.ogg",
+   "revisado": true
+  },
+  "capitulo": {
+   "url": "assets/musica/granados_goyescas_intermezzo_usmb.ogg",
+   "fuente": "wikimedia",
+   "title": "Intermezzo de Goyescas — Enrique Granados",
+   "credit": "Enrique Granados (composición) · U.S. Marine Band",
+   "license": "Dominio público (obra del Gobierno de EE. UU.)",
+   "page": "https://commons.wikimedia.org/wiki/File:Intermezzo_from_Goyescas_-_U.S._Marine_Band.ogg",
+   "revisado": true
+  },
+  "tension": {
+   "url": "assets/musica/albeniz_rondena_iberia.ogg",
+   "fuente": "wikimedia",
+   "title": "Rondeña (Iberia) — Isaac Albéniz",
+   "credit": "Isaac Albéniz (composición) · grabación CC0",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Albéniz_-_Rondeña_from_Iberia.ogg",
+   "revisado": true
+  }
+ },
+ "audio": {
+  "voice_db": -20,
+  "bed_db": {},
+  "inter_db": -22,
+  "pause_stretch": 1.0,
+  "pause_cap": 1.0,
+  "gap_n": 1.1,
+  "gap_q": 1.0,
+  "duck": {
+   "up": -21,
+   "down": -29.5,
+   "attack": 0.3,
+   "release": 1.1,
+   "hold": 0.5,
+   "nivelar_k": 1.0,
+   "max_boost": 15,
+   "trim": {
+    "capitulo": 1.5,
+    "tension": 0.5
+   }
+  }
+ },
+ "tempo": 1.0,
+ "parts": 3,
+ "codec": "hevc",
+ "max_kbps": 750,
+ "audio_kbps": "112k",
+ "intro": [
+  "assets/intro/docuvox.mp4"
+ ],
+ "seed": 1940,
+ "seguro": true,
+ "chapters": [
+  {
+   "unit": 5,
+   "title": "Primera pregunta: ¿qué necesitaba España en 1940?"
+  },
+  {
+   "unit": 18,
+   "title": "Segunda pregunta: ¿qué pasó de verdad en Hendaya?"
+  },
+  {
+   "unit": 31,
+   "title": "Tercera pregunta: ¿qué pidió Franco, y qué le ofreció Hitler?"
+  },
+  {
+   "unit": 50,
+   "title": "Cuarta pregunta: ¿qué pasó después de Hendaya?"
+  },
+  {
+   "unit": 58,
+   "title": "Quinta pregunta: ¿quién inventó la leyenda de Hendaya?"
+  },
+  {
+   "unit": 68,
+   "title": "Contrapunto: el abogado del diablo"
+  },
+  {
+   "unit": 81,
+   "title": "Última pregunta: ¿Franco dijo que no… o no le dejaron decir que sí?"
+  }
+ ],
+ "units": [
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 0.0
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] El 23 de octubre de 1940, Francisco Franco y Adolf Hitler se reunieron en una estación de tren francesa. Después, España no entró en la Segunda Guerra Mundial.",
+   "url": "jobs/hendaya1940/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_14_anden_frontera.jpg",
+     "at": "El 23 de octubre"
+    },
+    {
+     "image": "jobs/hendaya1940/archivo/img/franco_reus.jpg",
+     "at": "Francisco Franco y Adolf",
+     "lt": [
+      "Francisco Franco",
+      "Jefe del Estado español"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_17_tren_alejandose.jpg",
+     "at": "Después, España no entró"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    12.095
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] La versión de siempre dice que Franco le plantó cara a Hitler. Pero los documentos cuentan otra historia: la de un hombre que quería entrar en la guerra… si le pagaban el precio.",
+   "url": "jobs/hendaya1940/voces/v01.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_03_manos_pluma_mapas.jpg",
+     "at": "La versión de siempre"
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_09_despacho_nocturno_madrid.jpg",
+     "at": "Pero los documentos"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    12.095,
+    11.238
+   ]
+  },
+  {
+   "k": "N",
+   "n": 1,
+   "text": "[serious] ¿Dijo Franco que no, o fue Hitler quien no quiso pagar? En este documental lo vamos a ver con los diarios, las memorias y los historiadores que lo han estudiado. Las fuentes, al final y en la descripción.",
+   "url": "jobs/hendaya1940/voces/v01.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "¿Dijo Franco que no, o fue Hitler quien no quiso pagar?",
+      "attrib": "La pregunta de este documental"
+     },
+     "at": "¿Dijo Franco que no"
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_07_puerto_sacos_grano.jpg",
+     "at": "En este documental"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Fuentes",
+      "role": "Al final del vídeo y en la descripción"
+     },
+     "at": "Las fuentes"
+    }
+   ],
+   "gap": 3.0,
+   "clip": [
+    23.333,
+    13.307
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 20.0
+  },
+  {
+   "k": "T",
+   "text": "[serious] ¿Qué necesitaba España en 1940?",
+   "url": "jobs/hendaya1940/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 1",
+      "title": "¿Qué necesitaba España en 1940?",
+      "sub": "España · octubre de 1940",
+      "ai": "jobs/hendaya1940/ai_free/ia_11_mujeres_lavando_rio.jpg"
+     }
+    }
+   ],
+   "secs": 7.13,
+   "voice_at": 1.6,
+   "clip": [
+    0.0,
+    3.132
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Empecemos por el país. Han pasado apenas diecinueve meses desde el final de la Guerra Civil. España está rota.",
+   "url": "jobs/hendaya1940/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_11_mujeres_lavando_rio.jpg",
+     "at": "Empecemos por el país"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    3.132,
+    7.822
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Faltan puentes, faltan trenes, falta ganado. En el campo, muchos labradores tiran del arado con lo poco que les queda.",
+   "url": "jobs/hendaya1940/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_13_locomotora_via_danada.jpg",
+     "at": "Faltan puentes"
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_05_labrador_bueyes.jpg",
+     "at": "En el campo"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    10.954,
+    8.162
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Y falta comida. El racionamiento se mantendrá hasta 1952.",
+   "url": "jobs/hendaya1940/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_12_comedor_benefico.jpg",
+     "at": "Y falta comida"
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_18_mujer_cesta_vacia.jpg",
+     "at": "El racionamiento"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    19.116,
+    1.524
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] El hambre de aquellos años dejó una huella enorme en la mortalidad. Las estimaciones de los historiadores van desde al menos doscientas mil muertes hasta cifras que rondan las seiscientas mil. No hay una cifra firme, y conviene decirlo así.",
+   "url": "jobs/hendaya1940/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Muertes por hambre · estimaciones",
+      "items": [
+       [
+        "Mínimo",
+        "unas 200.000"
+       ],
+       [
+        "Máximo",
+        "hasta unas 600.000"
+       ],
+       [
+        "Cifra firme",
+        "no existe"
+       ]
+      ]
+     },
+     "at": "El hambre de aquellos"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    20.64,
+    19.322
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Es el país que Franco quiere llevar a una guerra mundial. Y sin embargo, hay razones por las que lo desea.",
+   "url": "jobs/hendaya1940/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_06_estraperlo_callejon.jpg",
+     "at": "Es el país que Franco"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    39.962,
+    6.847
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Primera razón: la deuda. Alemania e Italia lo ayudaron en la guerra civil, y el régimen lo sabe.\n\nY la voluntad de colaborar viene de antes. Ya el 3 de junio de 1940, mientras Francia se desplomaba, Franco hace llegar un mensaje a Hitler: así consta en los documentos diplomáticos alemanes que cita el historiador Paul Preston. Franco quiere entrar en la guerra. Lo que discute es el cuándo y el cuánto.",
+   "url": "jobs/hendaya1940/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Primera razón: la deuda",
+      "role": "Ayuda de Alemania e Italia en la Guerra Civil"
+     },
+     "at": "Primera razón"
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_03_manos_pluma_mapas.jpg",
+     "at": "Y la voluntad de colaborar"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Mensaje de Franco a Hitler · 3-6-1940",
+      "role": "Documentos diplomáticos alemanes citados por Paul Preston"
+     },
+     "at": "así consta"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    46.809,
+    27.524
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Segunda razón: el momento. En junio de 1940, Francia ha caído en seis semanas. Parece que Alemania va a ganar. Y quien se siente ganador, reparte el botín.",
+   "url": "jobs/hendaya1940/voces/v02.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Segunda razón: el momento",
+      "role": "Francia cae en seis semanas · junio de 1940"
+     },
+     "at": "Segunda razón"
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_10_telegrafista.jpg",
+     "at": "Parece que Alemania"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    74.333,
+    12.341
+   ]
+  },
+  {
+   "k": "N",
+   "n": 2,
+   "text": "[serious] Franco mira al mapa y ve lo que quiere: el Marruecos francés, la ciudad de Orán, más territorio en África. Y Gibraltar, claro.",
+   "url": "jobs/hendaya1940/voces/v02.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_04_mapa_marruecos_gibraltar.jpg",
+     "at": "Franco mira al mapa"
+    },
+    {
+     "card": {
+      "type": "map",
+      "title": "Lo que Franco quería",
+      "bbox": [
+       -9.5,
+       30.5,
+       3.0,
+       40.0
+      ],
+      "pulse": true,
+      "points": [
+       {
+        "name": "Gibraltar",
+        "lon": -5.35,
+        "lat": 36.14
+       },
+       {
+        "name": "Orán",
+        "lon": -0.64,
+        "lat": 35.7
+       },
+       {
+        "name": "Marruecos francés",
+        "lon": -6.84,
+        "lat": 34.02
+       }
+      ],
+      "arrows": [],
+      "links": []
+     },
+     "at": "el Marruecos francés"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    86.674,
+    9.326
+   ]
+  },
+  {
+   "k": "N",
+   "n": 3,
+   "text": "[serious] Los historiadores coinciden en que en el verano de 1940 el régimen mostró un entusiasmo real por intervenir. Cambió de la neutralidad a la «no beligerancia», una fórmula que en la práctica significaba estar a punto de entrar.",
+   "url": "jobs/hendaya1940/voces/v03.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_21_pasillo_ministerio.jpg",
+     "at": "Los historiadores coinciden"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "No beligerancia",
+      "attrib": "Fórmula del régimen en 1940 · en la práctica, a punto de entrar"
+     },
+     "at": "no beligerancia"
+    }
+   ],
+   "gap": 1.8
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Incluso hay un cambio simbólico. El 18 de octubre, cinco días antes de Hendaya, Franco aparta del Ministerio de Asuntos Exteriores al coronel Beigbeder, considerado poco entusiasta con Alemania, y pone en su lugar a su cuñado, Ramón Serrano Suñer.",
+   "url": "jobs/hendaya1940/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Ramón Serrano Suñer",
+      "role": "Cuñado de Franco · ministro de Exteriores desde el 18-10-1940"
+     },
+     "at": "Incluso hay un cambio"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    15.409
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] En septiembre, Franco envía a Serrano Suñer a Berlín. El 16 de septiembre, Serrano se sienta frente a Ribbentrop para hablar de la entrada de España en la guerra. Esas conversaciones no despejan el camino. Al contrario: Alemania ve las peticiones españolas como excesivas, y España ve las promesas alemanas como vagas. De esa tensión nace la idea de que los dos jefes de Estado se vean cara a cara.",
+   "url": "jobs/hendaya1940/voces/v04.mp3",
+   "shots": [
+    {
+     "image": "jobs/hendaya1940/archivo/img/serrano_himmler_berlin.jpg",
+     "at": "En septiembre, Franco",
+     "lt": [
+      "Ramón Serrano Suñer",
+      "Enviado de Franco a Berlín · septiembre de 1940"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "image": "jobs/hendaya1940/archivo/img/ribbentrop.jpg",
+     "at": "El 16 de septiembre",
+     "lt": [
+      "Joachim von Ribbentrop",
+      "Ministro de Exteriores alemán"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "card": {
+      "type": "versus",
+      "title": "Dos lecturas de lo mismo",
+      "left": {
+       "name": "Alemania",
+       "lines": [
+        "Peticiones excesivas"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "España",
+       "lines": [
+        "Promesas vagas"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Alemania ve las peticiones"
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_02_salon_tren_espanol.jpg",
+     "at": "De esa tensión"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    15.409,
+    24.088
+   ]
+  },
+  {
+   "k": "N",
+   "n": 4,
+   "text": "[serious] Primera pregunta, respondida: España necesita comida y petróleo, pero Franco quiere territorio. Esa contradicción lo explica casi todo. Y ahora, vamos a la estación.",
+   "url": "jobs/hendaya1940/voces/v04.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Primera pregunta, respondida",
+      "items": [
+       [
+        "España necesita",
+        "comida y petróleo"
+       ],
+       [
+        "Franco quiere",
+        "territorio"
+       ]
+      ]
+     },
+     "at": "Primera pregunta, respondida"
+    }
+   ],
+   "gap": 3.0,
+   "clip": [
+    39.497,
+    10.983
+   ]
+  },
+  {
+   "k": "T",
+   "text": "[serious] ¿Qué pasó de verdad en Hendaya?",
+   "url": "jobs/hendaya1940/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 2",
+      "title": "¿Qué pasó de verdad en Hendaya?",
+      "sub": "Hendaya · 23 de octubre de 1940",
+      "ai": "jobs/hendaya1940/ai_free/ia_14_anden_frontera.jpg"
+     }
+    }
+   ],
+   "secs": 6.29,
+   "voice_at": 1.6,
+   "clip": [
+    0.0,
+    2.293
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Hendaya es una pequeña localidad francesa, pegada a la frontera, en la costa vasca. En aquel momento está ocupada por tropas alemanas.",
+   "url": "jobs/hendaya1940/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "map",
+      "title": "Hendaya",
+      "bbox": [
+       -4.5,
+       42.5,
+       0.5,
+       45.5
+      ],
+      "pulse": true,
+      "points": [
+       {
+        "name": "Hendaya",
+        "lon": -1.78,
+        "lat": 43.37
+       }
+      ],
+      "arrows": [],
+      "links": []
+     },
+     "at": "Hendaya es una pequeña"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    2.293,
+    8.937
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] El tren de Hitler llega primero. Hitler baja, espera. Después llega el tren de Franco. Y llega con retraso: unos ocho minutos, casi diez según la prensa de la época.",
+   "url": "jobs/hendaya1940/voces/v05.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_14_anden_frontera.jpg",
+     "at": "El tren de Hitler llega"
+    },
+    {
+     "image": "jobs/hendaya1940/archivo/img/hitler_franco_anden.jpg",
+     "at": "Hitler baja, espera"
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_20_mesa_cena_vagon.jpg",
+     "at": "Después llega el tren de Franco"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Unos ocho minutos, casi diez según la prensa de la época",
+      "attrib": "El retraso del tren de Franco"
+     },
+     "at": "Y llega con retraso"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    11.23,
+    11.981
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Durante años se dijo que Franco hizo esperar a Hitler a propósito. Serrano Suñer lo negó: fue un retraso involuntario. Y el propio hecho de contar ese retraso como una hazaña es una creación de la propaganda posterior. No hay ninguna prueba de que fuera una táctica.",
+   "url": "jobs/hendaya1940/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Serrano Suñer lo negó",
+      "role": "Un retraso involuntario · sin prueba de que fuera táctica"
+     },
+     "at": "Serrano Suñer lo negó"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    23.211,
+    16.614
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Hitler llega a la estación hacia las tres y veinte de la tarde. Su tren es el de un jefe de guerra, con salón, comedor y vagones de escolta.",
+   "url": "jobs/hendaya1940/voces/v05.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_01_tren_blindado.jpg",
+     "at": "Hitler llega a la estación"
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_23_vagon_salon_validacion.jpg",
+     "at": "Su tren es el de"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    39.825,
+    8.925
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] La entrevista no se celebra en un edificio. Se celebra dentro del coche-salón del tren de Hitler. Seis personas en la sala. Los dos jefes de Estado, sus ministros de Exteriores, Ribbentrop y Serrano Suñer, y los intérpretes.",
+   "url": "jobs/hendaya1940/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Dentro del coche-salón",
+      "items": [
+       [
+        "Jefes de Estado",
+        "Franco y Hitler"
+       ],
+       [
+        "Ministros",
+        "Ribbentrop y Serrano Suñer"
+       ],
+       [
+        "Intérpretes",
+        "sin nombre firme"
+       ]
+      ]
+     },
+     "at": "Seis personas"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    48.75,
+    14.899
+   ]
+  },
+  {
+   "k": "N",
+   "n": 5,
+   "text": "[serious] Del lado español, hace de intérprete el barón de las Torres. Sobre el intérprete alemán hay dudas: según unas versiones fue Gross, según otras Schmidt, que según el testimonio de Baigorri solo tomaba notas. Por eso diremos simplemente: los intérpretes.",
+   "url": "jobs/hendaya1940/voces/v05.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Los intérpretes",
+      "role": "Del lado español, el barón de las Torres · del alemán, dudas"
+     },
+     "at": "Del lado español"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    63.649,
+    15.951
+   ]
+  },
+  {
+   "k": "N",
+   "n": 6,
+   "text": "[serious] Aquí hay un detalle que cambia la lectura clásica. Nadie escribió un acta oficial completa y fiable de lo que se dijo. Lo que sabemos viene de testimonios posteriores: Serrano Suñer, el intérprete Schmidt, el diario del conde Ciano. Y cada uno cuenta lo que le conviene.",
+   "url": "jobs/hendaya1940/voces/v06.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_25_despacho_validacion.jpg",
+     "at": "Aquí hay un detalle"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Fuentes del encuentro",
+      "items": [
+       [
+        "Serrano Suñer",
+        "testimonio posterior"
+       ],
+       [
+        "Paul Schmidt",
+        "intérprete alemán"
+       ],
+       [
+        "Conde Ciano",
+        "diario"
+       ]
+      ]
+     },
+     "at": "Lo que sabemos"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Sin acta fiable",
+      "role": "Cada fuente cuenta lo que le conviene"
+     },
+     "at": "Y cada uno"
+    }
+   ],
+   "gap": 1.8
+  },
+  {
+   "k": "N",
+   "n": 7,
+   "text": "[serious] Ciano, yerno de Mussolini, anotó en su diario que Hitler dijo que antes que repetir una conversación así, preferiría que le sacaran tres muelas. Es una frase atribuida: otras versiones hablan de siete muelas, de cuatro dientes. La cifra varía. El sentido, no.",
+   "url": "jobs/hendaya1940/voces/v07.mp3",
+   "shots": [
+    {
+     "image": "jobs/hendaya1940/archivo/img/mussolini_ciano_hitler_munich.jpg",
+     "at": "Ciano, yerno",
+     "lt": [
+      "Galeazzo Ciano",
+      "Ministro de Exteriores italiano · yerno de Mussolini"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Preferiría que le sacaran tres muelas",
+      "attrib": "Atribuida a Hitler · Ciano anota 3, otras versiones 7 o 4"
+     },
+     "at": "Es una frase atribuida"
+    }
+   ],
+   "gap": 1.8
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] ¿Por qué estaba tan irritado Hitler? Según esa tradición, porque Franco hablaba sin parar, durante horas, de lo que España necesitaba.",
+   "url": "jobs/hendaya1940/voces/v08.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_20_mesa_cena_vagon.jpg",
+     "at": "¿Por qué estaba tan irritado"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    9.372
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] La primera conversación dura algo más de dos horas. Después, Ribbentrop y Serrano se reúnen aparte, en el tren del ministro alemán. Y a las ocho de la tarde, hay una segunda reunión, durante la cena, que se prolonga hasta bien entrada la noche. Algunos autores hablan de siete horas de negociación en total. Otros recuerdan que la parte decisiva ocurre de madrugada. Lo veremos enseguida.",
+   "url": "jobs/hendaya1940/voces/v08.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_24_estacion_validacion.jpg",
+     "at": "La primera conversación"
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Una jornada larga",
+      "events": [
+       [
+        "15:20",
+        "Llega Hitler"
+       ],
+       [
+        "Tarde",
+        "Primera entrevista, algo más de dos horas"
+       ],
+       [
+        "20:00",
+        "Segunda reunión durante la cena"
+       ],
+       [
+        "Madrugada",
+        "La parte decisiva"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "Y a las ocho"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    9.372,
+    24.378
+   ]
+  },
+  {
+   "k": "N",
+   "n": 8,
+   "text": "[serious] Y lo que España pedía era largo.",
+   "url": "jobs/hendaya1940/voces/v08.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_02_salon_tren_espanol.jpg",
+     "at": "Y lo que España pedía"
+    }
+   ],
+   "gap": 3.0,
+   "clip": [
+    33.75,
+    2.73
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 0.0
+  },
+  {
+   "k": "T",
+   "text": "[serious] ¿Qué pidió Franco, y qué le ofreció Hitler?",
+   "url": "jobs/hendaya1940/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 3",
+      "title": "¿Qué pidió Franco, y qué le ofreció Hitler?",
+      "sub": "El precio de entrar",
+      "ai": "jobs/hendaya1940/ai_free/ia_04_mapa_marruecos_gibraltar.jpg"
+     }
+    }
+   ],
+   "secs": 7.11,
+   "voice_at": 1.6,
+   "clip": [
+    0.0,
+    3.111
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Franco pide Gibraltar, y eso no es problema: Alemania se lo daría gustosa, porque Gibraltar es británico.",
+   "url": "jobs/hendaya1940/voces/v09.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_27_gibraltar_validacion.jpg",
+     "at": "Franco pide Gibraltar"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    3.111,
+    7.68
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Pero Franco pide más. Pide el Marruecos francés, Orán, la parte de Río de Oro y una ampliación en la Guinea. Y pide trigo: según Serrano, unas cien mil toneladas.",
+   "url": "jobs/hendaya1940/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Lo que pedía Franco",
+      "items": [
+       [
+        "Gibraltar",
+        "británico"
+       ],
+       [
+        "Marruecos francés",
+        "territorio de Francia"
+       ],
+       [
+        "Orán",
+        "norte de África"
+       ],
+       [
+        "Río de Oro y Guinea",
+        "ampliación"
+       ],
+       [
+        "Trigo",
+        "unas 100.000 toneladas"
+       ]
+      ]
+     },
+     "at": "Pero Franco pide más"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    10.791,
+    11.799
+   ]
+  },
+  {
+   "k": "N",
+   "n": 9,
+   "text": "[serious] Aquí está el nudo. El Marruecos francés no es de Alemania. Pertenece a Francia. Y Francia, derrotada, está gobernada desde Vichy por el mariscal Pétain, con quien Hitler necesita mantener un acuerdo. Al día siguiente, el 24 de octubre, Hitler se reunirá con Pétain en Montoire.",
+   "url": "jobs/hendaya1940/voces/v09.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "El nudo",
+      "left": {
+       "name": "Franco quiere",
+       "lines": [
+        "El Marruecos francés"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Hitler necesita",
+       "lines": [
+        "Mantener el acuerdo con Vichy"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Aquí está el nudo"
+    },
+    {
+     "image": "jobs/hendaya1940/archivo/img/petain.jpg",
+     "at": "Y Francia, derrotada",
+     "lt": [
+      "Philippe Pétain",
+      "Mariscal · jefe del régimen de Vichy"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "image": "jobs/hendaya1940/archivo/img/petain_hitler_montoire.jpg",
+     "at": "Al día siguiente"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    22.59,
+    18.29
+   ]
+  },
+  {
+   "k": "N",
+   "n": 10,
+   "text": "[serious] Serrano resumió después la posición alemana con una idea: Alemania no puede disponer de un territorio que no ocupa.",
+   "url": "jobs/hendaya1940/voces/v10.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Serrano Suñer",
+      "role": "Alemania no puede disponer de un territorio que no ocupa"
+     },
+     "at": "Serrano resumió"
+    }
+   ],
+   "gap": 1.8
+  },
+  {
+   "k": "N",
+   "n": 11,
+   "text": "[serious] Hitler y Ribbentrop no pueden prometer por escrito lo que Franco quiere sin romper con Vichy. Y sin esa promesa por escrito, Franco no quiere entrar.",
+   "url": "jobs/hendaya1940/voces/v11.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_03_manos_pluma_mapas.jpg",
+     "at": "Hitler y Ribbentrop"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Sin promesa por escrito, Franco no entra",
+      "attrib": "Resumen del nudo"
+     },
+     "at": "Y sin esa promesa"
+    }
+   ],
+   "gap": 1.8
+  },
+  {
+   "k": "M",
+   "secs": 2.6,
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_04_mapa_marruecos_gibraltar.jpg",
+     "at": null
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 12,
+   "text": "[serious] Esta es la tesis de Paul Preston, que dedicó un artículo célebre a desmontar el «mito de Hendaya». Preston sostiene que no hay prueba de que Hitler amenazara a Franco, y que Hitler no podía pagar el desmembramiento del imperio francés sin perder el apoyo de Vichy. Franco salió decepcionado, no victorioso.",
+   "url": "jobs/hendaya1940/voces/v12.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Paul Preston",
+      "role": "Historiador · «Franco y Hitler: el mito de Hendaya»"
+     },
+     "at": "que dedicó un artículo"
+    },
+    {
+     "image": "jobs/hendaya1940/archivo/img/hitler_reichstag.jpg",
+     "at": "prueba de que Hitler",
+     "lt": [
+      "Hitler",
+      "Canciller alemán · 1940"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Franco salió decepcionado, no victorioso",
+      "attrib": "Tesis de Paul Preston"
+     },
+     "at": "Franco salió decepcionado"
+    }
+   ],
+   "gap": 1.8
+  },
+  {
+   "k": "B",
+   "track": "tension",
+   "offset": 40.0
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] Y entonces llega el giro. Si esa lectura es correcta, el «no» no lo dijo Franco. El «no» lo dijo Hitler, al precio.",
+   "url": "jobs/hendaya1940/voces/v13.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_21_pasillo_ministerio.jpg",
+     "at": "Y entonces llega el giro"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "El no lo dijo Hitler, al precio",
+      "attrib": "Lectura de Preston · giro del documental"
+     },
+     "at": "El «no» lo dijo"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    9.5
+   ]
+  },
+  {
+   "k": "N",
+   "n": 13,
+   "text": "[serious] ¿Y el protocolo? De madrugada, los alemanes presentan un documento secreto, el Protocolo de Hendaya. Serrano Suñer se resiste, pero acaba despertando a Franco para consultarlo. El texto es ambiguo: España se compromete, en principio, a adherirse al Pacto Tripartito, pero sin fecha. Y Franco no queda satisfecho. Tras la reunión, él y Serrano envían su propia versión revisada.",
+   "url": "jobs/hendaya1940/voces/v13.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Protocolo de Hendaya",
+      "role": "Documento secreto · adhesión al Pacto Tripartito sin fecha"
+     },
+     "at": "Y el protocolo"
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_09_despacho_nocturno_madrid.jpg",
+     "at": "Serrano Suñer se resiste"
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_16_mano_carta.jpg",
+     "at": "El texto es ambiguo"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Franco no queda satisfecho",
+      "role": "Él y Serrano envían su propia versión revisada"
+     },
+     "at": "Y Franco no queda satisfecho"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    9.5,
+    24.1
+   ]
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_15_refugio_alpino.jpg",
+     "at": null
+    }
+   ]
+  },
+  {
+   "k": "N",
+   "n": 14,
+   "text": "[serious] Para el historiador Bertram Gordon, en un estudio publicado en el año 2000, el papel de Franco en Hendaya para mantener a España fuera de la guerra fue menos importante de lo que se ha dicho. Gordon sostiene que Franco sí prometió entrar, y que solo a partir de febrero de 1941 empieza a intentar quedarse fuera.",
+   "url": "jobs/hendaya1940/voces/v14.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Bertram Gordon",
+      "role": "Historiador · estudio de 2000"
+     },
+     "at": "Para el historiador Bertram"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Franco sí prometió entrar",
+      "attrib": "Tesis de Gordon · solo desde febrero de 1941 intenta quedarse fuera"
+     },
+     "at": "Gordon sostiene"
+    }
+   ],
+   "gap": 1.8
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] La frase que más se cita de Franco sobre aquellos meses, atribuida por Serrano Suñer: «Hoy somos yunque, mañana seremos martillo».",
+   "url": "jobs/hendaya1940/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Hoy somos yunque, mañana seremos martillo",
+      "attrib": "Frase atribuida por Serrano Suñer"
+     },
+     "at": "La frase que más"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    9.221
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Segunda respuesta: en Hendaya no hay un no. Hay un regateo.",
+   "url": "jobs/hendaya1940/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Segunda respuesta",
+      "role": "En Hendaya no hay un no. Hay un regateo"
+     },
+     "at": "Segunda respuesta"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    9.221,
+    1.773
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Y aquí quiero hacerte una pregunta, para que la contestes en los comentarios.",
+   "url": "jobs/hendaya1940/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "¿Habrías prometido por escrito el Marruecos francés a Franco, sabiendo que era de Vichy?",
+      "attrib": "Pregunta para los comentarios · respóndela abajo"
+     },
+     "at": "Y aquí quiero hacerte"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    10.995,
+    7.459
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Si hubieras sido Hitler en aquel vagón, ¿habrías prometido por escrito el Marruecos francés a Franco, sabiendo que era de Vichy? ¿O le habrías dicho que esperara? Respóndelo abajo, y dime por qué.",
+   "url": "jobs/hendaya1940/voces/v15.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_20_mesa_cena_vagon.jpg",
+     "at": "Si hubieras sido Hitler"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "¿Prometer o esperar?",
+      "role": "La pregunta para los comentarios"
+     },
+     "at": "O le habrías dicho"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    18.454,
+    11.961
+   ]
+  },
+  {
+   "k": "N",
+   "n": 15,
+   "text": "[serious] Y si el documental te está gustando, es un buen momento para suscribirte a DocuVox. Es lo que nos permite seguir haciendo historia con fuentes.",
+   "url": "jobs/hendaya1940/voces/v15.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "DocuVox",
+      "role": "Suscríbete: nos permite seguir haciendo historia con fuentes"
+     },
+     "at": "Y si el documental"
+    }
+   ],
+   "gap": 3.0,
+   "clip": [
+    30.415,
+    7.905
+   ]
+  },
+  {
+   "k": "B",
+   "track": "capitulo",
+   "offset": 60.0
+  },
+  {
+   "k": "T",
+   "text": "[serious] ¿Qué pasó después de Hendaya?",
+   "url": "jobs/hendaya1940/voces/v16.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 4",
+      "title": "¿Qué pasó después de Hendaya?",
+      "sub": "Octubre de 1940 – febrero de 1941",
+      "ai": "jobs/hendaya1940/ai_free/ia_19_carretera_pirineos.jpg"
+     }
+    }
+   ],
+   "secs": 5.95,
+   "voice_at": 1.6,
+   "clip": [
+    0.0,
+    1.95
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Hendaya no cierra nada. Abre un pulso que durará meses.",
+   "url": "jobs/hendaya1940/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_19_carretera_pirineos.jpg",
+     "at": "Hendaya no cierra nada"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    1.95,
+    4.281
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] El 30 de octubre, Franco escribe una carta a Hitler. Mantiene la voluntad de colaborar.",
+   "url": "jobs/hendaya1940/voces/v16.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "timeline",
+      "header": "Un pulso de meses",
+      "events": [
+       [
+        "30-10",
+        "Carta de Franco a Hitler"
+       ],
+       [
+        "12-11",
+        "Directiva 18"
+       ],
+       [
+        "17-18 nov",
+        "Serrano, en el Berghof"
+       ],
+       [
+        "5-12",
+        "Hitler pide el paso por España"
+       ],
+       [
+        "7-12",
+        "Canaris visita a Franco"
+       ],
+       [
+        "12-2-1941",
+        "Bordighera"
+       ]
+      ],
+      "anim": "rapida"
+     },
+     "at": "El 30 de octubre"
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_16_mano_carta.jpg",
+     "at": "El 30 de octubre, Franco escribe"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    6.232,
+    5.75
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] El 12 de noviembre, Hitler firma la Directiva 18. Entre otras cosas, ordena preparar la toma de Gibraltar.",
+   "url": "jobs/hendaya1940/voces/v16.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Directiva 18",
+      "role": "12 de noviembre de 1940 · preparar la toma de Gibraltar"
+     },
+     "at": "El 12 de noviembre"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    11.981,
+    7.227
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Entre el 17 y el 18 de noviembre, Serrano Suñer viaja a Alemania, a ver a Hitler en el Berghof. Y allí, según la investigación de Barro publicada en la Revista General de Marina en 2015, Serrano rechaza entrar ya en la guerra y pide un compromiso escrito sobre África. Hitler se niega.",
+   "url": "jobs/hendaya1940/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_15_refugio_alpino.jpg",
+     "at": "Entre el 17 y el 18"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Investigación de Barro",
+      "role": "Revista General de Marina · 2015"
+     },
+     "at": "según la investigación"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Franco exige un compromiso escrito sobre África; Hitler se niega",
+      "attrib": "Berghof · noviembre de 1940"
+     },
+     "at": "rechaza entrar ya"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    19.209,
+    18.207
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] El 5 de diciembre, Hitler decide pedir el paso de tropas alemanas por España para el 10 de enero de 1941.\n\nDos días después, el 7 de diciembre, el jefe del espionaje militar alemán, el almirante Canaris, visita a Franco en Madrid.",
+   "url": "jobs/hendaya1940/voces/v16.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_22_vapor_estrecho.jpg",
+     "at": "El 5 de diciembre"
+    },
+    {
+     "image": "jobs/hendaya1940/archivo/img/canaris.jpg",
+     "at": "Dos días después",
+     "lt": [
+      "Wilhelm Canaris",
+      "Almirante · jefe del espionaje militar alemán"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    37.416,
+    15.107
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] El 12 de febrero de 1941, Franco se reúne con Mussolini en Bordighera, en Italia. Es el último intento serio de aquel invierno por acercar a España a la guerra. Tampoco funciona.\n\nY entonces, los dos bandos se estancan. Alemania no promete lo que Franco pide. Franco no entra sin lo que pide. Y poco a poco, la guerra deja de ser tan fácil para el Eje.",
+   "url": "jobs/hendaya1940/voces/v16.mp3",
+   "shots": [
+    {
+     "image": "jobs/hendaya1940/archivo/img/mussolini_ciano_hitler_munich.jpg",
+     "at": "El 12 de febrero",
+     "lt": [
+      "Benito Mussolini",
+      "Líder italiano · Bordighera, 12-2-1941"
+     ],
+     "lt_at": 0.4
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_17_tren_alejandose.jpg",
+     "at": "Y entonces, los dos bandos"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    52.524,
+    23.301
+   ]
+  },
+  {
+   "k": "N",
+   "n": 16,
+   "text": "[serious] Tercera respuesta: la no entrada de España no fue una decisión de un día, fue un proceso de meses en el que influyeron la negociación, el hambre, la guerra y, a partir de 1941, el temor a una derrota.",
+   "url": "jobs/hendaya1940/voces/v16.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Tercera respuesta",
+      "items": [
+       [
+        "Una decisión de un día",
+        "no"
+       ],
+       [
+        "Un proceso de meses",
+        "negociación, hambre, guerra, temor a la derrota"
+       ]
+      ]
+     },
+     "at": "Tercera respuesta"
+    }
+   ],
+   "gap": 3.0,
+   "clip": [
+    75.825,
+    14.015
+   ]
+  },
+  {
+   "k": "T",
+   "text": "[serious] ¿Quién inventó la leyenda de Hendaya?",
+   "url": "jobs/hendaya1940/voces/v17.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 5",
+      "title": "¿Quién inventó la leyenda de Hendaya?",
+      "sub": "La propaganda posterior",
+      "ai": "jobs/hendaya1940/ai_free/ia_21_pasillo_ministerio.jpg"
+     }
+    }
+   ],
+   "secs": 6.41,
+   "voice_at": 1.6,
+   "clip": [
+    0.0,
+    2.409
+   ]
+  },
+  {
+   "k": "N",
+   "n": 17,
+   "text": "[serious] Entonces, ¿de dónde sale la imagen de un Franco que plantó cara a Hitler?",
+   "url": "jobs/hendaya1940/voces/v17.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_21_pasillo_ministerio.jpg",
+     "at": "Entonces, ¿de dónde sale"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    2.409,
+    4.871
+   ]
+  },
+  {
+   "k": "N",
+   "n": 18,
+   "text": "[serious] El historiador Paul Preston lo explica en un artículo de 1992 titulado «Franco y Hitler: el mito de Hendaya». Allí define el encuentro como uno de los mitos centrales de la propaganda franquista.",
+   "url": "jobs/hendaya1940/voces/v18.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Paul Preston · 1992",
+      "role": "«Franco y Hitler: el mito de Hendaya»"
+     },
+     "at": "El historiador Paul Preston"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Uno de los mitos centrales de la propaganda franquista",
+      "attrib": "Preston sobre el encuentro"
+     },
+     "at": "Allí define"
+    }
+   ],
+   "gap": 1.8
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] La lógica es sencilla. Cuando Alemania pierde la guerra, el régimen necesita borrar su cercanía con el Eje. Y nada mejor que presentar a Franco como el hombre que supo decir que no.",
+   "url": "jobs/hendaya1940/voces/v19.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_09_despacho_nocturno_madrid.jpg",
+     "at": "La lógica es sencilla"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    11.578
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] El retraso de ocho minutos pasa a ser una maniobra maestra. Las peticiones, un truco para frenar a Hitler. Y las muelas de Ciano, la prueba de que el Führer salió humillado.",
+   "url": "jobs/hendaya1940/voces/v19.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "La leyenda y los hechos",
+      "left": {
+       "name": "La leyenda",
+       "lines": [
+        "Retraso = maniobra",
+        "Peticiones = truco",
+        "Muelas = Führer humillado"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Lo que sabemos",
+       "lines": [
+        "Sin prueba de intención",
+        "Un precio real",
+        "Un protocolo, una promesa"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "El retraso de ocho minutos"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    11.578,
+    11.453
+   ]
+  },
+  {
+   "k": "N",
+   "n": 19,
+   "text": "[serious] Pero, como hemos visto, cada pieza tiene otra lectura. El retraso, sin prueba de intención. Las peticiones, un precio real. Y el protocolo, una promesa.",
+   "url": "jobs/hendaya1940/voces/v19.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_13_locomotora_via_danada.jpg",
+     "at": "Pero, como hemos visto"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Cada pieza, otra lectura",
+      "role": "Retraso · peticiones · protocolo"
+     },
+     "at": "Y el protocolo, una promesa"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    23.031,
+    11.449
+   ]
+  },
+  {
+   "k": "N",
+   "n": 20,
+   "text": "[serious] Preston añade un matiz importante: hay pocas pruebas de que Hitler amenazara a Franco, y el viaje a Hendaya, seguido del de Montoire con Pétain, era una forma de comparar lo que le costaba acercarse a España y lo que le costaba acercarse a Vichy.",
+   "url": "jobs/hendaya1940/voces/v20.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_19_carretera_pirineos.jpg",
+     "at": "Preston añade"
+    },
+    {
+     "image": "jobs/hendaya1940/archivo/img/petain_hitler_montoire.jpg",
+     "at": "y el viaje a Hendaya",
+     "lt": [
+      "Pétain y Hitler",
+      "Montoire · 24-10-1940"
+     ],
+     "lt_at": 0.4
+    }
+   ],
+   "gap": 1.8
+  },
+  {
+   "k": "N",
+   "n": 21,
+   "text": "[serious] No hace falta que haya un villano o un héroe. Basta con ver que la historia fue más gris que la leyenda.",
+   "url": "jobs/hendaya1940/voces/v21.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_02_salon_tren_espanol.jpg",
+     "at": "No hace falta"
+    }
+   ],
+   "gap": 3.0
+  },
+  {
+   "k": "M",
+   "secs": 3.0,
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_06_estraperlo_callejon.jpg",
+     "at": null
+    }
+   ]
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 30.0
+  },
+  {
+   "k": "T",
+   "text": "[serious] ¿Y si Franco sí supo decir que no?",
+   "url": "jobs/hendaya1940/voces/v22.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Contrapunto",
+      "title": "¿Y si Franco sí supo decir que no?",
+      "sub": "Contrapunto",
+      "ai": "jobs/hendaya1940/ai_free/ia_08_oficiales_maqueta_gibraltar.jpg"
+     }
+    }
+   ],
+   "secs": 6.86,
+   "voice_at": 1.6,
+   "clip": [
+    0.0,
+    2.856
+   ]
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] Hasta aquí hemos defendido que fue una cuestión de precio. Pero hay otra tesis, y es justo escucharla entera. En este tramo, una voz defenderá la tesis contraria con los mejores argumentos de quienes la sostienen.",
+   "url": "jobs/hendaya1940/voces/v22.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_08_oficiales_maqueta_gibraltar.jpg",
+     "at": "Hasta aquí hemos defendido"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "El abogado del diablo",
+      "role": "Una voz defenderá la tesis contraria"
+     },
+     "at": "En este tramo"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    2.856,
+    13.804
+   ]
+  },
+  {
+   "k": "N",
+   "n": 22,
+   "text": "[serious] Lo que vas a oír es un ejercicio de contraste, no la posición de DocuVox.",
+   "url": "jobs/hendaya1940/voces/v22.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Aviso",
+      "role": "Ejercicio de contraste · no es la posición de DocuVox"
+     },
+     "at": "Lo que vas a oír"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    16.66,
+    4.94
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Empecemos por una pregunta: ¿por qué iba a entrar en una guerra un país que apenas se levantaba de otra?",
+   "url": "jobs/hendaya1940/voces/v23.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Abogado del diablo",
+      "role": "Recreación narrativa · argumentos de quienes sostienen la tesis contraria"
+     },
+     "at": "Empecemos por una pregunta"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    0.0,
+    6.287
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Argumento uno: el estado del país. Sin trigo, sin combustible, sin ferrocarril, España no podía sostener una campaña. Serrano Suñer lo contó así en sus memorias, «Entre Hendaya y Gibraltar»: Franco pidió lo que sabía que Alemania no podía dar, porque en el fondo no quería entrar.",
+   "url": "jobs/hendaya1940/voces/v23.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_18_mujer_cesta_vacia.jpg",
+     "at": "Argumento uno"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Serrano Suñer",
+      "role": "«Entre Hendaya y Gibraltar» · memorias"
+     },
+     "at": "Serrano Suñer lo contó"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    6.287,
+    18.225
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Argumento dos: los defensores de esta tesis sostienen que Franco jugó con habilidad un juego de retrasos. Pidió tanto que hacía imposible el acuerdo.",
+   "url": "jobs/hendaya1940/voces/v23.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_10_telegrafista.jpg",
+     "at": "Argumento dos"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    24.512,
+    9.329
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Argumento tres: Alemania no invadió España. ¿Por qué? Porque, según esta lectura, cada petición de Franco hacía el coste de entenderse demasiado alto.",
+   "url": "jobs/hendaya1940/voces/v23.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_19_carretera_pirineos.jpg",
+     "at": "Argumento tres"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    33.84,
+    9.572
+   ]
+  },
+  {
+   "k": "N",
+   "n": 23,
+   "text": "[serious] Argumento cuatro: el resultado. Se pueda o no probar la intención, el hecho es que España no entró. Y quien llega a puerto no tiene por qué haber visto la tormenta.",
+   "url": "jobs/hendaya1940/voces/v23.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_22_vapor_estrecho.jpg",
+     "at": "Argumento cuatro"
+    }
+   ],
+   "gap": 1.8,
+   "clip": [
+    43.413,
+    10.027
+   ]
+  },
+  {
+   "k": "N",
+   "n": 24,
+   "text": "[serious] Esta es la tesis que dominó la propaganda durante décadas: Franco, el astuto gallego, que engañó a Hitler. Fue una pieza central del mito.",
+   "url": "jobs/hendaya1940/voces/v24.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Franco, el astuto gallego, que engañó a Hitler",
+      "attrib": "La tesis que dominó la propaganda"
+     },
+     "at": "Esta es la tesis que"
+    }
+   ],
+   "gap": 1.8
+  },
+  {
+   "k": "N",
+   "n": 25,
+   "text": "[serious] Los historiadores actuales la matizan con tres objeciones. Primera: el protocolo de Hendaya existe y habla de adhesión. Segunda: Franco presionó para entrar en la guerra durante todo el verano de 1940. Tercera: la actitud de «prudencia» cambia solo cuando la guerra cambia, a partir de 1941.",
+   "url": "jobs/hendaya1940/voces/v25.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Tres objeciones",
+      "role": "Protocolo · presión en 1940 · prudencia desde 1941"
+     },
+     "at": "Los historiadores actuales"
+    },
+    {
+     "card": {
+      "type": "list",
+      "header": "Las objeciones",
+      "items": [
+       [
+        "Primera",
+        "el protocolo habla de adhesión"
+       ],
+       [
+        "Segunda",
+        "presionó para entrar todo el verano"
+       ],
+       [
+        "Tercera",
+        "prudencia solo desde 1941"
+       ]
+      ]
+     },
+     "at": "Primera: el protocolo"
+    }
+   ],
+   "gap": 1.8
+  },
+  {
+   "k": "N",
+   "n": 26,
+   "text": "[serious] Y una última cosa, antes de que me callen. Si Franco hubiera querido entrar de verdad, habría aceptado cualquier promesa, aunque fuera vaga. No la aceptó. Algo dice eso.",
+   "url": "jobs/hendaya1940/voces/v26.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_16_mano_carta.jpg",
+     "at": "Y una última cosa"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "No aceptó ni una promesa vaga",
+      "attrib": "Último argumento del abogado del diablo"
+     },
+     "at": "No la aceptó"
+    }
+   ],
+   "gap": 1.8
+  },
+  {
+   "k": "N",
+   "n": 27,
+   "text": "[serious] Gracias. Este tramo ha sido una defensa deliberada de una tesis, con argumentos de sus defensores. No expresa la opinión de DocuVox, que no insulta a ninguna de las dos partes. El enlace a las fuentes está en la descripción.\n\nAhora volvamos a los hechos.",
+   "url": "jobs/hendaya1940/voces/v27.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Aviso legal",
+      "role": "Ejercicio periodístico de contraste · no expresa la opinión de DocuVox"
+     },
+     "at": "Gracias"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Fuentes",
+      "role": "Enlace en la descripción"
+     },
+     "at": "El enlace a las fuentes"
+    },
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_14_anden_frontera.jpg",
+     "at": "Ahora volvamos"
+    }
+   ],
+   "gap": 3.0
+  },
+  {
+   "k": "B",
+   "track": "tema",
+   "offset": 90.0
+  },
+  {
+   "k": "T",
+   "text": "[serious] ¿Franco dijo que no… o no le dejaron decir que sí?",
+   "url": "jobs/hendaya1940/voces/v28.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "capitulo",
+      "kicker": "Capítulo 7",
+      "title": "¿Franco dijo que no… o no le dejaron decir que sí?",
+      "sub": "La respuesta",
+      "ai": "jobs/hendaya1940/ai_free/ia_17_tren_alejandose.jpg"
+     }
+    }
+   ],
+   "secs": 7.97,
+   "voice_at": 1.6,
+   "clip": [
+    0.0,
+    3.974
+   ]
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] Volvamos a la pregunta con la que empezamos. ¿Dijo Franco que no, o Hitler no quiso pagar?",
+   "url": "jobs/hendaya1940/voces/v28.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_17_tren_alejandose.jpg",
+     "at": "Volvamos a la pregunta"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    3.974,
+    6.397
+   ]
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] Con lo que se sabe hoy, la respuesta más sólida es esta: Franco no dijo que no. Franco quiso entrar, pero a su precio. Y Hitler no estaba en condiciones de pagarlo sin perder Francia de Vichy.",
+   "url": "jobs/hendaya1940/voces/v28.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "versus",
+      "title": "La respuesta más sólida",
+      "left": {
+       "name": "Franco",
+       "lines": [
+        "Quiso entrar, a su precio"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "Hitler",
+       "lines": [
+        "No podía pagar sin perder Vichy"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
+     "at": "Con lo que se sabe hoy"
+    },
+    {
+     "image": "jobs/hendaya1940/archivo/img/hitler_franco_saludo.jpg",
+     "at": "Franco quiso entrar"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    10.371,
+    13.662
+   ]
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] España se quedó fuera de la guerra no por un acto heroico, sino por una suma de factores: el hambre, la falta de recursos, una negociación que no cerró y una guerra que cambió de rumbo.",
+   "url": "jobs/hendaya1940/voces/v28.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "list",
+      "header": "Por qué España se quedó fuera",
+      "items": [
+       [
+        "El hambre",
+        ""
+       ],
+       [
+        "La falta de recursos",
+        ""
+       ],
+       [
+        "Una negociación sin cierre",
+        ""
+       ],
+       [
+        "Una guerra que cambió de rumbo",
+        ""
+       ]
+      ]
+     },
+     "at": "España se quedó fuera"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    24.033,
+    12.327
+   ]
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] Que la guerra cambiara de rumbo no es un mérito de nadie. Pero tampoco es un detalle: a España se le ahorró una segunda guerra justo después de la primera.",
+   "url": "jobs/hendaya1940/voces/v28.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_12_comedor_benefico.jpg",
+     "at": "Que la guerra cambiara"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    36.36,
+    10.072
+   ]
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] La historia no siempre se parece a la leyenda. A veces se parece a un regateo en un vagón.",
+   "url": "jobs/hendaya1940/voces/v28.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_23_vagon_salon_validacion.jpg",
+     "at": "La historia no siempre"
+    }
+   ],
+   "gap": 1.5,
+   "clip": [
+    46.431,
+    6.261
+   ]
+  },
+  {
+   "k": "N",
+   "n": 28,
+   "text": "[serious] Y aquí está lo que queda. Diecinueve meses después del final de una guerra civil, un país hambriento estuvo muy cerca de entrar en la mayor guerra de la historia. Y la decisión no se tomó en un acto de valentía. Se fue decidiendo, mes a mes, entre un regateo que no se cerraba y una guerra que cambiaba.",
+   "url": "jobs/hendaya1940/voces/v28.mp3",
+   "shots": [
+    {
+     "ai": "jobs/hendaya1940/ai_free/ia_22_vapor_estrecho.jpg",
+     "at": "Y aquí está lo que queda"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Diecinueve meses",
+      "role": "Del final de la Guerra Civil a Hendaya"
+     },
+     "at": "Diecinueve meses después"
+    },
+    {
+     "image": "jobs/hendaya1940/archivo/img/franco_1940.jpg",
+     "at": "Se fue decidiendo"
+    }
+   ],
+   "gap": 2.2,
+   "clip": [
+    52.692,
+    19.788
+   ]
+  },
+  {
+   "k": "N",
+   "n": 29,
+   "text": "[serious] En el siguiente documental contamos el asesinato de Calvo Sotelo, la chispa que encendió la Guerra Civil. Lo tienes en pantalla.",
+   "url": "jobs/hendaya1940/voces/v29.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Siguiente documental",
+      "role": "El asesinato de Calvo Sotelo · la chispa de la Guerra Civil"
+     },
+     "at": "En el siguiente documental"
+    }
+   ],
+   "gap": 1.8
+  }
+ ]
+}

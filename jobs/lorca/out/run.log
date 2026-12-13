@@ -1,0 +1,75 @@
+== piel: Siglos XIX y XX, guerras mundiales, revoluciones, Guerra Fría · etalonaje neutro
+== 1/5 audio: colocando voces, música y efectos
+voz: 14.6 min, 2090 palabras narrador, total 17.0 min · respiros sin voz: 11 (34.5 s) · ambientes: 0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+   alineación: 65 unidades (65 con whisper, resto en caché o proporcional)
+== 2/5 guion visual
+  sincronía: plano 0 t=0.0s: dura 12.3 s; añade un plano o una tarjeta
+  sincronía: plano 1 t=12.3s: dura 10.9 s; añade un plano o una tarjeta
+  sincronía: plano 2 t=23.1s: dura 9.6 s; añade un plano o una tarjeta
+  sincronía: plano 4 t=37.5s: dura 10.0 s; añade un plano o una tarjeta
+  sincronía: plano 7 t=65.8s: dura 11.0 s; añade un plano o una tarjeta
+  sincronía: plano 13 t=111.6s: dura 9.5 s; añade un plano o una tarjeta
+  sincronía: plano 24 t=175.2s: dura 9.7 s; añade un plano o una tarjeta
+  sincronía: plano 34 t=247.3s: dura 12.2 s; añade un plano o una tarjeta
+  sincronía: plano 35 t=259.5s: dura 13.0 s; añade un plano o una tarjeta
+  sincronía: plano 41 t=318.0s: dura 12.9 s; añade un plano o una tarjeta
+  sincronía: plano 93 t=841.3s: dura 10.9 s; añade un plano o una tarjeta
+  sincronía: plano 96 t=870.1s: dura 9.9 s; añade un plano o una tarjeta
+  sincronía: plano 99 t=902.8s: dura 13.2 s; añade un plano o una tarjeta
+   108 planos
+== casting: buscando candidatos
+   plano 0 t=0s ai="jobs/lorca/ai_free/t01_vista_granada.jpg" -> 1 candidatos
+   plano 1 t=12s ai="jobs/lorca/ai_free/u03_calle_noche.jpg" -> 1 candidatos
+   plano 2 t=23s image="jobs/lorca/archivo/img/lorca_huerta_1932.jpg" -> 1 candidatos
+   plano 3 t=33s ai="jobs/lorca/ai_free/w01_teatro_vacio.jpg" -> 1 candidatos
+   plano 4 t=37s ai="jobs/lorca/ai_free/w10_reloj.jpg" -> 1 candidatos
+   plano 5 t=48s ai="jobs/lorca/ai_free/u04_escritorio_libros.jpg" -> 1 candidatos
+   plano 7 t=66s image="jobs/lorca/archivo/img/fuente_vaqueros_museo.jpg" -> 1 candidatos
+   plano 8 t=77s image="jobs/lorca/archivo/img/lorca_barraca.jpg" -> 1 candidatos
+   plano 9 t=85s ai="jobs/lorca/ai_free/t09_kiosco_prensa.jpg" -> 1 candidatos
+   plano 10 t=93s ai="jobs/lorca/ai_free/u13_patio.jpg" -> 1 candidatos
+   plano 11 t=100s image="jobs/lorca/archivo/img/mapa_julio_1936.jpg" -> 1 candidatos
+   plano 12 t=105s ai="jobs/lorca/ai_free/val1_guardias_albaicin.jpg" -> 1 candidatos
+   plano 13 t=112s image="jobs/lorca/archivo/img/albaicin_1901.jpg" -> 1 candidatos
+   plano 16 t=131s ai="jobs/lorca/ai_free/u01_telefono_candelero.jpg" -> 1 candidatos
+   plano 17 t=133s ai="jobs/lorca/ai_free/u05_archivo.jpg" -> 1 candidatos
+   plano 19 t=146s ai="jobs/lorca/ai_free/t07_barranco.jpg" -> 1 candidatos
+   plano 20 t=152s image="jobs/lorca/archivo/img/lorca_calle_1933.jpg" -> 1 candidatos
+   plano 21 t=157s image="jobs/lorca/archivo/img/fernando_rios_1931.jpg" -> 1 candidatos
+   plano 24 t=175s image="jobs/lorca/archivo/img/huerta_san_vicente.jpg" -> 1 candidatos
+   plano 25 t=185s ai="jobs/lorca/ai_free/w07_arado.jpg" -> 1 candidatos
+   plano 26 t=190s ai="jobs/lorca/ai_free/val2_salon_piano_1936.jpg" -> 1 candidatos
+   plano 28 t=207s ai="jobs/lorca/ai_free/t11_dormitorio.jpg" -> 1 candidatos
+   plano 29 t=211s ai="jobs/lorca/ai_free/w04_manuscritos.jpg" -> 1 candidatos
+   plano 30 t=216s ai="jobs/lorca/ai_free/u06_puerta.jpg" -> 1 candidatos
+   plano 31 t=226s ai="jobs/lorca/ai_free/u12_coche_noche.jpg" -> 1 candidatos
+   plano 34 t=247s ai="jobs/lorca/ai_free/t10_imprenta.jpg" -> 1 candidatos
+   plano 35 t=260s ai="jobs/lorca/ai_free/val5_detencion_de_espaldas.jpg" -> 1 candidatos
+   plano 37 t=284s ai="jobs/lorca/ai_free/u07_dos_hombres_cafe.jpg" -> 1 candidatos
+   plano 41 t=318s ai="jobs/lorca/ai_free/t03_cafe.jpg" -> 1 candidatos
+   plano 42 t=331s ai="jobs/lorca/ai_free/t05_maquina_escribir.jpg" -> 1 candidatos
+   plano 49 t=398s ai="jobs/lorca/ai_free/w26_pasillo.jpg" -> 1 candidatos
+   plano 50 t=402s ai="jobs/lorca/ai_free/t02_radio.jpg" -> 1 candidatos
+   plano 51 t=407s image="jobs/lorca/archivo/img/ian_gibson.jpg" -> 1 candidatos
+   plano 56 t=441s ai="jobs/lorca/ai_free/u10_radio_vecinos.jpg" -> 1 candidatos
+   plano 57 t=450s ai="jobs/lorca/ai_free/w14_mapa_mesa.jpg" -> 1 candidatos
+   plano 58 t=456s ai="jobs/lorca/ai_free/w16_callejon.jpg" -> 1 candidatos
+   plano 59 t=459s ai="jobs/lorca/ai_free/t08_plaza_pueblo.jpg" -> 1 candidatos
+   plano 64 t=513s ai="jobs/lorca/ai_free/t06_camion_amanecer.jpg" -> 1 candidatos
+   plano 65 t=516s image="jobs/lorca/archivo/img/fuente_grande.jpg" -> 1 candidatos
+   plano 70 t=579s ai="jobs/lorca/ai_free/val4_camino_viznar_noche.jpg" -> 1 candidatos
+   plano 71 t=585s ai="jobs/lorca/ai_free/w13_carretera.jpg" -> 1 candidatos
+   plano 72 t=593s ai="jobs/lorca/ai_free/u11_cementerio_cipreses.jpg" -> 1 candidatos
+   plano 74 t=607s ai="jobs/lorca/ai_free/w17_campanario.jpg" -> 1 candidatos
+   plano 90 t=823s image="jobs/lorca/archivo/img/viznar_casas.jpg" -> 1 candidatos
+   plano 91 t=829s ai="jobs/lorca/ai_free/w20_excavacion.jpg" -> 1 candidatos
+   plano 93 t=841s image="jobs/lorca/archivo/img/viznar_entrada.jpg" -> 1 candidatos
+   plano 94 t=852s ai="jobs/lorca/ai_free/u09_ladera_olivos.jpg" -> 1 candidatos
+   plano 95 t=861s ai="jobs/lorca/ai_free/w21_georradar.jpg" -> 1 candidatos
+   plano 96 t=870s image="jobs/lorca/archivo/img/parque_lorca_avenida.jpg" -> 1 candidatos
+   plano 97 t=880s ai="jobs/lorca/ai_free/w24_libros_fotos.jpg" -> 1 candidatos
+   plano 99 t=903s image="jobs/lorca/archivo/img/parque_lorca_homenaje.jpg" -> 1 candidatos
+   plano 100 t=916s ai="jobs/lorca/ai_free/w08_acequia.jpg" -> 1 candidatos
+   plano 106 t=997s image="jobs/lorca/archivo/img/lorca_huerta_1932.jpg" -> 1 candidatos
+FIN CASTING: 9 hojas, 53 planos con material

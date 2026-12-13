@@ -2,7 +2,7 @@
  "locucion": {
   "flow": "GU9MeMHrACLWkXjEE8Ph",
   "modelo": "eleven_v4",
-  "narrador": "7LgubCiTdepr3xQCpZtv (Pepe Garc\u00eda)",
+  "narrador": "7LgubCiTdepr3xQCpZtv (Pepe García)",
   "tomas": 1,
   "unidades": {
    "01": "DuXjaSgStIzzXzjA8XcK",
@@ -39,5 +39,25 @@
    23
   ],
   "fecha": "2026-12-13"
+ },
+ "abogado": {
+  "flow": "GU9MeMHrACLWkXjEE8Ph",
+  "modelo": "eleven_v4",
+  "fecha": "2026-12-13",
+  "unidades": {
+   "10": "urPyR8v8dj6ZDGw1uwNX",
+   "11": "hYPSzG6WGbaSXArq7Hjx",
+   "12": "6gDcLnG4HHnl2CRbk2oP"
+  },
+  "voces": {
+   "10": "7LgubCiTdepr3xQCpZtv (Pepe García)",
+   "11": "ks67Ltci6Bq42r1viXKv (Chema Marín - Calm)",
+   "12": "7LgubCiTdepr3xQCpZtv (Pepe García)"
+  },
+  "creditos_cobrados": [
+   187,
+   976,
+   641
+  ]
  }
 }

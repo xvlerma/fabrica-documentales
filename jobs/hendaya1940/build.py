@@ -85,7 +85,7 @@ U = {
  10: [ficha('Serrano Suñer', 'Alemania no puede disponer de un territorio que no ocupa', 'Serrano resumió')],
  11: [A('03_manos_pluma_mapas', 'Hitler y Ribbentrop'), quote('Sin promesa por escrito, Franco no entra', 'Resumen del nudo', 'Y sin esa promesa')],
  12: [ficha('Paul Preston', 'Historiador · «Franco y Hitler: el mito de Hendaya»', 'que dedicó un artículo'),
-      L('hitler_reichstag', 'prueba de que Hitler', **lt('Hitler', 'Canciller alemán · 1940')),
+      A('21_pasillo_ministerio', 'prueba de que Hitler'),
       quote('Franco salió decepcionado, no victorioso', 'Tesis de Paul Preston', 'Franco salió decepcionado')],
  13: [A('21_pasillo_ministerio', 'Y entonces llega el giro'),
       quote('El no lo dijo Hitler, al precio', 'Lectura de Preston · giro del documental', 'El «no» lo dijo'),

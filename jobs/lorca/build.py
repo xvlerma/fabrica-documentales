@@ -153,7 +153,7 @@ U[11] = [ficha('Abogado del diablo', 'Recreación narrativa · argumentos atribu
          counter(484, 'muertos por violencia política entre febrero y julio de 1936', 'cuatrocientos ochenta y cuatro'),
          L('virgen_luna_1936', 'Iglesias quemadas'),
          L('calvo_sotelo', 'El trece de julio', lt=['José Calvo Sotelo', 'Diputado monárquico · asesinado el 13-7-1936'], lt_at=0.4),
-         A('w03_biblioteca_univ', 'Para los sublevados'),
+         L('calvo_sotelo_mitin', 'Para los sublevados'),
          L('granada_elecciones_1936', 'En Granada, sostienen'), L('albaicin_1901', 'con el Albaicín todavía'),
          ficha('Ramón Ruiz Alonso', 'Exdiputado de la CEDA · autor de la denuncia', 'Su defensor diría'),
          L('fernando_rios_1931', 'amigo de Fernando de los Ríos', lt=['Fernando de los Ríos', 'Ministro socialista'], lt_at=0.4),
@@ -161,7 +161,7 @@ U[11] = [ficha('Abogado del diablo', 'Recreación narrativa · argumentos atribu
          L('franco_1930', 'Que no hay prueba de que Franco', lt=['Francisco Franco', 'General · futuro jefe del Estado'], lt_at=0.4),
          L('emilio_mola', 'Mola o Queipo', lt=['Emilio Mola', 'General · director del golpe'], lt_at=0.4),
          ficha('Familia Rosales', 'Falangistas · intentaron salvar a Lorca', 'los Rosales, falangistas'),
-         A('w11_coche_dia', 'en la zona republicana'),
+         ficha('Zona republicana', 'Ejecuciones sin juicio en el verano de 1936 · también miles de religiosos', 'en la zona republicana'),
          versus('Dos lecturas', 'Crimen de Estado', 'Tragedia de guerra', 'Concluyen que no fue', ll=['Tesis de los acusadores'], lr=['Tesis del abogado del diablo'])]
 U[12] = [A('w23_tribunal', 'Ahora, lo que responden los hechos'),
          quote('Ninguna violencia previa justifica una ejecución sin juicio.', 'Lo que responden los hechos · 1', 'Primero:'),

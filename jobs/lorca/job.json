@@ -1943,7 +1943,7 @@
      "lt_at": 0.4
     },
     {
-     "ai": "jobs/lorca/ai_free/w03_biblioteca_univ.jpg",
+     "image": "jobs/lorca/archivo/img/calvo_sotelo_mitin.jpg",
      "at": "Para los sublevados"
     },
     {
@@ -2032,7 +2032,11 @@
      "at": "los Rosales, falangistas"
     },
     {
-     "ai": "jobs/lorca/ai_free/w11_coche_dia.jpg",
+     "card": {
+      "type": "ficha",
+      "name": "Zona republicana",
+      "role": "Ejecuciones sin juicio en el verano de 1936 · también miles de religiosos"
+     },
      "at": "en la zona republicana"
     },
     {

@@ -18,3 +18,6 @@ Primer prompt: dom 13-12-2026 02:51 Madrid. Rama de trabajo: `lorca` (no se toca
 3. Voz: Pepe García (7LgubCiTdepr3xQCpZtv) con eleven_v4; SIN segunda voz nueva (decisión reservada de Joaquín); lecturas como tarjetas rotuladas.
 4. Casting (abrir TODAS las hojas), UN render, revisión, miniatura (MINIATURAS.md + adenda E), paquete YouTube (adenda F), título puntuado en vidIQ, subida privada, programar 19:00 Madrid, auditoría.
 Flow ElevenLabs de la locución: GU9MeMHrACLWkXjEE8Ph (creado 13-12 ~04:30 Madrid). Se lanzan 9 generaciones (unidades 1-9), una por unidad, generations_count=1. NO relanzar: leer generation_id con creative_get_flow / get_flow_run_status.
+
+## 13-12 ~04:45 · VOZ lanzada (9 unidades, generation_id en voz_plan.json) — NO regenerar
+Siguiente: esperar a que completen (get_generations del flow GU9MeMHrACLWkXjEE8Ph), URLs frescas → workflow `voces` (id 440830033, ref=lorca, inputs job=lorca, voces="1 url\n2 url…") → ffprobe de cada v0N.mp3 → duración real → ajustar plan de tiempo.

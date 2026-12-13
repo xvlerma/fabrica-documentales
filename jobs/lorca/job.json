@@ -1199,14 +1199,6 @@
     },
     {
      "card": {
-      "type": "ficha",
-      "name": "Embajada de España en París",
-      "role": "Por esta vía se pidió el informe sobre la muerte de Lorca"
-     },
-     "at": "Embajada de España"
-    },
-    {
-     "card": {
       "type": "quote",
       "text": "Nunca llegó a recibirlo.",
       "attrib": "Marcelle Auclair · el informe no se envió"
@@ -2000,8 +1992,8 @@
     {
      "card": {
       "type": "quote",
-      "text": "Un error de aquellos días.",
-      "attrib": "Versión del régimen franquista sobre el crimen"
+      "text": "«No existe una orden escrita»",
+      "attrib": "Segundo argumento de la defensa de los sublevados"
      },
      "at": "Y hay un segundo argumento"
     },
@@ -2022,6 +2014,14 @@
       "General · director del golpe"
      ],
      "lt_at": 0.4
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "Un error de aquellos días.",
+      "attrib": "Versión del régimen franquista sobre el crimen"
+     },
+     "at": "un episodio fortuito"
     },
     {
      "card": {

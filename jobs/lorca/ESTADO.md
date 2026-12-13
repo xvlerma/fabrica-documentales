@@ -36,3 +36,5 @@ No hecho todavía: build.py/job.json con planos, ensayo, casting, render, miniat
 ## 13-12 ~06:20 Madrid · Weave en MANTENIMIENTO programado (pantalla oficial en app.weavy.ai). Causa de los errores del conector. Reintentar luego por Chrome externo como en documentales anteriores; el tope aprobado de 120 créditos sigue vigente. No se pidió ningún bypass.
 
 ## 13-12 06:25 Madrid · Avisos de Joaquín al montaje: pausas del locutor (sin metralleta) + recordatorio de suscripción a mitad de vídeo (ver plan.md). El montaje NO empieza hasta tener Weave. Falta generar audio del recordatorio con Pepe García (~100 car., autorizado en el tope de ElevenLabs).
+
+## 13-12 06:30 Madrid · Audio del recordatorio regenerado con Sophie (XirH81OfTmRrNPuPRQCg): larga ET8cUzjjs4DqcvYWWKwK, corta NxPSi5AWO0IAuuf8euX5 (71 créditos). NO regenerar. Pendiente: traerlos a jobs/lorca/voces/recordatorio_{larga,corta}.mp3 con el workflow voces.

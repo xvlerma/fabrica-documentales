@@ -1,18 +1,19 @@
-# lorca · ESTADO (13-12-2026)
-Primer prompt recibido: dom 13-12-2026 02:51 Madrid. Rama de trabajo: `lorca`. Job: `jobs/lorca`.
+# lorca · ESTADO (actualizado 13-12-2026 04:05 Madrid)
+Primer prompt: dom 13-12-2026 02:51 Madrid. Rama de trabajo: `lorca` (no se toca `main`). Job: `jobs/lorca`.
 
-## Hecho
-- Fábrica recuperada: HEAD 127468310 = origin/main. `gh api user` = xvlerma (push/admin). Chrome externo conectado (1 navegador).
-- vidIQ (Chrome externo): 'lorca' 137.288/mes (-35%), comp. 28,7; 'federico garcía lorca' 19.080. Studio: 27 vídeos, ninguno programado.
-- Investigación histórica inicial (ver SELECCION.md): cadena de hechos y teorías en disputa.
-- Duración y saldo ElevenLabs registrados en `fase0.json` (20 min central; 74.566 car. disponibles).
+## Hecho (✅ con evidencia)
+- ✅ Fábrica recuperada: HEAD 127468310 = origin/main; `gh api user` = xvlerma push/admin; Chrome externo conectado.
+- ✅ Estrategia: vidIQ (Chrome externo) y Studio (27 vídeos, ninguno programado) consultados el 13-12. Ver SELECCION.md y fase0.json.
+- ✅ Investigación histórica inicial y guion v2 (`guion.md`, 12.398 car. de voz = 13,6 min). Duración revisada a 16-19 min (central 17) ANTES de la voz; `fase0.py voz` = OK.
+- ✅ Ruta de recuperación de voces probada con audio existente: workflow `voces` run 49054017052 (success) → MP3 de 39,9 s decodificado con ffprobe en `jobs/prueba_voz_lorca` (job de prueba, borrable).
+- ✅ ElevenLabs: 74.566 car. disponibles hasta ~17-12; el guion usa ~12,4K → cubierto sin compra.
 
 ## En curso
-- Nada ejecutándose en proveedores externos (0 gasto comprometido).
+- Nada ejecutándose en proveedores (0 créditos gastados, 0 renders).
+- Mecanismo de continuidad: tarea programada `send_later` (trigger trig_01TTRyyd2VoEfUoC5C1SPdta, 02:27Z) que reanuda ESTA sesión desde este archivo; solo es recordatorio, no ejecuta por sí sola. Sin acceso al Chrome externo fuera de la sesión.
 
 ## Pendiente / siguiente acción
-1. Plan narrativo + guion + verificacion.md (Pregunta/Ángulo/Tesis provisional/Contraargumento/Conclusión).
-2. Comprobar saldo Weave y ruta voces (`fase0.py voz`).
-3. Recursos (archivo Commons/Europeana, mapas, documentos), prompts IA validados con 5 escenas.
-4. Voz (Pepe García + lector de documentos), casting, UN render, revisión, miniatura, paquete YouTube.
-5. Subida privada -> Studio -> programar 19:00 Madrid.
+1. verificacion.md + plan.md (plan narrativo por bloque) y build.py del job (unidades de voz/planos) a partir de `jobs/calvosotelo/build.py`.
+2. Saldo Weave (no comprobado) y 5 escenas de validación IA antes de tandas; archivo real (Commons/Europeana/BNE) con ficha.
+3. Voz: Pepe García (7LgubCiTdepr3xQCpZtv) con eleven_v4; SIN segunda voz nueva (decisión reservada de Joaquín); lecturas como tarjetas rotuladas.
+4. Casting (abrir TODAS las hojas), UN render, revisión, miniatura (MINIATURAS.md + adenda E), paquete YouTube (adenda F), título puntuado en vidIQ, subida privada, programar 19:00 Madrid, auditoría.

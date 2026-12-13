@@ -56,7 +56,7 @@ U = {
      quote('No beligerancia', 'Fórmula del régimen en 1940 · en la práctica, a punto de entrar', 'no beligerancia')],
  4: [ficha('Ramón Serrano Suñer', 'Cuñado de Franco · ministro de Exteriores desde el 18-10-1940', 'Incluso hay un cambio'),
      L('serrano_himmler_berlin', 'En septiembre, Franco', **lt('Ramón Serrano Suñer', 'Enviado de Franco a Berlín · septiembre de 1940')),
-     L('ribbentrop', 'El 16 de septiembre', **lt('Joachim von Ribbentrop', 'Ministro de Exteriores alemán')),
+     L('ribbentrop_cara', 'El 16 de septiembre', **lt('Joachim von Ribbentrop', 'Ministro de Exteriores alemán')),
      versus('Dos lecturas de lo mismo', 'Alemania', 'España', 'Alemania ve las peticiones', ll=['Peticiones excesivas'], lr=['Promesas vagas']),
      A('02_salon_tren_espanol', 'De esa tensión'),
      lista('Primera pregunta, respondida', [['España necesita', 'comida y petróleo'], ['Franco quiere', 'territorio']], 'Primera pregunta, respondida')],
@@ -85,7 +85,7 @@ U = {
  10: [ficha('Serrano Suñer', 'Alemania no puede disponer de un territorio que no ocupa', 'Serrano resumió')],
  11: [A('03_manos_pluma_mapas', 'Hitler y Ribbentrop'), quote('Sin promesa por escrito, Franco no entra', 'Resumen del nudo', 'Y sin esa promesa')],
  12: [ficha('Paul Preston', 'Historiador · «Franco y Hitler: el mito de Hendaya»', 'que dedicó un artículo'),
-      A('05_labrador_bueyes', 'prueba de que Hitler'),
+      A('24_estacion_validacion', 'prueba de que Hitler'),
       quote('Franco salió decepcionado, no victorioso', 'Tesis de Paul Preston', 'Franco salió decepcionado')],
  13: [A('21_pasillo_ministerio', 'Y entonces llega el giro'),
       quote('El no lo dijo Hitler, al precio', 'Lectura de Preston · giro del documental', 'El «no» lo dijo'),
@@ -142,7 +142,7 @@ U = {
       L('hitler_franco_saludo', 'Franco quiso entrar'),
       lista('Por qué España se quedó fuera', [['El hambre', ''], ['La falta de recursos', ''], ['Una negociación sin cierre', ''], ['Una guerra que cambió de rumbo', '']], 'España se quedó fuera'),
       A('12_comedor_benefico', 'Que la guerra cambiara'), A('23_vagon_salon_validacion', 'La historia no siempre'),
-      A('22_vapor_estrecho', 'Y aquí está lo que queda'), ficha('Diecinueve meses', 'Del final de la Guerra Civil a Hendaya', 'Diecinueve meses después'), L('franco_1940', 'Se fue decidiendo')],
+      A('22_vapor_estrecho', 'Y aquí está lo que queda'), ficha('Diecinueve meses', 'Del final de la Guerra Civil a Hendaya', 'Diecinueve meses después'), L('franco_1940_enc', 'Se fue decidiendo')],
  29: [ficha('Siguiente documental', 'El asesinato de Calvo Sotelo · la chispa de la Guerra Civil', 'En el siguiente documental')],
 }
 PAUSA_ANTES, VA_CARTEL, PAUSA_DESPUES = 3.0, 1.6, 2.4

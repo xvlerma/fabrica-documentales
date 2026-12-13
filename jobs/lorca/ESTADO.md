@@ -32,3 +32,5 @@ Archivo: 16 imágenes con ficha en archivo/fichas.json (revisado). Música/sfx d
 ## 13-12 ~07:45 Madrid · BLOQUEO Weave
 Cloudflare 'Confirm you're human' en app.weavy.ai (Chrome externo). No se elude (regla de seguridad). Conector MCP Weave: error genérico x7, sin cobro. Pendiente de Joaquín: pasar la verificación en su Chrome. Sin ello: opción B (archivo+mapas+tarjetas).
 No hecho todavía: build.py/job.json con planos, ensayo, casting, render, miniatura, paquete YouTube, subida, programación. Gasto real hasta ahora: ElevenLabs 6.203 créditos; Weave 0.
+
+## 13-12 ~06:20 Madrid · Weave en MANTENIMIENTO programado (pantalla oficial en app.weavy.ai). Causa de los errores del conector. Reintentar luego por Chrome externo como en documentales anteriores; el tope aprobado de 120 créditos sigue vigente. No se pidió ningún bypass.

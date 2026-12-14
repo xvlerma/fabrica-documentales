@@ -1,0 +1,95 @@
+== piel: Siglos XIX y XX, guerras mundiales, revoluciones, Guerra Fría · etalonaje neutro
+== 1/5 audio: colocando voces, música y efectos
+voz: 15.5 min, 2333 palabras narrador, total 18.5 min · respiros sin voz: 3 (8.6 s) · ambientes: 0
+   alineación: 79 unidades (79 con whisper, resto en caché o proporcional)
+== 2/5 guion visual
+  aviso anclas muy juntas en t=72.3s: se retrasa "El racionamiento"
+  aviso anclas muy juntas en t=647.5s: se retrasa "El 30 de octubre, Franco escribe"
+  sincronía: plano 4 t=17.8s: dura 9.7 s; añade un plano o una tarjeta
+  sincronía: plano 9 t=51.9s: dura 9.9 s; añade un plano o una tarjeta
+  sincronía: plano 17 t=112.0s: dura 10.1 s; añade un plano o una tarjeta
+  sincronía: plano 23 t=160.8s: dura 10.5 s; añade un plano o una tarjeta
+  sincronía: plano 31 t=238.8s: el título «¿Qué pasó de verdad en Hendaya?» se va y la voz lo repite al momento: pon la tarjeta como primer plano de la unidad de voz con "lead" para que siga en pantalla mientras se dice
+  sincronía: plano 39 t=293.3s: dura 13.7 s; añade un plano o una tarjeta
+  sincronía: plano 45 t=357.8s: dura 9.9 s; añade un plano o una tarjeta
+  sincronía: plano 47 t=379.5s: dura 11.3 s; añade un plano o una tarjeta
+  sincronía: plano 79 t=635.7s: el título «¿Qué pasó después de Hendaya?» se va y la voz lo repite al momento: pon la tarjeta como primer plano de la unidad de voz con "lead" para que siga en pantalla mientras se dice
+  sincronía: plano 89 t=700.4s: dura 12.4 s; añade un plano o una tarjeta
+  sincronía: plano 90 t=712.8s: dura 13.7 s; añade un plano o una tarjeta
+  sincronía: plano 96 t=772.7s: dura 13.7 s; añade un plano o una tarjeta
+  sincronía: plano 98 t=799.8s: dura 9.9 s; añade un plano o una tarjeta
+  sincronía: plano 101 t=819.6s: dura 10.4 s; añade un plano o una tarjeta
+  sincronía: plano 102 t=830.1s: dura 10.6 s; añade un plano o una tarjeta
+  sincronía: plano 111 t=901.6s: dura 11.2 s; añade un plano o una tarjeta
+  sincronía: plano 112 t=912.8s: dura 11.7 s; añade un plano o una tarjeta
+  sincronía: plano 113 t=924.5s: dura 11.9 s; añade un plano o una tarjeta
+  sincronía: plano 122 t=1008.8s: el título «¿Franco dijo que no… o no le dejaron decir que sí?» se va y la voz lo repite al momento: pon la tarjeta como primer plano de la unidad de voz con "lead" para que siga en pantalla mientras se dice
+  sincronía: plano 127 t=1055.3s: dura 12.0 s; añade un plano o una tarjeta
+   133 planos
+== casting: buscando candidatos
+   plano 0 t=0s ai="jobs/hendaya1940/ai_free/ia_14_anden_frontera.jpg" -> 1 candidatos
+   plano 1 t=3s image="jobs/hendaya1940/archivo/img/franco_1940_enc.jpg" -> 1 candidatos
+   plano 2 t=8s ai="jobs/hendaya1940/ai_free/ia_17_tren_alejandose.jpg" -> 1 candidatos
+   plano 3 t=14s ai="jobs/hendaya1940/ai_free/ia_03_manos_pluma_mapas.jpg" -> 1 candidatos
+   plano 4 t=18s ai="jobs/hendaya1940/ai_free/ia_09_despacho_nocturno_madrid.jpg" -> 1 candidatos
+   plano 6 t=34s ai="jobs/hendaya1940/ai_free/ia_07_puerto_sacos_grano.jpg" -> 1 candidatos
+   plano 9 t=52s ai="jobs/hendaya1940/ai_free/ia_11_mujeres_lavando_rio.jpg" -> 1 candidatos
+   plano 10 t=62s ai="jobs/hendaya1940/ai_free/ia_13_locomotora_via_danada.jpg" -> 1 candidatos
+   plano 11 t=66s ai="jobs/hendaya1940/ai_free/ia_05_labrador_bueyes.jpg" -> 1 candidatos
+   plano 12 t=72s ai="jobs/hendaya1940/ai_free/ia_12_comedor_benefico.jpg" -> 1 candidatos
+   plano 13 t=73s ai="jobs/hendaya1940/ai_free/ia_18_mujer_cesta_vacia.jpg" -> 1 candidatos
+   plano 15 t=96s ai="jobs/hendaya1940/ai_free/ia_06_estraperlo_callejon.jpg" -> 1 candidatos
+   plano 17 t=112s ai="jobs/hendaya1940/ai_free/ia_03_manos_pluma_mapas.jpg" -> 1 candidatos
+   plano 20 t=142s ai="jobs/hendaya1940/ai_free/ia_10_telegrafista.jpg" -> 1 candidatos
+   plano 21 t=149s ai="jobs/hendaya1940/ai_free/ia_04_mapa_marruecos_gibraltar.jpg" -> 1 candidatos
+   plano 23 t=161s ai="jobs/hendaya1940/ai_free/ia_21_pasillo_ministerio.jpg" -> 1 candidatos
+   plano 26 t=197s image="jobs/hendaya1940/archivo/img/serrano_himmler_berlin.jpg" -> 1 candidatos
+   plano 29 t=218s ai="jobs/hendaya1940/ai_free/ia_02_salon_tren_espanol.jpg" -> 1 candidatos
+   plano 33 t=256s ai="jobs/hendaya1940/ai_free/ia_14_anden_frontera.jpg" -> 1 candidatos
+   plano 34 t=258s image="jobs/hendaya1940/archivo/img/hitler_franco_anden.jpg" -> 1 candidatos
+   plano 35 t=261s ai="jobs/hendaya1940/ai_free/ia_20_mesa_cena_vagon.jpg" -> 1 candidatos
+   plano 38 t=290s ai="jobs/hendaya1940/ai_free/ia_01_tren_blindado.jpg" -> 1 candidatos
+   plano 39 t=293s ai="jobs/hendaya1940/ai_free/ia_23_vagon_salon_validacion.jpg" -> 1 candidatos
+   plano 42 t=336s ai="jobs/hendaya1940/ai_free/ia_25_despacho_validacion.jpg" -> 1 candidatos
+   plano 45 t=358s image="jobs/hendaya1940/archivo/img/mussolini_ciano_hitler_munich.jpg" -> 1 candidatos
+   plano 47 t=379s ai="jobs/hendaya1940/ai_free/ia_20_mesa_cena_vagon.jpg" -> 1 candidatos
+   plano 48 t=391s ai="jobs/hendaya1940/ai_free/ia_24_estacion_validacion.jpg" -> 1 candidatos
+   plano 50 t=418s ai="jobs/hendaya1940/ai_free/ia_02_salon_tren_espanol.jpg" -> 1 candidatos
+   plano 52 t=431s ai="jobs/hendaya1940/ai_free/ia_27_gibraltar_validacion.jpg" -> 1 candidatos
+   plano 56 t=467s image="jobs/hendaya1940/archivo/img/petain_hitler_montoire.jpg" -> 1 candidatos
+   plano 58 t=485s ai="jobs/hendaya1940/ai_free/ia_03_manos_pluma_mapas.jpg" -> 1 candidatos
+   plano 60 t=497s ai="jobs/hendaya1940/ai_free/ia_04_mapa_marruecos_gibraltar.jpg" -> 1 candidatos
+   plano 62 t=508s ai="jobs/hendaya1940/ai_free/ia_24_estacion_validacion.jpg" -> 1 candidatos
+   plano 64 t=522s ai="jobs/hendaya1940/ai_free/ia_21_pasillo_ministerio.jpg" -> 1 candidatos
+   plano 67 t=541s ai="jobs/hendaya1940/ai_free/ia_09_despacho_nocturno_madrid.jpg" -> 1 candidatos
+   plano 68 t=546s ai="jobs/hendaya1940/ai_free/ia_16_mano_carta.jpg" -> 1 candidatos
+   plano 70 t=562s ai="jobs/hendaya1940/ai_free/ia_15_refugio_alpino.jpg" -> 1 candidatos
+   plano 75 t=605s ai="jobs/hendaya1940/ai_free/ia_20_mesa_cena_vagon.jpg" -> 1 candidatos
+   plano 80 t=642s ai="jobs/hendaya1940/ai_free/ia_19_carretera_pirineos.jpg" -> 1 candidatos
+   plano 82 t=649s ai="jobs/hendaya1940/ai_free/ia_16_mano_carta.jpg" -> 1 candidatos
+   plano 84 t=664s ai="jobs/hendaya1940/ai_free/ia_15_refugio_alpino.jpg" -> 1 candidatos
+   plano 87 t=684s ai="jobs/hendaya1940/ai_free/ia_22_vapor_estrecho.jpg" -> 1 candidatos
+   plano 88 t=691s image="jobs/hendaya1940/archivo/img/canaris.jpg" -> 1 candidatos
+   plano 89 t=700s image="jobs/hendaya1940/archivo/img/mussolini_ciano_hitler_munich.jpg" -> 1 candidatos
+   plano 90 t=713s ai="jobs/hendaya1940/ai_free/ia_17_tren_alejandose.jpg" -> 1 candidatos
+   plano 93 t=750s ai="jobs/hendaya1940/ai_free/ia_21_pasillo_ministerio.jpg" -> 1 candidatos
+   plano 96 t=773s ai="jobs/hendaya1940/ai_free/ia_09_despacho_nocturno_madrid.jpg" -> 1 candidatos
+   plano 98 t=800s ai="jobs/hendaya1940/ai_free/ia_13_locomotora_via_danada.jpg" -> 1 candidatos
+   plano 100 t=814s ai="jobs/hendaya1940/ai_free/ia_19_carretera_pirineos.jpg" -> 1 candidatos
+   plano 101 t=820s image="jobs/hendaya1940/archivo/img/petain_hitler_montoire.jpg" -> 1 candidatos
+   plano 102 t=830s ai="jobs/hendaya1940/ai_free/ia_02_salon_tren_espanol.jpg" -> 1 candidatos
+   plano 103 t=841s ai="jobs/hendaya1940/ai_free/ia_06_estraperlo_callejon.jpg" -> 1 candidatos
+   plano 105 t=850s ai="jobs/hendaya1940/ai_free/ia_08_oficiales_maqueta_gibraltar.jpg" -> 1 candidatos
+   plano 109 t=881s ai="jobs/hendaya1940/ai_free/ia_18_mujer_cesta_vacia.jpg" -> 1 candidatos
+   plano 111 t=902s ai="jobs/hendaya1940/ai_free/ia_10_telegrafista.jpg" -> 1 candidatos
+   plano 112 t=913s ai="jobs/hendaya1940/ai_free/ia_19_carretera_pirineos.jpg" -> 1 candidatos
+   plano 113 t=925s ai="jobs/hendaya1940/ai_free/ia_22_vapor_estrecho.jpg" -> 1 candidatos
+   plano 117 t=976s ai="jobs/hendaya1940/ai_free/ia_16_mano_carta.jpg" -> 1 candidatos
+   plano 121 t=1004s ai="jobs/hendaya1940/ai_free/ia_14_anden_frontera.jpg" -> 1 candidatos
+   plano 123 t=1017s ai="jobs/hendaya1940/ai_free/ia_17_tren_alejandose.jpg" -> 1 candidatos
+   plano 125 t=1032s image="jobs/hendaya1940/archivo/img/hitler_franco_saludo.jpg" -> 1 candidatos
+   plano 127 t=1055s ai="jobs/hendaya1940/ai_free/ia_12_comedor_benefico.jpg" -> 1 candidatos
+   plano 128 t=1067s ai="jobs/hendaya1940/ai_free/ia_23_vagon_salon_validacion.jpg" -> 1 candidatos
+   plano 129 t=1075s ai="jobs/hendaya1940/ai_free/ia_22_vapor_estrecho.jpg" -> 1 candidatos
+   plano 131 t=1090s image="jobs/hendaya1940/archivo/img/franco_1940_enc.jpg" -> 1 candidatos
+FIN CASTING: 11 hojas, 65 planos con material

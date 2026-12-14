@@ -136,7 +136,7 @@
      "at": "El 23 de octubre"
     },
     {
-     "image": "jobs/hendaya1940/archivo/img/franco_reus.jpg",
+     "image": "jobs/hendaya1940/archivo/img/franco_1940_enc.jpg",
      "at": "Francisco Franco y Adolf",
      "lt": [
       "Francisco Franco",
@@ -512,13 +512,12 @@
      "lt_at": 0.4
     },
     {
-     "image": "jobs/hendaya1940/archivo/img/ribbentrop_cara.jpg",
-     "at": "El 16 de septiembre",
-     "lt": [
-      "Joachim von Ribbentrop",
-      "Ministro de Exteriores alemán"
-     ],
-     "lt_at": 0.4
+     "card": {
+      "type": "ficha",
+      "name": "Joachim von Ribbentrop",
+      "role": "Ministro de Exteriores alemán"
+     },
+     "at": "El 16 de septiembre"
     },
     {
      "card": {
@@ -1045,13 +1044,12 @@
      "at": "Aquí está el nudo"
     },
     {
-     "image": "jobs/hendaya1940/archivo/img/petain.jpg",
-     "at": "Y Francia, derrotada",
-     "lt": [
-      "Philippe Pétain",
-      "Mariscal · jefe del régimen de Vichy"
-     ],
-     "lt_at": 0.4
+     "card": {
+      "type": "ficha",
+      "name": "Philippe Pétain",
+      "role": "Mariscal · jefe del régimen de Vichy"
+     },
+     "at": "Y Francia, derrotada"
     },
     {
      "image": "jobs/hendaya1940/archivo/img/petain_hitler_montoire.jpg",

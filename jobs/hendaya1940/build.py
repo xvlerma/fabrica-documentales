@@ -35,7 +35,7 @@ ROJO = [170, 60, 50]; AZUL = [88, 128, 176]
 def lt(n, r): return dict(lt=[n, r], lt_at=0.4)
 # ---------- planos por tramo de voz (ancla = texto que se oye al empezar el plano) ----------
 U = {
- 1: [A('14_anden_frontera', 'El 23 de octubre'), L('franco_reus', 'Francisco Franco y Adolf', **lt('Francisco Franco', 'Jefe del Estado español')),
+ 1: [A('14_anden_frontera', 'El 23 de octubre'), L('franco_1940_enc', 'Francisco Franco y Adolf', **lt('Francisco Franco', 'Jefe del Estado español')),
      A('17_tren_alejandose', 'Después, España no entró'),
      A('03_manos_pluma_mapas', 'La versión de siempre'), A('09_despacho_nocturno_madrid', 'Pero los documentos'),
      quote('¿Dijo Franco que no, o fue Hitler quien no quiso pagar?', 'La pregunta de este documental', '¿Dijo Franco que no'),
@@ -56,7 +56,7 @@ U = {
      quote('No beligerancia', 'Fórmula del régimen en 1940 · en la práctica, a punto de entrar', 'no beligerancia')],
  4: [ficha('Ramón Serrano Suñer', 'Cuñado de Franco · ministro de Exteriores desde el 18-10-1940', 'Incluso hay un cambio'),
      L('serrano_himmler_berlin', 'En septiembre, Franco', **lt('Ramón Serrano Suñer', 'Enviado de Franco a Berlín · septiembre de 1940')),
-     L('ribbentrop_cara', 'El 16 de septiembre', **lt('Joachim von Ribbentrop', 'Ministro de Exteriores alemán')),
+     ficha('Joachim von Ribbentrop', 'Ministro de Exteriores alemán', 'El 16 de septiembre'),
      versus('Dos lecturas de lo mismo', 'Alemania', 'España', 'Alemania ve las peticiones', ll=['Peticiones excesivas'], lr=['Promesas vagas']),
      A('02_salon_tren_espanol', 'De esa tensión'),
      lista('Primera pregunta, respondida', [['España necesita', 'comida y petróleo'], ['Franco quiere', 'territorio']], 'Primera pregunta, respondida')],
@@ -80,7 +80,7 @@ U = {
      A('27_gibraltar_validacion', 'Franco pide Gibraltar'),
      lista('Lo que pedía Franco', [['Gibraltar', 'británico'], ['Marruecos francés', 'territorio de Francia'], ['Orán', 'norte de África'], ['Río de Oro y Guinea', 'ampliación'], ['Trigo', 'unas 100.000 toneladas']], 'Pero Franco pide más'),
      versus('El nudo', 'Franco quiere', 'Hitler necesita', 'Aquí está el nudo', ll=['El Marruecos francés'], lr=['Mantener el acuerdo con Vichy']),
-     L('petain', 'Y Francia, derrotada', **lt('Philippe Pétain', 'Mariscal · jefe del régimen de Vichy')),
+     ficha('Philippe Pétain', 'Mariscal · jefe del régimen de Vichy', 'Y Francia, derrotada'),
      L('petain_hitler_montoire', 'Al día siguiente')],
  10: [ficha('Serrano Suñer', 'Alemania no puede disponer de un territorio que no ocupa', 'Serrano resumió')],
  11: [A('03_manos_pluma_mapas', 'Hitler y Ribbentrop'), quote('Sin promesa por escrito, Franco no entra', 'Resumen del nudo', 'Y sin esa promesa')],

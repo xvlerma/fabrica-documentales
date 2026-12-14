@@ -192,7 +192,7 @@
     },
     {
      "ai": "jobs/hendaya1940/ai_free/ia_07_puerto_sacos_grano.jpg",
-     "at": "En este documental"
+     "at": "con los diarios"
     },
     {
      "card": {
@@ -1290,11 +1290,7 @@
    "url": "jobs/hendaya1940/voces/v15.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "¿Habrías prometido por escrito el Marruecos francés a Franco, sabiendo que era de Vichy?",
-      "attrib": "Pregunta para los comentarios · respóndela abajo"
-     },
+     "ai": "jobs/hendaya1940/ai_free/ia_20_mesa_cena_vagon.jpg",
      "at": "Y aquí quiero hacerte"
     }
    ],
@@ -1311,7 +1307,11 @@
    "url": "jobs/hendaya1940/voces/v15.mp3",
    "shots": [
     {
-     "ai": "jobs/hendaya1940/ai_free/ia_20_mesa_cena_vagon.jpg",
+     "card": {
+      "type": "quote",
+      "text": "¿Habrías prometido por escrito el Marruecos francés a Franco, sabiendo que era de Vichy?",
+      "attrib": "Pregunta para los comentarios · respóndela abajo"
+     },
      "at": "Si hubieras sido Hitler"
     },
     {

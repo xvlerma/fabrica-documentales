@@ -1,29 +1,40 @@
 {
  "tema": {
-  "decision": "Impuesto por Joaquín (adenda C, 16-dic)",
-  "fecha": "2026-12-16"
+  "origen": "Impuesto por Joaquín (adenda C, 16-dic-2026)",
+  "comparacion": "Tema asignado; se optimiza el enfoque (a favor de Conde con límites legales).",
+  "alternativa_otro_genero": "No aplica: tema impuesto."
  },
  "duracion": {
-  "objetivo_min": [],
-  "fundamento": "",
-  "material": "",
-  "formato": "",
-  "comparables": "",
-  "voz_estimada_min": null,
-  "final_estimado_min": null,
+  "objetivo_min": [
+   14,
+   16
+  ],
+  "fundamento": "Promesa: pregunta de investigación con siete pistas y contrapunto. El material verificado cubre unos 14-16 min sin relleno (sin clips externos; las entrevistas solo como fuente). Se queda por debajo de la franja 18-21 min de la adenda: se prefiere no añadir relleno (FASE0: no alargar para alcanzar umbral). Si Joaquín prefiere 18-21, hay que ampliar pistas con más fuentes primarias.",
+  "material": "Bloque 0 verificado, 3 informes, documentos primarios públicos (BOE, Diario de Sesiones, ONU, TC).",
+  "formato": "Investigación sin clips externos, 5-6 voces.",
+  "comparables": "informe_uco; mejores del canal 18-21 min (adenda B).",
+  "voz_estimada_min": 11.5,
+  "final_estimado_min": 14.5,
   "monetizacion": {
-   "disponible": null,
-   "nota": ""
+   "disponible": false,
+   "nota": "YPP rechazado el 16-dic; apelación en curso. No se añade relleno para umbrales."
   },
-  "fecha": "",
+  "fecha": "2026-12-17",
   "responsables": [
    "Guion",
    "Estrategia"
   ]
  },
  "autorizacion": {
-  "proveedores": {},
-  "publicacion": ""
+  "proveedores": {
+   "elevenlabs": {
+    "autorizado": true,
+    "alcance": "voces de este episodio, ~11.000 caracteres, 1 toma",
+    "fecha": "2026-12-17",
+    "fuente": "Joaquín: «hazlo todo ya hasta el final», 17-dic 00:08"
+   }
+  },
+  "publicacion": "NO programar ni publicar hasta orden expresa de Joaquín (17-dic 00:08)."
  },
  "revision_cruzada": {
   "atribucion": "",

@@ -158,7 +158,7 @@ U = {
  29: [(0, 1, C(lista('Conclusiones de la comisión (unanimidad)', [['1', 'La intervención estaba justificada'], ['2', 'La culpa principal: la gestión']]))), (1, 0, A('consejo_banco')),
       (2, 0, A('hemiciclo_1994')), (3, 0, L('congreso'))],
  30: [(0, 0, A('juzgado_pasillo', kw='23 DE DICIEMBRE DE 1994', kw_at=0.3, kw_dur=2.4)), (0, 1, C(ficha('Juez García-Castellón', 'Envía a Mario Conde a prisión'))), (0, 2, A('celda_prision')),
-      (1, 0, A('mujer_prision', kw='2 DE ENERO', kw_at=0.3, kw_dur=2.0)), (2, 2, C(counter(90, 'minutos de visita'))), (3, 0, A('mujer_prision')), (4, 0, A('amanecer_salida')), (4, 1, C(ficha('2.000 millones de pesetas', 'Fianza para salir de prisión'))), (4, 2, C(ficha('Lourdes Arroyo', 'La próxima vez, será ella quien denuncie')))],
+      (1, 0, A('mujer_prision', kw='2 DE ENERO', kw_at=0.3, kw_dur=2.0)), (2, 2, C(counter(90, 'minutos de visita'))), (3, 0, A('mujer_prision')), (4, 0, A('amanecer_salida')), (4, 2, C(ficha('Lourdes Arroyo', 'La próxima vez, será ella quien denuncie')))],
  31: [(0, 0, A('zurich_banco', kw='JULIO DE 1990', kw_at=0.3, kw_dur=2.0)), (0, 1, C(counter(600, 'millones de pesetas pagados por Banesto'))),
       (0, 3, C(lista('Dos preguntas', [['1', '¿Qué recibió Banesto a cambio?'], ['2', '¿Dónde acabó el dinero?']]))), (1, 0, A('sala_juicio')), (2, 3, A('extracto_antiguo'))],
  32: [(0, 0, A('juzgado_pasillo', kw='22 DE DICIEMBRE DE 2000', kw_at=0.2, kw_dur=2.2))],

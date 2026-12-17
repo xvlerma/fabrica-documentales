@@ -158,7 +158,7 @@ U = {
  29: [(0, 1, C(lista('Conclusiones de la comisión (unanimidad)', [['1', 'La intervención estaba justificada'], ['2', 'La culpa principal: la gestión']]))), (1, 0, A('consejo_banco')),
       (2, 0, A('hemiciclo_1994')), (3, 0, L('congreso'))],
  30: [(0, 0, A('juzgado_pasillo', kw='23 DE DICIEMBRE DE 1994', kw_at=0.3, kw_dur=2.4)), (0, 1, C(ficha('Juez García-Castellón', 'Envía a Mario Conde a prisión'))), (0, 2, A('celda_prision')),
-      (1, 0, A('mujer_prision', kw='2 DE ENERO', kw_at=0.3, kw_dur=2.0)), (2, 2, C(counter(90, 'minutos de visita'))), (3, 0, A('mujer_prision')), (4, 0, A('amanecer_salida')), (4, 1, C(counter(2000, 'millones de pesetas de fianza'))), (4, 2, C(ficha('Lourdes Arroyo', 'La próxima vez, será ella quien denuncie')))],
+      (1, 0, A('mujer_prision', kw='2 DE ENERO', kw_at=0.3, kw_dur=2.0)), (2, 2, C(counter(90, 'minutos de visita'))), (3, 0, A('mujer_prision')), (4, 0, A('amanecer_salida')), (4, 1, C(ficha('2.000 millones de pesetas', 'Fianza para salir de prisión'))), (4, 2, C(ficha('Lourdes Arroyo', 'La próxima vez, será ella quien denuncie')))],
  31: [(0, 0, A('zurich_banco', kw='JULIO DE 1990', kw_at=0.3, kw_dur=2.0)), (0, 1, C(counter(600, 'millones de pesetas pagados por Banesto'))),
       (0, 3, C(lista('Dos preguntas', [['1', '¿Qué recibió Banesto a cambio?'], ['2', '¿Dónde acabó el dinero?']]))), (1, 0, A('sala_juicio')), (2, 3, A('extracto_antiguo'))],
  32: [(0, 0, A('juzgado_pasillo', kw='22 DE DICIEMBRE DE 2000', kw_at=0.2, kw_dur=2.2))],
@@ -344,15 +344,7 @@ job = dict(id=JID,
            theme={'base': 'guerra_moderna', 'grade': 'neutro', 'dim': [158, 158, 150]},
            music={k: v for k, v in cs['music'].items() if k != 'clima'}, audio=cs['audio'], tempo=1.0, parts=4, codec='hevc', max_kbps=750, audio_kbps='112k',
            intro=['assets/intro/docuvox.mp4'], seed=1993, seguro=True, chapters=chapters, units=units)
-EV = []
-for u in units:
-    for sh in u.get('shots', []):
-        if sh.get('lt') and sh.get('image'):
-            nm = os.path.basename(sh['image'])[:-4]; f = json.load(open(os.path.join(HERE, 'archivo', 'img', nm + '.json'), encoding='utf-8'))
-            e = dict(recurso=sh['image'], rotulo=sh['lt'][0], subtitulo=sh['lt'][1], contexto=sh.get('at', ''), estado='verificada', ficha=sh['image'][:-4] + '.json',
-                     fecha=f.get('fecha_obra', ''), acredita=f"Commons: «{f.get('title', '')}» ({f.get('credit', '')}, {f.get('license', '')}); la ficha identifica a la persona; comprobado en hoja de contacto 17-12-2026.")
-            if e not in EV: EV.append(e)
-json.dump(EV, open(os.path.join(HERE, 'rotulos_evidencia.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+# rotulos_evidencia.json se mantiene a mano (identidad contrastada con ficha e imagen); build.py no lo escribe
 if os.environ.get('RERENDER'): job['permitir_rerender'] = os.environ['RERENDER']
 json.dump(job, open(os.path.join(HERE, 'job.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 Ns = [u for u in units if u['k'] == 'N']

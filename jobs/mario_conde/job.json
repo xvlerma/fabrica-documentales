@@ -8,7 +8,7 @@
   "version_mitad": "larga",
   "cierre": false,
   "tiempos": {
-   "mitad": 1494.4
+   "mitad": 1498.9
   },
   "clip_larga": "assets/recordatorio/larga.mov",
   "audio_larga": "jobs/mario_conde/voces/recordatorio_larga.mp3",
@@ -17,7 +17,7 @@
  },
  "title": "Mario Conde: de banquero de oro a la cárcel (documental completo)",
  "channel": "DocuVox",
- "stage": "render",
+ "stage": "cast",
  "perfil": "editorial",
  "align": true,
  "align_model": "small",
@@ -97,91 +97,91 @@
  "seguro": true,
  "chapters": [
   {
-   "unit": 1,
+   "unit": 2,
    "title": "De banquero de oro a la cárcel"
   },
   {
-   "unit": 6,
+   "unit": 7,
    "title": "Prólogo"
   },
   {
-   "unit": 16,
+   "unit": 17,
    "title": "El primero de la lista"
   },
   {
-   "unit": 36,
+   "unit": 37,
    "title": "Dos ventas"
   },
   {
-   "unit": 54,
+   "unit": 55,
    "title": "El presidente de treinta y nueve años"
   },
   {
-   "unit": 70,
+   "unit": 71,
    "title": "El banco que ganaba el Tour"
   },
   {
-   "unit": 91,
+   "unit": 92,
    "title": "El vigilante"
   },
   {
-   "unit": 107,
+   "unit": 108,
    "title": "El hombre que entró en agosto"
   },
   {
-   "unit": 128,
+   "unit": 129,
    "title": "Los siete días"
   },
   {
-   "unit": 166,
+   "unit": 167,
    "title": "El fax de Nueva York"
   },
   {
-   "unit": 185,
+   "unit": 186,
    "title": "El veintiocho"
   },
   {
-   "unit": 205,
+   "unit": 206,
    "title": "Seiscientos cinco mil millones"
   },
   {
-   "unit": 219,
+   "unit": 220,
    "title": "Noventa y cinco pesetas"
   },
   {
-   "unit": 242,
+   "unit": 243,
    "title": "La cuenta de Botín"
   },
   {
-   "unit": 262,
+   "unit": 263,
    "title": "El sistema"
   },
   {
-   "unit": 282,
+   "unit": 283,
    "title": "Noventa minutos con Lourdes"
   },
   {
-   "unit": 290,
+   "unit": 291,
    "title": "La cuenta de Zúrich"
   },
   {
-   "unit": 301,
+   "unit": 302,
    "title": "Veinte años"
   },
   {
-   "unit": 315,
+   "unit": 316,
    "title": "Volver"
   },
   {
-   "unit": 333,
+   "unit": 334,
    "title": "La fecha del dinero"
   },
   {
-   "unit": 344,
+   "unit": 345,
    "title": "Lo que queda de aquellos siete días"
   },
   {
-   "unit": 354,
+   "unit": 355,
    "title": "La silla"
   }
  ],
@@ -190,6 +190,19 @@
    "k": "B",
    "track": "tension",
    "offset": 0.0
+  },
+  {
+   "k": "M",
+   "secs": 4.5,
+   "shots": [
+    {
+     "card": {
+      "type": "title",
+      "title": "Mario Conde",
+      "sub": "De banquero de oro a la cárcel"
+     }
+    }
+   ]
   },
   {
    "k": "N",
@@ -8362,6 +8375,5 @@
     4.243
    ]
   }
- ],
- "permitir_rerender": "V5.3: Joaquín pide cambiar la música de capítulos (Pianinni tapaba la voz) por una más suave y más baja"
+ ]
 }

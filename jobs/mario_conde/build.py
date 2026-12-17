@@ -401,8 +401,11 @@ for n in ORDEN:
             tramos[lo:hi + 1] = [[tramos[lo][0], round(tramos[hi][0] + tramos[hi][1] - tramos[lo][0], 3)]]
             texts[lo:hi + 1] = [texto(grupos[lo])]; k = 0; continue
         k += 1
+    if n == ORDEN[0]:  # 17-12: Joaquín pide una pantalla con el título entre la intro del canal y el contenido
+        tr, off = MUS[n]; units.append(dict(k='B', track=tr, offset=off))
+        units.append(dict(k='M', secs=4.5, shots=[C(dict(type='title', title='Mario Conde', sub='De banquero de oro a la cárcel'))])); t_acc += 4.5
     if n in RESP: units.append(dict(k='M', **RESP[n])); t_acc += RESP[n]['secs']
-    if n in MUS: tr, off = MUS[n]; units.append(dict(k='B', **({'track': tr} if tr else {}), **({'offset': off} if off is not None else {})))
+    if n in MUS and n != ORDEN[0]: tr, off = MUS[n]; units.append(dict(k='B', **({'track': tr} if tr else {}), **({'offset': off} if off is not None else {})))
     if n in TIT: chapters.append(dict(unit=len(units), title=TIT[n]))
     if n == 20: T_REC = t_acc
     for gi_, (g, (ta, td), txt, sh) in enumerate(zip(grupos, tramos, texts, asign)):

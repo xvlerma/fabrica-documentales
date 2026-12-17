@@ -11,7 +11,8 @@ stage = sys.argv[1] if len(sys.argv) > 1 else "render"
 J = lambda f: json.load(open(os.path.join(HERE, f), encoding='utf-8'))
 V = {x['n']: x for x in J('v51/voz_textos_v51.json')}
 for x in J('v51/extra_v51.json'): V[x['n']] = x
-ORDEN = J('v51/orden_v51.json')['orden']
+for x in J('v51/gancho_v52.json'): V[x['n']] = x   # gancho nuevo (V5.2): de banquero de oro a la cárcel
+ORDEN = [50, 51, 52] + [n for n in J('v51/orden_v51.json')['orden'] if n != 0]
 PS = {n: [p.strip() for p in V[n]['texto'].split('\n') if p.strip()] for n in V}
 QC = J('ai/qc_lote.json')['aprobadas']
 ERR = []
@@ -42,7 +43,7 @@ def CONDE(cargo='Presidente de Banesto · 1987-1993'):
     return C(ficha('Mario Conde', cargo))
 def C(card, **kw): return dict(card=card, **kw)
 def ficha(name, role): return dict(type='ficha', name=name, role=role)
-def lista(header, items): return dict(type='list', header=header, items=items)
+def lista(header, items): return dict(type='list', header=header, items=items, anim='rapida')
 def versus(title, l, r, cl=None, cr=None, ll=(), lr=()): return dict(type='versus', title=title, left=dict(name=l, lines=list(ll), color=cl or ROJO), right=dict(name=r, lines=list(lr), color=cr or AZUL))
 def counter(to, label): return dict(type='counter', to=to, label=label)
 def tline(header, ev): return dict(type='timeline', header=header, events=ev, anim='rapida')
@@ -53,11 +54,14 @@ FUENTE_TC = 'Tribunal de Cuentas · informe de fiscalización (BOE, 1999)'
 
 # Cada unidad: lista de (párrafo, frase | ancla literal, plano), en orden del guion.
 U = {
- 0: [(0, 0, A('notario_sobre', kw='MADRID · 25 DE ABRIL DE 1994', kw_at=0.4, kw_dur=3.0)), (0, 2, A('hoja_sin_firma')),
-     (1, 1, C(counter(762, 'pesetas por acción · oferta del Santander'))), (1, 3, P('botin', 'Emilio Botín', 'Presidente del Banco Santander')),
-     (1, 4, L('banco_de_espana_cibeles')), (2, 1, A('fax_nueva_york')), (2, 2, P('rojo_1996', 'Luis Ángel Rojo', 'Gobernador del Banco de España')),
-     (3, 0, CONDE()), (4, 0, C(versus('Dos papeles', 'Una firma', 'Una carta', cl=AZUL, cr=ROJO, ll=['Botín · abril de 1994', 'se dio por buena'], lr=['Conde · diciembre de 1993', 'no bastó']))),
-     (4, 2, A('banco_espana_noche'))],
+ 50: [(0, 0, L('banesto_equitativa', kw='MADRID · 1987', kw_at=0.3, kw_dur=2.2)), (0, 'El banquero más joven', C(counter(39, 'años · presidente de Banesto'))),
+      (0, 'Portadas de revista', A('periodicos_kiosko')), (0, 'El Rey presidiendo', L('paraninfo_complutense')), (0, 'Y la prensa especulando', A('rueda_prensa')),
+      (0, 'Lo tenía todo', L('conde_felipe_escamez_1988')), (0, 'Y entonces, en solo una semana', A('silla_vacia'))],
+ 51: [(0, 0, A('telediario_salon', kw='28 DE DICIEMBRE DE 1993', kw_at=0.2, kw_dur=2.4)), (0, 'su presidente, Mario Conde', P('conde_moncloa_1988', 'Mario Conde', 'Presidente de Banesto · 1987-1993')),
+      (0, 'Las acciones del banco', A('bolsa_suspendida'))],
+ 52: [(0, 0, A('celda_prision', kw='ALCALÁ-MECO · DICIEMBRE DE 1994', kw_at=0.3, kw_dur=2.6)), (0, 'Treinta años más tarde', A('libro_sistema')),
+      (0, '¿Cayó por sus cuentas', C(versus('¿Por qué cayó?', 'Sus cuentas', 'El poder', cl=AZUL, cr=ROJO, ll=['la versión oficial'], lr=['la versión de Conde']))),
+      (0, 'La versión oficial', L('banco_de_espana_cibeles')), (0, 'Con los papeles en la mano', A('extracto_antiguo'))],
  1: [(0, 0, A('opositor_biblioteca', kw='VERANO DE 1973', kw_at=0.3, kw_dur=2.4)), (0, 1, A('imprenta_boe')), (0, 3, C(ficha('Mario Conde Conde', 'Número 1 · Abogados del Estado · 24 años'))),
      (1, 0, L('tui_catedral', kw='TUI · PONTEVEDRA', kw_at=0.3, kw_dur=2.2)), (1, 1, A('tui_mino')), (1, 2, A('tren_madrid')), (1, 'Derecho en Deusto', A('deusto_estudiantes')),
      (2, 4, A('abogado_estado_1975')), (2, 1, C(lista('Lo que decidió su padre', [['Colegio', 'ciencias'], ['Carrera', 'Derecho, en Deusto'], ['Después', 'oposiciones a abogado del Estado']]))),
@@ -80,8 +84,8 @@ U = {
  6: [(0, 0, L('indurain_tour_1994', lt=['Miguel Induráin · Tour de Francia 1994', 'Commons · CC BY-SA 2.0'])), (0, 1, A('ciclista_puerto')),
      (1, 0, A('sucursal_1993')), (1, 1, C(lista('Corporación industrial', [['Años buenos', 'más poder para el presidente'], ['Recesión', 'créditos impagados y acciones que caen']]))),
      (2, 0, A('calculadora_balance')), (3, 0, C(ficha('6 de junio de 1993', 'Felipe González gana sin mayoría absoluta'))), (3, 1, P('felipe_gonzalez_1983', 'Felipe González', 'Presidente del Gobierno · 1982-1996')),
-     (3, 2, A('paraninfo_honoris')), (4, 2, C(quote('«Sociedad civil y poder político»'))), (6, 0, A('inspector_libros')), (6, 1, A('paraninfo_honoris'))],
- 49: [(0, 1, C(lista('Sus amistades, según Vozpópuli', [['Adolfo Suárez', 'expresidente'], ['Jesús Polanco', 'editor'], ['Juan Carlos I', 'Rey']]))),
+     (3, 2, L('paraninfo_complutense', kw='PARANINFO · UNIVERSIDAD COMPLUTENSE', kw_at=0.3, kw_dur=2.4)), (3, 3, A('paraninfo_honoris')), (4, 2, C(quote('«Sociedad civil y poder político»'))), (6, 0, A('inspector_libros')), (6, 1, A('paraninfo_honoris'))],
+ 49: [(0, 'el editor Jesús Polanco', P('polanco', 'Jesús de Polanco', 'Editor · fundador del Grupo PRISA')), (0, 1, C(lista('Sus amistades, según Vozpópuli', [['Adolfo Suárez', 'expresidente'], ['Jesús Polanco', 'editor'], ['Juan Carlos I', 'Rey']]))),
       (0, 2, P('felipe_gonzalez_1996', 'Felipe González', 'Presidente del Gobierno')), (0, 'y que había quien', C(ficha('Prensa extranjera', 'Conde, cada vez más cerca del Rey'))), (0, 3, C(versus('Ojo', 'Percepción', 'Hecho', cl=AMB, cr=AZUL, ll=['lo que se decía'], lr=['lo que consta'])))],
  43: [(0, 1, C(counter(110, 'bancos en España · finales de 1977'))), (0, 2, C(counter(51, 'bancos con problemas de solvencia en seis años'))), (0, 3, A('crisis_80')),
       (0, 4, C(ficha('Fondo de Garantía de Depósitos', 'Nace de la crisis bancaria de 1977-1983'))), (0, 6, C(ficha('1983', 'El Estado expropia Rumasa'))),
@@ -113,7 +117,7 @@ U = {
  46: [(0, 1, C(versus('La tesis del pacto', 'Confirmación', 'Desmentido', cl=AZUL, cr=ROJO, ll=['ningún testigo ni documento'], lr=['tampoco']))),
       (0, 2, P('felipe_gonzalez_1983', 'Felipe González', 'Presidente del Gobierno')), (0, 3, C(ficha('Lunes 27 de diciembre', 'González y Aznar hablan del problema (El País)')))],
  11: [(0, 0, A('periodicos_kiosko', kw='30 DE DICIEMBRE DE 1993', kw_at=0.2, kw_dur=2.4))],
- 12: [(0, 0, A('fax_nueva_york')), (0, 2, C(versus('La carta de Morgan', 'Versión 1', 'Versión 2', cl=AZUL, cr=ROJO, ll=['completar la ampliación'], lr=['retirar el apoyo (El País)']))),
+ 12: [(1, 'un diputado le recordó', L('congreso_fachada')), (1, 'enviada al Congreso de los Estados Unidos', A('firma_documento')), (0, 0, A('fax_nueva_york')), (0, 2, C(versus('La carta de Morgan', 'Versión 1', 'Versión 2', cl=AZUL, cr=ROJO, ll=['completar la ampliación'], lr=['retirar el apoyo (El País)']))),
       (1, 1, A('comision_congreso')), (1, 3, C(lista('Demasiadas cartas', [['Febrero', 'al Congreso de EE. UU.'], ['28 de enero', 'según el Diario de Sesiones'], ['27 de diciembre', 'la del fax']]))),
       (2, 0, CONDE('Ante el Congreso · 1994'))],
  13: [(0, 0, C(quote('«Lo mejor para Banesto, sus accionistas y el sistema financiero»')))],
@@ -155,7 +159,7 @@ U = {
  27: [(0, 0, A('libro_sistema', kw='SEPTIEMBRE DE 1994', kw_at=0.3, kw_dur=2.2)), (0, 3, C(lista('La tesis de «El sistema»', [['Dinero', ''], ['Medios', ''], ['Política', '']]))),
       (1, 1, CONDE()), (2, 0, A('periodicos_kiosko')), (3, 0, A('hemiciclo_1994', kw='OCTUBRE DE 1994 · CONGRESO', kw_at=0.3, kw_dur=2.4))],
  28: [(0, 0, C(quote('«Hubo irregularidades en la intervención»')))],
- 29: [(0, 1, C(lista('Conclusiones de la comisión (unanimidad)', [['1', 'La intervención estaba justificada'], ['2', 'La culpa principal: la gestión']]))), (1, 0, A('consejo_banco')),
+ 29: [(2, 'Y la diputada socialista', C(ficha('Mercedes Aroz', 'Diputada socialista: la carta no comprometía dinero de Morgan'))), (3, 'Pero que los gestores', A('inspector_libros')), (0, 1, C(lista('Conclusiones de la comisión (unanimidad)', [['1', 'La intervención estaba justificada'], ['2', 'La culpa principal: la gestión']]))), (1, 0, A('consejo_banco')),
       (2, 0, A('hemiciclo_1994')), (3, 0, L('congreso'))],
  30: [(0, 0, A('juzgado_pasillo', kw='23 DE DICIEMBRE DE 1994', kw_at=0.3, kw_dur=2.4)), (0, 1, C(ficha('Juez García-Castellón', 'Envía a Mario Conde a prisión'))), (0, 2, A('celda_prision')),
       (1, 0, A('mujer_prision', kw='2 DE ENERO', kw_at=0.3, kw_dur=2.0)), (2, 2, C(counter(90, 'minutos de visita'))), (3, 0, A('mujer_prision')), (4, 0, A('amanecer_salida')), (4, 2, C(ficha('Lourdes Arroyo', 'La próxima vez, será ella quien denuncie')))],
@@ -183,10 +187,36 @@ U = {
       (2, 0, C(lista('¿Había que echarle así?', [['No está demostrado', ''], ['Carta de Morgan', 'hubo apoyo, no prueba que cubriera todo']]))),
       (3, 0, A('reunion_domicilio')), (4, 0, A('santander_ciudad')), (4, 3, C(lista('Tres momentos', [['1', 'reuniones previas'], ['2', 'directivo en la administración'], ['3', 'compra']]))),
       (5, 1, L('tribunal_supremo')), (5, 2, L('onu_ginebra_xix')), (5, 4, C(quote('Las tres cosas son verdad a la vez.')))],
- 42: [(0, 0, A('silla_vacia', kw='29 DE DICIEMBRE DE 1993', kw_at=0.3, kw_dur=2.4)), (0, 1, P('saenz', 'Alfredo Sáenz', 'Presidente de Banesto')), (0, 2, A('cola_depositantes')),
+ 42: [(4, '¿qué podía haber firmado', C(quote('¿Qué podía haber firmado alguien aquella noche para que Conde siguiera siendo presidente?'))), (5, 'Esa respuesta', C(quote('Esa respuesta hay que pedírsela a quienes podían aceptar la firma.'))), (0, 0, A('silla_vacia', kw='29 DE DICIEMBRE DE 1993', kw_at=0.3, kw_dur=2.4)), (0, 1, P('saenz', 'Alfredo Sáenz', 'Presidente de Banesto')), (0, 2, A('cola_depositantes')),
       (1, 0, CONDE('Presidente de Banesto · 1987-1993')), (2, 0, A('tui_mino')), (2, 1, A('reunion_domicilio')), (3, 0, A('banco_espana_noche')),
       (4, 1, A('despacho_gobernador', kw='LUNES 27 DE DICIEMBRE', kw_at=0.3, kw_dur=2.2)), (5, 0, A('silla_vacia'))],
 }
+
+# refuerzos V5.2 (tramos que se quedaban largos)
+EXTRA = {
+ 43: [(0, 'Rubio deja el cargo', C(ficha('Caso Ibercorp · 1992', 'Mariano Rubio deja el Banco de España'))), (1, 'Pero es un hecho', C(ficha('Un hecho', 'El supervisor de Banesto acabó bajo sospecha')))],
+ 8: [(0, 'La otra, una cronología', C(ficha('El País', 'Cronología · marzo de 1994'))), (0, 'Ninguna de las dos es un acta', C(quote('Ninguna de las dos es un acta.')))],
+ 22: [(0, 'Esta segunda es justo', C(ficha('La cartera industrial', 'Lo que Conde considera más discutible'))), (2, 'Y una crónica de enero', C(ficha('Enero de 1994', 'Crónica basada en el acta de la Inspección'))),
+      (2, 'El banco no podía sacar', C(counter(250, 'millones: por debajo, sin imagen fiable del riesgo'))),
+      (2, 'Es un problema para la dirección', C(versus('Un problema doble', 'Dirección', 'Supervisor', cl=AZUL, cr=ROJO, ll=['no controlaba lo que acumulaba'], lr=['trabajaba con el mismo error'])))],
+ 23: [(0, '¿Habría salvado Banesto?', C(quote('¿Habría salvado Banesto?')))],
+ 27: [(1, 'Quizá esa sea la lección', C(ficha('La lección más amarga', 'Cuánto vale la amistad del poder'))), (2, 'El siete de septiembre', C(ficha('7 de septiembre de 1994', 'El País: «decepcionante»'))), (2, '¿Campaña?', C(quote('¿Campaña?')))],
+ 29: [(0, 'La culpa principal era de la gestión', C(lista('La culpa, según la comisión', [['Poder', 'concentrado en el presidente'], ['Crédito', 'sin control'], ['Contabilidad', 'normas incumplidas']]))),
+      (0, 'Y fijó una fecha', C(ficha('Final de 1989', 'Banesto estaba saneado, según la comisión'))), (1, 'Antes, los propios accionistas', C(counter(98, '% de los votos: los accionistas ratifican la intervención')))],
+ 37: [(1, 'Durante una década', C(versus('Las cifras de Conde', 'Antes', 'Ahora', cl=AZUL, cr=ROJO, ll=['miles de millones'], lr=['días de permiso'])))],
+}
+EXTRA2 = {
+ 43: [(0, 'y acaba investigado por el Congreso', C(ficha('Mariano Rubio', 'Investigado por el Congreso y los tribunales')))],
+ 23: [(0, 'meter capital nuevo', C(lista('La oferta imaginaria', [['Activos dañados', '285.000 M de pérdida asumida'], ['Préstamo', '315.000 M a cuatro años'], ['Año 1', 'sin intereses']]))),
+      (1, '¿Se podía haber negociado', C(quote('¿Se podía haber negociado algo así con Conde al frente?')))],
+ 26: [(0, '¿Quién se los presta?', C(quote('¿Quién se los presta? El comprador. El Santander.'))), (0, 'por los que paga más de cuatrocientos', C(counter(400, 'millones de intereses para el Fondo')))],
+ 37: [(1, 'Ahora cuentan cuántos días', C(lista('Lo que se cuenta ahora', [['Días', 'que puede salir'], ['Noches', 'dónde tiene que dormir'], ['Fines de semana', 'si puede ir a casa']])))],
+ 40: [(4, 'La fecha de su dinero', C(versus('Dos fechas', 'La de su dinero', 'La de su escrito', cl=AZUL, cr=ROJO, ll=['desmontó la sospecha'], lr=['le cerró la puerta'])))],
+ 14: [(2, 'Que actuó con información', C(ficha('Mendoza, en 1995', 'Actuó con información que hoy considera engañosa')))],
+ 46: [(1, 'De qué hablaron exactamente', C(quote('De qué hablaron exactamente, nadie lo ha contado.')))],
+}
+for n, xs in EXTRA.items(): U[n] = U[n] + xs
+for n, xs in EXTRA2.items(): U[n] = U[n] + xs
 
 # --- densificado: ningún tramo de voz sin plano más de ~8 s; banco por bloque; un mismo recurso como máximo 2 veces, separadas ---
 POOLS = {
@@ -200,9 +230,9 @@ POOLS = {
 }
 GRUPO = {}
 for i, n in enumerate(ORDEN):
-    GRUPO[n] = 'origen' if n in (0, 1, 2) else 'banesto' if n in (3, 4, 5, 6, 49, 43) else 'dias' if ORDEN.index(n) <= ORDEN.index(47) else 'agujero' if ORDEN.index(n) <= ORDEN.index(48) else 'despues'
+    GRUPO[n] = 'dias' if n in (50, 51, 52) else 'origen' if n in (1, 2) else 'banesto' if n in (3, 4, 5, 6, 49, 43) else 'dias' if ORDEN.index(n) <= ORDEN.index(47) else 'agujero' if ORDEN.index(n) <= ORDEN.index(48) else 'despues'
 CPS = 15.7   # caracteres por segundo de locución (medido: 39.691 c en 2.521 s)
-MAXC = int(7.0 * CPS)
+MAXC = int(5.0 * CPS)
 
 def _pos(n, p, s):
     if isinstance(s, str):
@@ -225,11 +255,11 @@ def _puntos(n):
     for pi, par in enumerate(PS[n]):
         off = 0
         for f in frases(par):
-            i = par.find(f, off); pts.append(((pi, i), par[i:i + 34])); off = i + len(f)
+            i = par.find(f, off); pts.append(((pi, i), par[i:i + min(34, len(f))])); off = i + len(f)
             if len(f) > 55:
                 for m in re.finditer(r'[,;:]\s+(?=\S)', f):
                     j = i + m.end()
-                    if j - i > 25 and i + len(f) - j > 18: pts.append(((pi, j), par[j:j + 34]))
+                    if j - i > 25 and i + len(f) - j > 18: pts.append(((pi, j), par[j:min(j + 34, i + len(f))]))
     return sorted(pts)
 def _pool(n, tg, f, vistos):
     """Relleno coherente: una imagen ya vista EN ESTE MISMO PÁRRAFO (al menos 3 planos atrás); si no, la cita de la frase
@@ -237,8 +267,15 @@ def _pool(n, tg, f, vistos):
     ok = lambda key: key not in _rec[-3:] and _uso.get(key, 0) < 3
     for key, sh in vistos:
         if ok(key): return sh
-    t = f.strip(); t = t if len(t) <= 60 else t[:58].rsplit(' ', 1)[0].rstrip(',;:') + '…'
-    return C(quote(t[0].upper() + t[1:]))
+    for key, sh in vistos:   # plano detalle de una imagen de la misma escena
+        base = (sh.get('ai') or '')[:-4]
+        if base.endswith(('_d', '_e')): base = base[:-2]
+        for suf in ('_d', '_e'):
+            kd = base + suf + '.jpg'
+            if base and os.path.exists(os.path.join(ROOT, kd)) and ok(kd) and kd != sh.get('ai'): return dict(sh, ai=kd)
+    t = (f or '').strip()
+    if not t or len(t) > 90 or not re.search(r'[.!?…»]$', t): return None   # nunca una frase a medias
+    return C(quote(t))
 for n in ORDEN:
     xs = sorted([(_pos(n, p, s), (p, s, sh)) for p, s, sh in U.get(n, [])], key=lambda t: t[0])
     ocup = [_gpos(n, k) for k, _ in xs]
@@ -252,21 +289,29 @@ for n in ORDEN:
         if nxt is not None and nxt - g < 30: continue
         frase = next((f for f in frases(PS[n][k[0]]) if PS[n][k[0]].find(f) <= k[1] < PS[n][k[0]].find(f) + len(f)), txt)
         nuevos.append((k, (k[0], txt, dict(ai='__POOL__', _f=PS[n][k[0]][k[1]:k[1] + 90].split('.')[0] if k[1] != PS[n][k[0]].find(frase) else frase)))); ocup.append(g)
-    out = []; _prevu = list(_vis_unidad) if '_vis_unidad' in dir() else []; _vis_unidad = []
+    out = []; _prevu = [x[1:] for x in _vis_unidad] if '_vis_unidad' in dir() else []; _vis_unidad = []
     _todo = sorted(xs + nuevos, key=lambda t: t[0]); _gs = [_gpos(n, k) for k, _ in _todo] + [sum(len(x) + 1 for x in PS[n]) + 20]
     for _i, (k, (p, s, sh)) in enumerate(_todo):
         tg = T0 + _gpos(n, k) / CPS; hueco = (_gs[_i + 1] - _gs[_i]) / CPS
         kk = _key(sh)
         img = kk and not kk.startswith('q:')
         if sh.get('ai') == '__POOL__' or (img and (kk in _rec[-3:] or _uso.get(kk, 0) >= 3)):
-            sh = _pool(n, tg, sh.get('_f') or anc(n, p, s), [x[1:] for x in _vis_unidad if x[0] == k[0]])
+            frase_entera = k[1] == 0 or bool(re.search(r'[.!?…»]\s*$', PS[n][k[0]][:k[1]]))
+            manual = sh.get('ai') != '__POOL__'; orig = sh
+            vis = [x[1:] for x in _vis_unidad if x[0] == k[0]] + [x[1:] for x in _vis_unidad if x[0] != k[0]]
+            sh = _pool(n, tg, sh.get('_f') if frase_entera else '', vis)
+            if sh is None:
+                if manual and kk not in _rec[-1:] and _uso.get(kk, 0) < 3: sh = orig
+                elif manual and orig.get('lt'): sh = C(ficha(orig['lt'][0], orig['lt'][1]))
+                elif manual and orig.get('kw'): sh = C(ficha(orig['kw'].capitalize(), ''))
+                else: continue
             kk = _key(sh); img = kk and not kk.startswith('q:')
-            if not img:
+            if not img and sh['card'].get('type') == 'quote':
                 pal = len(sh['card']['text'].split())
                 if hueco < max(4.0, 0.42 * pal + 1.8) or (out and _key(out[-1][2]) or '').startswith('q:'): continue
         if img:
             _uso[kk] = _uso.get(kk, 0) + 1; _ult[kk] = tg; _rec.append(kk)
-            if not any(kk == x[1] and x[0] == k[0] for x in _vis_unidad): _vis_unidad.append((k[0], kk, {k2: v for k2, v in sh.items() if k2 not in ('kw', 'kw_at', 'kw_dur', 'lt')}))
+            if not any(kk == x[1] for x in _vis_unidad): _vis_unidad.append((k[0], kk, {k2: v for k2, v in sh.items() if k2 not in ('kw', 'kw_at', 'kw_dur', 'lt')}))
         out.append((p, s, sh))
     U[n] = out
     T0 += sum(len(x) + 1 for x in PS[n]) / CPS + 1.0
@@ -276,6 +321,7 @@ TIT = {}; _last = None
 for n in ORDEN:
     c = V[n].get('cap') or ''
     if n == 49: c = '4b · EL VIGILANTE'
+    if n == 50: c = 'PRÓLOGO · De banquero de oro a la cárcel'
     if c and c != _last:
         t = c.split('·', 1)[-1].strip() if '·' in c else c
         t = t[0] + t[1:].lower()
@@ -284,8 +330,8 @@ for n in ORDEN:
 RESP = {1: dict(secs=2.8, shots=[A('tui_mino')]), 6: dict(secs=3.0, shots=[L('banesto_equitativa')]), 8: dict(secs=3.0, shots=[A('coche_oficial_lluvia')]),
         15: dict(secs=3.2, shots=[L('bolsa_madrid_2')]), 20: dict(secs=2.8, shots=[L('banesto_torre')]), 27: dict(secs=3.0, shots=[L('congreso')]),
         34: dict(secs=3.0, shots=[A('celda_prision')]), 42: dict(secs=3.4, shots=[A('playa_galicia_ocaso')])}
-MUS = {0: ('tema', 0.0), 1: ('capitulo', 30.0), 6: ('capitulo', 120.0), 43: (None, None), 7: ('tension', 120.0), 8: ('tension', 200.0), 11: (None, None),
-       15: ('tension', 60.0), 20: ('capitulo', 100.0), 23: (None, None), 27: ('capitulo', 120.0), 30: ('tema', 114.0), 34: ('tension', 60.0), 37: ('capitulo', 30.0), 41: ('tema', 114.0)}
+MUS = {50: ('tension', 0.0), 1: ('capitulo', 0.0), 6: ('clima', 0.0), 43: (None, None), 7: ('tension', 30.0), 8: ('tema', 0.0), 11: (None, None),
+       15: ('tension', 0.0), 20: ('capitulo', 20.0), 23: (None, None), 27: ('clima', 10.0), 30: ('tema', 60.0), 34: ('tension', 40.0), 37: ('capitulo', 40.0), 41: ('tema', 100.0)}
 GAP = {}
 
 # recordatorio de suscripción: la frase ya locutada en v20 (párrafo 0) se usa como audio del recordatorio y sale de la unidad 20
@@ -299,17 +345,27 @@ if not os.path.exists(rec_mp3):
 def limpia(d): return {k: v for k, v in d.items() if v is not None and not k.startswith('_')}
 units, chapters = [], []
 T_REC = None; t_acc = 0.0
+PAUSA_FRASE, PAUSA_PARRAFO, PAUSA_UNIDAD = 0.55, 1.35, 2.0   # Joaquín 17-12: «modo metralleta»: el documental respira
 for n in ORDEN:
     ps = PS[n]; url = f'jobs/{JID}/voces/v{n:02d}.mp3'
-    tramos, grupos = cortes.cortes(os.path.join(ROOT, url), ps)
-    assert sum(len(g) for g in grupos) == len(ps)
-    if n == 20:   # fuera el párrafo del recordatorio
-        assert grupos[0] == [0]; grupos = grupos[1:]; tramos = tramos[1:]
-    texts = ['\n\n'.join(ps[k] for k in g) for g in grupos]
+    piezas = [(pi, f) for pi, par in enumerate(ps) for f in frases(par)]
+    tramos, grupos = cortes.cortes(os.path.join(ROOT, url), [f for _, f in piezas])
+    assert sum(len(g) for g in grupos) == len(piezas)
+    if n == 20:   # fuera el párrafo del recordatorio (ya locutado; va en recordatorio_larga.mp3)
+        quitar = [i for i, g in enumerate(grupos) if all(piezas[x][0] == 0 for x in g)]
+        assert quitar and not any(any(piezas[x][0] == 0 for x in g) for i, g in enumerate(grupos) if i not in quitar), 'el recordatorio no se separa limpio'
+        grupos = [g for i, g in enumerate(grupos) if i not in quitar]; tramos = [t for i, t in enumerate(tramos) if i not in quitar]
+    def texto(g):
+        out = ''
+        for x in g:
+            pi, f = piezas[x]
+            out += ('' if not out else ('\n\n' if piezas[x - 1][0] != pi else ' ')) + f
+        return out
+    texts = [texto(g) for g in grupos]
     asign = [[] for _ in grupos]; gi = 0
-    for p, s, shot in U[n]:
+    for p, s_, shot in U[n]:
         if n == 20 and p == 0: continue
-        at = anc(n, p, s)
+        at = anc(n, p, s_)
         sh = dict(shot)
         if 'card' in sh: sh = dict(card=sh['card'])
         sh['at'] = at
@@ -317,32 +373,37 @@ for n in ORDEN:
         assert gi < len(grupos), f'ancla «{at}» no está en la unidad {n} o está fuera de orden'
         asign[gi].append(limpia(sh))
     k = 0
-    while k < len(grupos):
+    while k < len(grupos):   # un tramo sin plano se une al anterior (o al siguiente)
         if not asign[k] and len(grupos) > 1:
             j = k - 1 if k > 0 else k + 1; lo, hi = min(j, k), max(j, k)
             grupos[lo:hi + 1] = [grupos[lo] + grupos[hi]]; asign[lo:hi + 1] = [asign[lo] + asign[hi]]
             tramos[lo:hi + 1] = [[tramos[lo][0], round(tramos[hi][0] + tramos[hi][1] - tramos[lo][0], 3)]]
-            texts[lo:hi + 1] = ['\n\n'.join(ps[x] for x in grupos[lo])]; k = 0; continue
+            texts[lo:hi + 1] = [texto(grupos[lo])]; k = 0; continue
         k += 1
     if n in RESP: units.append(dict(k='M', **RESP[n])); t_acc += RESP[n]['secs']
     if n in MUS: tr, off = MUS[n]; units.append(dict(k='B', **({'track': tr} if tr else {}), **({'offset': off} if off is not None else {})))
     if n in TIT: chapters.append(dict(unit=len(units), title=TIT[n]))
     if n == 20: T_REC = t_acc
-    for g, (ta, td), txt, sh in zip(grupos, tramos, texts, asign):
-        u = dict(k='N', n=n, text='[serious] ' + txt, url=url, shots=sh, gap=GAP.get(n, 1.1 if g[-1] == len(ps) - 1 else 0.7))
+    for gi_, (g, (ta, td), txt, sh) in enumerate(zip(grupos, tramos, texts, asign)):
+        ult = g[-1]; fin_par = ult == len(piezas) - 1 or piezas[ult + 1][0] != piezas[ult][0]
+        gap = PAUSA_UNIDAD if gi_ == len(grupos) - 1 else PAUSA_PARRAFO if fin_par else PAUSA_FRASE
+        u = dict(k='N', n=n, text='[serious] ' + txt, url=url, shots=sh, gap=GAP.get(n, gap))
         if len(grupos) > 1 or n == 20: u['clip'] = [ta, td]
         units.append(u); t_acc += td + u['gap']
 
 assert not ERR, ERR
 cs = json.load(open(os.path.join(HERE, '..', 'calvosotelo', 'job.json'), encoding='utf-8'))
+# Música nueva y no usada en ningún episodio anterior (Joaquín 17-12, fase de apelación): Mixkit, licencia gratuita, sin crédito
+MK = lambda i, t, a: dict(mixkit=f'https://assets.mixkit.co/music/{i}/{i}.mp3', title=t, artist=a)
+MUSICA = dict(tema=MK(538, 'Nield Grohm Hanging 1', 'Eugenio Mininni'), tension=MK(404, 'Greed', 'Arulo'), capitulo=MK(165, 'Pianinni', 'Alejandro Magaña (A. M.)'), clima=MK(73, 'Torn Threads', 'Ahjay Stelino'))
 job = dict(id=JID,
            recordatorio_suscripcion=dict(activar=True, max_plano=20.0, primera=False, mitad=True, version_mitad='larga', cierre=False, tiempos=dict(mitad=round(T_REC + 6, 1)),
                                          clip_larga='assets/recordatorio/larga.mov', audio_larga=f'jobs/{JID}/voces/recordatorio_larga.mp3', texto_larga=REC_TXT, permitir_marcador=False),
-           title='Mario Conde: los 7 días que acabaron con Banesto (documental completo)', channel='DocuVox', stage=stage, perfil='editorial',
+           title='Mario Conde: de banquero de oro a la cárcel (documental completo)', channel='DocuVox', stage=stage, perfil='editorial',
            align=True, align_model='small', no_pad=True, reuse={'max': 3, 'gap': 420}, auto_sfx={}, sfx_max=0,
            max_shot=9.5, partir_largos=False, min_shot=1.6, anchor_lead=0.1,
            theme={'base': 'guerra_moderna', 'grade': 'neutro', 'dim': [158, 158, 150]},
-           music={k: v for k, v in cs['music'].items() if k != 'clima'}, audio=cs['audio'], tempo=1.0, parts=4, codec='hevc', max_kbps=750, audio_kbps='112k',
+           music=MUSICA, audio=cs['audio'], tempo=1.0, parts=4, codec='hevc', max_kbps=750, audio_kbps='112k',
            intro=['assets/intro/docuvox.mp4'], seed=1993, seguro=True, chapters=chapters, units=units)
 # rotulos_evidencia.json se mantiene a mano (identidad contrastada con ficha e imagen); build.py no lo escribe
 if os.environ.get('RERENDER'): job['permitir_rerender'] = os.environ['RERENDER']

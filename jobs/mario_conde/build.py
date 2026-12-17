@@ -58,7 +58,7 @@ U = {
      (1, 4, L('banco_de_espana_cibeles')), (2, 1, A('fax_nueva_york')), (2, 2, P('rojo_1996', 'Luis Ángel Rojo', 'Gobernador del Banco de España')),
      (3, 0, CONDE()), (4, 0, C(versus('Dos papeles', 'Una firma', 'Una carta', cl=AZUL, cr=ROJO, ll=['Botín · abril de 1994', 'se dio por buena'], lr=['Conde · diciembre de 1993', 'no bastó']))),
      (4, 2, A('banco_espana_noche'))],
- 1: [(0, 0, A('opositor_biblioteca', kw='VERANO DE 1973', kw_at=0.3, kw_dur=2.4)), (0, 1, L('sede_boe')), (0, 3, C(ficha('Mario Conde Conde', 'Número 1 · Abogados del Estado · 24 años'))),
+ 1: [(0, 0, A('opositor_biblioteca', kw='VERANO DE 1973', kw_at=0.3, kw_dur=2.4)), (0, 1, A('imprenta_boe')), (0, 3, C(ficha('Mario Conde Conde', 'Número 1 · Abogados del Estado · 24 años'))),
      (1, 0, L('tui_catedral', kw='TUI · PONTEVEDRA', kw_at=0.3, kw_dur=2.2)), (1, 1, A('tui_mino')), (1, 2, A('tren_madrid')), (1, 'Derecho en Deusto', A('deusto_estudiantes')),
      (2, 4, A('abogado_estado_1975')), (2, 1, C(lista('Lo que decidió su padre', [['Colegio', 'ciencias'], ['Carrera', 'Derecho, en Deusto'], ['Después', 'oposiciones a abogado del Estado']]))),
      (3, 1, A('opositor_biblioteca')),
@@ -96,11 +96,11 @@ U = {
      (5, 2, A('oficina_morgan')), (6, 0, C(ficha('Roberto Mendoza', 'J. P. Morgan · consejero de Banesto'))), (6, 2, A('fax_nueva_york')),
      (7, 0, C(ficha('6 de septiembre de 1993', 'Carta de la Inspección (José Pérez) a Banesto'))),
      (8, 0, C(tline('Otoño de 1993', [['Octubre', 'vende Acerinox'], ['Noviembre', 'aplaza el último tramo'], ['9 de diciembre', 'sin dividendo']]))), (8, 3, C(counter(19, 'días le quedan a Mario Conde')))],
- 8: [(0, 0, C(lista('Dos fuentes', [['Conde', 'Congreso · octubre de 1994'], ['El País', 'cronología · marzo de 1994']]))), (1, 0, A('despacho_gobernador', kw='15 DE DICIEMBRE DE 1993', kw_at=0.3, kw_dur=2.4))],
+ 8: [(0, 0, C(lista('Dos fuentes', [['Conde', 'Congreso · octubre de 1994'], ['El País', 'cronología · marzo de 1994']]))), (0, 2, A('periodicos_kiosko')), (1, 0, A('despacho_gobernador', kw='15 DE DICIEMBRE DE 1993', kw_at=0.3, kw_dur=2.4)), (1, 1, A('inspector_libros')), (1, 2, C(ficha('Según Conde', 'El plan de saneamiento está aceptado de hecho')))],
  9: [(0, 0, C(quote('«Lo voy a elevar a la vía política»')))],
- 10: [(0, 0, A('despacho_gobernador')), (1, 1, CONDE()),
+ 10: [(0, 0, A('banco_espana_noche')), (0, 1, C(ficha('Según Conde', 'Solo lo saben el gobernador, él y el director de la Inspección'))), (1, 1, CONDE()),
       (2, 0, C(versus('Martes 21 · el agujero', 'Banesto', 'Supervisor', cl=AZUL, cr=ROJO, ll=['≈ 370.000 M'], lr=['> 500.000 M']))),
-      (3, 0, A('banco_espana_noche', kw='MIÉRCOLES 22', kw_at=0.2, kw_dur=1.8)), (3, 1, A('oficina_morgan')),
+      (3, 0, A('banco_espana_noche', kw='MIÉRCOLES 22', kw_at=0.2, kw_dur=1.8)), (3, 1, A('oficina_morgan')), (3, 2, C(versus('Miércoles 22', 'Según Conde', 'Según El País', cl=AZUL, cr=ROJO, ll=['Morgan cuadra con la Inspección'], lr=['Mendoza no pone más dinero']))),
       (4, 0, A('reunion_domicilio', kw='JUEVES 23', kw_at=0.2, kw_dur=1.8)), (4, 2, C(ficha('Emilio Ybarra', 'Presidente del BBV'))),
       (5, 0, A('moncloa_nochebuena', kw='VIERNES 24 · NOCHEBUENA', kw_at=0.2, kw_dur=2.2)), (5, 2, A('consejo_noche_be')), (5, 3, P('felipe_gonzalez_1996', 'Felipe González', 'Presidente del Gobierno')),
       (5, 'Pedro Solbes', P('solbes_1996', 'Pedro Solbes', 'Ministro de Economía')),
@@ -123,7 +123,7 @@ U = {
  15: [(0, 0, L('bolsa_madrid', kw='28 DE DICIEMBRE · 14:15', kw_at=0.3, kw_dur=2.4)), (0, 2, A('bolsa_suspendida')), (1, 0, A('despacho_gobernador'))],
  16: [(0, 0, C(quote('«Vender mis acciones o pedir yo la intervención. Me negué»')))],
  17: [(0, 0, C(versus('Palabra contra palabra', 'Conde', 'Mendoza', cl=AZUL, cr=ROJO, ll=['le sugirieron vender'], lr=['Conde preguntó cómo salir']))), (1, 0, A('imprenta_boe'))],
- 18: [(0, 0, L('sede_boe')), (0, 'Alfredo Sáenz', P('saenz', 'Alfredo Sáenz', 'Vicepresidente del BBV · nuevo presidente de Banesto')), (0, 'Ildefonso', C(lista('Administradores provisionales', [['Alfredo Sáenz', 'presidente ejecutivo'], ['Ildefonso Ayala', ''], ['Marcial Portela', ''], ['Epifanio Ridruejo', ''], ['Matías Rodríguez Inciarte', '']])))],
+ 18: [(0, 'Alfredo Sáenz', P('saenz', 'Alfredo Sáenz', 'Vicepresidente del BBV · nuevo presidente de Banesto')), (0, 'Ildefonso', C(lista('Administradores provisionales', [['Alfredo Sáenz', 'presidente ejecutivo'], ['Ildefonso Ayala', ''], ['Marcial Portela', ''], ['Epifanio Ridruejo', ''], ['Matías Rodríguez Inciarte', '']])))],
  19: [(0, 0, C(lista('De dónde viene cada uno', [['Sáenz', 'BBV'], ['Ayala', 'Popular'], ['Portela', 'Argentaria'], ['Ridruejo', 'Central Hispano'], ['Rodríguez Inciarte', 'Santander']]))),
       (1, 1, C(counter(3, 'de esos bancos pujarán por Banesto')))],
  47: [(0, 0, P('solbes_1996', 'Pedro Solbes', 'Ministro de Economía')), (0, 1, A('cola_depositantes')), (0, 'entre setenta y cinco mil', C(counter(100000, 'millones retirados por los clientes (entre 75.000 y 100.000)'))),
@@ -170,7 +170,7 @@ U = {
  35: [(0, 0, L('onu_ginebra_xix', kw='COMITÉ DE DERECHOS HUMANOS · ONU', kw_at=0.3, kw_dur=2.6))],
  36: [(0, 0, A('ginebra_comite')), (0, 3, C(quote('¿Se vulneró algún derecho de Mario Conde?'))), (0, 5, A('carta_ue_onu')),
       (1, 2, C(versus('Lo que dijo la ONU', 'No dijo', 'Sí dijo', cl=ROJO, cr=AZUL, ll=['que fuera inocente'], lr=['que se revisaran las condenas'])))],
- 37: [(0, 0, A('amanecer_salida', kw='NOVIEMBRE DE 2005', kw_at=0.3, kw_dur=2.2)), (1, 0, A('periodicos_kiosko')),
+ 37: [(0, 0, A('amanecer_salida', kw='NOVIEMBRE DE 2005', kw_at=0.3, kw_dur=2.2)), (0, 1, C(lista('Tercer grado', [['Cada mañana', 'sale a trabajar'], ['Cada noche', 'vuelve a dormir a prisión']]))), (1, 0, A('periodicos_kiosko')),
       (2, 0, A('iglesia_funeral', kw='13 DE OCTUBRE DE 2007', kw_at=0.3, kw_dur=2.4)), (2, 3, C(ficha('Lourdes Arroyo', '34 años casados'))), (3, 1, A('mujer_prision')),
       (4, 1, A('playa_galicia_ocaso')), (4, 2, L('parlamento_galicia'))],
  38: [(0, 0, L('parlamento_galicia', kw='GALICIA · 2012', kw_at=0.3, kw_dur=2.0)), (0, 1, C(counter(15000, 'votos aprox. · Sociedad Civil y Democracia'))), (0, 3, C(counter(0, 'escaños')))],
@@ -218,7 +218,7 @@ def _pos(n, p, s):
 def _gpos(n, k):   # posición global (caracteres) dentro de la unidad
     p, o = k; return sum(len(x) + 1 for x in PS[n][:p]) + o
 _key = lambda sh: sh.get('ai') or sh.get('image') or ('q:' + sh['card'].get('text', '') if sh.get('card', {}).get('type') == 'quote' else None)
-_uso = {AIP + k + '.jpg': 1 for k in ('tui_mino', 'coche_oficial_lluvia', 'imprenta_boe', 'celda_prision', 'playa_galicia_ocaso')}; _uso.update({IMG + k + '.jpg': 1 for k in ('banesto_equitativa', 'bolsa_madrid_2', 'congreso')}); _ult = {}; T0 = 0; _rec = []   # _rec: últimas claves de imagen en pantalla (todas las unidades)
+_uso = {AIP + k + '.jpg': 1 for k in ('tui_mino', 'coche_oficial_lluvia', 'celda_prision', 'playa_galicia_ocaso')}; _uso.update({IMG + k + '.jpg': 1 for k in ('banesto_equitativa', 'bolsa_madrid_2', 'congreso', 'banesto_torre')}); _ult = {}; T0 = 0; _rec = []   # _rec: últimas claves de imagen en pantalla (todas las unidades)
 def _puntos(n):
     """Puntos de corte posibles: inicio de cada frase y, en frases largas, tras comas, dos puntos o punto y coma."""
     pts = []
@@ -231,20 +231,14 @@ def _puntos(n):
                     j = i + m.end()
                     if j - i > 25 and i + len(f) - j > 18: pts.append(((pi, j), par[j:j + 34]))
     return sorted(pts)
-ARCH_GEN = {'origen': ['tui_catedral'], 'banesto': ['banesto_equitativa', 'banesto_torre', 'banco_de_espana_cibeles', 'bolsa_madrid'],
-            'dias': ['banco_de_espana_cibeles', 'bolsa_madrid_2', 'banesto_torre', 'congreso_fachada', 'sede_boe'],
-            'agujero': ['banesto_equitativa', 'bolsa_madrid', 'sede_boe', 'congreso_fachada', 'banco_de_espana_cibeles'],
-            'despues': ['audiencia_nacional', 'tribunal_supremo', 'congreso_fachada', 'congreso', 'parlamento_galicia']}
-NEUTRAS = ['calculadora_balance', 'cartera_valores', 'extracto_antiguo', 'periodicos_kiosko', 'auditores_cuentas', 'plaza_cibeles_dia']
-def _pool(n, tg, f):
-    ok = lambda key: key not in _rec[-3:] and _uso.get(key, 0) < 3 and tg - _ult.get(key, -1e9) > 420
-    for lst, mk in ((POOLS[GRUPO[n]], lambda c: (AIP + c + '.jpg', A(c))), (ARCH_GEN[GRUPO[n]], lambda c: (IMG + c + '.jpg', L(c))),
-                    (NEUTRAS, lambda c: (AIP + c + '.jpg', A(c)))):
-        cs = [c for c in lst if ok(mk(c)[0])]
-        if cs:
-            c = min(cs, key=lambda c: (_uso.get(mk(c)[0], 0), lst.index(c))); return mk(c)[1]
+def _pool(n, tg, f, vistos):
+    """Relleno coherente: vuelve a una imagen ya vista en esta unidad o en la anterior (al menos 3 planos atrás);
+    si no hay, una cita de la frase (si cabe leerla); si tampoco, el plano anterior se alarga."""
+    ok = lambda key: key not in _rec[-3:] and _uso.get(key, 0) < 3
+    for key, sh in vistos:
+        if ok(key): return sh
     t = f.strip(); t = t if len(t) <= 60 else t[:58].rsplit(' ', 1)[0].rstrip(',;:') + '…'
-    return C(quote(t[0].upper() + t[1:]))   # cita: solo si cabe leerla (lo comprueba el llamador)
+    return C(quote(t[0].upper() + t[1:]))
 for n in ORDEN:
     xs = sorted([(_pos(n, p, s), (p, s, sh)) for p, s, sh in U.get(n, [])], key=lambda t: t[0])
     ocup = [_gpos(n, k) for k, _ in xs]
@@ -258,20 +252,21 @@ for n in ORDEN:
         if nxt is not None and nxt - g < 30: continue
         frase = next((f for f in frases(PS[n][k[0]]) if PS[n][k[0]].find(f) <= k[1] < PS[n][k[0]].find(f) + len(f)), txt)
         nuevos.append((k, (k[0], txt, dict(ai='__POOL__', _f=PS[n][k[0]][k[1]:k[1] + 90].split('.')[0] if k[1] != PS[n][k[0]].find(frase) else frase)))); ocup.append(g)
-    out = []
+    out = []; _prevu = list(_vis_unidad) if '_vis_unidad' in dir() else []; _vis_unidad = []
     _todo = sorted(xs + nuevos, key=lambda t: t[0]); _gs = [_gpos(n, k) for k, _ in _todo] + [sum(len(x) + 1 for x in PS[n]) + 20]
     for _i, (k, (p, s, sh)) in enumerate(_todo):
         tg = T0 + _gpos(n, k) / CPS; hueco = (_gs[_i + 1] - _gs[_i]) / CPS
         kk = _key(sh)
         img = kk and not kk.startswith('q:')
         if sh.get('ai') == '__POOL__' or (img and (kk in _rec[-3:] or _uso.get(kk, 0) >= 3)):
-            sh = _pool(n, tg, sh.get('_f') or anc(n, p, s))
+            sh = _pool(n, tg, sh.get('_f') or anc(n, p, s), [x for x in _vis_unidad] + [x for x in _prevu if x not in _vis_unidad])
             kk = _key(sh); img = kk and not kk.startswith('q:')
             if not img:
                 pal = len(sh['card']['text'].split())
                 if hueco < max(4.0, 0.42 * pal + 1.8) or (out and _key(out[-1][2]) or '').startswith('q:'): continue
         if img:
             _uso[kk] = _uso.get(kk, 0) + 1; _ult[kk] = tg; _rec.append(kk)
+            if not any(kk == x[0] for x in _vis_unidad): _vis_unidad.append((kk, {k2: v for k2, v in sh.items() if k2 not in ('kw', 'kw_at', 'kw_dur', 'lt')}))
         out.append((p, s, sh))
     U[n] = out
     T0 += sum(len(x) + 1 for x in PS[n]) / CPS + 1.0
@@ -287,7 +282,7 @@ for n in ORDEN:
         for a, b in (('tour', 'Tour'), ('nueva york', 'Nueva York'), ('botín', 'Botín'), ('lourdes', 'Lourdes'), ('zúrich', 'Zúrich')): t = t.replace(a, b)
         TIT[n] = t; _last = c
 RESP = {1: dict(secs=2.8, shots=[A('tui_mino')]), 6: dict(secs=3.0, shots=[L('banesto_equitativa')]), 8: dict(secs=3.0, shots=[A('coche_oficial_lluvia')]),
-        15: dict(secs=3.2, shots=[L('bolsa_madrid_2')]), 20: dict(secs=2.8, shots=[A('imprenta_boe')]), 27: dict(secs=3.0, shots=[L('congreso')]),
+        15: dict(secs=3.2, shots=[L('bolsa_madrid_2')]), 20: dict(secs=2.8, shots=[L('banesto_torre')]), 27: dict(secs=3.0, shots=[L('congreso')]),
         34: dict(secs=3.0, shots=[A('celda_prision')]), 42: dict(secs=3.4, shots=[A('playa_galicia_ocaso')])}
 MUS = {0: ('tema', 0.0), 1: ('capitulo', 30.0), 6: ('capitulo', 120.0), 43: (None, None), 7: ('tension', 120.0), 8: ('tension', 200.0), 11: (None, None),
        15: ('tension', 60.0), 20: ('capitulo', 100.0), 23: (None, None), 27: ('capitulo', 120.0), 30: ('tema', 114.0), 34: ('tension', 60.0), 37: ('capitulo', 30.0), 41: ('tema', 114.0)}

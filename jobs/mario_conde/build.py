@@ -80,9 +80,9 @@ U = {
  6: [(0, 0, L('indurain_tour_1994', lt=['Miguel Induráin · Tour de Francia 1994', 'Commons · CC BY-SA 2.0'])), (0, 1, A('ciclista_puerto')),
      (1, 0, A('sucursal_1993')), (1, 1, C(lista('Corporación industrial', [['Años buenos', 'más poder para el presidente'], ['Recesión', 'créditos impagados y acciones que caen']]))),
      (2, 0, A('calculadora_balance')), (3, 0, C(ficha('6 de junio de 1993', 'Felipe González gana sin mayoría absoluta'))), (3, 1, P('felipe_gonzalez_1983', 'Felipe González', 'Presidente del Gobierno · 1982-1996')),
-     (3, 2, A('paraninfo_honoris')), (4, 2, C(quote('«Sociedad civil y poder político»'))), (6, 0, A('inspector_libros'))],
+     (3, 2, A('paraninfo_honoris')), (4, 2, C(quote('«Sociedad civil y poder político»'))), (6, 0, A('inspector_libros')), (6, 1, A('paraninfo_honoris'))],
  49: [(0, 1, C(lista('Sus amistades, según Vozpópuli', [['Adolfo Suárez', 'expresidente'], ['Jesús Polanco', 'editor'], ['Juan Carlos I', 'Rey']]))),
-      (0, 2, P('felipe_gonzalez_1996', 'Felipe González', 'Presidente del Gobierno')), (0, 3, C(versus('Ojo', 'Percepción', 'Hecho', cl=AMB, cr=AZUL, ll=['lo que se decía'], lr=['lo que consta'])))],
+      (0, 2, P('felipe_gonzalez_1996', 'Felipe González', 'Presidente del Gobierno')), (0, 'y que había quien', C(ficha('Prensa extranjera', 'Conde, cada vez más cerca del Rey'))), (0, 3, C(versus('Ojo', 'Percepción', 'Hecho', cl=AMB, cr=AZUL, ll=['lo que se decía'], lr=['lo que consta'])))],
  43: [(0, 1, C(counter(110, 'bancos en España · finales de 1977'))), (0, 2, C(counter(51, 'bancos con problemas de solvencia en seis años'))), (0, 3, A('crisis_80')),
       (0, 4, C(ficha('Fondo de Garantía de Depósitos', 'Nace de la crisis bancaria de 1977-1983'))), (0, 6, C(ficha('1983', 'El Estado expropia Rumasa'))),
       (1, 0, C(lista('Dos lecciones', [['1', 'España ya sabía salvar bancos'], ['2', 'Cada rescate: decisión técnica y política']]))),
@@ -123,9 +123,9 @@ U = {
  15: [(0, 0, L('bolsa_madrid', kw='28 DE DICIEMBRE · 14:15', kw_at=0.3, kw_dur=2.4)), (0, 2, A('bolsa_suspendida')), (1, 0, A('despacho_gobernador'))],
  16: [(0, 0, C(quote('«Vender mis acciones o pedir yo la intervención. Me negué»')))],
  17: [(0, 0, C(versus('Palabra contra palabra', 'Conde', 'Mendoza', cl=AZUL, cr=ROJO, ll=['le sugirieron vender'], lr=['Conde preguntó cómo salir']))), (1, 0, A('imprenta_boe'))],
- 18: [(0, 0, L('sede_boe')), (0, 'en calidad de', C(lista('Administradores provisionales', [['Alfredo Sáenz', 'presidente ejecutivo'], ['Ildefonso Ayala', ''], ['Marcial Portela', ''], ['Epifanio Ridruejo', ''], ['Matías Rodríguez Inciarte', '']])))],
+ 18: [(0, 0, L('sede_boe')), (0, 'Alfredo Sáenz', P('saenz', 'Alfredo Sáenz', 'Vicepresidente del BBV · nuevo presidente de Banesto')), (0, 'Ildefonso', C(lista('Administradores provisionales', [['Alfredo Sáenz', 'presidente ejecutivo'], ['Ildefonso Ayala', ''], ['Marcial Portela', ''], ['Epifanio Ridruejo', ''], ['Matías Rodríguez Inciarte', '']])))],
  19: [(0, 0, C(lista('De dónde viene cada uno', [['Sáenz', 'BBV'], ['Ayala', 'Popular'], ['Portela', 'Argentaria'], ['Ridruejo', 'Central Hispano'], ['Rodríguez Inciarte', 'Santander']]))),
-      (0, 1, P('saenz', 'Alfredo Sáenz', 'Presidente de Banesto desde 1993')), (1, 1, C(counter(3, 'de esos bancos pujarán por Banesto')))],
+      (1, 1, C(counter(3, 'de esos bancos pujarán por Banesto')))],
  47: [(0, 0, P('solbes_1996', 'Pedro Solbes', 'Ministro de Economía')), (0, 1, A('cola_depositantes')), (0, 'entre setenta y cinco mil', C(counter(100000, 'millones retirados por los clientes (entre 75.000 y 100.000)'))),
       (0, 2, L('congreso_fachada', kw='30 DE DICIEMBRE · CONGRESO', kw_at=0.3, kw_dur=2.2)), (1, 1, C(versus('La acción', '≈ 1.900', '855', cl=AZUL, cr=ROJO, ll=['pesetas · día de la intervención'], lr=['pesetas · 1 de febrero de 1994']))),
       (1, 0, A('bolsa_telefonos')), (1, 3, A('accionistas_cocina'))],
@@ -218,7 +218,7 @@ def _pos(n, p, s):
 def _gpos(n, k):   # posición global (caracteres) dentro de la unidad
     p, o = k; return sum(len(x) + 1 for x in PS[n][:p]) + o
 _key = lambda sh: sh.get('ai') or sh.get('image') or ('q:' + sh['card'].get('text', '') if sh.get('card', {}).get('type') == 'quote' else None)
-_uso = {}; _ult = {}; T0 = 0; _rec = []   # _rec: últimas claves de imagen en pantalla (todas las unidades)
+_uso = {AIP + k + '.jpg': 1 for k in ('tui_mino', 'coche_oficial_lluvia', 'imprenta_boe', 'celda_prision', 'playa_galicia_ocaso')}; _uso.update({IMG + k + '.jpg': 1 for k in ('banesto_equitativa', 'bolsa_madrid_2', 'congreso')}); _ult = {}; T0 = 0; _rec = []   # _rec: últimas claves de imagen en pantalla (todas las unidades)
 def _puntos(n):
     """Puntos de corte posibles: inicio de cada frase y, en frases largas, tras comas, dos puntos o punto y coma."""
     pts = []
@@ -231,14 +231,20 @@ def _puntos(n):
                     j = i + m.end()
                     if j - i > 25 and i + len(f) - j > 18: pts.append(((pi, j), par[j:j + 34]))
     return sorted(pts)
+ARCH_GEN = {'origen': ['tui_catedral'], 'banesto': ['banesto_equitativa', 'banesto_torre', 'banco_de_espana_cibeles', 'bolsa_madrid'],
+            'dias': ['banco_de_espana_cibeles', 'bolsa_madrid_2', 'banesto_torre', 'congreso_fachada', 'sede_boe'],
+            'agujero': ['banesto_equitativa', 'bolsa_madrid', 'sede_boe', 'congreso_fachada', 'banco_de_espana_cibeles'],
+            'despues': ['audiencia_nacional', 'tribunal_supremo', 'congreso_fachada', 'congreso', 'parlamento_galicia']}
+NEUTRAS = ['calculadora_balance', 'cartera_valores', 'extracto_antiguo', 'periodicos_kiosko', 'auditores_cuentas', 'plaza_cibeles_dia']
 def _pool(n, tg, f):
     ok = lambda key: key not in _rec[-3:] and _uso.get(key, 0) < 3 and tg - _ult.get(key, -1e9) > 420
-    cs = [c for c in POOLS[GRUPO[n]] if ok(AIP + c + '.jpg')]
-    if cs:
-        c = min(cs, key=lambda c: (_uso.get(AIP + c + '.jpg', 0), POOLS[GRUPO[n]].index(c))); return A(c)
-    t = f.strip()
-    t = t if len(t) <= 60 else t[:58].rsplit(' ', 1)[0].rstrip(',;:') + '…'
-    return C(quote(t[0].upper() + t[1:]))
+    for lst, mk in ((POOLS[GRUPO[n]], lambda c: (AIP + c + '.jpg', A(c))), (ARCH_GEN[GRUPO[n]], lambda c: (IMG + c + '.jpg', L(c))),
+                    (NEUTRAS, lambda c: (AIP + c + '.jpg', A(c)))):
+        cs = [c for c in lst if ok(mk(c)[0])]
+        if cs:
+            c = min(cs, key=lambda c: (_uso.get(mk(c)[0], 0), lst.index(c))); return mk(c)[1]
+    t = f.strip(); t = t if len(t) <= 60 else t[:58].rsplit(' ', 1)[0].rstrip(',;:') + '…'
+    return C(quote(t[0].upper() + t[1:]))   # cita: solo si cabe leerla (lo comprueba el llamador)
 for n in ORDEN:
     xs = sorted([(_pos(n, p, s), (p, s, sh)) for p, s, sh in U.get(n, [])], key=lambda t: t[0])
     ocup = [_gpos(n, k) for k, _ in xs]
@@ -253,13 +259,17 @@ for n in ORDEN:
         frase = next((f for f in frases(PS[n][k[0]]) if PS[n][k[0]].find(f) <= k[1] < PS[n][k[0]].find(f) + len(f)), txt)
         nuevos.append((k, (k[0], txt, dict(ai='__POOL__', _f=PS[n][k[0]][k[1]:k[1] + 90].split('.')[0] if k[1] != PS[n][k[0]].find(frase) else frase)))); ocup.append(g)
     out = []
-    for k, (p, s, sh) in sorted(xs + nuevos, key=lambda t: t[0]):
-        tg = T0 + _gpos(n, k) / CPS
+    _todo = sorted(xs + nuevos, key=lambda t: t[0]); _gs = [_gpos(n, k) for k, _ in _todo] + [sum(len(x) + 1 for x in PS[n]) + 20]
+    for _i, (k, (p, s, sh)) in enumerate(_todo):
+        tg = T0 + _gpos(n, k) / CPS; hueco = (_gs[_i + 1] - _gs[_i]) / CPS
         kk = _key(sh)
         img = kk and not kk.startswith('q:')
         if sh.get('ai') == '__POOL__' or (img and (kk in _rec[-3:] or _uso.get(kk, 0) >= 3)):
-            sh = _pool(n, tg, sh.get('_f') or anc(n, p, s)); kk = _key(sh); img = kk and not kk.startswith('q:')
-            if not img and out and _key(out[-1][2]) == kk: continue
+            sh = _pool(n, tg, sh.get('_f') or anc(n, p, s))
+            kk = _key(sh); img = kk and not kk.startswith('q:')
+            if not img:
+                pal = len(sh['card']['text'].split())
+                if hueco < max(4.0, 0.42 * pal + 1.8) or (out and _key(out[-1][2]) or '').startswith('q:'): continue
         if img:
             _uso[kk] = _uso.get(kk, 0) + 1; _ult[kk] = tg; _rec.append(kk)
         out.append((p, s, sh))
@@ -277,8 +287,8 @@ for n in ORDEN:
         for a, b in (('tour', 'Tour'), ('nueva york', 'Nueva York'), ('botín', 'Botín'), ('lourdes', 'Lourdes'), ('zúrich', 'Zúrich')): t = t.replace(a, b)
         TIT[n] = t; _last = c
 RESP = {1: dict(secs=2.8, shots=[A('tui_mino')]), 6: dict(secs=3.0, shots=[L('banesto_equitativa')]), 8: dict(secs=3.0, shots=[A('coche_oficial_lluvia')]),
-        15: dict(secs=3.2, shots=[L('bolsa_madrid_2')]), 20: dict(secs=2.8, shots=[A('calculadora_balance')]), 27: dict(secs=3.0, shots=[L('congreso')]),
-        34: dict(secs=3.0, shots=[L('congreso')]), 42: dict(secs=3.4, shots=[A('playa_galicia_ocaso')])}
+        15: dict(secs=3.2, shots=[L('bolsa_madrid_2')]), 20: dict(secs=2.8, shots=[A('imprenta_boe')]), 27: dict(secs=3.0, shots=[L('congreso')]),
+        34: dict(secs=3.0, shots=[A('celda_prision')]), 42: dict(secs=3.4, shots=[A('playa_galicia_ocaso')])}
 MUS = {0: ('tema', 0.0), 1: ('capitulo', 30.0), 6: ('capitulo', 120.0), 43: (None, None), 7: ('tension', 120.0), 8: ('tension', 200.0), 11: (None, None),
        15: ('tension', 60.0), 20: ('capitulo', 100.0), 23: (None, None), 27: ('capitulo', 120.0), 30: ('tema', 114.0), 34: ('tension', 60.0), 37: ('capitulo', 30.0), 41: ('tema', 114.0)}
 GAP = {}

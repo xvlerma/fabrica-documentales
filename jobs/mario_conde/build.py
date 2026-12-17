@@ -117,7 +117,7 @@ U = {
  46: [(0, 1, C(versus('La tesis del pacto', 'Confirmación', 'Desmentido', cl=AZUL, cr=ROJO, ll=['ningún testigo ni documento'], lr=['tampoco']))),
       (0, 2, P('felipe_gonzalez_1983', 'Felipe González', 'Presidente del Gobierno')), (0, 3, C(ficha('Lunes 27 de diciembre', 'González y Aznar hablan del problema (El País)')))],
  11: [(0, 0, A('periodicos_kiosko', kw='30 DE DICIEMBRE DE 1993', kw_at=0.2, kw_dur=2.4))],
- 12: [(1, 'un diputado le recordó', L('congreso_fachada')), (1, 'enviada al Congreso de los Estados Unidos', A('firma_documento')), (0, 0, A('fax_nueva_york')), (0, 2, C(versus('La carta de Morgan', 'Versión 1', 'Versión 2', cl=AZUL, cr=ROJO, ll=['completar la ampliación'], lr=['retirar el apoyo (El País)']))),
+ 12: [(1, 'un diputado le recordó', L('congreso_fachada')), (1, 'enviada al Congreso de los Estados Unidos', A('firma_documento')), (1, 'Y en el Diario de Sesiones', C(ficha('Diario de Sesiones', 'La carta de Conde, fechada el 28 de enero'))), (0, 0, A('fax_nueva_york')), (0, 2, C(versus('La carta de Morgan', 'Versión 1', 'Versión 2', cl=AZUL, cr=ROJO, ll=['completar la ampliación'], lr=['retirar el apoyo (El País)']))),
       (1, 1, A('comision_congreso')), (1, 3, C(lista('Demasiadas cartas', [['Febrero', 'al Congreso de EE. UU.'], ['28 de enero', 'según el Diario de Sesiones'], ['27 de diciembre', 'la del fax']]))),
       (2, 0, CONDE('Ante el Congreso · 1994'))],
  13: [(0, 0, C(quote('«Lo mejor para Banesto, sus accionistas y el sistema financiero»')))],
@@ -199,7 +199,6 @@ EXTRA = {
  22: [(0, 'Esta segunda es justo', C(ficha('La cartera industrial', 'Lo que Conde considera más discutible'))), (2, 'Y una crónica de enero', C(ficha('Enero de 1994', 'Crónica basada en el acta de la Inspección'))),
       (2, 'El banco no podía sacar', C(counter(250, 'millones: por debajo, sin imagen fiable del riesgo'))),
       (2, 'Es un problema para la dirección', C(versus('Un problema doble', 'Dirección', 'Supervisor', cl=AZUL, cr=ROJO, ll=['no controlaba lo que acumulaba'], lr=['trabajaba con el mismo error'])))],
- 23: [(0, '¿Habría salvado Banesto?', C(quote('¿Habría salvado Banesto?')))],
  27: [(1, 'Quizá esa sea la lección', C(ficha('La lección más amarga', 'Cuánto vale la amistad del poder'))), (2, 'El siete de septiembre', C(ficha('7 de septiembre de 1994', 'El País: «decepcionante»'))), (2, '¿Campaña?', C(quote('¿Campaña?')))],
  29: [(0, 'La culpa principal era de la gestión', C(lista('La culpa, según la comisión', [['Poder', 'concentrado en el presidente'], ['Crédito', 'sin control'], ['Contabilidad', 'normas incumplidas']]))),
       (0, 'Y fijó una fecha', C(ficha('Final de 1989', 'Banesto estaba saneado, según la comisión'))), (1, 'Antes, los propios accionistas', C(counter(98, '% de los votos: los accionistas ratifican la intervención')))],
@@ -209,14 +208,37 @@ EXTRA2 = {
  43: [(0, 'y acaba investigado por el Congreso', C(ficha('Mariano Rubio', 'Investigado por el Congreso y los tribunales')))],
  23: [(0, 'meter capital nuevo', C(lista('La oferta imaginaria', [['Activos dañados', '285.000 M de pérdida asumida'], ['Préstamo', '315.000 M a cuatro años'], ['Año 1', 'sin intereses']]))),
       (1, '¿Se podía haber negociado', C(quote('¿Se podía haber negociado algo así con Conde al frente?')))],
- 26: [(0, '¿Quién se los presta?', C(quote('¿Quién se los presta? El comprador. El Santander.'))), (0, 'por los que paga más de cuatrocientos', C(counter(400, 'millones de intereses para el Fondo')))],
+ 26: [(0, 'por los que paga más de cuatrocientos', C(counter(400, 'millones de intereses para el Fondo')))],
  37: [(1, 'Ahora cuentan cuántos días', C(lista('Lo que se cuenta ahora', [['Días', 'que puede salir'], ['Noches', 'dónde tiene que dormir'], ['Fines de semana', 'si puede ir a casa']])))],
  40: [(4, 'La fecha de su dinero', C(versus('Dos fechas', 'La de su dinero', 'La de su escrito', cl=AZUL, cr=ROJO, ll=['desmontó la sospecha'], lr=['le cerró la puerta'])))],
- 14: [(2, 'Que actuó con información', C(ficha('Mendoza, en 1995', 'Actuó con información que hoy considera engañosa')))],
  46: [(1, 'De qué hablaron exactamente', C(quote('De qué hablaron exactamente, nadie lo ha contado.')))],
 }
 for n, xs in EXTRA.items(): U[n] = U[n] + xs
 for n, xs in EXTRA2.items(): U[n] = U[n] + xs
+EXTRA3 = {
+ 1: [(2, 'Después su padre decidió', A('deusto_estudiantes_d')), (2, 'Al terminar la carrera', C(quote('¿Qué había decidido él, Mario, hacer a continuación?')))],
+ 2: [(6, 'Es la primera vez en su relato', C(ficha('Primer choque', 'El Banco de España aparece como adversario'))), (6, 'Faltan seis años', C(counter(6, 'años para la intervención')))],
+ 6: [(4, 'Al día siguiente, el banquero', A('periodicos_kiosko_e')), (5, 'En una entrevista en Salvados', C(ficha('Salvados', 'Entrevista a Mario Conde')))],
+ 7: [(7, 'Dos años después, Mendoza', C(versus('La carta de la Inspección', 'Mendoza', 'Conde', cl=ROJO, cr=AZUL, ll=['debieron enseñársela'], lr=['la pasó al consejero delegado'])))],
+ 10: [(1, 'Y que es la primera vez', C(quote('«Es la primera vez que va a llevar algo así a las instancias políticas»'))) if False else (1, 'Informar al Gobierno', C(ficha('El tercer banco del país', 'en peligro: informar al Gobierno es lo normal')))],
+ 14: [(2, 'Pero lo que Mendoza pensaba', C(versus('Lo que cuenta', '1995', '1993', cl=AMB, cr=AZUL, ll=['lo que Mendoza pensaba'], lr=['lo que Mendoza firmó'])))],
+ 17: [(0, 'Palabra contra palabra', C(quote('Palabra contra palabra.')))],
+ 25: [(4, 'El camino está despejado', A('santander_ciudad_d'))],
+ 26: [(1, 'Pero pierde dinero en la operación', C(counter(208000, 'millones: lo que pierde el Fondo con la financiación'))),
+      (5, 'La hipótesis tropieza', C(versus('¿Todo preparado para Botín?', 'En contra', 'A favor', cl=AZUL, cr=ROJO, ll=['pagó más que nadie'], lr=['reuniones previas, un directivo suyo, la compra'])))],
+ 29: [(3, 'Pero que los gestores lo hicieran mal', C(lista('La otra pregunta', [['¿Cuándo?', 'pudo verlo el supervisor'], ['¿Por qué?', 'dejó entrar a los inversores de agosto']])))],
+ 34: [(2, 'Ve continuidad delictiva', C(ficha('Continuidad delictiva', 'La prescripción desaparece'))), (2, 'Y además lo condena por falsedad', C(ficha('Tribunal Supremo · 2002', 'Condena también por falsedad')))],
+ 40: [(1, 'Eso es lo que concluye la justicia', C(ficha('24 de octubre de 2018', 'El juez Pedraz archiva la causa'))), (3, 'Conde había pasado más de dos meses', A('celda_prision_e'))],
+}
+for n, xs in EXTRA3.items(): U[n] = U[n] + xs
+EXTRA4 = {
+ 6: [(5, 'Es la clase de intimidad', C(quote('Es la clase de intimidad que hay que creerse por la palabra de quien la cuenta.'))),
+     (5, 'La prueba de verdad llegaría', C(ficha('La prueba de verdad', 'Diciembre: qué pudo conseguir de esos amigos')))],
+ 40: [(1, 'En mayo de dos mil diecinueve', C(ficha('Mayo de 2019', 'La Audiencia Nacional confirma el archivo'))), (1, 'los fondos estaban en Suiza antes', A('zurich_banco_e'))],
+ 30: [(3, 'Aquella mañana, para poder verlo', A('mujer_prision_d'))],
+ 26: [(5, 'Lo que sí podemos decir es que Botín', A('reunion_domicilio_e')), (3, 'El acuerdo con Banesto no obligaba', A('auditores_cuentas_d'))],
+}
+for n, xs in EXTRA4.items(): U[n] = U[n] + xs
 
 # --- densificado: ningún tramo de voz sin plano más de ~8 s; banco por bloque; un mismo recurso como máximo 2 veces, separadas ---
 POOLS = {
@@ -298,7 +320,7 @@ for n in ORDEN:
         if sh.get('ai') == '__POOL__' or (img and (kk in _rec[-3:] or _uso.get(kk, 0) >= 3)):
             frase_entera = k[1] == 0 or bool(re.search(r'[.!?…»]\s*$', PS[n][k[0]][:k[1]]))
             manual = sh.get('ai') != '__POOL__'; orig = sh
-            vis = [x[1:] for x in _vis_unidad if x[0] == k[0]] + [x[1:] for x in _vis_unidad if x[0] != k[0]]
+            vis = [x[1:] for x in _vis_unidad if x[0] == k[0]]   # solo la misma escena (mismo párrafo)
             sh = _pool(n, tg, sh.get('_f') if frase_entera else '', vis)
             if sh is None:
                 if manual and kk not in _rec[-1:] and _uso.get(kk, 0) < 3: sh = orig

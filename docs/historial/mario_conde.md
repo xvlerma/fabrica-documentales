@@ -1,0 +1,6 @@
+
+## 17-12-2026 · Segundo render (V5.2)
+Joaquín rechazó el primer render (47:33): pocas pausas («modo metralleta»), gancho sin morbo («¿los 7 días?»), poco archivo, tarjetas con frases inacabadas y música repetida.
+Cambios: gancho nuevo «de banquero de oro a la cárcel» (unidades 50–52, NARRADOR + LOCUTOR HEMEROTECA), pausas entre frases/párrafos/unidades (0,55 / 1,35 / 2,0 s),
+música Mixkit nunca usada en el canal (Nield Grohm, Greed, Pianinni, Torn Threads), tarjetas solo con frases completas y legibles, rellenos solo de la misma escena,
+archivo nuevo (paraninfo Complutense, Polanco, San Bernardo). Motivo de `permitir_rerender`: versión de apelación pedida por el creador.

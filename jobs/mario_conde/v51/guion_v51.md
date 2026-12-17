@@ -1,5 +1,5 @@
 # MARIO CONDE · LOS SIETE DÍAS DE BANESTO
-DocuVox · Guion V5.1 · versión de 50 minutos · 17-dic-2026
+DocuVox · Guion V5.1 · versión de 50 minutos (con capítulo 4b añadido) · 17-dic-2026
 Base: guion V5 de Joaquín, condensado, con los cuatro añadidos a favor de Conde.
 
 **Voces**
@@ -108,6 +108,23 @@ NARRADOR: Muy pocos en aquel paraninfo sabían una cosa. Cuando Conde se levant�
 [CARTEL]
 
 ---
+## 4b · EL VIGILANTE
+
+NARRADOR: Su agenda de aquellos años lo dice casi todo. Según el diario Vozpópuli, entre sus amistades estaban el expresidente Adolfo Suárez, el editor Jesús Polanco y el propio rey Juan Carlos, relaciones que empezaron a través de su cercanía a don Juan de Borbón. La prensa extranjera de la época recogía otra cosa: que en el entorno de Felipe González se le veía cada vez más cerca del Rey, y que había quien sospechaba que tramaba algo contra los socialistas. Es una percepción, no un hecho. Pero en esta historia las percepciones también pesan.
+
+NARRADOR: Para entender lo que viene hay que mirar un momento hacia atrás. A finales de mil novecientos setenta y siete había en España ciento diez bancos. En los seis años siguientes, cincuenta y uno sufrieron problemas de solvencia. Fue la mayor crisis bancaria de la democracia. De ella nacieron el Fondo de Garantía de Depósitos y una forma de rescatar bancos. Cayó Banca Catalana. Y en mil novecientos ochenta y tres, el Estado expropió Rumasa.
+
+NARRADOR: De aquellos años quedan dos lecciones. España ya sabía salvar bancos. Y cada rescate fue a la vez una decisión técnica y una decisión política.
+
+NARRADOR: Hay otra pregunta que casi nunca se hace. ¿Quién vigilaba a Banesto mientras crecía? Desde mil novecientos ochenta y cuatro, el gobernador del Banco de España es Mariano Rubio. El mismo al que, según Conde, no le gustaba nada verle mandar en Banesto. Rubio deja el cargo en el verano de mil novecientos noventa y dos, en pleno escándalo Ibercorp, un caso que no tiene nada que ver con Banesto, y acaba investigado por el Congreso y por los tribunales.
+
+NARRADOR: Lo contamos sin sacar conclusiones. Pero es un hecho: el supervisor que tuvo a Banesto bajo su mirada durante casi toda la etapa de Conde terminó él mismo bajo sospecha. Le sustituye Luis Ángel Rojo, un economista respetado, con fama de técnico. Será él quien firme la intervención.
+
+[CARTEL]
+
+
+
+---
 ## 5 · EL HOMBRE QUE ENTRÓ EN AGOSTO
 
 NARRADOR: Imaginen a alguien que compra acciones de Banesto en el verano de mil novecientos noventa y tres. Conoce al director de su oficina. Ha leído que una gran firma norteamericana apuesta por el banco. Tiene delante un folleto de emisión. ¿Qué debería haber sabido antes de poner su dinero?
@@ -159,6 +176,12 @@ NARRADOR: Y Conde asegura que la palabra «intervención» se la dijeron por pri
 
 NARRADOR: Entre el jueves en que el BBV ofrece gestores y el martes en que Conde dice que se enteró hay cinco días. Una reunión en casa del gobernador. Un sucesor con nombre y apellidos. ¿Sabían los bancos competidores más sobre el futuro de Banesto que su propio presidente?
 
+NARRADOR: Y hay una tesis que Conde lleva treinta años defendiendo. En sus libros sostiene que aquella semana no se decidió solo en el Banco de España. Que en la España de mil novecientos noventa y tres, con el Gobierno sin mayoría absoluta, se hablaba de un gobierno de concentración, con figuras de fuera de los partidos. Que su nombre sonaba. Y que los dos grandes partidos coincidieron en que había que pararlo.
+
+LECTOR CONDE: Según Mario Conde, en aquellos días José María Aznar llegó a decir: «En unos días nos cargamos a Mario Conde».
+
+NARRADOR: Es su relato. No hemos encontrado ningún testigo ni documento que lo confirme, ni tampoco un desmentido. Y hay un detalle que lo complica: en mil novecientos noventa y cuatro, el propio Conde dijo que Felipe González probablemente no sabía nada. Lo que sí recoge la crónica de El País es que el lunes veintisiete, la víspera, González y Aznar hablaron del problema. De qué hablaron exactamente, nadie lo ha contado.
+
 [CARTEL]
 
 ---
@@ -203,6 +226,10 @@ VOZ INSTITUCIONAL: Se designa para actuar como administradores provisionales a d
 NARRADOR: El País explica ese mismo día de dónde viene cada uno. Sáenz, del BBV. Ayala, del Popular. Portela, de Argentaria. Ridruejo, del Central Hispano. Rodríguez Inciarte, del Santander.
 
 NARRADOR: Cinco directivos de cinco bancos rivales al mando de Banesto. Cuatro meses después, tres de esos bancos pujarán por quedárselo.
+
+NARRADOR: El Gobierno, con Pedro Solbes en Economía, insiste en que la intervención protege a los depositantes. Aun así, en los días siguientes los clientes retiran entre setenta y cinco mil y cien mil millones de pesetas. El treinta de diciembre, Solbes y Rojo comparecen casi tres horas en el Congreso.
+
+NARRADOR: Cuando las acciones vuelven a cotizar, el uno de febrero de mil novecientos noventa y cuatro, salen a ochocientas cincuenta y cinco pesetas. El día de la intervención valían unas mil novecientas. Parte de esa caída es inevitable en cualquier intervención. La pregunta es cuánta se debió a cómo se hizo.
 
 [CARTEL]
 
@@ -272,6 +299,8 @@ NARRADOR: Piénsenlo. Si los tribunales condenaban a Mario Conde a devolver dine
 NARRADOR: ¿Estaba todo preparado para entregarle Banesto a Botín? La hipótesis tropieza con un hecho: el Santander superó a otras dos ofertas, y pagó más. Lo que sí podemos decir es que Botín aparece en las reuniones previas al relevo, que un directivo suyo formó parte de la administración provisional y que su banco acabó comprando. Tres momentos. Cada uno pide su propia prueba.
 
 NARRADOR: La marca Banesto sobrevivirá hasta dos mil trece. A Conde lo sustituyeron en una tarde. El nombre de su banco tardó veinte años en desaparecer.
+
+NARRADOR: ¿Se trató a Banesto de forma distinta que a otros bancos? Según la lista de rescates difundida por la agencia EFE, Banesto costó unos mil ciento sesenta y ocho millones de euros. El Urquijo Unión, en mil novecientos ochenta y cinco, unos doscientos treinta y dos. El Banco de Levante, unos ciento cuarenta y ocho. Banesto fue, con mucha diferencia, el más caro. Eso no prueba un trato distinto. Prueba otra cosa: nunca se había intervenido un banco de ese tamaño. Quien decidió cómo hacerlo, decidió sin modelo.
 
 [CARTEL]
 

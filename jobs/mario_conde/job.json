@@ -53,9 +53,9 @@
    "artist": "Arulo"
   },
   "capitulo": {
-   "mixkit": "https://assets.mixkit.co/music/165/165.mp3",
-   "title": "Pianinni",
-   "artist": "Alejandro Magaña (A. M.)"
+   "mixkit": "https://assets.mixkit.co/music/592/592.mp3",
+   "title": "Miss You",
+   "artist": "Eugenio Mininni"
   },
   "clima": {
    "mixkit": "https://assets.mixkit.co/music/73/73.mp3",
@@ -80,7 +80,7 @@
    "nivelar_k": 1.0,
    "max_boost": 15,
    "trim": {
-    "capitulo": 1.5,
+    "capitulo": -3.0,
     "tension": 0.5
    }
   }
@@ -8363,5 +8363,5 @@
    ]
   }
  ],
- "permitir_rerender": "V5.2 tras feedback de Joaquín (17-12-2026): gancho nuevo, pausas, música nueva, más archivo, tarjetas completas"
+ "permitir_rerender": "V5.3: Joaquín pide cambiar la música de capítulos (Pianinni tapaba la voz) por una más suave y más baja"
 }

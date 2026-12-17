@@ -416,7 +416,8 @@ assert not ERR, ERR
 cs = json.load(open(os.path.join(HERE, '..', 'calvosotelo', 'job.json'), encoding='utf-8'))
 # Música nueva y no usada en ningún episodio anterior (Joaquín 17-12, fase de apelación): Mixkit, licencia gratuita, sin crédito
 MK = lambda i, t, a: dict(mixkit=f'https://assets.mixkit.co/music/{i}/{i}.mp3', title=t, artist=a)
-MUSICA = dict(tema=MK(538, 'Nield Grohm Hanging 1', 'Eugenio Mininni'), tension=MK(404, 'Greed', 'Arulo'), capitulo=MK(165, 'Pianinni', 'Alejandro Magaña (A. M.)'), clima=MK(73, 'Torn Threads', 'Ahjay Stelino'))
+AUDIO = json.loads(json.dumps(cs['audio'])); AUDIO['duck']['trim']['capitulo'] = -3.0  # 17-12: Joaquín, la de capítulos tapaba la voz
+MUSICA = dict(tema=MK(538, 'Nield Grohm Hanging 1', 'Eugenio Mininni'), tension=MK(404, 'Greed', 'Arulo'), capitulo=MK(592, 'Miss You', 'Eugenio Mininni'), clima=MK(73, 'Torn Threads', 'Ahjay Stelino'))
 job = dict(id=JID,
            recordatorio_suscripcion=dict(activar=True, max_plano=20.0, primera=False, mitad=True, version_mitad='larga', cierre=False, tiempos=dict(mitad=round(T_REC + 6, 1)),
                                          clip_larga='assets/recordatorio/larga.mov', audio_larga=f'jobs/{JID}/voces/recordatorio_larga.mp3', texto_larga=REC_TXT, permitir_marcador=False),
@@ -424,7 +425,7 @@ job = dict(id=JID,
            align=True, align_model='small', no_pad=True, reuse={'max': 3, 'gap': 420}, auto_sfx={}, sfx_max=0,
            max_shot=9.5, partir_largos=False, min_shot=1.6, anchor_lead=0.1,
            theme={'base': 'guerra_moderna', 'grade': 'neutro', 'dim': [158, 158, 150]},
-           music=MUSICA, audio=cs['audio'], tempo=1.0, parts=4, codec='hevc', max_kbps=750, audio_kbps='112k',
+           music=MUSICA, audio=AUDIO, tempo=1.0, parts=4, codec='hevc', max_kbps=750, audio_kbps='112k',
            intro=['assets/intro/docuvox.mp4'], seed=1993, seguro=True, chapters=chapters, units=units)
 # rotulos_evidencia.json se mantiene a mano (identidad contrastada con ficha e imagen); build.py no lo escribe
 if os.environ.get('RERENDER'): job['permitir_rerender'] = os.environ['RERENDER']

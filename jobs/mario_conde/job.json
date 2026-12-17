@@ -8,7 +8,7 @@
   "version_mitad": "larga",
   "cierre": false,
   "tiempos": {
-   "mitad": 1495.0
+   "mitad": 1494.4
   },
   "clip_larga": "assets/recordatorio/larga.mov",
   "audio_larga": "jobs/mario_conde/voces/recordatorio_larga.mp3",
@@ -121,67 +121,67 @@
    "title": "El banco que ganaba el Tour"
   },
   {
-   "unit": 92,
+   "unit": 91,
    "title": "El vigilante"
   },
   {
-   "unit": 108,
+   "unit": 107,
    "title": "El hombre que entró en agosto"
   },
   {
-   "unit": 129,
+   "unit": 128,
    "title": "Los siete días"
   },
   {
-   "unit": 167,
+   "unit": 166,
    "title": "El fax de Nueva York"
   },
   {
-   "unit": 186,
+   "unit": 185,
    "title": "El veintiocho"
   },
   {
-   "unit": 206,
+   "unit": 205,
    "title": "Seiscientos cinco mil millones"
   },
   {
-   "unit": 220,
+   "unit": 219,
    "title": "Noventa y cinco pesetas"
   },
   {
-   "unit": 243,
+   "unit": 242,
    "title": "La cuenta de Botín"
   },
   {
-   "unit": 263,
+   "unit": 262,
    "title": "El sistema"
   },
   {
-   "unit": 283,
+   "unit": 282,
    "title": "Noventa minutos con Lourdes"
   },
   {
-   "unit": 291,
+   "unit": 290,
    "title": "La cuenta de Zúrich"
   },
   {
-   "unit": 302,
+   "unit": 301,
    "title": "Veinte años"
   },
   {
-   "unit": 316,
+   "unit": 315,
    "title": "Volver"
   },
   {
-   "unit": 334,
+   "unit": 333,
    "title": "La fecha del dinero"
   },
   {
-   "unit": 345,
+   "unit": 344,
    "title": "Lo que queda de aquellos siete días"
   },
   {
-   "unit": 355,
+   "unit": 354,
    "title": "La silla"
   }
  ],
@@ -1989,7 +1989,7 @@
   {
    "k": "N",
    "n": 6,
-   "text": "[serious] En una entrevista en Salvados, Conde contó que en los últimos días de don Juan de Borbón el padre del Rey quiso verle, y que fue el propio Juan Carlos quien le transmitió la petición.",
+   "text": "[serious] En una entrevista en Salvados, Conde contó que en los últimos días de don Juan de Borbón el padre del Rey quiso verle, y que fue el propio Juan Carlos quien le transmitió la petición. Es la clase de intimidad que hay que creerse por la palabra de quien la cuenta.",
    "url": "jobs/mario_conde/voces/v06.mp3",
    "shots": [
     {
@@ -2004,27 +2004,7 @@
    "gap": 0.55,
    "clip": [
     91.934,
-    10.382
-   ]
-  },
-  {
-   "k": "N",
-   "n": 6,
-   "text": "[serious] Es la clase de intimidad que hay que creerse por la palabra de quien la cuenta.",
-   "url": "jobs/mario_conde/voces/v06.mp3",
-   "shots": [
-    {
-     "card": {
-      "type": "quote",
-      "text": "Es la clase de intimidad que hay que creerse por la palabra de quien la cuenta."
-     },
-     "at": "Es la clase de intimidad"
-    }
-   ],
-   "gap": 0.55,
-   "clip": [
-    102.316,
-    4.447
+    14.829
    ]
   },
   {
@@ -7626,8 +7606,9 @@
    "shots": [
     {
      "card": {
-      "type": "quote",
-      "text": "¿Hay pruebas de que el Gobierno lo temiera? No las hemos encontrado."
+      "type": "ficha",
+      "name": "¿Pruebas de que el Gobierno lo apartara?",
+      "role": "Para que no se presentara a nada"
      },
      "at": "¿Hay pruebas de que el Gobierno lo"
     }

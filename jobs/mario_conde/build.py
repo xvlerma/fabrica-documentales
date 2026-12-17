@@ -178,7 +178,7 @@ U = {
       (2, 0, A('iglesia_funeral', kw='13 DE OCTUBRE DE 2007', kw_at=0.3, kw_dur=2.4)), (2, 3, C(ficha('Lourdes Arroyo', '34 años casados'))), (3, 1, A('mujer_prision')),
       (4, 1, A('playa_galicia_ocaso')), (4, 2, L('parlamento_galicia'))],
  38: [(0, 0, L('parlamento_galicia', kw='GALICIA · 2012', kw_at=0.3, kw_dur=2.0)), (0, 1, C(counter(15000, 'votos aprox. · Sociedad Civil y Democracia'))), (0, 3, C(counter(0, 'escaños')))],
- 39: [(0, 0, A('urna_galicia')), (0, 4, C(quote('¿Hay pruebas de que el Gobierno lo temiera? No las hemos encontrado.')))],
+ 39: [(0, 0, A('urna_galicia')), (0, 4, C(ficha('¿Pruebas de que el Gobierno lo apartara?', 'Para que no se presentara a nada')))],
  40: [(0, 0, A('detencion_noche', kw='11 DE ABRIL DE 2016', kw_at=0.3, kw_dur=2.4)), (0, 1, C(ficha('Operación Fénix', 'Guardia Civil · abril de 2016'))), (0, 2, C(quote('La sospecha: dinero sacado de Banesto que vuelve a España'))), (0, 3, A('celda_prision')),
       (1, 0, C(tline('El orden', [['Marzo de 1987', 'venta de Antibióticos'], ['Meses después', 'entrada en Banesto']]))), (1, 4, A('extracto_antiguo')),
       (2, 0, A('sala_juicio')), (3, 0, C(versus('La cuenta que no sale', 'Suiza', 'Banesto', cl=AMB, cr=AZUL, ll=['dinero anterior'], lr=['no salió de ahí']))),
@@ -232,8 +232,7 @@ EXTRA3 = {
 }
 for n, xs in EXTRA3.items(): U[n] = U[n] + xs
 EXTRA4 = {
- 6: [(5, 'Es la clase de intimidad', C(quote('Es la clase de intimidad que hay que creerse por la palabra de quien la cuenta.'))),
-     (5, 'La prueba de verdad llegaría', C(ficha('La prueba de verdad', 'Diciembre: qué pudo conseguir de esos amigos')))],
+ 6: [(5, 'La prueba de verdad llegaría', C(ficha('La prueba de verdad', 'Diciembre: qué pudo conseguir de esos amigos')))],
  40: [(1, 'En mayo de dos mil diecinueve', C(ficha('Mayo de 2019', 'La Audiencia Nacional confirma el archivo'))), (1, 'los fondos estaban en Suiza antes', A('zurich_banco_e'))],
  30: [(3, 'Aquella mañana, para poder verlo', A('mujer_prision_d'))],
  26: [(5, 'Lo que sí podemos decir es que Botín', A('reunion_domicilio_e')), (3, 'El acuerdo con Banesto no obligaba', A('auditores_cuentas_d'))],

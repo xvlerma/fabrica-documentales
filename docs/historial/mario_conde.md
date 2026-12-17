@@ -7,4 +7,4 @@ archivo nuevo (paraninfo Complutense, Polanco, San Bernardo). Motivo de `permiti
 
 ## 17-12-2026 · Tercer render (V5.3)
 Joaquín: la música de capítulos (Pianinni, Mixkit 165) tapaba la voz y era escandalosa; la de la intro (Greed) le gusta.
-Cambio: capítulos → «Miss You» (Eugenio Mininni, Mixkit 592, calmada) con trim −3 dB (antes +1,5). Sin cambios de imagen ni de voz; revisión vigente.
+Cambio: capítulos → «Miss You» (Eugenio Mininni, Mixkit 592, calmada) con trim −3 dB (antes +1,5). Añadida pantalla de título «Mario Conde · De banquero de oro a la cárcel» (4,5 s) entre la intro del canal y el gancho, a petición de Joaquín; nuevo casting y revisión OK.

@@ -74,7 +74,7 @@ U = {
  3: [(0, 0, A('periodicos_kiosko', kw='28 DE OCTUBRE DE 1987', kw_at=0.3, kw_dur=2.4)), (0, 2, C(ficha('José María López de Letona', 'Antiguo gobernador · presidente previsto de Banesto'))),
      (1, 0, C(versus('Noviembre de 1987', 'Banco de Bilbao', 'Banesto', cl=ROJO, cr=AZUL, ll=['lanza su ataque'], lr=['defensa: Conde']))),
      (1, 3, L('banesto_equitativa')), (1, 5, C(counter(39, 'años · presidente de Banesto'))), (2, 0, L('conde_felipe_escamez_1988', lt=['Mario Conde, Alfonso Escámez y Felipe González', 'La Moncloa · 1988'])),
-     (2, 3, A('consejo_banco')), (3, 1, C(ficha('23 de febrero de 1989', 'Abelló se va de Banesto'))), (3, 3, A('comision_congreso'))],
+     (2, 1, C(ficha('1988', 'Banesto + Banco Central: el gran grupo bancario del país'))), (2, 3, A('consejo_banco')), (3, 1, C(ficha('23 de febrero de 1989', 'Abelló se va de Banesto'))), (3, 3, A('comision_congreso'))],
  4: [(0, 0, C(quote('«Había maquillajes en el balance…»')))],
  5: [(0, 0, C(versus('La frase', 'Primera parte', 'Segunda parte', cl=ROJO, cr=AMB, ll=['apunta a Conde'], lr=['apunta al supervisor']))), (1, 0, L('banesto_torre'))],
  6: [(0, 0, L('indurain_tour_1994', lt=['Miguel Induráin · Tour de Francia 1994', 'Commons · CC BY-SA 2.0'])), (0, 1, A('ciclista_puerto')),
@@ -104,7 +104,7 @@ U = {
       (4, 0, A('reunion_domicilio', kw='JUEVES 23', kw_at=0.2, kw_dur=1.8)), (4, 2, C(ficha('Emilio Ybarra', 'Presidente del BBV'))),
       (5, 0, A('moncloa_nochebuena', kw='VIERNES 24 · NOCHEBUENA', kw_at=0.2, kw_dur=2.2)), (5, 2, A('consejo_noche_be')), (5, 3, P('felipe_gonzalez_1996', 'Felipe González', 'Presidente del Gobierno')),
       (5, 'Pedro Solbes', P('solbes_1996', 'Pedro Solbes', 'Ministro de Economía')),
-      (6, 0, A('reunion_domicilio', kw='DOMINGO 26', kw_at=0.2, kw_dur=1.8)), (6, 4, P('saenz', 'Alfredo Sáenz', 'Vicepresidente del BBV')),
+      (6, 0, A('reunion_domicilio', kw='DOMINGO 26', kw_at=0.2, kw_dur=1.8)), (6, 2, C(versus('Domingo 26', 'Santander', 'BBV', cl=ROJO, cr=AZUL, ll=['no asume Banesto'], lr=['no asume Banesto']))), (6, 4, P('saenz', 'Alfredo Sáenz', 'Vicepresidente del BBV')),
       (7, 0, A('coche_oficial_lluvia', kw='LUNES 27', kw_at=0.2, kw_dur=1.8)), (7, 2, P('aznar_1999', 'José María Aznar', 'Líder de la oposición (PP)')),
       (8, 0, C(ficha('Martes 28', '«Intervención», según Conde, se dice por primera vez'))),
       (9, 0, C(tline('Cinco días', [['Jueves', 'el BBV ofrece gestores'], ['Domingo', 'reunión en casa del gobernador'], ['Martes', 'Conde dice que se entera']])))],
@@ -158,7 +158,7 @@ U = {
  29: [(0, 1, C(lista('Conclusiones de la comisión (unanimidad)', [['1', 'La intervención estaba justificada'], ['2', 'La culpa principal: la gestión']]))), (1, 0, A('consejo_banco')),
       (2, 0, A('hemiciclo_1994')), (3, 0, L('congreso'))],
  30: [(0, 0, A('juzgado_pasillo', kw='23 DE DICIEMBRE DE 1994', kw_at=0.3, kw_dur=2.4)), (0, 1, C(ficha('Juez García-Castellón', 'Envía a Mario Conde a prisión'))), (0, 2, A('celda_prision')),
-      (1, 0, A('mujer_prision', kw='2 DE ENERO', kw_at=0.3, kw_dur=2.0)), (2, 2, C(counter(90, 'minutos de visita'))), (3, 0, A('mujer_prision')), (4, 0, A('amanecer_salida'))],
+      (1, 0, A('mujer_prision', kw='2 DE ENERO', kw_at=0.3, kw_dur=2.0)), (2, 2, C(counter(90, 'minutos de visita'))), (3, 0, A('mujer_prision')), (4, 0, A('amanecer_salida')), (4, 1, C(counter(2000, 'millones de pesetas de fianza'))), (4, 2, C(ficha('Lourdes Arroyo', 'La próxima vez, será ella quien denuncie')))],
  31: [(0, 0, A('zurich_banco', kw='JULIO DE 1990', kw_at=0.3, kw_dur=2.0)), (0, 1, C(counter(600, 'millones de pesetas pagados por Banesto'))),
       (0, 3, C(lista('Dos preguntas', [['1', '¿Qué recibió Banesto a cambio?'], ['2', '¿Dónde acabó el dinero?']]))), (1, 0, A('sala_juicio')), (2, 3, A('extracto_antiguo'))],
  32: [(0, 0, A('juzgado_pasillo', kw='22 DE DICIEMBRE DE 2000', kw_at=0.2, kw_dur=2.2))],
@@ -175,7 +175,7 @@ U = {
       (4, 1, A('playa_galicia_ocaso')), (4, 2, L('parlamento_galicia'))],
  38: [(0, 0, L('parlamento_galicia', kw='GALICIA · 2012', kw_at=0.3, kw_dur=2.0)), (0, 1, C(counter(15000, 'votos aprox. · Sociedad Civil y Democracia'))), (0, 3, C(counter(0, 'escaños')))],
  39: [(0, 0, A('urna_galicia')), (0, 4, C(quote('¿Hay pruebas de que el Gobierno lo temiera? No las hemos encontrado.')))],
- 40: [(0, 0, A('detencion_noche', kw='11 DE ABRIL DE 2016', kw_at=0.3, kw_dur=2.4)), (0, 3, A('celda_prision')),
+ 40: [(0, 0, A('detencion_noche', kw='11 DE ABRIL DE 2016', kw_at=0.3, kw_dur=2.4)), (0, 1, C(ficha('Operación Fénix', 'Guardia Civil · abril de 2016'))), (0, 2, C(quote('La sospecha: dinero sacado de Banesto que vuelve a España'))), (0, 3, A('celda_prision')),
       (1, 0, C(tline('El orden', [['Marzo de 1987', 'venta de Antibióticos'], ['Meses después', 'entrada en Banesto']]))), (1, 4, A('extracto_antiguo')),
       (2, 0, A('sala_juicio')), (3, 0, C(versus('La cuenta que no sale', 'Suiza', 'Banesto', cl=AMB, cr=AZUL, ll=['dinero anterior'], lr=['no salió de ahí']))),
       (4, 1, C(ficha('Indemnización', 'Rechazada por presentarla fuera de plazo')))],
@@ -202,7 +202,7 @@ GRUPO = {}
 for i, n in enumerate(ORDEN):
     GRUPO[n] = 'origen' if n in (0, 1, 2) else 'banesto' if n in (3, 4, 5, 6, 49, 43) else 'dias' if ORDEN.index(n) <= ORDEN.index(47) else 'agujero' if ORDEN.index(n) <= ORDEN.index(48) else 'despues'
 CPS = 15.7   # caracteres por segundo de locución (medido: 39.691 c en 2.521 s)
-MAXC = int(6.0 * CPS)
+MAXC = int(7.0 * CPS)
 
 def _pos(n, p, s):
     if isinstance(s, str):
@@ -232,8 +232,8 @@ def _puntos(n):
                     if j - i > 25 and i + len(f) - j > 18: pts.append(((pi, j), par[j:j + 34]))
     return sorted(pts)
 def _pool(n, tg, f, vistos):
-    """Relleno coherente: vuelve a una imagen ya vista en esta unidad o en la anterior (al menos 3 planos atrás);
-    si no hay, una cita de la frase (si cabe leerla); si tampoco, el plano anterior se alarga."""
+    """Relleno coherente: una imagen ya vista EN ESTE MISMO PÁRRAFO (al menos 3 planos atrás); si no, la cita de la frase
+    (si cabe leerla); si tampoco, el plano anterior se alarga."""
     ok = lambda key: key not in _rec[-3:] and _uso.get(key, 0) < 3
     for key, sh in vistos:
         if ok(key): return sh
@@ -259,14 +259,14 @@ for n in ORDEN:
         kk = _key(sh)
         img = kk and not kk.startswith('q:')
         if sh.get('ai') == '__POOL__' or (img and (kk in _rec[-3:] or _uso.get(kk, 0) >= 3)):
-            sh = _pool(n, tg, sh.get('_f') or anc(n, p, s), [x for x in _vis_unidad] + [x for x in _prevu if x not in _vis_unidad])
+            sh = _pool(n, tg, sh.get('_f') or anc(n, p, s), [x[1:] for x in _vis_unidad if x[0] == k[0]])
             kk = _key(sh); img = kk and not kk.startswith('q:')
             if not img:
                 pal = len(sh['card']['text'].split())
                 if hueco < max(4.0, 0.42 * pal + 1.8) or (out and _key(out[-1][2]) or '').startswith('q:'): continue
         if img:
             _uso[kk] = _uso.get(kk, 0) + 1; _ult[kk] = tg; _rec.append(kk)
-            if not any(kk == x[0] for x in _vis_unidad): _vis_unidad.append((kk, {k2: v for k2, v in sh.items() if k2 not in ('kw', 'kw_at', 'kw_dur', 'lt')}))
+            if not any(kk == x[1] and x[0] == k[0] for x in _vis_unidad): _vis_unidad.append((k[0], kk, {k2: v for k2, v in sh.items() if k2 not in ('kw', 'kw_at', 'kw_dur', 'lt')}))
         out.append((p, s, sh))
     U[n] = out
     T0 += sum(len(x) + 1 for x in PS[n]) / CPS + 1.0

@@ -8,7 +8,7 @@
   "version_mitad": "larga",
   "cierre": false,
   "tiempos": {
-   "mitad": 1385.1
+   "mitad": 1383.7
   },
   "clip_larga": "assets/recordatorio/larga.mov",
   "audio_larga": "jobs/mario_conde/voces/recordatorio_larga.mp3",
@@ -116,71 +116,71 @@
    "title": "Dos ventas"
   },
   {
-   "unit": 22,
+   "unit": 21,
    "title": "El presidente de treinta y nueve años"
   },
   {
-   "unit": 31,
+   "unit": 30,
    "title": "El banco que ganaba el Tour"
   },
   {
-   "unit": 38,
+   "unit": 36,
    "title": "El vigilante"
   },
   {
-   "unit": 45,
+   "unit": 43,
    "title": "El hombre que entró en agosto"
   },
   {
-   "unit": 56,
+   "unit": 54,
    "title": "Los siete días"
   },
   {
-   "unit": 73,
+   "unit": 71,
    "title": "El fax de Nueva York"
   },
   {
-   "unit": 83,
+   "unit": 81,
    "title": "El veintiocho"
   },
   {
-   "unit": 95,
+   "unit": 93,
    "title": "Seiscientos cinco mil millones"
   },
   {
-   "unit": 102,
+   "unit": 100,
    "title": "Noventa y cinco pesetas"
   },
   {
-   "unit": 114,
+   "unit": 112,
    "title": "La cuenta de Botín"
   },
   {
-   "unit": 124,
+   "unit": 122,
    "title": "El sistema"
   },
   {
-   "unit": 130,
+   "unit": 129,
    "title": "Noventa minutos con Lourdes"
   },
   {
-   "unit": 135,
+   "unit": 134,
    "title": "La cuenta de Zúrich"
   },
   {
-   "unit": 141,
+   "unit": 140,
    "title": "Veinte años"
   },
   {
-   "unit": 150,
+   "unit": 149,
    "title": "Volver"
   },
   {
-   "unit": 157,
+   "unit": 156,
    "title": "La fecha del dinero"
   },
   {
-   "unit": 162,
+   "unit": 161,
    "title": "Lo que queda de aquellos siete días"
   },
   {
@@ -461,8 +461,10 @@
      "at": "En el colegio, cuando tocó elegir "
     },
     {
-     "ai": "jobs/mario_conde/ai_free/opositor_biblioteca.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "Después su padre decidió que estudiaría Derecho, y eligió…"
+     },
      "at": "Después su padre decidió que estud"
     },
     {
@@ -484,7 +486,7 @@
    "url": "jobs/mario_conde/voces/v01.mp3",
    "shots": [
     {
-     "ai": "jobs/mario_conde/ai_free/imprenta_boe.jpg",
+     "ai": "jobs/mario_conde/ai_free/opositor_biblioteca.jpg",
      "rec": "Recreación",
      "at": "Pasar parte del verano del setenta"
     }
@@ -523,10 +525,6 @@
      "at": "En la banca de entonces, para sabe"
     },
     {
-     "image": "jobs/mario_conde/archivo/img/tui_catedral.jpg",
-     "at": "Botín en el Santander. Garnica en "
-    },
-    {
      "ai": "jobs/mario_conde/ai_free/consejo_banco.jpg",
      "rec": "Recreación",
      "at": "Ybarra en el Bilbao."
@@ -553,8 +551,10 @@
      "at": "Playa América."
     },
     {
-     "ai": "jobs/mario_conde/ai_free/opositor_biblioteca.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "Él se acerca y le suelta un piropo tan largo que, según…"
+     },
      "at": "Él se acerca y le suelta un piropo"
     },
     {
@@ -613,13 +613,10 @@
      "at": "El día de la intervención llevarán"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/imprenta_boe.jpg",
-     "rec": "Recreación",
-     "at": "Conviene recordar esa proporción. "
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/bar_playa_noche.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "Esta familia existía mucho antes d"
+     },
      "at": "Esta familia existía mucho antes d"
     }
    ],
@@ -641,7 +638,10 @@
      "at": "Un abogado del Estado sabe leer un"
     },
     {
-     "image": "jobs/mario_conde/archivo/img/tui_catedral.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Qué se puede recurrir, qué firma hace falta"
+     },
      "at": "qué se puede recurrir, qué firma h"
     },
     {
@@ -662,7 +662,7 @@
   {
    "k": "N",
    "n": 2,
-   "text": "[serious] Los laboratorios llevan su apellido. Conde deja la Abogacía del Estado a los tres años y se va a trabajar con él. Luego abre despacho propio con Enrique Lasarte, al que después se une Arturo Romaní. Guarden esos dos nombres. Uno negociará con la Inspección en los últimos meses de Banesto. El otro se sentará con Conde en el banquillo.",
+   "text": "[serious] Los laboratorios llevan su apellido. Conde deja la Abogacía del Estado a los tres años y se va a trabajar con él. Luego abre despacho propio con Enrique Lasarte, al que después se une Arturo Romaní. Guarden esos dos nombres. Uno negociará con la Inspección en los últimos meses de Banesto. El otro se sentará con Conde en el banquillo.\n\nY Abelló, del que se acaba de despedir en buenos términos, vuelve a llamarle. Quiere que sea consejero de Antibióticos. Abelló conoce la industria por dentro. Conde sabe convertir una discusión entre propietarios en una operación que se pueda firmar. Juntos funcionan.",
    "url": "jobs/mario_conde/voces/v02.mp3",
    "shots": [
     {
@@ -688,38 +688,17 @@
      "at": "Luego abre despacho propio con Enr"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/tui_mino.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "Uno negociará con la Inspección en los últimos meses de…"
+     },
      "at": "Uno negociará con la Inspección en"
     }
    ],
    "gap": 0.7,
    "clip": [
     13.549,
-    20.396
-   ]
-  },
-  {
-   "k": "N",
-   "n": 2,
-   "text": "[serious] Y Abelló, del que se acaba de despedir en buenos términos, vuelve a llamarle. Quiere que sea consejero de Antibióticos. Abelló conoce la industria por dentro. Conde sabe convertir una discusión entre propietarios en una operación que se pueda firmar. Juntos funcionan.",
-   "url": "jobs/mario_conde/voces/v02.mp3",
-   "shots": [
-    {
-     "ai": "jobs/mario_conde/ai_free/abogado_estado_1975.jpg",
-     "rec": "Recreación",
-     "at": "Y Abelló, del que se acaba de desp"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/tren_madrid.jpg",
-     "rec": "Recreación",
-     "at": "Abelló conoce la industria por den"
-    }
-   ],
-   "gap": 0.7,
-   "clip": [
-    33.945,
-    16.463
+    36.859
    ]
   },
   {
@@ -747,8 +726,10 @@
      "at": "Primero se venden los Laboratorios"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/laboratorio_fermentacion.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "Después llega Antibióticos, Socied"
+     },
      "at": "Después llega Antibióticos, Socied"
     },
     {
@@ -758,11 +739,6 @@
       "label": "% de Antibióticos · Conde, en 1984 (según su relato)"
      },
      "at": "Según su relato, en mil noveciento"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/deusto_estudiantes.jpg",
-     "rec": "Recreación",
-     "at": "Y entre los demás accionistas hay "
     },
     {
      "image": "jobs/mario_conde/archivo/img/botin.jpg",
@@ -794,11 +770,6 @@
      "at": "En marzo de mil novecientos ochent"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/tren_madrid.jpg",
-     "rec": "Recreación",
-     "at": "Dinero, fama y libertad para elegi"
-    },
-    {
      "ai": "jobs/mario_conde/ai_free/consejo_banco.jpg",
      "rec": "Recreación",
      "at": "Meses después, los dos socios se s"
@@ -817,11 +788,6 @@
    "url": "jobs/mario_conde/voces/v02.mp3",
    "shots": [
     {
-     "ai": "jobs/mario_conde/ai_free/laboratorio_fermentacion.jpg",
-     "rec": "Recreación",
-     "at": "Conde insiste en que el que quería"
-    },
-    {
      "card": {
       "type": "ficha",
       "name": "Mariano Rubio",
@@ -830,13 +796,11 @@
      "at": "Y que lo que acabó de animarle fue"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/deusto_estudiantes.jpg",
-     "rec": "Recreación",
-     "at": "no le gustaba nada la idea de verl"
-    },
-    {
-     "image": "jobs/mario_conde/archivo/img/botin.jpg",
-     "at": "Faltan seis años y un cambio de go"
+     "card": {
+      "type": "quote",
+      "text": "Es la primera vez en su relato que el Banco de España…"
+     },
+     "at": "Es la primera vez en su relato que"
     }
    ],
    "gap": 0.7,
@@ -867,16 +831,6 @@
       ]
      },
      "at": "Fíjense en el orden."
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/consejo_banco.jpg",
-     "rec": "Recreación",
-     "at": "Treinta años más tarde, cuando la "
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/bar_playa_noche.jpg",
-     "rec": "Recreación",
-     "at": "ese orden será decisivo."
     }
    ],
    "gap": 1.1,
@@ -984,10 +938,16 @@
     },
     {
      "card": {
-      "type": "quote",
-      "text": "Esta vez no se trata de defenderse, sino de diseñar el…"
+      "type": "ficha",
+      "name": "1988",
+      "role": "Banesto + Banco Central: el gran grupo bancario del país"
      },
      "at": "Esta vez no se trata de defenderse"
+    },
+    {
+     "ai": "jobs/mario_conde/ai_free/consejo_banco.jpg",
+     "rec": "Recreación",
+     "at": "En sus memorias, Conde lo atribuye"
     }
    ],
    "gap": 0.7,
@@ -1166,7 +1126,10 @@
      "at": "Es también accionista de un montón"
     },
     {
-     "image": "jobs/mario_conde/archivo/img/banesto_torre.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Cuando llega la recesión, la misma empresa le da al banco…"
+     },
      "at": "Cuando llega la recesión, la misma"
     }
    ],
@@ -1188,8 +1151,11 @@
      "at": "¿A qué precio se apuntan esas acci"
     },
     {
-     "image": "jobs/mario_conde/archivo/img/indurain_tour_1994.jpg",
-     "at": "Parecen decisiones de contable. Mu"
+     "card": {
+      "type": "quote",
+      "text": "Multiplicadas por una cartera industrial entera, deciden…"
+     },
+     "at": "Multiplicadas por una cartera indu"
     }
    ],
    "gap": 0.7,
@@ -1226,13 +1192,11 @@
      "at": "Tres días después, Mario Conde es "
     },
     {
-     "ai": "jobs/mario_conde/ai_free/ciclista_puerto.jpg",
-     "rec": "Recreación",
-     "at": "Preside el acto el Rey. Ejercen de"
-    },
-    {
-     "image": "jobs/mario_conde/archivo/img/indurain_tour_1994.jpg",
-     "at": "que había sido embajador de Israel"
+     "card": {
+      "type": "quote",
+      "text": "Ejercen de maestros de ceremonias el rector, Gustavo…"
+     },
+     "at": "Ejercen de maestros de ceremonias "
     }
    ],
    "gap": 0.7,
@@ -1244,7 +1208,7 @@
   {
    "k": "N",
    "n": 6,
-   "text": "[serious] ¿De qué habla el banquero? De democracia. Su discurso se titula «Sociedad civil y poder político». Al día siguiente, el banquero es noticia política.",
+   "text": "[serious] ¿De qué habla el banquero? De democracia. Su discurso se titula «Sociedad civil y poder político». Al día siguiente, el banquero es noticia política.\n\n¿Hasta dónde llegaba su cercanía a la Corona? En una entrevista en Salvados, Conde contó que en los últimos días de don Juan de Borbón el padre del Rey quiso verle, y que fue el propio Juan Carlos quien le transmitió la petición. Es la clase de intimidad que hay que creerse por la palabra de quien la cuenta. La prueba de verdad llegaría en diciembre: ver qué pudo conseguir de esos amigos cuando necesitó su ayuda.",
    "url": "jobs/mario_conde/voces/v06.mp3",
    "shots": [
     {
@@ -1258,35 +1222,7 @@
    "gap": 0.7,
    "clip": [
     78.24,
-    7.422
-   ]
-  },
-  {
-   "k": "N",
-   "n": 6,
-   "text": "[serious] ¿Hasta dónde llegaba su cercanía a la Corona? En una entrevista en Salvados, Conde contó que en los últimos días de don Juan de Borbón el padre del Rey quiso verle, y que fue el propio Juan Carlos quien le transmitió la petición. Es la clase de intimidad que hay que creerse por la palabra de quien la cuenta. La prueba de verdad llegaría en diciembre: ver qué pudo conseguir de esos amigos cuando necesitó su ayuda.",
-   "url": "jobs/mario_conde/voces/v06.mp3",
-   "shots": [
-    {
-     "ai": "jobs/mario_conde/ai_free/sucursal_1993.jpg",
-     "rec": "Recreación",
-     "at": "¿Hasta dónde llegaba su cercanía a"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/calculadora_balance.jpg",
-     "rec": "Recreación",
-     "at": "y que fue el propio Juan Carlos qu"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/ciclista_puerto.jpg",
-     "rec": "Recreación",
-     "at": "La prueba de verdad llegaría en di"
-    }
-   ],
-   "gap": 0.7,
-   "clip": [
-    85.661,
-    28.218
+    35.639
    ]
   },
   {
@@ -1301,8 +1237,10 @@
      "at": "Muy pocos en aquel paraninfo sabía"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/paraninfo_honoris.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "Cuando Conde se levantó a hablar d"
+     },
      "at": "Cuando Conde se levantó a hablar d"
     }
    ],
@@ -1338,11 +1276,6 @@
       ]
      },
      "at": "Según el diario Vozpópuli, entre s"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/sucursal_1993.jpg",
-     "rec": "Recreación",
-     "at": "relaciones que empezaron a través "
     },
     {
      "image": "jobs/mario_conde/archivo/img/felipe_gonzalez_1996.jpg",
@@ -1547,10 +1480,11 @@
    "url": "jobs/mario_conde/voces/v07.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "Imaginen a alguien que compra acci"
-     },
+     "ai": "jobs/mario_conde/ai_free/sucursal_1993.jpg",
+     "rec": "Recreación",
+     "kw": "VERANO DE 1993",
+     "kw_at": 0.3,
+     "kw_dur": 2.2,
      "at": "Imaginen a alguien que compra acci"
     },
     {
@@ -1580,8 +1514,10 @@
      "at": "En marzo del año anterior, el Banc"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/crisis_80.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "Llegan las devaluaciones, llega la recesión, y muchos…"
+     },
      "at": "Llegan las devaluaciones, llega la"
     }
    ],
@@ -1604,10 +1540,6 @@
       "label": "millones prestados a una promotora (ejemplo)"
      },
      "at": "Una promotora pide cien millones p"
-    },
-    {
-     "image": "jobs/mario_conde/archivo/img/rojo_1996.jpg",
-     "at": "Si vende el terreno por setenta y "
     },
     {
      "card": {
@@ -1633,11 +1565,6 @@
       }
      },
      "at": "Si la venta tarda cinco años y el "
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/folletos_emision.jpg",
-     "rec": "Recreación",
-     "at": "cuánto se va a recuperar, y cuándo"
     }
    ],
    "gap": 0.7,
@@ -1687,8 +1614,10 @@
      "at": "En noviembre del noventa y dos, la"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/inspector_libros.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "En el folleto de la ampliación figuraba una provisión de…"
+     },
      "at": "En el folleto de la ampliación fig"
     }
    ],
@@ -1704,11 +1633,6 @@
    "text": "[serious] No miden exactamente lo mismo, y no vamos a restarlas. Pero la pregunta es doble. La dirección de Conde responde de las cuentas que presentó. Y el supervisor tiene que explicar por qué dejó que miles de personas pusieran dinero nuevo con lo que ya sabía.",
    "url": "jobs/mario_conde/voces/v07.mp3",
    "shots": [
-    {
-     "ai": "jobs/mario_conde/ai_free/crisis_80.jpg",
-     "rec": "Recreación",
-     "at": "No miden exactamente lo mismo, y n"
-    },
     {
      "image": "jobs/mario_conde/archivo/img/conde_moncloa_1988.jpg",
      "lt": [
@@ -1769,11 +1693,6 @@
      "at": "Morgan asesora a Banesto, coloca a"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/folletos_emision.jpg",
-     "rec": "Recreación",
-     "at": "Para Conde es el mejor aval posibl"
-    },
-    {
      "ai": "jobs/mario_conde/ai_free/fax_nueva_york.jpg",
      "rec": "Recreación",
      "at": "Para Morgan, un riesgo: el asesor "
@@ -1798,11 +1717,6 @@
       "role": "Carta de la Inspección (José Pérez) a Banesto"
      },
      "at": "El seis de septiembre, el responsa"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/comision_congreso.jpg",
-     "rec": "Recreación",
-     "at": "Dos años después, Mendoza dirá ant"
     }
    ],
    "gap": 0.7,
@@ -1838,10 +1752,6 @@
       "anim": "rapida"
      },
      "at": "En octubre, Banesto vende su parti"
-    },
-    {
-     "image": "jobs/mario_conde/archivo/img/conde_moncloa_1988.jpg",
-     "at": "El nueve de diciembre anuncia que "
     },
     {
      "card": {
@@ -1900,11 +1810,6 @@
      "ai": "jobs/mario_conde/ai_free/periodicos_kiosko.jpg",
      "rec": "Recreación",
      "at": "La otra, una cronología que El Paí"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/oficina_morgan.jpg",
-     "rec": "Recreación",
-     "at": "Las dos dicen cosas que la otra ca"
     }
    ],
    "gap": 0.7,
@@ -1928,7 +1833,7 @@
      "at": "Quince de diciembre."
     },
     {
-     "ai": "jobs/mario_conde/ai_free/fax_nueva_york.jpg",
+     "ai": "jobs/mario_conde/ai_free/inspector_libros.jpg",
      "rec": "Recreación",
      "at": "Según Conde, tras semanas de traba"
     },
@@ -1996,10 +1901,11 @@
    "url": "jobs/mario_conde/voces/v10.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "Lo que Conde sostiene es otra cosa"
-     },
+     "image": "jobs/mario_conde/archivo/img/conde_moncloa_1988.jpg",
+     "lt": [
+      "Mario Conde",
+      "Presidente de Banesto · 1987-1993"
+     ],
      "at": "Lo que Conde sostiene es otra cosa"
     }
    ],
@@ -2043,13 +1949,6 @@
       }
      },
      "at": "Martes, veintiuno."
-    },
-    {
-     "card": {
-      "type": "quote",
-      "text": "El supervisor, en más de medio billón."
-     },
-     "at": "El supervisor, en más de medio bil"
     }
    ],
    "gap": 0.7,
@@ -2130,9 +2029,9 @@
     {
      "card": {
       "type": "quote",
-      "text": "Ybarra ofrece otra cosa: un equipo para gestionarlo."
+      "text": "Faltan cinco días."
      },
-     "at": "Ybarra ofrece otra cosa: un equipo"
+     "at": "Faltan cinco días. Y alguien ya es"
     }
    ],
    "gap": 0.7,
@@ -2198,8 +2097,32 @@
      "at": "Domingo, veintiséis."
     },
     {
-     "ai": "jobs/mario_conde/ai_free/banco_espana_noche.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "versus",
+      "title": "Domingo 26",
+      "left": {
+       "name": "Santander",
+       "lines": [
+        "no asume Banesto"
+       ],
+       "color": [
+        170,
+        60,
+        50
+       ]
+      },
+      "right": {
+       "name": "BBV",
+       "lines": [
+        "no asume Banesto"
+       ],
+       "color": [
+        88,
+        128,
+        176
+       ]
+      }
+     },
      "at": "Ninguno de los dos asume Banesto e"
     },
     {
@@ -2296,9 +2219,11 @@
      "at": "Entre el jueves en que el BBV ofre"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/reunion_domicilio.jpg",
-     "rec": "Recreación",
-     "at": "Una reunión en casa del gobernador"
+     "card": {
+      "type": "quote",
+      "text": "Un sucesor con nombre y apellidos."
+     },
+     "at": "Un sucesor con nombre y apellidos."
     }
    ],
    "gap": 1.1,
@@ -2327,12 +2252,7 @@
      "at": "Que en la España de mil noveciento"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/moncloa_nochebuena.jpg",
-     "rec": "Recreación",
-     "at": "con figuras de fuera de los partid"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/consejo_noche_be.jpg",
+     "ai": "jobs/mario_conde/ai_free/comision_congreso.jpg",
      "rec": "Recreación",
      "at": "Y que los dos grandes partidos coi"
     }
@@ -2345,14 +2265,6 @@
    "text": "[serious] Según Mario Conde, en aquellos días José María Aznar llegó a decir: «En unos días nos cargamos a Mario Conde».",
    "url": "jobs/mario_conde/voces/v45.mp3",
    "shots": [
-    {
-     "image": "jobs/mario_conde/archivo/img/aznar_1999.jpg",
-     "lt": [
-      "José María Aznar",
-      "Presidente del PP"
-     ],
-     "at": "Según Mario Conde, en aquellos día"
-    },
     {
      "card": {
       "type": "quote",
@@ -2444,10 +2356,8 @@
    "url": "jobs/mario_conde/voces/v12.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "Según esa versión, Morgan ofrecía"
-     },
+     "ai": "jobs/mario_conde/ai_free/fax_nueva_york.jpg",
+     "rec": "Recreación",
      "at": "Según esa versión, Morgan ofrecía "
     },
     {
@@ -2681,14 +2591,11 @@
      "at": "Martes, veintiocho de diciembre."
     },
     {
-     "ai": "jobs/mario_conde/ai_free/juzgado_pasillo.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "A las dos y cuarto de la tarde, la"
+     },
      "at": "A las dos y cuarto de la tarde, la"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/firma_documento.jpg",
-     "rec": "Recreación",
-     "at": "El accionista que compró en agosto"
     }
    ],
    "gap": 0.7,
@@ -2727,10 +2634,6 @@
       "text": "«Vender mis acciones o pedir yo la intervención. Me negué»"
      },
      "at": "Según Mario Conde, le sugirieron v"
-    },
-    {
-     "image": "jobs/mario_conde/archivo/img/bolsa_madrid.jpg",
-     "at": "Se negó."
     }
    ],
    "gap": 1.1
@@ -2784,10 +2687,8 @@
    "url": "jobs/mario_conde/voces/v17.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "Al día siguiente lo zanja el Bolet"
-     },
+     "ai": "jobs/mario_conde/ai_free/imprenta_boe.jpg",
+     "rec": "Recreación",
      "at": "Al día siguiente lo zanja el Bolet"
     }
    ],
@@ -2966,10 +2867,6 @@
      "at": "Cuando las acciones vuelven a coti"
     },
     {
-     "image": "jobs/mario_conde/archivo/img/solbes_1996.jpg",
-     "at": "salen a ochocientas cincuenta y ci"
-    },
-    {
      "card": {
       "type": "versus",
       "title": "La acción",
@@ -3060,8 +2957,10 @@
      "at": "El primer día se habla de medio bi"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/cola_depositantes.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "¿De dónde salen esos cien mil millones de diferencia?"
+     },
      "at": "¿De dónde salen esos cien mil mill"
     },
     {
@@ -3193,13 +3092,6 @@
       }
      },
      "at": "En la primera columna del Tribunal"
-    },
-    {
-     "card": {
-      "type": "quote",
-      "text": "Estaba en los cálculos anteriores al relevo."
-     },
-     "at": "Estaba en los cálculos anteriores "
     }
    ],
    "gap": 0.7,
@@ -3380,9 +3272,9 @@
     {
      "card": {
       "type": "quote",
-      "text": "El tercero, un cinco coma tres."
+      "text": "El cuarto, un siete."
      },
-     "at": "El tercero, un cinco coma tres. El"
+     "at": "El cuarto, un siete. El año más ba"
     },
     {
      "card": {
@@ -3406,20 +3298,15 @@
    "url": "jobs/mario_conde/voces/v23.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "¿Se podía haber negociado algo así con Conde al frente…"
-     },
-     "at": "¿Se podía haber negociado algo así"
-    },
-    {
      "ai": "jobs/mario_conde/ai_free/mesa_noche.jpg",
      "rec": "Recreación",
      "at": "Para que fuera una alternativa rea"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/pensiones_archivo.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "Asumir el riesgo y dejarle la gestión"
+     },
      "at": "asumir el riesgo y dejarle la gest"
     }
    ],
@@ -3435,11 +3322,6 @@
    "text": "[serious] En marzo se publica el pliego del concurso. Solo inscribirse cuesta cien millones a fondo perdido. Y el veinticinco de abril, a las cinco de la tarde, se abren los sobres ante notario.",
    "url": "jobs/mario_conde/voces/v23.mp3",
    "shots": [
-    {
-     "ai": "jobs/mario_conde/ai_free/auditores_cuentas.jpg",
-     "rec": "Recreación",
-     "at": "En marzo se publica el pliego del "
-    },
     {
      "card": {
       "type": "counter",
@@ -3489,11 +3371,6 @@
       ]
      },
      "at": "Argentaria, quinientas sesenta y s"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/cartera_valores.jpg",
-     "rec": "Recreación",
-     "at": "Banco Santander, setecientas sesen"
     }
    ],
    "gap": 1.1
@@ -3557,10 +3434,11 @@
    "url": "jobs/mario_conde/voces/v25.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "Se llama a Emilio Botín para que l"
-     },
+     "image": "jobs/mario_conde/archivo/img/botin.jpg",
+     "lt": [
+      "Emilio Botín",
+      "Presidente del Banco Santander"
+     ],
      "at": "Se llama a Emilio Botín para que l"
     },
     {
@@ -3642,10 +3520,8 @@
      "at": "El truco está en el pliego."
     },
     {
-     "card": {
-      "type": "quote",
-      "text": "El segundo tiene precio fijo, cuat"
-     },
+     "ai": "jobs/mario_conde/ai_free/cartera_valores.jpg",
+     "rec": "Recreación",
      "at": "El segundo tiene precio fijo, cuat"
     }
    ],
@@ -3727,13 +3603,6 @@
      "at": "La venta se retrasa y el Fondo nec"
     },
     {
-     "card": {
-      "type": "quote",
-      "text": "Por los que paga más de cuatrocientos millones de intereses"
-     },
-     "at": "por los que paga más de cuatrocien"
-    },
-    {
      "ai": "jobs/mario_conde/ai_free/santander_ciudad.jpg",
      "rec": "Recreación",
      "at": "El Santander."
@@ -3778,8 +3647,10 @@
      "at": "Si los tribunales condenaban a Mar"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/notario_sobre.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "Es decir, al banco que ya era del"
+     },
      "at": "Es decir, al banco que ya era del "
     }
    ],
@@ -3795,16 +3666,6 @@
    "text": "[serious] ¿Estaba todo preparado para entregarle Banesto a Botín? La hipótesis tropieza con un hecho: el Santander superó a otras dos ofertas, y pagó más. Lo que sí podemos decir es que Botín aparece en las reuniones previas al relevo, que un directivo suyo formó parte de la administración provisional y que su banco acabó comprando. Tres momentos. Cada uno pide su propia prueba.",
    "url": "jobs/mario_conde/voces/v26.mp3",
    "shots": [
-    {
-     "ai": "jobs/mario_conde/ai_free/hoja_sin_firma.jpg",
-     "rec": "Recreación",
-     "at": "La hipótesis tropieza con un hecho"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/santander_ciudad.jpg",
-     "rec": "Recreación",
-     "at": "que un directivo suyo formó parte "
-    },
     {
      "card": {
       "type": "list",
@@ -3840,8 +3701,7 @@
    "url": "jobs/mario_conde/voces/v26.mp3",
    "shots": [
     {
-     "ai": "jobs/mario_conde/ai_free/sala_juicio.jpg",
-     "rec": "Recreación",
+     "image": "jobs/mario_conde/archivo/img/banesto_torre.jpg",
      "at": "La marca Banesto sobrevivirá hasta"
     },
     {
@@ -3942,7 +3802,7 @@
   {
    "k": "N",
    "n": 27,
-   "text": "[serious] Septiembre de mil novecientos noventa y cuatro. Mario Conde publica «El sistema». No es una crónica de las reuniones del Banco de España. Es una tesis: el dinero, los medios y la política forman un círculo cerrado que se protege a sí mismo. Y él se convirtió en una amenaza.\n\nLa tesis tiene un problema que él mismo conoce mejor que nadie. Cuando presidía Banesto, Conde era parte de ese sistema. Llamaba a ministros. Entraba en la Zarzuela. Tenía tribuna. Quizá esa sea la lección más amarga de su historia: descubrir cuánto vale de verdad la amistad del poder el día que la necesitas.\n\nEl siete de septiembre, El País califica el libro de decepcionante. Quince meses antes, el mismo periódico había recogido con detalle su discurso sobre la democracia en la Complutense. ¿Campaña? Dos artículos no prueban una campaña. Pero sí muestran cómo cambia el trato a un hombre cuando pasa de presidir un banco a tener que explicar por qué lo perdió.",
+   "text": "[serious] Septiembre de mil novecientos noventa y cuatro. Mario Conde publica «El sistema». No es una crónica de las reuniones del Banco de España. Es una tesis: el dinero, los medios y la política forman un círculo cerrado que se protege a sí mismo. Y él se convirtió en una amenaza.",
    "url": "jobs/mario_conde/voces/v27.mp3",
    "shots": [
     {
@@ -3973,19 +3833,32 @@
       ]
      },
      "at": "Es una tesis: el dinero, los medio"
-    },
-    {
-     "card": {
-      "type": "quote",
-      "text": "Y él se convirtió en una amenaza."
-     },
-     "at": "Y él se convirtió en una amenaza."
     }
    ],
    "gap": 0.7,
    "clip": [
     0.0,
-    63.501
+    19.386
+   ]
+  },
+  {
+   "k": "N",
+   "n": 27,
+   "text": "[serious] La tesis tiene un problema que él mismo conoce mejor que nadie. Cuando presidía Banesto, Conde era parte de ese sistema. Llamaba a ministros. Entraba en la Zarzuela. Tenía tribuna. Quizá esa sea la lección más amarga de su historia: descubrir cuánto vale de verdad la amistad del poder el día que la necesitas.\n\nEl siete de septiembre, El País califica el libro de decepcionante. Quince meses antes, el mismo periódico había recogido con detalle su discurso sobre la democracia en la Complutense. ¿Campaña? Dos artículos no prueban una campaña. Pero sí muestran cómo cambia el trato a un hombre cuando pasa de presidir un banco a tener que explicar por qué lo perdió.",
+   "url": "jobs/mario_conde/voces/v27.mp3",
+   "shots": [
+    {
+     "card": {
+      "type": "quote",
+      "text": "Cuando presidía Banesto, Conde era"
+     },
+     "at": "Cuando presidía Banesto, Conde era"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    19.386,
+    44.115
    ]
   },
   {
@@ -4005,9 +3878,9 @@
     {
      "card": {
       "type": "quote",
-      "text": "Dice que se jugó su patrimonio: siete mil millones de…"
+      "text": "Siete mil millones de pesetas propios en la ampliación"
      },
-     "at": "Dice que se jugó su patrimonio: si"
+     "at": "siete mil millones de pesetas prop"
     }
    ],
    "gap": 1.1,
@@ -4147,8 +4020,11 @@
      "at": "Dos de enero."
     },
     {
-     "image": "jobs/mario_conde/archivo/img/congreso.jpg",
-     "at": "Intenta pasar desapercibida. Cuand"
+     "card": {
+      "type": "quote",
+      "text": "Cuando la reconocen, niega ser la mujer de Mario Conde."
+     },
+     "at": "Cuando la reconocen, niega ser la "
     }
    ],
    "gap": 0.7,
@@ -4163,13 +4039,6 @@
    "text": "[serious] Conde había renunciado a las visitas ordinarias, cuarenta minutos a través de un cristal. La de aquel lunes es especial. Dura hora y media. Ella sale después del mediodía y se marcha sin decir nada. No sabemos de qué hablaron.",
    "url": "jobs/mario_conde/voces/v30.mp3",
    "shots": [
-    {
-     "card": {
-      "type": "quote",
-      "text": "Conde había renunciado a las visitas ordinarias, cuarenta…"
-     },
-     "at": "Conde había renunciado a las visit"
-    },
     {
      "card": {
       "type": "counter",
@@ -4217,8 +4086,19 @@
      "at": "Conde sale treinta y cuatro días d"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/celda_prision.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "counter",
+      "to": 2000,
+      "label": "millones de pesetas de fianza"
+     },
+     "at": "La próxima vez que Lourdes aparezc"
+    },
+    {
+     "card": {
+      "type": "ficha",
+      "name": "Lourdes Arroyo",
+      "role": "La próxima vez, será ella quien denuncie"
+     },
      "at": "La próxima vez que Lourdes aparezc"
     }
    ],
@@ -4249,11 +4129,6 @@
       "label": "millones de pesetas pagados por Banesto"
      },
      "at": "Banesto paga seiscientos millones "
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/mujer_prision.jpg",
-     "rec": "Recreación",
-     "at": "La explicación: buscar socios inte"
     },
     {
      "card": {
@@ -4291,19 +4166,11 @@
      "at": "En febrero de mil novecientos nove"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/amanecer_salida.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "Vuelve a la cárcel."
+     },
      "at": "Vuelve a la cárcel. Pero ser conde"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/zurich_banco.jpg",
-     "rec": "Recreación",
-     "at": "Y aquí vuelve Lourdes. Denuncia a "
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/mujer_prision.jpg",
-     "rec": "Recreación",
-     "at": "Su denuncia lleva a nuevas pesquis"
     },
     {
      "ai": "jobs/mario_conde/ai_free/extracto_antiguo.jpg",
@@ -4324,8 +4191,11 @@
    "url": "jobs/mario_conde/voces/v32.mp3",
    "shots": [
     {
-     "ai": "jobs/mario_conde/ai_free/amanecer_salida.jpg",
+     "ai": "jobs/mario_conde/ai_free/juzgado_pasillo.jpg",
      "rec": "Recreación",
+     "kw": "22 DE DICIEMBRE DE 2000",
+     "kw_at": 0.2,
+     "kw_dur": 2.2,
      "at": "Veintidós de diciembre del año dos"
     }
    ],
@@ -4404,11 +4274,16 @@
    "url": "jobs/mario_conde/voces/v34.mp3",
    "shots": [
     {
+     "ai": "jobs/mario_conde/ai_free/sala_juicio.jpg",
+     "rec": "Recreación",
+     "at": "La Audiencia Nacional lo condena p"
+    },
+    {
      "card": {
       "type": "quote",
-      "text": "La Audiencia Nacional lo condena p"
+      "text": "Por el centro comercial de Concha Espina y por Oil Dor…"
      },
-     "at": "La Audiencia Nacional lo condena p"
+     "at": "Por el centro comercial de Concha "
     },
     {
      "card": {
@@ -4494,13 +4369,6 @@
       }
      },
      "at": "Si un tribunal te condena, puedes "
-    },
-    {
-     "card": {
-      "type": "quote",
-      "text": "Y quien te condena por primera vez es el último tribunal…"
-     },
-     "at": "y quien te condena por primera vez"
     }
    ],
    "gap": 0.7,
@@ -4626,6 +4494,14 @@
    "url": "jobs/mario_conde/voces/v37.mp3",
    "shots": [
     {
+     "ai": "jobs/mario_conde/ai_free/amanecer_salida.jpg",
+     "rec": "Recreación",
+     "kw": "NOVIEMBRE DE 2005",
+     "kw_at": 0.3,
+     "kw_dur": 2.2,
+     "at": "Noviembre de dos mil cinco: tercer"
+    },
+    {
      "card": {
       "type": "list",
       "header": "Tercer grado",
@@ -4705,11 +4581,16 @@
    "url": "jobs/mario_conde/voces/v37.mp3",
    "shots": [
     {
+     "ai": "jobs/mario_conde/ai_free/mujer_prision.jpg",
+     "rec": "Recreación",
+     "at": "Una visita de hora y media en ener"
+    },
+    {
      "card": {
       "type": "quote",
-      "text": "Una visita de hora y media en ener"
+      "text": "Uno de ellos acabó cambiando su declaración."
      },
-     "at": "Una visita de hora y media en ener"
+     "at": "Uno de ellos acabó cambiando su de"
     }
    ],
    "gap": 0.7,
@@ -4779,13 +4660,6 @@
     {
      "card": {
       "type": "quote",
-      "text": "Junto al Rey y sin haber pisado una cárcel"
-     },
-     "at": "junto al Rey y sin haber pisado un"
-    },
-    {
-     "card": {
-      "type": "quote",
       "text": "¿Hay pruebas de que el Gobierno lo temiera? No las hemos encontrado."
      },
      "at": "¿Hay pruebas de que el Gobierno lo"
@@ -4809,10 +4683,23 @@
     },
     {
      "card": {
+      "type": "ficha",
+      "name": "Operación Fénix",
+      "role": "Guardia Civil · abril de 2016"
+     },
+     "at": "La Guardia Civil detiene a Mario C"
+    },
+    {
+     "card": {
       "type": "quote",
-      "text": "La sospecha es fácil de contar: que está trayendo de…"
+      "text": "La sospecha: dinero sacado de Banesto que vuelve a España"
      },
      "at": "La sospecha es fácil de contar: qu"
+    },
+    {
+     "ai": "jobs/mario_conde/ai_free/celda_prision.jpg",
+     "rec": "Recreación",
+     "at": "Vuelve a prisión."
     }
    ],
    "gap": 0.7,
@@ -4902,9 +4789,9 @@
     {
      "card": {
       "type": "quote",
-      "text": "Luego ese dinero era el de Banesto"
+      "text": "En este caso, esa cuenta no sale."
      },
-     "at": "luego ese dinero era el de Banesto"
+     "at": "En este caso, esa cuenta no sale."
     }
    ],
    "gap": 0.7,
@@ -5000,7 +4887,7 @@
   {
    "k": "N",
    "n": 41,
-   "text": "[serious] ¿Demuestra eso que había que echar a Conde exactamente el veintiocho? No. Para eso habría que conocer todas las alternativas y por qué fracasó cada una. La carta de Morgan prueba que hubo un esfuerzo de última hora. No prueba que cubriera todo el dinero necesario.\n\n¿Prepararon su sustitución antes de decírselo? Según la crónica de la época, sí. El gestor se buscó días antes, en conversaciones con los bancos rivales. Conde dice que no supo nada hasta el día veintiocho.",
+   "text": "[serious] ¿Demuestra eso que había que echar a Conde exactamente el veintiocho? No. Para eso habría que conocer todas las alternativas y por qué fracasó cada una. La carta de Morgan prueba que hubo un esfuerzo de última hora. No prueba que cubriera todo el dinero necesario.",
    "url": "jobs/mario_conde/voces/v41.mp3",
    "shots": [
     {
@@ -5031,7 +4918,32 @@
    "gap": 0.7,
    "clip": [
     28.883,
-    28.96
+    16.144
+   ]
+  },
+  {
+   "k": "N",
+   "n": 41,
+   "text": "[serious] ¿Prepararon su sustitución antes de decírselo? Según la crónica de la época, sí. El gestor se buscó días antes, en conversaciones con los bancos rivales. Conde dice que no supo nada hasta el día veintiocho.",
+   "url": "jobs/mario_conde/voces/v41.mp3",
+   "shots": [
+    {
+     "ai": "jobs/mario_conde/ai_free/reunion_domicilio.jpg",
+     "rec": "Recreación",
+     "at": "¿Prepararon su sustitución antes d"
+    },
+    {
+     "card": {
+      "type": "quote",
+      "text": "En conversaciones con los bancos rivales"
+     },
+     "at": "en conversaciones con los bancos r"
+    }
+   ],
+   "gap": 0.7,
+   "clip": [
+    45.026,
+    12.817
    ]
   },
   {
@@ -5044,11 +4956,6 @@
      "ai": "jobs/mario_conde/ai_free/santander_ciudad.jpg",
      "rec": "Recreación",
      "at": "¿Quién ganó?"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/detencion_noche.jpg",
-     "rec": "Recreación",
-     "at": "con una oferta sin firma que se di"
     },
     {
      "card": {
@@ -5091,11 +4998,6 @@
     {
      "image": "jobs/mario_conde/archivo/img/onu_ginebra_xix.jpg",
      "at": "Naciones Unidas declaró que se vul"
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/extracto_antiguo.jpg",
-     "rec": "Recreación",
-     "at": "la justicia archivó la causa. Las "
     },
     {
      "card": {
@@ -5147,11 +5049,6 @@
      "ai": "jobs/mario_conde/ai_free/cola_depositantes.jpg",
      "rec": "Recreación",
      "at": "Fuera, un cliente quiere saber si "
-    },
-    {
-     "ai": "jobs/mario_conde/ai_free/detencion_noche.jpg",
-     "rec": "Recreación",
-     "at": "A ellos les importaba que el banco"
     }
    ],
    "gap": 0.7,
@@ -5167,8 +5064,10 @@
    "url": "jobs/mario_conde/voces/v42.mp3",
    "shots": [
     {
-     "ai": "jobs/mario_conde/ai_free/silla_vacia.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "Al hombre al que acababan de apart"
+     },
      "at": "Al hombre al que acababan de apart"
     }
    ],
@@ -5185,11 +5084,15 @@
    "url": "jobs/mario_conde/voces/v42.mp3",
    "shots": [
     {
-     "image": "jobs/mario_conde/archivo/img/tribunal_supremo.jpg",
+     "ai": "jobs/mario_conde/ai_free/tui_mino.jpg",
+     "rec": "Recreación",
      "at": "Después de seguirle desde Tui, una"
     },
     {
-     "image": "jobs/mario_conde/archivo/img/onu_ginebra_xix.jpg",
+     "card": {
+      "type": "quote",
+      "text": "Su relevo se preparó antes de anun"
+     },
      "at": "Su relevo se preparó antes de anun"
     }
    ],
@@ -5206,10 +5109,8 @@
    "url": "jobs/mario_conde/voces/v42.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "Lo que no hemos podido probar es q"
-     },
+     "ai": "jobs/mario_conde/ai_free/banco_espana_noche.jpg",
+     "rec": "Recreación",
      "at": "Lo que no hemos podido probar es q"
     }
    ],
@@ -5234,8 +5135,10 @@
      "at": "El lunes veintisiete de diciembre,"
     },
     {
-     "ai": "jobs/mario_conde/ai_free/silla_vacia.jpg",
-     "rec": "Recreación",
+     "card": {
+      "type": "quote",
+      "text": "¿qué podía haber firmado alguien aquella noche para que…"
+     },
      "at": "¿qué podía haber firmado alguien a"
     }
    ],
@@ -5252,10 +5155,8 @@
    "url": "jobs/mario_conde/voces/v42.mp3",
    "shots": [
     {
-     "card": {
-      "type": "quote",
-      "text": "Durante más de treinta años hemos"
-     },
+     "ai": "jobs/mario_conde/ai_free/silla_vacia.jpg",
+     "rec": "Recreación",
      "at": "Durante más de treinta años hemos "
     }
    ],

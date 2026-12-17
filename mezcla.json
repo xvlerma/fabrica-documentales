@@ -1,0 +1,20 @@
+{
+ "segundos": 2932,
+ "musica_presente_pct": 77.1,
+ "musica_bajo_voz_db": -9.8,
+ "musica_en_pausas_db": -27.3,
+ "respiros": 9,
+ "respiros_s": 28.7,
+ "ducking": true,
+ "recordatorio_suscripcion": [
+  {
+   "id": "mitad",
+   "version": "larga",
+   "t": 1518.0,
+   "d": 11.0,
+   "locucion": true,
+   "clip": "assets/recordatorio/larga.mov",
+   "provisional": false
+  }
+ ]
+}

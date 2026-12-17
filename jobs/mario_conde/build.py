@@ -7,7 +7,7 @@ import json, os, re, sys, subprocess
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'fabrica'))
 import cortes
 HERE = os.path.dirname(os.path.abspath(__file__)); JID = 'mario_conde'; ROOT = os.path.join(HERE, '..', '..')
-stage = sys.argv[1] if len(sys.argv) > 1 else 'cast'
+stage = sys.argv[1] if len(sys.argv) > 1 else "render"
 J = lambda f: json.load(open(os.path.join(HERE, f), encoding='utf-8'))
 V = {x['n']: x for x in J('v51/voz_textos_v51.json')}
 for x in J('v51/extra_v51.json'): V[x['n']] = x

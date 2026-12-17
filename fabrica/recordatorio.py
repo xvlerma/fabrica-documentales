@@ -82,6 +82,8 @@ def dur_voz(c, job, job_dir, v):
 
 # ------------------------------------------------------------------ línea de tiempo estimada (las mismas reglas que engine.build_audio)
 def _dur_unidad(u, job, job_dir):
+    if u.get('clip') and len(u['clip']) == 2:   # unidad que usa solo un tramo del MP3 (párrafos partidos con cortes.py)
+        return float(u['clip'][1]) / u.get('tempo', job.get('tempo', 0.96))
     url = u.get('url') or ''
     if url and not url.startswith('http'):
         q = _existe(url, job_dir) or _existe(url)

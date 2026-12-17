@@ -1,0 +1,354 @@
+# -*- coding: utf-8 -*-
+"""Mario Conde · «Los siete días de Banesto» (V5.1, ~50 min). Construye job.json. Uso: python3 jobs/mario_conde/build.py [stage]
+Voz: 50 unidades ElevenLabs (v51/voz_plan_v51.json; Pepe García, Jorge Hernández, Santiago, Gonzalo), orden de v51/orden_v51.json.
+Imagen: archivo real con ficha (archivo/img), recreaciones IA GPT Image (ai_free, QC en ai/qc_lote.json) y tarjetas con fuente.
+El recordatorio de suscripción usa la propia frase de la unidad 20 (recortada a recordatorio_larga.mp3), sin voces nuevas."""
+import json, os, re, sys, subprocess
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'fabrica'))
+import cortes
+HERE = os.path.dirname(os.path.abspath(__file__)); JID = 'mario_conde'; ROOT = os.path.join(HERE, '..', '..')
+stage = sys.argv[1] if len(sys.argv) > 1 else 'cast'
+J = lambda f: json.load(open(os.path.join(HERE, f), encoding='utf-8'))
+V = {x['n']: x for x in J('v51/voz_textos_v51.json')}
+for x in J('v51/extra_v51.json'): V[x['n']] = x
+ORDEN = J('v51/orden_v51.json')['orden']
+PS = {n: [p.strip() for p in V[n]['texto'].split('\n') if p.strip()] for n in V}
+QC = J('ai/qc_lote.json')['aprobadas']
+ERR = []
+
+def frases(par): return [f for f in re.split(r'(?<=[.!?…»])\s+', par) if f.strip()]
+def anc(n, p, s):
+    if isinstance(s, str):
+        if s not in ' '.join(PS[n]): ERR.append(f'U{n}: «{s}»'); return PS[n][0][:34]
+        return s
+    par = PS[n][min(p, len(PS[n]) - 1)]; fr = frases(par)
+    return fr[min(s, len(fr) - 1)][:34]
+
+AIP = f'jobs/{JID}/ai_free/'
+def A(k, **kw):
+    assert k in QC and os.path.exists(os.path.join(HERE, 'ai_free', k + '.jpg')), f'imagen IA no aprobada: {k}'
+    return dict(ai=AIP + k + '.jpg', rec='Recreación', **kw)
+IMG = f'jobs/{JID}/archivo/img/'
+def L(name, **kw):
+    assert os.path.exists(os.path.join(HERE, 'archivo', 'img', name + '.jpg')), name
+    f = json.load(open(os.path.join(HERE, 'archivo', 'img', name + '.json'), encoding='utf-8'))
+    assert f.get('revisado') and f.get('uso') in ('OK', 'RETRATO'), f'ficha no revisada: {name}'
+    return dict(image=IMG + name + '.jpg', **kw)
+def P(name, nombre, cargo):   # retrato con rótulo (nombre y quién es)
+    return L(name, lt=[nombre, cargo])
+def CONDE(cargo='Presidente de Banesto · 1987-1993'):
+    if os.path.exists(os.path.join(HERE, 'archivo', 'img', 'conde_moncloa_1988.jpg')):
+        return P('conde_moncloa_1988', 'Mario Conde', cargo)
+    return C(ficha('Mario Conde', cargo))
+def C(card, **kw): return dict(card=card, **kw)
+def ficha(name, role): return dict(type='ficha', name=name, role=role)
+def lista(header, items): return dict(type='list', header=header, items=items)
+def versus(title, l, r, cl=None, cr=None, ll=(), lr=()): return dict(type='versus', title=title, left=dict(name=l, lines=list(ll), color=cl or ROJO), right=dict(name=r, lines=list(lr), color=cr or AZUL))
+def counter(to, label): return dict(type='counter', to=to, label=label)
+def tline(header, ev): return dict(type='timeline', header=header, events=ev, anim='rapida')
+def quote(t): return dict(type='quote', text=t)
+def mapa(title, bbox, pts): return dict(type='map', title=title, bbox=bbox, pulse=True, anim='rapida', points=[dict(name=n, lon=x, lat=y) for n, x, y in pts], arrows=[], links=[])
+ROJO = [170, 60, 50]; AZUL = [88, 128, 176]; AMB = [214, 150, 60]; VERDE = [96, 150, 100]
+FUENTE_TC = 'Tribunal de Cuentas · informe de fiscalización (BOE, 1999)'
+
+# Cada unidad: lista de (párrafo, frase | ancla literal, plano), en orden del guion.
+U = {
+ 0: [(0, 0, A('notario_sobre', kw='MADRID · 25 DE ABRIL DE 1994', kw_at=0.4, kw_dur=3.0)), (0, 2, A('hoja_sin_firma')),
+     (1, 1, C(counter(762, 'pesetas por acción · oferta del Santander'))), (1, 3, P('botin', 'Emilio Botín', 'Presidente del Banco Santander')),
+     (1, 4, L('banco_de_espana_cibeles')), (2, 1, A('fax_nueva_york')), (2, 2, P('rojo_1996', 'Luis Ángel Rojo', 'Gobernador del Banco de España')),
+     (3, 0, CONDE()), (4, 0, C(versus('Dos papeles', 'Una firma', 'Una carta', cl=AZUL, cr=ROJO, ll=['Botín · abril de 1994', 'se dio por buena'], lr=['Conde · diciembre de 1993', 'no bastó']))),
+     (4, 2, A('banco_espana_noche'))],
+ 1: [(0, 0, A('opositor_biblioteca', kw='VERANO DE 1973', kw_at=0.3, kw_dur=2.4)), (0, 1, L('sede_boe')), (0, 3, C(ficha('Mario Conde Conde', 'Número 1 · Abogados del Estado · 24 años'))),
+     (1, 0, L('tui_catedral', kw='TUI · PONTEVEDRA', kw_at=0.3, kw_dur=2.2)), (1, 1, A('tui_mino')), (1, 2, A('tren_madrid')), (1, 'Derecho en Deusto', A('deusto_estudiantes')),
+     (2, 4, A('abogado_estado_1975')), (2, 1, C(lista('Lo que decidió su padre', [['Colegio', 'ciencias'], ['Carrera', 'Derecho, en Deusto'], ['Después', 'oposiciones a abogado del Estado']]))),
+     (3, 1, A('opositor_biblioteca')),
+     (4, 0, C(lista('La banca de entonces', [['Santander', 'Botín'], ['Banesto', 'Garnica'], ['Bilbao', 'Ybarra']]))), (4, 3, A('consejo_banco')),
+     (5, 0, A('bar_playa_noche', kw='PLAYA AMÉRICA · GALICIA', kw_at=0.3, kw_dur=2.4)), (5, 3, C(ficha('Lourdes Arroyo', 'Esposa de Mario Conde · casados en 1973'))), (5, 4, A('boda_1973')),
+     (6, 0, C(versus('Una proporción', '20 años', '6 años', cl=VERDE, cr=AZUL, ll=['casados'], lr=['presidente de Banesto']))), (6, 3, A('bar_playa_noche'))],
+ 2: [(0, 0, A('abogado_estado_1975')), (0, 2, C(ficha('Juan Abelló', 'Empresario farmacéutico · socio de Conde'))),
+     (1, 0, A('laboratorio_fermentacion')), (1, 2, C(lista('El despacho', [['Enrique Lasarte', 'negociará con la Inspección'], ['Arturo Romaní', 'se sentará en el banquillo']]))),
+     (3, 0, C(tline('Dos ventas', [['1', 'Laboratorios Abelló · a una multinacional'], ['2', 'Antibióticos, S. A. · planta de León']]))),
+     (3, 1, A('laboratorio_fermentacion')), (3, 2, C(counter(23, '% de Antibióticos · Conde, en 1984 (según su relato)'))), (3, 4, P('botin', 'Emilio Botín', 'Accionista de Antibióticos')),
+     (5, 0, C(ficha('Marzo de 1987', 'Montedison compra Antibióticos'))), (5, 2, A('consejo_banco')),
+     (6, 1, C(ficha('Mariano Rubio', 'Gobernador del Banco de España · 1984-1992'))), (7, 0, C(lista('Fíjense en el orden', [['1', 'Se vende la farmacéutica'], ['2', 'Se entra en Banesto']])))],
+ 3: [(0, 0, A('periodicos_kiosko', kw='28 DE OCTUBRE DE 1987', kw_at=0.3, kw_dur=2.4)), (0, 2, C(ficha('José María López de Letona', 'Antiguo gobernador · presidente previsto de Banesto'))),
+     (1, 0, C(versus('Noviembre de 1987', 'Banco de Bilbao', 'Banesto', cl=ROJO, cr=AZUL, ll=['lanza su ataque'], lr=['defensa: Conde']))),
+     (1, 3, L('banesto_equitativa')), (1, 5, C(counter(39, 'años · presidente de Banesto'))), (2, 0, L('conde_felipe_escamez_1988', lt=['Mario Conde, Alfonso Escámez y Felipe González', 'La Moncloa · 1988'])),
+     (2, 3, A('consejo_banco')), (3, 1, C(ficha('23 de febrero de 1989', 'Abelló se va de Banesto'))), (3, 3, A('comision_congreso'))],
+ 4: [(0, 0, C(quote('«Había maquillajes en el balance…»')))],
+ 5: [(0, 0, C(versus('La frase', 'Primera parte', 'Segunda parte', cl=ROJO, cr=AMB, ll=['apunta a Conde'], lr=['apunta al supervisor']))), (1, 0, L('banesto_torre'))],
+ 6: [(0, 0, L('indurain_tour_1994', lt=['Miguel Induráin · Tour de Francia 1994', 'Commons · CC BY-SA 2.0'])), (0, 1, A('ciclista_puerto')),
+     (1, 0, A('sucursal_1993')), (1, 1, C(lista('Corporación industrial', [['Años buenos', 'más poder para el presidente'], ['Recesión', 'créditos impagados y acciones que caen']]))),
+     (2, 0, A('calculadora_balance')), (3, 0, C(ficha('6 de junio de 1993', 'Felipe González gana sin mayoría absoluta'))), (3, 1, P('felipe_gonzalez_1983', 'Felipe González', 'Presidente del Gobierno · 1982-1996')),
+     (3, 2, A('paraninfo_honoris')), (4, 2, C(quote('«Sociedad civil y poder político»'))), (6, 0, A('inspector_libros'))],
+ 49: [(0, 1, C(lista('Sus amistades, según Vozpópuli', [['Adolfo Suárez', 'expresidente'], ['Jesús Polanco', 'editor'], ['Juan Carlos I', 'Rey']]))),
+      (0, 2, P('felipe_gonzalez_1996', 'Felipe González', 'Presidente del Gobierno')), (0, 3, C(versus('Ojo', 'Percepción', 'Hecho', cl=AMB, cr=AZUL, ll=['lo que se decía'], lr=['lo que consta'])))],
+ 43: [(0, 1, C(counter(110, 'bancos en España · finales de 1977'))), (0, 2, C(counter(51, 'bancos con problemas de solvencia en seis años'))), (0, 3, A('crisis_80')),
+      (0, 4, C(ficha('Fondo de Garantía de Depósitos', 'Nace de la crisis bancaria de 1977-1983'))), (0, 6, C(ficha('1983', 'El Estado expropia Rumasa'))),
+      (1, 0, C(lista('Dos lecciones', [['1', 'España ya sabía salvar bancos'], ['2', 'Cada rescate: decisión técnica y política']]))),
+      (2, 2, C(ficha('Mariano Rubio', 'Gobernador del Banco de España · 1984-1992'))),
+      (3, 2, P('rojo_1996', 'Luis Ángel Rojo', 'Gobernador del Banco de España · desde 1992')), (3, 3, L('banco_de_espana_cibeles'))],
+ 7: [(0, 0, A('sucursal_1993', kw='VERANO DE 1993', kw_at=0.3, kw_dur=2.2)), (0, 3, A('folletos_emision')),
+     (1, 0, A('inspector_libros', kw='MARZO DE 1992 · INSPECCIÓN', kw_at=0.3, kw_dur=2.4)), (2, 1, C(counter(100, 'millones prestados a una promotora (ejemplo)'))),
+     (2, 4, C(versus('Toda la batalla', 'Cuánto se recupera', 'Y cuándo', cl=AZUL, cr=AMB))), (3, 0, A('comision_congreso')),
+     (3, 1, C(versus('Dos cifras (Montoro)', '+120.000 M', '-52.000 M', cl=ROJO, cr=AZUL, ll=['dudoso cobro · Inspección, nov. 1992'], lr=['provisión en el folleto']))),
+     (4, 2, CONDE()), (4, 3, L('banco_de_espana_cibeles')), (5, 1, C(counter(95000, 'millones de pesetas · dos tramos de la ampliación'))),
+     (5, 2, A('oficina_morgan')), (6, 0, C(ficha('Roberto Mendoza', 'J. P. Morgan · consejero de Banesto'))), (6, 2, A('fax_nueva_york')),
+     (7, 0, C(ficha('6 de septiembre de 1993', 'Carta de la Inspección (José Pérez) a Banesto'))),
+     (8, 0, C(tline('Otoño de 1993', [['Octubre', 'vende Acerinox'], ['Noviembre', 'aplaza el último tramo'], ['9 de diciembre', 'sin dividendo']]))), (8, 3, C(counter(19, 'días le quedan a Mario Conde')))],
+ 8: [(0, 0, C(lista('Dos fuentes', [['Conde', 'Congreso · octubre de 1994'], ['El País', 'cronología · marzo de 1994']]))), (1, 0, A('despacho_gobernador', kw='15 DE DICIEMBRE DE 1993', kw_at=0.3, kw_dur=2.4))],
+ 9: [(0, 0, C(quote('«Lo voy a elevar a la vía política»')))],
+ 10: [(0, 0, A('despacho_gobernador')), (1, 1, CONDE()),
+      (2, 0, C(versus('Martes 21 · el agujero', 'Banesto', 'Supervisor', cl=AZUL, cr=ROJO, ll=['≈ 370.000 M'], lr=['> 500.000 M']))),
+      (3, 0, A('banco_espana_noche', kw='MIÉRCOLES 22', kw_at=0.2, kw_dur=1.8)), (3, 1, A('oficina_morgan')),
+      (4, 0, A('reunion_domicilio', kw='JUEVES 23', kw_at=0.2, kw_dur=1.8)), (4, 2, C(ficha('Emilio Ybarra', 'Presidente del BBV'))),
+      (5, 0, A('moncloa_nochebuena', kw='VIERNES 24 · NOCHEBUENA', kw_at=0.2, kw_dur=2.2)), (5, 2, A('consejo_noche_be')), (5, 3, P('felipe_gonzalez_1996', 'Felipe González', 'Presidente del Gobierno')),
+      (5, 'Pedro Solbes', P('solbes_1996', 'Pedro Solbes', 'Ministro de Economía')),
+      (6, 0, A('reunion_domicilio', kw='DOMINGO 26', kw_at=0.2, kw_dur=1.8)), (6, 4, P('saenz', 'Alfredo Sáenz', 'Vicepresidente del BBV')),
+      (7, 0, A('coche_oficial_lluvia', kw='LUNES 27', kw_at=0.2, kw_dur=1.8)), (7, 2, P('aznar_1999', 'José María Aznar', 'Líder de la oposición (PP)')),
+      (8, 0, C(ficha('Martes 28', '«Intervención», según Conde, se dice por primera vez'))),
+      (9, 0, C(tline('Cinco días', [['Jueves', 'el BBV ofrece gestores'], ['Domingo', 'reunión en casa del gobernador'], ['Martes', 'Conde dice que se entera']])))],
+ 44: [(0, 0, A('libro_sistema')), (0, 2, C(ficha('1993', 'Gobierno sin mayoría absoluta'))), (0, 4, A('comision_congreso'))],
+ 45: [(0, 0, P('aznar_1999', 'José María Aznar', 'Presidente del PP')), (0, 'llegó a decir', C(quote('«En unos días nos cargamos a Mario Conde»')))],
+ 46: [(0, 1, C(versus('La tesis del pacto', 'Confirmación', 'Desmentido', cl=AZUL, cr=ROJO, ll=['ningún testigo ni documento'], lr=['tampoco']))),
+      (0, 2, P('felipe_gonzalez_1983', 'Felipe González', 'Presidente del Gobierno')), (0, 3, C(ficha('Lunes 27 de diciembre', 'González y Aznar hablan del problema (El País)')))],
+ 11: [(0, 0, A('periodicos_kiosko', kw='30 DE DICIEMBRE DE 1993', kw_at=0.2, kw_dur=2.4))],
+ 12: [(0, 0, A('fax_nueva_york')), (0, 2, C(versus('La carta de Morgan', 'Versión 1', 'Versión 2', cl=AZUL, cr=ROJO, ll=['completar la ampliación'], lr=['retirar el apoyo (El País)']))),
+      (1, 1, A('comision_congreso')), (1, 3, C(lista('Demasiadas cartas', [['Febrero', 'al Congreso de EE. UU.'], ['28 de enero', 'según el Diario de Sesiones'], ['27 de diciembre', 'la del fax']]))),
+      (2, 0, CONDE('Ante el Congreso · 1994'))],
+ 13: [(0, 0, C(quote('«Lo mejor para Banesto, sus accionistas y el sistema financiero»')))],
+ 14: [(0, 0, A('juzgado_pasillo', kw='20 DE JUNIO DE 1995', kw_at=0.3, kw_dur=2.4)), (0, 2, C(ficha('Roberto Mendoza', 'Declara cuatro horas ante el juez García-Castellón'))), (0, 3, A('firma_documento')),
+      (0, 4, C(ficha('El apoyo de Morgan', 'dependía de cómo estuviera el mercado'))), (1, 2, A('bolsa_suspendida')), (2, 1, C(quote('«No volvería a escribirla»'))),
+      (3, 0, L('banco_de_espana_cibeles')), (3, 1, C(lista('La pregunta', [['¿Cuánto faltaba?', ''], ['¿Cuándo se lo dijeron a Conde?', '']])))],
+ 15: [(0, 0, L('bolsa_madrid', kw='28 DE DICIEMBRE · 14:15', kw_at=0.3, kw_dur=2.4)), (0, 2, A('bolsa_suspendida')), (1, 0, A('despacho_gobernador'))],
+ 16: [(0, 0, C(quote('«Vender mis acciones o pedir yo la intervención. Me negué»')))],
+ 17: [(0, 0, C(versus('Palabra contra palabra', 'Conde', 'Mendoza', cl=AZUL, cr=ROJO, ll=['le sugirieron vender'], lr=['Conde preguntó cómo salir']))), (1, 0, A('imprenta_boe'))],
+ 18: [(0, 0, L('sede_boe')), (0, 'en calidad de', C(lista('Administradores provisionales', [['Alfredo Sáenz', 'presidente ejecutivo'], ['Ildefonso Ayala', ''], ['Marcial Portela', ''], ['Epifanio Ridruejo', ''], ['Matías Rodríguez Inciarte', '']])))],
+ 19: [(0, 0, C(lista('De dónde viene cada uno', [['Sáenz', 'BBV'], ['Ayala', 'Popular'], ['Portela', 'Argentaria'], ['Ridruejo', 'Central Hispano'], ['Rodríguez Inciarte', 'Santander']]))),
+      (0, 1, P('saenz', 'Alfredo Sáenz', 'Presidente de Banesto desde 1993')), (1, 1, C(counter(3, 'de esos bancos pujarán por Banesto')))],
+ 47: [(0, 0, P('solbes_1996', 'Pedro Solbes', 'Ministro de Economía')), (0, 1, A('cola_depositantes')), (0, 'entre setenta y cinco mil', C(counter(100000, 'millones retirados por los clientes (entre 75.000 y 100.000)'))),
+      (0, 2, L('congreso_fachada', kw='30 DE DICIEMBRE · CONGRESO', kw_at=0.3, kw_dur=2.2)), (1, 1, C(versus('La acción', '≈ 1.900', '855', cl=AZUL, cr=ROJO, ll=['pesetas · día de la intervención'], lr=['pesetas · 1 de febrero de 1994']))),
+      (1, 0, A('bolsa_telefonos')), (1, 3, A('accionistas_cocina'))],
+ 20: [(0, 0, A('rueda_prensa')), (0, 2, A('calculadora_balance')), (1, 0, C(versus('El agujero', 'Primer día', 'Semanas después', cl=AMB, cr=ROJO, ll=['medio billón'], lr=['> 600.000 M']))),
+      (1, 4, C(ficha('Tribunal de Cuentas', 'Informe de fiscalización · BOE, 1999')))],
+ 21: [(0, 0, C(versus('Tribunal de Cuentas', 'Inicial', 'Definitiva', cl=AMB, cr=ROJO, ll=['503.415 M'], lr=['605.123 M'])))],
+ 22: [(0, 0, C(lista('De dónde sale la diferencia', [['Créditos', 'más cobertura'], ['Cartera industrial', 'menos valor']]))), (0, 3, A('calculadora_balance')),
+      (1, 1, A('pensiones_archivo')), (1, 2, C(versus('Pensiones', 'Conde', 'Tribunal de Cuentas', cl=AZUL, cr=ROJO, ll=['≈ 65.000 M «de repente»'], lr=['> 66.000 M ya en la 1.ª columna']))),
+      (2, 1, C(counter(82000, 'millones · riesgo con el grupo Oasis (junio de 1993)'))), (3, 1, A('inspector_libros')), (4, 0, A('auditores_cuentas'))],
+ 23: [(0, 0, C(lista('Lo que llegó después de echarle', [['Activos dañados', 'pérdida de 285.000 M'], ['Préstamo', '315.000 M a cuatro años'], ['Primer año', 'sin intereses']]))),
+      (1, 0, A('cartera_valores')), (2, 0, C(counter(180000, 'millones · aporta el Fondo de Garantía de Depósitos'))), (2, 1, C(counter(73, '% del banco pasa al Fondo'))),
+      (3, 0, C(tline('El préstamo', [['Año 1', '0 %'], ['Año 2', '3 %'], ['Año 3', '5,3 %'], ['Año 4', '7 %']]))), (3, 6, C(counter(41000, 'millones · valor de la ventaja financiera (Tribunal de Cuentas)'))),
+      (4, 2, A('mesa_noche')), (5, 1, C(counter(100, 'millones · solo por inscribirse en el concurso'))), (5, 2, A('sobres_ofertas', kw='25 DE ABRIL · 17:00', kw_at=0.3, kw_dur=2.2))],
+ 24: [(0, 0, C(lista('Las ofertas (pesetas por acción)', [['Argentaria', '566'], ['BBV', '667'], ['Santander', '762']])))],
+ 25: [(0, 0, C(counter(95, 'pesetas por encima del segundo'))), (0, 2, C(counter(35000, 'millones más que el BBV para el Fondo'))),
+      (1, 0, A('notario_sobre')), (1, 2, A('hoja_sin_firma')), (2, 0, P('botin', 'Emilio Botín', 'Presidente del Banco Santander')), (2, 4, C(quote('«Un olvido»'))),
+      (3, 1, C(quote('¿Y si la firma hubiera faltado en la oferta más baja?'))), (4, 0, L('banco_de_espana_cibeles', kw='21:33 · ROJO ANUNCIA EL GANADOR', kw_at=0.3, kw_dur=2.4)),
+      (4, 1, C(ficha('29 de abril de 1994', 'El Gobierno renuncia a su derecho de compra preferente')))],
+ 26: [(0, 4, A('cartera_valores')), (0, 1, C(lista('Dos lotes', [['Lote 1', 'se compite'], ['Lote 2', '400 pesetas · para los antiguos accionistas']]))),
+      (1, 0, C(counter(313458, 'millones de pesetas · la operación completa'))), (1, 2, C(versus('La paradoja del Fondo', 'Gana', 'Pierde', cl=VERDE, cr=ROJO, ll=['> 133.000 M vendiendo el banco'], lr=['192.500 M en la operación completa']))),
+      (2, 0, C(counter(32500, 'millones que el Fondo necesita mientras tanto'))), (2, 3, L('santander_ciudad') if False else A('santander_ciudad')),
+      (3, 0, C(ficha('Tribunal de Cuentas', 'Lo recuperado en los pleitos no volvía al Fondo'))), (4, 1, A('sala_juicio')), (4, 2, P('botin', 'Emilio Botín', 'Presidente del Banco Santander')),
+      (5, 3, C(lista('Tres momentos', [['1', 'reuniones previas al relevo'], ['2', 'un directivo en la administración provisional'], ['3', 'su banco acaba comprando']]))),
+      (6, 0, L('banesto_torre')), (6, 2, C(ficha('2013', 'Desaparece la marca Banesto')))],
+ 48: [(0, 1, C(lista('Rescates (agencia EFE)', [['Banesto', '≈ 1.168 M €'], ['Urquijo Unión (1985)', '≈ 232 M €'], ['Banco de Levante', '≈ 148 M €']]))),
+      (0, 5, C(versus('Lo que prueba', 'No prueba', 'Sí prueba', cl=AMB, cr=AZUL, ll=['un trato distinto'], lr=['nunca se había intervenido uno así'])))],
+ 27: [(0, 0, A('libro_sistema', kw='SEPTIEMBRE DE 1994', kw_at=0.3, kw_dur=2.2)), (0, 3, C(lista('La tesis de «El sistema»', [['Dinero', ''], ['Medios', ''], ['Política', '']]))),
+      (1, 1, CONDE()), (2, 0, A('periodicos_kiosko')), (3, 0, A('hemiciclo_1994', kw='OCTUBRE DE 1994 · CONGRESO', kw_at=0.3, kw_dur=2.4))],
+ 28: [(0, 0, C(quote('«Hubo irregularidades en la intervención»')))],
+ 29: [(0, 1, C(lista('Conclusiones de la comisión (unanimidad)', [['1', 'La intervención estaba justificada'], ['2', 'La culpa principal: la gestión']]))), (1, 0, A('consejo_banco')),
+      (2, 0, A('hemiciclo_1994')), (3, 0, L('congreso'))],
+ 30: [(0, 0, A('juzgado_pasillo', kw='23 DE DICIEMBRE DE 1994', kw_at=0.3, kw_dur=2.4)), (0, 1, C(ficha('Juez García-Castellón', 'Envía a Mario Conde a prisión'))), (0, 2, A('celda_prision')),
+      (1, 0, A('mujer_prision', kw='2 DE ENERO', kw_at=0.3, kw_dur=2.0)), (2, 2, C(counter(90, 'minutos de visita'))), (3, 0, A('mujer_prision')), (4, 0, A('amanecer_salida'))],
+ 31: [(0, 0, A('zurich_banco', kw='JULIO DE 1990', kw_at=0.3, kw_dur=2.0)), (0, 1, C(counter(600, 'millones de pesetas pagados por Banesto'))),
+      (0, 3, C(lista('Dos preguntas', [['1', '¿Qué recibió Banesto a cambio?'], ['2', '¿Dónde acabó el dinero?']]))), (1, 0, A('sala_juicio')), (2, 3, A('extracto_antiguo'))],
+ 32: [(0, 0, A('juzgado_pasillo', kw='22 DE DICIEMBRE DE 2000', kw_at=0.2, kw_dur=2.2))],
+ 33: [(0, 0, A('zurich_banco')), (0, 3, C(ficha('Lourdes Arroyo', 'Su denuncia destapó las cuentas')))],
+ 34: [(0, 0, L('audiencia_nacional')), (0, 1, A('urna_galicia')), (1, 0, A('sala_juicio')), (1, 3, C(counter(10, 'años y dos meses · Audiencia Nacional'))),
+      (2, 0, L('tribunal_supremo', kw='TRIBUNAL SUPREMO · 2002', kw_at=0.3, kw_dur=2.2)), (2, 4, C(counter(20, 'años · condena del Supremo'))),
+      (3, 1, C(versus('La doble instancia', 'Condenado', 'Absuelto y luego condenado', cl=AZUL, cr=ROJO, ll=['puede recurrir'], lr=['¿quién revisa?']))),
+      (4, 0, L('onu_ginebra_sala'))],
+ 35: [(0, 0, L('onu_ginebra_xix', kw='COMITÉ DE DERECHOS HUMANOS · ONU', kw_at=0.3, kw_dur=2.6))],
+ 36: [(0, 0, A('ginebra_comite')), (0, 3, C(quote('¿Se vulneró algún derecho de Mario Conde?'))), (0, 5, A('carta_ue_onu')),
+      (1, 2, C(versus('Lo que dijo la ONU', 'No dijo', 'Sí dijo', cl=ROJO, cr=AZUL, ll=['que fuera inocente'], lr=['que se revisaran las condenas'])))],
+ 37: [(0, 0, A('amanecer_salida', kw='NOVIEMBRE DE 2005', kw_at=0.3, kw_dur=2.2)), (1, 0, A('periodicos_kiosko')),
+      (2, 0, A('iglesia_funeral', kw='13 DE OCTUBRE DE 2007', kw_at=0.3, kw_dur=2.4)), (2, 3, C(ficha('Lourdes Arroyo', '34 años casados'))), (3, 1, A('mujer_prision')),
+      (4, 1, A('playa_galicia_ocaso')), (4, 2, L('parlamento_galicia'))],
+ 38: [(0, 0, L('parlamento_galicia', kw='GALICIA · 2012', kw_at=0.3, kw_dur=2.0)), (0, 1, C(counter(15000, 'votos aprox. · Sociedad Civil y Democracia'))), (0, 3, C(counter(0, 'escaños')))],
+ 39: [(0, 0, A('urna_galicia')), (0, 4, C(quote('¿Hay pruebas de que el Gobierno lo temiera? No las hemos encontrado.')))],
+ 40: [(0, 0, A('detencion_noche', kw='11 DE ABRIL DE 2016', kw_at=0.3, kw_dur=2.4)), (0, 3, A('celda_prision')),
+      (1, 0, C(tline('El orden', [['Marzo de 1987', 'venta de Antibióticos'], ['Meses después', 'entrada en Banesto']]))), (1, 4, A('extracto_antiguo')),
+      (2, 0, A('sala_juicio')), (3, 0, C(versus('La cuenta que no sale', 'Suiza', 'Banesto', cl=AMB, cr=AZUL, ll=['dinero anterior'], lr=['no salió de ahí']))),
+      (4, 1, C(ficha('Indemnización', 'Rechazada por presentarla fuera de plazo')))],
+ 41: [(0, 0, A('libro_sistema')), (1, 0, C(lista('¿Había razones serias?', [['Sí', 'inspección larga, agujero, Congreso']]))),
+      (2, 0, C(lista('¿Había que echarle así?', [['No está demostrado', ''], ['Carta de Morgan', 'hubo apoyo, no prueba que cubriera todo']]))),
+      (3, 0, A('reunion_domicilio')), (4, 0, A('santander_ciudad')), (4, 3, C(lista('Tres momentos', [['1', 'reuniones previas'], ['2', 'directivo en la administración'], ['3', 'compra']]))),
+      (5, 1, L('tribunal_supremo')), (5, 2, L('onu_ginebra_xix')), (5, 4, C(quote('Las tres cosas son verdad a la vez.')))],
+ 42: [(0, 0, A('silla_vacia', kw='29 DE DICIEMBRE DE 1993', kw_at=0.3, kw_dur=2.4)), (0, 1, P('saenz', 'Alfredo Sáenz', 'Presidente de Banesto')), (0, 2, A('cola_depositantes')),
+      (1, 0, CONDE('Presidente de Banesto · 1987-1993')), (2, 0, A('tui_mino')), (2, 1, A('reunion_domicilio')), (3, 0, A('banco_espana_noche')),
+      (4, 1, A('despacho_gobernador', kw='LUNES 27 DE DICIEMBRE', kw_at=0.3, kw_dur=2.2)), (5, 0, A('silla_vacia'))],
+}
+
+# --- densificado: ningún tramo de voz sin plano más de ~8 s; banco por bloque; un mismo recurso como máximo 2 veces, separadas ---
+POOLS = {
+ 'origen': ['boda_1973', 'abogado_estado_1975', 'tui_mino', 'tren_madrid', 'deusto_estudiantes', 'opositor_biblioteca', 'bar_playa_noche', 'laboratorio_fermentacion', 'consejo_banco'],
+ 'banesto': ['consejo_banco', 'crisis_80', 'inspector_libros', 'paraninfo_honoris', 'ciclista_puerto', 'sucursal_1993', 'periodicos_kiosko', 'calculadora_balance'],
+ 'dias': ['telediario_salon', 'consejo_noche_be', 'coche_oficial_lluvia', 'accionistas_cocina', 'bolsa_telefonos', 'imprenta_boe', 'sucursal_1993', 'folletos_emision', 'banco_espana_noche', 'despacho_gobernador', 'reunion_domicilio', 'oficina_morgan', 'fax_nueva_york', 'bolsa_suspendida',
+          'cola_depositantes', 'periodicos_kiosko', 'rueda_prensa', 'silla_vacia', 'moncloa_nochebuena', 'mesa_noche'],
+ 'agujero': ['auditores_cuentas', 'cartera_valores', 'accionistas_cocina', 'calculadora_balance', 'pensiones_archivo', 'sobres_ofertas', 'notario_sobre', 'hoja_sin_firma', 'santander_ciudad', 'extracto_antiguo', 'inspector_libros', 'plaza_cibeles_dia'],
+ 'despues': ['hemiciclo_1994', 'celda_prision', 'playa_galicia_ocaso', 'telediario_salon', 'libro_sistema', 'comision_congreso', 'juzgado_pasillo', 'mujer_prision', 'zurich_banco', 'extracto_antiguo', 'sala_juicio', 'ginebra_comite', 'carta_ue_onu',
+             'amanecer_salida', 'iglesia_funeral', 'urna_galicia', 'detencion_noche', 'silla_vacia', 'plaza_cibeles_dia'],
+}
+GRUPO = {}
+for i, n in enumerate(ORDEN):
+    GRUPO[n] = 'origen' if n in (0, 1, 2) else 'banesto' if n in (3, 4, 5, 6, 49, 43) else 'dias' if ORDEN.index(n) <= ORDEN.index(47) else 'agujero' if ORDEN.index(n) <= ORDEN.index(48) else 'despues'
+CPS = 15.7   # caracteres por segundo de locución (medido: 39.691 c en 2.521 s)
+MAXC = int(6.0 * CPS)
+
+def _pos(n, p, s):
+    if isinstance(s, str):
+        for i, par in enumerate(PS[n]):
+            if s in par: return (i, par.index(s))
+        return (p, 0)
+    par = PS[n][min(p, len(PS[n]) - 1)]; off = 0
+    for _ in range(s):
+        m = re.search(r'[.!?…»]\s+', par[off:])
+        if not m: break
+        off += m.end()
+    return (min(p, len(PS[n]) - 1), off)
+def _gpos(n, k):   # posición global (caracteres) dentro de la unidad
+    p, o = k; return sum(len(x) + 1 for x in PS[n][:p]) + o
+_key = lambda sh: sh.get('ai') or sh.get('image') or ('q:' + sh['card'].get('text', '') if sh.get('card', {}).get('type') == 'quote' else None)
+_uso = {}; _ult = {}; T0 = 0; _rec = []   # _rec: últimas claves de imagen en pantalla (todas las unidades)
+def _puntos(n):
+    """Puntos de corte posibles: inicio de cada frase y, en frases largas, tras comas, dos puntos o punto y coma."""
+    pts = []
+    for pi, par in enumerate(PS[n]):
+        off = 0
+        for f in frases(par):
+            i = par.find(f, off); pts.append(((pi, i), par[i:i + 34])); off = i + len(f)
+            if len(f) > 55:
+                for m in re.finditer(r'[,;:]\s+(?=\S)', f):
+                    j = i + m.end()
+                    if j - i > 25 and i + len(f) - j > 18: pts.append(((pi, j), par[j:j + 34]))
+    return sorted(pts)
+def _pool(n, tg, f):
+    ok = lambda key: key not in _rec[-3:] and _uso.get(key, 0) < 3 and tg - _ult.get(key, -1e9) > 420
+    cs = [c for c in POOLS[GRUPO[n]] if ok(AIP + c + '.jpg')]
+    if cs:
+        c = min(cs, key=lambda c: (_uso.get(AIP + c + '.jpg', 0), POOLS[GRUPO[n]].index(c))); return A(c)
+    t = f.strip()
+    t = t if len(t) <= 60 else t[:58].rsplit(' ', 1)[0].rstrip(',;:') + '…'
+    return C(quote(t[0].upper() + t[1:]))
+for n in ORDEN:
+    xs = sorted([(_pos(n, p, s), (p, s, sh)) for p, s, sh in U.get(n, [])], key=lambda t: t[0])
+    ocup = [_gpos(n, k) for k, _ in xs]
+    nuevos = []
+    for k, txt in _puntos(n):
+        g = _gpos(n, k)
+        prev = max([o for o in ocup if o <= g], default=None)
+        nxt = min([o for o in ocup if o > g], default=None)
+        if prev is not None and g - prev < MAXC: continue
+        if prev is None and g < MAXC: continue
+        if nxt is not None and nxt - g < 30: continue
+        frase = next((f for f in frases(PS[n][k[0]]) if PS[n][k[0]].find(f) <= k[1] < PS[n][k[0]].find(f) + len(f)), txt)
+        nuevos.append((k, (k[0], txt, dict(ai='__POOL__', _f=PS[n][k[0]][k[1]:k[1] + 90].split('.')[0] if k[1] != PS[n][k[0]].find(frase) else frase)))); ocup.append(g)
+    out = []
+    for k, (p, s, sh) in sorted(xs + nuevos, key=lambda t: t[0]):
+        tg = T0 + _gpos(n, k) / CPS
+        kk = _key(sh)
+        img = kk and not kk.startswith('q:')
+        if sh.get('ai') == '__POOL__' or (img and (kk in _rec[-3:] or _uso.get(kk, 0) >= 3)):
+            sh = _pool(n, tg, sh.get('_f') or anc(n, p, s)); kk = _key(sh); img = kk and not kk.startswith('q:')
+            if not img and out and _key(out[-1][2]) == kk: continue
+        if img:
+            _uso[kk] = _uso.get(kk, 0) + 1; _ult[kk] = tg; _rec.append(kk)
+        out.append((p, s, sh))
+    U[n] = out
+    T0 += sum(len(x) + 1 for x in PS[n]) / CPS + 1.0
+
+
+TIT = {}; _last = None
+for n in ORDEN:
+    c = V[n].get('cap') or ''
+    if n == 49: c = '4b · EL VIGILANTE'
+    if c and c != _last:
+        t = c.split('·', 1)[-1].strip() if '·' in c else c
+        t = t[0] + t[1:].lower()
+        for a, b in (('tour', 'Tour'), ('nueva york', 'Nueva York'), ('botín', 'Botín'), ('lourdes', 'Lourdes'), ('zúrich', 'Zúrich')): t = t.replace(a, b)
+        TIT[n] = t; _last = c
+RESP = {1: dict(secs=2.8, shots=[A('tui_mino')]), 6: dict(secs=3.0, shots=[L('banesto_equitativa')]), 8: dict(secs=3.0, shots=[A('coche_oficial_lluvia')]),
+        15: dict(secs=3.2, shots=[L('bolsa_madrid_2')]), 20: dict(secs=2.8, shots=[A('calculadora_balance')]), 27: dict(secs=3.0, shots=[L('congreso')]),
+        34: dict(secs=3.0, shots=[L('congreso')]), 42: dict(secs=3.4, shots=[A('playa_galicia_ocaso')])}
+MUS = {0: ('tema', 0.0), 1: ('capitulo', 30.0), 6: ('capitulo', 120.0), 43: (None, None), 7: ('tension', 120.0), 8: ('tension', 200.0), 11: (None, None),
+       15: ('tension', 60.0), 20: ('capitulo', 100.0), 23: (None, None), 27: ('capitulo', 120.0), 30: ('tema', 114.0), 34: ('tension', 60.0), 37: ('capitulo', 30.0), 41: ('tema', 114.0)}
+GAP = {}
+
+# recordatorio de suscripción: la frase ya locutada en v20 (párrafo 0) se usa como audio del recordatorio y sale de la unidad 20
+REC_TXT = PS[20][0]
+rec_mp3 = os.path.join(HERE, 'voces', 'recordatorio_larga.mp3')
+tr20, gr20 = cortes.cortes(os.path.join(HERE, 'voces', 'v20.mp3'), PS[20])
+if not os.path.exists(rec_mp3):
+    a, d = tr20[0]; assert gr20[0] == [0], gr20
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(max(0, a - 0.05)), '-t', str(d + 0.25), '-i', os.path.join(HERE, 'voces', 'v20.mp3'), '-c:a', 'libmp3lame', '-b:a', '128k', rec_mp3], check=True)
+
+def limpia(d): return {k: v for k, v in d.items() if v is not None and not k.startswith('_')}
+units, chapters = [], []
+T_REC = None; t_acc = 0.0
+for n in ORDEN:
+    ps = PS[n]; url = f'jobs/{JID}/voces/v{n:02d}.mp3'
+    tramos, grupos = cortes.cortes(os.path.join(ROOT, url), ps)
+    assert sum(len(g) for g in grupos) == len(ps)
+    if n == 20:   # fuera el párrafo del recordatorio
+        assert grupos[0] == [0]; grupos = grupos[1:]; tramos = tramos[1:]
+    texts = ['\n\n'.join(ps[k] for k in g) for g in grupos]
+    asign = [[] for _ in grupos]; gi = 0
+    for p, s, shot in U[n]:
+        if n == 20 and p == 0: continue
+        at = anc(n, p, s)
+        sh = dict(shot)
+        if 'card' in sh: sh = dict(card=sh['card'])
+        sh['at'] = at
+        while gi < len(grupos) and at not in texts[gi]: gi += 1
+        assert gi < len(grupos), f'ancla «{at}» no está en la unidad {n} o está fuera de orden'
+        asign[gi].append(limpia(sh))
+    k = 0
+    while k < len(grupos):
+        if not asign[k] and len(grupos) > 1:
+            j = k - 1 if k > 0 else k + 1; lo, hi = min(j, k), max(j, k)
+            grupos[lo:hi + 1] = [grupos[lo] + grupos[hi]]; asign[lo:hi + 1] = [asign[lo] + asign[hi]]
+            tramos[lo:hi + 1] = [[tramos[lo][0], round(tramos[hi][0] + tramos[hi][1] - tramos[lo][0], 3)]]
+            texts[lo:hi + 1] = ['\n\n'.join(ps[x] for x in grupos[lo])]; k = 0; continue
+        k += 1
+    if n in RESP: units.append(dict(k='M', **RESP[n])); t_acc += RESP[n]['secs']
+    if n in MUS: tr, off = MUS[n]; units.append(dict(k='B', **({'track': tr} if tr else {}), **({'offset': off} if off is not None else {})))
+    if n in TIT: chapters.append(dict(unit=len(units), title=TIT[n]))
+    if n == 20: T_REC = t_acc
+    for g, (ta, td), txt, sh in zip(grupos, tramos, texts, asign):
+        u = dict(k='N', n=n, text='[serious] ' + txt, url=url, shots=sh, gap=GAP.get(n, 1.1 if g[-1] == len(ps) - 1 else 0.7))
+        if len(grupos) > 1 or n == 20: u['clip'] = [ta, td]
+        units.append(u); t_acc += td + u['gap']
+
+assert not ERR, ERR
+cs = json.load(open(os.path.join(HERE, '..', 'calvosotelo', 'job.json'), encoding='utf-8'))
+job = dict(id=JID,
+           recordatorio_suscripcion=dict(activar=True, max_plano=20.0, primera=False, mitad=True, version_mitad='larga', cierre=False, tiempos=dict(mitad=round(T_REC + 6, 1)),
+                                         clip_larga='assets/recordatorio/larga.mov', audio_larga=f'jobs/{JID}/voces/recordatorio_larga.mp3', texto_larga=REC_TXT, permitir_marcador=False),
+           title='Mario Conde: los 7 días que acabaron con Banesto (documental completo)', channel='DocuVox', stage=stage, perfil='editorial',
+           align=True, align_model='small', no_pad=True, reuse={'max': 3, 'gap': 420}, auto_sfx={}, sfx_max=0,
+           max_shot=9.5, partir_largos=False, min_shot=1.6, anchor_lead=0.1,
+           theme={'base': 'guerra_moderna', 'grade': 'neutro', 'dim': [158, 158, 150]},
+           music={k: v for k, v in cs['music'].items() if k != 'clima'}, audio=cs['audio'], tempo=1.0, parts=4, codec='hevc', max_kbps=750, audio_kbps='112k',
+           intro=['assets/intro/docuvox.mp4'], seed=1993, seguro=True, chapters=chapters, units=units)
+EV = []
+for u in units:
+    for sh in u.get('shots', []):
+        if sh.get('lt') and sh.get('image'):
+            nm = os.path.basename(sh['image'])[:-4]; f = json.load(open(os.path.join(HERE, 'archivo', 'img', nm + '.json'), encoding='utf-8'))
+            e = dict(recurso=sh['image'], rotulo=sh['lt'][0], subtitulo=sh['lt'][1], contexto=sh.get('at', ''), estado='verificada', ficha=sh['image'][:-4] + '.json',
+                     fecha=f.get('fecha_obra', ''), acredita=f"Commons: «{f.get('title', '')}» ({f.get('credit', '')}, {f.get('license', '')}); la ficha identifica a la persona; comprobado en hoja de contacto 17-12-2026.")
+            if e not in EV: EV.append(e)
+json.dump(EV, open(os.path.join(HERE, 'rotulos_evidencia.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+if os.environ.get('RERENDER'): job['permitir_rerender'] = os.environ['RERENDER']
+json.dump(job, open(os.path.join(HERE, 'job.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+Ns = [u for u in units if u['k'] == 'N']
+print(f'unidades {len(units)} (voz {len(Ns)}, música {sum(u["k"] == "B" for u in units)}) · planos {sum(len(u.get("shots", [])) for u in units)} · capítulos {len(chapters)} · recordatorio ≈ {T_REC:.0f} s · voz ≈ {t_acc/60:.1f} min')

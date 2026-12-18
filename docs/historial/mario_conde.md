@@ -13,6 +13,6 @@ Cambio: capítulos → «Miss You» (Eugenio Mininni, Mixkit 592, calmada) con t
 ## 18-12-2026 · Publicación
 - YouTube PÚBLICO: https://youtu.be/fYEXjS2xjzs (ID copiado del enlace de Studio). Título vidIQ 90/100 «Mario Conde: ¿fueron a por él? La caída de Banesto | Documental completo»; 17 etiquetas (317/500); descripción 3.509 car.; miniatura A espejo; .srt publicado; NOT_MFK; contenido alterado/sintético SÍ (veraz, decisión confirmada por Joaquín); pantalla final importada; listas «DocuVox | Documentales sonoros» (YouTube Podcast) y «España, ¿puede volver a pasar?»; comprobaciones «No se han encontrado problemas»; comentario fijado.
 - Spotify for Creators: publicado (MP3 128 kbps de la rama pub-mario_conde, portada 1400, descripción HTML 1.809/4000).
-- iVoox: formulario completo con audio por URL (raw pub-mario_conde), Historia, 5 etiquetas, Podcast, castellano, portada; la casilla de términos y ENVIAR AUDIO las bloquea el entorno: las pulsa Joaquín. La subida desde el PC dio «El tamaño es demasiado grande» (47 MB).
+- iVoox: publicado 18-12-2026 (audio por URL raw pub-mario_conde, Historia, 5 etiquetas, Podcast, castellano, portada); términos aceptados y ENVIAR AUDIO con autorización expresa de Joaquín en el chat («Haz iVoox tú»).
 - Shorts y TikTok: preparados (out/shorts, rama pub-mario_conde) pero NO publicados por orden expresa de Joaquín («No subas shorts»).
 - Pendiente: medición a 48 h y 7 días.

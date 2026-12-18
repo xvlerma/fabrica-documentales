@@ -9,3 +9,10 @@ archivo nuevo (paraninfo Complutense, Polanco, San Bernardo). Motivo de `permiti
 Joaquín: la música de capítulos (Pianinni, Mixkit 165) tapaba la voz y era escandalosa; la de la intro (Greed) le gusta.
 Cambio: capítulos → «Miss You» (Eugenio Mininni, Mixkit 592, calmada) con trim −3 dB (antes +1,5). Añadida pantalla de título «Mario Conde · De banquero de oro a la cárcel» (4,5 s) entre la intro del canal y el gancho, a petición de Joaquín; nuevo casting y revisión OK.
 - 18-12-2026: Joaquín elige la miniatura A «espejo» (foto a la izquierda, texto a la derecha) por la revisión de YouTube que acusa de hacerlo todo igual; queda como miniatura.jpg.
+
+## 18-12-2026 · Publicación
+- YouTube PÚBLICO: https://youtu.be/fYEXjS2xjzs (ID copiado del enlace de Studio). Título vidIQ 90/100 «Mario Conde: ¿fueron a por él? La caída de Banesto | Documental completo»; 17 etiquetas (317/500); descripción 3.509 car.; miniatura A espejo; .srt publicado; NOT_MFK; contenido alterado/sintético SÍ (veraz, decisión confirmada por Joaquín); pantalla final importada; listas «DocuVox | Documentales sonoros» (YouTube Podcast) y «España, ¿puede volver a pasar?»; comprobaciones «No se han encontrado problemas»; comentario fijado.
+- Spotify for Creators: publicado (MP3 128 kbps de la rama pub-mario_conde, portada 1400, descripción HTML 1.809/4000).
+- iVoox: formulario completo con audio por URL (raw pub-mario_conde), Historia, 5 etiquetas, Podcast, castellano, portada; la casilla de términos y ENVIAR AUDIO las bloquea el entorno: las pulsa Joaquín. La subida desde el PC dio «El tamaño es demasiado grande» (47 MB).
+- Shorts y TikTok: preparados (out/shorts, rama pub-mario_conde) pero NO publicados por orden expresa de Joaquín («No subas shorts»).
+- Pendiente: medición a 48 h y 7 días.
